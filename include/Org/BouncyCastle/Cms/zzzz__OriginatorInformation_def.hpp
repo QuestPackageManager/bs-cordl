@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cms/OriginatorInformation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -28,15 +28,15 @@ public:
   /// @brief Field originatorInfo, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_originatorInfo, put = __cordl_internal_set_originatorInfo)) ::Org::BouncyCastle::Asn1::Cms::OriginatorInfo* originatorInfo;
 
-  /// @brief Method GetCertificates, addr 0x3981b04, size 0x508, virtual true, abstract: false, final false
+  /// @brief Method GetCertificates, addr 0x396c31c, size 0x508, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::X509::Store::IX509Store* GetCertificates();
 
-  /// @brief Method GetCrls, addr 0x398200c, size 0x508, virtual true, abstract: false, final false
+  /// @brief Method GetCrls, addr 0x396c824, size 0x508, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::X509::Store::IX509Store* GetCrls();
 
   static inline ::Org::BouncyCastle::Cms::OriginatorInformation* New_ctor(::Org::BouncyCastle::Asn1::Cms::OriginatorInfo* originatorInfo);
 
-  /// @brief Method ToAsn1Structure, addr 0x3982514, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Structure, addr 0x396cd2c, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Cms::OriginatorInfo* ToAsn1Structure();
 
   constexpr ::Org::BouncyCastle::Asn1::Cms::OriginatorInfo* const& __cordl_internal_get_originatorInfo() const;
@@ -45,7 +45,7 @@ public:
 
   constexpr void __cordl_internal_set_originatorInfo(::Org::BouncyCastle::Asn1::Cms::OriginatorInfo* value);
 
-  /// @brief Method .ctor, addr 0x3981afc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x396c314, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Cms::OriginatorInfo* originatorInfo);
 
 protected:

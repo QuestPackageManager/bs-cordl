@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/MotionBlur.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__VolumeComponent_def.hpp"
@@ -48,11 +48,11 @@ public:
   /// @brief Convert operator to "::UnityEngine::Rendering::IPostProcessComponent"
   constexpr operator ::UnityEngine::Rendering::IPostProcessComponent*() noexcept;
 
-  /// @brief Method IsActive, addr 0x6cfc2a0, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method IsActive, addr 0x6ce3518, size 0x30, virtual true, abstract: false, final true
   inline bool IsActive();
 
   /// [Obsolete("Unused. #from(2023.1)")]
-  /// @brief Method IsTileCompatible, addr 0x6cfc2d0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method IsTileCompatible, addr 0x6ce3548, size 0x8, virtual true, abstract: false, final true
   inline bool IsTileCompatible();
 
   static inline ::UnityEngine::Rendering::Universal::MotionBlur* New_ctor();
@@ -81,7 +81,7 @@ public:
 
   constexpr void __cordl_internal_set_quality(::UnityEngine::Rendering::Universal::MotionBlurQualityParameter* value);
 
-  /// @brief Method .ctor, addr 0x6cfc2d8, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ce3550, size 0x110, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::UnityEngine::Rendering::IPostProcessComponent"
@@ -102,7 +102,7 @@ public:
   MotionBlur(MotionBlur const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13049 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13047 };
 
   /// [Tooltip("The motion blur technique to use. If you don\'t need object motion blur, CameraOnly will result in better performance.")]
   /// @brief Field mode, offset: 0x38, size: 0x8, def value: None

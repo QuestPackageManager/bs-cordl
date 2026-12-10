@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "IntervalTree/IntervalTree_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -131,7 +131,7 @@ public:
   IntervalTree_2___c(IntervalTree_2___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21316 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21314 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -180,7 +180,7 @@ public:
   IntervalTree_2___c__DisplayClass19_0(IntervalTree_2___c__DisplayClass19_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21317 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21315 };
 
   /// [Nullable(0)]
   /// @brief Field value, offset: 0x10, size: 0x8, def value: None
@@ -233,7 +233,7 @@ public:
   IntervalTree_2___c__DisplayClass20_0(IntervalTree_2___c__DisplayClass20_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21318 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21316 };
 
   /// [Nullable(new[] { 0, 1 })]
   /// @brief Field items, offset: 0x10, size: 0x8, def value: None
@@ -294,7 +294,7 @@ public:
   IntervalTree_2___c__DisplayClass23_0(IntervalTree_2___c__DisplayClass23_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21319 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21317 };
 
   /// [Nullable(0)]
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
@@ -359,7 +359,7 @@ public:
   IntervalTree_2___c__DisplayClass24_0(IntervalTree_2___c__DisplayClass24_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21320 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21318 };
 
   /// [Nullable(0)]
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
@@ -534,7 +534,7 @@ public:
   IntervalTree_2(IntervalTree_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21321 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21319 };
 
   /// @brief Field root, offset: 0x10, size: 0x8, def value: None
   ::IntervalTree::IntervalTreeNode_2<TKey, TValue>* ___root;

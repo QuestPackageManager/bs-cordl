@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/ResponseDescription.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ResponseDescription)
 namespace System::Text {
@@ -81,22 +81,22 @@ public:
 
   constexpr void __cordl_internal_set_StatusDescription(::StringW value);
 
-  /// @brief Method .ctor, addr 0x68634a8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x684a720, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_InvalidStatusCode, addr 0x6863494, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_InvalidStatusCode, addr 0x684a70c, size 0x14, virtual false, abstract: false, final false
   inline bool get_InvalidStatusCode();
 
-  /// @brief Method get_PermanentFailure, addr 0x6863480, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_PermanentFailure, addr 0x684a6f8, size 0x14, virtual false, abstract: false, final false
   inline bool get_PermanentFailure();
 
-  /// @brief Method get_PositiveCompletion, addr 0x6863458, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_PositiveCompletion, addr 0x684a6d0, size 0x14, virtual false, abstract: false, final false
   inline bool get_PositiveCompletion();
 
-  /// @brief Method get_PositiveIntermediate, addr 0x6863444, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_PositiveIntermediate, addr 0x684a6bc, size 0x14, virtual false, abstract: false, final false
   inline bool get_PositiveIntermediate();
 
-  /// @brief Method get_TransientFailure, addr 0x686346c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_TransientFailure, addr 0x684a6e4, size 0x14, virtual false, abstract: false, final false
   inline bool get_TransientFailure();
 
 protected:
@@ -114,7 +114,7 @@ public:
   ResponseDescription(ResponseDescription const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12402 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12400 };
 
   /// @brief Field Multiline, offset: 0x10, size: 0x1, def value: None
   bool ___Multiline;

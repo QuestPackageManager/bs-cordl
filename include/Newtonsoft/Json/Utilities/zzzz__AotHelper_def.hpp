@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/AotHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -86,7 +86,7 @@ public:
   AotHelper___c__1_1(AotHelper___c__1_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13611 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13609 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -139,7 +139,7 @@ public:
   AotHelper___c__2_1(AotHelper___c__2_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13612 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13610 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -192,7 +192,7 @@ public:
   AotHelper___c__3_2(AotHelper___c__3_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13613 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13611 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -217,7 +217,7 @@ public:
   __declspec(property(get = getStaticF_s_alwaysFalse, put = setStaticF_s_alwaysFalse)) bool s_alwaysFalse;
 
   /// [NullableContext(1)]
-  /// @brief Method Ensure, addr 0x6170988, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method Ensure, addr 0x6157bf4, size 0x17c, virtual false, abstract: false, final false
   static inline void Ensure(::System::Action* action);
 
   /// @brief Method EnsureDictionary, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -231,7 +231,7 @@ public:
     requires(::cordl_internals::default_constructor_constraint<T>)
   static inline void EnsureType();
 
-  /// @brief Method IsFalse, addr 0x6170b04, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method IsFalse, addr 0x6157d70, size 0x5c, virtual false, abstract: false, final false
   static inline bool IsFalse();
 
   static inline bool getStaticF_s_alwaysFalse();
@@ -253,7 +253,7 @@ public:
   AotHelper(AotHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13614 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13612 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

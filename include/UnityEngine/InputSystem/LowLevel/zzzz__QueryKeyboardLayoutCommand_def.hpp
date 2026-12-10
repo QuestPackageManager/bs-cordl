@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/LowLevel/QueryKeyboardLayoutCommand.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/LowLevel/zzzz__InputDeviceCommand_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(QueryKeyboardLayoutCommand)
@@ -48,7 +48,7 @@ public:
   constexpr QueryKeyboardLayoutCommand__nameBuffer_e__FixedBuffer(uint8_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10943 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10941 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x100 };
@@ -90,13 +90,13 @@ public:
   /// @brief Convert operator to "::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo"
   constexpr operator ::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo*();
 
-  /// @brief Method Create, addr 0x6a17990, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x69fec08, size 0x20, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::LowLevel::QueryKeyboardLayoutCommand Create();
 
-  /// @brief Method ReadLayoutName, addr 0x6a17934, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ReadLayoutName, addr 0x69febac, size 0x20, virtual false, abstract: false, final false
   inline ::StringW ReadLayoutName();
 
-  /// @brief Method WriteLayoutName, addr 0x6a17954, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method WriteLayoutName, addr 0x69febcc, size 0x30, virtual false, abstract: false, final false
   inline void WriteLayoutName(::StringW name);
 
   constexpr ::UnityEngine::InputSystem::LowLevel::InputDeviceCommand const& __cordl_internal_get_baseCommand() const;
@@ -111,10 +111,10 @@ public:
 
   constexpr void __cordl_internal_set_nameBuffer(::UnityEngine::InputSystem::LowLevel::QueryKeyboardLayoutCommand__nameBuffer_e__FixedBuffer value);
 
-  /// @brief Method get_Type, addr 0x6a17928, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Type, addr 0x69feba0, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Utilities::FourCC get_Type();
 
-  /// @brief Method get_typeStatic, addr 0x6a17984, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_typeStatic, addr 0x69febfc, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::InputSystem::Utilities::FourCC get_typeStatic();
 
   /// @brief Convert to "::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo"
@@ -166,7 +166,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10944 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10942 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x108 };

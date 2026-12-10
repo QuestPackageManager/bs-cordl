@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ReusableTreeViewItem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
@@ -92,39 +92,39 @@ public:
 
   __declspec(property(get = get_rootElement)) ::UnityEngine::UIElements::VisualElement* rootElement;
 
-  /// @brief Method DetachElement, addr 0x70de6d8, size 0x1b8, virtual true, abstract: false, final false
+  /// @brief Method DetachElement, addr 0x70c595c, size 0x1b8, virtual true, abstract: false, final false
   inline void DetachElement();
 
-  /// @brief Method Indent, addr 0x70de890, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Indent, addr 0x70c5b14, size 0x14, virtual false, abstract: false, final false
   inline void Indent(int32_t depth);
 
-  /// @brief Method Init, addr 0x70de44c, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x70c56d0, size 0xd4, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* item);
 
-  /// @brief Method InitExpandHierarchy, addr 0x70ddaf4, size 0x4ac, virtual false, abstract: false, final false
+  /// @brief Method InitExpandHierarchy, addr 0x70c4d78, size 0x4ac, virtual false, abstract: false, final false
   inline void InitExpandHierarchy(::UnityEngine::UIElements::VisualElement* root, ::UnityEngine::UIElements::VisualElement* item);
 
   static inline ::UnityEngine::UIElements::ReusableTreeViewItem* New_ctor();
 
-  /// @brief Method OnPointerUp, addr 0x70dec3c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method OnPointerUp, addr 0x70c5ec0, size 0x1c, virtual false, abstract: false, final false
   inline void OnPointerUp(::UnityEngine::UIElements::PointerUpEvent* evt);
 
-  /// @brief Method OnToggleGeometryChanged, addr 0x70dea28, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method OnToggleGeometryChanged, addr 0x70c5cac, size 0x214, virtual false, abstract: false, final false
   inline void OnToggleGeometryChanged(::UnityEngine::UIElements::GeometryChangedEvent* evt);
 
-  /// @brief Method OnToggleValueChanged, addr 0x70dec58, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method OnToggleValueChanged, addr 0x70c5edc, size 0x1c, virtual false, abstract: false, final false
   inline void OnToggleValueChanged(::UnityEngine::UIElements::ChangeEvent_1<bool>* evt);
 
-  /// @brief Method PreAttachElement, addr 0x70de520, size 0x1b8, virtual true, abstract: false, final false
+  /// @brief Method PreAttachElement, addr 0x70c57a4, size 0x1b8, virtual true, abstract: false, final false
   inline void PreAttachElement();
 
-  /// @brief Method SetExpandedWithoutNotify, addr 0x70de9f0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetExpandedWithoutNotify, addr 0x70c5c74, size 0x20, virtual false, abstract: false, final false
   inline void SetExpandedWithoutNotify(bool expanded);
 
-  /// @brief Method SetToggleVisibility, addr 0x70dea10, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetToggleVisibility, addr 0x70c5c94, size 0x18, virtual false, abstract: false, final false
   inline void SetToggleVisibility(bool visible);
 
-  /// @brief Method UpdateIndentLayout, addr 0x70de8a4, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method UpdateIndentLayout, addr 0x70c5b28, size 0x14c, virtual false, abstract: false, final false
   inline void UpdateIndentLayout();
 
   constexpr ::System::Nullable_1<float_t> const& __cordl_internal_get_customIndentWidth() const;
@@ -205,29 +205,29 @@ public:
 
   constexpr void __cordl_internal_set_onToggleValueChanged(::System::Action_1<::UnityEngine::UIElements::ChangeEvent_1<bool>*>* value);
 
-  /// @brief Method .ctor, addr 0x70ddfa4, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70c5228, size 0x124, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_onPointerUp, addr 0x70de0e0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_onPointerUp, addr 0x70c5364, size 0xc0, virtual false, abstract: false, final false
   inline void add_onPointerUp(::System::Action_1<::UnityEngine::UIElements::PointerUpEvent*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onToggleValueChanged, addr 0x70de260, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_onToggleValueChanged, addr 0x70c54e4, size 0xc0, virtual false, abstract: false, final false
   inline void add_onToggleValueChanged(::System::Action_1<::UnityEngine::UIElements::ChangeEvent_1<bool>*>* value);
 
-  /// @brief Method get_indentWidth, addr 0x70de3e0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_indentWidth, addr 0x70c5664, size 0x6c, virtual false, abstract: false, final false
   inline float_t get_indentWidth();
 
-  /// @brief Method get_rootElement, addr 0x70de0c8, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_rootElement, addr 0x70c534c, size 0x18, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_rootElement();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onPointerUp, addr 0x70de1a0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_onPointerUp, addr 0x70c5424, size 0xc0, virtual false, abstract: false, final false
   inline void remove_onPointerUp(::System::Action_1<::UnityEngine::UIElements::PointerUpEvent*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onToggleValueChanged, addr 0x70de320, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_onToggleValueChanged, addr 0x70c55a4, size 0xc0, virtual false, abstract: false, final false
   inline void remove_onToggleValueChanged(::System::Action_1<::UnityEngine::UIElements::ChangeEvent_1<bool>*>* value);
 
 protected:

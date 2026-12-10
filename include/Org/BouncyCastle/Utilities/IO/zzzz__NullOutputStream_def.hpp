@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/IO/NullOutputStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Utilities/IO/zzzz__BaseOutputStream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NullOutputStream)
 // Forward declare root types
@@ -23,13 +23,13 @@ public:
   // Declarations
   static inline ::Org::BouncyCastle::Utilities::IO::NullOutputStream* New_ctor();
 
-  /// @brief Method Write, addr 0x38dfc18, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x38ca430, size 0x4, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method WriteByte, addr 0x38dfc14, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x38ca42c, size 0x4, virtual true, abstract: false, final false
   inline void WriteByte(uint8_t b);
 
-  /// @brief Method .ctor, addr 0x38dfc1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38ca434, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

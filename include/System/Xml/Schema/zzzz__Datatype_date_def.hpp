@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/Datatype_date.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__Datatype_dateTimeBase_def.hpp"
@@ -26,10 +26,10 @@ public:
 
   static inline ::System::Xml::Schema::Datatype_date* New_ctor();
 
-  /// @brief Method .ctor, addr 0x662489c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x660bb14, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_TypeCode, addr 0x662b648, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_TypeCode, addr 0x66128c0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlTypeCode get_TypeCode();
 
 protected:
@@ -47,7 +47,7 @@ public:
   Datatype_date(Datatype_date const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11606 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11604 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

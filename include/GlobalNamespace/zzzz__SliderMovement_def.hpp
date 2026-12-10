@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SliderMovement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SliderSpawnData_def.hpp"
@@ -92,15 +92,15 @@ public:
 
   __declspec(property(get = get_timeSinceHeadNoteJump)) float_t timeSinceHeadNoteJump;
 
-  /// @brief Method Init, addr 0x5dce864, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5db59d4, size 0x12c, virtual false, abstract: false, final false
   inline void Init(::GlobalNamespace::SliderData* sliderData, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::SliderSpawnData const> sliderSpawnData);
 
-  /// @brief Method ManualUpdate, addr 0x5dd07bc, size 0x48c, virtual false, abstract: false, final false
+  /// @brief Method ManualUpdate, addr 0x5db792c, size 0x48c, virtual false, abstract: false, final false
   inline void ManualUpdate();
 
   static inline ::GlobalNamespace::SliderMovement* New_ctor();
 
-  /// @brief Method StartMovement, addr 0x5dcf91c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method StartMovement, addr 0x5db6a8c, size 0x24, virtual false, abstract: false, final false
   inline void StartMovement();
 
   constexpr ::GlobalNamespace::IAudioTimeSource* const& __cordl_internal_get__audioTimeSyncController() const;
@@ -193,42 +193,42 @@ public:
 
   constexpr void __cordl_internal_set_tailDidMovePastCutMarkEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5dd4290, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dbb400, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_headDidMovePastCutMarkEvent, addr 0x5dcfbd0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_headDidMovePastCutMarkEvent, addr 0x5db6d40, size 0xac, virtual false, abstract: false, final false
   inline void add_headDidMovePastCutMarkEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_movementDidFinishEvent, addr 0x5dcfb24, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_movementDidFinishEvent, addr 0x5db6c94, size 0xac, virtual false, abstract: false, final false
   inline void add_movementDidFinishEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_movementDidMoveEvent, addr 0x5dd4108, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_movementDidMoveEvent, addr 0x5dbb278, size 0xc0, virtual false, abstract: false, final false
   inline void add_movementDidMoveEvent(::System::Action_1<float_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_tailDidMovePastCutMarkEvent, addr 0x5dcfc7c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_tailDidMovePastCutMarkEvent, addr 0x5db6dec, size 0xac, virtual false, abstract: false, final false
   inline void add_tailDidMovePastCutMarkEvent(::System::Action* value);
 
-  /// @brief Method get_timeSinceHeadNoteJump, addr 0x5dd4288, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_timeSinceHeadNoteJump, addr 0x5dbb3f8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_timeSinceHeadNoteJump();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_headDidMovePastCutMarkEvent, addr 0x5dd0378, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_headDidMovePastCutMarkEvent, addr 0x5db74e8, size 0xac, virtual false, abstract: false, final false
   inline void remove_headDidMovePastCutMarkEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_movementDidFinishEvent, addr 0x5dd02cc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_movementDidFinishEvent, addr 0x5db743c, size 0xac, virtual false, abstract: false, final false
   inline void remove_movementDidFinishEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_movementDidMoveEvent, addr 0x5dd41c8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_movementDidMoveEvent, addr 0x5dbb338, size 0xc0, virtual false, abstract: false, final false
   inline void remove_movementDidMoveEvent(::System::Action_1<float_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_tailDidMovePastCutMarkEvent, addr 0x5dd0424, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_tailDidMovePastCutMarkEvent, addr 0x5db7594, size 0xac, virtual false, abstract: false, final false
   inline void remove_tailDidMovePastCutMarkEvent(::System::Action* value);
 
 protected:

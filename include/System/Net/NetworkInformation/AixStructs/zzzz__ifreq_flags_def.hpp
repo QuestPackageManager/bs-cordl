@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/NetworkInformation/AixStructs/ifreq_flags.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -39,7 +39,7 @@ public:
   constexpr ifreq_flags__ifr_name_e__FixedBuffer(uint8_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12668 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12666 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -132,7 +132,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12669 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12667 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x14 };

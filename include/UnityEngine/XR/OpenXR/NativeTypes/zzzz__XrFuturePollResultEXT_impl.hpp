@@ -11,7 +11,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT (*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::get_defaultValue)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x6e7c5b4;
+  constexpr static std::size_t addrs = 0x6e6382c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -25,7 +25,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType (::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::get_type)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e7f3b8;
+  constexpr static std::size_t addrs = 0x6e66630;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT>(), { "get_type", {}, {} })));
@@ -38,7 +38,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void* (::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::get_next)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e7f3c0;
+  constexpr static std::size_t addrs = 0x6e66638;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT>(), { "get_next", {}, {} })));
@@ -51,7 +51,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::*)(void*)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::set_next)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e7f3c8;
+  constexpr static std::size_t addrs = 0x6e66640;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -65,7 +65,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::XR::OpenXR::NativeTypes::XrFutureStateEXT (::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::get_state)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e7f3d0;
+  constexpr static std::size_t addrs = 0x6e66648;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT>(), { "get_state", {}, {} })));
@@ -78,7 +78,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::*)(::UnityEngine::XR::OpenXR::NativeTypes::XrFutureStateEXT)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::set_state)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e7f3d8;
+  constexpr static std::size_t addrs = 0x6e66650;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT>(),
@@ -92,7 +92,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::*)(void*, ::UnityEngine::XR::OpenXR::NativeTypes::XrFutureStateEXT)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::_ctor)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6e7f3e0;
+  constexpr static std::size_t addrs = 0x6e66658;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -107,7 +107,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::*)(::UnityEngine::XR::OpenXR::NativeTypes::XrFutureStateEXT)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT::_ctor)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6e7f3a0;
+  constexpr static std::size_t addrs = 0x6e66618;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::XrFuturePollResultEXT>(),

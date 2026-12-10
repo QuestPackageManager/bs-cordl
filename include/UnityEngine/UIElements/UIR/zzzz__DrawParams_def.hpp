@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/DrawParams.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -63,7 +63,7 @@ public:
 
   static inline ::UnityEngine::UIElements::UIR::DrawParams* New_ctor();
 
-  /// @brief Method Reset, addr 0x71cdae8, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x71b4d6c, size 0x1d4, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr ::UnityEngine::Vector2 const& __cordl_internal_get_boundsMin() const;
@@ -96,7 +96,7 @@ public:
 
   constexpr void __cordl_internal_set_view(::System::Collections::Generic::Stack_1<::UnityEngine::Matrix4x4>* value);
 
-  /// @brief Method .ctor, addr 0x71c9a4c, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71b0cd0, size 0x15c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rect getStaticF_k_FullNormalizedRect();

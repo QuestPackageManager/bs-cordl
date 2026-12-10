@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/RenderObjects.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -10,8 +10,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__CompareFunction_def.hpp"
 #include "UnityEngine/zzzz__LayerMask_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -117,7 +117,7 @@ public:
   static ::UnityEngine::Rendering::Universal::RenderObjectsSettings_RenderObjects_OverrideMaterialMode const Shader;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13169 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13167 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -263,7 +263,7 @@ public:
 
   constexpr void __cordl_internal_set_stencilSettings(::UnityEngine::Rendering::Universal::StencilStateData* value);
 
-  /// @brief Method .ctor, addr 0x6d26dc4, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0e03c, size 0xf0, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -281,7 +281,7 @@ public:
   RenderObjects_RenderObjectsSettings(RenderObjects_RenderObjectsSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13170 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13168 };
 
   /// @brief Field passTag, offset: 0x10, size: 0x8, def value: None
   ::StringW ___passTag;
@@ -390,7 +390,7 @@ public:
 
   constexpr void __cordl_internal_set_RenderQueueType(::UnityEngine::Rendering::Universal::RenderQueueType value);
 
-  /// @brief Method .ctor, addr 0x6d26eb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0e12c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -408,7 +408,7 @@ public:
   RenderObjects_FilterSettings(RenderObjects_FilterSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13171 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13169 };
 
   /// @brief Field RenderQueueType, offset: 0x10, size: 0x4, def value: None
   ::UnityEngine::Rendering::Universal::RenderQueueType ___RenderQueueType;
@@ -476,7 +476,7 @@ public:
 
   constexpr void __cordl_internal_set_restoreCamera(bool value);
 
-  /// @brief Method .ctor, addr 0x6d26ebc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0e134, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -494,7 +494,7 @@ public:
   RenderObjects_CustomCameraSettings(RenderObjects_CustomCameraSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13172 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13170 };
 
   /// @brief Field overrideCamera, offset: 0x10, size: 0x1, def value: None
   bool ___overrideCamera;
@@ -544,10 +544,10 @@ public:
   /// @brief Field settings, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_settings, put = __cordl_internal_set_settings)) ::UnityEngine::Rendering::Universal::RenderObjects_RenderObjectsSettings* settings;
 
-  /// @brief Method AddRenderPasses, addr 0x6d26cac, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method AddRenderPasses, addr 0x6d0df24, size 0xb0, virtual true, abstract: false, final false
   inline void AddRenderPasses(::UnityEngine::Rendering::Universal::ScriptableRenderer* renderer, ::by_ref<::UnityEngine::Rendering::Universal::RenderingData> renderingData);
 
-  /// @brief Method Create, addr 0x6d26b04, size 0x1a8, virtual true, abstract: false, final false
+  /// @brief Method Create, addr 0x6d0dd7c, size 0x1a8, virtual true, abstract: false, final false
   inline void Create();
 
   static inline ::UnityEngine::Rendering::Universal::RenderObjects* New_ctor();
@@ -564,7 +564,7 @@ public:
 
   constexpr void __cordl_internal_set_settings(::UnityEngine::Rendering::Universal::RenderObjects_RenderObjectsSettings* value);
 
-  /// @brief Method .ctor, addr 0x6d26d5c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0dfd4, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -582,7 +582,7 @@ public:
   RenderObjects(RenderObjects const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13173 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13171 };
 
   /// @brief Field settings, offset: 0x20, size: 0x8, def value: None
   ::UnityEngine::Rendering::Universal::RenderObjects_RenderObjectsSettings* ___settings;

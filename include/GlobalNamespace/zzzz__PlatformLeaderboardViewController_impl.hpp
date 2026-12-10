@@ -7,9 +7,7 @@
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_impl.hpp"
 #include "System/zzzz__Object_impl.hpp"
 #include "GlobalNamespace/zzzz__PlatformLeaderboardViewController_def.hpp"
-#include "BeatSaber/Main/Leaderboards/zzzz__BeatLeaderboards_def.hpp"
 #include "GlobalNamespace/zzzz__BeatmapKey_def.hpp"
-#include "GlobalNamespace/zzzz__GameplayModifiers_def.hpp"
 #include "GlobalNamespace/zzzz__HMAsyncRequest_def.hpp"
 #include "GlobalNamespace/zzzz__LeaderboardTableView_def.hpp"
 #include "GlobalNamespace/zzzz__LevelStatsView_def.hpp"
@@ -27,50 +25,50 @@
 #include "System/zzzz__IDisposable_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Sprite_def.hpp"
-//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35.MoveNext
+//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31.MoveNext
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35::*)()>(
-    &::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35::MoveNext)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31::*)()>(
+    &::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31::MoveNext)> {
   constexpr static std::size_t size = 0x31c;
-  constexpr static std::size_t addrs = 0x5da1898;
+  constexpr static std::size_t addrs = 0x5d88a14;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
-        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35>(), { "MoveNext", {}, {} })));
+        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31>(), { "MoveNext", {}, {} })));
     return ___internal_method;
   }
 };
-//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35.SetStateMachine
+//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31.SetStateMachine
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35::*)(::System::Runtime::CompilerServices::IAsyncStateMachine*)>(
-    &::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35::SetStateMachine)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31::*)(::System::Runtime::CompilerServices::IAsyncStateMachine*)>(
+    &::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31::SetStateMachine)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5da1bb4;
+  constexpr static std::size_t addrs = 0x5d88d30;
 
   inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35>(),
+    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31>(),
                                                                                            { "SetStateMachine", {}, { ::i2c::type_of<::System::Runtime::CompilerServices::IAsyncStateMachine*>() } })));
     return ___internal_method;
   }
 };
-inline void GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35::MoveNext() {
+inline void GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31::MoveNext() {
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35>(), { "MoveNext", {}, {} })));
+      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31>(), { "MoveNext", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method);
 }
-inline void GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35::SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine) {
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35>(),
+inline void GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31::SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine) {
+  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31>(),
                                                                                          { "SetStateMachine", {}, { ::i2c::type_of<::System::Runtime::CompilerServices::IAsyncStateMachine*>() } })));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, stateMachine);
 }
 /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
-constexpr GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35::operator ::System::Runtime::CompilerServices::IAsyncStateMachine*() {
+constexpr GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31::operator ::System::Runtime::CompilerServices::IAsyncStateMachine*() {
   return static_cast<::System::Runtime::CompilerServices::IAsyncStateMachine*>(static_cast<void*>(::i2c::to_object<true>(*this, false)));
 }
 /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
-constexpr ::System::Runtime::CompilerServices::IAsyncStateMachine* GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35::i___System__Runtime__CompilerServices__IAsyncStateMachine() {
+constexpr ::System::Runtime::CompilerServices::IAsyncStateMachine* GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31::i___System__Runtime__CompilerServices__IAsyncStateMachine() {
   return static_cast<::System::Runtime::CompilerServices::IAsyncStateMachine*>(static_cast<void*>(::i2c::to_object<true>(*this, false)));
 }
 // Ctor Parameters [CppParam { name: "__1__state", ty: "int32_t", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "__t__builder", ty:
@@ -78,7 +76,7 @@ constexpr ::System::Runtime::CompilerServices::IAsyncStateMachine* GlobalNamespa
 // "::UnityW<::GlobalNamespace::PlatformLeaderboardViewController>", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "showLoadingIndicator", ty: "bool", modifiers: "",
 // def_value: Some("{}"), comment: None }, CppParam { name: "clear", ty: "bool", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "__u__1", ty:
 // "::System::Runtime::CompilerServices::TaskAwaiter", modifiers: "", def_value: Some("{}"), comment: None }]
-constexpr ::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35::PlatformLeaderboardViewController__Refresh_d__35(
+constexpr ::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31::PlatformLeaderboardViewController__Refresh_d__31(
     int32_t __1__state, ::System::Runtime::CompilerServices::AsyncVoidMethodBuilder __t__builder, ::UnityW<::GlobalNamespace::PlatformLeaderboardViewController> __4__this, bool showLoadingIndicator,
     bool clear, ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept {
   this->__1__state = __1__state;
@@ -89,221 +87,221 @@ constexpr ::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35::P
   this->__u__1 = __u__1;
 }
 // Ctor Parameters []
-constexpr ::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__35::PlatformLeaderboardViewController__Refresh_d__35() {}
-//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37._ctor
+constexpr ::GlobalNamespace::PlatformLeaderboardViewController__Refresh_d__31::PlatformLeaderboardViewController__Refresh_d__31() {}
+//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33._ctor
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::*)(int32_t)>(
-    &::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::_ctor)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::*)(int32_t)>(
+    &::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5da1604;
+  constexpr static std::size_t addrs = 0x5d888ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
-        ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37*>(), { ".ctor", {}, { ::i2c::type_of<int32_t>() } })));
+        ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33*>(), { ".ctor", {}, { ::i2c::type_of<int32_t>() } })));
     return ___internal_method;
   }
 };
-//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37.System_IDisposable_Dispose
+//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33.System_IDisposable_Dispose
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::*)()>(
-    &::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::System_IDisposable_Dispose)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::*)()>(
+    &::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::System_IDisposable_Dispose)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5da1bbc;
+  constexpr static std::size_t addrs = 0x5d88d38;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
-        ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37*>(), { "System.IDisposable.Dispose", {}, {} })));
+        ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33*>(), { "System.IDisposable.Dispose", {}, {} })));
     return ___internal_method;
   }
 };
-//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37.MoveNext
+//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33.MoveNext
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::*)()>(
-    &::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::MoveNext)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::*)()>(
+    &::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::MoveNext)> {
   constexpr static std::size_t size = 0x320;
-  constexpr static std::size_t addrs = 0x5da1bc0;
+  constexpr static std::size_t addrs = 0x5d88d3c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
-        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37*>(), { "MoveNext", {}, {} })));
+        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33*>(), { "MoveNext", {}, {} })));
     return ___internal_method;
   }
 };
-//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37.System_Collections_Generic_IEnumerator_System_Object__get_Current
+//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33.System_Collections_Generic_IEnumerator_System_Object__get_Current
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::*)()>(
-    &::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::System_Collections_Generic_IEnumerator_System_Object__get_Current)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::*)()>(
+    &::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::System_Collections_Generic_IEnumerator_System_Object__get_Current)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5da1ee0;
+  constexpr static std::size_t addrs = 0x5d8905c;
 
   inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37*>(),
+    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33*>(),
                                                                                            { "System.Collections.Generic.IEnumerator<System.Object>.get_Current", {}, {} })));
     return ___internal_method;
   }
 };
-//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37.System_Collections_IEnumerator_Reset
+//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33.System_Collections_IEnumerator_Reset
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::*)()>(
-    &::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::System_Collections_IEnumerator_Reset)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::*)()>(
+    &::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::System_Collections_IEnumerator_Reset)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x5da1ee8;
+  constexpr static std::size_t addrs = 0x5d89064;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
-        ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37*>(), { "System.Collections.IEnumerator.Reset", {}, {} })));
+        ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33*>(), { "System.Collections.IEnumerator.Reset", {}, {} })));
     return ___internal_method;
   }
 };
-//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37.System_Collections_IEnumerator_get_Current
+//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33.System_Collections_IEnumerator_get_Current
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::*)()>(
-    &::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::System_Collections_IEnumerator_get_Current)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::*)()>(
+    &::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::System_Collections_IEnumerator_get_Current)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5da1f20;
+  constexpr static std::size_t addrs = 0x5d8909c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
         THROW_UNLESS(::i2c::no_logger{},
-                     (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37*>(), { "System.Collections.IEnumerator.get_Current", {}, {} })));
+                     (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33*>(), { "System.Collections.IEnumerator.get_Current", {}, {} })));
     return ___internal_method;
   }
 };
-constexpr int32_t& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_get___1__state() {
+constexpr int32_t& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_get___1__state() {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   return this->_____1__state;
 }
-constexpr int32_t const& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_get___1__state() const {
+constexpr int32_t const& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_get___1__state() const {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   return this->_____1__state;
 }
-constexpr void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_set___1__state(int32_t value) {
+constexpr void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_set___1__state(int32_t value) {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   this->_____1__state = value;
 }
-constexpr ::System::Object*& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_get___2__current() {
+constexpr ::System::Object*& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_get___2__current() {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   return this->_____2__current;
 }
-constexpr ::System::Object* const& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_get___2__current() const {
+constexpr ::System::Object* const& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_get___2__current() const {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   return this->_____2__current;
 }
-constexpr void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_set___2__current(::System::Object* value) {
+constexpr void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_set___2__current(::System::Object* value) {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   this->_____2__current = value;
 }
-constexpr ::UnityW<::GlobalNamespace::PlatformLeaderboardViewController>& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_get___4__this() {
+constexpr ::UnityW<::GlobalNamespace::PlatformLeaderboardViewController>& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_get___4__this() {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   return this->_____4__this;
 }
-constexpr ::UnityW<::GlobalNamespace::PlatformLeaderboardViewController> const& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_get___4__this() const {
+constexpr ::UnityW<::GlobalNamespace::PlatformLeaderboardViewController> const& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_get___4__this() const {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   return this->_____4__this;
 }
-constexpr void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_set___4__this(::UnityW<::GlobalNamespace::PlatformLeaderboardViewController> value) {
+constexpr void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_set___4__this(::UnityW<::GlobalNamespace::PlatformLeaderboardViewController> value) {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   this->_____4__this = value;
 }
-constexpr bool& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_get_clear() {
+constexpr bool& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_get_clear() {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   return this->___clear;
 }
-constexpr bool const& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_get_clear() const {
+constexpr bool const& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_get_clear() const {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   return this->___clear;
 }
-constexpr void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_set_clear(bool value) {
+constexpr void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_set_clear(bool value) {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   this->___clear = value;
 }
-constexpr bool& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_get_showLoadingIndicator() {
+constexpr bool& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_get_showLoadingIndicator() {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   return this->___showLoadingIndicator;
 }
-constexpr bool const& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_get_showLoadingIndicator() const {
+constexpr bool const& GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_get_showLoadingIndicator() const {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   return this->___showLoadingIndicator;
 }
-constexpr void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::__cordl_internal_set_showLoadingIndicator(bool value) {
+constexpr void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::__cordl_internal_set_showLoadingIndicator(bool value) {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   this->___showLoadingIndicator = value;
 }
-inline void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::_ctor(int32_t __1__state) {
+inline void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::_ctor(int32_t __1__state) {
   static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37*>(), { ".ctor", {}, { ::i2c::type_of<int32_t>() } })));
+      ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33*>(), { ".ctor", {}, { ::i2c::type_of<int32_t>() } })));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, __1__state);
 }
-inline void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::System_IDisposable_Dispose() {
+inline void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::System_IDisposable_Dispose() {
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37*>(), { "System.IDisposable.Dispose", {}, {} })));
+      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33*>(), { "System.IDisposable.Dispose", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
-inline bool GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::MoveNext() {
+inline bool GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::MoveNext() {
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37*>(), { "MoveNext", {}, {} })));
+      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33*>(), { "MoveNext", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<bool>(this, ___internal_method);
 }
-inline ::System::Object* GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::System_Collections_Generic_IEnumerator_System_Object__get_Current() {
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37*>(),
+inline ::System::Object* GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::System_Collections_Generic_IEnumerator_System_Object__get_Current() {
+  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33*>(),
                                                                                          { "System.Collections.Generic.IEnumerator<System.Object>.get_Current", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<::System::Object*>(this, ___internal_method);
 }
-inline void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::System_Collections_IEnumerator_Reset() {
+inline void GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::System_Collections_IEnumerator_Reset() {
   static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37*>(), { "System.Collections.IEnumerator.Reset", {}, {} })));
+      ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33*>(), { "System.Collections.IEnumerator.Reset", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
-inline ::System::Object* GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::System_Collections_IEnumerator_get_Current() {
+inline ::System::Object* GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::System_Collections_IEnumerator_get_Current() {
   static auto* ___internal_method =
       THROW_UNLESS(::i2c::no_logger{},
-                   (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37*>(), { "System.Collections.IEnumerator.get_Current", {}, {} })));
+                   (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33*>(), { "System.Collections.IEnumerator.get_Current", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<::System::Object*>(this, ___internal_method);
 }
 /// @brief [DebuggerHidden]
-inline ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37* GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::New_ctor(int32_t __1__state) {
-  return THROW_UNLESS(::i2c::no_logger{}, ::i2c::new_ctor<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37*>(__1__state));
+inline ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33* GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::New_ctor(int32_t __1__state) {
+  return THROW_UNLESS(::i2c::no_logger{}, ::i2c::new_ctor<::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33*>(__1__state));
 }
 /// @brief Convert operator to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
-constexpr GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::operator ::System::Collections::Generic::IEnumerator_1<::System::Object*>*() noexcept {
+constexpr GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::operator ::System::Collections::Generic::IEnumerator_1<::System::Object*>*() noexcept {
   return static_cast<::System::Collections::Generic::IEnumerator_1<::System::Object*>*>(static_cast<void*>(this));
 }
 /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
 constexpr ::System::Collections::Generic::IEnumerator_1<::System::Object*>*
-GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::i___System__Collections__Generic__IEnumerator_1___System__Object__() noexcept {
+GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::i___System__Collections__Generic__IEnumerator_1___System__Object__() noexcept {
   return static_cast<::System::Collections::Generic::IEnumerator_1<::System::Object*>*>(static_cast<void*>(this));
 }
 /// @brief Convert operator to "::System::Collections::IEnumerator"
-constexpr GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::operator ::System::Collections::IEnumerator*() noexcept {
+constexpr GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::operator ::System::Collections::IEnumerator*() noexcept {
   return static_cast<::System::Collections::IEnumerator*>(static_cast<void*>(this));
 }
 /// @brief Convert to "::System::Collections::IEnumerator"
-constexpr ::System::Collections::IEnumerator* GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::i___System__Collections__IEnumerator() noexcept {
+constexpr ::System::Collections::IEnumerator* GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::i___System__Collections__IEnumerator() noexcept {
   return static_cast<::System::Collections::IEnumerator*>(static_cast<void*>(this));
 }
 /// @brief Convert operator to "::System::IDisposable"
-constexpr GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::operator ::System::IDisposable*() noexcept {
+constexpr GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::operator ::System::IDisposable*() noexcept {
   return static_cast<::System::IDisposable*>(static_cast<void*>(this));
 }
 /// @brief Convert to "::System::IDisposable"
-constexpr ::System::IDisposable* GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::i___System__IDisposable() noexcept {
+constexpr ::System::IDisposable* GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::i___System__IDisposable() noexcept {
   return static_cast<::System::IDisposable*>(static_cast<void*>(this));
 }
 // Ctor Parameters []
-constexpr ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__37::PlatformLeaderboardViewController__RefreshDelayed_d__37() {}
+constexpr ::GlobalNamespace::PlatformLeaderboardViewController__RefreshDelayed_d__33::PlatformLeaderboardViewController__RefreshDelayed_d__33() {}
 //  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController.get_leaderboardsModel
 template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::GlobalNamespace::PlatformLeaderboardsModel> (::GlobalNamespace::PlatformLeaderboardViewController::*)()>(
     &::GlobalNamespace::PlatformLeaderboardViewController::get_leaderboardsModel)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5da0214;
+  constexpr static std::size_t addrs = 0x5d87850;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -316,8 +314,8 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController::*)(::by_ref<::GlobalNamespace::BeatmapKey const>)>(
     &::GlobalNamespace::PlatformLeaderboardViewController::SetData)> {
-  constexpr static std::size_t size = 0x184;
-  constexpr static std::size_t addrs = 0x5da021c;
+  constexpr static std::size_t size = 0xdc;
+  constexpr static std::size_t addrs = 0x5d87858;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(),
@@ -330,7 +328,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController::*)()>(&::GlobalNamespace::PlatformLeaderboardViewController::RefreshLevelStats)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x5da0580;
+  constexpr static std::size_t addrs = 0x5d879f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(),
@@ -343,8 +341,8 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController::*)(bool, bool, bool)>(
     &::GlobalNamespace::PlatformLeaderboardViewController::DidActivate)> {
-  constexpr static std::size_t size = 0x62c;
-  constexpr static std::size_t addrs = 0x5da05b0;
+  constexpr static std::size_t size = 0x598;
+  constexpr static std::size_t addrs = 0x5d87a24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(),
@@ -357,8 +355,8 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController::*)(bool, bool)>(
     &::GlobalNamespace::PlatformLeaderboardViewController::DidDeactivate)> {
-  constexpr static std::size_t size = 0x1d8;
-  constexpr static std::size_t addrs = 0x5da0c74;
+  constexpr static std::size_t size = 0x158;
+  constexpr static std::size_t addrs = 0x5d88054;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(),
@@ -371,7 +369,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController::*)()>(&::GlobalNamespace::PlatformLeaderboardViewController::OnDestroy)> {
   constexpr static std::size_t size = 0x238;
-  constexpr static std::size_t addrs = 0x5da0e4c;
+  constexpr static std::size_t addrs = 0x5d881ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(),
@@ -385,7 +383,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::PlatformLeaderboardViewController::*)(::GlobalNamespace::PlatformLeaderboardsModel_ScoresScope)>(
     &::GlobalNamespace::PlatformLeaderboardViewController::ScoreScopeToScoreScopeIndex)> {
   constexpr static std::size_t size = 0x98;
-  constexpr static std::size_t addrs = 0x5da0bdc;
+  constexpr static std::size_t addrs = 0x5d87fbc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -400,7 +398,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::GlobalNamespace::PlatformLeaderboardsModel_ScoresScope (::GlobalNamespace::PlatformLeaderboardViewController::*)(int32_t)>(
     &::GlobalNamespace::PlatformLeaderboardViewController::ScopeScopeIndexToScoreScope)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x5da1084;
+  constexpr static std::size_t addrs = 0x5d883e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -413,26 +411,12 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController::*)()>(
     &::GlobalNamespace::PlatformLeaderboardViewController::HandleDidPressRefreshButton)> {
-  constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x5da10c0;
+  constexpr static std::size_t size = 0xc;
+  constexpr static std::size_t addrs = 0x5d88420;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
         THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "HandleDidPressRefreshButton", {}, {} })));
-    return ___internal_method;
-  }
-};
-//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController.HandleGameplayModifiersDidChange
-template <>
-
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController::*)()>(
-    &::GlobalNamespace::PlatformLeaderboardViewController::HandleGameplayModifiersDidChange)> {
-  constexpr static std::size_t size = 0x8c;
-  constexpr static std::size_t addrs = 0x5da10e0;
-
-  inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method =
-        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "HandleGameplayModifiersDidChange", {}, {} })));
     return ___internal_method;
   }
 };
@@ -443,7 +427,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::
     ::GlobalNamespace::PlatformLeaderboardsModel_GetScoresResult, ::ArrayW<::GlobalNamespace::PlatformLeaderboardsModel_LeaderboardScore*>, int32_t)>(
     &::GlobalNamespace::PlatformLeaderboardViewController::HandleLeaderboardsResultsReturned)> {
   constexpr static std::size_t size = 0x270;
-  constexpr static std::size_t addrs = 0x5da116c;
+  constexpr static std::size_t addrs = 0x5d8842c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -460,8 +444,8 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController::*)(::HMUI::SegmentedControl*, int32_t)>(
     &::GlobalNamespace::PlatformLeaderboardViewController::HandleScopeSegmentedControlDidSelectCell)> {
-  constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x5da13dc;
+  constexpr static std::size_t size = 0x78;
+  constexpr static std::size_t addrs = 0x5d8869c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -475,8 +459,8 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController::*)()>(
     &::GlobalNamespace::PlatformLeaderboardViewController::HandlePlatformLeaderboardsModelAllScoresDidUpload)> {
-  constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x5da1458;
+  constexpr static std::size_t size = 0xc;
+  constexpr static std::size_t addrs = 0x5d88714;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -489,7 +473,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController::*)(bool, bool)>(&::GlobalNamespace::PlatformLeaderboardViewController::Refresh)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x5da03a0;
+  constexpr static std::size_t addrs = 0x5d87934;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -503,7 +487,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Threading::Tasks::Task* (::GlobalNamespace::PlatformLeaderboardViewController::*)(bool, bool)>(
     &::GlobalNamespace::PlatformLeaderboardViewController::RefreshAsync)> {
   constexpr static std::size_t size = 0x118;
-  constexpr static std::size_t addrs = 0x5da1478;
+  constexpr static std::size_t addrs = 0x5d88720;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -517,7 +501,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::IEnumerator* (::GlobalNamespace::PlatformLeaderboardViewController::*)(bool, bool)>(
     &::GlobalNamespace::PlatformLeaderboardViewController::RefreshDelayed)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x5da1590;
+  constexpr static std::size_t addrs = 0x5d88838;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -526,26 +510,12 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::IE
     return ___internal_method;
   }
 };
-//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController.RefreshBeatLeaderboards
-template <>
-
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController::*)()>(
-    &::GlobalNamespace::PlatformLeaderboardViewController::RefreshBeatLeaderboards)> {
-  constexpr static std::size_t size = 0x120;
-  constexpr static std::size_t addrs = 0x5da0460;
-
-  inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method =
-        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "RefreshBeatLeaderboards", {}, {} })));
-    return ___internal_method;
-  }
-};
 //  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController.ClearContent
 template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController::*)()>(&::GlobalNamespace::PlatformLeaderboardViewController::ClearContent)> {
   constexpr static std::size_t size = 0xe4;
-  constexpr static std::size_t addrs = 0x5da160c;
+  constexpr static std::size_t addrs = 0x5d888b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "ClearContent", {}, {} })));
@@ -556,53 +526,11 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::
 template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLeaderboardViewController::*)()>(&::GlobalNamespace::PlatformLeaderboardViewController::_ctor)> {
-  constexpr static std::size_t size = 0xb8;
-  constexpr static std::size_t addrs = 0x5da16f0;
+  constexpr static std::size_t size = 0x7c;
+  constexpr static std::size_t addrs = 0x5d88998;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { ".ctor", {}, {} })));
-    return ___internal_method;
-  }
-};
-//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController._RefreshBeatLeaderboards_b__38_0
-template <>
-
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Threading::Tasks::Task* (::GlobalNamespace::PlatformLeaderboardViewController::*)()>(
-    &::GlobalNamespace::PlatformLeaderboardViewController::_RefreshBeatLeaderboards_b__38_0)> {
-  constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x5da17a8;
-
-  inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method =
-        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "<RefreshBeatLeaderboards>b__38_0", {}, {} })));
-    return ___internal_method;
-  }
-};
-//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController._RefreshBeatLeaderboards_b__38_1
-template <>
-
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Threading::Tasks::Task* (::GlobalNamespace::PlatformLeaderboardViewController::*)()>(
-    &::GlobalNamespace::PlatformLeaderboardViewController::_RefreshBeatLeaderboards_b__38_1)> {
-  constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x5da17f8;
-
-  inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method =
-        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "<RefreshBeatLeaderboards>b__38_1", {}, {} })));
-    return ___internal_method;
-  }
-};
-//  Writing Method size for method: ::GlobalNamespace::PlatformLeaderboardViewController._RefreshBeatLeaderboards_b__38_2
-template <>
-
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Threading::Tasks::Task* (::GlobalNamespace::PlatformLeaderboardViewController::*)()>(
-    &::GlobalNamespace::PlatformLeaderboardViewController::_RefreshBeatLeaderboards_b__38_2)> {
-  constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x5da1848;
-
-  inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method =
-        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "<RefreshBeatLeaderboards>b__38_2", {}, {} })));
     return ___internal_method;
   }
 };
@@ -714,18 +642,6 @@ constexpr void GlobalNamespace::PlatformLeaderboardViewController::__cordl_inter
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   this->____playerDataModel = value;
 }
-constexpr ::BeatSaber::Main::Leaderboards::BeatLeaderboards*& GlobalNamespace::PlatformLeaderboardViewController::__cordl_internal_get__beatLeaderboards() {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->____beatLeaderboards;
-}
-constexpr ::BeatSaber::Main::Leaderboards::BeatLeaderboards* const& GlobalNamespace::PlatformLeaderboardViewController::__cordl_internal_get__beatLeaderboards() const {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->____beatLeaderboards;
-}
-constexpr void GlobalNamespace::PlatformLeaderboardViewController::__cordl_internal_set__beatLeaderboards(::BeatSaber::Main::Leaderboards::BeatLeaderboards* value) {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  this->____beatLeaderboards = value;
-}
 constexpr ::GlobalNamespace::HMAsyncRequest*& GlobalNamespace::PlatformLeaderboardViewController::__cordl_internal_get__getScoresAsyncRequest() {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   return this->____getScoresAsyncRequest;
@@ -774,18 +690,6 @@ constexpr void GlobalNamespace::PlatformLeaderboardViewController::__cordl_inter
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   this->____beatmapKey = value;
 }
-constexpr ::GlobalNamespace::GameplayModifiers*& GlobalNamespace::PlatformLeaderboardViewController::__cordl_internal_get__gameplayModifiers() {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->____gameplayModifiers;
-}
-constexpr ::GlobalNamespace::GameplayModifiers* const& GlobalNamespace::PlatformLeaderboardViewController::__cordl_internal_get__gameplayModifiers() const {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->____gameplayModifiers;
-}
-constexpr void GlobalNamespace::PlatformLeaderboardViewController::__cordl_internal_set__gameplayModifiers(::GlobalNamespace::GameplayModifiers* value) {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  this->____gameplayModifiers = value;
-}
 constexpr bool& GlobalNamespace::PlatformLeaderboardViewController::__cordl_internal_get__refreshIsNeeded() {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   return this->____refreshIsNeeded;
@@ -797,18 +701,6 @@ constexpr bool const& GlobalNamespace::PlatformLeaderboardViewController::__cord
 constexpr void GlobalNamespace::PlatformLeaderboardViewController::__cordl_internal_set__refreshIsNeeded(bool value) {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   this->____refreshIsNeeded = value;
-}
-constexpr bool& GlobalNamespace::PlatformLeaderboardViewController::__cordl_internal_get__refreshBeatLeaderboards() {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->____refreshBeatLeaderboards;
-}
-constexpr bool const& GlobalNamespace::PlatformLeaderboardViewController::__cordl_internal_get__refreshBeatLeaderboards() const {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->____refreshBeatLeaderboards;
-}
-constexpr void GlobalNamespace::PlatformLeaderboardViewController::__cordl_internal_set__refreshBeatLeaderboards(bool value) {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  this->____refreshBeatLeaderboards = value;
 }
 constexpr bool& GlobalNamespace::PlatformLeaderboardViewController::__cordl_internal_get__hasScoresData() {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
@@ -887,11 +779,6 @@ inline void GlobalNamespace::PlatformLeaderboardViewController::HandleDidPressRe
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "HandleDidPressRefreshButton", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
-inline void GlobalNamespace::PlatformLeaderboardViewController::HandleGameplayModifiersDidChange() {
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "HandleGameplayModifiersDidChange", {}, {} })));
-  return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
-}
 inline void GlobalNamespace::PlatformLeaderboardViewController::HandleLeaderboardsResultsReturned(::GlobalNamespace::PlatformLeaderboardsModel_GetScoresResult result,
                                                                                                   ::ArrayW<::GlobalNamespace::PlatformLeaderboardsModel_LeaderboardScore*> scores,
                                                                                                   int32_t playerScoreIndex) {
@@ -929,11 +816,6 @@ inline ::System::Collections::IEnumerator* GlobalNamespace::PlatformLeaderboardV
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "RefreshDelayed", {}, { ::i2c::type_of<bool>(), ::i2c::type_of<bool>() } })));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::IEnumerator*>(this, ___internal_method, showLoadingIndicator, clear);
 }
-inline void GlobalNamespace::PlatformLeaderboardViewController::RefreshBeatLeaderboards() {
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "RefreshBeatLeaderboards", {}, {} })));
-  return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
-}
 inline void GlobalNamespace::PlatformLeaderboardViewController::ClearContent() {
   static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "ClearContent", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
@@ -941,21 +823,6 @@ inline void GlobalNamespace::PlatformLeaderboardViewController::ClearContent() {
 inline void GlobalNamespace::PlatformLeaderboardViewController::_ctor() {
   static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { ".ctor", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
-}
-inline ::System::Threading::Tasks::Task* GlobalNamespace::PlatformLeaderboardViewController::_RefreshBeatLeaderboards_b__38_0() {
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "<RefreshBeatLeaderboards>b__38_0", {}, {} })));
-  return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task*>(this, ___internal_method);
-}
-inline ::System::Threading::Tasks::Task* GlobalNamespace::PlatformLeaderboardViewController::_RefreshBeatLeaderboards_b__38_1() {
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "<RefreshBeatLeaderboards>b__38_1", {}, {} })));
-  return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task*>(this, ___internal_method);
-}
-inline ::System::Threading::Tasks::Task* GlobalNamespace::PlatformLeaderboardViewController::_RefreshBeatLeaderboards_b__38_2() {
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLeaderboardViewController*>(), { "<RefreshBeatLeaderboards>b__38_2", {}, {} })));
-  return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task*>(this, ___internal_method);
 }
 inline ::GlobalNamespace::PlatformLeaderboardViewController* GlobalNamespace::PlatformLeaderboardViewController::New_ctor() {
   return THROW_UNLESS(::i2c::no_logger{}, ::i2c::new_ctor<::GlobalNamespace::PlatformLeaderboardViewController*>());

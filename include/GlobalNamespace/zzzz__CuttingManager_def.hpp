@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CuttingManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -35,15 +35,15 @@ public:
   /// @brief Field _saberManager, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__saberManager, put = __cordl_internal_set__saberManager)) ::UnityW<::GlobalNamespace::SaberManager> _saberManager;
 
-  /// @brief Method HandleSaberManagerDidUpdateSaberPositions, addr 0x5e47cd8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method HandleSaberManagerDidUpdateSaberPositions, addr 0x5e2ee48, size 0xb4, virtual false, abstract: false, final false
   inline void HandleSaberManagerDidUpdateSaberPositions(::GlobalNamespace::Saber* leftSaber, ::GlobalNamespace::Saber* rightSaber);
 
   static inline ::GlobalNamespace::CuttingManager* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5e47b8c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5e2ecfc, size 0x8c, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e47a40, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5e2ebb0, size 0x8c, virtual false, abstract: false, final false
   inline void OnEnable();
 
   constexpr ::GlobalNamespace::NoteCutter* const& __cordl_internal_get__noteCutter() const;
@@ -58,7 +58,7 @@ public:
 
   constexpr void __cordl_internal_set__saberManager(::UnityW<::GlobalNamespace::SaberManager> value);
 
-  /// @brief Method .ctor, addr 0x5e48310, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2f480, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

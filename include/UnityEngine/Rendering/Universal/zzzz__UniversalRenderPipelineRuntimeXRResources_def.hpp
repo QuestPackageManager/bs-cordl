@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/UniversalRenderPipelineRuntimeXRResources.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -61,7 +61,7 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::UniversalRenderPipelineRuntimeXRResources* New_ctor();
 
-  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6d23b44, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6d0adbc, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_Rendering_IRenderPipelineGraphicsSettings_get_isAvailableInPlayerBuild();
 
   constexpr ::UnityW<::UnityEngine::Shader> const& __cordl_internal_get_m_xrMirrorViewPS() const;
@@ -82,22 +82,22 @@ public:
 
   constexpr void __cordl_internal_set_m_xrOcclusionMeshPS(::UnityW<::UnityEngine::Shader> value);
 
-  /// @brief Method .ctor, addr 0x6d23d7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0aff4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_valid, addr 0x6d23cb4, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_valid, addr 0x6d0af2c, size 0xc8, virtual false, abstract: false, final false
   inline bool get_valid();
 
-  /// @brief Method get_version, addr 0x6d23b3c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_version, addr 0x6d0adb4, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_version();
 
-  /// @brief Method get_xrMirrorViewPS, addr 0x6d23bc4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_xrMirrorViewPS, addr 0x6d0ae3c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_xrMirrorViewPS();
 
-  /// @brief Method get_xrMotionVector, addr 0x6d23c3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_xrMotionVector, addr 0x6d0aeb4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_xrMotionVector();
 
-  /// @brief Method get_xrOcclusionMeshPS, addr 0x6d23b4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_xrOcclusionMeshPS, addr 0x6d0adc4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_xrOcclusionMeshPS();
 
   /// @brief Convert to "::UnityEngine::Rendering::IRenderPipelineGraphicsSettings"
@@ -106,13 +106,13 @@ public:
   /// @brief Convert to "::UnityEngine::Rendering::IRenderPipelineResources"
   constexpr ::UnityEngine::Rendering::IRenderPipelineResources* i___UnityEngine__Rendering__IRenderPipelineResources() noexcept;
 
-  /// @brief Method set_xrMirrorViewPS, addr 0x6d23bcc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_xrMirrorViewPS, addr 0x6d0ae44, size 0x70, virtual false, abstract: false, final false
   inline void set_xrMirrorViewPS(::UnityEngine::Shader* value);
 
-  /// @brief Method set_xrMotionVector, addr 0x6d23c44, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_xrMotionVector, addr 0x6d0aebc, size 0x70, virtual false, abstract: false, final false
   inline void set_xrMotionVector(::UnityEngine::Shader* value);
 
-  /// @brief Method set_xrOcclusionMeshPS, addr 0x6d23b54, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_xrOcclusionMeshPS, addr 0x6d0adcc, size 0x70, virtual false, abstract: false, final false
   inline void set_xrOcclusionMeshPS(::UnityEngine::Shader* value);
 
 protected:
@@ -130,7 +130,7 @@ public:
   UniversalRenderPipelineRuntimeXRResources(UniversalRenderPipelineRuntimeXRResources const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13148 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13146 };
 
   /// [SerializeField]
   /// [ResourcePath("Shaders/XR/XROcclusionMesh.shader", (UnityEngine.Rendering.SearchType)0)]

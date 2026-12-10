@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/Users.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Users)
 namespace Oculus::Platform::Models {
@@ -60,55 +60,55 @@ namespace Oculus::Platform {
 class CORDL_TYPE Users : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Get, addr 0x6238f10, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x622017c, size 0x168, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::User*>* Get(uint64_t userID);
 
-  /// @brief Method GetAccessToken, addr 0x6239078, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetAccessToken, addr 0x62202e4, size 0x158, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::StringW>* GetAccessToken();
 
-  /// @brief Method GetBlockedUsers, addr 0x62391d0, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetBlockedUsers, addr 0x622043c, size 0x158, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::BlockedUserList*>* GetBlockedUsers();
 
-  /// @brief Method GetLinkedAccounts, addr 0x6239328, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method GetLinkedAccounts, addr 0x6220594, size 0x170, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::LinkedAccountList*>* GetLinkedAccounts(::Oculus::Platform::UserOptions* userOptions);
 
-  /// @brief Method GetLoggedInUser, addr 0x62394a4, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetLoggedInUser, addr 0x6220710, size 0x158, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::User*>* GetLoggedInUser();
 
-  /// @brief Method GetLoggedInUserFriends, addr 0x62395fc, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetLoggedInUserFriends, addr 0x6220868, size 0x158, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::UserList*>* GetLoggedInUserFriends();
 
-  /// @brief Method GetLoggedInUserLocale, addr 0x6238e28, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method GetLoggedInUserLocale, addr 0x6220094, size 0xe8, virtual false, abstract: false, final false
   static inline ::StringW GetLoggedInUserLocale();
 
-  /// @brief Method GetLoggedInUserManagedInfo, addr 0x6239754, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetLoggedInUserManagedInfo, addr 0x62209c0, size 0x158, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::User*>* GetLoggedInUserManagedInfo();
 
-  /// @brief Method GetNextBlockedUserListPage, addr 0x623a0fc, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method GetNextBlockedUserListPage, addr 0x6221368, size 0x1f0, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::BlockedUserList*>* GetNextBlockedUserListPage(::Oculus::Platform::Models::BlockedUserList* list);
 
-  /// @brief Method GetNextUserCapabilityListPage, addr 0x623a4dc, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method GetNextUserCapabilityListPage, addr 0x6221748, size 0x1f0, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::UserCapabilityList*>* GetNextUserCapabilityListPage(::Oculus::Platform::Models::UserCapabilityList* list);
 
-  /// @brief Method GetNextUserListPage, addr 0x623a2ec, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method GetNextUserListPage, addr 0x6221558, size 0x1f0, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::UserList*>* GetNextUserListPage(::Oculus::Platform::Models::UserList* list);
 
-  /// @brief Method GetOrgScopedID, addr 0x62398ac, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method GetOrgScopedID, addr 0x6220b18, size 0x168, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::OrgScopedID*>* GetOrgScopedID(uint64_t userID);
 
-  /// @brief Method GetSdkAccounts, addr 0x6239a14, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetSdkAccounts, addr 0x6220c80, size 0x158, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::SdkAccountList*>* GetSdkAccounts();
 
-  /// @brief Method GetUserProof, addr 0x6239b6c, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetUserProof, addr 0x6220dd8, size 0x158, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::UserProof*>* GetUserProof();
 
-  /// @brief Method LaunchBlockFlow, addr 0x6239cc4, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method LaunchBlockFlow, addr 0x6220f30, size 0x168, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::LaunchBlockFlowResult*>* LaunchBlockFlow(uint64_t userID);
 
-  /// @brief Method LaunchFriendRequestFlow, addr 0x6239e2c, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method LaunchFriendRequestFlow, addr 0x6221098, size 0x168, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::LaunchFriendRequestFlowResult*>* LaunchFriendRequestFlow(uint64_t userID);
 
-  /// @brief Method LaunchUnblockFlow, addr 0x6239f94, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method LaunchUnblockFlow, addr 0x6221200, size 0x168, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::LaunchUnblockFlowResult*>* LaunchUnblockFlow(uint64_t userID);
 
 protected:
@@ -126,7 +126,7 @@ public:
   Users(Users const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18524 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18522 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Poly2Tri/DTSweepPointComparator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -29,12 +29,12 @@ public:
   /// @brief Convert operator to "::System::Collections::Generic::IComparer_1<::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint*>"
   constexpr operator ::System::Collections::Generic::IComparer_1<::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint*>*() noexcept;
 
-  /// @brief Method Compare, addr 0x6b1b88c, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method Compare, addr 0x6b02b04, size 0x54, virtual true, abstract: false, final true
   inline int32_t Compare(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p1, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p2);
 
   static inline ::UnityEngine::ProBuilder::Poly2Tri::DTSweepPointComparator* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6b1b05c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b022d4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::Collections::Generic::IComparer_1<::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint*>"
@@ -56,7 +56,7 @@ public:
   DTSweepPointComparator(DTSweepPointComparator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22639 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22555 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

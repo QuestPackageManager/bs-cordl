@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/SignalDeclarationBindInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -89,47 +89,47 @@ public:
 
   constexpr void __cordl_internal_set__TickPriority_k__BackingField(int32_t value);
 
-  /// @brief Method .ctor, addr 0x732104c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x73082d4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* signalType);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Identifier, addr 0x7321054, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Identifier, addr 0x73082dc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Identifier();
 
   /// [CompilerGenerated]
-  /// @brief Method get_MissingHandlerResponse, addr 0x7321094, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MissingHandlerResponse, addr 0x730831c, size 0x8, virtual false, abstract: false, final false
   inline ::Zenject::SignalMissingHandlerResponses get_MissingHandlerResponse();
 
   /// [CompilerGenerated]
-  /// @brief Method get_RunAsync, addr 0x7321074, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RunAsync, addr 0x73082fc, size 0x8, virtual false, abstract: false, final false
   inline bool get_RunAsync();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SignalType, addr 0x7321064, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SignalType, addr 0x73082ec, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_SignalType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_TickPriority, addr 0x7321084, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TickPriority, addr 0x730830c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_TickPriority();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Identifier, addr 0x732105c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Identifier, addr 0x73082e4, size 0x8, virtual false, abstract: false, final false
   inline void set_Identifier(::System::Object* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_MissingHandlerResponse, addr 0x732109c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MissingHandlerResponse, addr 0x7308324, size 0x8, virtual false, abstract: false, final false
   inline void set_MissingHandlerResponse(::Zenject::SignalMissingHandlerResponses value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_RunAsync, addr 0x732107c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RunAsync, addr 0x7308304, size 0x8, virtual false, abstract: false, final false
   inline void set_RunAsync(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_SignalType, addr 0x732106c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SignalType, addr 0x73082f4, size 0x8, virtual false, abstract: false, final false
   inline void set_SignalType(::System::Type* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_TickPriority, addr 0x732108c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_TickPriority, addr 0x7308314, size 0x8, virtual false, abstract: false, final false
   inline void set_TickPriority(int32_t value);
 
 protected:
@@ -147,7 +147,7 @@ public:
   SignalDeclarationBindInfo(SignalDeclarationBindInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15030 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15028 };
 
   /// [CompilerGenerated]
   /// @brief Field <Identifier>k__BackingField, offset: 0x10, size: 0x8, def value: None

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaSet.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlSchemaSet)
 namespace System::Collections {
@@ -176,104 +176,104 @@ public:
   /// @brief Field typeExtensions, offset 0xa0, size 0x8
   __declspec(property(get = __cordl_internal_get_typeExtensions, put = __cordl_internal_set_typeExtensions)) ::System::Xml::Schema::XmlSchemaObjectTable* typeExtensions;
 
-  /// @brief Method Add, addr 0x669bda4, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x668301c, size 0x178, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchema* Add(::System::Xml::Schema::XmlSchema* schema);
 
-  /// @brief Method Add, addr 0x669bd48, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6682fc0, size 0x5c, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchema* Add(::StringW targetNamespace, ::System::Xml::Schema::XmlSchema* schema);
 
-  /// @brief Method Add, addr 0x6699994, size 0x8f0, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6680c0c, size 0x8f0, virtual false, abstract: false, final false
   inline void Add(::System::Xml::Schema::XmlSchemaSet* schemas);
 
-  /// @brief Method Add, addr 0x669f09c, size 0x398, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6686314, size 0x398, virtual false, abstract: false, final false
   inline void Add(::StringW targetNamespace, ::System::Xml::XmlReader* reader, ::System::Collections::Hashtable* validatedNamespaces);
 
-  /// @brief Method AddSchemaToSet, addr 0x669ed20, size 0x37c, virtual false, abstract: false, final false
+  /// @brief Method AddSchemaToSet, addr 0x6685f98, size 0x37c, virtual false, abstract: false, final false
   inline void AddSchemaToSet(::System::Xml::Schema::XmlSchema* schema);
 
-  /// @brief Method AddToTable, addr 0x66a00d8, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method AddToTable, addr 0x6687350, size 0x2fc, virtual false, abstract: false, final false
   inline bool AddToTable(::System::Xml::Schema::XmlSchemaObjectTable* table, ::System::Xml::XmlQualifiedName* qname, ::System::Xml::Schema::XmlSchemaObject* item);
 
-  /// @brief Method ClearTables, addr 0x669d208, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ClearTables, addr 0x6684480, size 0x5c, virtual false, abstract: false, final false
   inline void ClearTables();
 
-  /// @brief Method Compile, addr 0x669cd68, size 0x4a0, virtual false, abstract: false, final false
+  /// @brief Method Compile, addr 0x6683fe0, size 0x4a0, virtual false, abstract: false, final false
   inline void Compile();
 
-  /// @brief Method Contains, addr 0x669cd24, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x6683f9c, size 0x44, virtual false, abstract: false, final false
   inline bool Contains(::StringW targetNamespace);
 
-  /// @brief Method CopyFromCompiledSet, addr 0x669a284, size 0x186c, virtual false, abstract: false, final false
+  /// @brief Method CopyFromCompiledSet, addr 0x66814fc, size 0x186c, virtual false, abstract: false, final false
   inline void CopyFromCompiledSet(::System::Xml::Schema::XmlSchemaSet* otherSet);
 
-  /// @brief Method CopyTo, addr 0x669eb98, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method CopyTo, addr 0x6685e10, size 0x168, virtual false, abstract: false, final false
   inline void CopyTo(::ArrayW<::System::Xml::Schema::XmlSchema*> schemas, int32_t index);
 
-  /// @brief Method FindSchemaByNSAndUrl, addr 0x669baf0, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method FindSchemaByNSAndUrl, addr 0x6682d68, size 0x258, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchema* FindSchemaByNSAndUrl(::System::Uri* schemaUri, ::StringW ns, ::ArrayW<::System::Collections::DictionaryEntry> locationsTable);
 
-  /// @brief Method GetEventHandler, addr 0x66a056c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetEventHandler, addr 0x66877e4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::ValidationEventHandler* GetEventHandler();
 
-  /// @brief Method GetResolver, addr 0x66a0554, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetResolver, addr 0x66877cc, size 0x18, virtual false, abstract: false, final false
   inline ::System::Xml::XmlResolver* GetResolver();
 
-  /// @brief Method GetSchemaByUri, addr 0x66a0574, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method GetSchemaByUri, addr 0x66877ec, size 0x14c, virtual false, abstract: false, final false
   inline bool GetSchemaByUri(::System::Uri* schemaUri, ::by_ref<::System::Xml::Schema::XmlSchema*> schema);
 
-  /// @brief Method GetSchemaNames, addr 0x66a03d4, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method GetSchemaNames, addr 0x668764c, size 0xa4, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::SchemaNames* GetSchemaNames(::System::Xml::XmlNameTable* nt);
 
-  /// @brief Method GetTargetNamespace, addr 0x669c910, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method GetTargetNamespace, addr 0x6683b88, size 0x2c, virtual false, abstract: false, final false
   inline ::StringW GetTargetNamespace(::System::Xml::Schema::XmlSchema* schema);
 
-  /// @brief Method InternalValidationCallback, addr 0x66a06c8, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method InternalValidationCallback, addr 0x6687940, size 0x38, virtual false, abstract: false, final false
   inline void InternalValidationCallback(::System::Object* sender, ::System::Xml::Schema::ValidationEventArgs* e);
 
-  /// @brief Method IsSchemaLoaded, addr 0x669f434, size 0x290, virtual false, abstract: false, final false
+  /// @brief Method IsSchemaLoaded, addr 0x66866ac, size 0x290, virtual false, abstract: false, final false
   inline bool IsSchemaLoaded(::System::Uri* schemaUri, ::StringW targetNamespace, ::by_ref<::System::Xml::Schema::XmlSchema*> schema);
 
   static inline ::System::Xml::Schema::XmlSchemaSet* New_ctor();
 
   static inline ::System::Xml::Schema::XmlSchemaSet* New_ctor(::System::Xml::XmlNameTable* nameTable);
 
-  /// @brief Method ParseSchema, addr 0x669f6c4, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method ParseSchema, addr 0x668693c, size 0x170, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchema* ParseSchema(::StringW targetNamespace, ::System::Xml::XmlReader* reader);
 
-  /// @brief Method PreprocessSchema, addr 0x669eaa8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method PreprocessSchema, addr 0x6685d20, size 0xf0, virtual false, abstract: false, final false
   inline bool PreprocessSchema(::by_ref<::System::Xml::Schema::XmlSchema*> schema, ::StringW targetNamespace);
 
-  /// @brief Method ProcessNewSubstitutionGroups, addr 0x669f834, size 0x4b0, virtual false, abstract: false, final false
+  /// @brief Method ProcessNewSubstitutionGroups, addr 0x6686aac, size 0x4b0, virtual false, abstract: false, final false
   inline void ProcessNewSubstitutionGroups(::System::Xml::Schema::XmlSchemaObjectTable* substitutionGroupsTable, bool resolve);
 
-  /// @brief Method Remove, addr 0x669c9e0, size 0x344, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x6683c58, size 0x344, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchema* Remove(::System::Xml::Schema::XmlSchema* schema, bool forceCompile);
 
-  /// @brief Method RemoveRecursive, addr 0x669bf1c, size 0x9f4, virtual false, abstract: false, final false
+  /// @brief Method RemoveRecursive, addr 0x6683194, size 0x9f4, virtual false, abstract: false, final false
   inline bool RemoveRecursive(::System::Xml::Schema::XmlSchema* schemaToRemove);
 
-  /// @brief Method RemoveSchemaFromCaches, addr 0x669e32c, size 0x618, virtual false, abstract: false, final false
+  /// @brief Method RemoveSchemaFromCaches, addr 0x66855a4, size 0x618, virtual false, abstract: false, final false
   inline void RemoveSchemaFromCaches(::System::Xml::Schema::XmlSchema* schema);
 
-  /// @brief Method RemoveSchemaFromGlobalTables, addr 0x669d948, size 0x9e4, virtual false, abstract: false, final false
+  /// @brief Method RemoveSchemaFromGlobalTables, addr 0x6684bc0, size 0x9e4, virtual false, abstract: false, final false
   inline void RemoveSchemaFromGlobalTables(::System::Xml::Schema::XmlSchema* schema);
 
-  /// @brief Method Reprocess, addr 0x669d264, size 0x6e4, virtual false, abstract: false, final false
+  /// @brief Method Reprocess, addr 0x66844dc, size 0x6e4, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchema* Reprocess(::System::Xml::Schema::XmlSchema* schema);
 
-  /// @brief Method ResolveSubstitutionGroup, addr 0x669fce4, size 0x3f4, virtual false, abstract: false, final false
+  /// @brief Method ResolveSubstitutionGroup, addr 0x6686f5c, size 0x3f4, virtual false, abstract: false, final false
   inline void ResolveSubstitutionGroup(::System::Xml::Schema::XmlSchemaSubstitutionGroup* substitutionGroup, ::System::Xml::Schema::XmlSchemaObjectTable* substTable);
 
-  /// @brief Method Schemas, addr 0x669ed00, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Schemas, addr 0x6685f78, size 0x20, virtual false, abstract: false, final false
   inline ::System::Collections::ICollection* Schemas();
 
-  /// @brief Method Schemas, addr 0x669e944, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method Schemas, addr 0x6685bbc, size 0x164, virtual false, abstract: false, final false
   inline ::System::Collections::ICollection* Schemas(::StringW targetNamespace);
 
-  /// @brief Method SendValidationEvent, addr 0x669c93c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method SendValidationEvent, addr 0x6683bb4, size 0xa4, virtual false, abstract: false, final false
   inline void SendValidationEvent(::System::Xml::Schema::XmlSchemaException* e, ::System::Xml::Schema::XmlSeverityType severity);
 
-  /// @brief Method VerifyTables, addr 0x66a0478, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method VerifyTables, addr 0x66876f0, size 0xc0, virtual false, abstract: false, final false
   inline void VerifyTables();
 
   constexpr ::System::Xml::Schema::XmlSchemaObjectTable* const& __cordl_internal_get_attributes() const;
@@ -396,61 +396,61 @@ public:
 
   constexpr void __cordl_internal_set_typeExtensions(::System::Xml::Schema::XmlSchemaObjectTable* value);
 
-  /// @brief Method .ctor, addr 0x6699320, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6680598, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6699380, size 0x274, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66805f8, size 0x274, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlNameTable* nameTable);
 
-  /// @brief Method add_ValidationEventHandler, addr 0x66995f4, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method add_ValidationEventHandler, addr 0x668086c, size 0xc4, virtual false, abstract: false, final false
   inline void add_ValidationEventHandler(::System::Xml::Schema::ValidationEventHandler* value);
 
-  /// @brief Method get_CompilationSettings, addr 0x6699768, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CompilationSettings, addr 0x66809e0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaCompilationSettings* get_CompilationSettings();
 
-  /// @brief Method get_CompiledInfo, addr 0x66a0544, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CompiledInfo, addr 0x66877bc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::SchemaInfo* get_CompiledInfo();
 
-  /// @brief Method get_Count, addr 0x6699778, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_Count, addr 0x66809f0, size 0x20, virtual false, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_GlobalAttributes, addr 0x66997fc, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_GlobalAttributes, addr 0x6680a74, size 0x64, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObjectTable* get_GlobalAttributes();
 
-  /// @brief Method get_GlobalElements, addr 0x6699798, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_GlobalElements, addr 0x6680a10, size 0x64, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObjectTable* get_GlobalElements();
 
-  /// @brief Method get_GlobalTypes, addr 0x6699860, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_GlobalTypes, addr 0x6680ad8, size 0x64, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObjectTable* get_GlobalTypes();
 
-  /// @brief Method get_InternalSyncObject, addr 0x66992b4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_InternalSyncObject, addr 0x668052c, size 0x6c, virtual false, abstract: false, final false
   inline ::System::Object* get_InternalSyncObject();
 
-  /// @brief Method get_IsCompiled, addr 0x6699748, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsCompiled, addr 0x66809c0, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsCompiled();
 
-  /// @brief Method get_ReaderSettings, addr 0x66a054c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ReaderSettings, addr 0x66877c4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlReaderSettings* get_ReaderSettings();
 
-  /// @brief Method get_SchemaLocations, addr 0x6699928, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SchemaLocations, addr 0x6680ba0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Hashtable* get_SchemaLocations();
 
-  /// @brief Method get_SortedSchemas, addr 0x66a06c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SortedSchemas, addr 0x6687938, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::SortedList* get_SortedSchemas();
 
-  /// @brief Method get_SubstitutionGroups, addr 0x66998c4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_SubstitutionGroups, addr 0x6680b3c, size 0x64, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObjectTable* get_SubstitutionGroups();
 
-  /// @brief Method get_TypeExtensions, addr 0x6699930, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_TypeExtensions, addr 0x6680ba8, size 0x64, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObjectTable* get_TypeExtensions();
 
-  /// @brief Method remove_ValidationEventHandler, addr 0x66996b8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method remove_ValidationEventHandler, addr 0x6680930, size 0x90, virtual false, abstract: false, final false
   inline void remove_ValidationEventHandler(::System::Xml::Schema::ValidationEventHandler* value);
 
-  /// @brief Method set_CompilationSettings, addr 0x6699770, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CompilationSettings, addr 0x66809e8, size 0x8, virtual false, abstract: false, final false
   inline void set_CompilationSettings(::System::Xml::Schema::XmlSchemaCompilationSettings* value);
 
-  /// @brief Method set_XmlResolver, addr 0x6699750, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_XmlResolver, addr 0x66809c8, size 0x18, virtual false, abstract: false, final false
   inline void set_XmlResolver(::System::Xml::XmlResolver* value);
 
 protected:
@@ -468,7 +468,7 @@ public:
   XmlSchemaSet(XmlSchemaSet const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11782 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11780 };
 
   /// @brief Field nameTable, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::XmlNameTable* ___nameTable;

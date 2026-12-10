@@ -13,7 +13,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::XR::OpenXR::NativeTypes::XrPosef (::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT::*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT::get_center)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6e7f978;
+  constexpr static std::size_t addrs = 0x6e66bf0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -27,7 +27,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::XR::OpenXR::NativeTypes::XrExtent2Df (::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT::*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT::get_extents)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e7f98c;
+  constexpr static std::size_t addrs = 0x6e66c04;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -41,7 +41,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT::*)(
     ::UnityEngine::XR::OpenXR::NativeTypes::XrPosef, ::UnityEngine::XR::OpenXR::NativeTypes::XrExtent2Df)>(&::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT::_ctor)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x6e7f994;
+  constexpr static std::size_t addrs = 0x6e66c0c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -57,7 +57,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT::*)(::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT::Equals)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x6e7f9b4;
+  constexpr static std::size_t addrs = 0x6e66c2c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT>(),
@@ -71,7 +71,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT::*)(::System::Object*)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT::Equals)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x6e7fa88;
+  constexpr static std::size_t addrs = 0x6e66d00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT>(),
@@ -85,7 +85,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT::*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT::GetHashCode)> {
   constexpr static std::size_t size = 0xb4;
-  constexpr static std::size_t addrs = 0x6e7fb1c;
+  constexpr static std::size_t addrs = 0x6e66d94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBounded2DDataEXT>(),

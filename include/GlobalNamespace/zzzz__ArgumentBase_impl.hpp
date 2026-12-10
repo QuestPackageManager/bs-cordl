@@ -9,7 +9,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::ArrayW<::StringW> (::GlobalNamespace::ArgumentBase::*)()>(&::GlobalNamespace::ArgumentBase::get_autocompleteValues)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x3577514;
+  constexpr static std::size_t addrs = 0x3561d2c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::ArgumentBase*>(), { "get_autocompleteValues", {}, {} })));
@@ -21,7 +21,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::ArgumentBase::*)(::ArrayW<::StringW>)>(&::GlobalNamespace::ArgumentBase::set_autocompleteValues)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x3577ddc;
+  constexpr static std::size_t addrs = 0x35625f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -34,7 +34,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::ArgumentBase::*)()>(&::GlobalNamespace::ArgumentBase::get_supportsAutocomplete)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x35774cc;
+  constexpr static std::size_t addrs = 0x3561ce4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::ArgumentBase*>(), { "get_supportsAutocomplete", {}, {} })));
@@ -60,7 +60,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::ArgumentBase::*)(::System::Func_1<::ArrayW<::StringW>>*)>(
     &::GlobalNamespace::ArgumentBase::SetAutocompleteValuesProvider)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x3577de4;
+  constexpr static std::size_t addrs = 0x35625fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -100,7 +100,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::ArgumentBase::*)()>(&::GlobalNamespace::ArgumentBase::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x3577dec;
+  constexpr static std::size_t addrs = 0x3562604;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::ArgumentBase*>(), { ".ctor", {}, {} })));

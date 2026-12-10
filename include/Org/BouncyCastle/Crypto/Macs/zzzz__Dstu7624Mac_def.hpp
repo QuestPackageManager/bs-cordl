@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Macs/Dstu7624Mac.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Dstu7624Mac)
 namespace Org::BouncyCastle::Crypto::Engines {
@@ -60,27 +60,27 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IMac"
   constexpr operator ::Org::BouncyCastle::Crypto::IMac*() noexcept;
 
-  /// @brief Method BlockUpdate, addr 0x369ad68, size 0x140, virtual true, abstract: false, final true
+  /// @brief Method BlockUpdate, addr 0x3685580, size 0x140, virtual true, abstract: false, final true
   inline void BlockUpdate(::ArrayW<uint8_t> input, int32_t inOff, int32_t len);
 
-  /// @brief Method DoFinal, addr 0x369af4c, size 0x12c, virtual true, abstract: false, final true
+  /// @brief Method DoFinal, addr 0x3685764, size 0x12c, virtual true, abstract: false, final true
   inline int32_t DoFinal(::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method GetMacSize, addr 0x369ac98, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetMacSize, addr 0x36854b0, size 0x8, virtual true, abstract: false, final true
   inline int32_t GetMacSize();
 
-  /// @brief Method Init, addr 0x369ab20, size 0x134, virtual true, abstract: false, final true
+  /// @brief Method Init, addr 0x3685338, size 0x134, virtual true, abstract: false, final true
   inline void Init(::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Macs::Dstu7624Mac* New_ctor(int32_t blockSizeBits, int32_t q);
 
-  /// @brief Method Reset, addr 0x369b078, size 0xdc, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x3685890, size 0xdc, virtual true, abstract: false, final true
   inline void Reset();
 
-  /// @brief Method Update, addr 0x369aca0, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method Update, addr 0x36854b8, size 0x80, virtual true, abstract: false, final true
   inline void Update(uint8_t input);
 
-  /// @brief Method Xor, addr 0x369aea8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Xor, addr 0x36856c0, size 0xa4, virtual false, abstract: false, final false
   inline void Xor(::ArrayW<uint8_t> c, int32_t cOff, ::ArrayW<uint8_t> input, int32_t inOff, ::ArrayW<uint8_t> xorResult);
 
   constexpr int32_t const& __cordl_internal_get_blockSize() const;
@@ -131,16 +131,16 @@ public:
 
   constexpr void __cordl_internal_set_macSize(int32_t value);
 
-  /// @brief Method .ctor, addr 0x369aa28, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3685240, size 0xf8, virtual false, abstract: false, final false
   inline void _ctor(int32_t blockSizeBits, int32_t q);
 
-  /// @brief Method get_AlgorithmName, addr 0x369ac54, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method get_AlgorithmName, addr 0x368546c, size 0x44, virtual true, abstract: false, final true
   inline ::StringW get_AlgorithmName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IMac"
   constexpr ::Org::BouncyCastle::Crypto::IMac* i___Org__BouncyCastle__Crypto__IMac() noexcept;
 
-  /// @brief Method processBlock, addr 0x369ad20, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method processBlock, addr 0x3685538, size 0x48, virtual false, abstract: false, final false
   inline void processBlock(::ArrayW<uint8_t> input, int32_t inOff);
 
 protected:

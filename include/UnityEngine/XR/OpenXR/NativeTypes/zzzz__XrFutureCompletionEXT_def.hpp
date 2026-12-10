@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrFutureCompletionEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrResult_def.hpp"
@@ -34,22 +34,22 @@ public:
 
   __declspec(property(get = get_type)) ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType type;
 
-  /// @brief Method .ctor, addr 0x6e7f35c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e665d4, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::XR::OpenXR::NativeTypes::XrResult futureResult);
 
-  /// @brief Method .ctor, addr 0x6e7f344, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e665bc, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(void* next, ::UnityEngine::XR::OpenXR::NativeTypes::XrResult futureResult);
 
   /// [CompilerGenerated]
-  /// @brief Method get_futureResult, addr 0x6e7f33c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_futureResult, addr 0x6e665b4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrResult get_futureResult();
 
   /// [CompilerGenerated]
-  /// @brief Method get_next, addr 0x6e7f334, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_next, addr 0x6e665ac, size 0x8, virtual false, abstract: false, final false
   inline void* get_next();
 
   /// [CompilerGenerated]
-  /// @brief Method get_type, addr 0x6e7f32c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6e665a4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType get_type();
 
   // Ctor Parameters []
@@ -63,7 +63,7 @@ public:
                                   ::UnityEngine::XR::OpenXR::NativeTypes::XrResult _futureResult_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17573 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17571 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

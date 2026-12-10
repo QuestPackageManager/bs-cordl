@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/Custom/Sec/SecP384R1Field.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SecP384R1Field)
 namespace Org::BouncyCastle::Math {
@@ -36,69 +36,69 @@ public:
   /// @brief Field PExtInv, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_PExtInv, put = setStaticF_PExtInv)) ::ArrayW<uint32_t> PExtInv;
 
-  /// @brief Method Add, addr 0x3782f68, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x376d780, size 0xec, virtual false, abstract: false, final false
   static inline void Add(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> y, ::ArrayW<uint32_t> z);
 
-  /// @brief Method AddExt, addr 0x378310c, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method AddExt, addr 0x376d924, size 0x13c, virtual false, abstract: false, final false
   static inline void AddExt(::ArrayW<uint32_t> xx, ::ArrayW<uint32_t> yy, ::ArrayW<uint32_t> zz);
 
-  /// @brief Method AddOne, addr 0x3783248, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method AddOne, addr 0x376da60, size 0xe4, virtual false, abstract: false, final false
   static inline void AddOne(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> z);
 
-  /// @brief Method AddPInvTo, addr 0x3783054, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method AddPInvTo, addr 0x376d86c, size 0xb8, virtual false, abstract: false, final false
   static inline void AddPInvTo(::ArrayW<uint32_t> z);
 
-  /// @brief Method FromBigInteger, addr 0x378332c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method FromBigInteger, addr 0x376db44, size 0xdc, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> FromBigInteger(::Org::BouncyCastle::Math::BigInteger* x);
 
-  /// @brief Method Half, addr 0x3783408, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method Half, addr 0x376dc20, size 0xd0, virtual false, abstract: false, final false
   static inline void Half(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> z);
 
-  /// @brief Method Inv, addr 0x37834d8, size 0x304, virtual false, abstract: false, final false
+  /// @brief Method Inv, addr 0x376dcf0, size 0x304, virtual false, abstract: false, final false
   static inline void Inv(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> z);
 
-  /// @brief Method IsZero, addr 0x37837dc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method IsZero, addr 0x376dff4, size 0x58, virtual false, abstract: false, final false
   static inline int32_t IsZero(::ArrayW<uint32_t> x);
 
-  /// @brief Method Multiply, addr 0x37838bc, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Multiply, addr 0x376e0d4, size 0x90, virtual false, abstract: false, final false
   static inline void Multiply(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> y, ::ArrayW<uint32_t> z);
 
-  /// @brief Method Negate, addr 0x3783cb0, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method Negate, addr 0x376e4c8, size 0xbc, virtual false, abstract: false, final false
   static inline void Negate(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> z);
 
   static inline ::Org::BouncyCastle::Math::EC::Custom::Sec::SecP384R1Field* New_ctor();
 
-  /// @brief Method Random, addr 0x3782928, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method Random, addr 0x376d140, size 0xe0, virtual false, abstract: false, final false
   static inline void Random(::Org::BouncyCastle::Security::SecureRandom* r, ::ArrayW<uint32_t> z);
 
-  /// @brief Method RandomMult, addr 0x3782aa8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method RandomMult, addr 0x376d2c0, size 0x78, virtual false, abstract: false, final false
   static inline void RandomMult(::Org::BouncyCastle::Security::SecureRandom* r, ::ArrayW<uint32_t> z);
 
-  /// @brief Method Reduce, addr 0x3783a20, size 0x290, virtual false, abstract: false, final false
+  /// @brief Method Reduce, addr 0x376e238, size 0x290, virtual false, abstract: false, final false
   static inline void Reduce(::ArrayW<uint32_t> xx, ::ArrayW<uint32_t> z);
 
-  /// @brief Method Reduce32, addr 0x3783d6c, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method Reduce32, addr 0x376e584, size 0x17c, virtual false, abstract: false, final false
   static inline void Reduce32(uint32_t x, ::ArrayW<uint32_t> z);
 
-  /// @brief Method Square, addr 0x3783834, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Square, addr 0x376e04c, size 0x88, virtual false, abstract: false, final false
   static inline void Square(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> z);
 
-  /// @brief Method SquareN, addr 0x378394c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method SquareN, addr 0x376e164, size 0xd4, virtual false, abstract: false, final false
   static inline void SquareN(::ArrayW<uint32_t> x, int32_t n, ::ArrayW<uint32_t> z);
 
-  /// @brief Method SubPInvFrom, addr 0x3783f7c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method SubPInvFrom, addr 0x376e794, size 0xb4, virtual false, abstract: false, final false
   static inline void SubPInvFrom(::ArrayW<uint32_t> z);
 
-  /// @brief Method Subtract, addr 0x3783ee8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Subtract, addr 0x376e700, size 0x94, virtual false, abstract: false, final false
   static inline void Subtract(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> y, ::ArrayW<uint32_t> z);
 
-  /// @brief Method SubtractExt, addr 0x3784030, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method SubtractExt, addr 0x376e848, size 0xe8, virtual false, abstract: false, final false
   static inline void SubtractExt(::ArrayW<uint32_t> xx, ::ArrayW<uint32_t> yy, ::ArrayW<uint32_t> zz);
 
-  /// @brief Method Twice, addr 0x3784118, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method Twice, addr 0x376e930, size 0xe8, virtual false, abstract: false, final false
   static inline void Twice(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> z);
 
-  /// @brief Method .ctor, addr 0x3784318, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x376eb30, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<uint32_t> getStaticF_P();

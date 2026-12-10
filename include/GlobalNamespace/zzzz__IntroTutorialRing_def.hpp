@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/IntroTutorialRing.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SaberType_def.hpp"
 #include "UnityEngine/UI/zzzz__Image_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(IntroTutorialRing)
 namespace GlobalNamespace {
@@ -85,25 +85,25 @@ public:
 
   static inline ::GlobalNamespace::IntroTutorialRing* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x5d70934, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5d581f4, size 0x54, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnTriggerEnter, addr 0x5d70b50, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method OnTriggerEnter, addr 0x5d58410, size 0x114, virtual false, abstract: false, final false
   inline void OnTriggerEnter(::UnityEngine::Collider* other);
 
-  /// @brief Method OnTriggerExit, addr 0x5d70c64, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method OnTriggerExit, addr 0x5d58524, size 0x108, virtual false, abstract: false, final false
   inline void OnTriggerExit(::UnityEngine::Collider* other);
 
-  /// @brief Method OnTriggerStay, addr 0x5d70d6c, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method OnTriggerStay, addr 0x5d5862c, size 0x120, virtual false, abstract: false, final false
   inline void OnTriggerStay(::UnityEngine::Collider* other);
 
-  /// @brief Method SetProgressImagesfillAmount, addr 0x5d70aec, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method SetProgressImagesfillAmount, addr 0x5d583ac, size 0x64, virtual false, abstract: false, final false
   inline void SetProgressImagesfillAmount(float_t fillAmount);
 
-  /// @brief Method Start, addr 0x5d708b4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5d58174, size 0x80, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5d70988, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d58248, size 0x164, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr float_t const& __cordl_internal_get__activationDuration() const;
@@ -178,19 +178,19 @@ public:
 
   constexpr void __cordl_internal_set__sabersInsideAfterOnEnable(bool value);
 
-  /// @brief Method .ctor, addr 0x5d70e8c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d5874c, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_fullyActivated, addr 0x5d70880, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_fullyActivated, addr 0x5d58140, size 0x24, virtual false, abstract: false, final false
   inline bool get_fullyActivated();
 
-  /// @brief Method get_saberType, addr 0x5d708a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_saberType, addr 0x5d58164, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::SaberType get_saberType();
 
-  /// @brief Method set_alpha, addr 0x5d70868, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_alpha, addr 0x5d58128, size 0x18, virtual false, abstract: false, final false
   inline void set_alpha(float_t value);
 
-  /// @brief Method set_saberType, addr 0x5d708ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_saberType, addr 0x5d5816c, size 0x8, virtual false, abstract: false, final false
   inline void set_saberType(::GlobalNamespace::SaberType value);
 
 protected:

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Networking/DownloadHandlerAudioClip.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Collections/zzzz__NativeArray_1_def.hpp"
 #include "UnityEngine/Networking/zzzz__DownloadHandler_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DownloadHandlerAudioClip)
 namespace System {
@@ -49,7 +49,7 @@ namespace UnityEngine::Networking {
 class CORDL_TYPE DownloadHandlerAudioClip_BindingsMarshaller : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ConvertToNative, addr 0x73002c4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ConvertToNative, addr 0x72e7548, size 0x14, virtual false, abstract: false, final false
   static inline ::System::IntPtr ConvertToNative(::UnityEngine::Networking::DownloadHandlerAudioClip* handler);
 
 protected:
@@ -67,7 +67,7 @@ public:
   DownloadHandlerAudioClip_BindingsMarshaller(DownloadHandlerAudioClip_BindingsMarshaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24015 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23931 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -93,27 +93,27 @@ public:
 
   __declspec(property(put = set_streamAudio)) bool streamAudio;
 
-  /// @brief Method Create, addr 0x72ffdd8, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x72e705c, size 0x144, virtual false, abstract: false, final false
   static inline ::System::IntPtr Create(/* [UnityMarshalAs((UnityEngine.Bindings.NativeType)0)] */ ::UnityEngine::Networking::DownloadHandlerAudioClip* obj, ::StringW url,
                                         ::UnityEngine::AudioType audioType);
 
-  /// @brief Method Create_Injected, addr 0x72fff1c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Create_Injected, addr 0x72e71a0, size 0x54, virtual false, abstract: false, final false
   static inline ::System::IntPtr Create_Injected(::UnityEngine::Networking::DownloadHandlerAudioClip* obj, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> url,
                                                  ::UnityEngine::AudioType audioType);
 
-  /// @brief Method Dispose, addr 0x72fffac, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x72e7230, size 0x60, virtual true, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method GetContent, addr 0x730026c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method GetContent, addr 0x72e74f0, size 0x58, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::AudioClip> GetContent(::UnityEngine::Networking::UnityWebRequest* www);
 
-  /// @brief Method GetNativeData, addr 0x72fffa0, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method GetNativeData, addr 0x72e7224, size 0xc, virtual true, abstract: false, final false
   inline ::Unity::Collections::NativeArray_1<uint8_t> GetNativeData();
 
-  /// @brief Method GetText, addr 0x730000c, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method GetText, addr 0x72e7290, size 0x4c, virtual true, abstract: false, final false
   inline ::StringW GetText();
 
-  /// @brief Method InternalCreateAudioClip, addr 0x72fff70, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method InternalCreateAudioClip, addr 0x72e71f4, size 0x18, virtual false, abstract: false, final false
   inline void InternalCreateAudioClip(::StringW url, ::UnityEngine::AudioType audioType);
 
   static inline ::UnityEngine::Networking::DownloadHandlerAudioClip* New_ctor(::StringW url, ::UnityEngine::AudioType audioType);
@@ -124,19 +124,19 @@ public:
 
   constexpr void __cordl_internal_set_m_NativeData(::Unity::Collections::NativeArray_1<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x72fff88, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72e720c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::StringW url, ::UnityEngine::AudioType audioType);
 
-  /// @brief Method get_audioClip, addr 0x7300058, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method get_audioClip, addr 0x72e72dc, size 0x13c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::AudioClip> get_audioClip();
 
-  /// @brief Method get_audioClip_Injected, addr 0x7300194, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_audioClip_Injected, addr 0x72e7418, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_audioClip_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method set_streamAudio, addr 0x73001d0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_streamAudio, addr 0x72e7454, size 0x58, virtual false, abstract: false, final false
   inline void set_streamAudio(bool value);
 
-  /// @brief Method set_streamAudio_Injected, addr 0x7300228, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_streamAudio_Injected, addr 0x72e74ac, size 0x44, virtual false, abstract: false, final false
   static inline void set_streamAudio_Injected(::System::IntPtr _unity_self, bool value);
 
 protected:
@@ -154,7 +154,7 @@ public:
   DownloadHandlerAudioClip(DownloadHandlerAudioClip const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24016 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23932 };
 
   /// @brief Field m_NativeData, offset: 0x18, size: 0x10, def value: None
   ::Unity::Collections::NativeArray_1<uint8_t> ___m_NativeData;

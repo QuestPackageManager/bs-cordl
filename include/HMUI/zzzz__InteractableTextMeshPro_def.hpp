@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/InteractableTextMeshPro.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/EventSystems/zzzz__UIBehaviour_def.hpp"
@@ -44,7 +44,7 @@ public:
 
   static inline ::HMUI::InteractableTextMeshPro* New_ctor();
 
-  /// @brief Method OnCanvasGroupChanged, addr 0x5cc708c, size 0x1e8, virtual true, abstract: false, final false
+  /// @brief Method OnCanvasGroupChanged, addr 0x5caecac, size 0x1e8, virtual true, abstract: false, final false
   inline void OnCanvasGroupChanged();
 
   constexpr ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::CanvasGroup>>* const& __cordl_internal_get__canvasGroupCache() const;
@@ -71,7 +71,7 @@ public:
 
   constexpr void __cordl_internal_set__text(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5cc7274, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5caee94, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -89,7 +89,7 @@ public:
   InteractableTextMeshPro(InteractableTextMeshPro const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19635 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19633 };
 
   /// [SerializeField]
   /// @brief Field _interactionAlpha, offset: 0x20, size: 0x4, def value: None

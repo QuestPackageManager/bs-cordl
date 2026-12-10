@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaAny.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaContentProcessing_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlSchemaParticle_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSchemaAny)
 namespace System::Xml::Schema {
 class NamespaceList;
@@ -57,13 +57,13 @@ public:
   /// @brief Field processContents, offset 0x80, size 0x4
   __declspec(property(get = __cordl_internal_get_processContents, put = __cordl_internal_set_processContents)) ::System::Xml::Schema::XmlSchemaContentProcessing processContents;
 
-  /// @brief Method Allows, addr 0x6691438, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Allows, addr 0x66786b0, size 0x28, virtual false, abstract: false, final false
   inline bool Allows(::System::Xml::XmlQualifiedName* qname);
 
-  /// @brief Method BuildNamespaceList, addr 0x6691320, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method BuildNamespaceList, addr 0x6678598, size 0x7c, virtual false, abstract: false, final false
   inline void BuildNamespaceList(::StringW targetNamespace);
 
-  /// @brief Method BuildNamespaceListV1Compat, addr 0x669139c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method BuildNamespaceListV1Compat, addr 0x6678614, size 0x9c, virtual false, abstract: false, final false
   inline void BuildNamespaceListV1Compat(::StringW targetNamespace);
 
   static inline ::System::Xml::Schema::XmlSchemaAny* New_ctor();
@@ -86,28 +86,28 @@ public:
 
   constexpr void __cordl_internal_set_processContents(::System::Xml::Schema::XmlSchemaContentProcessing value);
 
-  /// @brief Method .ctor, addr 0x6691460, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66786d8, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_NameString, addr 0x6690e44, size 0x4dc, virtual true, abstract: false, final false
+  /// @brief Method get_NameString, addr 0x66780bc, size 0x4dc, virtual true, abstract: false, final false
   inline ::StringW get_NameString();
 
-  /// @brief Method get_Namespace, addr 0x6690db0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Namespace, addr 0x6678028, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Namespace();
 
-  /// @brief Method get_NamespaceList, addr 0x6690dc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NamespaceList, addr 0x6678040, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::NamespaceList* get_NamespaceList();
 
-  /// @brief Method get_ProcessContentsCorrect, addr 0x6690e30, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_ProcessContentsCorrect, addr 0x66780a8, size 0x14, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaContentProcessing get_ProcessContentsCorrect();
 
-  /// @brief Method get_ResolvedNamespace, addr 0x6690dd0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_ResolvedNamespace, addr 0x6678048, size 0x60, virtual false, abstract: false, final false
   inline ::StringW get_ResolvedNamespace();
 
-  /// @brief Method set_Namespace, addr 0x6690db8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Namespace, addr 0x6678030, size 0x8, virtual false, abstract: false, final false
   inline void set_Namespace(::StringW value);
 
-  /// @brief Method set_ProcessContents, addr 0x6690dc0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ProcessContents, addr 0x6678038, size 0x8, virtual false, abstract: false, final false
   inline void set_ProcessContents(::System::Xml::Schema::XmlSchemaContentProcessing value);
 
 protected:
@@ -125,7 +125,7 @@ public:
   XmlSchemaAny(XmlSchemaAny const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11715 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11713 };
 
   /// @brief Field ns, offset: 0x78, size: 0x8, def value: None
   ::StringW ___ns;

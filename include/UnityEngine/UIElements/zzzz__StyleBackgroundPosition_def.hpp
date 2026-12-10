@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleBackgroundPosition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BackgroundPosition_def.hpp"
 #include "UnityEngine/UIElements/zzzz__StyleKeyword_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StyleBackgroundPosition)
@@ -48,31 +48,31 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::BackgroundPosition>"
   constexpr operator ::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::BackgroundPosition>*();
 
-  /// @brief Method Equals, addr 0x7146154, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x712d3d8, size 0x80, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x71460f4, size 0x60, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x712d378, size 0x60, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::StyleBackgroundPosition other);
 
-  /// @brief Method GetHashCode, addr 0x71461d4, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x712d458, size 0x48, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x714621c, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x712d4a0, size 0x7c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x7146088, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712d30c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::StyleKeyword keyword);
 
-  /// @brief Method .ctor, addr 0x7142ff4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712a278, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::BackgroundPosition v);
 
-  /// @brief Method .ctor, addr 0x714607c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712d300, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::BackgroundPosition v, ::UnityEngine::UIElements::StyleKeyword keyword);
 
-  /// @brief Method get_keyword, addr 0x714606c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_keyword, addr 0x712d2f0, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::StyleKeyword get_keyword();
 
-  /// @brief Method get_value, addr 0x7146040, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method get_value, addr 0x712d2c4, size 0x20, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::BackgroundPosition get_value();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::StyleBackgroundPosition>"
@@ -81,19 +81,19 @@ public:
   /// @brief Convert to "::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::BackgroundPosition>"
   constexpr ::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::BackgroundPosition>* i___UnityEngine__UIElements__IStyleValue_1___UnityEngine__UIElements__BackgroundPosition_();
 
-  /// @brief Method op_Equality, addr 0x7146094, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x712d318, size 0x58, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::UIElements::StyleBackgroundPosition lhs, ::UnityEngine::UIElements::StyleBackgroundPosition rhs);
 
-  /// @brief Method op_Implicit, addr 0x7143000, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x712a284, size 0x10, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::StyleBackgroundPosition op_Implicit___UnityEngine__UIElements__StyleBackgroundPosition(::UnityEngine::UIElements::StyleKeyword keyword);
 
-  /// @brief Method op_Implicit, addr 0x71460ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x712d370, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::StyleBackgroundPosition op_Implicit___UnityEngine__UIElements__StyleBackgroundPosition(::UnityEngine::UIElements::BackgroundPosition v);
 
-  /// @brief Method set_keyword, addr 0x7146074, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_keyword, addr 0x712d2f8, size 0x8, virtual true, abstract: false, final true
   inline void set_keyword(::UnityEngine::UIElements::StyleKeyword value);
 
-  /// @brief Method set_value, addr 0x7146060, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method set_value, addr 0x712d2e4, size 0xc, virtual true, abstract: false, final true
   inline void set_value(::UnityEngine::UIElements::BackgroundPosition value);
 
   // Ctor Parameters []

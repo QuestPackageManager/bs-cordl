@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TutorialRestartController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -35,7 +35,7 @@ public:
 
   static inline ::GlobalNamespace::TutorialRestartController* New_ctor();
 
-  /// @brief Method RestartLevel, addr 0x5e0f940, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method RestartLevel, addr 0x5df6ab0, size 0x30, virtual true, abstract: false, final true
   inline void RestartLevel();
 
   constexpr ::GlobalNamespace::TutorialScenesTransitionSetupData* const& __cordl_internal_get__tutorialSceneSetupData() const;
@@ -44,7 +44,7 @@ public:
 
   constexpr void __cordl_internal_set__tutorialSceneSetupData(::GlobalNamespace::TutorialScenesTransitionSetupData* value);
 
-  /// @brief Method .ctor, addr 0x5e0f970, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df6ae0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::GlobalNamespace::ILevelRestartController"

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/FxTrace.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FxTrace)
 namespace System::Runtime::Diagnostics {
@@ -33,17 +33,17 @@ public:
   /// @brief Field ShouldTraceVerbose, offset 0xffffffff, size 0x1
   __declspec(property(get = getStaticF_ShouldTraceVerbose, put = setStaticF_ShouldTraceVerbose)) bool ShouldTraceVerbose;
 
-  /// @brief Method IsEventEnabled, addr 0x65e0dc4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsEventEnabled, addr 0x65c803c, size 0x8, virtual false, abstract: false, final false
   static inline bool IsEventEnabled(int32_t index);
 
-  /// @brief Method UpdateEventDefinitions, addr 0x65e0dcc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method UpdateEventDefinitions, addr 0x65c8044, size 0x4, virtual false, abstract: false, final false
   static inline void UpdateEventDefinitions(::ArrayW<::System::Runtime::Diagnostics::EventDescriptor> ed, ::ArrayW<uint16_t> events);
 
   static inline bool getStaticF_ShouldTraceError();
 
   static inline bool getStaticF_ShouldTraceVerbose();
 
-  /// @brief Method get_Trace, addr 0x65e0dbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Trace, addr 0x65c8034, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Runtime::Diagnostics::EtwDiagnosticTrace* get_Trace();
 
   static inline void setStaticF_ShouldTraceError(bool value);
@@ -65,7 +65,7 @@ public:
   FxTrace(FxTrace const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16573 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16571 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

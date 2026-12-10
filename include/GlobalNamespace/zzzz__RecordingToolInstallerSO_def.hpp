@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RecordingToolInstallerSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__ScriptableObjectInstaller_def.hpp"
@@ -19,12 +19,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE RecordingToolInstallerSO : public ::Zenject::ScriptableObjectInstaller {
 public:
   // Declarations
-  /// @brief Method InstallBindings, addr 0x5d51ac8, size 0x218, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x5d39388, size 0x218, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::RecordingToolInstallerSO* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d51ce0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d395a0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

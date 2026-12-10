@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TextProcessingElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "TMPro/zzzz__CharacterElement_def.hpp"
 #include "TMPro/zzzz__MarkupElement_def.hpp"
 #include "TMPro/zzzz__TextProcessingElementType_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextProcessingElement)
@@ -47,49 +47,49 @@ public:
 
   __declspec(property(get = get_StartIndex, put = set_StartIndex)) int32_t StartIndex;
 
-  /// @brief Method DebuggerDisplay, addr 0x6dfa740, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method DebuggerDisplay, addr 0x6de19b8, size 0x13c, virtual false, abstract: false, final false
   inline ::StringW DebuggerDisplay();
 
-  /// @brief Method .ctor, addr 0x6dfa6d8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6de1950, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::TMPro::CharacterElement characterElement, int32_t startIndex, int32_t length);
 
-  /// @brief Method .ctor, addr 0x6dfa69c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6de1914, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::TMPro::TextProcessingElementType elementType, int32_t startIndex, int32_t length);
 
-  /// @brief Method .ctor, addr 0x6dfa6f0, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6de1968, size 0x40, virtual false, abstract: false, final false
   inline void _ctor(::TMPro::MarkupElement markupElement);
 
-  /// @brief Method .ctor, addr 0x6dfa6b0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6de1928, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::TMPro::TMP_TextElement* textElement, int32_t startIndex, int32_t length);
 
-  /// @brief Method get_CharacterElement, addr 0x6dfa680, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_CharacterElement, addr 0x6de18f8, size 0xc, virtual false, abstract: false, final false
   inline ::TMPro::CharacterElement get_CharacterElement();
 
-  /// @brief Method get_ElementType, addr 0x6dfa650, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ElementType, addr 0x6de18c8, size 0x8, virtual false, abstract: false, final false
   inline ::TMPro::TextProcessingElementType get_ElementType();
 
-  /// @brief Method get_Length, addr 0x6dfa670, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Length, addr 0x6de18e8, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Length();
 
-  /// @brief Method get_MarkupElement, addr 0x6dfa68c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MarkupElement, addr 0x6de1904, size 0x8, virtual false, abstract: false, final false
   inline ::TMPro::MarkupElement get_MarkupElement();
 
-  /// @brief Method get_StartIndex, addr 0x6dfa660, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_StartIndex, addr 0x6de18d8, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_StartIndex();
 
-  /// @brief Method get_Undefined, addr 0x6dfa730, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_Undefined, addr 0x6de19a8, size 0x10, virtual false, abstract: false, final false
   static inline ::TMPro::TextProcessingElement get_Undefined();
 
-  /// @brief Method set_ElementType, addr 0x6dfa658, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ElementType, addr 0x6de18d0, size 0x8, virtual false, abstract: false, final false
   inline void set_ElementType(::TMPro::TextProcessingElementType value);
 
-  /// @brief Method set_Length, addr 0x6dfa678, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Length, addr 0x6de18f0, size 0x8, virtual false, abstract: false, final false
   inline void set_Length(int32_t value);
 
-  /// @brief Method set_MarkupElement, addr 0x6dfa694, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MarkupElement, addr 0x6de190c, size 0x8, virtual false, abstract: false, final false
   inline void set_MarkupElement(::TMPro::MarkupElement value);
 
-  /// @brief Method set_StartIndex, addr 0x6dfa668, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_StartIndex, addr 0x6de18e0, size 0x8, virtual false, abstract: false, final false
   inline void set_StartIndex(int32_t value);
 
   // Ctor Parameters []
@@ -103,7 +103,7 @@ public:
                                   ::TMPro::MarkupElement m_MarkupElement) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16276 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16274 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };

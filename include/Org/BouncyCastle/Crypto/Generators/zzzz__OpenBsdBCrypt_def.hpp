@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Generators/OpenBsdBCrypt.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(OpenBsdBCrypt)
 namespace Org::BouncyCastle::Utilities::Collections {
@@ -37,27 +37,27 @@ public:
   /// @brief Field EncodingTable, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_EncodingTable, put = setStaticF_EncodingTable)) ::ArrayW<uint8_t> EncodingTable;
 
-  /// @brief Method CheckPassword, addr 0x369050c, size 0x4d8, virtual false, abstract: false, final false
+  /// @brief Method CheckPassword, addr 0x367ad24, size 0x4d8, virtual false, abstract: false, final false
   static inline bool CheckPassword(::StringW bcryptString, ::ArrayW<char16_t> password);
 
-  /// @brief Method CreateBcryptString, addr 0x368fad4, size 0x2d0, virtual false, abstract: false, final false
+  /// @brief Method CreateBcryptString, addr 0x367a2ec, size 0x2d0, virtual false, abstract: false, final false
   static inline ::StringW CreateBcryptString(::StringW version, ::ArrayW<uint8_t> password, ::ArrayW<uint8_t> salt, int32_t cost);
 
-  /// @brief Method DecodeSaltString, addr 0x36909e4, size 0x3b8, virtual false, abstract: false, final false
+  /// @brief Method DecodeSaltString, addr 0x367b1fc, size 0x3b8, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> DecodeSaltString(::StringW saltString);
 
-  /// @brief Method EncodeData, addr 0x368fda4, size 0x350, virtual false, abstract: false, final false
+  /// @brief Method EncodeData, addr 0x367a5bc, size 0x350, virtual false, abstract: false, final false
   static inline ::StringW EncodeData(::ArrayW<uint8_t> data);
 
-  /// @brief Method Generate, addr 0x36900f4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x367a90c, size 0x7c, virtual false, abstract: false, final false
   static inline ::StringW Generate(::ArrayW<char16_t> password, ::ArrayW<uint8_t> salt, int32_t cost);
 
-  /// @brief Method Generate, addr 0x3690170, size 0x39c, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x367a988, size 0x39c, virtual false, abstract: false, final false
   static inline ::StringW Generate(::StringW version, ::ArrayW<char16_t> password, ::ArrayW<uint8_t> salt, int32_t cost);
 
   static inline ::Org::BouncyCastle::Crypto::Generators::OpenBsdBCrypt* New_ctor();
 
-  /// @brief Method .ctor, addr 0x368fad0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x367a2e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Org::BouncyCastle::Utilities::Collections::ISet* getStaticF_AllowedVersions();

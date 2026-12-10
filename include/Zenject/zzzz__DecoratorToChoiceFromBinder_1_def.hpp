@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/DecoratorToChoiceFromBinder_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -86,7 +86,7 @@ public:
   DecoratorToChoiceFromBinder_1(DecoratorToChoiceFromBinder_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15233 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15231 };
 
   /// @brief Field _bindContainer, offset: 0x10, size: 0x8, def value: None
   ::Zenject::DiContainer* ____bindContainer;

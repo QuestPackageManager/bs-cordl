@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Generators/DesKeyGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Crypto/zzzz__CipherKeyGenerator_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DesKeyGenerator)
 namespace Org::BouncyCastle::Crypto {
@@ -28,16 +28,16 @@ public:
 
   static inline ::Org::BouncyCastle::Crypto::Generators::DesKeyGenerator* New_ctor(int32_t defaultStrength);
 
-  /// @brief Method .ctor, addr 0x3685484, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x366fc9c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x3685490, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x366fca8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(int32_t defaultStrength);
 
-  /// @brief Method engineGenerateKey, addr 0x3685578, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method engineGenerateKey, addr 0x366fd90, size 0xbc, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> engineGenerateKey();
 
-  /// @brief Method engineInit, addr 0x3685494, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method engineInit, addr 0x366fcac, size 0xe4, virtual true, abstract: false, final false
   inline void engineInit(::Org::BouncyCastle::Crypto::KeyGenerationParameters* parameters);
 
 protected:

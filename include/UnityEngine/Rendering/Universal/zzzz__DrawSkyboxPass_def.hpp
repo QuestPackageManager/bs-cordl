@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/DrawSkyboxPass.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -109,7 +109,7 @@ public:
 
   constexpr void __cordl_internal_set_xr(::UnityEngine::Experimental::Rendering::XRPass* value);
 
-  /// @brief Method .ctor, addr 0x6ce765c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cce8d4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -127,7 +127,7 @@ public:
   DrawSkyboxPass_PassData(DrawSkyboxPass_PassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12979 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12977 };
 
   /// @brief Field xr, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Experimental::Rendering::XRPass* ___xr;
@@ -168,10 +168,10 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::DrawSkyboxPass___c* New_ctor();
 
-  /// @brief Method <Render>b__6_0, addr 0x6ce76b8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method <Render>b__6_0, addr 0x6cce930, size 0x4c, virtual false, abstract: false, final false
   inline void _Render_b__6_0(::UnityEngine::Rendering::Universal::DrawSkyboxPass_PassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method .ctor, addr 0x6ce76b4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cce92c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::Universal::DrawSkyboxPass___c* getStaticF___9();
@@ -200,7 +200,7 @@ public:
   DrawSkyboxPass___c(DrawSkyboxPass___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12980 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12978 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -219,29 +219,29 @@ public:
 
   using __c = ::UnityEngine::Rendering::Universal::DrawSkyboxPass___c;
 
-  /// @brief Method CreateSkyBoxRendererList, addr 0x6ce6c6c, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method CreateSkyBoxRendererList, addr 0x6ccdee4, size 0x170, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle CreateSkyBoxRendererList(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph,
                                                                                                   ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData);
 
   /// [Obsolete("This rendering path is for Compatibility Mode only which has been deprecated and hidden behind URP_COMPATIBILITY_MODE define. This will do nothing.")]
-  /// @brief Method Execute, addr 0x6ce6bfc, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Execute, addr 0x6ccde74, size 0x4, virtual true, abstract: false, final false
   inline void Execute(::UnityEngine::Rendering::ScriptableRenderContext context, ::by_ref<::UnityEngine::Rendering::Universal::RenderingData> renderingData);
 
-  /// @brief Method ExecutePass, addr 0x6ce6ddc, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method ExecutePass, addr 0x6cce054, size 0x120, virtual false, abstract: false, final false
   static inline void ExecutePass(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::UnityEngine::Experimental::Rendering::XRPass* xr, ::UnityEngine::Rendering::RendererList rendererList);
 
-  /// @brief Method InitPassData, addr 0x6ce6efc, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method InitPassData, addr 0x6cce174, size 0x38, virtual false, abstract: false, final false
   inline void InitPassData(::by_ref<::UnityEngine::Rendering::Universal::DrawSkyboxPass_PassData*> passData, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Experimental::Rendering::XRPass* const> xr,
                            /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RendererListHandle const> handle);
 
   static inline ::UnityEngine::Rendering::Universal::DrawSkyboxPass* New_ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt);
 
-  /// @brief Method Render, addr 0x6ce6f34, size 0x728, virtual false, abstract: false, final false
+  /// @brief Method Render, addr 0x6cce1ac, size 0x728, virtual false, abstract: false, final false
   inline void Render(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::ContextContainer* frameData,
                      ::UnityEngine::Rendering::ScriptableRenderContext context, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle colorTarget,
                      ::UnityEngine::Rendering::RenderGraphModule::TextureHandle depthTarget, ::UnityEngine::Material* skyboxMaterial);
 
-  /// @brief Method .ctor, addr 0x6ce6c00, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ccde78, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt);
 
 protected:
@@ -259,7 +259,7 @@ public:
   DrawSkyboxPass(DrawSkyboxPass const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12981 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12979 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

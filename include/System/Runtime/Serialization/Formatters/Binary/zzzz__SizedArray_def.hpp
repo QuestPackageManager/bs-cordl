@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/SizedArray.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SizedArray)
 namespace System {
@@ -39,10 +39,10 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method Clone, addr 0x5fbf788, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x5fa69f4, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method IncreaseCapacity, addr 0x5fbf7e4, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method IncreaseCapacity, addr 0x5fa6a50, size 0x218, virtual false, abstract: false, final false
   inline void IncreaseCapacity(int32_t index);
 
   static inline ::System::Runtime::Serialization::Formatters::Binary::SizedArray* New_ctor();
@@ -63,22 +63,22 @@ public:
 
   constexpr void __cordl_internal_set_objects(::ArrayW<::System::Object*> value);
 
-  /// @brief Method .ctor, addr 0x5fbbff0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa325c, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fbc0c0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa332c, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(int32_t length);
 
-  /// @brief Method .ctor, addr 0x5fbf6d4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa6940, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::Formatters::Binary::SizedArray* sizedArray);
 
-  /// @brief Method get_Item, addr 0x5fbe5e8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x5fa5854, size 0x74, virtual false, abstract: false, final false
   inline ::System::Object* get_Item(int32_t index);
 
   /// @brief Convert to "::System::ICloneable"
   constexpr ::System::ICloneable* i___System__ICloneable() noexcept;
 
-  /// @brief Method set_Item, addr 0x5fbe4e8, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x5fa5754, size 0x100, virtual false, abstract: false, final false
   inline void set_Item(int32_t index, ::System::Object* value);
 
 protected:

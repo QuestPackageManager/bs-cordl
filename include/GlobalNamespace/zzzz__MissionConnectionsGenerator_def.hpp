@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MissionConnectionsGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -50,18 +50,18 @@ public:
 
   __declspec(property(get = get__rootMissionNode)) ::UnityW<::GlobalNamespace::MissionNode> _rootMissionNode;
 
-  /// @brief Method CreateConnectionBetweenNodes, addr 0x5d8f818, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method CreateConnectionBetweenNodes, addr 0x5d76e54, size 0xd8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::MissionNodeConnection> CreateConnectionBetweenNodes(::GlobalNamespace::MissionNode* parentMissionNode, ::GlobalNamespace::MissionNode* childMissionNode);
 
-  /// @brief Method CreateConnections, addr 0x5d8f620, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method CreateConnections, addr 0x5d76c5c, size 0x1f8, virtual false, abstract: false, final false
   inline void CreateConnections(::GlobalNamespace::MissionNode* missionNode, ::System::Collections::Generic::List_1<::UnityW<::GlobalNamespace::MissionNode>>* visitedNodes);
 
-  /// @brief Method CreateNodeConnections, addr 0x5d8f114, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method CreateNodeConnections, addr 0x5d76750, size 0x94, virtual false, abstract: false, final false
   inline void CreateNodeConnections();
 
   static inline ::GlobalNamespace::MissionConnectionsGenerator* New_ctor();
 
-  /// @brief Method RemoveOldConnections, addr 0x5d8f1a8, size 0x478, virtual false, abstract: false, final false
+  /// @brief Method RemoveOldConnections, addr 0x5d767e4, size 0x478, virtual false, abstract: false, final false
   inline void RemoveOldConnections();
 
   constexpr ::UnityW<::UnityEngine::GameObject> const& __cordl_internal_get__connectionsCanvas() const;
@@ -88,10 +88,10 @@ public:
 
   constexpr void __cordl_internal_set__nodeConnectionPref(::UnityW<::GlobalNamespace::MissionNodeConnection> value);
 
-  /// @brief Method .ctor, addr 0x5d8f91c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d76f58, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get__rootMissionNode, addr 0x5d8f0fc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get__rootMissionNode, addr 0x5d76738, size 0x18, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::MissionNode> get__rootMissionNode();
 
 protected:
@@ -109,7 +109,7 @@ public:
   MissionConnectionsGenerator(MissionConnectionsGenerator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 6989 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 6987 };
 
   /// [SerializeField]
   /// @brief Field _missionNodesManager, offset: 0x20, size: 0x8, def value: None

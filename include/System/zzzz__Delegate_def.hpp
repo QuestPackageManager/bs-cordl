@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Delegate.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Delegate)
 namespace System::Reflection {
@@ -102,87 +102,87 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method AllocDelegateLike_internal, addr 0x60e8d30, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method AllocDelegateLike_internal, addr 0x60cff9c, size 0x24, virtual false, abstract: false, final false
   static inline ::System::MulticastDelegate* AllocDelegateLike_internal(::System::Delegate* d);
 
-  /// @brief Method Clone, addr 0x60e8640, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Clone, addr 0x60cf8ac, size 0x4, virtual true, abstract: false, final false
   inline ::System::Object* Clone();
 
-  /// @brief Method Combine, addr 0x60e3ba4, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method Combine, addr 0x60cae10, size 0x13c, virtual false, abstract: false, final false
   static inline ::System::Delegate* Combine(::System::Delegate* a, ::System::Delegate* b);
 
   /// [ComVisible(true)]
-  /// @brief Method Combine, addr 0x60e8bf4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Combine, addr 0x60cfe60, size 0x64, virtual false, abstract: false, final false
   static inline ::System::Delegate* Combine(/* [ParamArray] */ ::ArrayW<::System::Delegate*> delegates);
 
-  /// @brief Method CombineImpl, addr 0x60e8c58, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method CombineImpl, addr 0x60cfec4, size 0x50, virtual true, abstract: false, final false
   inline ::System::Delegate* CombineImpl(::System::Delegate* d);
 
-  /// @brief Method CreateDelegate, addr 0x60e7c3c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method CreateDelegate, addr 0x60ceea8, size 0xc, virtual false, abstract: false, final false
   static inline ::System::Delegate* CreateDelegate(::System::Type* type, ::System::Object* firstArgument, ::System::Reflection::MethodInfo* method);
 
-  /// @brief Method CreateDelegate, addr 0x60e73f8, size 0x844, virtual false, abstract: false, final false
+  /// @brief Method CreateDelegate, addr 0x60ce664, size 0x844, virtual false, abstract: false, final false
   static inline ::System::Delegate* CreateDelegate(::System::Type* type, ::System::Object* firstArgument, ::System::Reflection::MethodInfo* method, bool throwOnBindFailure, bool allowClosed);
 
-  /// @brief Method CreateDelegate, addr 0x60e7c5c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method CreateDelegate, addr 0x60ceec8, size 0x14, virtual false, abstract: false, final false
   static inline ::System::Delegate* CreateDelegate(::System::Type* type, ::System::Reflection::MethodInfo* method);
 
-  /// @brief Method CreateDelegate, addr 0x60e7c48, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method CreateDelegate, addr 0x60ceeb4, size 0x14, virtual false, abstract: false, final false
   static inline ::System::Delegate* CreateDelegate(::System::Type* type, ::System::Reflection::MethodInfo* method, bool throwOnBindFailure);
 
-  /// @brief Method CreateDelegate, addr 0x60e7c70, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method CreateDelegate, addr 0x60ceedc, size 0xc, virtual false, abstract: false, final false
   static inline ::System::Delegate* CreateDelegate(::System::Type* type, ::System::Object* target, ::StringW method);
 
-  /// @brief Method CreateDelegate, addr 0x60e7c7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method CreateDelegate, addr 0x60ceee8, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Delegate* CreateDelegate(::System::Type* type, ::System::Object* target, ::StringW method, bool ignoreCase);
 
-  /// @brief Method CreateDelegate, addr 0x60e816c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method CreateDelegate, addr 0x60cf3d8, size 0xc8, virtual false, abstract: false, final false
   static inline ::System::Delegate* CreateDelegate(::System::Type* type, ::System::Object* target, ::StringW method, bool ignoreCase, bool throwOnBindFailure);
 
-  /// @brief Method CreateDelegate, addr 0x60e8160, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method CreateDelegate, addr 0x60cf3cc, size 0xc, virtual false, abstract: false, final false
   static inline ::System::Delegate* CreateDelegate(::System::Type* type, ::System::Type* target, ::StringW method);
 
-  /// @brief Method CreateDelegate, addr 0x60e808c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method CreateDelegate, addr 0x60cf2f8, size 0xd4, virtual false, abstract: false, final false
   static inline ::System::Delegate* CreateDelegate(::System::Type* type, ::System::Type* target, ::StringW method, bool ignoreCase, bool throwOnBindFailure);
 
-  /// @brief Method CreateDelegate_internal, addr 0x60e6f48, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method CreateDelegate_internal, addr 0x60ce1b4, size 0x4, virtual false, abstract: false, final false
   static inline ::System::Delegate* CreateDelegate_internal(::System::Type* type, ::System::Object* target, ::System::Reflection::MethodInfo* info, bool throwOnBindFailure);
 
-  /// @brief Method DynamicInvoke, addr 0x60e8234, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method DynamicInvoke, addr 0x60cf4a0, size 0xc, virtual false, abstract: false, final false
   inline ::System::Object* DynamicInvoke(/* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
-  /// @brief Method DynamicInvokeImpl, addr 0x60e8340, size 0x300, virtual true, abstract: false, final false
+  /// @brief Method DynamicInvokeImpl, addr 0x60cf5ac, size 0x300, virtual true, abstract: false, final false
   inline ::System::Object* DynamicInvokeImpl(::ArrayW<::System::Object*> args);
 
-  /// @brief Method Equals, addr 0x60e8648, size 0x18c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x60cf8b4, size 0x18c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetCandidateMethod, addr 0x60e7c84, size 0x408, virtual false, abstract: false, final false
+  /// @brief Method GetCandidateMethod, addr 0x60ceef0, size 0x408, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* GetCandidateMethod(::System::Type* type, ::System::Type* target, ::StringW method, ::System::Reflection::BindingFlags bflags, bool ignoreCase,
                                                                      bool throwOnBindFailure);
 
-  /// @brief Method GetHashCode, addr 0x60e87d4, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x60cfa40, size 0x58, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetInvocationList, addr 0x60e8b60, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method GetInvocationList, addr 0x60cfdcc, size 0x94, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Delegate*> GetInvocationList();
 
-  /// @brief Method GetMethodImpl, addr 0x60e882c, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method GetMethodImpl, addr 0x60cfa98, size 0xd4, virtual true, abstract: false, final false
   inline ::System::Reflection::MethodInfo* GetMethodImpl();
 
-  /// @brief Method GetObjectData, addr 0x60e8900, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x60cfb6c, size 0x4, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method GetVirtualMethod_internal, addr 0x60e6f3c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetVirtualMethod_internal, addr 0x60ce1a8, size 0x4, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* GetVirtualMethod_internal();
 
-  /// @brief Method InitializeDelegateData, addr 0x60e8240, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method InitializeDelegateData, addr 0x60cf4ac, size 0x100, virtual false, abstract: false, final false
   inline void InitializeDelegateData();
 
-  /// @brief Method Remove, addr 0x60e3d88, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x60caff4, size 0x138, virtual false, abstract: false, final false
   static inline ::System::Delegate* Remove(::System::Delegate* source, ::System::Delegate* value);
 
-  /// @brief Method RemoveImpl, addr 0x60e8ca8, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method RemoveImpl, addr 0x60cff14, size 0x24, virtual true, abstract: false, final false
   inline ::System::Delegate* RemoveImpl(::System::Delegate* d);
 
   constexpr ::System::DelegateData* const& __cordl_internal_get_data() const;
@@ -263,16 +263,16 @@ public:
 
   constexpr void __cordl_internal_set_original_method_info(::System::Reflection::MethodInfo* value);
 
-  /// @brief Method arg_type_match, addr 0x60e6f4c, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method arg_type_match, addr 0x60ce1b8, size 0x174, virtual false, abstract: false, final false
   static inline bool arg_type_match(::System::Type* delArgType, ::System::Type* argType);
 
-  /// @brief Method arg_type_match_this, addr 0x60e70c0, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method arg_type_match_this, addr 0x60ce32c, size 0x118, virtual false, abstract: false, final false
   static inline bool arg_type_match_this(::System::Type* delArgType, ::System::Type* argType, bool boxedThis);
 
-  /// @brief Method get_Method, addr 0x60e6f30, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Method, addr 0x60ce19c, size 0xc, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_Method();
 
-  /// @brief Method get_Target, addr 0x60e6f40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Target, addr 0x60ce1ac, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Target();
 
   /// @brief Convert to "::System::ICloneable"
@@ -281,13 +281,13 @@ public:
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"
   constexpr ::System::Runtime::Serialization::ISerializable* i___System__Runtime__Serialization__ISerializable() noexcept;
 
-  /// @brief Method op_Equality, addr 0x60e8ccc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x60cff38, size 0x28, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Delegate* d1, ::System::Delegate* d2);
 
-  /// @brief Method op_Inequality, addr 0x60e8cf4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x60cff60, size 0x3c, virtual false, abstract: false, final false
   static inline bool op_Inequality(::System::Delegate* d1, ::System::Delegate* d2);
 
-  /// @brief Method return_type_match, addr 0x60e71d8, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method return_type_match, addr 0x60ce444, size 0x220, virtual false, abstract: false, final false
   static inline bool return_type_match(::System::Type* delReturnType, ::System::Type* returnType);
 
 protected:

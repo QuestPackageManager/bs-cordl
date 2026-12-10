@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/VisualEffectAsset.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/VFX/zzzz__VisualEffectObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(VisualEffectAsset)
 namespace System {
@@ -37,15 +37,15 @@ public:
   __declspec(property(get = getStaticF_StopEventID, put = setStaticF_StopEventID)) int32_t StopEventID;
 
   /// [FreeFunction(Name = "VisualEffectAssetBindings::GetExposedSpace", HasExplicitThis = true)]
-  /// @brief Method GetExposedSpace, addr 0x73075c0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method GetExposedSpace, addr 0x72ee844, size 0xb8, virtual false, abstract: false, final false
   inline ::UnityEngine::VFX::VFXSpace GetExposedSpace(int32_t nameID);
 
-  /// @brief Method GetExposedSpace_Injected, addr 0x7307678, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetExposedSpace_Injected, addr 0x72ee8fc, size 0x44, virtual false, abstract: false, final false
   static inline ::UnityEngine::VFX::VFXSpace GetExposedSpace_Injected(::System::IntPtr _unity_self, int32_t nameID);
 
   static inline ::UnityEngine::VFX::VisualEffectAsset* New_ctor();
 
-  /// @brief Method .ctor, addr 0x73076bc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72ee940, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF_PlayEventID();
@@ -77,7 +77,7 @@ public:
   static constexpr ::ConstString StopEventName{ u"OnStop" };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23086 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23002 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

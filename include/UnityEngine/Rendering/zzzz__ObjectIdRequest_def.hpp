@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ObjectIdRequest.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,7 +35,7 @@ public:
   constexpr void __cordl_internal_set__destination_k__BackingField(::UnityW<::UnityEngine::RenderTexture> value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_destination, addr 0x6fbdf1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_destination, addr 0x6fa51a0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::RenderTexture> get_destination();
 
 protected:
@@ -53,7 +53,7 @@ public:
   ObjectIdRequest(ObjectIdRequest const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10425 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10423 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

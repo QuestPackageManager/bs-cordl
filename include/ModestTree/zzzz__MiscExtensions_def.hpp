@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "ModestTree/MiscExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MiscExtensions)
 namespace System::Collections::Generic {
@@ -46,7 +46,7 @@ public:
   template <typename T> static inline void AllocFreeAddRange(::System::Collections::Generic::IList_1<T>* list, ::System::Collections::Generic::IList_1<T>* items);
 
   /// [Extension]
-  /// @brief Method Fmt, addr 0x7319f5c, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method Fmt, addr 0x73011e4, size 0x1a4, virtual false, abstract: false, final false
   static inline ::StringW Fmt(::StringW s, /* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
   /// [Extension]
@@ -58,7 +58,7 @@ public:
   template <typename T> static inline int32_t IndexOf(::System::Collections::Generic::IList_1<T>* list, T item);
 
   /// [Extension]
-  /// @brief Method Join, addr 0x731adc8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Join, addr 0x7302050, size 0x68, virtual false, abstract: false, final false
   static inline ::StringW Join(::System::Collections::Generic::IEnumerable_1<::StringW>* values, ::StringW separator);
 
   /// [Extension]
@@ -92,7 +92,7 @@ public:
   MiscExtensions(MiscExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14991 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14989 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

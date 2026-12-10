@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TextUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(TextUtilities)
 namespace System {
@@ -70,47 +70,47 @@ namespace UnityEngine::UIElements {
 class CORDL_TYPE TextUtilities : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetFontAsset, addr 0x71705d0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method GetFontAsset, addr 0x7157854, size 0xb8, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::TextCore::Text::FontAsset> GetFontAsset(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method GetTextCoreSettingsForElement, addr 0x71707f4, size 0x420, virtual false, abstract: false, final false
+  /// @brief Method GetTextCoreSettingsForElement, addr 0x7157a78, size 0x420, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::UIR::TextCoreSettings GetTextCoreSettingsForElement(::UnityEngine::UIElements::VisualElement* ve, bool ignoreColors);
 
-  /// @brief Method GetTextSettingsFrom, addr 0x7170688, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetTextSettingsFrom, addr 0x715790c, size 0xa0, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::TextCore::Text::TextSettings> GetTextSettingsFrom(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method IsAdvancedTextEnabledForElement, addr 0x716e58c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method IsAdvancedTextEnabledForElement, addr 0x7155810, size 0x38, virtual false, abstract: false, final false
   static inline bool IsAdvancedTextEnabledForElement(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method IsAdvancedTextEnabledForPanel, addr 0x7170728, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method IsAdvancedTextEnabledForPanel, addr 0x71579ac, size 0xcc, virtual false, abstract: false, final false
   static inline bool IsAdvancedTextEnabledForPanel(::UnityEngine::UIElements::IPanel* panel);
 
-  /// @brief Method IsFontAssigned, addr 0x717033c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method IsFontAssigned, addr 0x71575c0, size 0xb8, virtual false, abstract: false, final false
   static inline bool IsFontAssigned(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method MeasureVisualElementTextSize, addr 0x7170158, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method MeasureVisualElementTextSize, addr 0x71573dc, size 0x1e4, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 MeasureVisualElementTextSize(::UnityEngine::UIElements::TextElement* te, ::StringW textToMeasure, float_t width,
                                                                     ::UnityEngine::UIElements::VisualElement_MeasureMode widthMode, float_t height,
                                                                     ::UnityEngine::UIElements::VisualElement_MeasureMode heightMode, ::System::Nullable_1<float_t> fontsize);
 
-  /// @brief Method MeasureVisualElementTextSize, addr 0x71703f4, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method MeasureVisualElementTextSize, addr 0x7157678, size 0x1dc, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 MeasureVisualElementTextSize(::UnityEngine::UIElements::TextElement* te,
                                                                     /* [IsReadOnly] */ ::by_ref<::UnityEngine::TextCore::Text::RenderedText const> textToMeasure, float_t width,
                                                                     ::UnityEngine::UIElements::VisualElement_MeasureMode widthMode, float_t height,
                                                                     ::UnityEngine::UIElements::VisualElement_MeasureMode heightMode, ::System::Nullable_1<float_t> fontsize);
 
-  /// @brief Method PostProcessMeasuredSize, addr 0x7170010, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method PostProcessMeasuredSize, addr 0x7157294, size 0x148, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 PostProcessMeasuredSize(::UnityEngine::UIElements::TextElement* te, ::UnityEngine::Vector2 measuredSize, float_t width,
                                                                ::UnityEngine::UIElements::VisualElement_MeasureMode widthMode, float_t height,
                                                                ::UnityEngine::UIElements::VisualElement_MeasureMode heightMode, float_t pixelsPerPoint);
 
   /// [Extension]
-  /// @brief Method toTextCore, addr 0x7170c58, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method toTextCore, addr 0x7157edc, size 0x14, virtual false, abstract: false, final false
   static inline ::UnityEngine::TextCore::TextOverflow toTextCore(::UnityEngine::UIElements::TextOverflow textOverflow, ::UnityEngine::UIElements::OverflowInternal overflow,
                                                                  ::UnityEngine::UIElements::TextOverflowPosition position);
 
   /// [Extension]
-  /// @brief Method toTextWrappingMode, addr 0x7170c14, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method toTextWrappingMode, addr 0x7157e98, size 0x44, virtual false, abstract: false, final false
   static inline ::UnityEngine::TextCore::Text::TextWrappingMode toTextWrappingMode(::UnityEngine::UIElements::WhiteSpace whiteSpace, bool isSingleLineInputField);
 
 protected:

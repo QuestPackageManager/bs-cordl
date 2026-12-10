@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XsdCachingReader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__ValidatingReaderNodeData_def.hpp"
 #include "System/Xml/zzzz__XmlReader_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(XsdCachingReader)
@@ -107,7 +107,7 @@ public:
   static ::System::Xml::XsdCachingReader_CachingReaderState const Replay;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11341 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11339 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -221,108 +221,108 @@ public:
   /// @brief Convert operator to "::System::Xml::IXmlLineInfo"
   constexpr operator ::System::Xml::IXmlLineInfo*() noexcept;
 
-  /// @brief Method AddAttribute, addr 0x6711ae8, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method AddAttribute, addr 0x66f8d60, size 0x160, virtual false, abstract: false, final false
   inline ::System::Xml::ValidatingReaderNodeData* AddAttribute(int32_t attIndex);
 
-  /// @brief Method AddContent, addr 0x67107c0, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method AddContent, addr 0x66f7a38, size 0x178, virtual false, abstract: false, final false
   inline ::System::Xml::ValidatingReaderNodeData* AddContent(::System::Xml::XmlNodeType nodeType);
 
-  /// @brief Method ClearAttributesInfo, addr 0x67114fc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ClearAttributesInfo, addr 0x66f8774, size 0x10, virtual false, abstract: false, final false
   inline void ClearAttributesInfo();
 
-  /// @brief Method Close, addr 0x67117e4, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x66f8a5c, size 0x34, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method CreateDummyTextNode, addr 0x67119f8, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method CreateDummyTextNode, addr 0x66f8c70, size 0x88, virtual false, abstract: false, final false
   inline ::System::Xml::ValidatingReaderNodeData* CreateDummyTextNode(::StringW attributeValue, int32_t depth);
 
-  /// @brief Method GetAttribute, addr 0x6710ec8, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method GetAttribute, addr 0x66f8140, size 0x90, virtual true, abstract: false, final false
   inline ::StringW GetAttribute(int32_t i);
 
-  /// @brief Method GetAttribute, addr 0x6710c40, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method GetAttribute, addr 0x66f7eb8, size 0x90, virtual true, abstract: false, final false
   inline ::StringW GetAttribute(::StringW name);
 
-  /// @brief Method GetAttribute, addr 0x6710df8, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method GetAttribute, addr 0x66f8070, size 0xd0, virtual true, abstract: false, final false
   inline ::StringW GetAttribute(::StringW name, ::StringW namespaceURI);
 
-  /// @brief Method GetAttributeIndexWithPrefix, addr 0x6710d60, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetAttributeIndexWithPrefix, addr 0x66f7fd8, size 0x98, virtual false, abstract: false, final false
   inline int32_t GetAttributeIndexWithPrefix(::StringW name);
 
-  /// @brief Method GetAttributeIndexWithoutPrefix, addr 0x6710cd0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetAttributeIndexWithoutPrefix, addr 0x66f7f48, size 0x90, virtual false, abstract: false, final false
   inline int32_t GetAttributeIndexWithoutPrefix(::StringW name);
 
-  /// @brief Method GetCoreReader, addr 0x6711ad8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetCoreReader, addr 0x66f8d50, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlReader* GetCoreReader();
 
-  /// @brief Method GetLineInfo, addr 0x6711ae0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetLineInfo, addr 0x66f8d58, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::IXmlLineInfo* GetLineInfo();
 
-  /// @brief Method Init, addr 0x671066c, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x66f78e4, size 0x154, virtual false, abstract: false, final false
   inline void Init();
 
-  /// @brief Method LookupNamespace, addr 0x6711954, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method LookupNamespace, addr 0x66f8bcc, size 0x20, virtual true, abstract: false, final false
   inline ::StringW LookupNamespace(::StringW prefix);
 
-  /// @brief Method MoveToAttribute, addr 0x6710f58, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method MoveToAttribute, addr 0x66f81d0, size 0x94, virtual true, abstract: false, final false
   inline bool MoveToAttribute(::StringW name);
 
-  /// @brief Method MoveToAttribute, addr 0x6710fec, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method MoveToAttribute, addr 0x66f8264, size 0xdc, virtual true, abstract: false, final false
   inline bool MoveToAttribute(::StringW name, ::StringW ns);
 
-  /// @brief Method MoveToAttribute, addr 0x67110c8, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method MoveToAttribute, addr 0x66f8340, size 0x90, virtual true, abstract: false, final false
   inline void MoveToAttribute(int32_t i);
 
-  /// @brief Method MoveToElement, addr 0x67111ec, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method MoveToElement, addr 0x66f8464, size 0x54, virtual true, abstract: false, final false
   inline bool MoveToElement();
 
-  /// @brief Method MoveToFirstAttribute, addr 0x6711158, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method MoveToFirstAttribute, addr 0x66f83d0, size 0x40, virtual true, abstract: false, final false
   inline bool MoveToFirstAttribute();
 
-  /// @brief Method MoveToNextAttribute, addr 0x6711198, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method MoveToNextAttribute, addr 0x66f8410, size 0x54, virtual true, abstract: false, final false
   inline bool MoveToNextAttribute();
 
   static inline ::System::Xml::XsdCachingReader* New_ctor(::System::Xml::XmlReader* reader, ::System::Xml::IXmlLineInfo* lineInfo, ::System::Xml::CachingEventHandler* handlerMethod);
 
-  /// @brief Method Read, addr 0x6711240, size 0x2bc, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x66f84b8, size 0x2bc, virtual true, abstract: false, final false
   inline bool Read();
 
-  /// @brief Method ReadAttributeValue, addr 0x67119ac, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method ReadAttributeValue, addr 0x66f8c24, size 0x4c, virtual true, abstract: false, final false
   inline bool ReadAttributeValue();
 
-  /// @brief Method ReadOriginalContentAsString, addr 0x671178c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ReadOriginalContentAsString, addr 0x66f8a04, size 0x24, virtual false, abstract: false, final false
   inline ::StringW ReadOriginalContentAsString();
 
-  /// @brief Method RecordAttributes, addr 0x6710938, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method RecordAttributes, addr 0x66f7bb0, size 0x180, virtual false, abstract: false, final false
   inline void RecordAttributes();
 
-  /// @brief Method RecordEndElementNode, addr 0x671165c, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method RecordEndElementNode, addr 0x66f88d4, size 0x130, virtual false, abstract: false, final false
   inline void RecordEndElementNode();
 
-  /// @brief Method RecordTextNode, addr 0x671150c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method RecordTextNode, addr 0x66f8784, size 0x4c, virtual false, abstract: false, final false
   inline ::System::Xml::ValidatingReaderNodeData* RecordTextNode(::StringW textValue, ::StringW originalStringValue, int32_t depth, int32_t lineNo, int32_t linePos);
 
-  /// @brief Method Reset, addr 0x6710ab8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x66f7d30, size 0x8, virtual false, abstract: false, final false
   inline void Reset(::System::Xml::XmlReader* reader);
 
-  /// @brief Method ResolveEntity, addr 0x6711974, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method ResolveEntity, addr 0x66f8bec, size 0x38, virtual true, abstract: false, final false
   inline void ResolveEntity();
 
-  /// @brief Method SetToReplayMode, addr 0x6711ab8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetToReplayMode, addr 0x66f8d30, size 0x20, virtual false, abstract: false, final false
   inline void SetToReplayMode();
 
-  /// @brief Method Skip, addr 0x6711838, size 0x114, virtual true, abstract: false, final false
+  /// @brief Method Skip, addr 0x66f8ab0, size 0x114, virtual true, abstract: false, final false
   inline void Skip();
 
-  /// @brief Method SwitchTextNodeAndEndElement, addr 0x6711558, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method SwitchTextNodeAndEndElement, addr 0x66f87d0, size 0x104, virtual false, abstract: false, final false
   inline void SwitchTextNodeAndEndElement(::StringW textValue, ::StringW originalStringValue);
 
-  /// @brief Method System.Xml.IXmlLineInfo.HasLineInfo, addr 0x6711a80, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Xml.IXmlLineInfo.HasLineInfo, addr 0x66f8cf8, size 0x8, virtual true, abstract: false, final true
   inline bool System_Xml_IXmlLineInfo_HasLineInfo();
 
-  /// @brief Method System.Xml.IXmlLineInfo.get_LineNumber, addr 0x6711a88, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method System.Xml.IXmlLineInfo.get_LineNumber, addr 0x66f8d00, size 0x18, virtual true, abstract: false, final true
   inline int32_t System_Xml_IXmlLineInfo_get_LineNumber();
 
-  /// @brief Method System.Xml.IXmlLineInfo.get_LinePosition, addr 0x6711aa0, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method System.Xml.IXmlLineInfo.get_LinePosition, addr 0x66f8d18, size 0x18, virtual true, abstract: false, final true
   inline int32_t System_Xml_IXmlLineInfo_get_LinePosition();
 
   constexpr int32_t const& __cordl_internal_get_attributeCount() const;
@@ -415,61 +415,61 @@ public:
 
   constexpr void __cordl_internal_set_textNode(::System::Xml::ValidatingReaderNodeData* value);
 
-  /// @brief Method .ctor, addr 0x67105ac, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66f7824, size 0xc0, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlReader* reader, ::System::Xml::IXmlLineInfo* lineInfo, ::System::Xml::CachingEventHandler* handlerMethod);
 
-  /// @brief Method get_AttributeCount, addr 0x6710c38, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_AttributeCount, addr 0x66f7eb0, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_AttributeCount();
 
-  /// @brief Method get_BaseURI, addr 0x6710ba8, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_BaseURI, addr 0x66f7e20, size 0x20, virtual true, abstract: false, final false
   inline ::StringW get_BaseURI();
 
-  /// @brief Method get_Depth, addr 0x6710b90, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_Depth, addr 0x66f7e08, size 0x18, virtual true, abstract: false, final false
   inline int32_t get_Depth();
 
-  /// @brief Method get_EOF, addr 0x67117b0, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method get_EOF, addr 0x66f8a28, size 0x34, virtual true, abstract: false, final false
   inline bool get_EOF();
 
-  /// @brief Method get_IsDefault, addr 0x6710bd0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsDefault, addr 0x66f7e48, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsDefault();
 
-  /// @brief Method get_IsEmptyElement, addr 0x6710bc8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsEmptyElement, addr 0x66f7e40, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsEmptyElement();
 
-  /// @brief Method get_LocalName, addr 0x6710b14, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_LocalName, addr 0x66f7d8c, size 0x18, virtual true, abstract: false, final false
   inline ::StringW get_LocalName();
 
-  /// @brief Method get_Name, addr 0x6710af4, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x66f7d6c, size 0x20, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_NameTable, addr 0x671194c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NameTable, addr 0x66f8bc4, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNameTable* get_NameTable();
 
-  /// @brief Method get_NamespaceURI, addr 0x6710b2c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_NamespaceURI, addr 0x66f7da4, size 0x18, virtual true, abstract: false, final false
   inline ::StringW get_NamespaceURI();
 
-  /// @brief Method get_NodeType, addr 0x6710adc, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_NodeType, addr 0x66f7d54, size 0x18, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNodeType get_NodeType();
 
-  /// @brief Method get_Prefix, addr 0x6710b44, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_Prefix, addr 0x66f7dbc, size 0x18, virtual true, abstract: false, final false
   inline ::StringW get_Prefix();
 
-  /// @brief Method get_QuoteChar, addr 0x6710bd8, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_QuoteChar, addr 0x66f7e50, size 0x20, virtual true, abstract: false, final false
   inline char16_t get_QuoteChar();
 
-  /// @brief Method get_ReadState, addr 0x6711818, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_ReadState, addr 0x66f8a90, size 0x20, virtual true, abstract: false, final false
   inline ::System::Xml::ReadState get_ReadState();
 
-  /// @brief Method get_Settings, addr 0x6710ac0, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_Settings, addr 0x66f7d38, size 0x1c, virtual true, abstract: false, final false
   inline ::System::Xml::XmlReaderSettings* get_Settings();
 
-  /// @brief Method get_Value, addr 0x6710b5c, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method get_Value, addr 0x66f7dd4, size 0x34, virtual true, abstract: false, final false
   inline ::StringW get_Value();
 
-  /// @brief Method get_XmlLang, addr 0x6710c18, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_XmlLang, addr 0x66f7e90, size 0x20, virtual true, abstract: false, final false
   inline ::StringW get_XmlLang();
 
-  /// @brief Method get_XmlSpace, addr 0x6710bf8, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_XmlSpace, addr 0x66f7e70, size 0x20, virtual true, abstract: false, final false
   inline ::System::Xml::XmlSpace get_XmlSpace();
 
   /// @brief Convert to "::System::Xml::IXmlLineInfo"
@@ -490,7 +490,7 @@ public:
   XsdCachingReader(XsdCachingReader const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11342 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11340 };
 
   /// @brief Field coreReader, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::XmlReader* ___coreReader;

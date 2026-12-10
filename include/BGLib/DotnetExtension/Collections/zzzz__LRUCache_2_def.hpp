@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BGLib/DotnetExtension/Collections/LRUCache_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -86,7 +86,7 @@ public:
   LRUCache_2_CacheElement(LRUCache_2_CacheElement const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21343 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21341 };
 
   /// @brief Field _key, offset: 0x10, size: 0x8, def value: None
   TKey ____key;
@@ -206,7 +206,7 @@ public:
   LRUCache_2(LRUCache_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21344 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21342 };
 
   /// [Nullable(new[] { 2, 1, 1 })]
   /// [CompilerGenerated]

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/TProfilingSampler_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__ProfilingSampler_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TProfilingSampler_1)
 namespace System::Collections::Generic {
 template <typename TKey, typename TValue> class Dictionary_2;
@@ -52,7 +52,7 @@ public:
   TProfilingSampler_1(TProfilingSampler_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8926 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8924 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Normal.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector3_def.hpp"
@@ -43,49 +43,49 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::ProBuilder::Normal>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::ProBuilder::Normal>*();
 
-  /// @brief Method Equals, addr 0x6b21588, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6b08800, size 0x94, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6b2161c, size 0xc8, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6b08894, size 0xc8, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::ProBuilder::Normal other);
 
-  /// @brief Method GetHashCode, addr 0x6b216e4, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6b0895c, size 0x64, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_bitangent, addr 0x6b21570, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_bitangent, addr 0x6b087e8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_bitangent();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_normal, addr 0x6b21540, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_normal, addr 0x6b087b8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_normal();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_tangent, addr 0x6b21558, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_tangent, addr 0x6b087d0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector4 get_tangent();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::ProBuilder::Normal>"
   constexpr ::System::IEquatable_1<::UnityEngine::ProBuilder::Normal>* i___System__IEquatable_1___UnityEngine__ProBuilder__Normal_();
 
-  /// @brief Method op_Equality, addr 0x6b21748, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6b089c0, size 0x30, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::ProBuilder::Normal a, ::UnityEngine::ProBuilder::Normal b);
 
-  /// @brief Method op_Inequality, addr 0x6b21778, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6b089f0, size 0x48, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::ProBuilder::Normal a, ::UnityEngine::ProBuilder::Normal b);
 
   /// [CompilerGenerated]
-  /// @brief Method set_bitangent, addr 0x6b2157c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_bitangent, addr 0x6b087f4, size 0xc, virtual false, abstract: false, final false
   inline void set_bitangent(::UnityEngine::Vector3 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_normal, addr 0x6b2154c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_normal, addr 0x6b087c4, size 0xc, virtual false, abstract: false, final false
   inline void set_normal(::UnityEngine::Vector3 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_tangent, addr 0x6b21564, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_tangent, addr 0x6b087dc, size 0xc, virtual false, abstract: false, final false
   inline void set_tangent(::UnityEngine::Vector4 value);
 
   // Ctor Parameters []
@@ -98,7 +98,7 @@ public:
   constexpr Normal(::UnityEngine::Vector3 _normal_k__BackingField, ::UnityEngine::Vector4 _tangent_k__BackingField, ::UnityEngine::Vector3 _bitangent_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17317 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17315 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };

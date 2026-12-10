@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/InstanceOcclusionTestSubviewSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -26,7 +26,7 @@ namespace UnityEngine::Rendering {
 struct CORDL_TYPE InstanceOcclusionTestSubviewSettings {
 public:
   // Declarations
-  /// @brief Method FromSpan, addr 0x6ca3e90, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method FromSpan, addr 0x6c8b108, size 0xb0, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::InstanceOcclusionTestSubviewSettings FromSpan(::System::ReadOnlySpan_1<::UnityEngine::Rendering::SubviewOcclusionTest> subviewOcclusionTests);
 
   // Ctor Parameters []
@@ -39,7 +39,7 @@ public:
   constexpr InstanceOcclusionTestSubviewSettings(int32_t testCount, int32_t occluderSubviewIndices, int32_t occluderSubviewMask, int32_t cullingSplitIndices, int32_t cullingSplitMask) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18317 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18315 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x14 };

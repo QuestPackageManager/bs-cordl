@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/MarkerList.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -58,52 +58,52 @@ public:
   /// @brief Convert operator to "::UnityEngine::ISerializationCallbackReceiver"
   constexpr operator ::UnityEngine::ISerializationCallbackReceiver*();
 
-  /// @brief Method Add, addr 0x6e21278, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6e084f0, size 0xf0, virtual false, abstract: false, final false
   inline void Add(::UnityEngine::ScriptableObject* item);
 
-  /// @brief Method BuildCache, addr 0x6e2bddc, size 0x2a0, virtual false, abstract: false, final false
+  /// @brief Method BuildCache, addr 0x6e13054, size 0x2a0, virtual false, abstract: false, final false
   inline void BuildCache();
 
-  /// @brief Method Clear, addr 0x6e211f8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6e08470, size 0x78, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Contains, addr 0x6e2c07c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x6e132f4, size 0x64, virtual false, abstract: false, final false
   inline bool Contains(::UnityEngine::ScriptableObject* item);
 
-  /// @brief Method CreateMarker, addr 0x6e1ffc4, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method CreateMarker, addr 0x6e0723c, size 0x2f8, virtual false, abstract: false, final false
   inline ::UnityEngine::Timeline::IMarker* CreateMarker(::System::Type* type, double_t time, ::UnityEngine::Timeline::TrackAsset* owner);
 
-  /// @brief Method GetMarkers, addr 0x6e204ac, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetMarkers, addr 0x6e07724, size 0x18, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::UnityEngine::Timeline::IMarker*>* GetMarkers();
 
-  /// @brief Method GetRawMarkerList, addr 0x6e2c0e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetRawMarkerList, addr 0x6e13358, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::ScriptableObject>>* GetRawMarkerList();
 
-  /// @brief Method HasNotifications, addr 0x6e246b4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method HasNotifications, addr 0x6e0b92c, size 0x18, virtual false, abstract: false, final false
   inline bool HasNotifications();
 
-  /// @brief Method Remove, addr 0x6e21398, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x6e08610, size 0xcc, virtual false, abstract: false, final false
   inline bool Remove(::UnityEngine::ScriptableObject* item, ::UnityEngine::Timeline::TimelineAsset* timelineAsset, ::UnityEngine::Playables::PlayableAsset* thingToDirty);
 
-  /// @brief Method Remove, addr 0x6e202c4, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x6e0753c, size 0x1e8, virtual false, abstract: false, final false
   inline bool Remove(::UnityEngine::Timeline::IMarker* item);
 
-  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize, addr 0x6e2c0ec, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize, addr 0x6e13364, size 0xc, virtual true, abstract: false, final true
   inline void UnityEngine_ISerializationCallbackReceiver_OnAfterDeserialize();
 
-  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize, addr 0x6e2c0e8, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize, addr 0x6e13360, size 0x4, virtual true, abstract: false, final true
   inline void UnityEngine_ISerializationCallbackReceiver_OnBeforeSerialize();
 
-  /// @brief Method .ctor, addr 0x6e246cc, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e0b944, size 0xd8, virtual false, abstract: false, final false
   inline void _ctor(int32_t capacity);
 
-  /// @brief Method get_Count, addr 0x6e204c4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_Count, addr 0x6e0773c, size 0x58, virtual false, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_Item, addr 0x6e20524, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6e0779c, size 0x6c, virtual false, abstract: false, final false
   inline ::UnityEngine::Timeline::IMarker* get_Item(int32_t idx);
 
-  /// @brief Method get_markers, addr 0x6e2bdc4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_markers, addr 0x6e1303c, size 0x18, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::Timeline::IMarker*>* get_markers();
 
   /// @brief Convert to "::UnityEngine::ISerializationCallbackReceiver"
@@ -120,7 +120,7 @@ public:
                        bool m_CacheDirty, bool m_HasNotifications) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19362 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19360 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRVirtualKeyboardHandInputHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -23,12 +23,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE OVRVirtualKeyboardHandInputHandler : public ::UnityEngine::MonoBehaviour {
 public:
   // Declarations
-  /// @brief Method Awake, addr 0x6344434, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x632b6a0, size 0x5c, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::OVRVirtualKeyboardHandInputHandler* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6344490, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x632b6fc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -46,7 +46,7 @@ public:
   OVRVirtualKeyboardHandInputHandler(OVRVirtualKeyboardHandInputHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7942 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7940 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

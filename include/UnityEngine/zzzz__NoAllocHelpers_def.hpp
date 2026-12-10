@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/NoAllocHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NoAllocHelpers)
 namespace System::Collections::Generic {
@@ -88,7 +88,7 @@ public:
   NoAllocHelpers_ListPrivateFieldAccess_1(NoAllocHelpers_ListPrivateFieldAccess_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9948 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9946 };
 
   /// @brief Field _items, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<T> ____items;
@@ -123,7 +123,7 @@ public:
   template <typename T> static inline ::ArrayW<T> ExtractArrayFromList(::System::Collections::Generic::List_1<T>* list);
 
   /// [RequiredByNativeCode]
-  /// @brief Method PrepareListForNativeFill, addr 0x6f7e4a4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method PrepareListForNativeFill, addr 0x6f6571c, size 0xc0, virtual false, abstract: false, final false
   static inline ::System::Array* PrepareListForNativeFill(::System::Object* list, ::System::Type* elementType, int32_t newSize);
 
   /// @brief Method ResetListContents, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -132,7 +132,7 @@ public:
   /// @brief Method ResetListSize, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline void ResetListSize(::System::Collections::Generic::List_1<T>* list, int32_t size);
 
-  /// @brief Method SafeLength, addr 0x6f7e494, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SafeLength, addr 0x6f6570c, size 0x10, virtual false, abstract: false, final false
   static inline int32_t SafeLength(::System::Array* values);
 
   /// @brief Method SafeLength, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -153,7 +153,7 @@ public:
   NoAllocHelpers(NoAllocHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9949 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9947 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

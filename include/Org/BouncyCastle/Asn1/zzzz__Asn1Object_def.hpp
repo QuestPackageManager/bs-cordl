@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Asn1Object.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Asn1Object)
 namespace Org::BouncyCastle::Asn1 {
@@ -33,27 +33,27 @@ public:
   /// @brief Method Asn1GetHashCode, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline int32_t Asn1GetHashCode();
 
-  /// @brief Method CallAsn1Equals, addr 0x35f6414, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method CallAsn1Equals, addr 0x35e0c2c, size 0xc, virtual false, abstract: false, final false
   inline bool CallAsn1Equals(::Org::BouncyCastle::Asn1::Asn1Object* obj);
 
-  /// @brief Method CallAsn1GetHashCode, addr 0x35f62f0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method CallAsn1GetHashCode, addr 0x35e0b08, size 0xc, virtual false, abstract: false, final false
   inline int32_t CallAsn1GetHashCode();
 
   /// @brief Method Encode, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void Encode(::Org::BouncyCastle::Asn1::DerOutputStream* derOut);
 
-  /// @brief Method FromByteArray, addr 0x35fce6c, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method FromByteArray, addr 0x35e7684, size 0x228, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Asn1Object* FromByteArray(::ArrayW<uint8_t> data);
 
-  /// @brief Method FromStream, addr 0x35fd094, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method FromStream, addr 0x35e78ac, size 0x138, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Asn1Object* FromStream(::System::IO::Stream* inStr);
 
   static inline ::Org::BouncyCastle::Asn1::Asn1Object* New_ctor();
 
-  /// @brief Method ToAsn1Object, addr 0x35fd1cc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method ToAsn1Object, addr 0x35e79e4, size 0x4, virtual true, abstract: false, final true
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
-  /// @brief Method .ctor, addr 0x35fd1d0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35e79e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

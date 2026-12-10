@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/Utility/VFXMultiplePositionBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/VFX/Utility/zzzz__VFXBinderBase_def.hpp"
 #include "UnityEngine/zzzz__GameObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(VFXMultiplePositionBinder)
 namespace UnityEngine::VFX::Utility {
@@ -52,21 +52,21 @@ public:
   /// @brief Field positionMap, offset 0x48, size 0x8
   __declspec(property(get = __cordl_internal_get_positionMap, put = __cordl_internal_set_positionMap)) ::UnityW<::UnityEngine::Texture2D> positionMap;
 
-  /// @brief Method IsValid, addr 0x6e6115c, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method IsValid, addr 0x6e483d4, size 0x74, virtual true, abstract: false, final false
   inline bool IsValid(::UnityEngine::VFX::VisualEffect* component);
 
   static inline ::UnityEngine::VFX::Utility::VFXMultiplePositionBinder* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x6e60b8c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6e47e04, size 0x18, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method ToString, addr 0x6e61288, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6e48500, size 0x98, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method UpdateBinding, addr 0x6e611d0, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method UpdateBinding, addr 0x6e48448, size 0xb8, virtual true, abstract: false, final false
   inline void UpdateBinding(::UnityEngine::VFX::VisualEffect* component);
 
-  /// @brief Method UpdateTexture, addr 0x6e60c90, size 0x4cc, virtual false, abstract: false, final false
+  /// @brief Method UpdateTexture, addr 0x6e47f08, size 0x4cc, virtual false, abstract: false, final false
   inline void UpdateTexture();
 
   constexpr bool const& __cordl_internal_get_EveryFrame() const;
@@ -105,7 +105,7 @@ public:
 
   constexpr void __cordl_internal_set_positionMap(::UnityW<::UnityEngine::Texture2D> value);
 
-  /// @brief Method .ctor, addr 0x6e61320, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e48598, size 0x88, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -123,7 +123,7 @@ public:
   VFXMultiplePositionBinder(VFXMultiplePositionBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20325 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20323 };
 
   /// [VFXPropertyBinding(new[] { "UnityEngine.Texture2D" })]
   /// [FormerlySerializedAs("PositionMapParameter")]

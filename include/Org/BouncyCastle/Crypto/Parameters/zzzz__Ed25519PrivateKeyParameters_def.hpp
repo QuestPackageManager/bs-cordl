@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Parameters/Ed25519PrivateKeyParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Crypto/zzzz__AsymmetricKeyParameter_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Ed25519PrivateKeyParameters)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -45,13 +45,13 @@ public:
   /// @brief Field data, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_data, put = __cordl_internal_set_data)) ::ArrayW<uint8_t> data;
 
-  /// @brief Method Encode, addr 0x36c169c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x36abeb4, size 0x88, virtual false, abstract: false, final false
   inline void Encode(::ArrayW<uint8_t> buf, int32_t off);
 
-  /// @brief Method GeneratePublicKey, addr 0x36c1784, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method GeneratePublicKey, addr 0x36abf9c, size 0x16c, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Parameters::Ed25519PublicKeyParameters* GeneratePublicKey();
 
-  /// @brief Method GetEncoded, addr 0x36c1724, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetEncoded, addr 0x36abf3c, size 0x60, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEncoded();
 
   static inline ::Org::BouncyCastle::Crypto::Parameters::Ed25519PrivateKeyParameters* New_ctor(::ArrayW<uint8_t> buf, int32_t off);
@@ -60,12 +60,12 @@ public:
 
   static inline ::Org::BouncyCastle::Crypto::Parameters::Ed25519PrivateKeyParameters* New_ctor(::Org::BouncyCastle::Security::SecureRandom* random);
 
-  /// @brief Method Sign, addr 0x36c19c8, size 0x27c, virtual false, abstract: false, final false
+  /// @brief Method Sign, addr 0x36ac1e0, size 0x27c, virtual false, abstract: false, final false
   inline void Sign(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_Algorithm algorithm, ::ArrayW<uint8_t> ctx, ::ArrayW<uint8_t> msg, int32_t msgOff, int32_t msgLen, ::ArrayW<uint8_t> sig,
                    int32_t sigOff);
 
   /// [Obsolete("Use overload that doesn\'t take a public key")]
-  /// @brief Method Sign, addr 0x36c19a8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Sign, addr 0x36ac1c0, size 0x20, virtual false, abstract: false, final false
   inline void Sign(::Org::BouncyCastle::Math::EC::Rfc8032::Ed25519_Algorithm algorithm, ::Org::BouncyCastle::Crypto::Parameters::Ed25519PublicKeyParameters* publicKey, ::ArrayW<uint8_t> ctx,
                    ::ArrayW<uint8_t> msg, int32_t msgOff, int32_t msgLen, ::ArrayW<uint8_t> sig, int32_t sigOff);
 
@@ -81,13 +81,13 @@ public:
 
   constexpr void __cordl_internal_set_data(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x36c14dc, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36abcf4, size 0xbc, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> buf, int32_t off);
 
-  /// @brief Method .ctor, addr 0x36c1598, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36abdb0, size 0x104, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* input);
 
-  /// @brief Method .ctor, addr 0x36c1400, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36abc18, size 0xdc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Security::SecureRandom* random);
 
   static inline int32_t getStaticF_KeySize();

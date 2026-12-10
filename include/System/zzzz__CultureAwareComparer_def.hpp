@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/CultureAwareComparer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Globalization/zzzz__CompareOptions_def.hpp"
 #include "System/zzzz__StringComparer_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CultureAwareComparer)
 namespace System::Globalization {
@@ -52,22 +52,22 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method Compare, addr 0x60b4a38, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method Compare, addr 0x609bca4, size 0x4c, virtual true, abstract: false, final false
   inline int32_t Compare(::StringW x, ::StringW y);
 
-  /// @brief Method Equals, addr 0x60b4b48, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x609bdb4, size 0xa0, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x60b4a84, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x609bcf0, size 0x54, virtual true, abstract: false, final false
   inline bool Equals(::StringW x, ::StringW y);
 
-  /// @brief Method GetHashCode, addr 0x60b4be8, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x609be54, size 0x34, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetHashCode, addr 0x60b4ad8, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x609bd44, size 0x70, virtual true, abstract: false, final false
   inline int32_t GetHashCode(::StringW obj);
 
-  /// @brief Method GetObjectData, addr 0x60b4c1c, size 0xf0, virtual true, abstract: false, final true
+  /// @brief Method GetObjectData, addr 0x609be88, size 0xf0, virtual true, abstract: false, final true
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::CultureAwareComparer* New_ctor(::System::Globalization::CompareInfo* compareInfo, ::System::Globalization::CompareOptions options);
@@ -88,13 +88,13 @@ public:
 
   constexpr void __cordl_internal_set__options(::System::Globalization::CompareOptions value);
 
-  /// @brief Method .ctor, addr 0x60b474c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x609b9b8, size 0xd8, virtual false, abstract: false, final false
   inline void _ctor(::System::Globalization::CompareInfo* compareInfo, ::System::Globalization::CompareOptions options);
 
-  /// @brief Method .ctor, addr 0x60b4334, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x609b5a0, size 0x44, virtual false, abstract: false, final false
   inline void _ctor(::System::Globalization::CultureInfo* culture, ::System::Globalization::CompareOptions options);
 
-  /// @brief Method .ctor, addr 0x60b4824, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x609ba90, size 0x214, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"

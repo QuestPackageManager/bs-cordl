@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Video/VideoClip.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(VideoClip)
@@ -51,88 +51,88 @@ public:
 
   __declspec(property(get = get_width)) uint32_t width;
 
-  /// @brief Method GetAudioChannelCount, addr 0x7309cd4, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetAudioChannelCount, addr 0x72f0f58, size 0x90, virtual false, abstract: false, final false
   inline uint16_t GetAudioChannelCount(uint16_t audioTrackIdx);
 
-  /// @brief Method GetAudioChannelCount_Injected, addr 0x7309d64, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetAudioChannelCount_Injected, addr 0x72f0fe8, size 0x44, virtual false, abstract: false, final false
   static inline uint16_t GetAudioChannelCount_Injected(::System::IntPtr _unity_self, uint16_t audioTrackIdx);
 
-  /// @brief Method GetAudioLanguage, addr 0x7309e7c, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method GetAudioLanguage, addr 0x72f1100, size 0x140, virtual false, abstract: false, final false
   inline ::StringW GetAudioLanguage(uint16_t audioTrackIdx);
 
-  /// @brief Method GetAudioLanguage_Injected, addr 0x7309fbc, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetAudioLanguage_Injected, addr 0x72f1240, size 0x54, virtual false, abstract: false, final false
   static inline void GetAudioLanguage_Injected(::System::IntPtr _unity_self, uint16_t audioTrackIdx, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> ret);
 
-  /// @brief Method GetAudioSampleRate, addr 0x7309da8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetAudioSampleRate, addr 0x72f102c, size 0x90, virtual false, abstract: false, final false
   inline uint32_t GetAudioSampleRate(uint16_t audioTrackIdx);
 
-  /// @brief Method GetAudioSampleRate_Injected, addr 0x7309e38, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetAudioSampleRate_Injected, addr 0x72f10bc, size 0x44, virtual false, abstract: false, final false
   static inline uint32_t GetAudioSampleRate_Injected(::System::IntPtr _unity_self, uint16_t audioTrackIdx);
 
   static inline ::UnityEngine::Video::VideoClip* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7309468, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72f06ec, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_audioTrackCount, addr 0x7309c18, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_audioTrackCount, addr 0x72f0e9c, size 0x80, virtual false, abstract: false, final false
   inline uint16_t get_audioTrackCount();
 
-  /// @brief Method get_audioTrackCount_Injected, addr 0x7309c98, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_audioTrackCount_Injected, addr 0x72f0f1c, size 0x3c, virtual false, abstract: false, final false
   static inline uint16_t get_audioTrackCount_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_frameCount, addr 0x7309638, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_frameCount, addr 0x72f08bc, size 0x80, virtual false, abstract: false, final false
   inline uint64_t get_frameCount();
 
-  /// @brief Method get_frameCount_Injected, addr 0x73096b8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_frameCount_Injected, addr 0x72f093c, size 0x3c, virtual false, abstract: false, final false
   static inline uint64_t get_frameCount_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_frameRate, addr 0x73096f4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_frameRate, addr 0x72f0978, size 0x80, virtual false, abstract: false, final false
   inline double_t get_frameRate();
 
-  /// @brief Method get_frameRate_Injected, addr 0x7309774, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_frameRate_Injected, addr 0x72f09f8, size 0x3c, virtual false, abstract: false, final false
   static inline double_t get_frameRate_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_height, addr 0x7309928, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_height, addr 0x72f0bac, size 0x80, virtual false, abstract: false, final false
   inline uint32_t get_height();
 
-  /// @brief Method get_height_Injected, addr 0x73099a8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_height_Injected, addr 0x72f0c2c, size 0x3c, virtual false, abstract: false, final false
   static inline uint32_t get_height_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_length, addr 0x73097b0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_length, addr 0x72f0a34, size 0x80, virtual false, abstract: false, final false
   inline double_t get_length();
 
-  /// @brief Method get_length_Injected, addr 0x7309830, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_length_Injected, addr 0x72f0ab4, size 0x3c, virtual false, abstract: false, final false
   static inline double_t get_length_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_originalPath, addr 0x73094c0, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method get_originalPath, addr 0x72f0744, size 0x134, virtual false, abstract: false, final false
   inline ::StringW get_originalPath();
 
-  /// @brief Method get_originalPath_Injected, addr 0x73095f4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_originalPath_Injected, addr 0x72f0878, size 0x44, virtual false, abstract: false, final false
   static inline void get_originalPath_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> ret);
 
-  /// @brief Method get_pixelAspectRatioDenominator, addr 0x7309aa0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_pixelAspectRatioDenominator, addr 0x72f0d24, size 0x80, virtual false, abstract: false, final false
   inline uint32_t get_pixelAspectRatioDenominator();
 
-  /// @brief Method get_pixelAspectRatioDenominator_Injected, addr 0x7309b20, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_pixelAspectRatioDenominator_Injected, addr 0x72f0da4, size 0x3c, virtual false, abstract: false, final false
   static inline uint32_t get_pixelAspectRatioDenominator_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_pixelAspectRatioNumerator, addr 0x73099e4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_pixelAspectRatioNumerator, addr 0x72f0c68, size 0x80, virtual false, abstract: false, final false
   inline uint32_t get_pixelAspectRatioNumerator();
 
-  /// @brief Method get_pixelAspectRatioNumerator_Injected, addr 0x7309a64, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_pixelAspectRatioNumerator_Injected, addr 0x72f0ce8, size 0x3c, virtual false, abstract: false, final false
   static inline uint32_t get_pixelAspectRatioNumerator_Injected(::System::IntPtr _unity_self);
 
   /// [NativeName("IssRGB")]
-  /// @brief Method get_sRGB, addr 0x7309b5c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_sRGB, addr 0x72f0de0, size 0x80, virtual false, abstract: false, final false
   inline bool get_sRGB();
 
-  /// @brief Method get_sRGB_Injected, addr 0x7309bdc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_sRGB_Injected, addr 0x72f0e60, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_sRGB_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_width, addr 0x730986c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_width, addr 0x72f0af0, size 0x80, virtual false, abstract: false, final false
   inline uint32_t get_width();
 
-  /// @brief Method get_width_Injected, addr 0x73098ec, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_width_Injected, addr 0x72f0b70, size 0x3c, virtual false, abstract: false, final false
   static inline uint32_t get_width_Injected(::System::IntPtr _unity_self);
 
 protected:
@@ -150,7 +150,7 @@ public:
   VideoClip(VideoClip const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23276 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23192 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

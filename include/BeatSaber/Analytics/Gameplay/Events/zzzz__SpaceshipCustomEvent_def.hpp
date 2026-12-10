@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Gameplay/Events/SpaceshipCustomEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/Analytics/Gameplay/Events/zzzz__SpaceshipUserEventBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SpaceshipCustomEvent)
 namespace OSCE::Analytics {
 class AnalyticsManager;
@@ -35,7 +35,7 @@ public:
   __declspec(property(get = __cordl_internal_get_payload, put = __cordl_internal_set_payload)) ::StringW payload;
 
   /// [NullableContext(1)]
-  /// @brief Method ApplyBasicFields, addr 0x35045e0, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ApplyBasicFields, addr 0x34f7de8, size 0x1c, virtual true, abstract: false, final false
   inline void ApplyBasicFields(::OSCE::Analytics::AnalyticsManager* manager);
 
   static inline ::BeatSaber::Analytics::Gameplay::Events::SpaceshipCustomEvent* New_ctor();
@@ -58,7 +58,7 @@ public:
 
   constexpr void __cordl_internal_set_payload(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3502b94, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34f639c, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -76,7 +76,7 @@ public:
   SpaceshipCustomEvent(SpaceshipCustomEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22902 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22818 };
 
   /// @brief Field build_version, offset: 0x68, size: 0x8, def value: None
   ::StringW ___build_version;

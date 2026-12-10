@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/Rfc7748/X448Field.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X448Field)
 // Forward declare root types
@@ -22,108 +22,108 @@ namespace Org::BouncyCastle::Math::EC::Rfc7748 {
 class CORDL_TYPE X448Field : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Add, addr 0x37c594c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x37b0164, size 0x70, virtual false, abstract: false, final false
   static inline void Add(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> y, ::ArrayW<uint32_t> z);
 
-  /// @brief Method AddOne, addr 0x37c71b4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method AddOne, addr 0x37b19cc, size 0x2c, virtual false, abstract: false, final false
   static inline void AddOne(::ArrayW<uint32_t> z);
 
-  /// @brief Method AddOne, addr 0x37c71e0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method AddOne, addr 0x37b19f8, size 0x34, virtual false, abstract: false, final false
   static inline void AddOne(::ArrayW<uint32_t> z, int32_t zOff);
 
-  /// @brief Method CMov, addr 0x37c7390, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method CMov, addr 0x37b1ba8, size 0x88, virtual false, abstract: false, final false
   static inline void CMov(int32_t cond, ::ArrayW<uint32_t> x, int32_t xOff, ::ArrayW<uint32_t> z, int32_t zOff);
 
-  /// @brief Method CNegate, addr 0x37c7418, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method CNegate, addr 0x37b1c30, size 0x44, virtual false, abstract: false, final false
   static inline void CNegate(int32_t negate, ::ArrayW<uint32_t> z);
 
-  /// @brief Method CSwap, addr 0x37c7018, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method CSwap, addr 0x37b1830, size 0x70, virtual false, abstract: false, final false
   static inline void CSwap(int32_t swap, ::ArrayW<uint32_t> a, ::ArrayW<uint32_t> b);
 
-  /// @brief Method Carry, addr 0x37c7214, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method Carry, addr 0x37b1a2c, size 0x17c, virtual false, abstract: false, final false
   static inline void Carry(::ArrayW<uint32_t> z);
 
-  /// @brief Method Copy, addr 0x37c6fa0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Copy, addr 0x37b17b8, size 0x78, virtual false, abstract: false, final false
   static inline void Copy(::ArrayW<uint32_t> x, int32_t xOff, ::ArrayW<uint32_t> z, int32_t zOff);
 
-  /// @brief Method Create, addr 0x37c5904, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x37b011c, size 0x48, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> Create();
 
-  /// @brief Method Decode, addr 0x37c6ef0, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Decode, addr 0x37b1708, size 0xb0, virtual false, abstract: false, final false
   static inline void Decode(::ArrayW<uint8_t> x, int32_t xOff, ::ArrayW<uint32_t> z);
 
-  /// @brief Method Decode24, addr 0x37c74d8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Decode24, addr 0x37b1cf0, size 0x54, virtual false, abstract: false, final false
   static inline uint32_t Decode24(::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method Decode32, addr 0x37c752c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Decode32, addr 0x37b1d44, size 0x68, virtual false, abstract: false, final false
   static inline uint32_t Decode32(::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method Decode56, addr 0x37c745c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Decode56, addr 0x37b1c74, size 0x7c, virtual false, abstract: false, final false
   static inline void Decode56(::ArrayW<uint8_t> bs, int32_t off, ::ArrayW<uint32_t> z, int32_t zOff);
 
-  /// @brief Method Encode, addr 0x37c70f4, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x37b190c, size 0xb8, virtual false, abstract: false, final false
   static inline void Encode(::ArrayW<uint32_t> x, ::ArrayW<uint8_t> z, int32_t zOff);
 
-  /// @brief Method Encode24, addr 0x37c75fc, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Encode24, addr 0x37b1e14, size 0x64, virtual false, abstract: false, final false
   static inline void Encode24(uint32_t n, ::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method Encode32, addr 0x37c7660, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Encode32, addr 0x37b1e78, size 0x80, virtual false, abstract: false, final false
   static inline void Encode32(uint32_t n, ::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method Encode56, addr 0x37c7594, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Encode56, addr 0x37b1dac, size 0x68, virtual false, abstract: false, final false
   static inline void Encode56(::ArrayW<uint32_t> x, int32_t xOff, ::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method Inv, addr 0x37c7088, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Inv, addr 0x37b18a0, size 0x4c, virtual false, abstract: false, final false
   static inline void Inv(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> z);
 
-  /// @brief Method IsZero, addr 0x37c7918, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method IsZero, addr 0x37b2130, size 0x68, virtual false, abstract: false, final false
   static inline int32_t IsZero(::ArrayW<uint32_t> x);
 
-  /// @brief Method IsZeroVar, addr 0x37c7980, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method IsZeroVar, addr 0x37b2198, size 0x18, virtual false, abstract: false, final false
   static inline bool IsZeroVar(::ArrayW<uint32_t> x);
 
-  /// @brief Method Mul, addr 0x37c631c, size 0x988, virtual false, abstract: false, final false
+  /// @brief Method Mul, addr 0x37b0b34, size 0x988, virtual false, abstract: false, final false
   static inline void Mul(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> y, ::ArrayW<uint32_t> z);
 
-  /// @brief Method Mul, addr 0x37c6ca4, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method Mul, addr 0x37b14bc, size 0x1f8, virtual false, abstract: false, final false
   static inline void Mul(::ArrayW<uint32_t> x, uint32_t y, ::ArrayW<uint32_t> z);
 
-  /// @brief Method Negate, addr 0x37c7998, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Negate, addr 0x37b21b0, size 0x28, virtual false, abstract: false, final false
   static inline void Negate(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> z);
 
   static inline ::Org::BouncyCastle::Math::EC::Rfc7748::X448Field* New_ctor();
 
-  /// @brief Method Normalize, addr 0x37c70d4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Normalize, addr 0x37b18ec, size 0x20, virtual false, abstract: false, final false
   static inline void Normalize(::ArrayW<uint32_t> z);
 
-  /// @brief Method One, addr 0x37c7a58, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method One, addr 0x37b2270, size 0x50, virtual false, abstract: false, final false
   static inline void One(::ArrayW<uint32_t> z);
 
-  /// @brief Method PowPm3d4, addr 0x37c76e0, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method PowPm3d4, addr 0x37b1ef8, size 0x1f0, virtual false, abstract: false, final false
   static inline void PowPm3d4(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> z);
 
-  /// @brief Method Reduce, addr 0x37c79c0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Reduce, addr 0x37b21d8, size 0x98, virtual false, abstract: false, final false
   static inline void Reduce(::ArrayW<uint32_t> z, int32_t x);
 
-  /// @brief Method Sqr, addr 0x37c78d0, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method Sqr, addr 0x37b20e8, size 0x48, virtual false, abstract: false, final false
   static inline void Sqr(::ArrayW<uint32_t> x, int32_t n, ::ArrayW<uint32_t> z);
 
-  /// @brief Method Sqr, addr 0x37c5d30, size 0x5ec, virtual false, abstract: false, final false
+  /// @brief Method Sqr, addr 0x37b0548, size 0x5ec, virtual false, abstract: false, final false
   static inline void Sqr(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> z);
 
-  /// @brief Method SqrtRatioVar, addr 0x37c7aa8, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method SqrtRatioVar, addr 0x37b22c0, size 0x134, virtual false, abstract: false, final false
   static inline bool SqrtRatioVar(::ArrayW<uint32_t> u, ::ArrayW<uint32_t> v, ::ArrayW<uint32_t> z);
 
-  /// @brief Method Sub, addr 0x37c59bc, size 0x374, virtual false, abstract: false, final false
+  /// @brief Method Sub, addr 0x37b01d4, size 0x374, virtual false, abstract: false, final false
   static inline void Sub(::ArrayW<uint32_t> x, ::ArrayW<uint32_t> y, ::ArrayW<uint32_t> z);
 
-  /// @brief Method SubOne, addr 0x37c7bdc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method SubOne, addr 0x37b23f4, size 0x3c, virtual false, abstract: false, final false
   static inline void SubOne(::ArrayW<uint32_t> z);
 
-  /// @brief Method Zero, addr 0x37c7c18, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method Zero, addr 0x37b2430, size 0x40, virtual false, abstract: false, final false
   static inline void Zero(::ArrayW<uint32_t> z);
 
-  /// @brief Method .ctor, addr 0x37c71b0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37b19c8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

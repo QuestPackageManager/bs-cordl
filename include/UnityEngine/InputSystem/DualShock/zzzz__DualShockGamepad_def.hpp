@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/DualShock/DualShockGamepad.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/HID/zzzz__HID_def.hpp"
@@ -118,18 +118,18 @@ public:
   /// @brief Convert operator to "::UnityEngine::InputSystem::Haptics::IHaptics"
   constexpr operator ::UnityEngine::InputSystem::Haptics::IHaptics*() noexcept;
 
-  /// @brief Method FinishSetup, addr 0x6a15484, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x69fc6fc, size 0xf4, virtual true, abstract: false, final false
   inline void FinishSetup();
 
-  /// @brief Method MakeCurrent, addr 0x6a15364, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method MakeCurrent, addr 0x69fc5dc, size 0x88, virtual true, abstract: false, final false
   inline void MakeCurrent();
 
   static inline ::UnityEngine::InputSystem::DualShock::DualShockGamepad* New_ctor();
 
-  /// @brief Method OnRemoved, addr 0x6a153ec, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method OnRemoved, addr 0x69fc664, size 0x98, virtual true, abstract: false, final false
   inline void OnRemoved();
 
-  /// @brief Method SetLightBarColor, addr 0x6a15578, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetLightBarColor, addr 0x69fc7f0, size 0x4, virtual true, abstract: false, final false
   inline void SetLightBarColor(::UnityEngine::Color color);
 
   constexpr ::UnityEngine::InputSystem::Controls::ButtonControl* const& __cordl_internal_get__L1_k__BackingField() const;
@@ -192,53 +192,53 @@ public:
 
   constexpr void __cordl_internal_set__touchpadButton_k__BackingField(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
-  /// @brief Method .ctor, addr 0x6a1557c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69fc7f4, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputSystem::DualShock::DualShockGamepad* getStaticF__current_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_L1, addr 0x6a15240, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_L1, addr 0x69fc4b8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_L1();
 
   /// [CompilerGenerated]
-  /// @brief Method get_L2, addr 0x6a15260, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_L2, addr 0x69fc4d8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_L2();
 
   /// [CompilerGenerated]
-  /// @brief Method get_L3, addr 0x6a15280, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_L3, addr 0x69fc4f8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_L3();
 
   /// [CompilerGenerated]
-  /// @brief Method get_R1, addr 0x6a15250, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_R1, addr 0x69fc4c8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_R1();
 
   /// [CompilerGenerated]
-  /// @brief Method get_R2, addr 0x6a15270, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_R2, addr 0x69fc4e8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_R2();
 
   /// [CompilerGenerated]
-  /// @brief Method get_R3, addr 0x6a15290, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_R3, addr 0x69fc508, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_R3();
 
   /// [CompilerGenerated]
-  /// @brief Method get_current, addr 0x6a152a0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_current, addr 0x69fc518, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::DualShock::DualShockGamepad* get_current();
 
   /// [CompilerGenerated]
-  /// @brief Method get_hidDescriptor, addr 0x6a1533c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_hidDescriptor, addr 0x69fc5b4, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::HID::HID_HIDDeviceDescriptor get_hidDescriptor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_optionsButton, addr 0x6a15220, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_optionsButton, addr 0x69fc498, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_optionsButton();
 
   /// [CompilerGenerated]
-  /// @brief Method get_shareButton, addr 0x6a15230, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_shareButton, addr 0x69fc4a8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_shareButton();
 
   /// [CompilerGenerated]
-  /// @brief Method get_touchpadButton, addr 0x6a15210, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_touchpadButton, addr 0x69fc488, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_touchpadButton();
 
   /// @brief Convert to "::UnityEngine::InputSystem::DualShock::IDualShockHaptics"
@@ -253,47 +253,47 @@ public:
   static inline void setStaticF__current_k__BackingField(::UnityEngine::InputSystem::DualShock::DualShockGamepad* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_L1, addr 0x6a15248, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_L1, addr 0x69fc4c0, size 0x8, virtual false, abstract: false, final false
   inline void set_L1(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_L2, addr 0x6a15268, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_L2, addr 0x69fc4e0, size 0x8, virtual false, abstract: false, final false
   inline void set_L2(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_L3, addr 0x6a15288, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_L3, addr 0x69fc500, size 0x8, virtual false, abstract: false, final false
   inline void set_L3(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_R1, addr 0x6a15258, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_R1, addr 0x69fc4d0, size 0x8, virtual false, abstract: false, final false
   inline void set_R1(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_R2, addr 0x6a15278, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_R2, addr 0x69fc4f0, size 0x8, virtual false, abstract: false, final false
   inline void set_R2(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_R3, addr 0x6a15298, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_R3, addr 0x69fc510, size 0x8, virtual false, abstract: false, final false
   inline void set_R3(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_current, addr 0x6a152ec, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_current, addr 0x69fc564, size 0x50, virtual false, abstract: false, final false
   static inline void set_current(::UnityEngine::InputSystem::DualShock::DualShockGamepad* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_hidDescriptor, addr 0x6a15350, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_hidDescriptor, addr 0x69fc5c8, size 0x14, virtual false, abstract: false, final false
   inline void set_hidDescriptor(::UnityEngine::InputSystem::HID::HID_HIDDeviceDescriptor value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_optionsButton, addr 0x6a15228, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_optionsButton, addr 0x69fc4a0, size 0x8, virtual false, abstract: false, final false
   inline void set_optionsButton(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_shareButton, addr 0x6a15238, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_shareButton, addr 0x69fc4b0, size 0x8, virtual false, abstract: false, final false
   inline void set_shareButton(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_touchpadButton, addr 0x6a15218, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_touchpadButton, addr 0x69fc490, size 0x8, virtual false, abstract: false, final false
   inline void set_touchpadButton(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
 protected:
@@ -311,7 +311,7 @@ public:
   DualShockGamepad(DualShockGamepad const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10886 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10884 };
 
   /// [CompilerGenerated]
   /// @brief Field <touchpadButton>k__BackingField, offset: 0x208, size: 0x8, def value: None

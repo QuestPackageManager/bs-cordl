@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/TrackColorAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -38,10 +38,10 @@ public:
 
   constexpr void __cordl_internal_set_m_Color(::UnityEngine::Color value);
 
-  /// @brief Method .ctor, addr 0x6e24e40, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e0c0b8, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(float_t r, float_t g, float_t b);
 
-  /// @brief Method get_color, addr 0x6e24e34, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_color, addr 0x6e0c0ac, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_color();
 
 protected:
@@ -59,7 +59,7 @@ public:
   TrackColorAttribute(TrackColorAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19336 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19334 };
 
   /// @brief Field m_Color, offset: 0x10, size: 0x10, def value: None
   ::UnityEngine::Color ___m_Color;

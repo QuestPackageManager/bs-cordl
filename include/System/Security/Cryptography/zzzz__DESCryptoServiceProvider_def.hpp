@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/DESCryptoServiceProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__DES_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DESCryptoServiceProvider)
 namespace System::Security::Cryptography {
@@ -25,21 +25,21 @@ namespace System::Security::Cryptography {
 class CORDL_TYPE DESCryptoServiceProvider : public ::System::Security::Cryptography::DES {
 public:
   // Declarations
-  /// @brief Method CreateDecryptor, addr 0x5f4ea38, size 0x130, virtual true, abstract: false, final false
+  /// @brief Method CreateDecryptor, addr 0x5f35ca4, size 0x130, virtual true, abstract: false, final false
   inline ::System::Security::Cryptography::ICryptoTransform* CreateDecryptor(::ArrayW<uint8_t> rgbKey, ::ArrayW<uint8_t> rgbIV);
 
-  /// @brief Method CreateEncryptor, addr 0x5f4e908, size 0x130, virtual true, abstract: false, final false
+  /// @brief Method CreateEncryptor, addr 0x5f35b74, size 0x130, virtual true, abstract: false, final false
   inline ::System::Security::Cryptography::ICryptoTransform* CreateEncryptor(::ArrayW<uint8_t> rgbKey, ::ArrayW<uint8_t> rgbIV);
 
-  /// @brief Method GenerateIV, addr 0x5f4ec54, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method GenerateIV, addr 0x5f35ec0, size 0x70, virtual true, abstract: false, final false
   inline void GenerateIV();
 
-  /// @brief Method GenerateKey, addr 0x5f4eb68, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method GenerateKey, addr 0x5f35dd4, size 0xec, virtual true, abstract: false, final false
   inline void GenerateKey();
 
   static inline ::System::Security::Cryptography::DESCryptoServiceProvider* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5f4e6e4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f35950, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

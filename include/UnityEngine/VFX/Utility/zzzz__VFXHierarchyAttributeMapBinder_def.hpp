@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/Utility/VFXHierarchyAttributeMapBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/VFX/Utility/zzzz__VFXBinderBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -86,7 +86,7 @@ public:
   static ::UnityEngine::VFX::Utility::VFXHierarchyAttributeMapBinder_RadiusMode const Interpolate;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20315 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20313 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -119,7 +119,7 @@ public:
   constexpr VFXHierarchyAttributeMapBinder_Bone(::UnityW<::UnityEngine::Transform> source, float_t sourceRadius, ::UnityW<::UnityEngine::Transform> target, float_t targetRadius) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20316 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20314 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -200,30 +200,30 @@ public:
   /// @brief Field targetPosition, offset 0x68, size 0x8
   __declspec(property(get = __cordl_internal_get_targetPosition, put = __cordl_internal_set_targetPosition)) ::UnityW<::UnityEngine::Texture2D> targetPosition;
 
-  /// @brief Method ChildrenOf, addr 0x6e5dfec, size 0x470, virtual false, abstract: false, final false
+  /// @brief Method ChildrenOf, addr 0x6e45264, size 0x470, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::VFX::Utility::VFXHierarchyAttributeMapBinder_Bone>* ChildrenOf(::UnityEngine::Transform* source, uint32_t depth);
 
-  /// @brief Method IsValid, addr 0x6e5e86c, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method IsValid, addr 0x6e45ae4, size 0xfc, virtual true, abstract: false, final false
   inline bool IsValid(::UnityEngine::VFX::VisualEffect* component);
 
   static inline ::UnityEngine::VFX::Utility::VFXHierarchyAttributeMapBinder* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x6e5dec4, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6e4513c, size 0x1c, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnValidate, addr 0x6e5dfe8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x6e45260, size 0x4, virtual false, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method ToString, addr 0x6e5ea38, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6e45cb0, size 0xf4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method UpdateBinding, addr 0x6e5e968, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method UpdateBinding, addr 0x6e45be0, size 0xd0, virtual true, abstract: false, final false
   inline void UpdateBinding(::UnityEngine::VFX::VisualEffect* component);
 
-  /// @brief Method UpdateData, addr 0x6e5e45c, size 0x410, virtual false, abstract: false, final false
+  /// @brief Method UpdateData, addr 0x6e456d4, size 0x410, virtual false, abstract: false, final false
   inline void UpdateData();
 
-  /// @brief Method UpdateHierarchy, addr 0x6e5dee0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method UpdateHierarchy, addr 0x6e45158, size 0x108, virtual false, abstract: false, final false
   inline void UpdateHierarchy();
 
   constexpr float_t const& __cordl_internal_get_DefaultRadius() const;
@@ -298,7 +298,7 @@ public:
 
   constexpr void __cordl_internal_set_targetPosition(::UnityW<::UnityEngine::Texture2D> value);
 
-  /// @brief Method .ctor, addr 0x6e5eb2c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e45da4, size 0xdc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -316,7 +316,7 @@ public:
   VFXHierarchyAttributeMapBinder(VFXHierarchyAttributeMapBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20317 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20315 };
 
   /// [VFXPropertyBinding(new[] { "System.UInt32" })]
   /// [SerializeField]

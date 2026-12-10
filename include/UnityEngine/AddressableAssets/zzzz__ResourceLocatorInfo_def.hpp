@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AddressableAssets/ResourceLocatorInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ResourceLocatorInfo)
 namespace UnityEngine::AddressableAssets::ResourceLocators {
 class IResourceLocator;
@@ -56,7 +56,7 @@ public:
   static inline ::UnityEngine::AddressableAssets::ResourceLocatorInfo* New_ctor(::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator* loc, ::StringW localHash,
                                                                                 ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* remoteCatalogLocation);
 
-  /// @brief Method UpdateContent, addr 0x68b1ea0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method UpdateContent, addr 0x6899118, size 0xc, virtual false, abstract: false, final false
   inline void UpdateContent(::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator* locator, ::StringW hash,
                             ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* loc);
 
@@ -84,46 +84,46 @@ public:
 
   constexpr void __cordl_internal_set__Locator_k__BackingField(::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator* value);
 
-  /// @brief Method .ctor, addr 0x68b1e94, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x689910c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator* loc, ::StringW localHash,
                     ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* remoteCatalogLocation);
 
-  /// @brief Method get_CanUpdateContent, addr 0x68b0848, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method get_CanUpdateContent, addr 0x6897ac0, size 0x1ac, virtual false, abstract: false, final false
   inline bool get_CanUpdateContent();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CatalogLocation, addr 0x68b1e74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CatalogLocation, addr 0x68990ec, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* get_CatalogLocation();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ContentUpdateAvailable, addr 0x68b1e84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ContentUpdateAvailable, addr 0x68990fc, size 0x8, virtual false, abstract: false, final false
   inline bool get_ContentUpdateAvailable();
 
-  /// @brief Method get_HashLocation, addr 0x68b0ae0, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method get_HashLocation, addr 0x6897d58, size 0x124, virtual false, abstract: false, final false
   inline ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* get_HashLocation();
 
   /// [CompilerGenerated]
-  /// @brief Method get_LocalHash, addr 0x68b1e64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LocalHash, addr 0x68990dc, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_LocalHash();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Locator, addr 0x68b1e54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Locator, addr 0x68990cc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator* get_Locator();
 
   /// [CompilerGenerated]
-  /// @brief Method set_CatalogLocation, addr 0x68b1e7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CatalogLocation, addr 0x68990f4, size 0x8, virtual false, abstract: false, final false
   inline void set_CatalogLocation(::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ContentUpdateAvailable, addr 0x68b1e8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ContentUpdateAvailable, addr 0x6899104, size 0x8, virtual false, abstract: false, final false
   inline void set_ContentUpdateAvailable(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_LocalHash, addr 0x68b1e6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_LocalHash, addr 0x68990e4, size 0x8, virtual false, abstract: false, final false
   inline void set_LocalHash(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Locator, addr 0x68b1e5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Locator, addr 0x68990d4, size 0x8, virtual false, abstract: false, final false
   inline void set_Locator(::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator* value);
 
 protected:
@@ -141,7 +141,7 @@ public:
   ResourceLocatorInfo(ResourceLocatorInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20104 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20102 };
 
   /// [CompilerGenerated]
   /// @brief Field <Locator>k__BackingField, offset: 0x10, size: 0x8, def value: None

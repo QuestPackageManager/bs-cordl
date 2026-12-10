@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/DebugHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -240,7 +240,7 @@ public:
 
   constexpr void __cordl_internal_set_resolveFinalTarget(bool value);
 
-  /// @brief Method .ctor, addr 0x6cc7094, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cae30c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -258,7 +258,7 @@ public:
   DebugHandler_DebugFinalValidationPassData(DebugHandler_DebugFinalValidationPassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12886 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12884 };
 
   /// @brief Field isFinalPass, offset: 0x10, size: 0x1, def value: None
   bool ___isFinalPass;
@@ -367,7 +367,7 @@ public:
 
   constexpr void __cordl_internal_set_renderingSettings(::UnityEngine::Rendering::Universal::DebugDisplaySettingsRendering* value);
 
-  /// @brief Method .ctor, addr 0x6cc7098, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cae310, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -385,7 +385,7 @@ public:
   DebugHandler_DebugSetupPassData(DebugHandler_DebugSetupPassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12887 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12885 };
 
   /// @brief Field isActiveForCamera, offset: 0x10, size: 0x1, def value: None
   bool ___isActiveForCamera;
@@ -436,14 +436,14 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::DebugHandler___c* New_ctor();
 
-  /// @brief Method <Setup>b__108_0, addr 0x6cc7160, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <Setup>b__108_0, addr 0x6cae3d8, size 0x4, virtual false, abstract: false, final false
   inline void _Setup_b__108_0(::UnityEngine::Rendering::Universal::DebugHandler_DebugSetupPassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method <UpdateShaderGlobalPropertiesForFinalValidationPass>b__103_0, addr 0x6cc70f4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method <UpdateShaderGlobalPropertiesForFinalValidationPass>b__103_0, addr 0x6cae36c, size 0x6c, virtual false, abstract: false, final false
   inline void _UpdateShaderGlobalPropertiesForFinalValidationPass_b__103_0(::UnityEngine::Rendering::Universal::DebugHandler_DebugFinalValidationPassData* data,
                                                                            ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method .ctor, addr 0x6cc70f0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cae368, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::Universal::DebugHandler___c* getStaticF___9();
@@ -479,7 +479,7 @@ public:
   DebugHandler___c(DebugHandler___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12888 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12886 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -703,105 +703,105 @@ public:
   /// @brief Convert operator to "::UnityEngine::Rendering::IDebugDisplaySettingsQuery"
   constexpr operator ::UnityEngine::Rendering::IDebugDisplaySettingsQuery*() noexcept;
 
-  /// @brief Method ConfigureColorDescriptorForDebugScreen, addr 0x6cc4804, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method ConfigureColorDescriptorForDebugScreen, addr 0x6caba7c, size 0x1c, virtual false, abstract: false, final false
   static inline void ConfigureColorDescriptorForDebugScreen(::by_ref<::UnityEngine::RenderTextureDescriptor> descriptor, int32_t cameraWidth, int32_t cameraHeight);
 
-  /// @brief Method ConfigureDepthDescriptorForDebugScreen, addr 0x6cc4820, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ConfigureDepthDescriptorForDebugScreen, addr 0x6caba98, size 0x2c, virtual false, abstract: false, final false
   static inline void ConfigureDepthDescriptorForDebugScreen(::by_ref<::UnityEngine::RenderTextureDescriptor> descriptor, ::UnityEngine::Experimental::Rendering::GraphicsFormat depthStencilFormat,
                                                             int32_t cameraWidth, int32_t cameraHeight);
 
-  /// @brief Method CreateRendererListsWithDebugRenderState, addr 0x6cc66e4, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method CreateRendererListsWithDebugRenderState, addr 0x6cad95c, size 0xc8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DebugRendererLists* CreateRendererListsWithDebugRenderState(::UnityEngine::Rendering::ScriptableRenderContext context,
                                                                                                           ::by_ref<::UnityEngine::Rendering::CullingResults> cullResults,
                                                                                                           ::by_ref<::UnityEngine::Rendering::DrawingSettings> drawingSettings,
                                                                                                           ::by_ref<::UnityEngine::Rendering::FilteringSettings> filteringSettings,
                                                                                                           ::by_ref<::UnityEngine::Rendering::RenderStateBlock> renderStateBlock);
 
-  /// @brief Method CreateRendererListsWithDebugRenderState, addr 0x6cc67ac, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method CreateRendererListsWithDebugRenderState, addr 0x6cada24, size 0xc8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DebugRendererLists* CreateRendererListsWithDebugRenderState(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph,
                                                                                                           ::by_ref<::UnityEngine::Rendering::CullingResults> cullResults,
                                                                                                           ::by_ref<::UnityEngine::Rendering::DrawingSettings> drawingSettings,
                                                                                                           ::by_ref<::UnityEngine::Rendering::FilteringSettings> filteringSettings,
                                                                                                           ::by_ref<::UnityEngine::Rendering::RenderStateBlock> renderStateBlock);
 
-  /// @brief Method Dispose, addr 0x6cc46c0, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6cab938, size 0xc8, virtual false, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method HDRDebugViewIsActive, addr 0x6cc4254, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method HDRDebugViewIsActive, addr 0x6cab4cc, size 0x30, virtual false, abstract: false, final false
   inline bool HDRDebugViewIsActive(bool resolveFinalTarget);
 
-  /// @brief Method InitDebugFinalValidationPassData, addr 0x6cc4ec4, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method InitDebugFinalValidationPassData, addr 0x6cac13c, size 0x1ec, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DebugHandler_DebugFinalValidationPassData*
   InitDebugFinalValidationPassData(::UnityEngine::Rendering::Universal::DebugHandler_DebugFinalValidationPassData* passData, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData,
                                    bool isFinalPass);
 
-  /// @brief Method InitDebugSetupPassData, addr 0x6cc5e0c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method InitDebugSetupPassData, addr 0x6cad084, size 0x68, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DebugHandler_DebugSetupPassData* InitDebugSetupPassData(::UnityEngine::Rendering::Universal::DebugHandler_DebugSetupPassData* passData,
                                                                                                       bool isPreviewCamera);
 
-  /// @brief Method IsActiveForCamera, addr 0x6cc4788, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method IsActiveForCamera, addr 0x6caba00, size 0x28, virtual false, abstract: false, final false
   inline bool IsActiveForCamera(bool isPreviewCamera);
 
   static inline ::UnityEngine::Rendering::Universal::DebugHandler* New_ctor();
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method Render, addr 0x6cc6618, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Render, addr 0x6cad890, size 0xcc, virtual false, abstract: false, final false
   inline void Render(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData,
                      ::UnityEngine::Rendering::RenderGraphModule::TextureHandle srcColor, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle overlayTexture,
                      ::UnityEngine::Rendering::RenderGraphModule::TextureHandle dstColor);
 
-  /// @brief Method ResetDebugRenderTarget, addr 0x6cc4ebc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ResetDebugRenderTarget, addr 0x6cac134, size 0x8, virtual false, abstract: false, final false
   inline void ResetDebugRenderTarget();
 
-  /// @brief Method SetDebugRenderTarget, addr 0x6cc4df4, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method SetDebugRenderTarget, addr 0x6cac06c, size 0xc8, virtual false, abstract: false, final false
   inline void SetDebugRenderTarget(::UnityEngine::Rendering::RTHandle* renderTarget, ::UnityEngine::Rect displayRect, bool supportsStereo, ::UnityEngine::Vector4 dataRangeRemap);
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method Setup, addr 0x6cc6284, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x6cad4fc, size 0x4, virtual false, abstract: false, final false
   inline void Setup(::UnityEngine::Rendering::CommandBuffer* cmd, bool isPreviewCamera);
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method Setup, addr 0x6cc5e74, size 0x410, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x6cad0ec, size 0x410, virtual false, abstract: false, final false
   static inline void Setup(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::UnityEngine::Rendering::Universal::DebugHandler_DebugSetupPassData* passData);
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method Setup, addr 0x6cc6288, size 0x390, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x6cad500, size 0x390, virtual false, abstract: false, final false
   inline void Setup(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, bool isPreviewCamera);
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method SetupShaderProperties, addr 0x6cc484c, size 0x5a8, virtual false, abstract: false, final false
+  /// @brief Method SetupShaderProperties, addr 0x6cabac4, size 0x5a8, virtual false, abstract: false, final false
   inline void SetupShaderProperties(::UnityEngine::Rendering::RasterCommandBuffer* cmd, int32_t passIndex);
 
-  /// @brief Method TryGetFullscreenDebugMode, addr 0x6cc47b0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method TryGetFullscreenDebugMode, addr 0x6caba28, size 0x18, virtual false, abstract: false, final false
   inline bool TryGetFullscreenDebugMode(::by_ref<::UnityEngine::Rendering::Universal::DebugFullScreenMode> debugFullScreenMode);
 
-  /// @brief Method TryGetFullscreenDebugMode, addr 0x6cc47c8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method TryGetFullscreenDebugMode, addr 0x6caba40, size 0x3c, virtual false, abstract: false, final false
   inline bool TryGetFullscreenDebugMode(::by_ref<::UnityEngine::Rendering::Universal::DebugFullScreenMode> debugFullScreenMode, ::by_ref<int32_t> textureHeightPercent);
 
-  /// @brief Method TryGetScreenClearColor, addr 0x6cc4210, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method TryGetScreenClearColor, addr 0x6cab488, size 0x1c, virtual true, abstract: false, final true
   inline bool TryGetScreenClearColor(::by_ref<::UnityEngine::Color> color);
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method UpdateShaderGlobalPropertiesForFinalValidationPass, addr 0x6cc53dc, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method UpdateShaderGlobalPropertiesForFinalValidationPass, addr 0x6cac654, size 0x224, virtual false, abstract: false, final false
   inline void UpdateShaderGlobalPropertiesForFinalValidationPass(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData, bool isFinalPass);
 
-  /// @brief Method UpdateShaderGlobalPropertiesForFinalValidationPass, addr 0x6cc50b0, size 0x32c, virtual false, abstract: false, final false
+  /// @brief Method UpdateShaderGlobalPropertiesForFinalValidationPass, addr 0x6cac328, size 0x32c, virtual false, abstract: false, final false
   static inline void UpdateShaderGlobalPropertiesForFinalValidationPass(::UnityEngine::Rendering::RasterCommandBuffer* cmd,
                                                                         ::UnityEngine::Rendering::Universal::DebugHandler_DebugFinalValidationPassData* data);
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method UpdateShaderGlobalPropertiesForFinalValidationPass, addr 0x6cc5600, size 0x80c, virtual false, abstract: false, final false
+  /// @brief Method UpdateShaderGlobalPropertiesForFinalValidationPass, addr 0x6cac878, size 0x80c, virtual false, abstract: false, final false
   inline void UpdateShaderGlobalPropertiesForFinalValidationPass(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph,
                                                                  ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData, bool isFinalPass);
 
-  /// @brief Method WriteToDebugScreenTexture, addr 0x6cc4284, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method WriteToDebugScreenTexture, addr 0x6cab4fc, size 0x4, virtual false, abstract: false, final false
   inline bool WriteToDebugScreenTexture(bool resolveFinalTarget);
 
   constexpr ::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplaySettings* const& __cordl_internal_get_m_DebugDisplaySettings() const;
@@ -900,7 +900,7 @@ public:
 
   constexpr void __cordl_internal_set_s_DebugSetupPassData(::UnityEngine::Rendering::Universal::DebugHandler_DebugSetupPassData* value);
 
-  /// @brief Method .ctor, addr 0x6cc433c, size 0x384, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cab5b4, size 0x384, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF_k_DebugColorInvalidModePropertyId();
@@ -979,52 +979,52 @@ public:
 
   static inline ::UnityEngine::Rendering::ProfilingSampler* getStaticF_s_DebugSetupSampler();
 
-  /// @brief Method get_AreAnySettingsActive, addr 0x6cc4148, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method get_AreAnySettingsActive, addr 0x6cab3c0, size 0x1c, virtual true, abstract: false, final true
   inline bool get_AreAnySettingsActive();
 
-  /// @brief Method get_DebugDisplaySettings, addr 0x6cc4234, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DebugDisplaySettings, addr 0x6cab4ac, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplaySettings* get_DebugDisplaySettings();
 
-  /// @brief Method get_DebugScreenColorHandle, addr 0x6cc423c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DebugScreenColorHandle, addr 0x6cab4b4, size 0x8, virtual false, abstract: false, final false
   inline ::by_ref<::UnityEngine::Rendering::RTHandle*> get_DebugScreenColorHandle();
 
-  /// @brief Method get_DebugScreenDepthHandle, addr 0x6cc4244, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DebugScreenDepthHandle, addr 0x6cab4bc, size 0x8, virtual false, abstract: false, final false
   inline ::by_ref<::UnityEngine::Rendering::RTHandle*> get_DebugScreenDepthHandle();
 
-  /// @brief Method get_IsActiveModeUnsupportedForDeferred, addr 0x6cc419c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_IsActiveModeUnsupportedForDeferred, addr 0x6cab414, size 0x74, virtual false, abstract: false, final false
   inline bool get_IsActiveModeUnsupportedForDeferred();
 
-  /// @brief Method get_IsDepthPrimingCompatible, addr 0x6cc42ec, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_IsDepthPrimingCompatible, addr 0x6cab564, size 0x2c, virtual false, abstract: false, final false
   inline bool get_IsDepthPrimingCompatible();
 
-  /// @brief Method get_IsLightingActive, addr 0x6cc4180, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method get_IsLightingActive, addr 0x6cab3f8, size 0x1c, virtual true, abstract: false, final true
   inline bool get_IsLightingActive();
 
-  /// @brief Method get_IsPostProcessingAllowed, addr 0x6cc4164, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method get_IsPostProcessingAllowed, addr 0x6cab3dc, size 0x1c, virtual true, abstract: false, final true
   inline bool get_IsPostProcessingAllowed();
 
-  /// @brief Method get_IsRenderPassSupported, addr 0x6cc42c0, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_IsRenderPassSupported, addr 0x6cab538, size 0x2c, virtual false, abstract: false, final false
   inline bool get_IsRenderPassSupported();
 
-  /// @brief Method get_IsScreenClearNeeded, addr 0x6cc4288, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method get_IsScreenClearNeeded, addr 0x6cab500, size 0x38, virtual false, abstract: false, final false
   inline bool get_IsScreenClearNeeded();
 
-  /// @brief Method get_LightingSettings, addr 0x6cc4100, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_LightingSettings, addr 0x6cab378, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting* get_LightingSettings();
 
-  /// @brief Method get_MaterialSettings, addr 0x6cc4118, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_MaterialSettings, addr 0x6cab390, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DebugDisplaySettingsMaterial* get_MaterialSettings();
 
-  /// @brief Method get_RenderingSettings, addr 0x6cc4130, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_RenderingSettings, addr 0x6cab3a8, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DebugDisplaySettingsRendering* get_RenderingSettings();
 
-  /// @brief Method get_ReplacementMaterial, addr 0x6cc422c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ReplacementMaterial, addr 0x6cab4a4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_ReplacementMaterial();
 
-  /// @brief Method get_hdrDebugViewPass, addr 0x6cc424c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hdrDebugViewPass, addr 0x6cab4c4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::HDRDebugViewPass* get_hdrDebugViewPass();
 
-  /// @brief Method get_stpDebugViewIndex, addr 0x6cc4318, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_stpDebugViewIndex, addr 0x6cab590, size 0x24, virtual false, abstract: false, final false
   inline int32_t get_stpDebugViewIndex();
 
   /// @brief Convert to "::UnityEngine::Rendering::IDebugDisplaySettingsQuery"
@@ -1121,7 +1121,7 @@ public:
   DebugHandler(DebugHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12889 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12887 };
 
   /// @brief Field s_DebugSetupPassData, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::Universal::DebugHandler_DebugSetupPassData* ___s_DebugSetupPassData;

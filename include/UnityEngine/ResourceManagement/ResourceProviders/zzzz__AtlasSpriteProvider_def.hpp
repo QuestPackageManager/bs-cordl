@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/ResourceProviders/AtlasSpriteProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/ResourceManagement/ResourceProviders/zzzz__ResourceProviderBase_def.hpp"
@@ -31,13 +31,13 @@ public:
   // Declarations
   static inline ::UnityEngine::ResourceManagement::ResourceProviders::AtlasSpriteProvider* New_ctor();
 
-  /// @brief Method Provide, addr 0x6d828a4, size 0x37c, virtual true, abstract: false, final false
+  /// @brief Method Provide, addr 0x6d69b1c, size 0x37c, virtual true, abstract: false, final false
   inline void Provide(::UnityEngine::ResourceManagement::ResourceProviders::ProvideHandle providerInterface);
 
-  /// @brief Method Release, addr 0x6d82c20, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Release, addr 0x6d69e98, size 0x94, virtual true, abstract: false, final false
   inline void Release(::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* location, ::System::Object* obj);
 
-  /// @brief Method .ctor, addr 0x6d82cb4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d69f2c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -55,7 +55,7 @@ public:
   AtlasSpriteProvider(AtlasSpriteProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19229 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19227 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

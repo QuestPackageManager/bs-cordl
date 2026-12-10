@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Data/ConstraintException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/zzzz__DataException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ConstraintException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -32,13 +32,13 @@ public:
 
   static inline ::System::Data::ConstraintException* New_ctor(::StringW s);
 
-  /// @brief Method .ctor, addr 0x645e620, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6445898, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x645e618, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6445890, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x645e680, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64458f8, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW s);
 
 protected:
@@ -56,7 +56,7 @@ public:
   ConstraintException(ConstraintException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13978 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13976 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

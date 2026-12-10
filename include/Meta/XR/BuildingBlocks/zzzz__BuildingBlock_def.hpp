@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/BuildingBlocks/BuildingBlock.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BuildingBlock)
 namespace Meta::XR::BuildingBlocks {
@@ -48,18 +48,18 @@ public:
   /// @brief Field version, offset 0x30, size 0x4
   __declspec(property(get = __cordl_internal_get_version, put = __cordl_internal_set_version)) int32_t version;
 
-  /// @brief Method Awake, addr 0x5e878b4, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e6eb20, size 0xa8, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method HasDuplicateInstanceId, addr 0x5e8795c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method HasDuplicateInstanceId, addr 0x5e6ebc8, size 0x110, virtual false, abstract: false, final false
   inline bool HasDuplicateInstanceId();
 
   static inline ::Meta::XR::BuildingBlocks::BuildingBlock* New_ctor();
 
-  /// @brief Method ResetInstanceId, addr 0x5e87a6c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method ResetInstanceId, addr 0x5e6ecd8, size 0x34, virtual false, abstract: false, final false
   inline void ResetInstanceId();
 
-  /// @brief Method Start, addr 0x5e87aa0, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e6ed0c, size 0xf0, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::StringW const& __cordl_internal_get_blockId() const;
@@ -86,22 +86,22 @@ public:
 
   constexpr void __cordl_internal_set_version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5e87328, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e6e594, size 0x40, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_BlockId, addr 0x5e8788c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BlockId, addr 0x5e6eaf8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_BlockId();
 
-  /// @brief Method get_InstallationRoutineCheckpoint, addr 0x5e878a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InstallationRoutineCheckpoint, addr 0x5e6eb10, size 0x8, virtual false, abstract: false, final false
   inline ::Meta::XR::BuildingBlocks::InstallationRoutineCheckpoint* get_InstallationRoutineCheckpoint();
 
-  /// @brief Method get_InstanceId, addr 0x5e87894, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InstanceId, addr 0x5e6eb00, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_InstanceId();
 
-  /// @brief Method get_Version, addr 0x5e8789c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Version, addr 0x5e6eb08, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Version();
 
-  /// @brief Method set_InstallationRoutineCheckpoint, addr 0x5e878ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_InstallationRoutineCheckpoint, addr 0x5e6eb18, size 0x8, virtual false, abstract: false, final false
   inline void set_InstallationRoutineCheckpoint(::Meta::XR::BuildingBlocks::InstallationRoutineCheckpoint* value);
 
 protected:
@@ -119,7 +119,7 @@ public:
   BuildingBlock(BuildingBlock const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22133 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22049 };
 
   /// [SerializeField]
   /// [OVRReadOnly]

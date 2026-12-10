@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/HelpNavigationController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__NavigationController_def.hpp"
@@ -21,7 +21,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::HelpNavigationController* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5e73c48, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e5aeb4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

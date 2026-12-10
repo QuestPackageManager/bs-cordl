@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/BaseVerticalCollectionView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__List_1_def.hpp"
@@ -14,7 +14,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__ReusableCollectionItem_def.hpp"
 #include "UnityEngine/UIElements/zzzz__SelectionType_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -292,7 +292,7 @@ public:
       get = __cordl_internal_get_m_VirtualizationMethod,
       put = __cordl_internal_set_m_VirtualizationMethod)) ::UnityEngine::UIElements::UxmlEnumAttributeDescription_1<::UnityEngine::UIElements::CollectionVirtualizationMethod>* m_VirtualizationMethod;
 
-  /// @brief Method Init, addr 0x70e5924, size 0x27c, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x70ccba8, size 0x27c, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::BaseVerticalCollectionView_UxmlTraits* New_ctor();
@@ -339,7 +339,7 @@ public:
 
   constexpr void __cordl_internal_set_m_VirtualizationMethod(::UnityEngine::UIElements::UxmlEnumAttributeDescription_1<::UnityEngine::UIElements::CollectionVirtualizationMethod>* value);
 
-  /// @brief Method .ctor, addr 0x70e5efc, size 0x3c4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70cd180, size 0x3c4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -441,42 +441,42 @@ public:
 
   __declspec(property(get = get_selectedIds, put = set_selectedIds)) ::System::Collections::Generic::List_1<int32_t>* selectedIds;
 
-  /// @brief Method AddId, addr 0x70ed814, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method AddId, addr 0x70d4a98, size 0xe0, virtual false, abstract: false, final false
   inline void AddId(int32_t id);
 
-  /// @brief Method AddIndex, addr 0x70ea490, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method AddIndex, addr 0x70d1714, size 0x148, virtual false, abstract: false, final false
   inline void AddIndex(int32_t index, ::System::Object* obj);
 
-  /// @brief Method Clear, addr 0x70ee5d8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x70d585c, size 0x20, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method ClearIds, addr 0x70ef87c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ClearIds, addr 0x70d6b00, size 0x80, virtual false, abstract: false, final false
   inline void ClearIds();
 
-  /// @brief Method ClearIndices, addr 0x70ea304, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method ClearIndices, addr 0x70d1588, size 0x88, virtual false, abstract: false, final false
   inline void ClearIndices();
 
-  /// @brief Method ClearItems, addr 0x70ef828, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method ClearItems, addr 0x70d6aac, size 0x54, virtual false, abstract: false, final false
   inline void ClearItems();
 
-  /// @brief Method ContainsId, addr 0x70ecf8c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ContainsId, addr 0x70d4210, size 0x64, virtual false, abstract: false, final false
   inline bool ContainsId(int32_t id);
 
-  /// @brief Method ContainsIndex, addr 0x70ea42c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ContainsIndex, addr 0x70d16b0, size 0x64, virtual false, abstract: false, final false
   inline bool ContainsIndex(int32_t index);
 
-  /// @brief Method FirstIndex, addr 0x70e8760, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method FirstIndex, addr 0x70cf9e4, size 0x88, virtual false, abstract: false, final false
   inline int32_t FirstIndex();
 
-  /// @brief Method FirstObject, addr 0x70e87fc, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method FirstObject, addr 0x70cfa80, size 0x84, virtual false, abstract: false, final false
   inline ::System::Object* FirstObject();
 
   static inline ::UnityEngine::UIElements::BaseVerticalCollectionView_Selection* New_ctor();
 
-  /// @brief Method RemoveId, addr 0x70ee154, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method RemoveId, addr 0x70d53d8, size 0x90, virtual false, abstract: false, final false
   inline void RemoveId(int32_t id);
 
-  /// @brief Method TryRemove, addr 0x70ee018, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method TryRemove, addr 0x70d529c, size 0x13c, virtual false, abstract: false, final false
   inline bool TryRemove(int32_t index);
 
   constexpr ::System::Collections::Generic::List_1<int32_t>* const& __cordl_internal_get__selectedIds_k__BackingField() const;
@@ -521,33 +521,33 @@ public:
 
   constexpr void __cordl_internal_set_m_MinIndex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x70e9920, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70d0ba4, size 0x150, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_capacity, addr 0x70ee4d0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_capacity, addr 0x70d5754, size 0x58, virtual false, abstract: false, final false
   inline int32_t get_capacity();
 
-  /// @brief Method get_idCount, addr 0x70ea3dc, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_idCount, addr 0x70d1660, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_idCount();
 
-  /// @brief Method get_indexCount, addr 0x70e8710, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_indexCount, addr 0x70cf994, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_indexCount();
 
-  /// @brief Method get_maxIndex, addr 0x70eb830, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_maxIndex, addr 0x70d2ab4, size 0x2c, virtual false, abstract: false, final false
   inline int32_t get_maxIndex();
 
-  /// @brief Method get_minIndex, addr 0x70eb85c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_minIndex, addr 0x70d2ae0, size 0x2c, virtual false, abstract: false, final false
   inline int32_t get_minIndex();
 
   /// [CompilerGenerated]
-  /// @brief Method get_selectedIds, addr 0x70ef818, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectedIds, addr 0x70d6a9c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<int32_t>* get_selectedIds();
 
-  /// @brief Method set_capacity, addr 0x70ee528, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method set_capacity, addr 0x70d57ac, size 0xb0, virtual false, abstract: false, final false
   inline void set_capacity(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_selectedIds, addr 0x70ef820, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_selectedIds, addr 0x70d6aa4, size 0x8, virtual false, abstract: false, final false
   inline void set_selectedIds(::System::Collections::Generic::List_1<int32_t>* value);
 
 protected:
@@ -741,10 +741,10 @@ public:
 
   static inline ::UnityEngine::UIElements::BaseVerticalCollectionView___c* New_ctor();
 
-  /// @brief Method <.ctor>b__191_1, addr 0x70ef954, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__191_1, addr 0x70d6bd8, size 0x4, virtual false, abstract: false, final false
   inline void __ctor_b__191_1();
 
-  /// @brief Method .ctor, addr 0x70ef950, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70d6bd4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::BaseVerticalCollectionView___c* getStaticF___9();
@@ -791,7 +791,7 @@ public:
 
   static inline ::UnityEngine::UIElements::BaseVerticalCollectionView___c__DisplayClass194_0* New_ctor();
 
-  /// @brief Method <GetRootElementForId>b__0, addr 0x70ef958, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <GetRootElementForId>b__0, addr 0x70d6bdc, size 0x20, virtual false, abstract: false, final false
   inline bool _GetRootElementForId_b__0(::UnityEngine::UIElements::ReusableCollectionItem* t);
 
   constexpr int32_t const& __cordl_internal_get_id() const;
@@ -800,7 +800,7 @@ public:
 
   constexpr void __cordl_internal_set_id(int32_t value);
 
-  /// @brief Method .ctor, addr 0x70e9b78, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70d0dfc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -961,34 +961,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x70ef9e4, size 0x244, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x70d6c68, size 0x244, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::UIElements::BaseVerticalCollectionView__get_selectedItems_d__88* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator, addr 0x70efcb8, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator, addr 0x70d6f3c, size 0x98, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::System::Object*>* System_Collections_Generic_IEnumerable_System_Object__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x70efc70, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x70d6ef4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x70efd50, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x70d6fd4, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x70efc78, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x70d6efc, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x70efcb0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x70d6f34, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x70ef978, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x70d6bfc, size 0x6c, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -1033,11 +1033,11 @@ public:
 
   constexpr void __cordl_internal_set__item_5__3(::System::Object* value);
 
-  /// @brief Method <>m__Finally1, addr 0x70efc28, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally1, addr 0x70d6eac, size 0x48, virtual false, abstract: false, final false
   inline void __m__Finally1();
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x70e88f0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70cfb74, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::System::Object*>"
@@ -1406,37 +1406,37 @@ public:
   /// @brief Convert operator to "::UnityEngine::ISerializationCallbackReceiver"
   constexpr operator ::UnityEngine::ISerializationCallbackReceiver*() noexcept;
 
-  /// @brief Method AddToSelection, addr 0x70ed04c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method AddToSelection, addr 0x70d42d0, size 0xa4, virtual false, abstract: false, final false
   inline void AddToSelection(int32_t index);
 
-  /// @brief Method AddToSelection, addr 0x70ed768, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method AddToSelection, addr 0x70d49ec, size 0xac, virtual false, abstract: false, final false
   inline void AddToSelection(::System::ReadOnlySpan_1<int32_t> indexes);
 
-  /// @brief Method AddToSelectionWithoutValidation, addr 0x70ed978, size 0x370, virtual false, abstract: false, final false
+  /// @brief Method AddToSelectionWithoutValidation, addr 0x70d4bfc, size 0x370, virtual false, abstract: false, final false
   inline void AddToSelectionWithoutValidation(int32_t index);
 
-  /// @brief Method Apply, addr 0x70ead94, size 0x630, virtual false, abstract: false, final false
+  /// @brief Method Apply, addr 0x70d2018, size 0x630, virtual false, abstract: false, final false
   inline bool Apply(::UnityEngine::UIElements::KeyboardNavigationOperation op, bool shiftKey, bool altKey);
 
-  /// @brief Method Apply, addr 0x70eb9c0, size 0x28c, virtual false, abstract: false, final false
+  /// @brief Method Apply, addr 0x70d2c44, size 0x28c, virtual false, abstract: false, final false
   inline void Apply(::UnityEngine::UIElements::KeyboardNavigationOperation op, ::UnityEngine::UIElements::EventBase* sourceEvent);
 
-  /// @brief Method ClearSelection, addr 0x70e33e8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method ClearSelection, addr 0x70ca66c, size 0x4c, virtual false, abstract: false, final false
   inline void ClearSelection();
 
-  /// @brief Method ClearSelectionWithoutValidation, addr 0x70ed494, size 0x2d4, virtual false, abstract: false, final false
+  /// @brief Method ClearSelectionWithoutValidation, addr 0x70d4718, size 0x2d4, virtual false, abstract: false, final false
   inline void ClearSelectionWithoutValidation();
 
   /// @brief Method CreateDragAndDropController, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::UnityEngine::UIElements::ICollectionDragAndDropController* CreateDragAndDropController();
 
-  /// @brief Method CreateDragger, addr 0x70e9164, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method CreateDragger, addr 0x70d03e8, size 0x6c, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::ListViewDragger* CreateDragger();
 
   /// @brief Method CreateViewController, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::UnityEngine::UIElements::CollectionViewController* CreateViewController();
 
-  /// @brief Method CreateVirtualizationController, addr 0x70e9118, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method CreateVirtualizationController, addr 0x70d039c, size 0x4c, virtual true, abstract: false, final false
   inline void CreateVirtualizationController();
 
   /// @brief Method CreateVirtualizationController, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -1444,177 +1444,177 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::UIElements::ReusableCollectionItem*> && ::cordl_internals::default_constructor_constraint<T>)
   inline void CreateVirtualizationController();
 
-  /// @brief Method DoRangeSelection, addr 0x70ed0f0, size 0x3a4, virtual false, abstract: false, final false
+  /// @brief Method DoRangeSelection, addr 0x70d4374, size 0x3a4, virtual false, abstract: false, final false
   inline void DoRangeSelection(int32_t rangeSelectionFinalIndex);
 
-  /// @brief Method DoSelect, addr 0x70ec944, size 0x644, virtual false, abstract: false, final false
+  /// @brief Method DoSelect, addr 0x70d3bc8, size 0x644, virtual false, abstract: false, final false
   inline void DoSelect(::UnityEngine::Vector2 localPosition, int32_t mouseButton, int32_t clickCount, bool actionKey, bool shiftKey);
 
   /// [EventInterest((UnityEngine.UIElements.EventInterestOptions)0)]
   /// [Obsolete("ExecuteDefaultAction override has been removed because default event handling was migrated to HandleEventBubbleUp. Please use HandleEventBubbleUp.", false)]
-  /// @brief Method ExecuteDefaultAction, addr 0x70ee958, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ExecuteDefaultAction, addr 0x70d5bdc, size 0x4, virtual true, abstract: false, final false
   inline void ExecuteDefaultAction(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method GetOrCreateViewController, addr 0x70e2840, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method GetOrCreateViewController, addr 0x70c9ac4, size 0x48, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::CollectionViewController* GetOrCreateViewController();
 
-  /// @brief Method GetOrCreateVirtualizationController, addr 0x70e8924, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GetOrCreateVirtualizationController, addr 0x70cfba8, size 0x30, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::CollectionVirtualizationController* GetOrCreateVirtualizationController();
 
-  /// @brief Method GetRootElementForId, addr 0x70e9a70, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method GetRootElementForId, addr 0x70d0cf4, size 0x108, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* GetRootElementForId(int32_t id);
 
   /// [EventInterest(new[] { typeof(UnityEngine.UIElements.PointerUpEvent), typeof(UnityEngine.UIElements.FocusInEvent), typeof(UnityEngine.UIElements.FocusOutEvent),
   /// typeof(UnityEngine.UIElements.NavigationSubmitEvent) })]
-  /// @brief Method HandleEventBubbleUp, addr 0x70ee5f8, size 0x360, virtual true, abstract: false, final false
+  /// @brief Method HandleEventBubbleUp, addr 0x70d587c, size 0x360, virtual true, abstract: false, final false
   inline void HandleEventBubbleUp(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method HandleItemNavigation, addr 0x70ebc4c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method HandleItemNavigation, addr 0x70d2ed0, size 0x8, virtual true, abstract: false, final false
   inline bool HandleItemNavigation(bool moveIn, bool altKey);
 
-  /// @brief Method HasCanStartDrag, addr 0x70e8370, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method HasCanStartDrag, addr 0x70cf5f4, size 0x10, virtual false, abstract: false, final false
   inline bool HasCanStartDrag();
 
-  /// @brief Method HasValidDataAndBindings, addr 0x70e9b7c, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method HasValidDataAndBindings, addr 0x70d0e00, size 0x28, virtual true, abstract: false, final false
   inline bool HasValidDataAndBindings();
 
-  /// @brief Method InitializeDragAndDropController, addr 0x70e3844, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method InitializeDragAndDropController, addr 0x70caac8, size 0x12c, virtual false, abstract: false, final false
   inline void InitializeDragAndDropController(bool enableReordering);
 
-  /// @brief Method MatchesExistingSelection, addr 0x70ee354, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method MatchesExistingSelection, addr 0x70d55d8, size 0x17c, virtual false, abstract: false, final false
   inline bool MatchesExistingSelection(::System::ReadOnlySpan_1<int32_t> indices);
 
   static inline ::UnityEngine::UIElements::BaseVerticalCollectionView* New_ctor();
 
   static inline ::UnityEngine::UIElements::BaseVerticalCollectionView* New_ctor(::System::Collections::IList* itemsSource, float_t itemHeight);
 
-  /// @brief Method NotifyOfSelectionChange, addr 0x70ed8f4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method NotifyOfSelectionChange, addr 0x70d4b78, size 0x84, virtual false, abstract: false, final false
   inline void NotifyOfSelectionChange();
 
-  /// @brief Method OnAttachToPanel, addr 0x70ea6e0, size 0x3b8, virtual false, abstract: false, final false
+  /// @brief Method OnAttachToPanel, addr 0x70d1964, size 0x3b8, virtual false, abstract: false, final false
   inline void OnAttachToPanel(::UnityEngine::UIElements::AttachToPanelEvent* evt);
 
-  /// @brief Method OnCustomStyleResolved, addr 0x70eeb2c, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method OnCustomStyleResolved, addr 0x70d5db0, size 0x18c, virtual false, abstract: false, final false
   inline void OnCustomStyleResolved(::UnityEngine::UIElements::CustomStyleResolvedEvent* e);
 
-  /// @brief Method OnDetachFromPanel, addr 0x70eaa98, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method OnDetachFromPanel, addr 0x70d1d1c, size 0x2fc, virtual false, abstract: false, final false
   inline void OnDetachFromPanel(::UnityEngine::UIElements::DetachFromPanelEvent* evt);
 
-  /// @brief Method OnItemIndexChanged, addr 0x70e9ba4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method OnItemIndexChanged, addr 0x70d0e28, size 0x2c, virtual false, abstract: false, final false
   inline void OnItemIndexChanged(int32_t srcIndex, int32_t dstIndex);
 
-  /// @brief Method OnItemsSourceChanged, addr 0x70e9bd0, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method OnItemsSourceChanged, addr 0x70d0e54, size 0x7c, virtual false, abstract: false, final false
   inline void OnItemsSourceChanged();
 
-  /// @brief Method OnPointerCancel, addr 0x70ec8b8, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method OnPointerCancel, addr 0x70d3b3c, size 0x88, virtual false, abstract: false, final false
   inline void OnPointerCancel(::UnityEngine::UIElements::PointerCancelEvent* evt);
 
-  /// @brief Method OnPointerDown, addr 0x70ec8b4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnPointerDown, addr 0x70d3b38, size 0x4, virtual false, abstract: false, final false
   inline void OnPointerDown(::UnityEngine::UIElements::PointerDownEvent* evt);
 
-  /// @brief Method OnPointerMove, addr 0x70ebc54, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method OnPointerMove, addr 0x70d2ed8, size 0xa8, virtual false, abstract: false, final false
   inline void OnPointerMove(::UnityEngine::UIElements::PointerMoveEvent* evt);
 
-  /// @brief Method OnPointerUp, addr 0x70ec940, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnPointerUp, addr 0x70d3bc4, size 0x4, virtual false, abstract: false, final false
   inline void OnPointerUp(::UnityEngine::UIElements::PointerUpEvent* evt);
 
-  /// @brief Method OnScroll, addr 0x70ea668, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method OnScroll, addr 0x70d18ec, size 0x78, virtual false, abstract: false, final false
   inline void OnScroll(::UnityEngine::Vector2 offset);
 
-  /// @brief Method OnSizeChanged, addr 0x70ee95c, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method OnSizeChanged, addr 0x70d5be0, size 0x1d0, virtual false, abstract: false, final false
   inline void OnSizeChanged(::UnityEngine::UIElements::GeometryChangedEvent* evt);
 
-  /// @brief Method OnViewDataReady, addr 0x70e6ac8, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method OnViewDataReady, addr 0x70cdd4c, size 0x3c, virtual true, abstract: false, final false
   inline void OnViewDataReady();
 
-  /// @brief Method PostRefresh, addr 0x70e40b8, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method PostRefresh, addr 0x70cb33c, size 0xd8, virtual true, abstract: false, final false
   inline void PostRefresh();
 
-  /// @brief Method ProcessPointerDown, addr 0x70ec2fc, size 0x5b8, virtual false, abstract: false, final false
+  /// @brief Method ProcessPointerDown, addr 0x70d3580, size 0x5b8, virtual false, abstract: false, final false
   inline void ProcessPointerDown(::UnityEngine::UIElements::IPointerEvent* evt);
 
-  /// @brief Method ProcessPointerUp, addr 0x70ebcfc, size 0x600, virtual false, abstract: false, final false
+  /// @brief Method ProcessPointerUp, addr 0x70d2f80, size 0x600, virtual false, abstract: false, final false
   inline void ProcessPointerUp(::UnityEngine::UIElements::IPointerEvent* evt);
 
-  /// @brief Method ProcessSingleClick, addr 0x70ecf88, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ProcessSingleClick, addr 0x70d420c, size 0x4, virtual false, abstract: false, final false
   inline void ProcessSingleClick(int32_t clickedIndex);
 
-  /// @brief Method RaiseCanStartDrag, addr 0x70e8380, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method RaiseCanStartDrag, addr 0x70cf604, size 0xe4, virtual false, abstract: false, final false
   inline bool RaiseCanStartDrag(::UnityEngine::UIElements::ReusableCollectionItem* item, ::System::Collections::Generic::IEnumerable_1<int32_t>* ids, ::UnityEngine::EventModifiers modifiers);
 
-  /// @brief Method RaiseDrop, addr 0x70e856c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method RaiseDrop, addr 0x70cf7f0, size 0x4c, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::DragVisualMode RaiseDrop(::UnityEngine::Vector2 pointerPosition, ::UnityEngine::UIElements::DragAndDropArgs dragAndDropArgs);
 
-  /// @brief Method RaiseHandleDragAndDrop, addr 0x70e8520, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method RaiseHandleDragAndDrop, addr 0x70cf7a4, size 0x4c, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::DragVisualMode RaiseHandleDragAndDrop(::UnityEngine::Vector2 pointerPosition, ::UnityEngine::UIElements::DragAndDropArgs dragAndDropArgs);
 
-  /// @brief Method RaiseSetupDragAndDrop, addr 0x70e8464, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method RaiseSetupDragAndDrop, addr 0x70cf6e8, size 0xbc, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StartDragArgs RaiseSetupDragAndDrop(::UnityEngine::UIElements::ReusableCollectionItem* item, ::System::Collections::Generic::IEnumerable_1<int32_t>* ids,
                                                                         ::UnityEngine::UIElements::StartDragArgs args);
 
-  /// @brief Method Rebuild, addr 0x70e2550, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method Rebuild, addr 0x70c97d4, size 0x21c, virtual false, abstract: false, final false
   inline void Rebuild();
 
-  /// @brief Method RefreshItems, addr 0x70da5a8, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method RefreshItems, addr 0x70c182c, size 0x238, virtual false, abstract: false, final false
   inline void RefreshItems();
 
-  /// @brief Method RefreshSelection, addr 0x70e9c4c, size 0x4a0, virtual false, abstract: false, final false
+  /// @brief Method RefreshSelection, addr 0x70d0ed0, size 0x4a0, virtual false, abstract: false, final false
   inline void RefreshSelection();
 
-  /// @brief Method RemoveFromSelection, addr 0x70ecff0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method RemoveFromSelection, addr 0x70d4274, size 0x5c, virtual false, abstract: false, final false
   inline void RemoveFromSelection(int32_t index);
 
-  /// @brief Method RemoveFromSelectionWithoutValidation, addr 0x70edce8, size 0x330, virtual false, abstract: false, final false
+  /// @brief Method RemoveFromSelectionWithoutValidation, addr 0x70d4f6c, size 0x330, virtual false, abstract: false, final false
   inline void RemoveFromSelectionWithoutValidation(int32_t index);
 
-  /// @brief Method Resize, addr 0x70ea5d8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Resize, addr 0x70d185c, size 0x90, virtual false, abstract: false, final false
   inline void Resize(::UnityEngine::Vector2 size);
 
-  /// @brief Method ResolveItemHeight, addr 0x70e895c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ResolveItemHeight, addr 0x70cfbe0, size 0x10, virtual false, abstract: false, final false
   inline float_t ResolveItemHeight(float_t height);
 
-  /// @brief Method ScheduleRebuild, addr 0x70ea0ec, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method ScheduleRebuild, addr 0x70d1370, size 0x218, virtual false, abstract: false, final false
   inline void ScheduleRebuild();
 
-  /// @brief Method ScrollToItem, addr 0x70e3114, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ScrollToItem, addr 0x70ca398, size 0x74, virtual false, abstract: false, final false
   inline void ScrollToItem(int32_t index);
 
-  /// @brief Method ScrollToItemById, addr 0x70e7208, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method ScrollToItemById, addr 0x70ce48c, size 0x94, virtual false, abstract: false, final false
   inline void ScrollToItemById(int32_t id);
 
-  /// @brief Method SelectAll, addr 0x70eb3c4, size 0x46c, virtual false, abstract: false, final false
+  /// @brief Method SelectAll, addr 0x70d2648, size 0x46c, virtual false, abstract: false, final false
   inline void SelectAll();
 
-  /// @brief Method SetSelection, addr 0x70e3050, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method SetSelection, addr 0x70ca2d4, size 0xc4, virtual false, abstract: false, final false
   inline void SetSelection(int32_t index);
 
-  /// @brief Method SetSelection, addr 0x70ee1e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetSelection, addr 0x70d5468, size 0x8, virtual false, abstract: false, final false
   inline void SetSelection(::System::ReadOnlySpan_1<int32_t> indices);
 
-  /// @brief Method SetSelectionInternal, addr 0x70e7394, size 0x950, virtual false, abstract: false, final false
+  /// @brief Method SetSelectionInternal, addr 0x70ce618, size 0x950, virtual false, abstract: false, final false
   inline void SetSelectionInternal(::System::Collections::Generic::IEnumerable_1<int32_t>* indices, bool sendNotification);
 
-  /// @brief Method SetSelectionInternal, addr 0x70ee1ec, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method SetSelectionInternal, addr 0x70d5470, size 0x160, virtual false, abstract: false, final false
   inline void SetSelectionInternal(::System::ReadOnlySpan_1<int32_t> indices, bool sendNotification);
 
-  /// @brief Method SetSelectionWithoutNotify, addr 0x70ee34c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetSelectionWithoutNotify, addr 0x70d55d0, size 0x8, virtual false, abstract: false, final false
   inline void SetSelectionWithoutNotify(::System::Collections::Generic::IEnumerable_1<int32_t>* indices);
 
-  /// @brief Method SetViewController, addr 0x70e36ac, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method SetViewController, addr 0x70ca930, size 0x90, virtual true, abstract: false, final false
   inline void SetViewController(::UnityEngine::UIElements::CollectionViewController* controller);
 
-  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize, addr 0x70eecbc, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize, addr 0x70d5f40, size 0x1c, virtual true, abstract: false, final true
   inline void UnityEngine_ISerializationCallbackReceiver_OnAfterDeserialize();
 
-  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize, addr 0x70eecb8, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize, addr 0x70d5f3c, size 0x4, virtual true, abstract: false, final true
   inline void UnityEngine_ISerializationCallbackReceiver_OnBeforeSerialize();
 
   /// [CompilerGenerated]
-  /// @brief Method <Apply>g__HandleSelectionAndScroll|216_0, addr 0x70eb888, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method <Apply>g__HandleSelectionAndScroll|216_0, addr 0x70d2b0c, size 0x138, virtual false, abstract: false, final false
   inline void _Apply_g__HandleSelectionAndScroll_216_0(int32_t index, ::by_ref<::UnityEngine::UIElements::BaseVerticalCollectionView___c__DisplayClass216_0> _cordl_fixed_empty_name_whitespace);
 
   /// [CompilerGenerated]
-  /// @brief Method <RefreshSelection>g__NotifyIfChanged|205_0, addr 0x70ea38c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method <RefreshSelection>g__NotifyIfChanged|205_0, addr 0x70d1610, size 0x50, virtual false, abstract: false, final false
   inline void _RefreshSelection_g__NotifyIfChanged_205_0(::by_ref<::UnityEngine::UIElements::BaseVerticalCollectionView___c__DisplayClass205_0> _cordl_fixed_empty_name_whitespace);
 
   constexpr int32_t const& __cordl_internal_get__currentPointerButton_k__BackingField() const;
@@ -1834,13 +1834,13 @@ public:
   constexpr void __cordl_internal_set_setupDragAndDrop(::System::Func_2<::UnityEngine::UIElements::SetupDragAndDropArgs, ::UnityEngine::UIElements::StartDragArgs>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method <.ctor>b__191_0, addr 0x70ef80c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__191_0, addr 0x70d6a90, size 0xc, virtual false, abstract: false, final false
   inline void __ctor_b__191_0(float_t v);
 
-  /// @brief Method .ctor, addr 0x70e91e0, size 0x740, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70d0464, size 0x740, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x70e3fd8, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70cb25c, size 0xb8, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IList* itemsSource, float_t itemHeight);
 
   static inline ::StringW getStaticF_backgroundFillUssClassName();
@@ -1897,67 +1897,67 @@ public:
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_virtualizationMethodProperty();
 
-  /// @brief Method get_activeItems, addr 0x70e47a8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_activeItems, addr 0x70cba2c, size 0x7c, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::UnityEngine::UIElements::ReusableCollectionItem*>* get_activeItems();
 
-  /// @brief Method get_contentContainer, addr 0x70e8620, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_contentContainer, addr 0x70cf8a4, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_contentContainer();
 
-  /// @brief Method get_dragger, addr 0x70e891c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dragger, addr 0x70cfba0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::ListViewDragger* get_dragger();
 
-  /// @brief Method get_fixedItemHeight, addr 0x70e8f24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fixedItemHeight, addr 0x70d01a8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_fixedItemHeight();
 
-  /// @brief Method get_horizontalScrollingEnabled, addr 0x70e8cf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_horizontalScrollingEnabled, addr 0x70cff74, size 0x8, virtual false, abstract: false, final false
   inline bool get_horizontalScrollingEnabled();
 
-  /// @brief Method get_isRebuildScheduled, addr 0x70e9068, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method get_isRebuildScheduled, addr 0x70d02ec, size 0xb0, virtual false, abstract: false, final false
   inline bool get_isRebuildScheduled();
 
-  /// @brief Method get_itemsSource, addr 0x70db0d8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_itemsSource, addr 0x70c235c, size 0x18, virtual false, abstract: false, final false
   inline ::System::Collections::IList* get_itemsSource();
 
-  /// @brief Method get_reorderable, addr 0x70dbec4, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method get_reorderable, addr 0x70c3148, size 0xe0, virtual false, abstract: false, final false
   inline bool get_reorderable();
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule", "UnityEngine.HierarchyModule" })]
-  /// @brief Method get_scrollView, addr 0x70e8914, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_scrollView, addr 0x70cfb98, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::ScrollView* get_scrollView();
 
-  /// @brief Method get_selectedIds, addr 0x70e7024, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_selectedIds, addr 0x70ce2a8, size 0x18, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<int32_t>* get_selectedIds();
 
-  /// @brief Method get_selectedIndex, addr 0x70e7150, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method get_selectedIndex, addr 0x70ce3d4, size 0x38, virtual false, abstract: false, final false
   inline int32_t get_selectedIndex();
 
-  /// @brief Method get_selectedIndices, addr 0x70dac78, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_selectedIndices, addr 0x70c1efc, size 0x18, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<int32_t>* get_selectedIndices();
 
-  /// @brief Method get_selectedItem, addr 0x70e87e8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_selectedItem, addr 0x70cfa6c, size 0x14, virtual false, abstract: false, final false
   inline ::System::Object* get_selectedItem();
 
   /// [IteratorStateMachine(typeof(UnityEngine.UIElements.BaseVerticalCollectionView::<get_selectedItems>d__88))]
-  /// @brief Method get_selectedItems, addr 0x70e8880, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_selectedItems, addr 0x70cfb04, size 0x70, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::System::Object*>* get_selectedItems();
 
-  /// @brief Method get_selectionType, addr 0x70e8628, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectionType, addr 0x70cf8ac, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::SelectionType get_selectionType();
 
-  /// @brief Method get_showAlternatingRowBackgrounds, addr 0x70e8dc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_showAlternatingRowBackgrounds, addr 0x70d004c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::AlternatingRowBackground get_showAlternatingRowBackgrounds();
 
-  /// @brief Method get_showBorder, addr 0x70e896c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_showBorder, addr 0x70cfbf0, size 0x74, virtual false, abstract: false, final false
   inline bool get_showBorder();
 
-  /// @brief Method get_viewController, addr 0x70e8954, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_viewController, addr 0x70cfbd8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::CollectionViewController* get_viewController();
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule", "UnityEngine.HierarchyModule" })]
-  /// @brief Method get_virtualizationController, addr 0x70e6a54, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_virtualizationController, addr 0x70cdcd8, size 0x30, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::CollectionVirtualizationController* get_virtualizationController();
 
-  /// @brief Method get_virtualizationMethod, addr 0x70e8e6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_virtualizationMethod, addr 0x70d00f0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::CollectionVirtualizationMethod get_virtualizationMethod();
 
   /// @brief Convert to "::UnityEngine::ISerializationCallbackReceiver"
@@ -2018,38 +2018,38 @@ public:
   static inline void setStaticF_virtualizationMethodProperty(::UnityEngine::UIElements::BindingId value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_currentPointerButton, addr 0x70e91d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_currentPointerButton, addr 0x70d045c, size 0x8, virtual false, abstract: false, final false
   inline void set_currentPointerButton(int32_t value);
 
-  /// @brief Method set_fixedItemHeight, addr 0x70e8f2c, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method set_fixedItemHeight, addr 0x70d01b0, size 0x13c, virtual false, abstract: false, final false
   inline void set_fixedItemHeight(float_t value);
 
-  /// @brief Method set_horizontalScrollingEnabled, addr 0x70e8cf8, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method set_horizontalScrollingEnabled, addr 0x70cff7c, size 0xd0, virtual false, abstract: false, final false
   inline void set_horizontalScrollingEnabled(bool value);
 
-  /// @brief Method set_itemsSource, addr 0x70e85b8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method set_itemsSource, addr 0x70cf83c, size 0x68, virtual false, abstract: false, final false
   inline void set_itemsSource(::System::Collections::IList* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pointerProcessingState, addr 0x70e91d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pointerProcessingState, addr 0x70d0454, size 0x8, virtual false, abstract: false, final false
   inline void set_pointerProcessingState(::UnityEngine::UIElements::BaseVerticalCollectionView_pointerProcessingStateEnum value);
 
-  /// @brief Method set_reorderable, addr 0x70e8ac8, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method set_reorderable, addr 0x70cfd4c, size 0x228, virtual false, abstract: false, final false
   inline void set_reorderable(bool value);
 
-  /// @brief Method set_selectedIndex, addr 0x70e8910, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method set_selectedIndex, addr 0x70cfb94, size 0x4, virtual false, abstract: false, final false
   inline void set_selectedIndex(int32_t value);
 
-  /// @brief Method set_selectionType, addr 0x70e8630, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method set_selectionType, addr 0x70cf8b4, size 0xe0, virtual false, abstract: false, final false
   inline void set_selectionType(::UnityEngine::UIElements::SelectionType value);
 
-  /// @brief Method set_showAlternatingRowBackgrounds, addr 0x70e8dd0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method set_showAlternatingRowBackgrounds, addr 0x70d0054, size 0x9c, virtual false, abstract: false, final false
   inline void set_showAlternatingRowBackgrounds(::UnityEngine::UIElements::AlternatingRowBackground value);
 
-  /// @brief Method set_showBorder, addr 0x70e89e0, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method set_showBorder, addr 0x70cfc64, size 0xe8, virtual false, abstract: false, final false
   inline void set_showBorder(bool value);
 
-  /// @brief Method set_virtualizationMethod, addr 0x70e8e74, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method set_virtualizationMethod, addr 0x70d00f8, size 0xb0, virtual false, abstract: false, final false
   inline void set_virtualizationMethod(::UnityEngine::UIElements::CollectionVirtualizationMethod value);
 
 protected:

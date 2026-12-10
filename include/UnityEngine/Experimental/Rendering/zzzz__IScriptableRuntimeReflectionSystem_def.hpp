@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Experimental/Rendering/IScriptableRuntimeReflectionSystem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 CORDL_MODULE_EXPORT(IScriptableRuntimeReflectionSystem)
@@ -35,7 +35,7 @@ public:
   IScriptableRuntimeReflectionSystem(IScriptableRuntimeReflectionSystem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10535 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10533 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

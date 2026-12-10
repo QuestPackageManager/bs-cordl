@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/BeforeRenderHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -44,7 +44,7 @@ public:
   constexpr BeforeRenderHelper_OrderBlock(int32_t order, ::UnityEngine::Events::UnityAction* callback) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9704 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9702 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -77,16 +77,16 @@ public:
   /// @brief Field s_OrderBlocks, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_OrderBlocks, put = setStaticF_s_OrderBlocks)) ::System::Collections::Generic::List_1<::UnityEngine::BeforeRenderHelper_OrderBlock>* s_OrderBlocks;
 
-  /// @brief Method GetUpdateOrder, addr 0x6f14620, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method GetUpdateOrder, addr 0x6efb898, size 0x114, virtual false, abstract: false, final false
   static inline int32_t GetUpdateOrder(::UnityEngine::Events::UnityAction* callback);
 
-  /// @brief Method Invoke, addr 0x6f14d9c, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6efc014, size 0x1b4, virtual false, abstract: false, final false
   static inline void Invoke();
 
-  /// @brief Method RegisterCallback, addr 0x6f14734, size 0x348, virtual false, abstract: false, final false
+  /// @brief Method RegisterCallback, addr 0x6efb9ac, size 0x348, virtual false, abstract: false, final false
   static inline void RegisterCallback(::UnityEngine::Events::UnityAction* callback);
 
-  /// @brief Method UnregisterCallback, addr 0x6f14a7c, size 0x320, virtual false, abstract: false, final false
+  /// @brief Method UnregisterCallback, addr 0x6efbcf4, size 0x320, virtual false, abstract: false, final false
   static inline void UnregisterCallback(::UnityEngine::Events::UnityAction* callback);
 
   static inline ::System::Collections::Generic::List_1<::UnityEngine::BeforeRenderHelper_OrderBlock>* getStaticF_s_OrderBlocks();
@@ -108,7 +108,7 @@ public:
   BeforeRenderHelper(BeforeRenderHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9705 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9703 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

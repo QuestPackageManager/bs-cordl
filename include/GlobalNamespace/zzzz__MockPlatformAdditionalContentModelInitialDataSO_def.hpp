@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MockPlatformAdditionalContentModelInitialDataSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__MockPlatformEntitlement_def.hpp"
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(MockPlatformAdditionalContentModelInitialDataSO)
 namespace GlobalNamespace {
 class MockPlatformEntitlement;
@@ -85,22 +85,22 @@ public:
 
   constexpr void __cordl_internal_set__useCustomEntitlement(bool value);
 
-  /// @brief Method .ctor, addr 0x39ae4b4, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3998ccc, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_gameDlcEntitlements, addr 0x39ae49c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_gameDlcEntitlements, addr 0x3998cb4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::MockPlatformEntitlement*>* get_gameDlcEntitlements();
 
-  /// @brief Method get_levelPacksEntitlements, addr 0x39ae494, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_levelPacksEntitlements, addr 0x3998cac, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::MockPlatformEntitlement*>* get_levelPacksEntitlements();
 
-  /// @brief Method get_levelsEntitlements, addr 0x39ae48c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_levelsEntitlements, addr 0x3998ca4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::MockPlatformEntitlement*>* get_levelsEntitlements();
 
-  /// @brief Method get_packBetterBuyThanLevel, addr 0x39ae4a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_packBetterBuyThanLevel, addr 0x3998cbc, size 0x8, virtual false, abstract: false, final false
   inline bool get_packBetterBuyThanLevel();
 
-  /// @brief Method get_useCustomEntitlement, addr 0x39ae4ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useCustomEntitlement, addr 0x3998cc4, size 0x8, virtual false, abstract: false, final false
   inline bool get_useCustomEntitlement();
 
 protected:
@@ -118,7 +118,7 @@ public:
   MockPlatformAdditionalContentModelInitialDataSO(MockPlatformAdditionalContentModelInitialDataSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14224 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14222 };
 
   /// [SerializeField]
   /// @brief Field _useCustomEntitlement, offset: 0x18, size: 0x1, def value: None

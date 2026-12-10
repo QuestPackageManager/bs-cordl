@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightTranslationGroupEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -179,7 +179,7 @@ public:
 
   constexpr void __cordl_internal_set_zTranslationLimits(::UnityEngine::Vector2 value);
 
-  /// @brief Method .ctor, addr 0x5df39d0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ddab40, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(int32_t groupId, int32_t elementId, bool xMirrored, bool yMirrored, bool zMirrored, ::UnityEngine::Transform* xTransform, ::UnityEngine::Transform* yTransform,
                     ::UnityEngine::Transform* zTransform, ::UnityEngine::Vector2 xTranslationLimits, ::UnityEngine::Vector2 xDistributionLimits, ::UnityEngine::Vector2 yTranslationLimits,
                     ::UnityEngine::Vector2 yDistributionLimits, ::UnityEngine::Vector2 zTranslationLimits, ::UnityEngine::Vector2 zDistributionLimits);
@@ -305,7 +305,7 @@ public:
   __declspec(property(get = __cordl_internal_get__lightTranslationZBeatmapEventCallbackWrapper,
                       put = __cordl_internal_set__lightTranslationZBeatmapEventCallbackWrapper)) ::GlobalNamespace::BeatmapDataCallbackWrapper* _lightTranslationZBeatmapEventCallbackWrapper;
 
-  /// @brief Method Cleanup, addr 0x5df3970, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Cleanup, addr 0x5ddaae0, size 0x60, virtual false, abstract: false, final false
   inline void Cleanup();
 
   static inline ::GlobalNamespace::LightTranslationGroupEffect* New_ctor(::GlobalNamespace::LightTranslationGroupEffect_InitData* initData, ::Tweening::SongTimeTweeningManager* tweeningManager,
@@ -341,7 +341,7 @@ public:
 
   constexpr void __cordl_internal_set__lightTranslationZBeatmapEventCallbackWrapper(::GlobalNamespace::BeatmapDataCallbackWrapper* value);
 
-  /// @brief Method .ctor, addr 0x5df3684, size 0x2ec, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dda7f4, size 0x2ec, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::LightTranslationGroupEffect_InitData* initData, ::Tweening::SongTimeTweeningManager* tweeningManager,
                     ::GlobalNamespace::BeatmapCallbacksController* beatmapCallbacksController);
 

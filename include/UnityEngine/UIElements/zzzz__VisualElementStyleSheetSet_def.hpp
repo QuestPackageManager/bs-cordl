@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/VisualElementStyleSheetSet.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -38,28 +38,28 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::UIElements::VisualElementStyleSheetSet>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::UIElements::VisualElementStyleSheetSet>*();
 
-  /// @brief Method Add, addr 0x718d5ac, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x7174830, size 0x2c, virtual false, abstract: false, final false
   inline void Add(::UnityEngine::UIElements::StyleSheet* styleSheet);
 
-  /// @brief Method Equals, addr 0x7195be0, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x717ce64, size 0xa8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7195bb0, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x717ce34, size 0x30, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::VisualElementStyleSheetSet other);
 
-  /// @brief Method GetHashCode, addr 0x7195c88, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x717cf0c, size 0x18, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method Insert, addr 0x71958b0, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method Insert, addr 0x717cb34, size 0x1b0, virtual false, abstract: false, final false
   inline void Insert(int32_t index, ::UnityEngine::UIElements::StyleSheet* styleSheet);
 
-  /// @brief Method Remove, addr 0x7195a60, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x717cce4, size 0x150, virtual false, abstract: false, final false
   inline bool Remove(::UnityEngine::UIElements::StyleSheet* styleSheet);
 
-  /// @brief Method .ctor, addr 0x7195848, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x717cacc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::VisualElement* element);
 
-  /// @brief Method get_count, addr 0x7195850, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_count, addr 0x717cad4, size 0x60, virtual false, abstract: false, final false
   inline int32_t get_count();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::VisualElementStyleSheetSet>"

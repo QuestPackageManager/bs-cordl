@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/Cvar_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ObservableVariable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Cvar_1)
 namespace GlobalNamespace {
 template <typename T> class Cvar_1___c;
@@ -81,7 +81,7 @@ public:
   Cvar_1___c(Cvar_1___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21411 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21409 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -161,7 +161,7 @@ public:
   Cvar_1(Cvar_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21412 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21410 };
 
   /// @brief Field _initialValue, offset: 0x20, size: 0x8, def value: None
   T ____initialValue;

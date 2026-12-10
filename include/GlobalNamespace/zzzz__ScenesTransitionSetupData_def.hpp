@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ScenesTransitionSetupData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SceneSetupData_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ScenesTransitionSetupData)
 namespace GlobalNamespace {
 class SceneSetupData;
@@ -41,16 +41,16 @@ public:
 
   __declspec(property(get = get_scenes, put = set_scenes)) ::ArrayW<::StringW> scenes;
 
-  /// @brief Method BeforeScenesWillBeActivatedAsync, addr 0x35b70ec, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method BeforeScenesWillBeActivatedAsync, addr 0x35a1904, size 0x94, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* BeforeScenesWillBeActivatedAsync();
 
-  /// @brief Method Init, addr 0x35b70e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x35a18fc, size 0x8, virtual false, abstract: false, final false
   inline void Init(::ArrayW<::StringW> newScenes, /* [ParamArray] */ ::ArrayW<::GlobalNamespace::SceneSetupData*> sceneSetupData);
 
-  /// @brief Method Init, addr 0x35b6f00, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x35a1718, size 0x7c, virtual false, abstract: false, final false
   inline void Init(::StringW scene, /* [ParamArray] */ ::ArrayW<::GlobalNamespace::SceneSetupData*> sceneSetupData);
 
-  /// @brief Method InstallBindings, addr 0x35b4300, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x359eb18, size 0x148, virtual false, abstract: false, final false
   inline void InstallBindings(::Zenject::DiContainer* container);
 
   static inline ::GlobalNamespace::ScenesTransitionSetupData* New_ctor();
@@ -71,24 +71,24 @@ public:
 
   constexpr void __cordl_internal_set__scenes_k__BackingField(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x35b6f80, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35a1798, size 0x110, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x35b70e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35a18f8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::StringW scene, /* [ParamArray] */ ::ArrayW<::GlobalNamespace::SceneSetupData*> sceneSetupData);
 
-  /// @brief Method .ctor, addr 0x35b70d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35a18f0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::StringW> scenes, /* [ParamArray] */ ::ArrayW<::GlobalNamespace::SceneSetupData*> sceneSetupData);
 
-  /// @brief Method get_name, addr 0x35b70a0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x35a18b8, size 0x28, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
   /// [CompilerGenerated]
-  /// @brief Method get_scenes, addr 0x35b70c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_scenes, addr 0x35a18e0, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> get_scenes();
 
   /// [CompilerGenerated]
-  /// @brief Method set_scenes, addr 0x35b70d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_scenes, addr 0x35a18e8, size 0x8, virtual false, abstract: false, final false
   inline void set_scenes(::ArrayW<::StringW> value);
 
 protected:
@@ -106,7 +106,7 @@ public:
   ScenesTransitionSetupData(ScenesTransitionSetupData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22324 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22240 };
 
   /// [CompilerGenerated]
   /// @brief Field <scenes>k__BackingField, offset: 0x10, size: 0x8, def value: None

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CompletableViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
@@ -30,18 +30,18 @@ public:
   __declspec(property(get = __cordl_internal_get__taskCompletionSource,
                       put = __cordl_internal_set__taskCompletionSource)) ::System::Threading::Tasks::TaskCompletionSource_1<int32_t>* _taskCompletionSource;
 
-  /// @brief Method Complete, addr 0x5e7179c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method Complete, addr 0x5e58a08, size 0x58, virtual false, abstract: false, final false
   inline void Complete();
 
   static inline ::GlobalNamespace::CompletableViewController* New_ctor();
 
-  /// @brief Method ResetCompletion, addr 0x5e71728, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ResetCompletion, addr 0x5e58994, size 0x74, virtual false, abstract: false, final false
   inline void ResetCompletion();
 
-  /// @brief Method WaitForCompletionAsync, addr 0x5e716d8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method WaitForCompletionAsync, addr 0x5e58944, size 0x50, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WaitForCompletionAsync();
 
-  /// @brief Method __Activate, addr 0x5e717f4, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method __Activate, addr 0x5e58a60, size 0xa0, virtual true, abstract: false, final false
   inline void __Activate(bool addedToHierarchy, bool screenSystemEnabling);
 
   constexpr ::System::Threading::Tasks::TaskCompletionSource_1<int32_t>* const& __cordl_internal_get__taskCompletionSource() const;
@@ -50,7 +50,7 @@ public:
 
   constexpr void __cordl_internal_set__taskCompletionSource(::System::Threading::Tasks::TaskCompletionSource_1<int32_t>* value);
 
-  /// @brief Method .ctor, addr 0x5e71894, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e58b00, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/QuoteInstruction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__Instruction_def.hpp"
 #include "System/Linq/Expressions/zzzz__ExpressionVisitor_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(QuoteInstruction)
 namespace System::Collections::Generic {
@@ -76,23 +76,23 @@ public:
                       put = __cordl_internal_set__variables)) ::System::Collections::Generic::Dictionary_2<::System::Linq::Expressions::ParameterExpression*,
                                                                                                            ::System::Linq::Expressions::Interpreter::LocalVariable*>* _variables;
 
-  /// @brief Method GetBox, addr 0x64199e8, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method GetBox, addr 0x6400c60, size 0x118, virtual false, abstract: false, final false
   inline ::System::Runtime::CompilerServices::IStrongBox* GetBox(::System::Linq::Expressions::ParameterExpression* variable);
 
   static inline ::System::Linq::Expressions::Interpreter::QuoteInstruction_ExpressionQuoter*
   New_ctor(::System::Collections::Generic::Dictionary_2<::System::Linq::Expressions::ParameterExpression*, ::System::Linq::Expressions::Interpreter::LocalVariable*>* hoistedVariables,
            ::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
-  /// @brief Method VisitBlock, addr 0x6419558, size 0x1f0, virtual true, abstract: false, final false
+  /// @brief Method VisitBlock, addr 0x64007d0, size 0x1f0, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* VisitBlock(::System::Linq::Expressions::BlockExpression* node);
 
-  /// @brief Method VisitCatchBlock, addr 0x6419748, size 0x1c0, virtual true, abstract: false, final false
+  /// @brief Method VisitCatchBlock, addr 0x64009c0, size 0x1c0, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::CatchBlock* VisitCatchBlock(::System::Linq::Expressions::CatchBlock* node);
 
   /// @brief Method VisitLambda, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: false, final false
   template <typename T> inline ::System::Linq::Expressions::Expression* VisitLambda(::System::Linq::Expressions::Expression_1<T>* node);
 
-  /// @brief Method VisitParameter, addr 0x6419908, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method VisitParameter, addr 0x6400b80, size 0xe0, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* VisitParameter(::System::Linq::Expressions::ParameterExpression* node);
 
   constexpr ::System::Linq::Expressions::Interpreter::InterpretedFrame* const& __cordl_internal_get__frame() const;
@@ -116,7 +116,7 @@ public:
   constexpr void
   __cordl_internal_set__variables(::System::Collections::Generic::Dictionary_2<::System::Linq::Expressions::ParameterExpression*, ::System::Linq::Expressions::Interpreter::LocalVariable*>* value);
 
-  /// @brief Method .ctor, addr 0x64194d0, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6400748, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::Dictionary_2<::System::Linq::Expressions::ParameterExpression*, ::System::Linq::Expressions::Interpreter::LocalVariable*>* hoistedVariables,
                     ::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
@@ -135,7 +135,7 @@ public:
   QuoteInstruction_ExpressionQuoter(QuoteInstruction_ExpressionQuoter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17177 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17175 };
 
   /// @brief Field _variables, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::Dictionary_2<::System::Linq::Expressions::ParameterExpression*, ::System::Linq::Expressions::Interpreter::LocalVariable*>* ____variables;
@@ -183,7 +183,7 @@ public:
   New_ctor(::System::Linq::Expressions::Expression* operand,
            ::System::Collections::Generic::Dictionary_2<::System::Linq::Expressions::ParameterExpression*, ::System::Linq::Expressions::Interpreter::LocalVariable*>* hoistedVariables);
 
-  /// @brief Method Run, addr 0x6419428, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method Run, addr 0x64006a0, size 0xa8, virtual true, abstract: false, final false
   inline int32_t Run(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
   constexpr ::System::Collections::Generic::Dictionary_2<::System::Linq::Expressions::ParameterExpression*, ::System::Linq::Expressions::Interpreter::LocalVariable*>* const&
@@ -201,14 +201,14 @@ public:
 
   constexpr void __cordl_internal_set__operand(::System::Linq::Expressions::Expression* value);
 
-  /// @brief Method .ctor, addr 0x64193d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x640064c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Linq::Expressions::Expression* operand,
                     ::System::Collections::Generic::Dictionary_2<::System::Linq::Expressions::ParameterExpression*, ::System::Linq::Expressions::Interpreter::LocalVariable*>* hoistedVariables);
 
-  /// @brief Method get_InstructionName, addr 0x64193e4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_InstructionName, addr 0x640065c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_InstructionName();
 
-  /// @brief Method get_ProducedStack, addr 0x64193dc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ProducedStack, addr 0x6400654, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_ProducedStack();
 
 protected:
@@ -226,7 +226,7 @@ public:
   QuoteInstruction(QuoteInstruction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17178 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17176 };
 
   /// @brief Field _operand, offset: 0x10, size: 0x8, def value: None
   ::System::Linq::Expressions::Expression* ____operand;

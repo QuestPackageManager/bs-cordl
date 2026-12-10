@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/AutoWebProxyScriptEngine.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AutoWebProxyScriptEngine)
 namespace System::Collections::Generic {
@@ -27,10 +27,10 @@ namespace System::Net {
 class CORDL_TYPE AutoWebProxyScriptEngine : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetProxies, addr 0x688b374, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetProxies, addr 0x68725ec, size 0xc, virtual false, abstract: false, final false
   inline bool GetProxies(::System::Uri* destination, ::by_ref<::System::Collections::Generic::IList_1<::StringW>*> proxyList);
 
-  /// @brief Method GetProxies, addr 0x688b6f8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetProxies, addr 0x6872970, size 0xc, virtual false, abstract: false, final false
   inline bool GetProxies(::System::Uri* destination, ::by_ref<::System::Collections::Generic::IList_1<::StringW>*> proxyList, ::by_ref<int32_t> syncStatus);
 
 protected:
@@ -48,7 +48,7 @@ public:
   AutoWebProxyScriptEngine(AutoWebProxyScriptEngine const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12505 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12503 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

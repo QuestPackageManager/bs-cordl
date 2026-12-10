@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightRotationBeatmapEventData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapEventData_def.hpp"
@@ -91,20 +91,20 @@ public:
 
   __declspec(property(get = get_usePreviousEventValue, put = set_usePreviousEventValue)) bool usePreviousEventValue;
 
-  /// @brief Method ChangeRotation, addr 0x34fac7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ChangeRotation, addr 0x34ee484, size 0x8, virtual false, abstract: false, final false
   inline void ChangeRotation(float_t rotation);
 
-  /// @brief Method GetCopy, addr 0x34fac84, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method GetCopy, addr 0x34ee48c, size 0xcc, virtual true, abstract: false, final false
   inline ::GlobalNamespace::BeatmapDataItem* GetCopy();
 
-  /// @brief Method GetDefault, addr 0x34fad50, size 0x194, virtual true, abstract: false, final false
+  /// @brief Method GetDefault, addr 0x34ee558, size 0x194, virtual true, abstract: false, final false
   inline ::GlobalNamespace::BeatmapEventData* GetDefault();
 
   static inline ::GlobalNamespace::LightRotationBeatmapEventData* New_ctor(float_t time, int32_t groupId, int32_t elementId, bool usePreviousEventValue, ::GlobalNamespace::EaseType easeType,
                                                                            ::GlobalNamespace::LightAxis axis, float_t rotation, int32_t loopCount,
                                                                            ::GlobalNamespace::LightRotationDirection rotationDirection);
 
-  /// @brief Method SubtypeIdentifier, addr 0x34fac5c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SubtypeIdentifier, addr 0x34ee464, size 0x20, virtual false, abstract: false, final false
   static inline int32_t SubtypeIdentifier(int32_t groupId, int32_t elementId, ::GlobalNamespace::LightAxis axis);
 
   constexpr ::GlobalNamespace::LightAxis const& __cordl_internal_get__axis_k__BackingField() const;
@@ -155,82 +155,82 @@ public:
 
   constexpr void __cordl_internal_set__usePreviousEventValue_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x34fab78, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34ee380, size 0xe4, virtual false, abstract: false, final false
   inline void _ctor(float_t time, int32_t groupId, int32_t elementId, bool usePreviousEventValue, ::GlobalNamespace::EaseType easeType, ::GlobalNamespace::LightAxis axis, float_t rotation,
                     int32_t loopCount, ::GlobalNamespace::LightRotationDirection rotationDirection);
 
   static inline ::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::LightRotationBeatmapEventData*>* getStaticF__defaults();
 
   /// [CompilerGenerated]
-  /// @brief Method get_axis, addr 0x34fab38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_axis, addr 0x34ee340, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::LightAxis get_axis();
 
   /// [CompilerGenerated]
-  /// @brief Method get_easeType, addr 0x34fab28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_easeType, addr 0x34ee330, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::EaseType get_easeType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_elementId, addr 0x34fab08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_elementId, addr 0x34ee310, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_elementId();
 
   /// [CompilerGenerated]
-  /// @brief Method get_groupId, addr 0x34faaf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_groupId, addr 0x34ee300, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_groupId();
 
   /// [CompilerGenerated]
-  /// @brief Method get_loopCount, addr 0x34fab48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_loopCount, addr 0x34ee350, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_loopCount();
 
-  /// @brief Method get_nextSameTypeEventData, addr 0x34faa7c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_nextSameTypeEventData, addr 0x34ee284, size 0x7c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::LightRotationBeatmapEventData* get_nextSameTypeEventData();
 
-  /// @brief Method get_previousSameTypeEventData, addr 0x34faa00, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_previousSameTypeEventData, addr 0x34ee208, size 0x7c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::LightRotationBeatmapEventData* get_previousSameTypeEventData();
 
   /// [CompilerGenerated]
-  /// @brief Method get_rotation, addr 0x34fab68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotation, addr 0x34ee370, size 0x8, virtual false, abstract: false, final false
   inline float_t get_rotation();
 
   /// [CompilerGenerated]
-  /// @brief Method get_rotationDirection, addr 0x34fab58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationDirection, addr 0x34ee360, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::LightRotationDirection get_rotationDirection();
 
   /// [CompilerGenerated]
-  /// @brief Method get_usePreviousEventValue, addr 0x34fab18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_usePreviousEventValue, addr 0x34ee320, size 0x8, virtual false, abstract: false, final false
   inline bool get_usePreviousEventValue();
 
   static inline void setStaticF__defaults(::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::LightRotationBeatmapEventData*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_axis, addr 0x34fab40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_axis, addr 0x34ee348, size 0x8, virtual false, abstract: false, final false
   inline void set_axis(::GlobalNamespace::LightAxis value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_easeType, addr 0x34fab30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_easeType, addr 0x34ee338, size 0x8, virtual false, abstract: false, final false
   inline void set_easeType(::GlobalNamespace::EaseType value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_elementId, addr 0x34fab10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_elementId, addr 0x34ee318, size 0x8, virtual false, abstract: false, final false
   inline void set_elementId(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_groupId, addr 0x34fab00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_groupId, addr 0x34ee308, size 0x8, virtual false, abstract: false, final false
   inline void set_groupId(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_loopCount, addr 0x34fab50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_loopCount, addr 0x34ee358, size 0x8, virtual false, abstract: false, final false
   inline void set_loopCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_rotation, addr 0x34fab70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rotation, addr 0x34ee378, size 0x8, virtual false, abstract: false, final false
   inline void set_rotation(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_rotationDirection, addr 0x34fab60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rotationDirection, addr 0x34ee368, size 0x8, virtual false, abstract: false, final false
   inline void set_rotationDirection(::GlobalNamespace::LightRotationDirection value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_usePreviousEventValue, addr 0x34fab20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_usePreviousEventValue, addr 0x34ee328, size 0x8, virtual false, abstract: false, final false
   inline void set_usePreviousEventValue(bool value);
 
 protected:
@@ -248,7 +248,7 @@ public:
   LightRotationBeatmapEventData(LightRotationBeatmapEventData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21960 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21876 };
 
   /// [CompilerGenerated]
   /// @brief Field <groupId>k__BackingField, offset: 0x3c, size: 0x4, def value: None

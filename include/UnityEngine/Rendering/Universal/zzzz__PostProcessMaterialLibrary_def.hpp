@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/PostProcessMaterialLibrary.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Material_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(PostProcessMaterialLibrary)
 namespace UnityEngine::Rendering::Universal {
 class PostProcessData;
@@ -87,10 +87,10 @@ public:
   /// @brief Field uber, offset 0x78, size 0x8
   __declspec(property(get = __cordl_internal_get_uber, put = __cordl_internal_set_uber)) ::UnityW<::UnityEngine::Material> uber;
 
-  /// @brief Method Cleanup, addr 0x6d187bc, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method Cleanup, addr 0x6cffa34, size 0x170, virtual false, abstract: false, final false
   inline void Cleanup();
 
-  /// @brief Method Load, addr 0x6d18634, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method Load, addr 0x6cff8ac, size 0x188, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> Load(::UnityEngine::Shader* shader);
 
   static inline ::UnityEngine::Rendering::Universal::PostProcessMaterialLibrary* New_ctor(::UnityEngine::Rendering::Universal::PostProcessData* data);
@@ -203,10 +203,10 @@ public:
 
   constexpr void __cordl_internal_set_uber(::UnityW<::UnityEngine::Material> value);
 
-  /// @brief Method .ctor, addr 0x6d18410, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cff688, size 0x224, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::PostProcessData* data);
 
-  /// @brief Method get_resources, addr 0x6d18408, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_resources, addr 0x6cff680, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Rendering::Universal::PostProcessData> get_resources();
 
 protected:
@@ -224,7 +224,7 @@ public:
   PostProcessMaterialLibrary(PostProcessMaterialLibrary const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13114 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13112 };
 
   /// @brief Field stopNaN, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Material> ___stopNaN;

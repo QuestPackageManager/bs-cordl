@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Schema/JsonSchemaException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/zzzz__JsonException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(JsonSchemaException)
 namespace System::Runtime::Serialization {
@@ -74,31 +74,31 @@ public:
 
   constexpr void __cordl_internal_set__Path_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x61b9a4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61a0cb8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x61b9a64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61a0cd0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x61b9a54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61a0cc0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x61b9a5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61a0cc8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* innerException);
 
-  /// @brief Method .ctor, addr 0x61b9a6c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61a0cd8, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* innerException, ::StringW path, int32_t lineNumber, int32_t linePosition);
 
   /// [CompilerGenerated]
-  /// @brief Method get_LineNumber, addr 0x61b9a34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LineNumber, addr 0x61a0ca0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_LineNumber();
 
   /// [CompilerGenerated]
-  /// @brief Method get_LinePosition, addr 0x61b9a3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LinePosition, addr 0x61a0ca8, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_LinePosition();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Path, addr 0x61b9a44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Path, addr 0x61a0cb0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Path();
 
 protected:
@@ -116,7 +116,7 @@ public:
   JsonSchemaException(JsonSchemaException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13792 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13790 };
 
   /// [CompilerGenerated]
   /// @brief Field <LineNumber>k__BackingField, offset: 0x8c, size: 0x4, def value: None

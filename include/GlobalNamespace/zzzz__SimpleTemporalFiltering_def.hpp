@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SimpleTemporalFiltering.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__RenderTexture_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SimpleTemporalFiltering)
 namespace UnityEngine {
@@ -41,10 +41,10 @@ public:
   __declspec(property(get = __cordl_internal_get__temporalFilteringTextures, put = __cordl_internal_set__temporalFilteringTextures)) ::ArrayW<::UnityW<::UnityEngine::RenderTexture>>
       _temporalFilteringTextures;
 
-  /// @brief Method CreateRenderTexturesIfNeeded, addr 0x63a8240, size 0x298, virtual false, abstract: false, final false
+  /// @brief Method CreateRenderTexturesIfNeeded, addr 0x638f4b8, size 0x298, virtual false, abstract: false, final false
   inline void CreateRenderTexturesIfNeeded(int32_t width, int32_t height);
 
-  /// @brief Method FilterTexture, addr 0x63a80cc, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method FilterTexture, addr 0x638f344, size 0x174, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::RenderTexture> FilterTexture(::UnityEngine::RenderTexture* src);
 
   static inline ::GlobalNamespace::SimpleTemporalFiltering* New_ctor();
@@ -73,7 +73,7 @@ public:
 
   constexpr void __cordl_internal_set__temporalFilteringTextures(::ArrayW<::UnityW<::UnityEngine::RenderTexture>> value);
 
-  /// @brief Method .ctor, addr 0x63a8010, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x638f288, size 0xbc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -91,7 +91,7 @@ public:
   SimpleTemporalFiltering(SimpleTemporalFiltering const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21248 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21246 };
 
   /// @brief Field _temporalFilteringTextures, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::UnityW<::UnityEngine::RenderTexture>> ____temporalFilteringTextures;

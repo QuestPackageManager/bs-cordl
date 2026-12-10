@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlTypeMapMemberFlatList.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Serialization/zzzz__XmlTypeMapMemberExpandable_def.hpp"
@@ -35,13 +35,13 @@ public:
 
   constexpr void __cordl_internal_set__listMap(::System::Xml::Serialization::ListMap* value);
 
-  /// @brief Method .ctor, addr 0x6778338, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x675f5b0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_ListMap, addr 0x6778328, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ListMap, addr 0x675f5a0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::ListMap* get_ListMap();
 
-  /// @brief Method set_ListMap, addr 0x6778330, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ListMap, addr 0x675f5a8, size 0x8, virtual false, abstract: false, final false
   inline void set_ListMap(::System::Xml::Serialization::ListMap* value);
 
 protected:
@@ -59,7 +59,7 @@ public:
   XmlTypeMapMemberFlatList(XmlTypeMapMemberFlatList const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11525 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11523 };
 
   /// @brief Field _listMap, offset: 0x80, size: 0x8, def value: None
   ::System::Xml::Serialization::ListMap* ____listMap;

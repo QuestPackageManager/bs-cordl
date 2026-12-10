@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Net/CookieContainer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/zzzz__HeaderVariantInfo_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CookieContainer)
 namespace System::Collections::Generic {
@@ -62,38 +62,38 @@ public:
   /// @brief Field m_maxCookiesPerDomain, offset 0x20, size 0x4
   __declspec(property(get = __cordl_internal_get_m_maxCookiesPerDomain, put = __cordl_internal_set_m_maxCookiesPerDomain)) int32_t m_maxCookiesPerDomain;
 
-  /// @brief Method Add, addr 0x68829dc, size 0x7f4, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6869c54, size 0x7f4, virtual false, abstract: false, final false
   inline void Add(::System::Net::Cookie* cookie, bool throwOnError);
 
-  /// @brief Method AddRemoveDomain, addr 0x68828bc, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method AddRemoveDomain, addr 0x6869b34, size 0x120, virtual false, abstract: false, final false
   inline void AddRemoveDomain(::StringW key, ::System::Net::PathList* value);
 
-  /// @brief Method AgeCookies, addr 0x68837e0, size 0x1384, virtual false, abstract: false, final false
+  /// @brief Method AgeCookies, addr 0x686aa58, size 0x1384, virtual false, abstract: false, final false
   inline bool AgeCookies(::StringW domain);
 
-  /// @brief Method BuildCookieCollectionFromDomainMatches, addr 0x6885ab8, size 0x79c, virtual false, abstract: false, final false
+  /// @brief Method BuildCookieCollectionFromDomainMatches, addr 0x686cd30, size 0x79c, virtual false, abstract: false, final false
   inline void BuildCookieCollectionFromDomainMatches(::System::Uri* uri, bool isSecure, int32_t port, ::System::Net::CookieCollection* cookies,
                                                      ::System::Collections::Generic::List_1<::StringW>* domainAttribute, bool matchOnlyPlainCookie);
 
-  /// @brief Method CookieCutter, addr 0x6884f2c, size 0x6d8, virtual false, abstract: false, final false
+  /// @brief Method CookieCutter, addr 0x686c1a4, size 0x6d8, virtual false, abstract: false, final false
   inline ::System::Net::CookieCollection* CookieCutter(::System::Uri* uri, ::StringW headerName, ::StringW setCookieHeader, bool isThrow);
 
-  /// @brief Method ExpireCollection, addr 0x6884ba8, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method ExpireCollection, addr 0x686be20, size 0x178, virtual false, abstract: false, final false
   inline int32_t ExpireCollection(::System::Net::CookieCollection* cc);
 
-  /// @brief Method GetCookieHeader, addr 0x6886474, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetCookieHeader, addr 0x686d6ec, size 0xbc, virtual false, abstract: false, final false
   inline ::StringW GetCookieHeader(::System::Uri* uri);
 
-  /// @brief Method GetCookieHeader, addr 0x6886530, size 0x38c, virtual false, abstract: false, final false
+  /// @brief Method GetCookieHeader, addr 0x686d7a8, size 0x38c, virtual false, abstract: false, final false
   inline ::StringW GetCookieHeader(::System::Uri* uri, ::by_ref<::StringW> optCookie2);
 
-  /// @brief Method InternalGetCookies, addr 0x6885604, size 0x4b4, virtual false, abstract: false, final false
+  /// @brief Method InternalGetCookies, addr 0x686c87c, size 0x4b4, virtual false, abstract: false, final false
   inline ::System::Net::CookieCollection* InternalGetCookies(::System::Uri* uri);
 
-  /// @brief Method IsLocalDomain, addr 0x6884d40, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method IsLocalDomain, addr 0x686bfb8, size 0x1ec, virtual false, abstract: false, final false
   inline bool IsLocalDomain(::StringW host);
 
-  /// @brief Method MergeUpdateCollections, addr 0x6886274, size 0x200, virtual false, abstract: false, final false
+  /// @brief Method MergeUpdateCollections, addr 0x686d4ec, size 0x200, virtual false, abstract: false, final false
   inline void MergeUpdateCollections(::System::Net::CookieCollection* destination, ::System::Net::CookieCollection* source, int32_t port, bool isSecure, bool isPlainOnly);
 
   static inline ::System::Net::CookieContainer* New_ctor();
@@ -134,7 +134,7 @@ public:
 
   constexpr void __cordl_internal_set_m_maxCookiesPerDomain(int32_t value);
 
-  /// @brief Method .ctor, addr 0x68827e0, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6869a58, size 0xdc, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<::System::Net::HeaderVariantInfo> getStaticF_HeaderInfo();
@@ -156,7 +156,7 @@ public:
   CookieContainer(CookieContainer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12495 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12493 };
 
   /// @brief Field m_domainTable, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Hashtable* ___m_domainTable;

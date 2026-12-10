@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatmapSaveDataVersion3/BeatmapSaveDataItem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -45,10 +45,10 @@ public:
 
   constexpr void __cordl_internal_set_b(float_t value);
 
-  /// @brief Method .ctor, addr 0x3a16798, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a00fb0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(float_t beat);
 
-  /// @brief Method get_beat, addr 0x3a16790, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_beat, addr 0x3a00fa8, size 0x8, virtual true, abstract: false, final true
   inline float_t get_beat();
 
   /// @brief Convert to "::BeatmapSaveDataCommon::IBeat"
@@ -72,7 +72,7 @@ public:
   BeatmapSaveDataItem(BeatmapSaveDataItem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14832 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14830 };
 
   /// [SerializeField]
   /// @brief Field b, offset: 0x10, size: 0x4, def value: None

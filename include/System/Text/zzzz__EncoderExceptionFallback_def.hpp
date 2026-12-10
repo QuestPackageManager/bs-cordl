@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Text/EncoderExceptionFallback.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Text/zzzz__EncoderFallback_def.hpp"
@@ -28,21 +28,21 @@ public:
   // Declarations
   __declspec(property(get = get_MaxCharCount)) int32_t MaxCharCount;
 
-  /// @brief Method CreateFallbackBuffer, addr 0x5f2869c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method CreateFallbackBuffer, addr 0x5f0f908, size 0x44, virtual true, abstract: false, final false
   inline ::System::Text::EncoderFallbackBuffer* CreateFallbackBuffer();
 
-  /// @brief Method Equals, addr 0x5f286ec, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5f0f958, size 0x60, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* value);
 
-  /// @brief Method GetHashCode, addr 0x5f2874c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5f0f9b8, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::Text::EncoderExceptionFallback* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5f28698, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f0f904, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_MaxCharCount, addr 0x5f286e4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_MaxCharCount, addr 0x5f0f950, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_MaxCharCount();
 
 protected:

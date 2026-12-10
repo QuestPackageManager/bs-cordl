@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(LightManager)
@@ -71,19 +71,19 @@ public:
 
   static inline ::GlobalNamespace::LightManager* New_ctor();
 
-  /// @brief Method OnCameraPreRender, addr 0x5cb511c, size 0x628, virtual false, abstract: false, final false
+  /// @brief Method OnCameraPreRender, addr 0x5c9cd3c, size 0x628, virtual false, abstract: false, final false
   inline void OnCameraPreRender(::UnityEngine::Rendering::ScriptableRenderContext context, ::UnityEngine::Camera* currentCamera);
 
-  /// @brief Method OnDestroy, addr 0x5cb5744, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5c9d364, size 0x4, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnDisable, addr 0x5cb509c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5c9ccbc, size 0x80, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5cb501c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5c9cc3c, size 0x80, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method ResetColors, addr 0x5cb5748, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method ResetColors, addr 0x5c9d368, size 0xe8, virtual false, abstract: false, final false
   inline void ResetColors();
 
   constexpr ::ArrayW<::UnityEngine::Vector4> const& __cordl_internal_get__directionalLightColors() const;
@@ -128,7 +128,7 @@ public:
 
   constexpr void __cordl_internal_set_lastRefreshFrameNum(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5cb5830, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c9d450, size 0xdc, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__directionalLightColorsID();
@@ -170,7 +170,7 @@ public:
   LightManager(LightManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19883 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19881 };
 
   /// @brief Field _directionalLightDirections, offset: 0x20, size: 0x8, def value: None
   ::ArrayW<::UnityEngine::Vector4> ____directionalLightDirections;

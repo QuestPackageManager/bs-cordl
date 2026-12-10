@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AlphabetScrollInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -48,7 +48,7 @@ public:
 
   constexpr void __cordl_internal_set_character(char16_t value);
 
-  /// @brief Method .ctor, addr 0x5cc13fc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca901c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(char16_t character, int32_t cellIdx);
 
 protected:
@@ -66,7 +66,7 @@ public:
   AlphabetScrollInfo_Data(AlphabetScrollInfo_Data const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19600 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19598 };
 
   /// @brief Field character, offset: 0x10, size: 0x2, def value: None
   char16_t ___character;
@@ -95,7 +95,7 @@ public:
 
   static inline ::GlobalNamespace::AlphabetScrollInfo* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5cc13f8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca9018, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -113,7 +113,7 @@ public:
   AlphabetScrollInfo(AlphabetScrollInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19601 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19599 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

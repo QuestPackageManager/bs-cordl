@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Poly2Tri/TriangulationUtil.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -29,21 +29,21 @@ public:
   /// @brief Field EPSILON, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_EPSILON, put = setStaticF_EPSILON)) double_t EPSILON;
 
-  /// @brief Method InScanArea, addr 0x6b1a548, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method InScanArea, addr 0x6b017c0, size 0x78, virtual false, abstract: false, final false
   static inline bool InScanArea(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* pa, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* pb,
                                 ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* pc, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* pd);
 
   static inline ::UnityEngine::ProBuilder::Poly2Tri::TriangulationUtil* New_ctor();
 
-  /// @brief Method Orient2d, addr 0x6b18b5c, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method Orient2d, addr 0x6affdd4, size 0xec, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Poly2Tri::Orientation Orient2d(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* pa, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* pb,
                                                                           ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* pc);
 
-  /// @brief Method SmartIncircle, addr 0x6b1ae34, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method SmartIncircle, addr 0x6b020ac, size 0xc4, virtual false, abstract: false, final false
   static inline bool SmartIncircle(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* pa, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* pb,
                                    ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* pc, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* pd);
 
-  /// @brief Method .ctor, addr 0x6b1c374, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b035ec, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline double_t getStaticF_EPSILON();
@@ -65,7 +65,7 @@ public:
   TriangulationUtil(TriangulationUtil const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22651 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22567 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

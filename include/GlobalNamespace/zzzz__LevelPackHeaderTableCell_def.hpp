@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LevelPackHeaderTableCell.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__TableCell_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LevelPackHeaderTableCell)
 namespace HMUI {
 struct SelectableCell_TransitionType;
@@ -46,18 +46,18 @@ public:
   /// @brief Field _selectedBackgroundColor, offset 0x98, size 0x10
   __declspec(property(get = __cordl_internal_get__selectedBackgroundColor, put = __cordl_internal_set__selectedBackgroundColor)) ::UnityEngine::Color _selectedBackgroundColor;
 
-  /// @brief Method HighlightDidChange, addr 0x5e5c528, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method HighlightDidChange, addr 0x5e43794, size 0x4, virtual true, abstract: false, final false
   inline void HighlightDidChange(::HMUI::SelectableCell_TransitionType transitionType);
 
   static inline ::GlobalNamespace::LevelPackHeaderTableCell* New_ctor();
 
-  /// @brief Method RefreshVisuals, addr 0x5e5c48c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method RefreshVisuals, addr 0x5e436f8, size 0x9c, virtual false, abstract: false, final false
   inline void RefreshVisuals();
 
-  /// @brief Method SelectionDidChange, addr 0x5e5c488, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SelectionDidChange, addr 0x5e436f4, size 0x4, virtual true, abstract: false, final false
   inline void SelectionDidChange(::HMUI::SelectableCell_TransitionType transitionType);
 
-  /// @brief Method SetData, addr 0x5e5c468, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x5e436d4, size 0x20, virtual false, abstract: false, final false
   inline void SetData(::StringW headerText);
 
   constexpr ::UnityW<::UnityEngine::UI::Image> const& __cordl_internal_get__backgroundImage() const;
@@ -90,7 +90,7 @@ public:
 
   constexpr void __cordl_internal_set__selectedBackgroundColor(::UnityEngine::Color value);
 
-  /// @brief Method .ctor, addr 0x5e5c52c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e43798, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

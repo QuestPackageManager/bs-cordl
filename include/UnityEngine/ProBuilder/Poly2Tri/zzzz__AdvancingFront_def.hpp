@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Poly2Tri/AdvancingFront.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(AdvancingFront)
 namespace UnityEngine::ProBuilder::Poly2Tri {
@@ -36,28 +36,28 @@ public:
   /// @brief Field Tail, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_Tail, put = __cordl_internal_set_Tail)) ::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* Tail;
 
-  /// @brief Method AddNode, addr 0x6b17590, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method AddNode, addr 0x6afe808, size 0x4, virtual false, abstract: false, final false
   inline void AddNode(::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* node);
 
-  /// @brief Method FindSearchNode, addr 0x6b1768c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method FindSearchNode, addr 0x6afe904, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* FindSearchNode(double_t x);
 
-  /// @brief Method LocateNode, addr 0x6b17694, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method LocateNode, addr 0x6afe90c, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* LocateNode(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* point);
 
-  /// @brief Method LocateNode, addr 0x6b176a8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method LocateNode, addr 0x6afe920, size 0x5c, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* LocateNode(double_t x);
 
-  /// @brief Method LocatePoint, addr 0x6b17704, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method LocatePoint, addr 0x6afe97c, size 0xf0, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* LocatePoint(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* point);
 
   static inline ::UnityEngine::ProBuilder::Poly2Tri::AdvancingFront* New_ctor(::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* head,
                                                                               ::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* tail);
 
-  /// @brief Method RemoveNode, addr 0x6b17594, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method RemoveNode, addr 0x6afe80c, size 0x4, virtual false, abstract: false, final false
   inline void RemoveNode(::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* node);
 
-  /// @brief Method ToString, addr 0x6b17598, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6afe810, size 0xf4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* const& __cordl_internal_get_Head() const;
@@ -78,7 +78,7 @@ public:
 
   constexpr void __cordl_internal_set_Tail(::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* value);
 
-  /// @brief Method .ctor, addr 0x6b17584, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6afe7fc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* head, ::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* tail);
 
 protected:
@@ -96,7 +96,7 @@ public:
   AdvancingFront(AdvancingFront const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22630 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22546 };
 
   /// @brief Field Head, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* ___Head;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/NativeRenderPassCompiler/PassInputData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__ResourceHandle_def.hpp"
@@ -25,7 +25,7 @@ namespace UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler {
 struct CORDL_TYPE PassInputData {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x6c64c60, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c4bed8, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::ResourceHandle const> resource);
 
   // Ctor Parameters []
@@ -36,7 +36,7 @@ public:
   constexpr PassInputData(::UnityEngine::Rendering::RenderGraphModule::ResourceHandle resource) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9410 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9408 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };

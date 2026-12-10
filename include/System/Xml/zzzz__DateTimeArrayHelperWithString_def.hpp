@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/DateTimeArrayHelperWithString.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__ArrayHelper_2_def.hpp"
 #include "System/zzzz__DateTime_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DateTimeArrayHelperWithString)
 namespace System::Xml {
@@ -37,13 +37,13 @@ public:
 
   static inline ::System::Xml::DateTimeArrayHelperWithString* New_ctor();
 
-  /// @brief Method ReadArray, addr 0x6558878, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method ReadArray, addr 0x653faf0, size 0x38, virtual true, abstract: false, final false
   inline int32_t ReadArray(::System::Xml::XmlDictionaryReader* reader, ::StringW localName, ::StringW namespaceUri, ::ArrayW<::System::DateTime> array, int32_t offset, int32_t count);
 
-  /// @brief Method WriteArray, addr 0x65588b0, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method WriteArray, addr 0x653fb28, size 0x3c, virtual true, abstract: false, final false
   inline void WriteArray(::System::Xml::XmlDictionaryWriter* writer, ::StringW prefix, ::StringW localName, ::StringW namespaceUri, ::ArrayW<::System::DateTime> array, int32_t offset, int32_t count);
 
-  /// @brief Method .ctor, addr 0x65588ec, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x653fb64, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Xml::DateTimeArrayHelperWithString* getStaticF_Instance();
@@ -65,7 +65,7 @@ public:
   DateTimeArrayHelperWithString(DateTimeArrayHelperWithString const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16334 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16332 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

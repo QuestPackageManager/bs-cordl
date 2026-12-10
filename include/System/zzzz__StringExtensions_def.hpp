@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/StringExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(StringExtensions)
 // Forward declare root types
@@ -23,7 +23,7 @@ class CORDL_TYPE StringExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method SubstringTrim, addr 0x67d8db8, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method SubstringTrim, addr 0x67c0030, size 0x13c, virtual false, abstract: false, final false
   static inline ::StringW SubstringTrim(::StringW value, int32_t startIndex, int32_t length);
 
 protected:
@@ -41,7 +41,7 @@ public:
   StringExtensions(StringExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11997 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11995 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Data/DataRow.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/zzzz__DataRowAction_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DataRow)
 namespace System::Collections {
@@ -132,153 +132,153 @@ public:
   /// @brief Field s_objectTypeCount, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_s_objectTypeCount, put = setStaticF_s_objectTypeCount)) int32_t s_objectTypeCount;
 
-  /// @brief Method AcceptChanges, addr 0x6484b94, size 0x364, virtual false, abstract: false, final false
+  /// @brief Method AcceptChanges, addr 0x646be0c, size 0x364, virtual false, abstract: false, final false
   inline void AcceptChanges();
 
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)2)]
-  /// @brief Method BeginEdit, addr 0x6484ef8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method BeginEdit, addr 0x646c170, size 0x4, virtual false, abstract: false, final false
   inline void BeginEdit();
 
-  /// @brief Method BeginEditInternal, addr 0x64844b0, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method BeginEditInternal, addr 0x646b728, size 0xc4, virtual false, abstract: false, final false
   inline bool BeginEditInternal();
 
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)2)]
-  /// @brief Method CancelEdit, addr 0x64845ac, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method CancelEdit, addr 0x646b824, size 0x64, virtual false, abstract: false, final false
   inline void CancelEdit();
 
-  /// @brief Method CheckColumn, addr 0x64843d8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method CheckColumn, addr 0x646b650, size 0x78, virtual false, abstract: false, final false
   inline void CheckColumn(::System::Data::DataColumn* column);
 
-  /// @brief Method CheckForLoops, addr 0x64802c8, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method CheckForLoops, addr 0x6467540, size 0xd4, virtual false, abstract: false, final false
   inline void CheckForLoops(::System::Data::DataRelation* rel);
 
-  /// @brief Method CheckInTable, addr 0x6484efc, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method CheckInTable, addr 0x646c174, size 0x38, virtual false, abstract: false, final false
   inline void CheckInTable();
 
-  /// @brief Method ClearError, addr 0x647ba6c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method ClearError, addr 0x6462ce4, size 0x28, virtual false, abstract: false, final false
   inline void ClearError(::System::Data::DataColumn* column);
 
-  /// @brief Method ClearErrors, addr 0x6485268, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method ClearErrors, addr 0x646c4e0, size 0x28, virtual false, abstract: false, final false
   inline void ClearErrors();
 
-  /// @brief Method CopyValuesIntoStore, addr 0x6486924, size 0x314, virtual false, abstract: false, final false
+  /// @brief Method CopyValuesIntoStore, addr 0x646db9c, size 0x314, virtual false, abstract: false, final false
   inline int32_t CopyValuesIntoStore(::System::Collections::ArrayList* storeList, ::System::Collections::ArrayList* nullbitList, int32_t storeIndex);
 
-  /// @brief Method Delete, addr 0x6484f34, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Delete, addr 0x646c1ac, size 0x60, virtual false, abstract: false, final false
   inline void Delete();
 
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)2)]
-  /// @brief Method EndEdit, addr 0x6484610, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method EndEdit, addr 0x646b888, size 0xdc, virtual false, abstract: false, final false
   inline void EndEdit();
 
-  /// @brief Method GetChildRows, addr 0x6485380, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetChildRows, addr 0x646c5f8, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Data::DataRow*> GetChildRows(::System::Data::DataRelation* relation);
 
-  /// @brief Method GetChildRows, addr 0x6485388, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method GetChildRows, addr 0x646c600, size 0x11c, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Data::DataRow*> GetChildRows(::System::Data::DataRelation* relation, ::System::Data::DataRowVersion version);
 
-  /// @brief Method GetColumnError, addr 0x64851e0, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method GetColumnError, addr 0x646c458, size 0x88, virtual false, abstract: false, final false
   inline ::StringW GetColumnError(::System::Data::DataColumn* column);
 
-  /// @brief Method GetColumnValues, addr 0x6485794, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetColumnValues, addr 0x646ca0c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetColumnValues(::ArrayW<::System::Data::DataColumn*> columns);
 
-  /// @brief Method GetColumnValues, addr 0x648579c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetColumnValues, addr 0x646ca14, size 0x44, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetColumnValues(::ArrayW<::System::Data::DataColumn*> columns, ::System::Data::DataRowVersion version);
 
-  /// @brief Method GetColumnsInError, addr 0x64852d0, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetColumnsInError, addr 0x646c548, size 0xb0, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Data::DataColumn*> GetColumnsInError();
 
-  /// @brief Method GetCurrentRecordNo, addr 0x64857fc, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentRecordNo, addr 0x646ca74, size 0x38, virtual false, abstract: false, final false
   inline int32_t GetCurrentRecordNo();
 
-  /// @brief Method GetDataColumn, addr 0x6484030, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method GetDataColumn, addr 0x646b2a8, size 0x68, virtual false, abstract: false, final false
   inline ::System::Data::DataColumn* GetDataColumn(::StringW columnName);
 
-  /// @brief Method GetDefaultRecord, addr 0x6484450, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultRecord, addr 0x646b6c8, size 0x60, virtual false, abstract: false, final false
   inline int32_t GetDefaultRecord();
 
-  /// @brief Method GetDefaultRowVersion, addr 0x648586c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultRowVersion, addr 0x646cae4, size 0x30, virtual false, abstract: false, final false
   inline ::System::Data::DataRowVersion GetDefaultRowVersion(::System::Data::DataViewRowState viewState);
 
-  /// @brief Method GetKeyValues, addr 0x64857e0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetKeyValues, addr 0x646ca58, size 0x1c, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetKeyValues(::System::Data::DataKey key);
 
-  /// @brief Method GetKeyValues, addr 0x647e33c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetKeyValues, addr 0x64655b4, size 0x20, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetKeyValues(::System::Data::DataKey key, ::System::Data::DataRowVersion version);
 
-  /// @brief Method GetNestedParentCount, addr 0x6483f3c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetNestedParentCount, addr 0x646b1b4, size 0xc8, virtual false, abstract: false, final false
   inline int32_t GetNestedParentCount();
 
-  /// @brief Method GetNestedParentRow, addr 0x64855b4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetNestedParentRow, addr 0x646c82c, size 0xbc, virtual false, abstract: false, final false
   inline ::System::Data::DataRow* GetNestedParentRow(::System::Data::DataRowVersion version);
 
-  /// @brief Method GetOriginalRecordNo, addr 0x6485834, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetOriginalRecordNo, addr 0x646caac, size 0x38, virtual false, abstract: false, final false
   inline int32_t GetOriginalRecordNo();
 
-  /// @brief Method GetParentRow, addr 0x648039c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetParentRow, addr 0x6467614, size 0x8, virtual false, abstract: false, final false
   inline ::System::Data::DataRow* GetParentRow(::System::Data::DataRelation* relation);
 
-  /// @brief Method GetParentRow, addr 0x64854a4, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method GetParentRow, addr 0x646c71c, size 0x110, virtual false, abstract: false, final false
   inline ::System::Data::DataRow* GetParentRow(::System::Data::DataRelation* relation, ::System::Data::DataRowVersion version);
 
-  /// @brief Method GetParentRows, addr 0x6485670, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetParentRows, addr 0x646c8e8, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Data::DataRow*> GetParentRows(::System::Data::DataRelation* relation);
 
-  /// @brief Method GetParentRows, addr 0x6485678, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method GetParentRows, addr 0x646c8f0, size 0x11c, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Data::DataRow*> GetParentRows(::System::Data::DataRelation* relation, ::System::Data::DataRowVersion version);
 
-  /// @brief Method GetProposedRecordNo, addr 0x6484574, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetProposedRecordNo, addr 0x646b7ec, size 0x38, virtual false, abstract: false, final false
   inline int32_t GetProposedRecordNo();
 
-  /// @brief Method GetRecordFromVersion, addr 0x6484738, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetRecordFromVersion, addr 0x646b9b0, size 0x60, virtual false, abstract: false, final false
   inline int32_t GetRecordFromVersion(::System::Data::DataRowVersion version);
 
-  /// @brief Method GetRecordState, addr 0x648589c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method GetRecordState, addr 0x646cb14, size 0x58, virtual false, abstract: false, final false
   inline ::System::Data::DataViewRowState GetRecordState(int32_t record);
 
-  /// @brief Method HasKeyChanged, addr 0x64858f4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method HasKeyChanged, addr 0x646cb6c, size 0xc, virtual false, abstract: false, final false
   inline bool HasKeyChanged(::System::Data::DataKey key);
 
-  /// @brief Method HasKeyChanged, addr 0x6485900, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method HasKeyChanged, addr 0x646cb78, size 0x84, virtual false, abstract: false, final false
   inline bool HasKeyChanged(::System::Data::DataKey key, ::System::Data::DataRowVersion version1, ::System::Data::DataRowVersion version2);
 
-  /// @brief Method HasVersion, addr 0x647e540, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method HasVersion, addr 0x64657b8, size 0x84, virtual false, abstract: false, final false
   inline bool HasVersion(::System::Data::DataRowVersion version);
 
-  /// @brief Method HaveValuesChanged, addr 0x6485984, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method HaveValuesChanged, addr 0x646cbfc, size 0xc, virtual false, abstract: false, final false
   inline bool HaveValuesChanged(::ArrayW<::System::Data::DataColumn*> columns);
 
-  /// @brief Method HaveValuesChanged, addr 0x6485990, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method HaveValuesChanged, addr 0x646cc08, size 0xa0, virtual false, abstract: false, final false
   inline bool HaveValuesChanged(::ArrayW<::System::Data::DataColumn*> columns, ::System::Data::DataRowVersion version1, ::System::Data::DataRowVersion version2);
 
   static inline ::System::Data::DataRow* New_ctor(::System::Data::DataRowBuilder* builder);
 
-  /// @brief Method RejectChanges, addr 0x6485a30, size 0x5f0, virtual false, abstract: false, final false
+  /// @brief Method RejectChanges, addr 0x646cca8, size 0x5f0, virtual false, abstract: false, final false
   inline void RejectChanges();
 
-  /// @brief Method ResetLastChangedColumn, addr 0x6483cf8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ResetLastChangedColumn, addr 0x646af70, size 0xc, virtual false, abstract: false, final false
   inline void ResetLastChangedColumn();
 
-  /// @brief Method RowErrorChanged, addr 0x6483c90, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method RowErrorChanged, addr 0x646af08, size 0x50, virtual false, abstract: false, final false
   inline void RowErrorChanged();
 
-  /// @brief Method SetColumnError, addr 0x6484ff8, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method SetColumnError, addr 0x646c270, size 0x1e8, virtual false, abstract: false, final false
   inline void SetColumnError(::System::Data::DataColumn* column, ::StringW error);
 
-  /// @brief Method SetColumnError, addr 0x6484f94, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method SetColumnError, addr 0x646c20c, size 0x64, virtual false, abstract: false, final false
   inline void SetColumnError(int32_t columnIndex, ::StringW error);
 
-  /// @brief Method SetKeyValues, addr 0x6486020, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method SetKeyValues, addr 0x646d298, size 0x118, virtual false, abstract: false, final false
   inline void SetKeyValues(::System::Data::DataKey key, ::ArrayW<::System::Object*> keyValues);
 
-  /// @brief Method SetNestedParentRow, addr 0x6486138, size 0x3cc, virtual false, abstract: false, final false
+  /// @brief Method SetNestedParentRow, addr 0x646d3b0, size 0x3cc, virtual false, abstract: false, final false
   inline void SetNestedParentRow(::System::Data::DataRow* parentRow, bool setNonNested);
 
-  /// @brief Method SetParentRowToDBNull, addr 0x6486504, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method SetParentRowToDBNull, addr 0x646d77c, size 0x2b8, virtual false, abstract: false, final false
   inline void SetParentRowToDBNull();
 
-  /// @brief Method SetParentRowToDBNull, addr 0x64867bc, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method SetParentRowToDBNull, addr 0x646da34, size 0x168, virtual false, abstract: false, final false
   inline void SetParentRowToDBNull(::System::Data::DataRelation* relation);
 
   constexpr ::System::Data::DataRowAction const& __cordl_internal_get__action() const;
@@ -371,62 +371,62 @@ public:
 
   constexpr void __cordl_internal_set__tempRecord(int32_t value);
 
-  /// @brief Method .ctor, addr 0x648398c, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x646ac04, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataRowBuilder* builder);
 
   static inline int32_t getStaticF_s_objectTypeCount();
 
-  /// @brief Method get_HasErrors, addr 0x6485290, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method get_HasErrors, addr 0x646c508, size 0x40, virtual false, abstract: false, final false
   inline bool get_HasErrors();
 
-  /// @brief Method get_HasPropertyChanged, addr 0x6483a5c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_HasPropertyChanged, addr 0x646acd4, size 0x10, virtual false, abstract: false, final false
   inline bool get_HasPropertyChanged();
 
-  /// @brief Method get_Item, addr 0x6483ef0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x646b168, size 0x44, virtual false, abstract: false, final false
   inline ::System::Object* get_Item(::System::Data::DataColumn* column);
 
-  /// @brief Method get_Item, addr 0x64846ec, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x646b964, size 0x4c, virtual false, abstract: false, final false
   inline ::System::Object* get_Item(::System::Data::DataColumn* column, ::System::Data::DataRowVersion version);
 
-  /// @brief Method get_LastChangedColumn, addr 0x6483a2c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_LastChangedColumn, addr 0x646aca4, size 0x1c, virtual false, abstract: false, final false
   inline ::System::Data::DataColumn* get_LastChangedColumn();
 
-  /// @brief Method get_RBTreeNodeId, addr 0x6483a6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RBTreeNodeId, addr 0x646ace4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_RBTreeNodeId();
 
-  /// @brief Method get_RowError, addr 0x6483b30, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_RowError, addr 0x646ada8, size 0x24, virtual false, abstract: false, final false
   inline ::StringW get_RowError();
 
-  /// @brief Method get_RowState, addr 0x6483d04, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method get_RowState, addr 0x646af7c, size 0x1ec, virtual false, abstract: false, final false
   inline ::System::Data::DataRowState get_RowState();
 
-  /// @brief Method get_Table, addr 0x6483f34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Table, addr 0x646b1ac, size 0x8, virtual false, abstract: false, final false
   inline ::System::Data::DataTable* get_Table();
 
-  /// @brief Method get_rowID, addr 0x6483ce0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rowID, addr 0x646af58, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_rowID();
 
   static inline void setStaticF_s_objectTypeCount(int32_t value);
 
-  /// @brief Method set_Item, addr 0x6484098, size 0x340, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x646b310, size 0x340, virtual false, abstract: false, final false
   inline void set_Item(::System::Data::DataColumn* column, ::System::Object* value);
 
-  /// @brief Method set_Item, addr 0x6484004, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x646b27c, size 0x2c, virtual false, abstract: false, final false
   inline void set_Item(::StringW columnName, ::System::Object* value);
 
-  /// @brief Method set_ItemArray, addr 0x6484798, size 0x3fc, virtual false, abstract: false, final false
+  /// @brief Method set_ItemArray, addr 0x646ba10, size 0x3fc, virtual false, abstract: false, final false
   inline void set_ItemArray(::ArrayW<::System::Object*> value);
 
-  /// @brief Method set_LastChangedColumn, addr 0x6483a48, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_LastChangedColumn, addr 0x646acc0, size 0x14, virtual false, abstract: false, final false
   inline void set_LastChangedColumn(::System::Data::DataColumn* value);
 
-  /// @brief Method set_RBTreeNodeId, addr 0x6483a74, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method set_RBTreeNodeId, addr 0x646acec, size 0xbc, virtual false, abstract: false, final false
   inline void set_RBTreeNodeId(int32_t value);
 
-  /// @brief Method set_RowError, addr 0x6483b54, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method set_RowError, addr 0x646adcc, size 0x13c, virtual false, abstract: false, final false
   inline void set_RowError(::StringW value);
 
-  /// @brief Method set_rowID, addr 0x6483ce8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_rowID, addr 0x646af60, size 0x10, virtual false, abstract: false, final false
   inline void set_rowID(int64_t value);
 
 protected:
@@ -444,7 +444,7 @@ public:
   DataRow(DataRow const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14023 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14021 };
 
   /// @brief Field _table, offset: 0x10, size: 0x8, def value: None
   ::System::Data::DataTable* ____table;

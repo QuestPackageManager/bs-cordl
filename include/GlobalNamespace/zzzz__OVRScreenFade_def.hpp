@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRScreenFade.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -84,26 +84,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6365160, size 0x12c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x634c3cc, size 0x12c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::OVRScreenFade__Fade_d__25* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x636528c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x634c4f8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6365294, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x634c500, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x63652cc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x634c538, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x636515c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x634c3c8, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -143,7 +143,7 @@ public:
   constexpr void __cordl_internal_set_startAlpha(float_t value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x636512c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x634c398, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -170,7 +170,7 @@ public:
   OVRScreenFade__Fade_d__25(OVRScreenFade__Fade_d__25 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8105 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8103 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -257,36 +257,36 @@ public:
   __declspec(property(get = __cordl_internal_get_uiFadeAlpha, put = __cordl_internal_set_uiFadeAlpha)) float_t uiFadeAlpha;
 
   /// [IteratorStateMachine(typeof(OVRScreenFade::<Fade>d__25))]
-  /// @brief Method Fade, addr 0x6364d6c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Fade, addr 0x634bfd8, size 0x68, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* Fade(float_t startAlpha, float_t endAlpha);
 
-  /// @brief Method FadeIn, addr 0x6364d44, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method FadeIn, addr 0x634bfb0, size 0x28, virtual false, abstract: false, final false
   inline void FadeIn();
 
-  /// @brief Method FadeOut, addr 0x6364dd4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method FadeOut, addr 0x634c040, size 0x28, virtual false, abstract: false, final false
   inline void FadeOut();
 
   static inline ::GlobalNamespace::OVRScreenFade* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x6364e3c, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x634c0a8, size 0x1c0, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnEnable, addr 0x6364e24, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x634c090, size 0x18, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnLevelFinishedLoading, addr 0x6364dfc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method OnLevelFinishedLoading, addr 0x634c068, size 0x28, virtual false, abstract: false, final false
   inline void OnLevelFinishedLoading(int32_t level);
 
-  /// @brief Method SetExplicitFade, addr 0x6365124, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetExplicitFade, addr 0x634c390, size 0x8, virtual false, abstract: false, final false
   inline void SetExplicitFade(float_t level);
 
-  /// @brief Method SetMaterialAlpha, addr 0x636501c, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method SetMaterialAlpha, addr 0x634c288, size 0x108, virtual false, abstract: false, final false
   inline void SetMaterialAlpha();
 
-  /// @brief Method SetUIFade, addr 0x6364ffc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetUIFade, addr 0x634c268, size 0x20, virtual false, abstract: false, final false
   inline void SetUIFade(float_t level);
 
-  /// @brief Method Start, addr 0x636487c, size 0x4c8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x634bae8, size 0x4c8, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr float_t const& __cordl_internal_get_animatedFadeAlpha() const;
@@ -355,22 +355,22 @@ public:
 
   constexpr void __cordl_internal_set_uiFadeAlpha(float_t value);
 
-  /// @brief Method .ctor, addr 0x6365134, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x634c3a0, size 0x28, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityW<::GlobalNamespace::OVRScreenFade> getStaticF__instance_k__BackingField();
 
-  /// @brief Method get_currentAlpha, addr 0x63647cc, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method get_currentAlpha, addr 0x634ba38, size 0xb0, virtual false, abstract: false, final false
   inline float_t get_currentAlpha();
 
   /// [CompilerGenerated]
-  /// @brief Method get_instance, addr 0x6364730, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_instance, addr 0x634b99c, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityW<::GlobalNamespace::OVRScreenFade> get_instance();
 
   static inline void setStaticF__instance_k__BackingField(::UnityW<::GlobalNamespace::OVRScreenFade> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_instance, addr 0x636477c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_instance, addr 0x634b9e8, size 0x50, virtual false, abstract: false, final false
   static inline void set_instance(::GlobalNamespace::OVRScreenFade* value);
 
 protected:
@@ -388,7 +388,7 @@ public:
   OVRScreenFade(OVRScreenFade const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8106 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8104 };
 
   /// [Tooltip("Fade duration")]
   /// @brief Field fadeTime, offset: 0x20, size: 0x4, def value: None

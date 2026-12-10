@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/ResourceProviders/CachedFileProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/ResourceManagement/ResourceProviders/zzzz__ProvideHandle_def.hpp"
 #include "UnityEngine/ResourceManagement/ResourceProviders/zzzz__ResourceProviderBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(CachedFileProvider)
@@ -69,25 +69,25 @@ public:
   /// @brief Field m_Timeout, offset 0x44, size 0x4
   __declspec(property(get = __cordl_internal_get_m_Timeout, put = __cordl_internal_set_m_Timeout)) int32_t m_Timeout;
 
-  /// @brief Method GetPercentComplete, addr 0x6d84fe0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetPercentComplete, addr 0x6d6c258, size 0x18, virtual false, abstract: false, final false
   inline float_t GetPercentComplete();
 
   static inline ::UnityEngine::ResourceManagement::ResourceProviders::CachedFileProvider_InternalOp* New_ctor();
 
-  /// @brief Method RequestOperation_completed, addr 0x6d8506c, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method RequestOperation_completed, addr 0x6d6c2e4, size 0x1c8, virtual false, abstract: false, final false
   inline void RequestOperation_completed(::UnityEngine::AsyncOperation* op);
 
-  /// @brief Method SendWebRequest, addr 0x6d85234, size 0x29c, virtual true, abstract: false, final false
+  /// @brief Method SendWebRequest, addr 0x6d6c4ac, size 0x29c, virtual true, abstract: false, final false
   inline void SendWebRequest(::StringW remotePath, ::StringW cachePath);
 
-  /// @brief Method Start, addr 0x6d84be0, size 0x3fc, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x6d6be58, size 0x3fc, virtual false, abstract: false, final false
   inline void Start(::UnityEngine::ResourceManagement::ResourceProviders::ProvideHandle provideHandle, ::UnityEngine::ResourceManagement::ResourceProviders::CachedFileProvider* rawProvider);
 
-  /// @brief Method WaitForCompletionHandler, addr 0x6d84ff8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method WaitForCompletionHandler, addr 0x6d6c270, size 0x74, virtual false, abstract: false, final false
   inline bool WaitForCompletionHandler();
 
   /// [CompilerGenerated]
-  /// @brief Method <SendWebRequest>b__12_0, addr 0x6d854d0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method <SendWebRequest>b__12_0, addr 0x6d6c748, size 0x9c, virtual false, abstract: false, final false
   inline void _SendWebRequest_b__12_0(::UnityEngine::Networking::UnityWebRequestAsyncOperation* asyncOperation);
 
   constexpr ::StringW const& __cordl_internal_get_m_CachePath() const;
@@ -138,7 +138,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Timeout(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6d84bdc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d6be54, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -156,7 +156,7 @@ public:
   CachedFileProvider_InternalOp(CachedFileProvider_InternalOp const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19234 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19232 };
 
   /// @brief Field m_Provider, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::ResourceManagement::ResourceProviders::CachedFileProvider* ___m_Provider;
@@ -216,10 +216,10 @@ public:
 
   static inline ::UnityEngine::ResourceManagement::ResourceProviders::CachedFileProvider* New_ctor();
 
-  /// @brief Method Provide, addr 0x6d84b58, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method Provide, addr 0x6d6bdd0, size 0x84, virtual true, abstract: false, final false
   inline void Provide(::UnityEngine::ResourceManagement::ResourceProviders::ProvideHandle provideHandle);
 
-  /// @brief Method .ctor, addr 0x6d84fdc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d6c254, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -237,7 +237,7 @@ public:
   CachedFileProvider(CachedFileProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19235 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19233 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

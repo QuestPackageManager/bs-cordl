@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/Aes.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__KeySizes_def.hpp"
 #include "System/Security/Cryptography/zzzz__SymmetricAlgorithm_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Aes)
 // Forward declare root types
 namespace System::Security::Cryptography {
@@ -29,15 +29,15 @@ public:
   /// @brief Field s_legalKeySizes, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_legalKeySizes, put = setStaticF_s_legalKeySizes)) ::ArrayW<::System::Security::Cryptography::KeySizes*> s_legalKeySizes;
 
-  /// @brief Method Create, addr 0x5f4d7dc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5f34a48, size 0x6c, virtual false, abstract: false, final false
   static inline ::System::Security::Cryptography::Aes* Create();
 
-  /// @brief Method Create, addr 0x5f4d848, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5f34ab4, size 0xfc, virtual false, abstract: false, final false
   static inline ::System::Security::Cryptography::Aes* Create(::StringW algorithmName);
 
   static inline ::System::Security::Cryptography::Aes* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5f4d754, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f349c0, size 0x88, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<::System::Security::Cryptography::KeySizes*> getStaticF_s_legalBlockSizes();

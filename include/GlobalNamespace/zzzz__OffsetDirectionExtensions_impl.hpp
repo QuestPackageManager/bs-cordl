@@ -8,7 +8,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::GlobalNamespace::OffsetDirection (*)(::GlobalNamespace::OffsetDirection)>(&::GlobalNamespace::OffsetDirectionExtensions::OppositeDirection)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x34fd7e0;
+  constexpr static std::size_t addrs = 0x34f0fe8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

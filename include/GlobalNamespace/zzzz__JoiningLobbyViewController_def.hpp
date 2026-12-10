@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/JoiningLobbyViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(JoiningLobbyViewController)
 namespace GlobalNamespace {
 class LoadingControl;
@@ -41,19 +41,19 @@ public:
   /// @brief Field didCancelEvent, offset 0x90, size 0x8
   __declspec(property(get = __cordl_internal_get_didCancelEvent, put = __cordl_internal_set_didCancelEvent)) ::System::Action* didCancelEvent;
 
-  /// @brief Method DidActivate, addr 0x5e7452c, size 0x100, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5e5b798, size 0x100, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method HideLoading, addr 0x5e744ec, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method HideLoading, addr 0x5e5b758, size 0x40, virtual false, abstract: false, final false
   inline void HideLoading();
 
-  /// @brief Method Init, addr 0x5e744b8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5e5b724, size 0x34, virtual false, abstract: false, final false
   inline void Init(::StringW text);
 
   static inline ::GlobalNamespace::JoiningLobbyViewController* New_ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__8_0, addr 0x5e74630, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__8_0, addr 0x5e5b89c, size 0x1c, virtual false, abstract: false, final false
   inline void _DidActivate_b__8_0();
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__cancelJoiningButton() const;
@@ -80,15 +80,15 @@ public:
 
   constexpr void __cordl_internal_set_didCancelEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e7462c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e5b898, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didCancelEvent, addr 0x5e74360, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didCancelEvent, addr 0x5e5b5cc, size 0xac, virtual false, abstract: false, final false
   inline void add_didCancelEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didCancelEvent, addr 0x5e7440c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didCancelEvent, addr 0x5e5b678, size 0xac, virtual false, abstract: false, final false
   inline void remove_didCancelEvent(::System::Action* value);
 
 protected:

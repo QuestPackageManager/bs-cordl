@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/GameSettings/ControllersTransformSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -55,24 +55,24 @@ public:
 
   __declspec(property(get = get_selectedControllerProfile)) ::BeatSaber::GameSettings::ControllerProfile* selectedControllerProfile;
 
-  /// @brief Method Deactivate, addr 0x353e798, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Deactivate, addr 0x3531fa0, size 0x8, virtual false, abstract: false, final false
   inline void Deactivate();
 
-  /// @brief Method HandlePositionSliderValueDidChange, addr 0x353ee64, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method HandlePositionSliderValueDidChange, addr 0x353266c, size 0xd0, virtual false, abstract: false, final false
   inline void HandlePositionSliderValueDidChange(::HMUI::RangeValuesTextSlider* slider, float_t value);
 
-  /// @brief Method HandleRotationSliderValueDidChange, addr 0x353ef34, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method HandleRotationSliderValueDidChange, addr 0x353273c, size 0xd0, virtual false, abstract: false, final false
   inline void HandleRotationSliderValueDidChange(::HMUI::RangeValuesTextSlider* slider, float_t value);
 
-  /// @brief Method Initialize, addr 0x353e1d4, size 0x454, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x35319dc, size 0x454, virtual false, abstract: false, final false
   inline void Initialize();
 
   static inline ::BeatSaber::GameSettings::ControllersTransformSettings* New_ctor();
 
-  /// @brief Method RefreshView, addr 0x353eb78, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method RefreshView, addr 0x3532380, size 0x19c, virtual false, abstract: false, final false
   inline void RefreshView(::BeatSaber::GameSettings::ControllerProfile* controllerProfile);
 
-  /// @brief Method SetInteractable, addr 0x353edd0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method SetInteractable, addr 0x35325d8, size 0x94, virtual false, abstract: false, final false
   inline void SetInteractable(bool interactable);
 
   constexpr bool const& __cordl_internal_get__isLeft() const;
@@ -123,10 +123,10 @@ public:
 
   constexpr void __cordl_internal_set__selectedControllerProfile(::BeatSaber::GameSettings::ControllerProfile* value);
 
-  /// @brief Method .ctor, addr 0x353f004, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x353280c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_selectedControllerProfile, addr 0x353ed78, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_selectedControllerProfile, addr 0x3532580, size 0x58, virtual false, abstract: false, final false
   inline ::BeatSaber::GameSettings::ControllerProfile* get_selectedControllerProfile();
 
 protected:
@@ -144,7 +144,7 @@ public:
   ControllersTransformSettings(ControllersTransformSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22882 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22798 };
 
   /// @brief Field kPositionMul offset 0xffffffff size 0x4
   static constexpr float_t kPositionMul{ static_cast<float_t>(100.0f) };

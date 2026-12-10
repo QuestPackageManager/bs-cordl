@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AssemblyFullName.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__AssemblyVersion_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(AssemblyFullName)
@@ -27,13 +27,13 @@ namespace UnityEngine {
 struct CORDL_TYPE AssemblyFullName {
 public:
   // Declarations
-  /// @brief Method Equals, addr 0x6f75258, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6f5c4d0, size 0xb0, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
-  /// @brief Method GetHashCode, addr 0x6f75308, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6f5c580, size 0x90, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x6f75398, size 0x1a8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6f5c610, size 0x1a8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   // Ctor Parameters []
@@ -46,7 +46,7 @@ public:
   constexpr AssemblyFullName(::StringW Name, ::UnityEngine::AssemblyVersion Version, ::StringW PublicKeyToken, ::StringW Culture) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9925 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9923 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

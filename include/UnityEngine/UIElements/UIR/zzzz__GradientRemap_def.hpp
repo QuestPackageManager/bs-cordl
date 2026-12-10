@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/GradientRemap.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/UIR/zzzz__LinkedPoolItem_1_def.hpp"
@@ -39,7 +39,7 @@ public:
 
   static inline ::UnityEngine::UIElements::UIR::GradientRemap* New_ctor();
 
-  /// @brief Method Reset, addr 0x71c8178, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x71af3fc, size 0x6c, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr ::UnityEngine::UIElements::TextureId const& __cordl_internal_get_atlas() const;
@@ -72,7 +72,7 @@ public:
 
   constexpr void __cordl_internal_set_origIndex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x71c8128, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71af3ac, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

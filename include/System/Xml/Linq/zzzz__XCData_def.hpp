@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Linq/XCData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Linq/zzzz__XText_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XCData)
 namespace System::Xml::Linq {
 class XNode;
@@ -31,23 +31,23 @@ public:
   // Declarations
   __declspec(property(get = get_NodeType)) ::System::Xml::XmlNodeType NodeType;
 
-  /// @brief Method CloneNode, addr 0x6609154, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method CloneNode, addr 0x65f03cc, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Xml::Linq::XNode* CloneNode();
 
   static inline ::System::Xml::Linq::XCData* New_ctor(::System::Xml::Linq::XCData* other);
 
   static inline ::System::Xml::Linq::XCData* New_ctor(::StringW value);
 
-  /// @brief Method WriteTo, addr 0x66090e8, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method WriteTo, addr 0x65f0360, size 0x6c, virtual true, abstract: false, final false
   inline void WriteTo(::System::Xml::XmlWriter* writer);
 
-  /// @brief Method .ctor, addr 0x6609080, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f02f8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Linq::XCData* other);
 
-  /// @brief Method .ctor, addr 0x6609024, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f029c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::StringW value);
 
-  /// @brief Method get_NodeType, addr 0x66090e0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NodeType, addr 0x65f0358, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNodeType get_NodeType();
 
 protected:
@@ -65,7 +65,7 @@ public:
   XCData(XCData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22804 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22720 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

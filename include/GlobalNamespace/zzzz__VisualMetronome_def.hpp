@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/VisualMetronome.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -80,21 +80,21 @@ public:
 
   __declspec(property(get = get_zeroOffset, put = set_zeroOffset)) float_t zeroOffset;
 
-  /// @brief Method Awake, addr 0x5e59bdc, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e40e48, size 0x98, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::VisualMetronome* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5e59cbc, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5e40f28, size 0x48, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e59c74, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5e40ee0, size 0x48, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method SetMovingTickerNormalizedPosition, addr 0x5e59e64, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method SetMovingTickerNormalizedPosition, addr 0x5e410d0, size 0xd4, virtual false, abstract: false, final false
   inline void SetMovingTickerNormalizedPosition(float_t t);
 
-  /// @brief Method Update, addr 0x5e59d04, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e40f70, size 0x160, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::UnityEngine::AudioSource> const& __cordl_internal_get__audioSource() const;
@@ -193,13 +193,13 @@ public:
 
   constexpr void __cordl_internal_set__zeroOffset(float_t value);
 
-  /// @brief Method .ctor, addr 0x5e59f38, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e411a4, size 0x34, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_zeroOffset, addr 0x5e59bd4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_zeroOffset, addr 0x5e40e40, size 0x8, virtual false, abstract: false, final false
   inline float_t get_zeroOffset();
 
-  /// @brief Method set_zeroOffset, addr 0x5e59bc4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_zeroOffset, addr 0x5e40e30, size 0x10, virtual false, abstract: false, final false
   inline void set_zeroOffset(float_t value);
 
 protected:

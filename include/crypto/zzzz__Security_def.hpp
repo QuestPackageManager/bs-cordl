@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "crypto/Security.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Security)
 namespace Org::BouncyCastle::Crypto {
@@ -24,24 +24,24 @@ namespace crypto {
 class CORDL_TYPE Security : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ComputeHash, addr 0x374f180, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method ComputeHash, addr 0x3739998, size 0x170, virtual false, abstract: false, final false
   static inline ::StringW ComputeHash(::StringW text, ::StringW salt);
 
-  /// @brief Method CreateCipher, addr 0x374f3f8, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method CreateCipher, addr 0x3739c10, size 0x224, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::IBufferedCipher* CreateCipher(bool isEncryption, ::StringW key, ::StringW iv);
 
-  /// @brief Method Decrypt, addr 0x374f2f0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method Decrypt, addr 0x3739b08, size 0x108, virtual false, abstract: false, final false
   static inline ::StringW Decrypt(::StringW cipherText, ::StringW key, ::StringW iv);
 
-  /// @brief Method Encrypt, addr 0x374f61c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method Encrypt, addr 0x3739e34, size 0xf4, virtual false, abstract: false, final false
   static inline ::StringW Encrypt(::StringW plainText, ::StringW key, ::StringW iv);
 
-  /// @brief Method GenerateText, addr 0x374f710, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GenerateText, addr 0x3739f28, size 0xc8, virtual false, abstract: false, final false
   static inline ::StringW GenerateText(int32_t size);
 
   static inline ::crypto::Security* New_ctor();
 
-  /// @brief Method .ctor, addr 0x374f7d8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3739ff0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

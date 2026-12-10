@@ -10,7 +10,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::RotateToTargetEffect::*)()>(&::GlobalNamespace::RotateToTargetEffect::Awake)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5df0094;
+  constexpr static std::size_t addrs = 0x5dd7204;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::RotateToTargetEffect*>(), { "Awake", {}, {} })));
@@ -22,7 +22,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::RotateToTargetEffect::*)(int32_t, int32_t, float_t)>(&::GlobalNamespace::RotateToTargetEffect::SetValue)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5df01b4;
+  constexpr static std::size_t addrs = 0x5dd7324;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -35,7 +35,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::RotateToTargetEffect::*)(int32_t, int32_t, float_t)>(&::GlobalNamespace::RotateToTargetEffect::TriggerValue)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5df0218;
+  constexpr static std::size_t addrs = 0x5dd7388;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -48,7 +48,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::RotateToTargetEffect::*)()>(&::GlobalNamespace::RotateToTargetEffect::CaptureStartRotationIfNeeded)> {
   constexpr static std::size_t size = 0x11c;
-  constexpr static std::size_t addrs = 0x5df0098;
+  constexpr static std::size_t addrs = 0x5dd7208;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::RotateToTargetEffect*>(), { "CaptureStartRotationIfNeeded", {}, {} })));
@@ -60,7 +60,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::RotateToTargetEffect::*)(float_t)>(&::GlobalNamespace::RotateToTargetEffect::Rotate)> {
   constexpr static std::size_t size = 0x60;
-  constexpr static std::size_t addrs = 0x5df01b8;
+  constexpr static std::size_t addrs = 0x5dd7328;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -73,7 +73,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::RotateToTargetEffect::*)()>(&::GlobalNamespace::RotateToTargetEffect::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5df021c;
+  constexpr static std::size_t addrs = 0x5dd738c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::RotateToTargetEffect*>(), { ".ctor", {}, {} })));

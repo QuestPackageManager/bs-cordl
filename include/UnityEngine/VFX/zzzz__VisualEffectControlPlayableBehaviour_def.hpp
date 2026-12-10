@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/VisualEffectControlPlayableBehaviour.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Playables/zzzz__PlayableBehaviour_def.hpp"
 #include "UnityEngine/VFX/zzzz__VisualEffectPlayableSerializedEvent_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(VisualEffectControlPlayableBehaviour)
@@ -154,95 +154,95 @@ public:
 
   constexpr void __cordl_internal_set__startSeed_k__BackingField(uint32_t value);
 
-  /// @brief Method .ctor, addr 0x6e4f7c0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e36a38, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_clipEnd, addr 0x6e4f720, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_clipEnd, addr 0x6e36998, size 0x8, virtual false, abstract: false, final false
   inline double_t get_clipEnd();
 
   /// [CompilerGenerated]
-  /// @brief Method get_clipEventsCount, addr 0x6e4f780, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_clipEventsCount, addr 0x6e369f8, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_clipEventsCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_clipStart, addr 0x6e4f710, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_clipStart, addr 0x6e36988, size 0x8, virtual false, abstract: false, final false
   inline double_t get_clipStart();
 
   /// [CompilerGenerated]
-  /// @brief Method get_events, addr 0x6e4f770, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_events, addr 0x6e369e8, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::VFX::VisualEffectPlayableSerializedEvent> get_events();
 
   /// [CompilerGenerated]
-  /// @brief Method get_prewarmDeltaTime, addr 0x6e4f7a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_prewarmDeltaTime, addr 0x6e36a18, size 0x8, virtual false, abstract: false, final false
   inline float_t get_prewarmDeltaTime();
 
   /// [CompilerGenerated]
-  /// @brief Method get_prewarmEvent, addr 0x6e4f7b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_prewarmEvent, addr 0x6e36a28, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::VFX::Utility::ExposedProperty* get_prewarmEvent();
 
   /// [CompilerGenerated]
-  /// @brief Method get_prewarmStepCount, addr 0x6e4f790, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_prewarmStepCount, addr 0x6e36a08, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_prewarmStepCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_reinitEnter, addr 0x6e4f740, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_reinitEnter, addr 0x6e369b8, size 0x8, virtual false, abstract: false, final false
   inline bool get_reinitEnter();
 
   /// [CompilerGenerated]
-  /// @brief Method get_reinitExit, addr 0x6e4f750, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_reinitExit, addr 0x6e369c8, size 0x8, virtual false, abstract: false, final false
   inline bool get_reinitExit();
 
   /// [CompilerGenerated]
-  /// @brief Method get_scrubbing, addr 0x6e4f730, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_scrubbing, addr 0x6e369a8, size 0x8, virtual false, abstract: false, final false
   inline bool get_scrubbing();
 
   /// [CompilerGenerated]
-  /// @brief Method get_startSeed, addr 0x6e4f760, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_startSeed, addr 0x6e369d8, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_startSeed();
 
   /// [CompilerGenerated]
-  /// @brief Method set_clipEnd, addr 0x6e4f728, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_clipEnd, addr 0x6e369a0, size 0x8, virtual false, abstract: false, final false
   inline void set_clipEnd(double_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_clipEventsCount, addr 0x6e4f788, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_clipEventsCount, addr 0x6e36a00, size 0x8, virtual false, abstract: false, final false
   inline void set_clipEventsCount(uint32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_clipStart, addr 0x6e4f718, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_clipStart, addr 0x6e36990, size 0x8, virtual false, abstract: false, final false
   inline void set_clipStart(double_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_events, addr 0x6e4f778, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_events, addr 0x6e369f0, size 0x8, virtual false, abstract: false, final false
   inline void set_events(::ArrayW<::UnityEngine::VFX::VisualEffectPlayableSerializedEvent> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_prewarmDeltaTime, addr 0x6e4f7a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_prewarmDeltaTime, addr 0x6e36a20, size 0x8, virtual false, abstract: false, final false
   inline void set_prewarmDeltaTime(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_prewarmEvent, addr 0x6e4f7b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_prewarmEvent, addr 0x6e36a30, size 0x8, virtual false, abstract: false, final false
   inline void set_prewarmEvent(::UnityEngine::VFX::Utility::ExposedProperty* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_prewarmStepCount, addr 0x6e4f798, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_prewarmStepCount, addr 0x6e36a10, size 0x8, virtual false, abstract: false, final false
   inline void set_prewarmStepCount(uint32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_reinitEnter, addr 0x6e4f748, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_reinitEnter, addr 0x6e369c0, size 0x8, virtual false, abstract: false, final false
   inline void set_reinitEnter(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_reinitExit, addr 0x6e4f758, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_reinitExit, addr 0x6e369d0, size 0x8, virtual false, abstract: false, final false
   inline void set_reinitExit(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_scrubbing, addr 0x6e4f738, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_scrubbing, addr 0x6e369b0, size 0x8, virtual false, abstract: false, final false
   inline void set_scrubbing(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_startSeed, addr 0x6e4f768, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_startSeed, addr 0x6e369e0, size 0x8, virtual false, abstract: false, final false
   inline void set_startSeed(uint32_t value);
 
 protected:
@@ -260,7 +260,7 @@ public:
   VisualEffectControlPlayableBehaviour(VisualEffectControlPlayableBehaviour const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20284 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20282 };
 
   /// [CompilerGenerated]
   /// @brief Field <clipStart>k__BackingField, offset: 0x10, size: 0x8, def value: None

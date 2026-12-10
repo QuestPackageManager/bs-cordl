@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "ENet/Host.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Host)
 namespace ENet {
@@ -72,76 +72,76 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Broadcast, addr 0x5ce2e38, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method Broadcast, addr 0x5ccaa58, size 0x40, virtual false, abstract: false, final false
   inline void Broadcast(uint8_t channelID, ::by_ref<::ENet::Packet> packet);
 
-  /// @brief Method Broadcast, addr 0x5ce2f0c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Broadcast, addr 0x5ccab2c, size 0x50, virtual false, abstract: false, final false
   inline void Broadcast(uint8_t channelID, ::by_ref<::ENet::Packet> packet, ::ENet::Peer excludedPeer);
 
-  /// @brief Method Broadcast, addr 0x5ce2ff8, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method Broadcast, addr 0x5ccac18, size 0x118, virtual false, abstract: false, final false
   inline void Broadcast(uint8_t channelID, ::by_ref<::ENet::Packet> packet, ::ArrayW<::ENet::Peer> peers);
 
-  /// @brief Method CheckEvents, addr 0x5ce31c4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method CheckEvents, addr 0x5ccade4, size 0x58, virtual false, abstract: false, final false
   inline int32_t CheckEvents(::by_ref<::ENet::Event> event);
 
-  /// @brief Method Connect, addr 0x5ce32a0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Connect, addr 0x5ccaec0, size 0x54, virtual false, abstract: false, final false
   inline ::ENet::Peer Connect(::ENet::Address address);
 
-  /// @brief Method Connect, addr 0x5ce33e4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Connect, addr 0x5ccb004, size 0x50, virtual false, abstract: false, final false
   inline ::ENet::Peer Connect(::ENet::Address address, int32_t channelLimit);
 
-  /// @brief Method Connect, addr 0x5ce32f4, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method Connect, addr 0x5ccaf14, size 0xf0, virtual false, abstract: false, final false
   inline ::ENet::Peer Connect(::ENet::Address address, int32_t channelLimit, uint32_t data);
 
-  /// @brief Method Create, addr 0x5ce292c, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5cca54c, size 0x228, virtual false, abstract: false, final false
   inline void Create(::System::Nullable_1<::ENet::Address> address, int32_t peerLimit, int32_t channelLimit, uint32_t incomingBandwidth, uint32_t outgoingBandwidth, int32_t bufferSize,
                      ::ENet::SslConfiguration sslConfiguration);
 
-  /// @brief Method Dispose, addr 0x5ce242c, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x5cca04c, size 0x70, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x5ce249c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x5cca0bc, size 0x20, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method Finalize, addr 0x5ce2538, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x5cca158, size 0x50, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method Flush, addr 0x5ce3abc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Flush, addr 0x5ccb6dc, size 0x18, virtual false, abstract: false, final false
   inline void Flush();
 
   static inline ::ENet::Host* New_ctor();
 
-  /// @brief Method PreventConnections, addr 0x5ce2d8c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method PreventConnections, addr 0x5cca9ac, size 0x28, virtual false, abstract: false, final false
   inline void PreventConnections(bool state);
 
-  /// @brief Method Service, addr 0x5ce34d0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Service, addr 0x5ccb0f0, size 0xac, virtual false, abstract: false, final false
   inline int32_t Service(int32_t timeout, ::by_ref<::ENet::Event> event);
 
-  /// @brief Method SetBandwidthLimit, addr 0x5ce3610, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SetBandwidthLimit, addr 0x5ccb230, size 0x30, virtual false, abstract: false, final false
   inline void SetBandwidthLimit(uint32_t incomingBandwidth, uint32_t outgoingBandwidth);
 
-  /// @brief Method SetChannelLimit, addr 0x5ce36d4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SetChannelLimit, addr 0x5ccb2f4, size 0x30, virtual false, abstract: false, final false
   inline void SetChannelLimit(int32_t channelLimit);
 
-  /// @brief Method SetChecksumCallback, addr 0x5ce3a24, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method SetChecksumCallback, addr 0x5ccb644, size 0x98, virtual false, abstract: false, final false
   inline void SetChecksumCallback(::ENet::ChecksumCallback* callback);
 
-  /// @brief Method SetChecksumCallback, addr 0x5ce3978, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetChecksumCallback, addr 0x5ccb598, size 0x28, virtual false, abstract: false, final false
   inline void SetChecksumCallback(::System::IntPtr callback);
 
-  /// @brief Method SetInterceptCallback, addr 0x5ce38e0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method SetInterceptCallback, addr 0x5ccb500, size 0x98, virtual false, abstract: false, final false
   inline void SetInterceptCallback(::ENet::InterceptCallback* callback);
 
-  /// @brief Method SetInterceptCallback, addr 0x5ce3834, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetInterceptCallback, addr 0x5ccb454, size 0x28, virtual false, abstract: false, final false
   inline void SetInterceptCallback(::System::IntPtr callback);
 
-  /// @brief Method SetMaxDuplicatePeers, addr 0x5ce3788, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetMaxDuplicatePeers, addr 0x5ccb3a8, size 0x28, virtual false, abstract: false, final false
   inline void SetMaxDuplicatePeers(uint16_t number);
 
-  /// @brief Method ThrowIfChannelsExceeded, addr 0x5ce28d4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method ThrowIfChannelsExceeded, addr 0x5cca4f4, size 0x58, virtual false, abstract: false, final false
   static inline void ThrowIfChannelsExceeded(int32_t channelLimit);
 
-  /// @brief Method ThrowIfNotCreated, addr 0x5ce25b0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method ThrowIfNotCreated, addr 0x5cca1d0, size 0x58, virtual false, abstract: false, final false
   inline void ThrowIfNotCreated();
 
   constexpr ::System::IntPtr const& __cordl_internal_get_nativeHost() const;
@@ -150,34 +150,34 @@ public:
 
   constexpr void __cordl_internal_set_nativeHost(::System::IntPtr value);
 
-  /// @brief Method .ctor, addr 0x5ce3b50, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ccb770, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_BytesReceived, addr 0x5ce2840, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_BytesReceived, addr 0x5cca460, size 0x18, virtual false, abstract: false, final false
   inline uint32_t get_BytesReceived();
 
-  /// @brief Method get_BytesSent, addr 0x5ce27ac, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_BytesSent, addr 0x5cca3cc, size 0x18, virtual false, abstract: false, final false
   inline uint32_t get_BytesSent();
 
-  /// @brief Method get_IsSet, addr 0x5ce2588, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsSet, addr 0x5cca1a8, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsSet();
 
-  /// @brief Method get_NativeData, addr 0x5ce241c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NativeData, addr 0x5cca03c, size 0x8, virtual false, abstract: false, final false
   inline ::System::IntPtr get_NativeData();
 
-  /// @brief Method get_PacketsReceived, addr 0x5ce2718, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_PacketsReceived, addr 0x5cca338, size 0x18, virtual false, abstract: false, final false
   inline uint32_t get_PacketsReceived();
 
-  /// @brief Method get_PacketsSent, addr 0x5ce2684, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_PacketsSent, addr 0x5cca2a4, size 0x18, virtual false, abstract: false, final false
   inline uint32_t get_PacketsSent();
 
-  /// @brief Method get_PeersCount, addr 0x5ce2598, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_PeersCount, addr 0x5cca1b8, size 0x18, virtual false, abstract: false, final false
   inline uint32_t get_PeersCount();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
-  /// @brief Method set_NativeData, addr 0x5ce2424, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_NativeData, addr 0x5cca044, size 0x8, virtual false, abstract: false, final false
   inline void set_NativeData(::System::IntPtr value);
 
 protected:
@@ -195,7 +195,7 @@ public:
   Host(Host const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22551 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22467 };
 
   /// @brief Field nativeHost, offset: 0x10, size: 0x8, def value: None
   ::System::IntPtr ___nativeHost;

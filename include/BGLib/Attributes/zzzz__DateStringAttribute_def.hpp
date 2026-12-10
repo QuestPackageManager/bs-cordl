@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BGLib/Attributes/DateStringAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__PropertyAttribute_def.hpp"
@@ -30,7 +30,7 @@ public:
 
   constexpr void __cordl_internal_set_allowEmpty(bool value);
 
-  /// @brief Method .ctor, addr 0x35ba3c8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35a4be0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(bool allowEmpty);
 
 protected:
@@ -48,7 +48,7 @@ public:
   DateStringAttribute(DateStringAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24322 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24238 };
 
   /// @brief Field allowEmpty, offset: 0x15, size: 0x1, def value: None
   bool ___allowEmpty;

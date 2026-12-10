@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/SerializationEventsCache.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -48,10 +48,10 @@ public:
 
   static inline ::System::Runtime::Serialization::SerializationEventsCache___c* New_ctor();
 
-  /// @brief Method <GetSerializationEventsForType>b__1_0, addr 0x5fa19a0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method <GetSerializationEventsForType>b__1_0, addr 0x5f88c0c, size 0x5c, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::SerializationEvents* _GetSerializationEventsForType_b__1_0(::System::Type* type);
 
-  /// @brief Method .ctor, addr 0x5fa199c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f88c08, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Runtime::Serialization::SerializationEventsCache___c* getStaticF___9();
@@ -98,7 +98,7 @@ public:
   __declspec(property(get = getStaticF_s_cache,
                       put = setStaticF_s_cache)) ::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::System::Runtime::Serialization::SerializationEvents*>* s_cache;
 
-  /// @brief Method GetSerializationEventsForType, addr 0x5fa1774, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method GetSerializationEventsForType, addr 0x5f889e0, size 0x144, virtual false, abstract: false, final false
   static inline ::System::Runtime::Serialization::SerializationEvents* GetSerializationEventsForType(::System::Type* t);
 
   static inline ::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::System::Runtime::Serialization::SerializationEvents*>* getStaticF_s_cache();

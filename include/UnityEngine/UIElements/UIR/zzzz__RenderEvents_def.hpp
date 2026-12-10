@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/RenderEvents.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -61,104 +61,104 @@ public:
   /// @brief Field k_NudgeVerticesMarker, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_k_NudgeVerticesMarker, put = setStaticF_k_NudgeVerticesMarker)) ::Unity::Profiling::ProfilerMarker k_NudgeVerticesMarker;
 
-  /// @brief Method DepthFirstOnChildAdded, addr 0x71b6bc4, size 0x5e0, virtual false, abstract: false, final false
+  /// @brief Method DepthFirstOnChildAdded, addr 0x719de48, size 0x5e0, virtual false, abstract: false, final false
   static inline uint32_t DepthFirstOnChildAdded(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::VisualElement* parent,
                                                 ::UnityEngine::UIElements::VisualElement* ve, int32_t index);
 
-  /// @brief Method DepthFirstOnClippingChanged, addr 0x71b56d4, size 0x5b4, virtual false, abstract: false, final false
+  /// @brief Method DepthFirstOnClippingChanged, addr 0x719c958, size 0x5b4, virtual false, abstract: false, final false
   static inline void DepthFirstOnClippingChanged(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::UIR::RenderData* parentRenderData,
                                                  ::UnityEngine::UIElements::UIR::RenderData* renderData, uint32_t dirtyID, bool hierarchical, bool isRootOfChange, bool isPendingHierarchicalRepaint,
                                                  bool inheritedClipRectIDChanged, bool inheritedMaskingChanged, ::UnityEngine::UIElements::UIR::UIRenderDevice* device,
                                                  ::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> stats);
 
-  /// @brief Method DepthFirstOnElementRemoving, addr 0x71b80fc, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method DepthFirstOnElementRemoving, addr 0x719f380, size 0x1a4, virtual false, abstract: false, final false
   static inline uint32_t DepthFirstOnElementRemoving(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method DepthFirstOnOpacityChanged, addr 0x71b5d48, size 0x3c8, virtual false, abstract: false, final false
+  /// @brief Method DepthFirstOnOpacityChanged, addr 0x719cfcc, size 0x3c8, virtual false, abstract: false, final false
   static inline void DepthFirstOnOpacityChanged(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, float_t parentCompositeOpacity,
                                                 ::UnityEngine::UIElements::UIR::RenderData* renderData, uint32_t dirtyID, bool hierarchical,
                                                 ::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> stats, bool isDoingFullVertexRegeneration);
 
-  /// @brief Method DepthFirstOnTransformOrSizeChanged, addr 0x71b6528, size 0x3e0, virtual false, abstract: false, final false
+  /// @brief Method DepthFirstOnTransformOrSizeChanged, addr 0x719d7ac, size 0x3e0, virtual false, abstract: false, final false
   static inline void DepthFirstOnTransformOrSizeChanged(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::UIR::RenderData* renderData, uint32_t dirtyID,
                                                         ::UnityEngine::UIElements::UIR::UIRenderDevice* device, bool isAncestorOfChangeSkinned, bool transformChanged,
                                                         ::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> stats);
 
-  /// @brief Method DepthFirstRemoveRenderData, addr 0x71b82a0, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method DepthFirstRemoveRenderData, addr 0x719f524, size 0xe0, virtual false, abstract: false, final false
   static inline void DepthFirstRemoveRenderData(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method DetermineSelfClipMethod, addr 0x71b8eac, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method DetermineSelfClipMethod, addr 0x71a0130, size 0xd0, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::UIR::ClipMethod DetermineSelfClipMethod(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager,
                                                                                    ::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method DisconnectRenderTreeFromParent, addr 0x71b8924, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method DisconnectRenderTreeFromParent, addr 0x719fba8, size 0x4c, virtual false, abstract: false, final false
   static inline void DisconnectRenderTreeFromParent(::UnityEngine::UIElements::UIR::RenderTree* parentTree, ::UnityEngine::UIElements::UIR::RenderTree* nestedTree);
 
-  /// @brief Method DisconnectSubTree, addr 0x71b8380, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method DisconnectSubTree, addr 0x719f604, size 0x54, virtual false, abstract: false, final false
   static inline void DisconnectSubTree(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method DoDepthFirstRemoveRenderData, addr 0x71b8838, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method DoDepthFirstRemoveRenderData, addr 0x719fabc, size 0xec, virtual false, abstract: false, final false
   static inline void DoDepthFirstRemoveRenderData(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method GetClipRectIDClipInfo, addr 0x71b6a78, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method GetClipRectIDClipInfo, addr 0x719dcfc, size 0x14c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector4 GetClipRectIDClipInfo(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method GetTransformIDTransformInfo, addr 0x71b6908, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method GetTransformIDTransformInfo, addr 0x719db8c, size 0x170, virtual false, abstract: false, final false
   static inline ::UnityEngine::Matrix4x4 GetTransformIDTransformInfo(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method InitColorIDs, addr 0x71b7768, size 0x464, virtual false, abstract: false, final false
+  /// @brief Method InitColorIDs, addr 0x719e9ec, size 0x464, virtual false, abstract: false, final false
   static inline bool InitColorIDs(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method NeedsColorID, addr 0x71b7750, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method NeedsColorID, addr 0x719e9d4, size 0x18, virtual false, abstract: false, final false
   static inline bool NeedsColorID(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method NeedsTextCoreSettings, addr 0x71b9890, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method NeedsTextCoreSettings, addr 0x71a0b14, size 0xac, virtual false, abstract: false, final false
   static inline bool NeedsTextCoreSettings(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method NeedsTransformID, addr 0x71b771c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method NeedsTransformID, addr 0x719e9a0, size 0x34, virtual false, abstract: false, final false
   static inline bool NeedsTransformID(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method NudgeVerticesToNewSpace, addr 0x71b9438, size 0x458, virtual false, abstract: false, final false
+  /// @brief Method NudgeVerticesToNewSpace, addr 0x71a06bc, size 0x458, virtual false, abstract: false, final false
   static inline bool NudgeVerticesToNewSpace(::UnityEngine::UIElements::UIR::RenderData* renderData, ::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager,
                                              ::UnityEngine::UIElements::UIR::UIRenderDevice* device);
 
-  /// @brief Method OnColorChanged, addr 0x71b619c, size 0x2e8, virtual false, abstract: false, final false
+  /// @brief Method OnColorChanged, addr 0x719d420, size 0x2e8, virtual false, abstract: false, final false
   static inline void OnColorChanged(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::UIR::RenderData* renderData, uint32_t dirtyID,
                                     ::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> stats);
 
-  /// @brief Method PrepareNudgeVertices, addr 0x71b993c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method PrepareNudgeVertices, addr 0x71a0bc0, size 0xe0, virtual false, abstract: false, final false
   static inline void PrepareNudgeVertices(::UnityEngine::UIElements::UIR::UIRenderDevice* device, ::UnityEngine::UIElements::UIR::MeshHandle* mesh, ::by_ref<::System::IntPtr> src,
                                           ::by_ref<::System::IntPtr> dst, ::by_ref<int32_t> count);
 
-  /// @brief Method ProcessOnClippingChanged, addr 0x71b55fc, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method ProcessOnClippingChanged, addr 0x719c880, size 0xd8, virtual false, abstract: false, final false
   static inline void ProcessOnClippingChanged(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::UIR::RenderData* renderData, uint32_t dirtyID,
                                               ::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> stats);
 
-  /// @brief Method ProcessOnColorChanged, addr 0x71b6110, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method ProcessOnColorChanged, addr 0x719d394, size 0x8c, virtual false, abstract: false, final false
   static inline void ProcessOnColorChanged(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::UIR::RenderData* renderData, uint32_t dirtyID,
                                            ::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> stats);
 
-  /// @brief Method ProcessOnOpacityChanged, addr 0x71b5c88, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ProcessOnOpacityChanged, addr 0x719cf0c, size 0xc0, virtual false, abstract: false, final false
   static inline void ProcessOnOpacityChanged(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::UIR::RenderData* renderData, uint32_t dirtyID,
                                              ::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> stats);
 
-  /// @brief Method ProcessOnTransformOrSizeChanged, addr 0x71b6484, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method ProcessOnTransformOrSizeChanged, addr 0x719d708, size 0xa4, virtual false, abstract: false, final false
   static inline void ProcessOnTransformOrSizeChanged(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::UIR::RenderData* renderData, uint32_t dirtyID,
                                                      ::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> stats);
 
-  /// @brief Method ResetRenderData, addr 0x71b83d4, size 0x464, virtual false, abstract: false, final false
+  /// @brief Method ResetRenderData, addr 0x719f658, size 0x464, virtual false, abstract: false, final false
   static inline void ResetRenderData(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method SetColorValues, addr 0x71b7bcc, size 0x530, virtual false, abstract: false, final false
+  /// @brief Method SetColorValues, addr 0x719ee50, size 0x530, virtual false, abstract: false, final false
   static inline void SetColorValues(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method UpdateLocalFlipsWinding, addr 0x71b75c4, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method UpdateLocalFlipsWinding, addr 0x719e848, size 0x158, virtual false, abstract: false, final false
   static inline bool UpdateLocalFlipsWinding(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method UpdateTextCoreSettings, addr 0x71b8f7c, size 0x2f4, virtual false, abstract: false, final false
+  /// @brief Method UpdateTextCoreSettings, addr 0x71a0200, size 0x2f4, virtual false, abstract: false, final false
   static inline bool UpdateTextCoreSettings(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method UpdateZeroScaling, addr 0x71b9270, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method UpdateZeroScaling, addr 0x71a04f4, size 0x1c8, virtual false, abstract: false, final false
   static inline void UpdateZeroScaling(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
   static inline float_t getStaticF_VisibilityTreshold();

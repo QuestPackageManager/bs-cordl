@@ -10,7 +10,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::Unity::Properties::ConverterKeyComparer::*)(::Unity::Properties::ConverterKey, ::Unity::Properties::ConverterKey)>(
     &::Unity::Properties::ConverterKeyComparer::Equals)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x704be10;
+  constexpr static std::size_t addrs = 0x7033094;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -25,7 +25,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::Unity::Properties::ConverterKeyComparer::*)(::Unity::Properties::ConverterKey)>(
     &::Unity::Properties::ConverterKeyComparer::GetHashCode)> {
   constexpr static std::size_t size = 0xbc;
-  constexpr static std::size_t addrs = 0x704be78;
+  constexpr static std::size_t addrs = 0x70330fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -38,7 +38,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Properties::ConverterKeyComparer::*)()>(&::Unity::Properties::ConverterKeyComparer::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x704bf34;
+  constexpr static std::size_t addrs = 0x70331b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Properties::ConverterKeyComparer*>(), { ".ctor", {}, {} })));

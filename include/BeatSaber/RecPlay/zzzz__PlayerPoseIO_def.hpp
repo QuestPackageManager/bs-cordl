@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/RecPlay/PlayerPoseIO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PlayerPoseIO)
 namespace BeatSaber::RecPlay {
 struct PlayerPoseFrames;
@@ -35,21 +35,21 @@ class CORDL_TYPE PlayerPoseIO : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method Clamp, addr 0x3570698, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method Clamp, addr 0x355aeb0, size 0x164, virtual false, abstract: false, final false
   static inline bool Clamp(::by_ref<::System::ReadOnlySpan_1<char16_t>> s, char16_t start, char16_t end);
 
-  /// @brief Method DeserializeFromText, addr 0x356fd0c, size 0x7ec, virtual false, abstract: false, final false
+  /// @brief Method DeserializeFromText, addr 0x355a524, size 0x7ec, virtual false, abstract: false, final false
   static inline bool DeserializeFromText(::StringW text, ::by_ref<::BeatSaber::RecPlay::PlayerPoseFrames> playerPoseFrames, ::by_ref<::StringW> log);
 
   /// [Extension]
-  /// @brief Method NextToken, addr 0x35704f8, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method NextToken, addr 0x355ad10, size 0x1a0, virtual false, abstract: false, final false
   static inline ::System::ReadOnlySpan_1<char16_t> NextToken(::by_ref<::System::ReadOnlySpan_1<char16_t>> s);
 
-  /// @brief Method SerializeAsText, addr 0x356f51c, size 0x3d8, virtual false, abstract: false, final false
+  /// @brief Method SerializeAsText, addr 0x3559d34, size 0x3d8, virtual false, abstract: false, final false
   static inline ::StringW SerializeAsText(::BeatSaber::RecPlay::PlayerPoseFrames frames);
 
   /// [CompilerGenerated]
-  /// @brief Method <SerializeAsText>g__WriteFrames|0_0, addr 0x356f8f4, size 0x418, virtual false, abstract: false, final false
+  /// @brief Method <SerializeAsText>g__WriteFrames|0_0, addr 0x355a10c, size 0x418, virtual false, abstract: false, final false
   static inline void _SerializeAsText_g__WriteFrames_0_0(::System::Text::StringBuilder* sb, ::StringW name, ::ArrayW<::BeatSaber::RecPlay::PoseFrame> frames);
 
 protected:
@@ -67,7 +67,7 @@ public:
   PlayerPoseIO(PlayerPoseIO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24147 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24063 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/PlayerInput.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Events/zzzz__UnityEvent_1_def.hpp"
@@ -10,8 +10,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__InputDevice_def.hpp"
 #include "UnityEngine/InputSystem/zzzz__PlayerNotifications_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PlayerInput)
 namespace System::Collections::Generic {
@@ -157,19 +157,19 @@ public:
 
   constexpr void __cordl_internal_set_m_ActionName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x69ee000, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69d5278, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x69ee04c, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69d52c4, size 0x1cc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::InputSystem::InputAction* action);
 
-  /// @brief Method .ctor, addr 0x69ee218, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69d5490, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::System::Guid actionGUID, ::StringW name);
 
-  /// @brief Method get_actionId, addr 0x69edff0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_actionId, addr 0x69d5268, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_actionId();
 
-  /// @brief Method get_actionName, addr 0x69edff8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_actionName, addr 0x69d5270, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_actionName();
 
 protected:
@@ -187,7 +187,7 @@ public:
   PlayerInput_ActionEvent(PlayerInput_ActionEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10768 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10766 };
 
   /// [SerializeField]
   /// @brief Field m_ActionId, offset: 0x30, size: 0x8, def value: None
@@ -216,7 +216,7 @@ public:
   // Declarations
   static inline ::UnityEngine::InputSystem::PlayerInput_DeviceLostEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x69e7ca4, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69cef1c, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -234,7 +234,7 @@ public:
   PlayerInput_DeviceLostEvent(PlayerInput_DeviceLostEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10769 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10767 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -251,7 +251,7 @@ public:
   // Declarations
   static inline ::UnityEngine::InputSystem::PlayerInput_DeviceRegainedEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x69e7d54, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69cefcc, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -269,7 +269,7 @@ public:
   PlayerInput_DeviceRegainedEvent(PlayerInput_DeviceRegainedEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10770 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10768 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -286,7 +286,7 @@ public:
   // Declarations
   static inline ::UnityEngine::InputSystem::PlayerInput_ControlsChangedEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x69e7e04, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69cf07c, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -304,7 +304,7 @@ public:
   PlayerInput_ControlsChangedEvent(PlayerInput_ControlsChangedEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10771 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10769 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -515,34 +515,34 @@ public:
 
   __declspec(property(get = get_user)) ::UnityEngine::InputSystem::Users::InputUser user;
 
-  /// @brief Method ActivateInput, addr 0x69e75ac, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method ActivateInput, addr 0x69ce824, size 0xbc, virtual false, abstract: false, final false
   inline void ActivateInput();
 
-  /// @brief Method AssignPlayerIndex, addr 0x69ebb18, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method AssignPlayerIndex, addr 0x69d2d90, size 0x1f4, virtual false, abstract: false, final false
   inline void AssignPlayerIndex();
 
-  /// @brief Method AssignUserAndDevices, addr 0x69e6ba4, size 0xa08, virtual false, abstract: false, final false
+  /// @brief Method AssignUserAndDevices, addr 0x69cde1c, size 0xa08, virtual false, abstract: false, final false
   inline void AssignUserAndDevices();
 
-  /// @brief Method CacheMessageNames, addr 0x69e8e8c, size 0x3e8, virtual false, abstract: false, final false
+  /// @brief Method CacheMessageNames, addr 0x69d0104, size 0x3e8, virtual false, abstract: false, final false
   inline void CacheMessageNames();
 
-  /// @brief Method ClearCaches, addr 0x69e6b48, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ClearCaches, addr 0x69cddc0, size 0x5c, virtual false, abstract: false, final false
   inline void ClearCaches();
 
-  /// @brief Method CopyActionAssetAndApplyBindingOverrides, addr 0x69ea43c, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method CopyActionAssetAndApplyBindingOverrides, addr 0x69d16b4, size 0x220, virtual false, abstract: false, final false
   inline void CopyActionAssetAndApplyBindingOverrides();
 
-  /// @brief Method DeactivateInput, addr 0x69e9274, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method DeactivateInput, addr 0x69d04ec, size 0x24, virtual false, abstract: false, final false
   inline void DeactivateInput();
 
-  /// @brief Method DebugLogAction, addr 0x69ed074, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method DebugLogAction, addr 0x69d42ec, size 0x7c, virtual false, abstract: false, final false
   inline void DebugLogAction(::UnityEngine::InputSystem::InputAction_CallbackContext context);
 
-  /// @brief Method DoInstantiate, addr 0x69e9f9c, size 0x300, virtual false, abstract: false, final false
+  /// @brief Method DoInstantiate, addr 0x69d1214, size 0x300, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::InputSystem::PlayerInput> DoInstantiate(::UnityEngine::GameObject* prefab);
 
-  /// @brief Method FindFirstPairedToDevice, addr 0x69e9cc8, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method FindFirstPairedToDevice, addr 0x69d0f40, size 0x170, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::InputSystem::PlayerInput> FindFirstPairedToDevice(::UnityEngine::InputSystem::InputDevice* device);
 
   /// @brief Method GetDevice, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -550,99 +550,99 @@ public:
     requires(::cordl_internals::type_constraint<TDevice, ::UnityEngine::InputSystem::InputDevice*>)
   inline TDevice GetDevice();
 
-  /// @brief Method GetPlayerByIndex, addr 0x69e9bc8, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method GetPlayerByIndex, addr 0x69d0e40, size 0x100, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::InputSystem::PlayerInput> GetPlayerByIndex(int32_t playerIndex);
 
-  /// @brief Method HandleControlsChanged, addr 0x69ec354, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method HandleControlsChanged, addr 0x69d35cc, size 0x134, virtual false, abstract: false, final false
   inline void HandleControlsChanged();
 
-  /// @brief Method HandleDeviceLost, addr 0x69ed0f0, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method HandleDeviceLost, addr 0x69d4368, size 0x134, virtual false, abstract: false, final false
   inline void HandleDeviceLost();
 
-  /// @brief Method HandleDeviceRegained, addr 0x69ed224, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method HandleDeviceRegained, addr 0x69d449c, size 0x134, virtual false, abstract: false, final false
   inline void HandleDeviceRegained();
 
-  /// @brief Method HaveBindingForDevice, addr 0x69eb1cc, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method HaveBindingForDevice, addr 0x69d2444, size 0x110, virtual false, abstract: false, final false
   inline bool HaveBindingForDevice(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method InitializeActions, addr 0x69e63f8, size 0x3e0, virtual false, abstract: false, final false
+  /// @brief Method InitializeActions, addr 0x69cd670, size 0x3e0, virtual false, abstract: false, final false
   inline void InitializeActions();
 
-  /// @brief Method InstallOnActionTriggeredHook, addr 0x69e8ca4, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method InstallOnActionTriggeredHook, addr 0x69cff1c, size 0x1e8, virtual false, abstract: false, final false
   inline void InstallOnActionTriggeredHook();
 
-  /// @brief Method Instantiate, addr 0x69e9e38, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method Instantiate, addr 0x69d10b0, size 0x164, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::InputSystem::PlayerInput> Instantiate(::UnityEngine::GameObject* prefab, int32_t playerIndex, ::StringW controlScheme, int32_t splitScreenIndex,
                                                                               ::UnityEngine::InputSystem::InputDevice* pairWithDevice);
 
-  /// @brief Method Instantiate, addr 0x69ea29c, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method Instantiate, addr 0x69d1514, size 0x1a0, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::InputSystem::PlayerInput> Instantiate(::UnityEngine::GameObject* prefab, int32_t playerIndex, ::StringW controlScheme, int32_t splitScreenIndex,
                                                                               /* [ParamArray] */ ::ArrayW<::UnityEngine::InputSystem::InputDevice*> pairWithDevices);
 
   static inline ::UnityEngine::InputSystem::PlayerInput* New_ctor();
 
-  /// @brief Method OnActionTriggered, addr 0x69ea7bc, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method OnActionTriggered, addr 0x69d1a34, size 0x210, virtual false, abstract: false, final false
   inline void OnActionTriggered(::UnityEngine::InputSystem::InputAction_CallbackContext context);
 
-  /// @brief Method OnDeviceChange, addr 0x69edd28, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method OnDeviceChange, addr 0x69d4fa0, size 0x154, virtual false, abstract: false, final false
   inline void OnDeviceChange(::UnityEngine::InputSystem::InputDevice* device, ::UnityEngine::InputSystem::InputDeviceChange change);
 
-  /// @brief Method OnDisable, addr 0x69ecb68, size 0x2e8, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x69d3de0, size 0x2e8, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x69ebd0c, size 0x4b4, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x69d2f84, size 0x4b4, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnPreFilterUnpairedDeviceUsed, addr 0x69ed524, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method OnPreFilterUnpairedDeviceUsed, addr 0x69d479c, size 0x190, virtual false, abstract: false, final false
   static inline bool OnPreFilterUnpairedDeviceUsed(::UnityEngine::InputSystem::InputDevice* device, ::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr);
 
-  /// @brief Method OnUnpairedDeviceUsed, addr 0x69ed6b4, size 0x674, virtual false, abstract: false, final false
+  /// @brief Method OnUnpairedDeviceUsed, addr 0x69d492c, size 0x674, virtual false, abstract: false, final false
   inline void OnUnpairedDeviceUsed(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr);
 
-  /// @brief Method OnUserChange, addr 0x69ed358, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method OnUserChange, addr 0x69d45d0, size 0x1c0, virtual false, abstract: false, final false
   static inline void OnUserChange(::UnityEngine::InputSystem::Users::InputUser user, ::UnityEngine::InputSystem::Users::InputUserChange change, ::UnityEngine::InputSystem::InputDevice* device);
 
   /// [Obsolete("Use DeactivateInput instead.")]
-  /// @brief Method PassivateInput, addr 0x69e9298, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method PassivateInput, addr 0x69d0510, size 0x24, virtual false, abstract: false, final false
   inline void PassivateInput();
 
-  /// @brief Method StartListeningForDeviceChanges, addr 0x69ec28c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method StartListeningForDeviceChanges, addr 0x69d3504, size 0xc8, virtual false, abstract: false, final false
   inline void StartListeningForDeviceChanges();
 
-  /// @brief Method StartListeningForUnpairedDeviceActivity, addr 0x69e78f0, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method StartListeningForUnpairedDeviceActivity, addr 0x69ceb68, size 0x134, virtual false, abstract: false, final false
   inline void StartListeningForUnpairedDeviceActivity();
 
-  /// @brief Method StopListeningForDeviceChanges, addr 0x69ecaf8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method StopListeningForDeviceChanges, addr 0x69d3d70, size 0x70, virtual false, abstract: false, final false
   inline void StopListeningForDeviceChanges();
 
-  /// @brief Method StopListeningForUnpairedDeviceActivity, addr 0x69e7a24, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method StopListeningForUnpairedDeviceActivity, addr 0x69cec9c, size 0x80, virtual false, abstract: false, final false
   inline void StopListeningForUnpairedDeviceActivity();
 
-  /// @brief Method SwitchControlSchemeInternal, addr 0x69e9480, size 0x51c, virtual false, abstract: false, final false
+  /// @brief Method SwitchControlSchemeInternal, addr 0x69d06f8, size 0x51c, virtual false, abstract: false, final false
   inline void SwitchControlSchemeInternal(::by_ref<::UnityEngine::InputSystem::InputControlScheme> controlScheme, /* [ParamArray] */ ::ArrayW<::UnityEngine::InputSystem::InputDevice*> devices);
 
-  /// @brief Method SwitchCurrentActionMap, addr 0x69e8ae4, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method SwitchCurrentActionMap, addr 0x69cfd5c, size 0x1c0, virtual false, abstract: false, final false
   inline void SwitchCurrentActionMap(::StringW mapNameOrId);
 
-  /// @brief Method SwitchCurrentControlScheme, addr 0x69e92bc, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method SwitchCurrentControlScheme, addr 0x69d0534, size 0x1c4, virtual false, abstract: false, final false
   inline bool SwitchCurrentControlScheme(/* [ParamArray] */ ::ArrayW<::UnityEngine::InputSystem::InputDevice*> devices);
 
-  /// @brief Method SwitchCurrentControlScheme, addr 0x69e999c, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method SwitchCurrentControlScheme, addr 0x69d0c14, size 0x114, virtual false, abstract: false, final false
   inline void SwitchCurrentControlScheme(::StringW controlScheme, /* [ParamArray] */ ::ArrayW<::UnityEngine::InputSystem::InputDevice*> devices);
 
-  /// @brief Method TryToActivateControlScheme, addr 0x69eaee0, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method TryToActivateControlScheme, addr 0x69d2158, size 0x258, virtual false, abstract: false, final false
   inline bool TryToActivateControlScheme(::UnityEngine::InputSystem::InputControlScheme controlScheme);
 
-  /// @brief Method UnassignUserAndDevices, addr 0x69eb678, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method UnassignUserAndDevices, addr 0x69d28f0, size 0xe0, virtual false, abstract: false, final false
   inline void UnassignUserAndDevices();
 
-  /// @brief Method UninitializeActions, addr 0x69e68dc, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method UninitializeActions, addr 0x69cdb54, size 0x26c, virtual false, abstract: false, final false
   inline void UninitializeActions();
 
-  /// @brief Method UninstallOnActionTriggeredHook, addr 0x69ea65c, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method UninstallOnActionTriggeredHook, addr 0x69d18d4, size 0x160, virtual false, abstract: false, final false
   inline void UninstallOnActionTriggeredHook();
 
-  /// @brief Method UpdateDelegates, addr 0x69e8910, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method UpdateDelegates, addr 0x69cfb88, size 0x1d4, virtual false, abstract: false, final false
   inline void UpdateDelegates();
 
   constexpr ::ArrayW<::UnityEngine::InputSystem::PlayerInput_ActionEvent*> const& __cordl_internal_get_m_ActionEvents() const;
@@ -837,19 +837,19 @@ public:
 
   constexpr void __cordl_internal_set_m_UnpairedDeviceUsedDelegate(::System::Action_2<::UnityEngine::InputSystem::InputControl*, ::UnityEngine::InputSystem::LowLevel::InputEventPtr>* value);
 
-  /// @brief Method .ctor, addr 0x69edf90, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69d5208, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method add_onActionTriggered, addr 0x69e7e50, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method add_onActionTriggered, addr 0x69cf0c8, size 0xa8, virtual false, abstract: false, final false
   inline void add_onActionTriggered(::System::Action_1<::UnityEngine::InputSystem::InputAction_CallbackContext>* value);
 
-  /// @brief Method add_onControlsChanged, addr 0x69e8240, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method add_onControlsChanged, addr 0x69cf4b8, size 0xa8, virtual false, abstract: false, final false
   inline void add_onControlsChanged(::System::Action_1<::UnityW<::UnityEngine::InputSystem::PlayerInput>>* value);
 
-  /// @brief Method add_onDeviceLost, addr 0x69e7fa0, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method add_onDeviceLost, addr 0x69cf218, size 0xa8, virtual false, abstract: false, final false
   inline void add_onDeviceLost(::System::Action_1<::UnityW<::UnityEngine::InputSystem::PlayerInput>>* value);
 
-  /// @brief Method add_onDeviceRegained, addr 0x69e80f0, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method add_onDeviceRegained, addr 0x69cf368, size 0xa8, virtual false, abstract: false, final false
   inline void add_onDeviceRegained(::System::Action_1<::UnityW<::UnityEngine::InputSystem::PlayerInput>>* value);
 
   static inline ::ArrayW<::UnityW<::UnityEngine::InputSystem::PlayerInput>> getStaticF_s_AllActivePlayers();
@@ -871,82 +871,82 @@ public:
   static inline ::System::Action_3<::UnityEngine::InputSystem::Users::InputUser, ::UnityEngine::InputSystem::Users::InputUserChange, ::UnityEngine::InputSystem::InputDevice*>*
   getStaticF_s_UserChangeDelegate();
 
-  /// @brief Method get_actionEvents, addr 0x69e7b68, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_actionEvents, addr 0x69cede0, size 0x4c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::PlayerInput_ActionEvent*> get_actionEvents();
 
-  /// @brief Method get_actions, addr 0x69e63b4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_actions, addr 0x69cd62c, size 0x44, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::InputSystem::InputActionAsset> get_actions();
 
-  /// @brief Method get_active, addr 0x69e639c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_active, addr 0x69cd614, size 0x8, virtual false, abstract: false, final false
   inline bool get_active();
 
-  /// @brief Method get_all, addr 0x69e876c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_all, addr 0x69cf9e4, size 0x78, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityW<::UnityEngine::InputSystem::PlayerInput>> get_all();
 
-  /// @brief Method get_camera, addr 0x69e8390, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_camera, addr 0x69cf608, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Camera> get_camera();
 
-  /// @brief Method get_controlsChangedEvent, addr 0x69e7da0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_controlsChangedEvent, addr 0x69cf018, size 0x64, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::PlayerInput_ControlsChangedEvent* get_controlsChangedEvent();
 
-  /// @brief Method get_currentActionMap, addr 0x69e7aa4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_currentActionMap, addr 0x69ced1c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionMap* get_currentActionMap();
 
-  /// @brief Method get_currentControlScheme, addr 0x69e7668, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method get_currentControlScheme, addr 0x69ce8e0, size 0xc4, virtual false, abstract: false, final false
   inline ::StringW get_currentControlScheme();
 
-  /// @brief Method get_defaultActionMap, addr 0x69e7af8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_defaultActionMap, addr 0x69ced70, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_defaultActionMap();
 
-  /// @brief Method get_defaultControlScheme, addr 0x69e78a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_defaultControlScheme, addr 0x69ceb18, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_defaultControlScheme();
 
-  /// @brief Method get_deviceLostEvent, addr 0x69e7c40, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_deviceLostEvent, addr 0x69ceeb8, size 0x64, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::PlayerInput_DeviceLostEvent* get_deviceLostEvent();
 
-  /// @brief Method get_deviceRegainedEvent, addr 0x69e7cf0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_deviceRegainedEvent, addr 0x69cef68, size 0x64, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::PlayerInput_DeviceRegainedEvent* get_deviceRegainedEvent();
 
-  /// @brief Method get_devices, addr 0x69e850c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_devices, addr 0x69cf784, size 0x84, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::InputDevice*> get_devices();
 
-  /// @brief Method get_hasMissingRequiredDevices, addr 0x69e863c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_hasMissingRequiredDevices, addr 0x69cf8b4, size 0x9c, virtual false, abstract: false, final false
   inline bool get_hasMissingRequiredDevices();
 
-  /// @brief Method get_inputIsActive, addr 0x69e6394, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_inputIsActive, addr 0x69cd60c, size 0x8, virtual false, abstract: false, final false
   inline bool get_inputIsActive();
 
-  /// @brief Method get_isSinglePlayer, addr 0x69e87e4, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method get_isSinglePlayer, addr 0x69cfa5c, size 0x12c, virtual false, abstract: false, final false
   static inline bool get_isSinglePlayer();
 
-  /// @brief Method get_neverAutoSwitchControlSchemes, addr 0x69e78b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_neverAutoSwitchControlSchemes, addr 0x69ceb28, size 0x8, virtual false, abstract: false, final false
   inline bool get_neverAutoSwitchControlSchemes();
 
-  /// @brief Method get_notificationBehavior, addr 0x69e7b08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_notificationBehavior, addr 0x69ced80, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::PlayerNotifications get_notificationBehavior();
 
-  /// @brief Method get_playerIndex, addr 0x69e63a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_playerIndex, addr 0x69cd61c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_playerIndex();
 
-  /// @brief Method get_splitScreenIndex, addr 0x69e63ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_splitScreenIndex, addr 0x69cd624, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_splitScreenIndex();
 
-  /// @brief Method get_uiInputModule, addr 0x69e83a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_uiInputModule, addr 0x69cf618, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::InputSystem::UI::InputSystemUIInputModule> get_uiInputModule();
 
-  /// @brief Method get_user, addr 0x69e8504, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_user, addr 0x69cf77c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Users::InputUser get_user();
 
-  /// @brief Method remove_onActionTriggered, addr 0x69e7ef8, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method remove_onActionTriggered, addr 0x69cf170, size 0xa8, virtual false, abstract: false, final false
   inline void remove_onActionTriggered(::System::Action_1<::UnityEngine::InputSystem::InputAction_CallbackContext>* value);
 
-  /// @brief Method remove_onControlsChanged, addr 0x69e82e8, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method remove_onControlsChanged, addr 0x69cf560, size 0xa8, virtual false, abstract: false, final false
   inline void remove_onControlsChanged(::System::Action_1<::UnityW<::UnityEngine::InputSystem::PlayerInput>>* value);
 
-  /// @brief Method remove_onDeviceLost, addr 0x69e8048, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method remove_onDeviceLost, addr 0x69cf2c0, size 0xa8, virtual false, abstract: false, final false
   inline void remove_onDeviceLost(::System::Action_1<::UnityW<::UnityEngine::InputSystem::PlayerInput>>* value);
 
-  /// @brief Method remove_onDeviceRegained, addr 0x69e8198, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method remove_onDeviceRegained, addr 0x69cf410, size 0xa8, virtual false, abstract: false, final false
   inline void remove_onDeviceRegained(::System::Action_1<::UnityW<::UnityEngine::InputSystem::PlayerInput>>* value);
 
   static inline void setStaticF_s_AllActivePlayers(::ArrayW<::UnityW<::UnityEngine::InputSystem::PlayerInput>> value);
@@ -968,31 +968,31 @@ public:
   static inline void setStaticF_s_UserChangeDelegate(
       ::System::Action_3<::UnityEngine::InputSystem::Users::InputUser, ::UnityEngine::InputSystem::Users::InputUserChange, ::UnityEngine::InputSystem::InputDevice*>* value);
 
-  /// @brief Method set_actionEvents, addr 0x69e7bb4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method set_actionEvents, addr 0x69cee2c, size 0x8c, virtual false, abstract: false, final false
   inline void set_actionEvents(::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::PlayerInput_ActionEvent*> value);
 
-  /// @brief Method set_actions, addr 0x69e67d8, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method set_actions, addr 0x69cda50, size 0x104, virtual false, abstract: false, final false
   inline void set_actions(::UnityEngine::InputSystem::InputActionAsset* value);
 
-  /// @brief Method set_camera, addr 0x69e8398, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_camera, addr 0x69cf610, size 0x8, virtual false, abstract: false, final false
   inline void set_camera(::UnityEngine::Camera* value);
 
-  /// @brief Method set_currentActionMap, addr 0x69e7aac, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method set_currentActionMap, addr 0x69ced24, size 0x4c, virtual false, abstract: false, final false
   inline void set_currentActionMap(::UnityEngine::InputSystem::InputActionMap* value);
 
-  /// @brief Method set_defaultActionMap, addr 0x69e7b00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_defaultActionMap, addr 0x69ced78, size 0x8, virtual false, abstract: false, final false
   inline void set_defaultActionMap(::StringW value);
 
-  /// @brief Method set_defaultControlScheme, addr 0x69e78a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_defaultControlScheme, addr 0x69ceb20, size 0x8, virtual false, abstract: false, final false
   inline void set_defaultControlScheme(::StringW value);
 
-  /// @brief Method set_neverAutoSwitchControlSchemes, addr 0x69e78b8, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method set_neverAutoSwitchControlSchemes, addr 0x69ceb30, size 0x38, virtual false, abstract: false, final false
   inline void set_neverAutoSwitchControlSchemes(bool value);
 
-  /// @brief Method set_notificationBehavior, addr 0x69e7b10, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_notificationBehavior, addr 0x69ced88, size 0x58, virtual false, abstract: false, final false
   inline void set_notificationBehavior(::UnityEngine::InputSystem::PlayerNotifications value);
 
-  /// @brief Method set_uiInputModule, addr 0x69e83a8, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method set_uiInputModule, addr 0x69cf620, size 0x15c, virtual false, abstract: false, final false
   inline void set_uiInputModule(::UnityEngine::InputSystem::UI::InputSystemUIInputModule* value);
 
 protected:
@@ -1019,7 +1019,7 @@ public:
   static constexpr ::ConstString DeviceRegainedMessage{ u"OnDeviceRegained" };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10772 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10770 };
 
   /// @brief Field m_AllMapsHashCode, offset: 0x20, size: 0x4, def value: None
   int32_t ___m_AllMapsHashCode;

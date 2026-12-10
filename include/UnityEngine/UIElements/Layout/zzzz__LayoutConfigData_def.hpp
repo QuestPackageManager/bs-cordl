@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Layout/LayoutConfigData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -21,7 +21,7 @@ namespace UnityEngine::UIElements::Layout {
 struct CORDL_TYPE LayoutConfigData {
 public:
   // Declarations
-  /// @brief Method get_Default, addr 0x71d6c30, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Default, addr 0x71bdeb4, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Layout::LayoutConfigData get_Default();
 
   // Ctor Parameters []

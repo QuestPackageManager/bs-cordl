@@ -14,7 +14,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::Data::Constraint::*)()>(&::System::Data::Constraint::get_ConstraintName)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6476478;
+  constexpr static std::size_t addrs = 0x645d6f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Data::Constraint*>(), { ::i2c::class_of<::System::Data::Constraint*>(), 4 }));
@@ -26,7 +26,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Data::Constraint::*)(::StringW)>(&::System::Data::Constraint::set_ConstraintName)> {
   constexpr static std::size_t size = 0x1c4;
-  constexpr static std::size_t addrs = 0x6476480;
+  constexpr static std::size_t addrs = 0x645d6f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Data::Constraint*>(), { ::i2c::class_of<::System::Data::Constraint*>(), 5 }));
@@ -38,7 +38,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::Data::Constraint::*)()>(&::System::Data::Constraint::get_SchemaName)> {
   constexpr static std::size_t size = 0x24;
-  constexpr static std::size_t addrs = 0x64768a4;
+  constexpr static std::size_t addrs = 0x645db1c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Data::Constraint*>(), { "get_SchemaName", {}, {} })));
@@ -50,7 +50,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Data::Constraint::*)(::StringW)>(&::System::Data::Constraint::set_SchemaName)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x64768c8;
+  constexpr static std::size_t addrs = 0x645db40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Data::Constraint*>(), { "set_SchemaName", {}, { ::i2c::type_of<::StringW>() } })));
@@ -62,7 +62,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Data::Constraint::*)()>(&::System::Data::Constraint::get_InCollection)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x64768dc;
+  constexpr static std::size_t addrs = 0x645db54;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Data::Constraint*>(), { ::i2c::class_of<::System::Data::Constraint*>(), 6 }));
@@ -74,7 +74,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Data::Constraint::*)(bool)>(&::System::Data::Constraint::set_InCollection)> {
   constexpr static std::size_t size = 0x40;
-  constexpr static std::size_t addrs = 0x64768e4;
+  constexpr static std::size_t addrs = 0x645db5c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Data::Constraint*>(), { ::i2c::class_of<::System::Data::Constraint*>(), 7 }));
@@ -98,7 +98,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Data::PropertyCollection* (::System::Data::Constraint::*)()>(&::System::Data::Constraint::get_ExtendedProperties)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x6476924;
+  constexpr static std::size_t addrs = 0x645db9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Data::Constraint*>(), { "get_ExtendedProperties", {}, {} })));
@@ -158,7 +158,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Data::Constraint::*)()>(&::System::Data::Constraint::CheckConstraint)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6476990;
+  constexpr static std::size_t addrs = 0x645dc08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Data::Constraint*>(), { "CheckConstraint", {}, {} })));
@@ -218,7 +218,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Data::Constraint::*)()>(&::System::Data::Constraint::CheckStateForProperty)> {
   constexpr static std::size_t size = 0x140;
-  constexpr static std::size_t addrs = 0x64769e4;
+  constexpr static std::size_t addrs = 0x645dc5c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Data::Constraint*>(), { "CheckStateForProperty", {}, {} })));
@@ -230,7 +230,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Data::DataSet* (::System::Data::Constraint::*)()>(&::System::Data::Constraint::get__DataSet)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6476b24;
+  constexpr static std::size_t addrs = 0x645dd9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Data::Constraint*>(), { ::i2c::class_of<::System::Data::Constraint*>(), 17 }));
@@ -254,7 +254,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::Data::Constraint::*)()>(&::System::Data::Constraint::ToString)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6476b2c;
+  constexpr static std::size_t addrs = 0x645dda4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Data::Constraint*>(), { ::i2c::class_of<::System::Data::Constraint*>(), 3 }));
@@ -266,7 +266,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Data::Constraint::*)()>(&::System::Data::Constraint::_ctor)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x6476b38;
+  constexpr static std::size_t addrs = 0x645ddb0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Data::Constraint*>(), { ".ctor", {}, {} })));

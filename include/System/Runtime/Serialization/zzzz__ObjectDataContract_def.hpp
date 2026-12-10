@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/ObjectDataContract.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/zzzz__PrimitiveDataContract_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ObjectDataContract)
 namespace System::Runtime::Serialization {
 class XmlObjectSerializerReadContext;
@@ -45,25 +45,25 @@ public:
 
   static inline ::System::Runtime::Serialization::ObjectDataContract* New_ctor();
 
-  /// @brief Method ReadXmlValue, addr 0x65c31b8, size 0x1cc, virtual true, abstract: false, final false
+  /// @brief Method ReadXmlValue, addr 0x65aa430, size 0x1cc, virtual true, abstract: false, final false
   inline ::System::Object* ReadXmlValue(::System::Runtime::Serialization::XmlReaderDelegator* reader, ::System::Runtime::Serialization::XmlObjectSerializerReadContext* context);
 
-  /// @brief Method WriteXmlValue, addr 0x65c31b4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method WriteXmlValue, addr 0x65aa42c, size 0x4, virtual true, abstract: false, final false
   inline void WriteXmlValue(::System::Runtime::Serialization::XmlWriterDelegator* writer, ::System::Object* obj, ::System::Runtime::Serialization::XmlObjectSerializerWriteContext* context);
 
-  /// @brief Method .ctor, addr 0x65c3090, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65aa308, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_CanContainReferences, addr 0x65c3400, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanContainReferences, addr 0x65aa678, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanContainReferences();
 
-  /// @brief Method get_IsPrimitive, addr 0x65c3408, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsPrimitive, addr 0x65aa680, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsPrimitive();
 
-  /// @brief Method get_ReadMethodName, addr 0x65c3170, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ReadMethodName, addr 0x65aa3e8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ReadMethodName();
 
-  /// @brief Method get_WriteMethodName, addr 0x65c312c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_WriteMethodName, addr 0x65aa3a4, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_WriteMethodName();
 
 protected:
@@ -81,7 +81,7 @@ public:
   ObjectDataContract(ObjectDataContract const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16522 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16520 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

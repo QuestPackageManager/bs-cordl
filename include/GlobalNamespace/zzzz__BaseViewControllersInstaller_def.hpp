@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BaseViewControllersInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__ScriptableObjectInstaller_def.hpp"
@@ -35,7 +35,7 @@ public:
                       put = __cordl_internal_set__simpleDialogPromptViewControllerPrefab)) ::UnityW<::GlobalNamespace::SimpleDialogPromptViewController>
       _simpleDialogPromptViewControllerPrefab;
 
-  /// @brief Method InstallBindings, addr 0x5e53ecc, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x5e3b138, size 0xc8, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::BaseViewControllersInstaller* New_ctor();
@@ -52,7 +52,7 @@ public:
 
   constexpr void __cordl_internal_set__simpleDialogPromptViewControllerPrefab(::UnityW<::GlobalNamespace::SimpleDialogPromptViewController> value);
 
-  /// @brief Method .ctor, addr 0x5e53f94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e3b200, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

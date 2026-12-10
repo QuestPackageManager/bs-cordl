@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Columns.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__BindingId_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlObjectFactory_2_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlObjectTraits_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Columns)
@@ -235,7 +235,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::Columns_UxmlObjectFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x722a334, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72115b8, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -390,10 +390,10 @@ public:
 
   static inline ::UnityEngine::UIElements::Columns___c* New_ctor();
 
-  /// @brief Method <UpdateVisibleColumns>b__87_0, addr 0x722a400, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <UpdateVisibleColumns>b__87_0, addr 0x7211684, size 0x14, virtual false, abstract: false, final false
   inline bool _UpdateVisibleColumns_b__87_0(::UnityEngine::UIElements::Column* c);
 
-  /// @brief Method .ctor, addr 0x722a3fc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7211680, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::Columns___c* getStaticF___9();
@@ -553,66 +553,66 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::INotifyBindablePropertyChanged"
   constexpr operator ::UnityEngine::UIElements::INotifyBindablePropertyChanged*() noexcept;
 
-  /// @brief Method Add, addr 0x7228b84, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method Add, addr 0x720fe08, size 0xc0, virtual true, abstract: false, final true
   inline void Add(::UnityEngine::UIElements::Column* item);
 
-  /// @brief Method Clear, addr 0x7228efc, size 0x1a4, virtual true, abstract: false, final true
+  /// @brief Method Clear, addr 0x7210180, size 0x1a4, virtual true, abstract: false, final true
   inline void Clear();
 
-  /// @brief Method Contains, addr 0x722931c, size 0xb8, virtual true, abstract: false, final true
+  /// @brief Method Contains, addr 0x72105a0, size 0xb8, virtual true, abstract: false, final true
   inline bool Contains(::UnityEngine::UIElements::Column* item);
 
-  /// @brief Method Contains, addr 0x72293d4, size 0x2f4, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x7210658, size 0x2f4, virtual false, abstract: false, final false
   inline bool Contains(::StringW name);
 
-  /// @brief Method CopyTo, addr 0x72296c8, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method CopyTo, addr 0x721094c, size 0xc0, virtual true, abstract: false, final true
   inline void CopyTo(::ArrayW<::UnityEngine::UIElements::Column*> array, int32_t arrayIndex);
 
-  /// @brief Method DirtyVisibleColumns, addr 0x7229a44, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method DirtyVisibleColumns, addr 0x7210cc8, size 0x7c, virtual false, abstract: false, final false
   inline void DirtyVisibleColumns();
 
-  /// @brief Method GetEnumerator, addr 0x7225a14, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method GetEnumerator, addr 0x720cc98, size 0xa4, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::UnityEngine::UIElements::Column*>* GetEnumerator();
 
-  /// @brief Method IndexOf, addr 0x722164c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x72088d0, size 0xb8, virtual false, abstract: false, final false
   inline int32_t IndexOf(::UnityEngine::UIElements::Column* column);
 
-  /// @brief Method InitOrderColumns, addr 0x72280cc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method InitOrderColumns, addr 0x720f350, size 0x80, virtual false, abstract: false, final false
   inline void InitOrderColumns();
 
-  /// @brief Method Insert, addr 0x7228c44, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method Insert, addr 0x720fec8, size 0x2b8, virtual false, abstract: false, final false
   inline void Insert(int32_t index, ::UnityEngine::UIElements::Column* column);
 
-  /// @brief Method IsPrimary, addr 0x7228b1c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method IsPrimary, addr 0x720fda0, size 0x64, virtual false, abstract: false, final false
   inline bool IsPrimary(::UnityEngine::UIElements::Column* column);
 
   static inline ::UnityEngine::UIElements::Columns* New_ctor();
 
-  /// @brief Method NotifyChange, addr 0x7227de8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method NotifyChange, addr 0x720f06c, size 0x1c, virtual false, abstract: false, final false
   inline void NotifyChange(::UnityEngine::UIElements::ColumnsDataType type);
 
-  /// @brief Method NotifyPropertyChanged, addr 0x7227e04, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method NotifyPropertyChanged, addr 0x720f088, size 0x4c, virtual false, abstract: false, final false
   inline void NotifyPropertyChanged(/* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingId const> property);
 
-  /// @brief Method OnColumnChanged, addr 0x72299ec, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method OnColumnChanged, addr 0x7210c70, size 0x58, virtual false, abstract: false, final false
   inline void OnColumnChanged(::UnityEngine::UIElements::Column* column, ::UnityEngine::UIElements::ColumnDataType type);
 
-  /// @brief Method OnColumnResized, addr 0x7229ac0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method OnColumnResized, addr 0x7210d44, size 0x1c, virtual false, abstract: false, final false
   inline void OnColumnResized(::UnityEngine::UIElements::Column* column);
 
-  /// @brief Method OnColumnsPropertyChanged, addr 0x7229788, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method OnColumnsPropertyChanged, addr 0x7210a0c, size 0x264, virtual false, abstract: false, final false
   inline void OnColumnsPropertyChanged(::System::Object* sender, ::UnityEngine::UIElements::BindablePropertyChangedEventArgs args);
 
-  /// @brief Method Remove, addr 0x72290a0, size 0x27c, virtual true, abstract: false, final true
+  /// @brief Method Remove, addr 0x7210324, size 0x27c, virtual true, abstract: false, final true
   inline bool Remove(::UnityEngine::UIElements::Column* column);
 
-  /// @brief Method ReorderDisplay, addr 0x7229e78, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method ReorderDisplay, addr 0x72110fc, size 0x110, virtual false, abstract: false, final false
   inline void ReorderDisplay(int32_t from, int32_t to);
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x7228b80, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x720fe04, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
-  /// @brief Method UpdateVisibleColumns, addr 0x722814c, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method UpdateVisibleColumns, addr 0x720f3d0, size 0x23c, virtual false, abstract: false, final false
   inline void UpdateVisibleColumns();
 
   constexpr ::System::Action_1<::UnityEngine::UIElements::ColumnsDataType>* const& __cordl_internal_get_changed() const;
@@ -711,35 +711,35 @@ public:
 
   constexpr void __cordl_internal_set_propertyChanged(::System::EventHandler_1<::UnityEngine::UIElements::BindablePropertyChangedEventArgs>* value);
 
-  /// @brief Method .ctor, addr 0x7229f88, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x721120c, size 0x88, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_changed, addr 0x7228388, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_changed, addr 0x720f60c, size 0xc0, virtual false, abstract: false, final false
   inline void add_changed(::System::Action_1<::UnityEngine::UIElements::ColumnsDataType>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_columnAdded, addr 0x7223a3c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_columnAdded, addr 0x720acc0, size 0xc0, virtual false, abstract: false, final false
   inline void add_columnAdded(::System::Action_2<::UnityEngine::UIElements::Column*, int32_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_columnChanged, addr 0x722875c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_columnChanged, addr 0x720f9e0, size 0xc0, virtual false, abstract: false, final false
   inline void add_columnChanged(::System::Action_2<::UnityEngine::UIElements::Column*, ::UnityEngine::UIElements::ColumnDataType>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_columnRemoved, addr 0x7223afc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_columnRemoved, addr 0x720ad80, size 0xc0, virtual false, abstract: false, final false
   inline void add_columnRemoved(::System::Action_1<::UnityEngine::UIElements::Column*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_columnReordered, addr 0x7223bbc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_columnReordered, addr 0x720ae40, size 0xc0, virtual false, abstract: false, final false
   inline void add_columnReordered(::System::Action_3<::UnityEngine::UIElements::Column*, int32_t, int32_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_columnResized, addr 0x72288dc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_columnResized, addr 0x720fb60, size 0xc0, virtual false, abstract: false, final false
   inline void add_columnResized(::System::Action_1<::UnityEngine::UIElements::Column*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_propertyChanged, addr 0x7227b94, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_propertyChanged, addr 0x720ee18, size 0xc0, virtual true, abstract: false, final true
   inline void add_propertyChanged(::System::EventHandler_1<::UnityEngine::UIElements::BindablePropertyChangedEventArgs>* value);
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_primaryColumnNameProperty();
@@ -752,37 +752,37 @@ public:
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_stretchModeProperty();
 
-  /// @brief Method get_Count, addr 0x7223998, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method get_Count, addr 0x720ac1c, size 0xa4, virtual true, abstract: false, final true
   inline int32_t get_Count();
 
-  /// @brief Method get_IsReadOnly, addr 0x7229adc, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_IsReadOnly, addr 0x7210d60, size 0xa8, virtual true, abstract: false, final true
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Item, addr 0x72237f0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x720aa74, size 0xb4, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Column* get_Item(int32_t index);
 
-  /// @brief Method get_Item, addr 0x7229b84, size 0x2f4, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x7210e08, size 0x2f4, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Column* get_Item(::StringW name);
 
-  /// @brief Method get_displayList, addr 0x72217d4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_displayList, addr 0x7208a58, size 0x18, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::UnityEngine::UIElements::Column*>* get_displayList();
 
-  /// @brief Method get_primaryColumnName, addr 0x7227d14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_primaryColumnName, addr 0x720ef98, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_primaryColumnName();
 
-  /// @brief Method get_reorderable, addr 0x7227e50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_reorderable, addr 0x720f0d4, size 0x8, virtual false, abstract: false, final false
   inline bool get_reorderable();
 
-  /// @brief Method get_resizable, addr 0x7227f24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_resizable, addr 0x720f1a8, size 0x8, virtual false, abstract: false, final false
   inline bool get_resizable();
 
-  /// @brief Method get_resizePreview, addr 0x7227ff8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_resizePreview, addr 0x720f27c, size 0x8, virtual false, abstract: false, final false
   inline bool get_resizePreview();
 
-  /// @brief Method get_stretchMode, addr 0x7228508, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_stretchMode, addr 0x720f78c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Columns_StretchMode get_stretchMode();
 
-  /// @brief Method get_visibleList, addr 0x72218bc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_visibleList, addr 0x7208b40, size 0x18, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::UnityEngine::UIElements::Column*>* get_visibleList();
 
   /// @brief Convert to "::System::Collections::Generic::ICollection_1<::UnityEngine::UIElements::Column*>"
@@ -798,31 +798,31 @@ public:
   constexpr ::UnityEngine::UIElements::INotifyBindablePropertyChanged* i___UnityEngine__UIElements__INotifyBindablePropertyChanged() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_changed, addr 0x7228448, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_changed, addr 0x720f6cc, size 0xc0, virtual false, abstract: false, final false
   inline void remove_changed(::System::Action_1<::UnityEngine::UIElements::ColumnsDataType>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_columnAdded, addr 0x72285dc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_columnAdded, addr 0x720f860, size 0xc0, virtual false, abstract: false, final false
   inline void remove_columnAdded(::System::Action_2<::UnityEngine::UIElements::Column*, int32_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_columnChanged, addr 0x722881c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_columnChanged, addr 0x720faa0, size 0xc0, virtual false, abstract: false, final false
   inline void remove_columnChanged(::System::Action_2<::UnityEngine::UIElements::Column*, ::UnityEngine::UIElements::ColumnDataType>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_columnRemoved, addr 0x722869c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_columnRemoved, addr 0x720f920, size 0xc0, virtual false, abstract: false, final false
   inline void remove_columnRemoved(::System::Action_1<::UnityEngine::UIElements::Column*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_columnReordered, addr 0x7228a5c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_columnReordered, addr 0x720fce0, size 0xc0, virtual false, abstract: false, final false
   inline void remove_columnReordered(::System::Action_3<::UnityEngine::UIElements::Column*, int32_t, int32_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_columnResized, addr 0x722899c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_columnResized, addr 0x720fc20, size 0xc0, virtual false, abstract: false, final false
   inline void remove_columnResized(::System::Action_1<::UnityEngine::UIElements::Column*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_propertyChanged, addr 0x7227c54, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_propertyChanged, addr 0x720eed8, size 0xc0, virtual true, abstract: false, final true
   inline void remove_propertyChanged(::System::EventHandler_1<::UnityEngine::UIElements::BindablePropertyChangedEventArgs>* value);
 
   static inline void setStaticF_primaryColumnNameProperty(::UnityEngine::UIElements::BindingId value);
@@ -835,19 +835,19 @@ public:
 
   static inline void setStaticF_stretchModeProperty(::UnityEngine::UIElements::BindingId value);
 
-  /// @brief Method set_primaryColumnName, addr 0x7227d1c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method set_primaryColumnName, addr 0x720efa0, size 0xcc, virtual false, abstract: false, final false
   inline void set_primaryColumnName(::StringW value);
 
-  /// @brief Method set_reorderable, addr 0x7227e58, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method set_reorderable, addr 0x720f0dc, size 0xcc, virtual false, abstract: false, final false
   inline void set_reorderable(bool value);
 
-  /// @brief Method set_resizable, addr 0x7227f2c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method set_resizable, addr 0x720f1b0, size 0xcc, virtual false, abstract: false, final false
   inline void set_resizable(bool value);
 
-  /// @brief Method set_resizePreview, addr 0x7228000, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method set_resizePreview, addr 0x720f284, size 0xcc, virtual false, abstract: false, final false
   inline void set_resizePreview(bool value);
 
-  /// @brief Method set_stretchMode, addr 0x7228510, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method set_stretchMode, addr 0x720f794, size 0xcc, virtual false, abstract: false, final false
   inline void set_stretchMode(::UnityEngine::UIElements::Columns_StretchMode value);
 
 protected:

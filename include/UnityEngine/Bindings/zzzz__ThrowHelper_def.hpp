@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Bindings/ThrowHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ThrowHelper)
 namespace System {
 class Object;
@@ -25,11 +25,11 @@ class CORDL_TYPE ThrowHelper : public ::System::Object {
 public:
   // Declarations
   /// [DoesNotReturn]
-  /// @brief Method ThrowArgumentNullException, addr 0x6f827a4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method ThrowArgumentNullException, addr 0x6f69a1c, size 0x50, virtual false, abstract: false, final false
   static inline void ThrowArgumentNullException(::System::Object* obj, ::StringW parameterName);
 
   /// [DoesNotReturn]
-  /// @brief Method ThrowNullReferenceException, addr 0x6f828d0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method ThrowNullReferenceException, addr 0x6f69b48, size 0x44, virtual false, abstract: false, final false
   static inline void ThrowNullReferenceException(::System::Object* obj);
 
 protected:
@@ -47,7 +47,7 @@ public:
   ThrowHelper(ThrowHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10065 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10063 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

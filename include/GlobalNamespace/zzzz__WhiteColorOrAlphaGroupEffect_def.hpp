@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/WhiteColorOrAlphaGroupEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LightColorGroupEffect_def.hpp"
@@ -48,7 +48,7 @@ public:
   /// @brief Field _defaultColor, offset 0x30, size 0x10
   __declspec(property(get = __cordl_internal_get__defaultColor, put = __cordl_internal_set__defaultColor)) ::UnityEngine::Color _defaultColor;
 
-  /// @brief Method GetColor, addr 0x5df2404, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method GetColor, addr 0x5dd9574, size 0x60, virtual true, abstract: false, final false
   inline ::UnityEngine::Color GetColor(::GlobalNamespace::EnvironmentColorType colorType, bool colorBoost, float_t brightness);
 
   /// @brief [Inject]
@@ -64,7 +64,7 @@ public:
   constexpr void __cordl_internal_set__defaultColor(::UnityEngine::Color value);
 
   /// [Inject]
-  /// @brief Method .ctor, addr 0x5df23c8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd9538, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::LightColorGroupEffect_InitData* initData, ::UnityEngine::Color defaultColor, ::GlobalNamespace::LightWithIdManager* lightManager,
                     ::Tweening::SongTimeTweeningManager* tweeningManager, ::GlobalNamespace::ColorManager* colorManager, ::GlobalNamespace::BeatmapCallbacksController* beatmapCallbacksController,
                     ::GlobalNamespace::IBpmController* bpmController);

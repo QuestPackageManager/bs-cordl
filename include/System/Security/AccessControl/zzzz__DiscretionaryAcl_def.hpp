@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Security/AccessControl/DiscretionaryAcl.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/AccessControl/zzzz__CommonAcl_def.hpp"
@@ -38,25 +38,25 @@ namespace System::Security::AccessControl {
 class CORDL_TYPE DiscretionaryAcl : public ::System::Security::AccessControl::CommonAcl {
 public:
   // Declarations
-  /// @brief Method AddAccess, addr 0x5f73da0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method AddAccess, addr 0x5f5b00c, size 0x6c, virtual false, abstract: false, final false
   inline void AddAccess(::System::Security::AccessControl::AccessControlType accessType, ::System::Security::Principal::SecurityIdentifier* sid, int32_t accessMask,
                         ::System::Security::AccessControl::InheritanceFlags inheritanceFlags, ::System::Security::AccessControl::PropagationFlags propagationFlags);
 
-  /// @brief Method ApplyCanonicalSortToExplicitAces, addr 0x5f73f6c, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method ApplyCanonicalSortToExplicitAces, addr 0x5f5b1d8, size 0x48, virtual true, abstract: false, final false
   inline void ApplyCanonicalSortToExplicitAces();
 
-  /// @brief Method GetAceInsertPosition, addr 0x5f73fb4, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method GetAceInsertPosition, addr 0x5f5b220, size 0x10, virtual true, abstract: false, final false
   inline int32_t GetAceInsertPosition(::System::Security::AccessControl::AceQualifier aceQualifier);
 
-  /// @brief Method GetAceQualifier, addr 0x5f73f14, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method GetAceQualifier, addr 0x5f5b180, size 0x58, virtual false, abstract: false, final false
   static inline ::System::Security::AccessControl::AceQualifier GetAceQualifier(::System::Security::AccessControl::AccessControlType accessType);
 
-  /// @brief Method IsAceMeaningless, addr 0x5f73fc4, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method IsAceMeaningless, addr 0x5f5b230, size 0xfc, virtual true, abstract: false, final false
   inline bool IsAceMeaningless(::System::Security::AccessControl::GenericAce* ace);
 
   static inline ::System::Security::AccessControl::DiscretionaryAcl* New_ctor(bool isContainer, bool isDS, int32_t capacity);
 
-  /// @brief Method .ctor, addr 0x5f73d9c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f5b008, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(bool isContainer, bool isDS, int32_t capacity);
 
 protected:

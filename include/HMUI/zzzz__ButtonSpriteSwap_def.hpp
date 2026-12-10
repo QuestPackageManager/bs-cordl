@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "HMUI/ButtonSpriteSwap.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UI/zzzz__Image_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ButtonSpriteSwap)
 namespace HMUI {
 struct NoTransitionsButton_SelectionState;
@@ -51,24 +51,24 @@ public:
   /// @brief Field _pressedStateSprite, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__pressedStateSprite, put = __cordl_internal_set__pressedStateSprite)) ::UnityW<::UnityEngine::Sprite> _pressedStateSprite;
 
-  /// @brief Method Awake, addr 0x5cd0068, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5cb7c88, size 0xb4, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method HandleButtonSelectionStateDidChange, addr 0x5cd0404, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method HandleButtonSelectionStateDidChange, addr 0x5cb8024, size 0xc4, virtual true, abstract: false, final false
   inline void HandleButtonSelectionStateDidChange(::HMUI::NoTransitionsButton_SelectionState state);
 
   static inline ::HMUI::ButtonSpriteSwap* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5cd0244, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5cb7e64, size 0x100, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnEnable, addr 0x5cd0224, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5cb7e44, size 0x20, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method RefreshVisualState, addr 0x5cd0204, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method RefreshVisualState, addr 0x5cb7e24, size 0x20, virtual false, abstract: false, final false
   inline void RefreshVisualState();
 
-  /// @brief Method Start, addr 0x5cd01dc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5cb7dfc, size 0x28, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::HMUI::NoTransitionsButton> const& __cordl_internal_get__button() const;
@@ -113,7 +113,7 @@ public:
 
   constexpr void __cordl_internal_set__pressedStateSprite(::UnityW<::UnityEngine::Sprite> value);
 
-  /// @brief Method .ctor, addr 0x5cd04c8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cb80e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -131,7 +131,7 @@ public:
   ButtonSpriteSwap(ButtonSpriteSwap const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19672 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19670 };
 
   /// [SerializeField]
   /// @brief Field _normalStateSprite, offset: 0x20, size: 0x8, def value: None

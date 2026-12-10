@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Resources/ResourceManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Resources/zzzz__UltimateResourceFallbackLocation_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ResourceManager)
 namespace System::Collections::Generic {
@@ -97,7 +97,7 @@ public:
 
   constexpr void __cordl_internal_set_lastResourceSet(::System::Resources::ResourceSet* value);
 
-  /// @brief Method .ctor, addr 0x5fcc74c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fb39b8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -165,12 +165,12 @@ public:
   /// @brief Field _rm, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__rm, put = __cordl_internal_set__rm)) ::System::Resources::ResourceManager* _rm;
 
-  /// @brief Method GetResourceFileName, addr 0x5fc9f58, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetResourceFileName, addr 0x5fb11c4, size 0x1c, virtual false, abstract: false, final false
   inline ::StringW GetResourceFileName(::System::Globalization::CultureInfo* culture);
 
   static inline ::System::Resources::ResourceManager_ResourceManagerMediator* New_ctor(::System::Resources::ResourceManager* rm);
 
-  /// @brief Method ObtainSatelliteContractVersion, addr 0x5fcc1dc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method ObtainSatelliteContractVersion, addr 0x5fb3448, size 0x58, virtual false, abstract: false, final false
   inline ::System::Version* ObtainSatelliteContractVersion(::System::Reflection::Assembly* a);
 
   constexpr ::System::Resources::ResourceManager* const& __cordl_internal_get__rm() const;
@@ -179,46 +179,46 @@ public:
 
   constexpr void __cordl_internal_set__rm(::System::Resources::ResourceManager* value);
 
-  /// @brief Method .ctor, addr 0x5fcc750, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fb39bc, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::System::Resources::ResourceManager* rm);
 
-  /// @brief Method get_BaseName, addr 0x5fcc560, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_BaseName, addr 0x5fb37cc, size 0x1c, virtual false, abstract: false, final false
   inline ::StringW get_BaseName();
 
-  /// @brief Method get_BaseNameField, addr 0x5fca028, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_BaseNameField, addr 0x5fb1294, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_BaseNameField();
 
-  /// @brief Method get_CallingAssembly, addr 0x5fcbe54, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_CallingAssembly, addr 0x5fb30c0, size 0x18, virtual false, abstract: false, final false
   inline ::System::Reflection::RuntimeAssembly* get_CallingAssembly();
 
-  /// @brief Method get_FallbackLoc, addr 0x5fca71c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_FallbackLoc, addr 0x5fb1988, size 0x18, virtual false, abstract: false, final false
   inline ::System::Resources::UltimateResourceFallbackLocation get_FallbackLoc();
 
-  /// @brief Method get_LocationInfo, addr 0x5fca040, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_LocationInfo, addr 0x5fb12ac, size 0x18, virtual false, abstract: false, final false
   inline ::System::Type* get_LocationInfo();
 
-  /// @brief Method get_LookedForSatelliteContractVersion, addr 0x5fcc1c4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_LookedForSatelliteContractVersion, addr 0x5fb3430, size 0x18, virtual false, abstract: false, final false
   inline bool get_LookedForSatelliteContractVersion();
 
-  /// @brief Method get_MainAssembly, addr 0x5fca734, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method get_MainAssembly, addr 0x5fb19a0, size 0x88, virtual false, abstract: false, final false
   inline ::System::Reflection::RuntimeAssembly* get_MainAssembly();
 
-  /// @brief Method get_ModuleDir, addr 0x5fca320, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_ModuleDir, addr 0x5fb158c, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_ModuleDir();
 
-  /// @brief Method get_NeutralResourcesCulture, addr 0x5fcb968, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_NeutralResourcesCulture, addr 0x5fb2bd4, size 0x18, virtual false, abstract: false, final false
   inline ::System::Globalization::CultureInfo* get_NeutralResourcesCulture();
 
-  /// @brief Method get_SatelliteContractVersion, addr 0x5fcc2e4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_SatelliteContractVersion, addr 0x5fb3550, size 0x18, virtual false, abstract: false, final false
   inline ::System::Version* get_SatelliteContractVersion();
 
-  /// @brief Method get_UserResourceSet, addr 0x5fca338, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_UserResourceSet, addr 0x5fb15a4, size 0x18, virtual false, abstract: false, final false
   inline ::System::Type* get_UserResourceSet();
 
-  /// @brief Method set_LookedForSatelliteContractVersion, addr 0x5fcc24c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_LookedForSatelliteContractVersion, addr 0x5fb34b8, size 0x1c, virtual false, abstract: false, final false
   inline void set_LookedForSatelliteContractVersion(bool value);
 
-  /// @brief Method set_SatelliteContractVersion, addr 0x5fcc234, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_SatelliteContractVersion, addr 0x5fb34a0, size 0x18, virtual false, abstract: false, final false
   inline void set_SatelliteContractVersion(::System::Version* value);
 
 protected:
@@ -342,35 +342,35 @@ public:
   /// @brief Field resourceGroveler, offset 0x80, size 0x8
   __declspec(property(get = __cordl_internal_get_resourceGroveler, put = __cordl_internal_set_resourceGroveler)) ::System::Resources::IResourceGroveler* resourceGroveler;
 
-  /// @brief Method AddResourceSet, addr 0x5fcdb0c, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method AddResourceSet, addr 0x5fb4d78, size 0x1bc, virtual false, abstract: false, final false
   static inline void AddResourceSet(::System::Collections::Generic::Dictionary_2<::StringW, ::System::Resources::ResourceSet*>* localResourceSets, ::StringW cultureName,
                                     ::by_ref<::System::Resources::ResourceSet*> rs);
 
-  /// @brief Method CommonAssemblyInit, addr 0x5fcca64, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method CommonAssemblyInit, addr 0x5fb3cd0, size 0x16c, virtual false, abstract: false, final false
   inline void CommonAssemblyInit();
 
-  /// @brief Method CompareNames, addr 0x5fcc2fc, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method CompareNames, addr 0x5fb3568, size 0x264, virtual false, abstract: false, final false
   static inline bool CompareNames(::StringW asmTypeName1, ::StringW typeName2, ::System::Reflection::AssemblyName* asmName2);
 
-  /// @brief Method GetFirstResourceSet, addr 0x5fccf94, size 0x3ac, virtual false, abstract: false, final false
+  /// @brief Method GetFirstResourceSet, addr 0x5fb4200, size 0x3ac, virtual false, abstract: false, final false
   inline ::System::Resources::ResourceSet* GetFirstResourceSet(::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method GetResourceFileName, addr 0x5fcce50, size 0x144, virtual true, abstract: false, final false
+  /// @brief Method GetResourceFileName, addr 0x5fb40bc, size 0x144, virtual true, abstract: false, final false
   inline ::StringW GetResourceFileName(::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method GetSatelliteContractVersion, addr 0x5fcdcd8, size 0x70c, virtual false, abstract: false, final false
+  /// @brief Method GetSatelliteContractVersion, addr 0x5fb4f44, size 0x70c, virtual false, abstract: false, final false
   static inline ::System::Version* GetSatelliteContractVersion(::System::Reflection::Assembly* a);
 
-  /// @brief Method GetString, addr 0x5fce3e4, size 0x474, virtual true, abstract: false, final false
+  /// @brief Method GetString, addr 0x5fb5650, size 0x474, virtual true, abstract: false, final false
   inline ::StringW GetString(::StringW name, ::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method Init, addr 0x5fcc57c, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5fb37e8, size 0x120, virtual false, abstract: false, final false
   inline void Init();
 
-  /// @brief Method InternalGetResourceSet, addr 0x5fcd340, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method InternalGetResourceSet, addr 0x5fb45ac, size 0x1c, virtual true, abstract: false, final false
   inline ::System::Resources::ResourceSet* InternalGetResourceSet(::System::Globalization::CultureInfo* culture, bool createIfNotExists, bool tryParents);
 
-  /// @brief Method InternalGetResourceSet, addr 0x5fcd35c, size 0x7b0, virtual false, abstract: false, final false
+  /// @brief Method InternalGetResourceSet, addr 0x5fb45c8, size 0x7b0, virtual false, abstract: false, final false
   inline ::System::Resources::ResourceSet* InternalGetResourceSet(::System::Globalization::CultureInfo* requestedCulture, bool createIfNotExists, bool tryParents,
                                                                   ::by_ref<::System::Threading::StackCrawlMark> stackMark);
 
@@ -379,18 +379,18 @@ public:
   static inline ::System::Resources::ResourceManager* New_ctor(::StringW baseName, ::System::Reflection::Assembly* assembly);
 
   /// [OnDeserialized]
-  /// @brief Method OnDeserialized, addr 0x5fccbe0, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method OnDeserialized, addr 0x5fb3e4c, size 0x1f0, virtual false, abstract: false, final false
   inline void OnDeserialized(::System::Runtime::Serialization::StreamingContext ctx);
 
   /// [OnDeserializing]
-  /// @brief Method OnDeserializing, addr 0x5fccbd0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method OnDeserializing, addr 0x5fb3e3c, size 0x10, virtual false, abstract: false, final false
   inline void OnDeserializing(::System::Runtime::Serialization::StreamingContext ctx);
 
   /// [OnSerializing]
-  /// @brief Method OnSerializing, addr 0x5fccdd0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method OnSerializing, addr 0x5fb403c, size 0x70, virtual false, abstract: false, final false
   inline void OnSerializing(::System::Runtime::Serialization::StreamingContext ctx);
 
-  /// @brief Method SetAppXConfiguration, addr 0x5fcca60, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SetAppXConfiguration, addr 0x5fb3ccc, size 0x4, virtual false, abstract: false, final false
   inline void SetAppXConfiguration();
 
   constexpr ::StringW const& __cordl_internal_get_BaseNameField() const;
@@ -501,10 +501,10 @@ public:
 
   constexpr void __cordl_internal_set_resourceGroveler(::System::Resources::IResourceGroveler* value);
 
-  /// @brief Method .ctor, addr 0x5fcc69c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fb3908, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fcc7a8, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fb3a14, size 0x2b8, virtual false, abstract: false, final false
   inline void _ctor(::StringW baseName, ::System::Reflection::Assembly* assembly);
 
   static inline int32_t getStaticF_DEBUG();
@@ -521,10 +521,10 @@ public:
 
   static inline ::System::Type* getStaticF__minResourceSet();
 
-  /// @brief Method get_BaseName, addr 0x5fcce40, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_BaseName, addr 0x5fb40ac, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_BaseName();
 
-  /// @brief Method get_FallbackLocation, addr 0x5fcce48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FallbackLocation, addr 0x5fb40b4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Resources::UltimateResourceFallbackLocation get_FallbackLocation();
 
   static inline void setStaticF_DEBUG(int32_t value);

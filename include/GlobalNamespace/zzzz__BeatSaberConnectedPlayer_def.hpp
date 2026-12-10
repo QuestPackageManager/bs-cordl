@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatSaberConnectedPlayer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatSaberPlayerIdentityPacketData_def.hpp"
 #include "GlobalNamespace/zzzz__ConnectedPlayer_3_def.hpp"
 #include "GlobalNamespace/zzzz__MultiplayerActiveHand_def.hpp"
 #include "GlobalNamespace/zzzz__MultiplayerAvatarsData_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BeatSaberConnectedPlayer)
 namespace GlobalNamespace {
@@ -89,13 +89,13 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IConnectedPlayer"
   constexpr operator ::GlobalNamespace::IConnectedPlayer*() noexcept;
 
-  /// @brief Method GetGameSpecificPlayerIdentityData, addr 0x3551a24, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method GetGameSpecificPlayerIdentityData, addr 0x353c23c, size 0x28, virtual true, abstract: false, final false
   inline ::GlobalNamespace::BeatSaberPlayerIdentityPacketData GetGameSpecificPlayerIdentityData();
 
-  /// @brief Method GetPlayerAvatarPacket, addr 0x3551c90, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetPlayerAvatarPacket, addr 0x353c4a8, size 0x70, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerAvatarPacket* GetPlayerAvatarPacket();
 
-  /// @brief Method GetPlayerControllerDataPacket, addr 0x3551a64, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetPlayerControllerDataPacket, addr 0x353c27c, size 0x64, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerControllerDataPacket* GetPlayerControllerDataPacket();
 
   static inline ::GlobalNamespace::BeatSaberConnectedPlayer*
@@ -104,19 +104,19 @@ public:
            uint8_t connectionId, uint8_t remoteConnectionId, ::GlobalNamespace::IConnection* connection, ::GlobalNamespace::BeatSaberConnectedPlayer* parent, ::StringW userId, ::StringW userName,
            bool isConnectionOwner, bool isMe, ::ArrayW<uint8_t> publicEncryptionKey, ::ArrayW<uint8_t> random, ::StringW compatibilityVersion);
 
-  /// @brief Method SetActiveHand, addr 0x3551c88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetActiveHand, addr 0x353c4a0, size 0x8, virtual false, abstract: false, final false
   inline void SetActiveHand(::GlobalNamespace::MultiplayerActiveHand newActiveHand);
 
-  /// @brief Method SetMultiplayerAvatarsData, addr 0x3551c34, size 0x3c, virtual true, abstract: false, final true
+  /// @brief Method SetMultiplayerAvatarsData, addr 0x353c44c, size 0x3c, virtual true, abstract: false, final true
   inline void SetMultiplayerAvatarsData(::GlobalNamespace::MultiplayerAvatarsData playerAvatars);
 
-  /// @brief Method UpdateAvatar, addr 0x3551d00, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method UpdateAvatar, addr 0x353c518, size 0x48, virtual false, abstract: false, final false
   inline void UpdateAvatar(::GlobalNamespace::PlayerAvatarPacket* packet);
 
-  /// @brief Method UpdateIdentity, addr 0x3551b14, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method UpdateIdentity, addr 0x353c32c, size 0x3c, virtual false, abstract: false, final false
   inline void UpdateIdentity(::GlobalNamespace::BeatSaberPlayerIdentityPacketData identityData);
 
-  /// @brief Method UpdatePlayerControllerData, addr 0x3551c70, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method UpdatePlayerControllerData, addr 0x353c488, size 0x18, virtual false, abstract: false, final false
   inline void UpdatePlayerControllerData(::GlobalNamespace::PlayerControllerDataPacket* packet);
 
   constexpr ::GlobalNamespace::MultiplayerActiveHand const& __cordl_internal_get__activeHand() const;
@@ -149,27 +149,27 @@ public:
 
   constexpr void __cordl_internal_set_avatarDidChangeEvent(::System::Action_1<::GlobalNamespace::IBeatSaberConnectedPlayer*>* value);
 
-  /// @brief Method .ctor, addr 0x3551914, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x353c12c, size 0x10c, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::ConnectedPlayerManager_3<::GlobalNamespace::IBeatSaberConnectedPlayer*, ::GlobalNamespace::BeatSaberConnectedPlayer*,
                                                                 ::GlobalNamespace::BeatSaberPlayerIdentityPacketData>* manager,
                     uint8_t connectionId, uint8_t remoteConnectionId, ::GlobalNamespace::IConnection* connection, ::GlobalNamespace::BeatSaberConnectedPlayer* parent, ::StringW userId,
                     ::StringW userName, bool isConnectionOwner, bool isMe, ::ArrayW<uint8_t> publicEncryptionKey, ::ArrayW<uint8_t> random, ::StringW compatibilityVersion);
 
   /// [CompilerGenerated]
-  /// @brief Method add_avatarDidChangeEvent, addr 0x3551794, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_avatarDidChangeEvent, addr 0x353bfac, size 0xc0, virtual true, abstract: false, final true
   inline void add_avatarDidChangeEvent(::System::Action_1<::GlobalNamespace::IBeatSaberConnectedPlayer*>* value);
 
-  /// @brief Method get_activeHand, addr 0x3551784, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_activeHand, addr 0x353bf9c, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::MultiplayerActiveHand get_activeHand();
 
-  /// @brief Method get_extension, addr 0x355178c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_extension, addr 0x353bfa4, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::ConnectedPlayerExtension* get_extension();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isAvatarResolved, addr 0x3551774, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isAvatarResolved, addr 0x353bf8c, size 0x8, virtual true, abstract: false, final true
   inline bool get_isAvatarResolved();
 
-  /// @brief Method get_multiplayerAvatarsData, addr 0x3551760, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method get_multiplayerAvatarsData, addr 0x353bf78, size 0x14, virtual true, abstract: false, final true
   inline ::GlobalNamespace::MultiplayerAvatarsData get_multiplayerAvatarsData();
 
   /// @brief Convert to "::GlobalNamespace::IBeatSaberConnectedPlayer"
@@ -179,11 +179,11 @@ public:
   constexpr ::GlobalNamespace::IConnectedPlayer* i___GlobalNamespace__IConnectedPlayer() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_avatarDidChangeEvent, addr 0x3551854, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_avatarDidChangeEvent, addr 0x353c06c, size 0xc0, virtual true, abstract: false, final true
   inline void remove_avatarDidChangeEvent(::System::Action_1<::GlobalNamespace::IBeatSaberConnectedPlayer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isAvatarResolved, addr 0x355177c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isAvatarResolved, addr 0x353bf94, size 0x8, virtual false, abstract: false, final false
   inline void set_isAvatarResolved(bool value);
 
 protected:
@@ -201,7 +201,7 @@ public:
   BeatSaberConnectedPlayer(BeatSaberConnectedPlayer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19430 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19428 };
 
   /// @brief Field _playerAvatars, offset: 0x90, size: 0x18, def value: None
   ::GlobalNamespace::MultiplayerAvatarsData ____playerAvatars;

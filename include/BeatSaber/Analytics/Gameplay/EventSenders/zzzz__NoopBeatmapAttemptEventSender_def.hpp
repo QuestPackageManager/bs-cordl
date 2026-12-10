@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Gameplay/EventSenders/NoopBeatmapAttemptEventSender.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,16 +35,16 @@ public:
 
   static inline ::BeatSaber::Analytics::Gameplay::EventSenders::NoopBeatmapAttemptEventSender* New_ctor();
 
-  /// @brief Method SendAbortedLevel, addr 0x3506548, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method SendAbortedLevel, addr 0x34f9d50, size 0x4, virtual true, abstract: false, final true
   inline void SendAbortedLevel(::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData* levelData);
 
-  /// @brief Method SendFinishedLevel, addr 0x3506544, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method SendFinishedLevel, addr 0x34f9d4c, size 0x4, virtual true, abstract: false, final true
   inline void SendFinishedLevel(::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapAttemptEventData* eventData);
 
-  /// @brief Method SendStartedLevel, addr 0x3506540, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method SendStartedLevel, addr 0x34f9d48, size 0x4, virtual true, abstract: false, final true
   inline void SendStartedLevel(::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData* levelData);
 
-  /// @brief Method .ctor, addr 0x3503338, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34f6b40, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::BeatSaber::Analytics::Gameplay::EventSenders::IBeatmapAttemptEventSender"
@@ -65,7 +65,7 @@ public:
   NoopBeatmapAttemptEventSender(NoopBeatmapAttemptEventSender const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22924 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22840 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

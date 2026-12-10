@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TabDragger.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__PointerManipulator_def.hpp"
@@ -114,57 +114,57 @@ public:
 
   __declspec(property(get = get_tabLayout, put = set_tabLayout)) ::UnityEngine::UIElements::TabLayout* tabLayout;
 
-  /// @brief Method BeginDragMove, addr 0x7245ce4, size 0x384, virtual false, abstract: false, final false
+  /// @brief Method BeginDragMove, addr 0x722cf68, size 0x384, virtual false, abstract: false, final false
   inline void BeginDragMove(float_t pos);
 
-  /// @brief Method DragMove, addr 0x7246068, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method DragMove, addr 0x722d2ec, size 0x8, virtual false, abstract: false, final false
   inline void DragMove(float_t pos);
 
-  /// @brief Method EndDragMove, addr 0x7245acc, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method EndDragMove, addr 0x722cd50, size 0x144, virtual false, abstract: false, final false
   inline void EndDragMove(bool cancelled);
 
   static inline ::UnityEngine::UIElements::TabDragger* New_ctor();
 
-  /// @brief Method OnKeyDown, addr 0x7245c10, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method OnKeyDown, addr 0x722ce94, size 0xd4, virtual false, abstract: false, final false
   inline void OnKeyDown(::UnityEngine::UIElements::KeyDownEvent* e);
 
-  /// @brief Method OnPointerCancel, addr 0x7245914, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method OnPointerCancel, addr 0x722cb98, size 0x8c, virtual false, abstract: false, final false
   inline void OnPointerCancel(::UnityEngine::UIElements::PointerCancelEvent* evt);
 
-  /// @brief Method OnPointerCaptureOut, addr 0x7245a54, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method OnPointerCaptureOut, addr 0x722ccd8, size 0x78, virtual false, abstract: false, final false
   inline void OnPointerCaptureOut(::UnityEngine::UIElements::PointerCaptureOutEvent* evt);
 
-  /// @brief Method OnPointerDown, addr 0x7245324, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method OnPointerDown, addr 0x722c5a8, size 0xb4, virtual false, abstract: false, final false
   inline void OnPointerDown(::UnityEngine::UIElements::PointerDownEvent* evt);
 
-  /// @brief Method OnPointerMove, addr 0x724562c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method OnPointerMove, addr 0x722c8b0, size 0x78, virtual false, abstract: false, final false
   inline void OnPointerMove(::UnityEngine::UIElements::PointerMoveEvent* evt);
 
-  /// @brief Method OnPointerUp, addr 0x72457c4, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method OnPointerUp, addr 0x722ca48, size 0xa0, virtual false, abstract: false, final false
   inline void OnPointerUp(::UnityEngine::UIElements::PointerUpEvent* evt);
 
-  /// @brief Method ProcessCancelEvent, addr 0x72459a0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method ProcessCancelEvent, addr 0x722cc24, size 0xb4, virtual false, abstract: false, final false
   inline void ProcessCancelEvent(::UnityEngine::UIElements::EventBase* evt, int32_t pointerId);
 
-  /// @brief Method ProcessDownEvent, addr 0x72453d8, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method ProcessDownEvent, addr 0x722c65c, size 0x254, virtual false, abstract: false, final false
   inline void ProcessDownEvent(::UnityEngine::UIElements::EventBase* evt, ::UnityEngine::Vector2 localPosition, int32_t pointerId);
 
-  /// @brief Method ProcessMoveEvent, addr 0x72456a4, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method ProcessMoveEvent, addr 0x722c928, size 0x120, virtual false, abstract: false, final false
   inline void ProcessMoveEvent(::UnityEngine::UIElements::EventBase* e, ::UnityEngine::Vector2 localPosition);
 
-  /// @brief Method ProcessUpEvent, addr 0x7245864, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method ProcessUpEvent, addr 0x722cae8, size 0xb0, virtual false, abstract: false, final false
   inline void ProcessUpEvent(::UnityEngine::UIElements::EventBase* evt, ::UnityEngine::Vector2 localPosition, int32_t pointerId);
 
-  /// @brief Method RegisterCallbacksOnTarget, addr 0x7244ccc, size 0x32c, virtual true, abstract: false, final false
+  /// @brief Method RegisterCallbacksOnTarget, addr 0x722bf50, size 0x32c, virtual true, abstract: false, final false
   inline void RegisterCallbacksOnTarget();
 
-  /// @brief Method UnregisterCallbacksFromTarget, addr 0x7244ff8, size 0x32c, virtual true, abstract: false, final false
+  /// @brief Method UnregisterCallbacksFromTarget, addr 0x722c27c, size 0x32c, virtual true, abstract: false, final false
   inline void UnregisterCallbacksFromTarget();
 
-  /// @brief Method UpdateMoveLocation, addr 0x7246204, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method UpdateMoveLocation, addr 0x722d488, size 0x158, virtual false, abstract: false, final false
   inline void UpdateMoveLocation();
 
-  /// @brief Method UpdatePreviewPosition, addr 0x724635c, size 0x580, virtual false, abstract: false, final false
+  /// @brief Method UpdatePreviewPosition, addr 0x722d5e0, size 0x580, virtual false, abstract: false, final false
   inline void UpdatePreviewPosition();
 
   constexpr bool const& __cordl_internal_get__active_k__BackingField() const;
@@ -263,37 +263,37 @@ public:
 
   constexpr void __cordl_internal_set_m_TabView(::UnityEngine::UIElements::TabView* value);
 
-  /// @brief Method .ctor, addr 0x72436d4, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x722a958, size 0xf4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_active, addr 0x7244bf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_active, addr 0x722be74, size 0x8, virtual false, abstract: false, final false
   inline bool get_active();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isVertical, addr 0x7244c00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isVertical, addr 0x722be84, size 0x8, virtual false, abstract: false, final false
   inline bool get_isVertical();
 
-  /// @brief Method get_moving, addr 0x7244c10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_moving, addr 0x722be94, size 0x8, virtual false, abstract: false, final false
   inline bool get_moving();
 
   /// [CompilerGenerated]
-  /// @brief Method get_tabLayout, addr 0x7244be0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_tabLayout, addr 0x722be64, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::TabLayout* get_tabLayout();
 
   /// [CompilerGenerated]
-  /// @brief Method set_active, addr 0x7244bf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_active, addr 0x722be7c, size 0x8, virtual false, abstract: false, final false
   inline void set_active(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isVertical, addr 0x7244c08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isVertical, addr 0x722be8c, size 0x8, virtual false, abstract: false, final false
   inline void set_isVertical(bool value);
 
-  /// @brief Method set_moving, addr 0x7244c18, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_moving, addr 0x722be9c, size 0xb4, virtual false, abstract: false, final false
   inline void set_moving(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_tabLayout, addr 0x7244be8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_tabLayout, addr 0x722be6c, size 0x8, virtual false, abstract: false, final false
   inline void set_tabLayout(::UnityEngine::UIElements::TabLayout* value);
 
 protected:

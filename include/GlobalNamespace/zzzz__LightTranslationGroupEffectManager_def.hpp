@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightTranslationGroupEffectManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LightTranslationGroup_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(LightTranslationGroupEffectManager)
 namespace GlobalNamespace {
 class LightTranslationGroupEffect;
@@ -43,10 +43,10 @@ public:
 
   static inline ::GlobalNamespace::LightTranslationGroupEffectManager* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5df3df0, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5ddaf60, size 0x104, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5df3a08, size 0x3e8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5ddab78, size 0x3e8, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::Zenject::DiContainer* const& __cordl_internal_get__container() const;
@@ -67,7 +67,7 @@ public:
 
   constexpr void __cordl_internal_set__lightTranslationGroups(::ArrayW<::UnityW<::GlobalNamespace::LightTranslationGroup>> value);
 
-  /// @brief Method .ctor, addr 0x5df3ef4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ddb064, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

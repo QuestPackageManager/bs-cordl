@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "MS/Internal/Xml/Cache/XPathNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(XPathNode)
@@ -64,55 +64,55 @@ public:
 
   __declspec(property(get = get_Value)) ::StringW Value;
 
-  /// @brief Method GetParent, addr 0x66e0010, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetParent, addr 0x66c7288, size 0x20, virtual false, abstract: false, final false
   inline int32_t GetParent(::by_ref<::ArrayW<::MS::Internal::Xml::Cache::XPathNode>> pageNode);
 
-  /// @brief Method GetSibling, addr 0x66dfed4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetSibling, addr 0x66c714c, size 0x20, virtual false, abstract: false, final false
   inline int32_t GetSibling(::by_ref<::ArrayW<::MS::Internal::Xml::Cache::XPathNode>> pageNode);
 
-  /// @brief Method get_CollapsedLinePosition, addr 0x66e031c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_CollapsedLinePosition, addr 0x66c7594, size 0x28, virtual false, abstract: false, final false
   inline int32_t get_CollapsedLinePosition();
 
-  /// @brief Method get_Document, addr 0x66dfc10, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Document, addr 0x66c6e88, size 0x18, virtual false, abstract: false, final false
   inline ::System::Xml::XPath::XPathDocument* get_Document();
 
-  /// @brief Method get_HasCollapsedText, addr 0x66e0398, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_HasCollapsedText, addr 0x66c7610, size 0xc, virtual false, abstract: false, final false
   inline bool get_HasCollapsedText();
 
-  /// @brief Method get_HasNamespaceDecls, addr 0x66e040c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_HasNamespaceDecls, addr 0x66c7684, size 0xc, virtual false, abstract: false, final false
   inline bool get_HasNamespaceDecls();
 
-  /// @brief Method get_HasSibling, addr 0x66e0388, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_HasSibling, addr 0x66c7600, size 0x10, virtual false, abstract: false, final false
   inline bool get_HasSibling();
 
-  /// @brief Method get_IsText, addr 0x66e03a4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_IsText, addr 0x66c761c, size 0x68, virtual false, abstract: false, final false
   inline bool get_IsText();
 
-  /// @brief Method get_IsXmlNamespaceNode, addr 0x66dfe4c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method get_IsXmlNamespaceNode, addr 0x66c70c4, size 0x88, virtual false, abstract: false, final false
   inline bool get_IsXmlNamespaceNode();
 
-  /// @brief Method get_LineNumber, addr 0x66e0244, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_LineNumber, addr 0x66c74bc, size 0x24, virtual false, abstract: false, final false
   inline int32_t get_LineNumber();
 
-  /// @brief Method get_LinePosition, addr 0x66e0344, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_LinePosition, addr 0x66c75bc, size 0x20, virtual false, abstract: false, final false
   inline int32_t get_LinePosition();
 
-  /// @brief Method get_LocalName, addr 0x66dfb0c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_LocalName, addr 0x66c6d84, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_LocalName();
 
-  /// @brief Method get_NamespaceUri, addr 0x66dfb60, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_NamespaceUri, addr 0x66c6dd8, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_NamespaceUri();
 
-  /// @brief Method get_NodeType, addr 0x66dfac4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_NodeType, addr 0x66c6d3c, size 0xc, virtual false, abstract: false, final false
   inline ::System::Xml::XPath::XPathNodeType get_NodeType();
 
-  /// @brief Method get_PageInfo, addr 0x66e0370, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_PageInfo, addr 0x66c75e8, size 0x18, virtual false, abstract: false, final false
   inline ::MS::Internal::Xml::Cache::XPathNodePageInfo* get_PageInfo();
 
-  /// @brief Method get_Prefix, addr 0x66dfbb4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Prefix, addr 0x66c6e2c, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_Prefix();
 
-  /// @brief Method get_Value, addr 0x66e0418, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x66c7690, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Value();
 
   // Ctor Parameters []
@@ -127,7 +127,7 @@ public:
                       ::StringW _value) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11852 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11850 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

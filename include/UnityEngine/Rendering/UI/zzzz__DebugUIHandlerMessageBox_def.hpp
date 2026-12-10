@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UI/DebugUIHandlerMessageBox.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/UI/zzzz__DebugUIHandlerWidget_def.hpp"
@@ -52,13 +52,13 @@ public:
 
   static inline ::UnityEngine::Rendering::UI::DebugUIHandlerMessageBox* New_ctor();
 
-  /// @brief Method OnSelection, addr 0x6c70f64, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method OnSelection, addr 0x6c581dc, size 0x8, virtual true, abstract: false, final false
   inline bool OnSelection(bool fromNext, ::UnityEngine::Rendering::UI::DebugUIHandlerWidget* previous);
 
-  /// @brief Method SetWidget, addr 0x6c70d88, size 0x188, virtual true, abstract: false, final false
+  /// @brief Method SetWidget, addr 0x6c58000, size 0x188, virtual true, abstract: false, final false
   inline void SetWidget(::UnityEngine::Rendering::DebugUI_Widget* widget);
 
-  /// @brief Method Update, addr 0x6c70f10, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6c58188, size 0x54, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityEngine::Rendering::DebugUI_MessageBox* const& __cordl_internal_get_m_Field() const;
@@ -73,7 +73,7 @@ public:
 
   constexpr void __cordl_internal_set_nameLabel(::UnityW<::UnityEngine::UI::Text> value);
 
-  /// @brief Method .ctor, addr 0x6c70f6c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c581e4, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Color32 getStaticF_k_ErrorBackgroundColor();
@@ -107,7 +107,7 @@ public:
   DebugUIHandlerMessageBox(DebugUIHandlerMessageBox const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9451 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9449 };
 
   /// @brief Field nameLabel, offset: 0x60, size: 0x8, def value: None
   ::UnityW<::UnityEngine::UI::Text> ___nameLabel;

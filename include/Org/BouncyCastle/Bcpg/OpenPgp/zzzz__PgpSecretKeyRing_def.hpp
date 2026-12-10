@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/OpenPgp/PgpSecretKeyRing.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/OpenPgp/zzzz__PgpKeyRing_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PgpSecretKeyRing)
 namespace Org::BouncyCastle::Bcpg::OpenPgp {
@@ -51,33 +51,33 @@ public:
   /// @brief Field keys, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_keys, put = __cordl_internal_set_keys)) ::System::Collections::IList* keys;
 
-  /// @brief Method CopyWithNewPassword, addr 0x384a94c, size 0x57c, virtual false, abstract: false, final false
+  /// @brief Method CopyWithNewPassword, addr 0x3835164, size 0x57c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKeyRing* CopyWithNewPassword(::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKeyRing* ring, ::ArrayW<char16_t> oldPassPhrase,
                                                                                           ::ArrayW<char16_t> newPassPhrase, ::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag newEncAlgorithm,
                                                                                           ::Org::BouncyCastle::Security::SecureRandom* rand);
 
-  /// @brief Method Encode, addr 0x3849e90, size 0x5ec, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x38346a8, size 0x5ec, virtual false, abstract: false, final false
   inline void Encode(::System::IO::Stream* outStr);
 
-  /// @brief Method GetEncoded, addr 0x3849e14, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetEncoded, addr 0x383462c, size 0x7c, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEncoded();
 
-  /// @brief Method GetExtraPublicKeys, addr 0x3849db0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetExtraPublicKeys, addr 0x38345c8, size 0x64, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerable* GetExtraPublicKeys();
 
-  /// @brief Method GetPublicKey, addr 0x3849820, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method GetPublicKey, addr 0x3834038, size 0xfc, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpPublicKey* GetPublicKey();
 
-  /// @brief Method GetSecretKey, addr 0x384991c, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method GetSecretKey, addr 0x3834134, size 0xf8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKey* GetSecretKey();
 
-  /// @brief Method GetSecretKey, addr 0x3849a78, size 0x338, virtual false, abstract: false, final false
+  /// @brief Method GetSecretKey, addr 0x3834290, size 0x338, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKey* GetSecretKey(int64_t keyId);
 
-  /// @brief Method GetSecretKeys, addr 0x3849a14, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetSecretKeys, addr 0x383422c, size 0x64, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerable* GetSecretKeys();
 
-  /// @brief Method InsertSecretKey, addr 0x384aec8, size 0x3e8, virtual false, abstract: false, final false
+  /// @brief Method InsertSecretKey, addr 0x38356e0, size 0x3e8, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKeyRing* InsertSecretKey(::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKeyRing* secRing,
                                                                                       ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKey* secKey);
 
@@ -89,11 +89,11 @@ public:
 
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKeyRing* New_ctor(::System::Collections::IList* keys, ::System::Collections::IList* extraPubKeys);
 
-  /// @brief Method RemoveSecretKey, addr 0x384b2b0, size 0x298, virtual false, abstract: false, final false
+  /// @brief Method RemoveSecretKey, addr 0x3835ac8, size 0x298, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKeyRing* RemoveSecretKey(::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKeyRing* secRing,
                                                                                       ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKey* secKey);
 
-  /// @brief Method ReplacePublicKeys, addr 0x384a47c, size 0x4d0, virtual false, abstract: false, final false
+  /// @brief Method ReplacePublicKeys, addr 0x3834c94, size 0x4d0, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKeyRing* ReplacePublicKeys(::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKeyRing* secretRing,
                                                                                         ::Org::BouncyCastle::Bcpg::OpenPgp::PgpPublicKeyRing* publicRing);
 
@@ -109,16 +109,16 @@ public:
 
   constexpr void __cordl_internal_set_keys(::System::Collections::IList* value);
 
-  /// @brief Method .ctor, addr 0x384929c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3833ab4, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> encoding);
 
-  /// @brief Method .ctor, addr 0x384930c, size 0x514, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3833b24, size 0x514, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* inputStream);
 
-  /// @brief Method .ctor, addr 0x3849228, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3833a40, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IList* keys);
 
-  /// @brief Method .ctor, addr 0x3849294, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3833aac, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IList* keys, ::System::Collections::IList* extraPubKeys);
 
 protected:

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XsdDateTime.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlTypeCode_def.hpp"
 #include "System/zzzz__DateTime_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(XsdDateTime)
@@ -120,7 +120,7 @@ public:
   static ::System::Xml::Schema::XsdDateTime_DateTimeTypeCode const XdrDateTime;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11826 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11824 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -183,7 +183,7 @@ public:
   static ::System::Xml::Schema::XsdDateTime_XsdDateTimeKind const Zulu;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11827 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11825 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -209,34 +209,34 @@ public:
   /// @brief Field Power10, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_Power10, put = setStaticF_Power10)) ::ArrayW<int32_t> Power10;
 
-  /// @brief Method Parse, addr 0x66d1948, size 0xb0c, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x66b8bc0, size 0xb0c, virtual false, abstract: false, final false
   inline bool Parse(::StringW text, ::System::Xml::Schema::XsdDateTimeFlags kinds);
 
-  /// @brief Method Parse2Dig, addr 0x66d4cb4, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Parse2Dig, addr 0x66bbf2c, size 0x90, virtual false, abstract: false, final false
   inline bool Parse2Dig(int32_t start, ::by_ref<int32_t> num);
 
-  /// @brief Method Parse4Dig, addr 0x66d4bd8, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method Parse4Dig, addr 0x66bbe50, size 0xdc, virtual false, abstract: false, final false
   inline bool Parse4Dig(int32_t start, ::by_ref<int32_t> num);
 
-  /// @brief Method ParseChar, addr 0x66d47f8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method ParseChar, addr 0x66bba70, size 0x54, virtual false, abstract: false, final false
   inline bool ParseChar(int32_t start, char16_t ch);
 
-  /// @brief Method ParseDate, addr 0x66d45e8, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method ParseDate, addr 0x66bb860, size 0x210, virtual false, abstract: false, final false
   inline bool ParseDate(int32_t start);
 
-  /// @brief Method ParseTime, addr 0x66d4d44, size 0x378, virtual false, abstract: false, final false
+  /// @brief Method ParseTime, addr 0x66bbfbc, size 0x378, virtual false, abstract: false, final false
   inline bool ParseTime(::by_ref<int32_t> start);
 
-  /// @brief Method ParseTimeAndWhitespace, addr 0x66d4b50, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method ParseTimeAndWhitespace, addr 0x66bbdc8, size 0x88, virtual false, abstract: false, final false
   inline bool ParseTimeAndWhitespace(int32_t start);
 
-  /// @brief Method ParseTimeAndZoneAndWhitespace, addr 0x66d484c, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method ParseTimeAndZoneAndWhitespace, addr 0x66bbac4, size 0xa0, virtual false, abstract: false, final false
   inline bool ParseTimeAndZoneAndWhitespace(int32_t start);
 
-  /// @brief Method ParseZoneAndWhitespace, addr 0x66d48ec, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method ParseZoneAndWhitespace, addr 0x66bbb64, size 0x264, virtual false, abstract: false, final false
   inline bool ParseZoneAndWhitespace(int32_t start);
 
-  /// @brief Method Test, addr 0x66d45dc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Test, addr 0x66bb854, size 0xc, virtual false, abstract: false, final false
   static inline bool Test(::System::Xml::Schema::XsdDateTimeFlags left, ::System::Xml::Schema::XsdDateTimeFlags right);
 
   static inline ::ArrayW<int32_t> getStaticF_Power10();
@@ -258,7 +258,7 @@ public:
                                ::System::Xml::Schema::XsdDateTime_XsdDateTimeKind kind, int32_t zoneHour, int32_t zoneMinute, ::StringW text, int32_t length) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11828 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11826 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -438,43 +438,43 @@ public:
   /// @brief Field typeCodes, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_typeCodes, put = setStaticF_typeCodes)) ::ArrayW<::System::Xml::Schema::XmlTypeCode> typeCodes;
 
-  /// @brief Method InitiateXsdDateTime, addr 0x66d2454, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method InitiateXsdDateTime, addr 0x66b96cc, size 0xc0, virtual false, abstract: false, final false
   inline void InitiateXsdDateTime(::System::Xml::Schema::XsdDateTime_Parser parser);
 
-  /// @brief Method IntToCharArray, addr 0x66d3f50, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method IntToCharArray, addr 0x66bb1c8, size 0x68, virtual false, abstract: false, final false
   inline void IntToCharArray(::ArrayW<char16_t> text, int32_t start, int32_t value, int32_t digits);
 
-  /// @brief Method PrintDate, addr 0x66d3bac, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method PrintDate, addr 0x66bae24, size 0x14c, virtual false, abstract: false, final false
   inline void PrintDate(::System::Text::StringBuilder* sb);
 
-  /// @brief Method PrintTime, addr 0x66d3cf8, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method PrintTime, addr 0x66baf70, size 0x258, virtual false, abstract: false, final false
   inline void PrintTime(::System::Text::StringBuilder* sb);
 
-  /// @brief Method PrintZone, addr 0x66d4020, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method PrintZone, addr 0x66bb298, size 0x1a8, virtual false, abstract: false, final false
   inline void PrintZone(::System::Text::StringBuilder* sb);
 
-  /// @brief Method ShortToCharArray, addr 0x66d3fb8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method ShortToCharArray, addr 0x66bb230, size 0x68, virtual false, abstract: false, final false
   inline void ShortToCharArray(::ArrayW<char16_t> text, int32_t start, int32_t value);
 
-  /// @brief Method ToString, addr 0x66d3740, size 0x46c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x66ba9b8, size 0x46c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method TryParse, addr 0x66d259c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method TryParse, addr 0x66b9814, size 0xc4, virtual false, abstract: false, final false
   static inline bool TryParse(::StringW text, ::System::Xml::Schema::XsdDateTimeFlags kinds, ::by_ref<::System::Xml::Schema::XsdDateTime> result);
 
-  /// @brief Method .ctor, addr 0x66d2660, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66b98d8, size 0x264, virtual false, abstract: false, final false
   inline void _ctor(::System::DateTime dateTime, ::System::Xml::Schema::XsdDateTimeFlags kinds);
 
-  /// @brief Method .ctor, addr 0x66d28c4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66b9b3c, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::System::DateTimeOffset dateTimeOffset);
 
-  /// @brief Method .ctor, addr 0x66d2938, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66b9bb0, size 0x228, virtual false, abstract: false, final false
   inline void _ctor(::System::DateTimeOffset dateTimeOffset, ::System::Xml::Schema::XsdDateTimeFlags kinds);
 
-  /// @brief Method .ctor, addr 0x66d2514, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66b978c, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::XsdDateTime_Parser parser);
 
-  /// @brief Method .ctor, addr 0x66d17b0, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66b8a28, size 0x198, virtual false, abstract: false, final false
   inline void _ctor(::StringW text, ::System::Xml::Schema::XsdDateTimeFlags kinds);
 
   static inline int32_t getStaticF_LzHH();
@@ -523,43 +523,43 @@ public:
 
   static inline ::ArrayW<::System::Xml::Schema::XmlTypeCode> getStaticF_typeCodes();
 
-  /// @brief Method get_Day, addr 0x66d2c28, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Day, addr 0x66b9ea0, size 0x5c, virtual false, abstract: false, final false
   inline int32_t get_Day();
 
-  /// @brief Method get_Fraction, addr 0x66d2d98, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method get_Fraction, addr 0x66ba010, size 0x118, virtual false, abstract: false, final false
   inline int32_t get_Fraction();
 
-  /// @brief Method get_Hour, addr 0x66d2c84, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Hour, addr 0x66b9efc, size 0x5c, virtual false, abstract: false, final false
   inline int32_t get_Hour();
 
-  /// @brief Method get_InternalKind, addr 0x66d2b68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InternalKind, addr 0x66b9de0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XsdDateTime_XsdDateTimeKind get_InternalKind();
 
-  /// @brief Method get_InternalTypeCode, addr 0x66d2b60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InternalTypeCode, addr 0x66b9dd8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XsdDateTime_DateTimeTypeCode get_InternalTypeCode();
 
-  /// @brief Method get_Minute, addr 0x66d2ce0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Minute, addr 0x66b9f58, size 0x5c, virtual false, abstract: false, final false
   inline int32_t get_Minute();
 
-  /// @brief Method get_Month, addr 0x66d2bcc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Month, addr 0x66b9e44, size 0x5c, virtual false, abstract: false, final false
   inline int32_t get_Month();
 
-  /// @brief Method get_Second, addr 0x66d2d3c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Second, addr 0x66b9fb4, size 0x5c, virtual false, abstract: false, final false
   inline int32_t get_Second();
 
-  /// @brief Method get_Year, addr 0x66d2b70, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Year, addr 0x66b9de8, size 0x5c, virtual false, abstract: false, final false
   inline int32_t get_Year();
 
-  /// @brief Method get_ZoneHour, addr 0x66d2eb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ZoneHour, addr 0x66ba128, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_ZoneHour();
 
-  /// @brief Method get_ZoneMinute, addr 0x66d2eb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ZoneMinute, addr 0x66ba130, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_ZoneMinute();
 
-  /// @brief Method op_Implicit, addr 0x66d2ec0, size 0x530, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x66ba138, size 0x530, virtual false, abstract: false, final false
   static inline ::System::DateTime op_Implicit___System__DateTime(::System::Xml::Schema::XsdDateTime xdt);
 
-  /// @brief Method op_Implicit, addr 0x66d33f0, size 0x350, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x66ba668, size 0x350, virtual false, abstract: false, final false
   static inline ::System::DateTimeOffset op_Implicit___System__DateTimeOffset(::System::Xml::Schema::XsdDateTime xdt);
 
   static inline void setStaticF_LzHH(int32_t value);
@@ -617,7 +617,7 @@ public:
   constexpr XsdDateTime(::System::DateTime dt, uint32_t extra) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11829 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11827 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

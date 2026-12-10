@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RendererUtils/RendererListDesc.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
@@ -10,7 +10,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__RenderStateBlock_def.hpp"
 #include "UnityEngine/Rendering/zzzz__ShaderTagId_def.hpp"
 #include "UnityEngine/Rendering/zzzz__SortingCriteria_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RendererListDesc)
@@ -60,37 +60,37 @@ public:
   /// @brief Field s_EmptyName, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_s_EmptyName, put = setStaticF_s_EmptyName)) ::UnityEngine::Rendering::ShaderTagId s_EmptyName;
 
-  /// @brief Method ConvertToParameters, addr 0x6fc9ebc, size 0x750, virtual false, abstract: false, final false
+  /// @brief Method ConvertToParameters, addr 0x6fb1140, size 0x750, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RendererListParams ConvertToParameters(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RendererUtils::RendererListDesc const> desc);
 
-  /// @brief Method IsValid, addr 0x6fc9d98, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method IsValid, addr 0x6fb101c, size 0x124, virtual false, abstract: false, final false
   inline bool IsValid();
 
   static inline ::UnityEngine::Rendering::ShaderTagId getStaticF_s_EmptyName();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_batchLayerMask, addr 0x6fc9d6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_batchLayerMask, addr 0x6fb0ff0, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_batchLayerMask();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_camera, addr 0x6fc9d80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_camera, addr 0x6fb1004, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Camera> get_camera();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_cullingResult, addr 0x6fc9d74, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_cullingResult, addr 0x6fb0ff8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::CullingResults get_cullingResult();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_passName, addr 0x6fc9d88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_passName, addr 0x6fb100c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::ShaderTagId get_passName();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_passNames, addr 0x6fc9d90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_passNames, addr 0x6fb1014, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Rendering::ShaderTagId> get_passNames();
 
   static inline void setStaticF_s_EmptyName(::UnityEngine::Rendering::ShaderTagId value);
@@ -118,7 +118,7 @@ public:
                              ::UnityEngine::Rendering::ShaderTagId _passName_k__BackingField, ::ArrayW<::UnityEngine::Rendering::ShaderTagId> _passNames_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10513 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10511 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xd0 };

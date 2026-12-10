@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MockPlayerAuthenticationTokenProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__AuthenticationToken_def.hpp"
 #include "GlobalNamespace/zzzz__XPlatformAccessTokenData_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MockPlayerAuthenticationTokenProvider)
 namespace BGNet::Core {
 class IPlatformAccessTokenFetcher;
@@ -68,10 +68,10 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IAuthenticationTokenProvider"
   constexpr operator ::GlobalNamespace::IAuthenticationTokenProvider*() noexcept;
 
-  /// @brief Method GetTokenPlatform, addr 0x5ed7518, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetTokenPlatform, addr 0x5ebe784, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::AuthenticationToken_PlatformType GetTokenPlatform(::GlobalNamespace::PlatformEnvironment tokenPlatformEnvironment);
 
-  /// @brief Method GetXPlatformAccessToken, addr 0x5ed7520, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method GetXPlatformAccessToken, addr 0x5ebe78c, size 0x7c, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::GlobalNamespace::XPlatformAccessTokenData>* GetXPlatformAccessToken(::System::Threading::CancellationToken cancellationToken, bool skipCache);
 
   static inline ::GlobalNamespace::MockPlayerAuthenticationTokenProvider* New_ctor(::StringW userId, ::StringW userName, ::GlobalNamespace::XPlatformAccessTokenData mockTokenData);
@@ -100,19 +100,19 @@ public:
 
   constexpr void __cordl_internal_set__userName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5ed744c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ebe6b8, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor(::StringW userId, ::StringW userName, ::GlobalNamespace::XPlatformAccessTokenData mockTokenData);
 
   /// [CompilerGenerated]
-  /// @brief Method get_hashedUserId, addr 0x5ed7434, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_hashedUserId, addr 0x5ebe6a0, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_hashedUserId();
 
   /// [CompilerGenerated]
-  /// @brief Method get_platformType, addr 0x5ed7444, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_platformType, addr 0x5ebe6b0, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::AuthenticationToken_PlatformType get_platformType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_userName, addr 0x5ed743c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_userName, addr 0x5ebe6a8, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_userName();
 
   /// @brief Convert to "::BGNet::Core::IPlatformAccessTokenFetcher"
@@ -136,7 +136,7 @@ public:
   MockPlayerAuthenticationTokenProvider(MockPlayerAuthenticationTokenProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23100 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23016 };
 
   /// [CompilerGenerated]
   /// @brief Field <hashedUserId>k__BackingField, offset: 0x10, size: 0x8, def value: None

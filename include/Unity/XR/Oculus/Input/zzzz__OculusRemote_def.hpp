@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/XR/Oculus/Input/OculusRemote.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__InputDevice_def.hpp"
@@ -46,7 +46,7 @@ public:
   /// @brief [InputControl]
   __declspec(property(get = get_touchpad, put = set_touchpad)) ::UnityEngine::InputSystem::Controls::Vector2Control* touchpad;
 
-  /// @brief Method FinishSetup, addr 0x6938ae0, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x691fd58, size 0xe0, virtual true, abstract: false, final false
   inline void FinishSetup();
 
   static inline ::Unity::XR::Oculus::Input::OculusRemote* New_ctor();
@@ -69,31 +69,31 @@ public:
 
   constexpr void __cordl_internal_set__touchpad_k__BackingField(::UnityEngine::InputSystem::Controls::Vector2Control* value);
 
-  /// @brief Method .ctor, addr 0x6938bc0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x691fe38, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_back, addr 0x6938ab0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_back, addr 0x691fd28, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_back();
 
   /// [CompilerGenerated]
-  /// @brief Method get_start, addr 0x6938ac0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_start, addr 0x691fd38, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_start();
 
   /// [CompilerGenerated]
-  /// @brief Method get_touchpad, addr 0x6938ad0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_touchpad, addr 0x691fd48, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::Vector2Control* get_touchpad();
 
   /// [CompilerGenerated]
-  /// @brief Method set_back, addr 0x6938ab8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_back, addr 0x691fd30, size 0x8, virtual false, abstract: false, final false
   inline void set_back(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_start, addr 0x6938ac8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_start, addr 0x691fd40, size 0x8, virtual false, abstract: false, final false
   inline void set_start(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_touchpad, addr 0x6938ad8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_touchpad, addr 0x691fd50, size 0x8, virtual false, abstract: false, final false
   inline void set_touchpad(::UnityEngine::InputSystem::Controls::Vector2Control* value);
 
 protected:
@@ -111,7 +111,7 @@ public:
   OculusRemote(OculusRemote const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10568 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10566 };
 
   /// [CompilerGenerated]
   /// @brief Field <back>k__BackingField, offset: 0x188, size: 0x8, def value: None

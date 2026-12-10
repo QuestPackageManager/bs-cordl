@@ -10,7 +10,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Oculus::Platform::Models::AppDownloadProgressResult::*)(::System::IntPtr)>(
     &::Oculus::Platform::Models::AppDownloadProgressResult::_ctor)> {
   constexpr static std::size_t size = 0x84;
-  constexpr static std::size_t addrs = 0x623013c;
+  constexpr static std::size_t addrs = 0x62173a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

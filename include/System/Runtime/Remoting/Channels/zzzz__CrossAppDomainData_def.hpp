@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Channels/CrossAppDomainData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CrossAppDomainData)
 namespace System {
@@ -57,13 +57,13 @@ public:
 
   constexpr void __cordl_internal_set__processGuid(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f9039c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f77608, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(int32_t domainId);
 
-  /// @brief Method get_DomainID, addr 0x5f90428, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DomainID, addr 0x5f77694, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_DomainID();
 
-  /// @brief Method get_ProcessID, addr 0x5f90430, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ProcessID, addr 0x5f7769c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ProcessID();
 
 protected:

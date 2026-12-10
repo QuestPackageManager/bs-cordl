@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/FactoryToChoiceBinder_6.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__FactoryFromBinder_6_def.hpp"
@@ -63,7 +63,7 @@ public:
   FactoryToChoiceBinder_6(FactoryToChoiceBinder_6 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15240 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15238 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

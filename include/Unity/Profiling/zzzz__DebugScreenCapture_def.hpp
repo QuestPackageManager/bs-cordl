@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Profiling/DebugScreenCapture.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Collections/zzzz__NativeArray_1_def.hpp"
@@ -37,19 +37,19 @@ public:
   __declspec(property(put = set_Width)) int32_t Width;
 
   /// [CompilerGenerated]
-  /// @brief Method set_Height, addr 0x6eed828, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Height, addr 0x6ed4aa0, size 0x8, virtual false, abstract: false, final false
   inline void set_Height(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ImageFormat, addr 0x6eed818, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ImageFormat, addr 0x6ed4a90, size 0x8, virtual false, abstract: false, final false
   inline void set_ImageFormat(::UnityEngine::TextureFormat value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_RawImageDataReference, addr 0x6eed810, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RawImageDataReference, addr 0x6ed4a88, size 0x8, virtual false, abstract: false, final false
   inline void set_RawImageDataReference(::Unity::Collections::NativeArray_1<uint8_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Width, addr 0x6eed820, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Width, addr 0x6ed4a98, size 0x8, virtual false, abstract: false, final false
   inline void set_Width(int32_t value);
 
   // Ctor Parameters []
@@ -63,7 +63,7 @@ public:
                                int32_t _Width_k__BackingField, int32_t _Height_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9535 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9533 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

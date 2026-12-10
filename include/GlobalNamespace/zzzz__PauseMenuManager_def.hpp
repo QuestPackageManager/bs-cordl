@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PauseMenuManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapKey_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(PauseMenuManager)
 namespace GlobalNamespace {
@@ -118,7 +118,7 @@ public:
 
   constexpr void __cordl_internal_set_showRestartButton(bool value);
 
-  /// @brief Method .ctor, addr 0x5e0e254, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df53c4, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW backButtonText, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey, ::GlobalNamespace::BeatmapLevel* beatmapLevel, bool showRestartButton,
                     bool showLevelBar);
 
@@ -239,36 +239,36 @@ public:
   /// @brief Field didStartResumeAnimationEvent, offset 0x98, size 0x8
   __declspec(property(get = __cordl_internal_get_didStartResumeAnimationEvent, put = __cordl_internal_set_didStartResumeAnimationEvent)) ::System::Action* didStartResumeAnimationEvent;
 
-  /// @brief Method Awake, addr 0x5e0db18, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5df4c88, size 0x258, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method ContinueButtonPressed, addr 0x5e0e150, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method ContinueButtonPressed, addr 0x5df52c0, size 0x38, virtual false, abstract: false, final false
   inline void ContinueButtonPressed();
 
-  /// @brief Method HandleResumeFromPauseAnimationDidFinish, addr 0x5e0e20c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method HandleResumeFromPauseAnimationDidFinish, addr 0x5df537c, size 0x44, virtual false, abstract: false, final false
   inline void HandleResumeFromPauseAnimationDidFinish();
 
-  /// @brief Method MenuButtonPressed, addr 0x5e0e1d4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method MenuButtonPressed, addr 0x5df5344, size 0x38, virtual false, abstract: false, final false
   inline void MenuButtonPressed();
 
   static inline ::GlobalNamespace::PauseMenuManager* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e0de98, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5df5008, size 0x120, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method RestartButtonPressed, addr 0x5e0e188, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method RestartButtonPressed, addr 0x5df52f8, size 0x4c, virtual false, abstract: false, final false
   inline void RestartButtonPressed();
 
-  /// @brief Method ShowMenu, addr 0x5e0d40c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ShowMenu, addr 0x5df457c, size 0x84, virtual false, abstract: false, final false
   inline void ShowMenu();
 
-  /// @brief Method Start, addr 0x5e0dd70, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5df4ee0, size 0x128, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method StartResumeAnimation, addr 0x5e0d5b8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method StartResumeAnimation, addr 0x5df4728, size 0x60, virtual false, abstract: false, final false
   inline void StartResumeAnimation();
 
-  /// @brief Method Update, addr 0x5e0dfb8, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5df5128, size 0x198, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__backButton() const;
@@ -385,47 +385,47 @@ public:
 
   constexpr void __cordl_internal_set_didStartResumeAnimationEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e0e250, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df53c0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didFinishResumeAnimationEvent, addr 0x5e0c544, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didFinishResumeAnimationEvent, addr 0x5df36b4, size 0xac, virtual false, abstract: false, final false
   inline void add_didFinishResumeAnimationEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didPressContinueButtonEvent, addr 0x5e0c5f0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didPressContinueButtonEvent, addr 0x5df3760, size 0xac, virtual false, abstract: false, final false
   inline void add_didPressContinueButtonEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didPressMenuButtonEvent, addr 0x5e0c748, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didPressMenuButtonEvent, addr 0x5df38b8, size 0xac, virtual false, abstract: false, final false
   inline void add_didPressMenuButtonEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didPressRestartButtonEvent, addr 0x5e0c69c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didPressRestartButtonEvent, addr 0x5df380c, size 0xac, virtual false, abstract: false, final false
   inline void add_didPressRestartButtonEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didStartResumeAnimationEvent, addr 0x5e0c498, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didStartResumeAnimationEvent, addr 0x5df3608, size 0xac, virtual false, abstract: false, final false
   inline void add_didStartResumeAnimationEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didFinishResumeAnimationEvent, addr 0x5e0d0ac, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didFinishResumeAnimationEvent, addr 0x5df421c, size 0xac, virtual false, abstract: false, final false
   inline void remove_didFinishResumeAnimationEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didPressContinueButtonEvent, addr 0x5e0d158, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didPressContinueButtonEvent, addr 0x5df42c8, size 0xac, virtual false, abstract: false, final false
   inline void remove_didPressContinueButtonEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didPressMenuButtonEvent, addr 0x5e0d2b0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didPressMenuButtonEvent, addr 0x5df4420, size 0xac, virtual false, abstract: false, final false
   inline void remove_didPressMenuButtonEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didPressRestartButtonEvent, addr 0x5e0d204, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didPressRestartButtonEvent, addr 0x5df4374, size 0xac, virtual false, abstract: false, final false
   inline void remove_didPressRestartButtonEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didStartResumeAnimationEvent, addr 0x5e0d000, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didStartResumeAnimationEvent, addr 0x5df4170, size 0xac, virtual false, abstract: false, final false
   inline void remove_didStartResumeAnimationEvent(::System::Action* value);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UI/UIFoldout.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UI/zzzz__Toggle_def.hpp"
@@ -34,16 +34,16 @@ public:
 
   static inline ::UnityEngine::Rendering::UI::UIFoldout* New_ctor();
 
-  /// @brief Method OnValidate, addr 0x6c76cf4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x6c5df6c, size 0xc, virtual false, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method SetState, addr 0x6c76cec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetState, addr 0x6c5df64, size 0x8, virtual false, abstract: false, final false
   inline void SetState(bool state);
 
-  /// @brief Method SetState, addr 0x6c76d00, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method SetState, addr 0x6c5df78, size 0x1f8, virtual false, abstract: false, final false
   inline void SetState(bool state, bool rebuildLayout);
 
-  /// @brief Method Start, addr 0x6c76c28, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method Start, addr 0x6c5dea0, size 0xc4, virtual true, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::UnityEngine::GameObject> const& __cordl_internal_get_arrowClosed() const;
@@ -64,7 +64,7 @@ public:
 
   constexpr void __cordl_internal_set_content(::UnityW<::UnityEngine::GameObject> value);
 
-  /// @brief Method .ctor, addr 0x6c76ef8, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c5e170, size 0x210, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -82,7 +82,7 @@ public:
   UIFoldout(UIFoldout const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9473 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9471 };
 
   /// @brief Field content, offset: 0x128, size: 0x8, def value: None
   ::UnityW<::UnityEngine::GameObject> ___content;

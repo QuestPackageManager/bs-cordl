@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TypeDispatchData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Collections/zzzz__NativeArray_1_def.hpp"
 #include "UnityEngine/zzzz__EntityId_def.hpp"
 #include "UnityEngine/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(TypeDispatchData)
 namespace System {
@@ -32,7 +32,7 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x6f6cec8, size 0x60, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6f54140, size 0x60, virtual true, abstract: false, final true
   inline void Dispose();
 
   /// @brief Convert to "::System::IDisposable"
@@ -49,7 +49,7 @@ public:
                              ::Unity::Collections::NativeArray_1<::UnityEngine::EntityId> destroyedID) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9856 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9854 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };

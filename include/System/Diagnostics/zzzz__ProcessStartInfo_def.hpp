@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/ProcessStartInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Diagnostics/zzzz__ProcessWindowStyle_def.hpp"
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ProcessStartInfo)
 namespace System::Collections::Generic {
 template <typename TKey, typename TValue> class IDictionary_2;
@@ -353,90 +353,90 @@ public:
 
   constexpr void __cordl_internal_set_windowStyle(::System::Diagnostics::ProcessWindowStyle value);
 
-  /// @brief Method .ctor, addr 0x6804dbc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ec034, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6801efc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67e9174, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Diagnostics::Process* parent);
 
   static inline ::ArrayW<::StringW> getStaticF_empty();
 
-  /// @brief Method get_ArgumentList, addr 0x6804cdc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_ArgumentList, addr 0x67ebf54, size 0x80, virtual false, abstract: false, final false
   inline ::System::Collections::ObjectModel::Collection_1<::StringW>* get_ArgumentList();
 
-  /// @brief Method get_Arguments, addr 0x6804d5c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_Arguments, addr 0x67ebfd4, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_Arguments();
 
-  /// @brief Method get_Domain, addr 0x6804d9c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_Domain, addr 0x67ec014, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_Domain();
 
-  /// @brief Method get_EnvironmentVariables, addr 0x68047fc, size 0x4e0, virtual false, abstract: false, final false
+  /// @brief Method get_EnvironmentVariables, addr 0x67eba74, size 0x4e0, virtual false, abstract: false, final false
   inline ::System::Collections::Specialized::StringDictionary* get_EnvironmentVariables();
 
-  /// @brief Method get_FileName, addr 0x6802cc4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_FileName, addr 0x67e9f3c, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_FileName();
 
-  /// @brief Method get_HaveEnvVars, addr 0x68047ec, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_HaveEnvVars, addr 0x67eba64, size 0x10, virtual false, abstract: false, final false
   inline bool get_HaveEnvVars();
 
-  /// @brief Method get_LoadUserProfile, addr 0x6804e30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LoadUserProfile, addr 0x67ec0a8, size 0x8, virtual false, abstract: false, final false
   inline bool get_LoadUserProfile();
 
-  /// @brief Method get_Password, addr 0x6804e28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Password, addr 0x67ec0a0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Security::SecureString* get_Password();
 
-  /// @brief Method get_RedirectStandardError, addr 0x6804df8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RedirectStandardError, addr 0x67ec070, size 0x8, virtual false, abstract: false, final false
   inline bool get_RedirectStandardError();
 
-  /// @brief Method get_RedirectStandardInput, addr 0x6804dd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RedirectStandardInput, addr 0x67ec050, size 0x8, virtual false, abstract: false, final false
   inline bool get_RedirectStandardInput();
 
-  /// @brief Method get_RedirectStandardOutput, addr 0x6804de8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RedirectStandardOutput, addr 0x67ec060, size 0x8, virtual false, abstract: false, final false
   inline bool get_RedirectStandardOutput();
 
-  /// @brief Method get_StandardErrorEncoding, addr 0x6804e08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_StandardErrorEncoding, addr 0x67ec080, size 0x8, virtual false, abstract: false, final false
   inline ::System::Text::Encoding* get_StandardErrorEncoding();
 
   /// [CompilerGenerated]
-  /// @brief Method get_StandardInputEncoding, addr 0x6804f98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_StandardInputEncoding, addr 0x67ec210, size 0x8, virtual false, abstract: false, final false
   inline ::System::Text::Encoding* get_StandardInputEncoding();
 
-  /// @brief Method get_StandardOutputEncoding, addr 0x6804e10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_StandardOutputEncoding, addr 0x67ec088, size 0x8, virtual false, abstract: false, final false
   inline ::System::Text::Encoding* get_StandardOutputEncoding();
 
-  /// @brief Method get_UseShellExecute, addr 0x6804e18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_UseShellExecute, addr 0x67ec090, size 0x8, virtual false, abstract: false, final false
   inline bool get_UseShellExecute();
 
-  /// @brief Method get_UserName, addr 0x6804538, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_UserName, addr 0x67eb7b0, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_UserName();
 
-  /// @brief Method get_WorkingDirectory, addr 0x6804d7c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_WorkingDirectory, addr 0x67ebff4, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_WorkingDirectory();
 
   static inline void setStaticF_empty(::ArrayW<::StringW> value);
 
-  /// @brief Method set_Arguments, addr 0x6804dc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Arguments, addr 0x67ec040, size 0x8, virtual false, abstract: false, final false
   inline void set_Arguments(::StringW value);
 
-  /// @brief Method set_CreateNoWindow, addr 0x6804dd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CreateNoWindow, addr 0x67ec048, size 0x8, virtual false, abstract: false, final false
   inline void set_CreateNoWindow(bool value);
 
-  /// @brief Method set_FileName, addr 0x6804e38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_FileName, addr 0x67ec0b0, size 0x8, virtual false, abstract: false, final false
   inline void set_FileName(::StringW value);
 
-  /// @brief Method set_RedirectStandardError, addr 0x6804e00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RedirectStandardError, addr 0x67ec078, size 0x8, virtual false, abstract: false, final false
   inline void set_RedirectStandardError(bool value);
 
-  /// @brief Method set_RedirectStandardInput, addr 0x6804de0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RedirectStandardInput, addr 0x67ec058, size 0x8, virtual false, abstract: false, final false
   inline void set_RedirectStandardInput(bool value);
 
-  /// @brief Method set_RedirectStandardOutput, addr 0x6804df0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RedirectStandardOutput, addr 0x67ec068, size 0x8, virtual false, abstract: false, final false
   inline void set_RedirectStandardOutput(bool value);
 
-  /// @brief Method set_UseShellExecute, addr 0x6804e20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_UseShellExecute, addr 0x67ec098, size 0x8, virtual false, abstract: false, final false
   inline void set_UseShellExecute(bool value);
 
-  /// @brief Method set_WindowStyle, addr 0x6804e40, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method set_WindowStyle, addr 0x67ec0b8, size 0x158, virtual false, abstract: false, final false
   inline void set_WindowStyle(::System::Diagnostics::ProcessWindowStyle value);
 
 protected:
@@ -454,7 +454,7 @@ public:
   ProcessStartInfo(ProcessStartInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12094 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12092 };
 
   /// @brief Field fileName, offset: 0x10, size: 0x8, def value: None
   ::StringW ___fileName;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/LowLevel/Unsafe/UnsafeHashSetDebuggerTypeProxy_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -62,7 +62,7 @@ public:
   UnsafeHashSetDebuggerTypeProxy_1(UnsafeHashSetDebuggerTypeProxy_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16052 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16050 };
 
   /// @brief Field Data, offset: 0x10, size: 0x40, def value: None
   ::Unity::Collections::LowLevel::Unsafe::HashMapHelper_1<T> ___Data;

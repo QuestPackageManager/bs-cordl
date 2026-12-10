@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Data/RecordManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/zzzz__DataRow_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RecordManager)
 namespace System::Collections::Generic {
@@ -58,33 +58,33 @@ public:
   /// @brief Field _table, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__table, put = __cordl_internal_set__table)) ::System::Data::DataTable* _table;
 
-  /// @brief Method Clear, addr 0x64a5028, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x648c2a0, size 0x20c, virtual false, abstract: false, final false
   inline void Clear(bool clearAll);
 
-  /// @brief Method CopyRecord, addr 0x64a526c, size 0x378, virtual false, abstract: false, final false
+  /// @brief Method CopyRecord, addr 0x648c4e4, size 0x378, virtual false, abstract: false, final false
   inline int32_t CopyRecord(::System::Data::DataTable* src, int32_t record, int32_t copy);
 
-  /// @brief Method FreeRecord, addr 0x64a4e60, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method FreeRecord, addr 0x648c0d8, size 0x164, virtual false, abstract: false, final false
   inline void FreeRecord(::by_ref<int32_t> record);
 
-  /// @brief Method GrowRecordCapacity, addr 0x64a4b54, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method GrowRecordCapacity, addr 0x648bdcc, size 0x100, virtual false, abstract: false, final false
   inline void GrowRecordCapacity();
 
-  /// @brief Method ImportRecord, addr 0x64a5264, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ImportRecord, addr 0x648c4dc, size 0x8, virtual false, abstract: false, final false
   inline int32_t ImportRecord(::System::Data::DataTable* src, int32_t record);
 
-  /// @brief Method NewCapacity, addr 0x64a4c54, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method NewCapacity, addr 0x648becc, size 0x14, virtual false, abstract: false, final false
   static inline int32_t NewCapacity(int32_t capacity);
 
-  /// @brief Method NewRecordBase, addr 0x64a4d84, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method NewRecordBase, addr 0x648bffc, size 0xdc, virtual false, abstract: false, final false
   inline int32_t NewRecordBase();
 
   static inline ::System::Data::RecordManager* New_ctor(::System::Data::DataTable* table);
 
-  /// @brief Method NormalizedMinimumCapacity, addr 0x64a4c68, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method NormalizedMinimumCapacity, addr 0x648bee0, size 0x34, virtual false, abstract: false, final false
   inline int32_t NormalizedMinimumCapacity(int32_t capacity);
 
-  /// @brief Method SetRowCache, addr 0x64a55e4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetRowCache, addr 0x648c85c, size 0x20, virtual false, abstract: false, final false
   inline void SetRowCache(::ArrayW<::System::Data::DataRow*> newRows);
 
   constexpr ::System::Collections::Generic::List_1<int32_t>* const& __cordl_internal_get__freeRecordList() const;
@@ -123,28 +123,28 @@ public:
 
   constexpr void __cordl_internal_set__table(::System::Data::DataTable* value);
 
-  /// @brief Method .ctor, addr 0x64a4a94, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x648bd0c, size 0xc0, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataTable* table);
 
-  /// @brief Method get_Item, addr 0x64a5234, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x648c4ac, size 0x30, virtual false, abstract: false, final false
   inline ::System::Data::DataRow* get_Item(int32_t record);
 
-  /// @brief Method get_LastFreeRecord, addr 0x64a4d2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LastFreeRecord, addr 0x648bfa4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_LastFreeRecord();
 
-  /// @brief Method get_MinimumCapacity, addr 0x64a4d34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MinimumCapacity, addr 0x648bfac, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_MinimumCapacity();
 
-  /// @brief Method get_RecordCapacity, addr 0x64a4d7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RecordCapacity, addr 0x648bff4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_RecordCapacity();
 
-  /// @brief Method set_Item, addr 0x64a4fc4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x648c23c, size 0x64, virtual false, abstract: false, final false
   inline void set_Item(int32_t record, ::System::Data::DataRow* value);
 
-  /// @brief Method set_MinimumCapacity, addr 0x64a4d3c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method set_MinimumCapacity, addr 0x648bfb4, size 0x40, virtual false, abstract: false, final false
   inline void set_MinimumCapacity(int32_t value);
 
-  /// @brief Method set_RecordCapacity, addr 0x64a4c9c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_RecordCapacity, addr 0x648bf14, size 0x90, virtual false, abstract: false, final false
   inline void set_RecordCapacity(int32_t value);
 
 protected:
@@ -162,7 +162,7 @@ public:
   RecordManager(RecordManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14094 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14092 };
 
   /// @brief Field _table, offset: 0x10, size: 0x8, def value: None
   ::System::Data::DataTable* ____table;

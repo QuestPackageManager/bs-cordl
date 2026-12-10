@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/Models/LaunchInvitePanelFlowResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -36,7 +36,7 @@ public:
 
   constexpr void __cordl_internal_set_InvitedUsers(::Oculus::Platform::Models::UserList* value);
 
-  /// @brief Method .ctor, addr 0x624694c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x622dbb8, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr o);
 
 protected:
@@ -54,7 +54,7 @@ public:
   LaunchInvitePanelFlowResult(LaunchInvitePanelFlowResult const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18628 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18626 };
 
   /// @brief Field InvitedUsers, offset: 0x10, size: 0x8, def value: None
   ::Oculus::Platform::Models::UserList* ___InvitedUsers;

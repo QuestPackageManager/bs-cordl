@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "OSCE/Analytics/ScribeHelperUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__Type_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ScribeHelperUtility)
 // Forward declare root types
 namespace OSCE::Analytics {
@@ -87,7 +87,7 @@ public:
   static constexpr ::ConstString STRING_VECTOR_SCRIBE_KEY{ u"normvector" };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22757 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22673 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

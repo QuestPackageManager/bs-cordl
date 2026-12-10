@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/IO/ReadLinesIterator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__Iterator_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ReadLinesIterator)
 namespace System::IO {
 template <typename TSource> class Iterator_1;
@@ -38,19 +38,19 @@ public:
   /// @brief Field _reader, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__reader, put = __cordl_internal_set__reader)) ::System::IO::StreamReader* _reader;
 
-  /// @brief Method Clone, addr 0x60600e0, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method Clone, addr 0x604734c, size 0x10, virtual true, abstract: false, final false
   inline ::System::IO::Iterator_1<::StringW>* Clone();
 
-  /// @brief Method CreateIterator, addr 0x6060278, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method CreateIterator, addr 0x60474e4, size 0x8, virtual false, abstract: false, final false
   static inline ::System::IO::ReadLinesIterator* CreateIterator(::StringW path, ::System::Text::Encoding* encoding);
 
-  /// @brief Method CreateIterator, addr 0x60600f0, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method CreateIterator, addr 0x604735c, size 0xb0, virtual false, abstract: false, final false
   static inline ::System::IO::ReadLinesIterator* CreateIterator(::StringW path, ::System::Text::Encoding* encoding, ::System::IO::StreamReader* reader);
 
-  /// @brief Method Dispose, addr 0x60601a0, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x604740c, size 0xd8, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method MoveNext, addr 0x6060064, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method MoveNext, addr 0x60472d0, size 0x7c, virtual true, abstract: false, final false
   inline bool MoveNext();
 
   static inline ::System::IO::ReadLinesIterator* New_ctor(::StringW path, ::System::Text::Encoding* encoding, ::System::IO::StreamReader* reader);
@@ -73,7 +73,7 @@ public:
 
   constexpr void __cordl_internal_set__reader(::System::IO::StreamReader* value);
 
-  /// @brief Method .ctor, addr 0x605fff4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6047260, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, ::System::Text::Encoding* encoding, ::System::IO::StreamReader* reader);
 
 protected:

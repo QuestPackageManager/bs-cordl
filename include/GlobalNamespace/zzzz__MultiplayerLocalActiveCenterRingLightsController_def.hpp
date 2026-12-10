@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLocalActiveCenterRingLightsController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Transform_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(MultiplayerLocalActiveCenterRingLightsController)
 namespace GlobalNamespace {
@@ -54,24 +54,24 @@ public:
   /// @brief Field _verticalLinePositions, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__verticalLinePositions, put = __cordl_internal_set__verticalLinePositions)) ::ArrayW<float_t> _verticalLinePositions;
 
-  /// @brief Method HandleEdgeDistanceFromCenterWasCalculated, addr 0x5e1c1dc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method HandleEdgeDistanceFromCenterWasCalculated, addr 0x5e0334c, size 0x18, virtual false, abstract: false, final false
   inline void HandleEdgeDistanceFromCenterWasCalculated(float_t constructEdgeDistanceFromCenter);
 
-  /// @brief Method HandleSpawnCenterDistanceWasFound, addr 0x5e1c1f4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method HandleSpawnCenterDistanceWasFound, addr 0x5e03364, size 0x18, virtual false, abstract: false, final false
   inline void HandleSpawnCenterDistanceWasFound(float_t spawnCenterDistance);
 
   static inline ::GlobalNamespace::MultiplayerLocalActiveCenterRingLightsController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e1c20c, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e0337c, size 0x1c4, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Resize, addr 0x5e1c3e8, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method Resize, addr 0x5e03558, size 0x2b8, virtual false, abstract: false, final false
   inline void Resize();
 
-  /// @brief Method Start, addr 0x5e1bfd8, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e03148, size 0x204, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method TryResize, addr 0x5e1c3d0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method TryResize, addr 0x5e03540, size 0x18, virtual false, abstract: false, final false
   inline void TryResize();
 
   constexpr ::UnityW<::GlobalNamespace::BeatmapObjectSpawnCenter> const& __cordl_internal_get__beatmapObjectSpawnCenter() const;
@@ -116,7 +116,7 @@ public:
 
   constexpr void __cordl_internal_set__verticalLinePositions(::ArrayW<float_t> value);
 
-  /// @brief Method .ctor, addr 0x5e1c6a0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e03810, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

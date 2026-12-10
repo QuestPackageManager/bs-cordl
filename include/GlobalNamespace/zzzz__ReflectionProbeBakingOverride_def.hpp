@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ReflectionProbeBakingOverride.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -114,7 +114,7 @@ public:
 
   static inline ::GlobalNamespace::ReflectionProbeBakingOverride* New_ctor();
 
-  /// @brief Method UpdateForProbeBaking, addr 0x5d37f94, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method UpdateForProbeBaking, addr 0x5d1f854, size 0x128, virtual false, abstract: false, final false
   inline void UpdateForProbeBaking();
 
   constexpr ::UnityEngine::Vector3 const& __cordl_internal_get__localPosition() const;
@@ -159,7 +159,7 @@ public:
 
   constexpr void __cordl_internal_set__stateHandling(::GlobalNamespace::ReflectionProbeBakingOverride_ActiveStateHandling value);
 
-  /// @brief Method .ctor, addr 0x5d380bc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1f97c, size 0xc0, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

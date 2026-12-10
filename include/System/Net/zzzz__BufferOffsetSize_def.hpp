@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/BufferOffsetSize.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BufferOffsetSize)
 // Forward declare root types
@@ -52,10 +52,10 @@ public:
 
   constexpr void __cordl_internal_set_Size(int32_t value);
 
-  /// @brief Method .ctor, addr 0x687aca0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6861f18, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> buffer, bool copyBuffer);
 
-  /// @brief Method .ctor, addr 0x687abfc, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6861e74, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size, bool copyBuffer);
 
 protected:
@@ -73,7 +73,7 @@ public:
   BufferOffsetSize(BufferOffsetSize const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12465 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12463 };
 
   /// @brief Field Buffer, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<uint8_t> ___Buffer;

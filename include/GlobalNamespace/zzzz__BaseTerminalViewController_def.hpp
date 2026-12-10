@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BaseTerminalViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__AutocompleteResult_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BaseTerminalViewController)
 namespace GlobalNamespace {
@@ -61,22 +61,22 @@ public:
   /// @brief Convert operator to "::Zenject::IInitializable"
   constexpr operator ::Zenject::IInitializable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x3599708, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x3583f20, size 0xe0, virtual true, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method ExecuteCommand, addr 0x3599808, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method ExecuteCommand, addr 0x3584020, size 0x124, virtual false, abstract: false, final false
   inline void ExecuteCommand(::StringW command);
 
-  /// @brief Method GetNextHistory, addr 0x3599b44, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method GetNextHistory, addr 0x358435c, size 0xac, virtual false, abstract: false, final false
   inline ::StringW GetNextHistory();
 
-  /// @brief Method GetPrevHistory, addr 0x3599a90, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method GetPrevHistory, addr 0x35842a8, size 0xb4, virtual false, abstract: false, final false
   inline ::StringW GetPrevHistory();
 
-  /// @brief Method HandleOnNewMessageToOutput, addr 0x35997f8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method HandleOnNewMessageToOutput, addr 0x3584010, size 0x10, virtual false, abstract: false, final false
   inline void HandleOnNewMessageToOutput(::StringW message, ::UnityEngine::LogType type);
 
-  /// @brief Method Initialize, addr 0x3599628, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method Initialize, addr 0x3583e40, size 0xe0, virtual true, abstract: false, final false
   inline void Initialize();
 
   static inline ::GlobalNamespace::BaseTerminalViewController* New_ctor();
@@ -84,13 +84,13 @@ public:
   /// @brief Method PrintMessage, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void PrintMessage(::GlobalNamespace::ConsoleMessage message);
 
-  /// @brief Method PrintMessage, addr 0x35997e8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method PrintMessage, addr 0x3584000, size 0x10, virtual false, abstract: false, final false
   inline void PrintMessage(::StringW message, ::UnityEngine::LogType type);
 
-  /// @brief Method ResetAutocompleteResult, addr 0x359992c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ResetAutocompleteResult, addr 0x3584144, size 0x10, virtual false, abstract: false, final false
   inline void ResetAutocompleteResult();
 
-  /// @brief Method TryAutocomplete, addr 0x359993c, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method TryAutocomplete, addr 0x3584154, size 0x154, virtual false, abstract: false, final false
   inline void TryAutocomplete(::StringW input, ::by_ref<::StringW> newInput, ::by_ref<::StringW> newAutocompleteInput);
 
   constexpr int32_t const& __cordl_internal_get__autocompleteIndex() const;
@@ -123,7 +123,7 @@ public:
 
   constexpr void __cordl_internal_set__console(::GlobalNamespace::TerminalController* value);
 
-  /// @brief Method .ctor, addr 0x3599bf0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3584408, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::IDisposable"
@@ -147,7 +147,7 @@ public:
   BaseTerminalViewController(BaseTerminalViewController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19818 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19816 };
 
   /// [Inject]
   /// @brief Field _console, offset: 0x10, size: 0x8, def value: None

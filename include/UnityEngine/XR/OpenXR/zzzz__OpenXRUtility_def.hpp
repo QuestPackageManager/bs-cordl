@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/OpenXRUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OpenXRUtility)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -35,27 +35,27 @@ public:
   /// @brief Field s_DisplaySubsystems, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_DisplaySubsystems, put = setStaticF_s_DisplaySubsystems)) ::System::Collections::Generic::List_1<Il2CppObject*>* s_DisplaySubsystems;
 
-  /// @brief Method ComputePoseToWorldSpace, addr 0x6e75de0, size 0x244, virtual false, abstract: false, final false
+  /// @brief Method ComputePoseToWorldSpace, addr 0x6e5d058, size 0x244, virtual false, abstract: false, final false
   static inline ::UnityEngine::Pose ComputePoseToWorldSpace(::UnityEngine::Transform* t, ::UnityEngine::Camera* camera);
 
-  /// @brief Method GetFirstDisplaySubsystem, addr 0x6e7619c, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method GetFirstDisplaySubsystem, addr 0x6e5d414, size 0x12c, virtual false, abstract: false, final false
   static inline Il2CppObject* GetFirstDisplaySubsystem();
 
-  /// @brief Method Internal_GetUserPresence, addr 0x6e76130, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetUserPresence, addr 0x6e5d3a8, size 0x6c, virtual false, abstract: false, final false
   static inline bool Internal_GetUserPresence();
 
-  /// @brief Method Internal_IsSessionFocused, addr 0x6e76074, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Internal_IsSessionFocused, addr 0x6e5d2ec, size 0x6c, virtual false, abstract: false, final false
   static inline bool Internal_IsSessionFocused();
 
-  /// @brief Method Inverse, addr 0x6e75d50, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Inverse, addr 0x6e5cfc8, size 0x90, virtual false, abstract: false, final false
   static inline ::UnityEngine::Pose Inverse(::UnityEngine::Pose p);
 
   static inline ::System::Collections::Generic::List_1<Il2CppObject*>* getStaticF_s_DisplaySubsystems();
 
-  /// @brief Method get_IsSessionFocused, addr 0x6e76024, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_IsSessionFocused, addr 0x6e5d29c, size 0x50, virtual false, abstract: false, final false
   static inline bool get_IsSessionFocused();
 
-  /// @brief Method get_IsUserPresent, addr 0x6e760e0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_IsUserPresent, addr 0x6e5d358, size 0x50, virtual false, abstract: false, final false
   static inline bool get_IsUserPresent();
 
   static inline void setStaticF_s_DisplaySubsystems(::System::Collections::Generic::List_1<Il2CppObject*>* value);
@@ -78,7 +78,7 @@ public:
   static constexpr ::ConstString LibraryName{ u"UnityOpenXR" };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17525 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17523 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

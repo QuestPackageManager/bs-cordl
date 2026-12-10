@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/X509/X501.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X501)
 namespace Mono::Security {
@@ -76,13 +76,13 @@ public:
   /// @brief Field userid, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_userid, put = setStaticF_userid)) ::ArrayW<uint8_t> userid;
 
-  /// @brief Method AppendEntry, addr 0x5ee7b1c, size 0x878, virtual false, abstract: false, final false
+  /// @brief Method AppendEntry, addr 0x5eced88, size 0x878, virtual false, abstract: false, final false
   static inline void AppendEntry(::System::Text::StringBuilder* sb, ::Mono::Security::ASN1* entry, bool quotes);
 
-  /// @brief Method ToString, addr 0x5ee0a74, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x5ec7ce0, size 0x148, virtual false, abstract: false, final false
   static inline ::StringW ToString(::Mono::Security::ASN1* seq);
 
-  /// @brief Method ToString, addr 0x5ee8394, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x5ecf600, size 0x1bc, virtual false, abstract: false, final false
   static inline ::StringW ToString(::Mono::Security::ASN1* seq, bool reversed, ::StringW separator, bool quotes);
 
   static inline ::ArrayW<uint8_t> getStaticF_commonName();
@@ -164,7 +164,7 @@ public:
   X501(X501 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20015 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20013 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

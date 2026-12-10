@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerConnectedPlayerObstacleController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ObstacleController_def.hpp"
@@ -45,7 +45,7 @@ public:
 
   static inline ::GlobalNamespace::MultiplayerConnectedPlayerObstacleController_Pool* New_ctor();
 
-  /// @brief Method OnCreated, addr 0x5e167a8, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method OnCreated, addr 0x5dfd918, size 0x98, virtual true, abstract: false, final false
   inline void OnCreated(::GlobalNamespace::MultiplayerConnectedPlayerObstacleController* item);
 
   constexpr ::GlobalNamespace::SettingsManager* const& __cordl_internal_get__settingsManager() const;
@@ -54,7 +54,7 @@ public:
 
   constexpr void __cordl_internal_set__settingsManager(::GlobalNamespace::SettingsManager* value);
 
-  /// @brief Method .ctor, addr 0x5e16840, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dfd9b0, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -100,7 +100,7 @@ public:
                       put = __cordl_internal_set__multiplayerConnectedPlayerObstacleClippingController)) ::UnityW<::GlobalNamespace::MultiplayerConnectedPlayerObstacleClippingController>
       _multiplayerConnectedPlayerObstacleClippingController;
 
-  /// @brief Method Init, addr 0x5e165a8, size 0x1f8, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x5dfd718, size 0x1f8, virtual true, abstract: false, final false
   inline void Init(::GlobalNamespace::ObstacleData* obstacleData, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::ObstacleSpawnData const> obstacleSpawnData);
 
   static inline ::GlobalNamespace::MultiplayerConnectedPlayerObstacleController* New_ctor();
@@ -111,7 +111,7 @@ public:
 
   constexpr void __cordl_internal_set__multiplayerConnectedPlayerObstacleClippingController(::UnityW<::GlobalNamespace::MultiplayerConnectedPlayerObstacleClippingController> value);
 
-  /// @brief Method .ctor, addr 0x5e167a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dfd910, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/OccluderHandles.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__BufferHandle_def.hpp"
@@ -24,13 +24,13 @@ namespace UnityEngine::Rendering {
 struct CORDL_TYPE OccluderHandles {
 public:
   // Declarations
-  /// @brief Method IsValid, addr 0x6ca26d0, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method IsValid, addr 0x6c89948, size 0x120, virtual false, abstract: false, final false
   inline bool IsValid();
 
-  /// @brief Method UseForOccluderUpdate, addr 0x6ca2950, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method UseForOccluderUpdate, addr 0x6c89bc8, size 0x160, virtual false, abstract: false, final false
   inline void UseForOccluderUpdate(::UnityEngine::Rendering::RenderGraphModule::IBaseRenderGraphBuilder* builder);
 
-  /// @brief Method UseForOcclusionTest, addr 0x6ca27f0, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method UseForOcclusionTest, addr 0x6c89a68, size 0x160, virtual false, abstract: false, final false
   inline void UseForOcclusionTest(::UnityEngine::Rendering::RenderGraphModule::IBaseRenderGraphBuilder* builder);
 
   // Ctor Parameters []
@@ -42,7 +42,7 @@ public:
   constexpr OccluderHandles(::UnityEngine::Rendering::RenderGraphModule::TextureHandle occluderDepthPyramid, ::UnityEngine::Rendering::RenderGraphModule::BufferHandle occlusionDebugOverlay) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18305 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18303 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1c };

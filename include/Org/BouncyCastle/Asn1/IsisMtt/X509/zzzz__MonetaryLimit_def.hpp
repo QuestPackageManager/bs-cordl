@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/IsisMtt/X509/MonetaryLimit.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MonetaryLimit)
 namespace Org::BouncyCastle::Asn1 {
@@ -54,14 +54,14 @@ public:
   /// @brief Field exponent, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_exponent, put = __cordl_internal_set_exponent)) ::Org::BouncyCastle::Asn1::DerInteger* exponent;
 
-  /// @brief Method GetInstance, addr 0x3702b84, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x36ed39c, size 0x164, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::IsisMtt::X509::MonetaryLimit* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::IsisMtt::X509::MonetaryLimit* New_ctor(::StringW currency, int32_t amount, int32_t exponent);
 
   static inline ::Org::BouncyCastle::Asn1::IsisMtt::X509::MonetaryLimit* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method ToAsn1Object, addr 0x3702f24, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x36ed73c, size 0x11c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::DerInteger* const& __cordl_internal_get_amount() const;
@@ -82,19 +82,19 @@ public:
 
   constexpr void __cordl_internal_set_exponent(::Org::BouncyCastle::Asn1::DerInteger* value);
 
-  /// @brief Method .ctor, addr 0x3702e08, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36ed620, size 0xd0, virtual false, abstract: false, final false
   inline void _ctor(::StringW currency, int32_t amount, int32_t exponent);
 
-  /// @brief Method .ctor, addr 0x3702ce8, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36ed500, size 0x120, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method get_Amount, addr 0x3702ef4, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_Amount, addr 0x36ed70c, size 0x18, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_Amount();
 
-  /// @brief Method get_Currency, addr 0x3702ed8, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_Currency, addr 0x36ed6f0, size 0x1c, virtual true, abstract: false, final false
   inline ::StringW get_Currency();
 
-  /// @brief Method get_Exponent, addr 0x3702f0c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_Exponent, addr 0x36ed724, size 0x18, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_Exponent();
 
 protected:

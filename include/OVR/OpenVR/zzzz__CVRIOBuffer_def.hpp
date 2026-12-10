@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "OVR/OpenVR/CVRIOBuffer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OVR/OpenVR/zzzz__IVRIOBuffer_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CVRIOBuffer)
 namespace OVR::OpenVR {
@@ -34,21 +34,21 @@ public:
   /// @brief Field FnTable, offset 0x10, size 0x28
   __declspec(property(get = __cordl_internal_get_FnTable, put = __cordl_internal_set_FnTable)) ::OVR::OpenVR::IVRIOBuffer FnTable;
 
-  /// @brief Method Close, addr 0x629e450, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Close, addr 0x62856bc, size 0x20, virtual false, abstract: false, final false
   inline ::OVR::OpenVR::EIOBufferError Close(uint64_t ulBuffer);
 
   static inline ::OVR::OpenVR::CVRIOBuffer* New_ctor(::System::IntPtr pInterface);
 
-  /// @brief Method Open, addr 0x629e42c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Open, addr 0x6285698, size 0x24, virtual false, abstract: false, final false
   inline ::OVR::OpenVR::EIOBufferError Open(::StringW pchPath, ::OVR::OpenVR::EIOBufferMode mode, uint32_t unElementSize, uint32_t unElements, ::by_ref<uint64_t> pulBuffer);
 
-  /// @brief Method PropertyContainer, addr 0x629e4b4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method PropertyContainer, addr 0x6285720, size 0x20, virtual false, abstract: false, final false
   inline uint64_t PropertyContainer(uint64_t ulBuffer);
 
-  /// @brief Method Read, addr 0x629e470, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Read, addr 0x62856dc, size 0x24, virtual false, abstract: false, final false
   inline ::OVR::OpenVR::EIOBufferError Read(uint64_t ulBuffer, ::System::IntPtr pDst, uint32_t unBytes, ::by_ref<uint32_t> punRead);
 
-  /// @brief Method Write, addr 0x629e494, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Write, addr 0x6285700, size 0x20, virtual false, abstract: false, final false
   inline ::OVR::OpenVR::EIOBufferError Write(uint64_t ulBuffer, ::System::IntPtr pSrc, uint32_t unBytes);
 
   constexpr ::OVR::OpenVR::IVRIOBuffer const& __cordl_internal_get_FnTable() const;
@@ -57,7 +57,7 @@ public:
 
   constexpr void __cordl_internal_set_FnTable(::OVR::OpenVR::IVRIOBuffer value);
 
-  /// @brief Method .ctor, addr 0x629e330, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x628559c, size 0xfc, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr pInterface);
 
 protected:
@@ -75,7 +75,7 @@ public:
   CVRIOBuffer(CVRIOBuffer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8521 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8519 };
 
   /// @brief Field FnTable, offset: 0x10, size: 0x28, def value: None
   ::OVR::OpenVR::IVRIOBuffer ___FnTable;

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Init/GameVersion.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/Init/zzzz__RuntimePlatformType_def.hpp"
 #include "System/zzzz__Nullable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(GameVersion)
@@ -150,7 +150,7 @@ public:
   static ::BeatSaber::Init::GameVersion_PreReleasePrefix const ReleaseCandidate;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23383 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23299 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -184,28 +184,28 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::BeatSaber::Init::GameVersion_Content>"
   constexpr operator ::System::IEquatable_1<::BeatSaber::Init::GameVersion_Content>*();
 
-  /// @brief Method CompareTo, addr 0x3544cc4, size 0x40, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x35384cc, size 0x40, virtual true, abstract: false, final true
   inline int32_t CompareTo(::BeatSaber::Init::GameVersion_Content other);
 
-  /// @brief Method Equals, addr 0x3545964, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x353916c, size 0x94, virtual true, abstract: false, final true
   inline bool Equals(::BeatSaber::Init::GameVersion_Content other);
 
-  /// @brief Method Parse, addr 0x3544944, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x353814c, size 0x7c, virtual false, abstract: false, final false
   static inline ::BeatSaber::Init::GameVersion_Content Parse(::StringW versionCode);
 
-  /// @brief Method Parse, addr 0x3545530, size 0x324, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x3538d38, size 0x324, virtual false, abstract: false, final false
   static inline ::BeatSaber::Init::GameVersion_Content Parse(::StringW versionCore, ::StringW pattern);
 
-  /// @brief Method ParseOnStartOf, addr 0x3545854, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method ParseOnStartOf, addr 0x353905c, size 0x7c, virtual false, abstract: false, final false
   static inline ::BeatSaber::Init::GameVersion_Content ParseOnStartOf(::StringW versionCode);
 
-  /// @brief Method ReadFromApplicationVersion, addr 0x35458d0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method ReadFromApplicationVersion, addr 0x35390d8, size 0x94, virtual false, abstract: false, final false
   static inline ::BeatSaber::Init::GameVersion_Content ReadFromApplicationVersion();
 
-  /// @brief Method ToString, addr 0x35441d0, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x35379d8, size 0xd8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x3545524, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3538d2c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(uint32_t major, uint32_t minor, uint32_t patch);
 
   static inline ::BeatSaber::Init::GameVersion_Content getStaticF_kZero();
@@ -227,7 +227,7 @@ public:
   constexpr GameVersion_Content(uint32_t major, uint32_t minor, uint32_t patch) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23384 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23300 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };
@@ -282,10 +282,10 @@ public:
   static inline ::BeatSaber::Init::PreReleaseLabel_GameVersion___c* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <.cctor>b__16_0, addr 0x3546480, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__16_0, addr 0x3539c88, size 0x8, virtual false, abstract: false, final false
   inline ::StringW __cctor_b__16_0(/* [TupleElementNames(new[] { "prefix", "label" })] */ ::System::ValueTuple_2<::BeatSaber::Init::GameVersion_PreReleasePrefix, ::StringW> el);
 
-  /// @brief Method .ctor, addr 0x354647c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3539c84, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::BeatSaber::Init::PreReleaseLabel_GameVersion___c* getStaticF___9();
@@ -307,7 +307,7 @@ public:
   PreReleaseLabel_GameVersion___c(PreReleaseLabel_GameVersion___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23385 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23301 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -329,7 +329,7 @@ public:
   static inline ::BeatSaber::Init::PreReleaseLabel_GameVersion___c__DisplayClass10_0* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <Parse>b__0, addr 0x3546488, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method <Parse>b__0, addr 0x3539c90, size 0x2c, virtual false, abstract: false, final false
   inline bool _Parse_b__0(/* [TupleElementNames(new[] { "prefix", "label" })] */ ::System::ValueTuple_2<::BeatSaber::Init::GameVersion_PreReleasePrefix, ::StringW> tuple);
 
   constexpr ::System::Text::RegularExpressions::Group* const& __cordl_internal_get_preReleasePrefixGroup() const;
@@ -338,7 +338,7 @@ public:
 
   constexpr void __cordl_internal_set_preReleasePrefixGroup(::System::Text::RegularExpressions::Group* value);
 
-  /// @brief Method .ctor, addr 0x3545edc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35396e4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -356,7 +356,7 @@ public:
   PreReleaseLabel_GameVersion___c__DisplayClass10_0(PreReleaseLabel_GameVersion___c__DisplayClass10_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23386 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23302 };
 
   /// [Nullable(0)]
   /// @brief Field preReleasePrefixGroup, offset: 0x10, size: 0x8, def value: None
@@ -384,7 +384,7 @@ public:
   static inline ::BeatSaber::Init::PreReleaseLabel_GameVersion___c__DisplayClass11_0* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <GetPrefixText>b__0, addr 0x35464b4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <GetPrefixText>b__0, addr 0x3539cbc, size 0x10, virtual false, abstract: false, final false
   inline bool _GetPrefixText_b__0(/* [TupleElementNames(new[] { "prefix", "label" })] */ ::System::ValueTuple_2<::BeatSaber::Init::GameVersion_PreReleasePrefix, ::StringW> tuple);
 
   constexpr ::BeatSaber::Init::GameVersion_PreReleasePrefix const& __cordl_internal_get_currentPreReleasePrefix() const;
@@ -393,7 +393,7 @@ public:
 
   constexpr void __cordl_internal_set_currentPreReleasePrefix(::BeatSaber::Init::GameVersion_PreReleasePrefix value);
 
-  /// @brief Method .ctor, addr 0x3545ee0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35396e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -411,7 +411,7 @@ public:
   PreReleaseLabel_GameVersion___c__DisplayClass11_0(PreReleaseLabel_GameVersion___c__DisplayClass11_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23387 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23303 };
 
   /// @brief Field currentPreReleasePrefix, offset: 0x10, size: 0x4, def value: None
   ::BeatSaber::Init::GameVersion_PreReleasePrefix ___currentPreReleasePrefix;
@@ -459,27 +459,27 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::BeatSaber::Init::GameVersion_PreReleaseLabel>"
   constexpr operator ::System::IEquatable_1<::BeatSaber::Init::GameVersion_PreReleaseLabel>*();
 
-  /// @brief Method CompareTo, addr 0x3545f58, size 0x2c, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x3539760, size 0x2c, virtual true, abstract: false, final true
   inline int32_t CompareTo(::BeatSaber::Init::GameVersion_PreReleaseLabel other);
 
-  /// @brief Method Equals, addr 0x3545f84, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x353978c, size 0x94, virtual true, abstract: false, final true
   inline bool Equals(::BeatSaber::Init::GameVersion_PreReleaseLabel other);
 
   /// [NullableContext(2)]
-  /// @brief Method FirstLetterToUpper, addr 0x3545abc, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method FirstLetterToUpper, addr 0x35392c4, size 0x118, virtual false, abstract: false, final false
   static inline ::StringW FirstLetterToUpper(::by_ref<::StringW> value);
 
-  /// @brief Method GetPrefixText, addr 0x35442a8, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method GetPrefixText, addr 0x3537ab0, size 0x144, virtual false, abstract: false, final false
   inline ::StringW GetPrefixText();
 
-  /// @brief Method Parse, addr 0x3545bd4, size 0x308, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x35393dc, size 0x308, virtual false, abstract: false, final false
   static inline ::BeatSaber::Init::GameVersion_PreReleaseLabel Parse(::StringW releaseLabel);
 
-  /// @brief Method ToString, addr 0x3545ee4, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x35396ec, size 0x74, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// [NullableContext(2)]
-  /// @brief Method .ctor, addr 0x3545a48, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3539250, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::BeatSaber::Init::GameVersion_PreReleasePrefix prefix, ::StringW label);
 
   static inline ::BeatSaber::Init::GameVersion_PreReleaseLabel getStaticF_kDefault();
@@ -513,7 +513,7 @@ public:
   constexpr GameVersion_PreReleaseLabel(::BeatSaber::Init::GameVersion_PreReleasePrefix prefix, ::StringW label) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23388 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23304 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -571,22 +571,22 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::BeatSaber::Init::GameVersion_BuildInfo>"
   constexpr operator ::System::IEquatable_1<::BeatSaber::Init::GameVersion_BuildInfo>*();
 
-  /// @brief Method CompareTo, addr 0x3546b2c, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x353a334, size 0xc0, virtual true, abstract: false, final true
   inline int32_t CompareTo(::BeatSaber::Init::GameVersion_BuildInfo other);
 
-  /// @brief Method Equals, addr 0x3546ce0, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x353a4e8, size 0x84, virtual true, abstract: false, final true
   inline bool Equals(::BeatSaber::Init::GameVersion_BuildInfo other);
 
-  /// @brief Method ExtractNumberFromPlatformId, addr 0x3546c84, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ExtractNumberFromPlatformId, addr 0x353a48c, size 0x5c, virtual false, abstract: false, final false
   static inline ::StringW ExtractNumberFromPlatformId(::StringW inputPlatformId);
 
-  /// @brief Method Parse, addr 0x35468b4, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x353a0bc, size 0x278, virtual false, abstract: false, final false
   static inline ::BeatSaber::Init::GameVersion_BuildInfo Parse(::StringW buildMetadataValue);
 
-  /// @brief Method ToString, addr 0x3546678, size 0x168, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x3539e80, size 0x168, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x35452f0, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3538af8, size 0xc4, virtual false, abstract: false, final false
   inline void _ctor(::BeatSaber::Init::RuntimePlatformType platform, ::StringW platformId, uint64_t buildId);
 
   static inline ::StringW getStaticF_kBuildIdPattern();
@@ -625,7 +625,7 @@ public:
   constexpr GameVersion_BuildInfo(uint64_t buildId, ::BeatSaber::Init::RuntimePlatformType platform, ::StringW platformId, int32_t platformIdIntValue) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23390 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23306 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -687,31 +687,31 @@ public:
   constexpr operator ::System::IEquatable_1<::BeatSaber::Init::GameVersion_Metadata>*();
 
   /// [NullableContext(1)]
-  /// @brief Method BuildInfoText, addr 0x3546590, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method BuildInfoText, addr 0x3539d98, size 0xe8, virtual false, abstract: false, final false
   inline ::StringW BuildInfoText();
 
-  /// @brief Method CompareTo, addr 0x3544d04, size 0x130, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x353850c, size 0x130, virtual true, abstract: false, final true
   inline int32_t CompareTo(::BeatSaber::Init::GameVersion_Metadata other);
 
-  /// @brief Method Equals, addr 0x3546bec, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x353a3f4, size 0x94, virtual true, abstract: false, final true
   inline bool Equals(::BeatSaber::Init::GameVersion_Metadata other);
 
   /// [NullableContext(2)]
-  /// @brief Method ExtractSubStrings, addr 0x35467e0, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method ExtractSubStrings, addr 0x3539fe8, size 0xd4, virtual false, abstract: false, final false
   static inline void ExtractSubStrings(/* [Nullable(1)] */ ::StringW versionMetadata, ::by_ref<::StringW> preReleaseLabelString, ::by_ref<::StringW> buildInfoString);
 
   /// [NullableContext(1)]
-  /// @brief Method Parse, addr 0x35449c0, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x35381c8, size 0x1a4, virtual false, abstract: false, final false
   static inline ::BeatSaber::Init::GameVersion_Metadata Parse(::StringW versionMetadata);
 
   /// [NullableContext(1)]
-  /// @brief Method ToString, addr 0x3544f68, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x3538770, size 0xf0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x35464c4, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3539ccc, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor(::System::Nullable_1<::BeatSaber::Init::GameVersion_BuildInfo> buildInfo);
 
-  /// @brief Method .ctor, addr 0x35453b4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3538bbc, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::BeatSaber::Init::GameVersion_PreReleaseLabel preReleaseLabel, ::System::Nullable_1<::BeatSaber::Init::GameVersion_BuildInfo> buildInfo);
 
   static inline ::BeatSaber::Init::GameVersion_Metadata getStaticF_kDefault();
@@ -733,7 +733,7 @@ public:
   constexpr GameVersion_Metadata(::BeatSaber::Init::GameVersion_PreReleaseLabel preReleaseLabel, ::System::Nullable_1<::BeatSaber::Init::GameVersion_BuildInfo> buildInfo) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23389 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23305 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -790,21 +790,21 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::BeatSaber::Init::GameVersion*>"
   constexpr operator ::System::IEquatable_1<::BeatSaber::Init::GameVersion*>*() noexcept;
 
-  /// @brief Method CompareTo, addr 0x3544b64, size 0x160, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x353836c, size 0x160, virtual true, abstract: false, final true
   inline int32_t CompareTo(::BeatSaber::Init::GameVersion* other);
 
-  /// @brief Method Equals, addr 0x3544e34, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x353863c, size 0x18, virtual true, abstract: false, final true
   inline bool Equals(::BeatSaber::Init::GameVersion* other);
 
   static inline ::BeatSaber::Init::GameVersion* New_ctor(::BeatSaber::Init::GameVersion_Content content, ::System::Nullable_1<::BeatSaber::Init::GameVersion_Metadata> metadata);
 
-  /// @brief Method Parse, addr 0x35446fc, size 0x248, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x3537f04, size 0x248, virtual false, abstract: false, final false
   static inline ::BeatSaber::Init::GameVersion* Parse(::StringW version);
 
-  /// @brief Method ToString, addr 0x3544e4c, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x3538654, size 0x11c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method UpdatePlatformId, addr 0x3545100, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method UpdatePlatformId, addr 0x3538908, size 0x1f0, virtual false, abstract: false, final false
   inline ::BeatSaber::Init::GameVersion* UpdatePlatformId(::StringW newPlatformId);
 
   constexpr ::BeatSaber::Init::GameVersion_Content const& __cordl_internal_get_content() const;
@@ -819,12 +819,12 @@ public:
 
   constexpr void __cordl_internal_set_metadata(::System::Nullable_1<::BeatSaber::Init::GameVersion_Metadata> value);
 
-  /// @brief Method .ctor, addr 0x35446e0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3537ee8, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::BeatSaber::Init::GameVersion_Content content, ::System::Nullable_1<::BeatSaber::Init::GameVersion_Metadata> metadata);
 
   static inline ::BeatSaber::Init::GameVersion* getStaticF_kZero();
 
-  /// @brief Method get_IsReleasable, addr 0x3545058, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_IsReleasable, addr 0x3538860, size 0xa8, virtual false, abstract: false, final false
   inline bool get_IsReleasable();
 
   /// @brief Convert to "::System::IComparable_1<::BeatSaber::Init::GameVersion*>"
@@ -850,7 +850,7 @@ public:
   GameVersion(GameVersion const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23391 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23307 };
 
   /// @brief Field kNumericPattern offset 0xffffffff size 0x8
   static constexpr ::ConstString kNumericPattern{ u"0|[1-9]\\d*" };

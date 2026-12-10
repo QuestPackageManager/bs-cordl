@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/UserAttributePacket.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__ContainedPacket_def.hpp"
 #include "Org/BouncyCastle/Bcpg/zzzz__UserAttributeSubpacket_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(UserAttributePacket)
 namespace Org::BouncyCastle::Bcpg {
 class BcpgInputStream;
@@ -33,10 +33,10 @@ public:
   /// @brief Field subpackets, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_subpackets, put = __cordl_internal_set_subpackets)) ::ArrayW<::Org::BouncyCastle::Bcpg::UserAttributeSubpacket*> subpackets;
 
-  /// @brief Method Encode, addr 0x3951704, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x393bf1c, size 0xdc, virtual true, abstract: false, final false
   inline void Encode(::Org::BouncyCastle::Bcpg::BcpgOutputStream* bcpgOut);
 
-  /// @brief Method GetSubpackets, addr 0x39516fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetSubpackets, addr 0x393bf14, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Bcpg::UserAttributeSubpacket*> GetSubpackets();
 
   static inline ::Org::BouncyCastle::Bcpg::UserAttributePacket* New_ctor(::Org::BouncyCastle::Bcpg::BcpgInputStream* bcpgIn);
@@ -49,10 +49,10 @@ public:
 
   constexpr void __cordl_internal_set_subpackets(::ArrayW<::Org::BouncyCastle::Bcpg::UserAttributeSubpacket*> value);
 
-  /// @brief Method .ctor, addr 0x394bb3c, size 0x32c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3936354, size 0x32c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::BcpgInputStream* bcpgIn);
 
-  /// @brief Method .ctor, addr 0x39516f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x393bf0c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::Org::BouncyCastle::Bcpg::UserAttributeSubpacket*> subpackets);
 
 protected:

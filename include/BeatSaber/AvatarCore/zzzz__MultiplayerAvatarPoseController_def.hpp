@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/AvatarCore/MultiplayerAvatarPoseController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -67,10 +67,10 @@ public:
 
   static inline ::BeatSaber::AvatarCore::MultiplayerAvatarPoseController* New_ctor();
 
-  /// @brief Method Start, addr 0x3519238, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x350ca40, size 0x98, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x35192d0, size 0x4f0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x350cad8, size 0x4f0, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::BeatSaber::AvatarCore::IAvatarPoseRestriction* const& __cordl_internal_get__avatarPoseRestriction() const;
@@ -115,24 +115,24 @@ public:
 
   constexpr void __cordl_internal_set_didUpdatePoseEvent(::System::Action_1<::UnityEngine::Vector3>* value);
 
-  /// @brief Method .ctor, addr 0x35197c0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x350cfc8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didUpdatePoseEvent, addr 0x35143d8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didUpdatePoseEvent, addr 0x3507be0, size 0xc0, virtual false, abstract: false, final false
   inline void add_didUpdatePoseEvent(::System::Action_1<::UnityEngine::Vector3>* value);
 
-  /// @brief Method get_leftHandTransform, addr 0x3519220, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftHandTransform, addr 0x350ca28, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_leftHandTransform();
 
-  /// @brief Method get_rightHandTransform, addr 0x3519228, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightHandTransform, addr 0x350ca30, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_rightHandTransform();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didUpdatePoseEvent, addr 0x35145a8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didUpdatePoseEvent, addr 0x3507db0, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didUpdatePoseEvent(::System::Action_1<::UnityEngine::Vector3>* value);
 
-  /// @brief Method set_connectedPlayer, addr 0x3519230, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_connectedPlayer, addr 0x350ca38, size 0x8, virtual false, abstract: false, final false
   inline void set_connectedPlayer(::GlobalNamespace::IBeatSaberConnectedPlayer* value);
 
 protected:
@@ -150,7 +150,7 @@ public:
   MultiplayerAvatarPoseController(MultiplayerAvatarPoseController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22447 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22363 };
 
   /// [SerializeField]
   /// @brief Field _leftSaberTransform, offset: 0x20, size: 0x8, def value: None

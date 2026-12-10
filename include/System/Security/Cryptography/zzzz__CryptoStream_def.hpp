@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/CryptoStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__Stream_def.hpp"
@@ -14,7 +14,7 @@ CORDL_MODULE_INIT
 #include "System/Threading/Tasks/zzzz__ForceAsyncAwaiter_def.hpp"
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(CryptoStream)
@@ -119,11 +119,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5f4a424, size 0x45c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5f31690, size 0x45c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5f4a880, size 0x190, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5f31aec, size 0x190, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -218,11 +218,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5f4aa10, size 0xf7c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5f31c7c, size 0xf7c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5f4b9e8, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5f32c54, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -340,11 +340,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5f4ba68, size 0x3d4, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5f32cd4, size 0x3d4, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5f4be3c, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5f330a8, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -439,11 +439,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5f4bea8, size 0xcbc, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5f33114, size 0xcbc, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5f4cb64, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5f33dd0, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -565,10 +565,10 @@ public:
 
   static inline ::System::Security::Cryptography::CryptoStream___c* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5f4cc24, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f33e90, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method <get_AsyncActiveSemaphore>b__54_0, addr 0x5f4cc28, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method <get_AsyncActiveSemaphore>b__54_0, addr 0x5f33e94, size 0x60, virtual false, abstract: false, final false
   inline ::System::Threading::SemaphoreSlim* _get_AsyncActiveSemaphore_b__54_0();
 
   static inline ::System::Security::Cryptography::CryptoStream___c* getStaticF___9();
@@ -678,40 +678,40 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method BeginRead, addr 0x5f49a48, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method BeginRead, addr 0x5f30cb4, size 0xb0, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginRead(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::AsyncCallback* callback, ::System::Object* state);
 
-  /// @brief Method BeginWrite, addr 0x5f4a05c, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method BeginWrite, addr 0x5f312c8, size 0xb0, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginWrite(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::AsyncCallback* callback, ::System::Object* state);
 
-  /// @brief Method CheckReadArguments, addr 0x5f49800, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method CheckReadArguments, addr 0x5f30a6c, size 0x138, virtual false, abstract: false, final false
   inline void CheckReadArguments(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method CheckWriteArguments, addr 0x5f49e40, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method CheckWriteArguments, addr 0x5f310ac, size 0x138, virtual false, abstract: false, final false
   inline void CheckWriteArguments(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method Clear, addr 0x5f4a268, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x5f314d4, size 0x10, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Dispose, addr 0x5f4a278, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x5f314e4, size 0xac, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method EndRead, addr 0x5f49af8, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method EndRead, addr 0x5f30d64, size 0x4c, virtual true, abstract: false, final false
   inline int32_t EndRead(::System::IAsyncResult* asyncResult);
 
-  /// @brief Method EndWrite, addr 0x5f4a10c, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndWrite, addr 0x5f31378, size 0xc, virtual true, abstract: false, final false
   inline void EndWrite(::System::IAsyncResult* asyncResult);
 
-  /// @brief Method Flush, addr 0x5f49594, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x5f30800, size 0x4, virtual true, abstract: false, final false
   inline void Flush();
 
-  /// @brief Method FlushAsync, addr 0x5f49598, size 0x188, virtual true, abstract: false, final false
+  /// @brief Method FlushAsync, addr 0x5f30804, size 0x188, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* FlushAsync(::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method FlushFinalBlock, addr 0x5f49364, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method FlushFinalBlock, addr 0x5f305d0, size 0x230, virtual false, abstract: false, final false
   inline void FlushFinalBlock();
 
-  /// @brief Method InitializeBuffer, addr 0x5f49104, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method InitializeBuffer, addr 0x5f30370, size 0x15c, virtual false, abstract: false, final false
   inline void InitializeBuffer();
 
   static inline ::System::Security::Cryptography::CryptoStream* New_ctor(::System::IO::Stream* stream, ::System::Security::Cryptography::ICryptoTransform* transform,
@@ -720,44 +720,44 @@ public:
   static inline ::System::Security::Cryptography::CryptoStream* New_ctor(::System::IO::Stream* stream, ::System::Security::Cryptography::ICryptoTransform* transform,
                                                                          ::System::Security::Cryptography::CryptoStreamMode mode, bool leaveOpen);
 
-  /// @brief Method Read, addr 0x5f49c14, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x5f30e80, size 0xbc, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ReadAsync, addr 0x5f497b8, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method ReadAsync, addr 0x5f30a24, size 0x48, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* ReadAsync(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::Threading::CancellationToken cancellationToken);
 
   /// [AsyncStateMachine(typeof(System.Security.Cryptography.CryptoStream::<ReadAsyncCore>d__42))]
-  /// @brief Method ReadAsyncCore, addr 0x5f49cd0, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method ReadAsyncCore, addr 0x5f30f3c, size 0x128, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* ReadAsyncCore(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::Threading::CancellationToken cancellationToken, bool useAsync);
 
   /// [AsyncStateMachine(typeof(System.Security.Cryptography.CryptoStream::<ReadAsyncInternal>d__37))]
-  /// @brief Method ReadAsyncInternal, addr 0x5f49938, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method ReadAsyncInternal, addr 0x5f30ba4, size 0x110, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* ReadAsyncInternal(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method ReadByte, addr 0x5f49b44, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method ReadByte, addr 0x5f30db0, size 0x7c, virtual true, abstract: false, final false
   inline int32_t ReadByte();
 
-  /// @brief Method Seek, addr 0x5f49720, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method Seek, addr 0x5f3098c, size 0x4c, virtual true, abstract: false, final false
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin origin);
 
-  /// @brief Method SetLength, addr 0x5f4976c, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method SetLength, addr 0x5f309d8, size 0x4c, virtual true, abstract: false, final false
   inline void SetLength(int64_t value);
 
-  /// @brief Method Write, addr 0x5f4a118, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x5f31384, size 0x54, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method WriteAsync, addr 0x5f49df8, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method WriteAsync, addr 0x5f31064, size 0x48, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WriteAsync(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::Threading::CancellationToken cancellationToken);
 
   /// [AsyncStateMachine(typeof(System.Security.Cryptography.CryptoStream::<WriteAsyncCore>d__49))]
-  /// @brief Method WriteAsyncCore, addr 0x5f4a16c, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method WriteAsyncCore, addr 0x5f313d8, size 0xfc, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WriteAsyncCore(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::Threading::CancellationToken cancellationToken, bool useAsync);
 
   /// [AsyncStateMachine(typeof(System.Security.Cryptography.CryptoStream::<WriteAsyncInternal>d__46))]
-  /// @brief Method WriteAsyncInternal, addr 0x5f49f78, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method WriteAsyncInternal, addr 0x5f311e4, size 0xe4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WriteAsyncInternal(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method WriteByte, addr 0x5f49bc0, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x5f30e2c, size 0x54, virtual true, abstract: false, final false
   inline void WriteByte(uint8_t value);
 
   constexpr bool const& __cordl_internal_get__canRead() const;
@@ -844,37 +844,37 @@ public:
 
   constexpr void __cordl_internal_set__transformMode(::System::Security::Cryptography::CryptoStreamMode value);
 
-  /// @brief Method .ctor, addr 0x5f48f48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f301b4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::System::Security::Cryptography::ICryptoTransform* transform, ::System::Security::Cryptography::CryptoStreamMode mode);
 
-  /// @brief Method .ctor, addr 0x5f48f50, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f301bc, size 0x1b4, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::System::Security::Cryptography::ICryptoTransform* transform, ::System::Security::Cryptography::CryptoStreamMode mode, bool leaveOpen);
 
-  /// @brief Method get_AsyncActiveSemaphore, addr 0x5f4a324, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method get_AsyncActiveSemaphore, addr 0x5f31590, size 0x100, virtual false, abstract: false, final false
   inline ::System::Threading::SemaphoreSlim* get_AsyncActiveSemaphore();
 
-  /// @brief Method get_CanRead, addr 0x5f49260, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x5f304cc, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x5f49268, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x5f304d4, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanWrite, addr 0x5f49270, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x5f304dc, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_HasFlushedFinalBlock, addr 0x5f4935c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HasFlushedFinalBlock, addr 0x5f305c8, size 0x8, virtual false, abstract: false, final false
   inline bool get_HasFlushedFinalBlock();
 
-  /// @brief Method get_Length, addr 0x5f49278, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method get_Length, addr 0x5f304e4, size 0x4c, virtual true, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_Position, addr 0x5f492c4, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x5f30530, size 0x4c, virtual true, abstract: false, final false
   inline int64_t get_Position();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
-  /// @brief Method set_Position, addr 0x5f49310, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method set_Position, addr 0x5f3057c, size 0x4c, virtual true, abstract: false, final false
   inline void set_Position(int64_t value);
 
 protected:

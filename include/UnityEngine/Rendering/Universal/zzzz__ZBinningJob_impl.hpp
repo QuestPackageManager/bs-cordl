@@ -10,7 +10,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t, uint32_t)>(&::UnityEngine::Rendering::Universal::ZBinningJob::EncodeHeader)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6d3cb64;
+  constexpr static std::size_t addrs = 0x6d23ddc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -24,7 +24,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::ValueTuple_2<uint32_t, uint32_t> (*)(uint32_t)>(&::UnityEngine::Rendering::Universal::ZBinningJob::DecodeHeader)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x6d3cb6c;
+  constexpr static std::size_t addrs = 0x6d23de4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -37,7 +37,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::Universal::ZBinningJob::*)(int32_t)>(&::UnityEngine::Rendering::Universal::ZBinningJob::Execute)> {
   constexpr static std::size_t size = 0x114;
-  constexpr static std::size_t addrs = 0x6d3cbb8;
+  constexpr static std::size_t addrs = 0x6d23e30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -51,7 +51,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::Universal::ZBinningJob::*)(int32_t, int32_t, int32_t, int32_t, int32_t, int32_t, int32_t)>(
     &::UnityEngine::Rendering::Universal::ZBinningJob::FillZBins)> {
   constexpr static std::size_t size = 0x22c;
-  constexpr static std::size_t addrs = 0x6d3cccc;
+  constexpr static std::size_t addrs = 0x6d23f44;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

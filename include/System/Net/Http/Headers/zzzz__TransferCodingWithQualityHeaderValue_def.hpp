@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Http/Headers/TransferCodingWithQualityHeaderValue.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/Http/Headers/zzzz__TransferCodingHeaderValue_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TransferCodingWithQualityHeaderValue)
 namespace System::Collections::Generic {
@@ -32,14 +32,14 @@ public:
   // Declarations
   static inline ::System::Net::Http::Headers::TransferCodingWithQualityHeaderValue* New_ctor();
 
-  /// @brief Method TryParse, addr 0x6549e5c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method TryParse, addr 0x65310d4, size 0xb4, virtual false, abstract: false, final false
   static inline bool TryParse(::StringW input, int32_t minimalCount, ::by_ref<::System::Collections::Generic::List_1<::System::Net::Http::Headers::TransferCodingWithQualityHeaderValue*>*> result);
 
-  /// @brief Method TryParseElement, addr 0x6549f10, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method TryParseElement, addr 0x6531188, size 0x154, virtual false, abstract: false, final false
   static inline bool TryParseElement(::System::Net::Http::Headers::Lexer* lexer, ::by_ref<::System::Net::Http::Headers::TransferCodingWithQualityHeaderValue*> parsedValue,
                                      ::by_ref<::System::Net::Http::Headers::Token> t);
 
-  /// @brief Method .ctor, addr 0x6549e58, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65310d0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -57,7 +57,7 @@ public:
   TransferCodingWithQualityHeaderValue(TransferCodingWithQualityHeaderValue const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21061 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21059 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

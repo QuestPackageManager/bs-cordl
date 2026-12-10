@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UnifiedRayTracing/UnifiedRayTracingException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
 #include "UnityEngine/Rendering/UnifiedRayTracing/zzzz__UnifiedRayTracingError_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UnifiedRayTracingException)
 namespace UnityEngine::Rendering::UnifiedRayTracing {
 struct UnifiedRayTracingError;
@@ -38,15 +38,15 @@ public:
 
   constexpr void __cordl_internal_set__errorCode_k__BackingField(::UnityEngine::Rendering::UnifiedRayTracing::UnifiedRayTracingError value);
 
-  /// @brief Method .ctor, addr 0x6e4c1cc, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e33444, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::UnityEngine::Rendering::UnifiedRayTracing::UnifiedRayTracingError errorCode);
 
   /// [CompilerGenerated]
-  /// @brief Method get_errorCode, addr 0x6e4c240, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_errorCode, addr 0x6e334b8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::UnifiedRayTracing::UnifiedRayTracingError get_errorCode();
 
   /// [CompilerGenerated]
-  /// @brief Method set_errorCode, addr 0x6e4c248, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_errorCode, addr 0x6e334c0, size 0x8, virtual false, abstract: false, final false
   inline void set_errorCode(::UnityEngine::Rendering::UnifiedRayTracing::UnifiedRayTracingError value);
 
 protected:
@@ -64,7 +64,7 @@ public:
   UnifiedRayTracingException(UnifiedRayTracingException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20567 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20565 };
 
   /// [CompilerGenerated]
   /// @brief Field <errorCode>k__BackingField, offset: 0x8c, size: 0x4, def value: None

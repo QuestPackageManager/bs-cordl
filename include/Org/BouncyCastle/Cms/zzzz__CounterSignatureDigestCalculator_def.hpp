@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cms/CounterSignatureDigestCalculator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CounterSignatureDigestCalculator)
 namespace Org::BouncyCastle::Cms {
@@ -34,7 +34,7 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Cms::IDigestCalculator"
   constexpr operator ::Org::BouncyCastle::Cms::IDigestCalculator*() noexcept;
 
-  /// @brief Method GetDigest, addr 0x397b354, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method GetDigest, addr 0x3965b6c, size 0xb0, virtual true, abstract: false, final true
   inline ::ArrayW<uint8_t> GetDigest();
 
   static inline ::Org::BouncyCastle::Cms::CounterSignatureDigestCalculator* New_ctor(::StringW alg, ::ArrayW<uint8_t> data);
@@ -51,7 +51,7 @@ public:
 
   constexpr void __cordl_internal_set_data(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x397b34c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3965b64, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW alg, ::ArrayW<uint8_t> data);
 
   /// @brief Convert to "::Org::BouncyCastle::Cms::IDigestCalculator"

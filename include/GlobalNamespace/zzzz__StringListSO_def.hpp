@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/StringListSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(StringListSO)
 namespace System::Collections::Generic {
 template <typename T> class IReadOnlyList_1;
@@ -37,10 +37,10 @@ public:
 
   constexpr void __cordl_internal_set__strings(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x35d8034, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c284c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_strings, addr 0x35d802c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_strings, addr 0x35c2844, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::StringW>* get_strings();
 
 protected:
@@ -58,7 +58,7 @@ public:
   StringListSO(StringListSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21419 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21417 };
 
   /// [SerializeField]
   /// @brief Field _strings, offset: 0x18, size: 0x8, def value: None

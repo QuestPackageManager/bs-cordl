@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/AvatarCore/AvatarController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/AvatarCore/zzzz__AvatarDisplayContext_def.hpp"
@@ -66,11 +66,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x3513798, size 0x54c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x3506fa0, size 0x54c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x3513e34, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x350763c, size 0x8, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -89,7 +89,7 @@ public:
                                                          ::System::Runtime::CompilerServices::TaskAwaiter_1<::UnityW<::BeatSaber::AvatarCore::Avatar>> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22415 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22331 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -167,25 +167,25 @@ public:
 
   __declspec(property(get = get_avatar)) ::UnityW<::BeatSaber::AvatarCore::Avatar> avatar;
 
-  /// @brief Method DisplayAvatar, addr 0x35133a8, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method DisplayAvatar, addr 0x3506bb0, size 0x194, virtual false, abstract: false, final false
   inline void DisplayAvatar(::BeatSaber::AvatarCore::Avatar* avatar, uint32_t avatarSystemHash);
 
-  /// @brief Method HandleVisualDataDidChange, addr 0x3513790, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleVisualDataDidChange, addr 0x3506f98, size 0x4, virtual false, abstract: false, final false
   inline void HandleVisualDataDidChange(::GlobalNamespace::MultiplayerAvatarsData visualData);
 
   /// [AsyncStateMachine(typeof(BeatSaber.AvatarCore.AvatarController::<LoadAndDisplayAvatar>d__14))]
-  /// @brief Method LoadAndDisplayAvatar, addr 0x35131cc, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method LoadAndDisplayAvatar, addr 0x35069d4, size 0xa0, virtual false, abstract: false, final false
   inline void LoadAndDisplayAvatar();
 
   static inline ::BeatSaber::AvatarCore::AvatarController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x351326c, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x3506a74, size 0x13c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method ResolveAvatarSystemHash, addr 0x351353c, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method ResolveAvatarSystemHash, addr 0x3506d44, size 0x1d8, virtual false, abstract: false, final false
   inline uint32_t ResolveAvatarSystemHash();
 
-  /// @brief Method Start, addr 0x35130cc, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x35068d4, size 0x100, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::BeatSaber::AvatarCore::Avatar> const& __cordl_internal_get__avatar() const;
@@ -248,10 +248,10 @@ public:
 
   constexpr void __cordl_internal_set__visualDataProvider(::BeatSaber::AvatarCore::IAvatarVisualDataProvider* value);
 
-  /// @brief Method .ctor, addr 0x3513794, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3506f9c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_avatar, addr 0x35130c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_avatar, addr 0x35068cc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::BeatSaber::AvatarCore::Avatar> get_avatar();
 
 protected:
@@ -269,7 +269,7 @@ public:
   AvatarController(AvatarController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22416 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22332 };
 
   /// [SerializeField]
   /// @brief Field _parentingTransform, offset: 0x20, size: 0x8, def value: None

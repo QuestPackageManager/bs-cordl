@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Messaging/ConstructionCallDictionary.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Remoting/Messaging/zzzz__MessageDictionary_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ConstructionCallDictionary)
 namespace System::Runtime::Remoting::Activation {
 class IConstructionCallMessage;
@@ -30,15 +30,15 @@ public:
   /// @brief Field InternalKeys, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_InternalKeys, put = setStaticF_InternalKeys)) ::ArrayW<::StringW> InternalKeys;
 
-  /// @brief Method GetMethodProperty, addr 0x5f98ea0, size 0x3d8, virtual true, abstract: false, final false
+  /// @brief Method GetMethodProperty, addr 0x5f8010c, size 0x3d8, virtual true, abstract: false, final false
   inline ::System::Object* GetMethodProperty(::StringW key);
 
   static inline ::System::Runtime::Remoting::Messaging::ConstructionCallDictionary* New_ctor(::System::Runtime::Remoting::Activation::IConstructionCallMessage* message);
 
-  /// @brief Method SetMethodProperty, addr 0x5f99824, size 0x270, virtual true, abstract: false, final false
+  /// @brief Method SetMethodProperty, addr 0x5f80a90, size 0x270, virtual true, abstract: false, final false
   inline void SetMethodProperty(::StringW key, ::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x5f97f3c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f7f1a8, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Remoting::Activation::IConstructionCallMessage* message);
 
   static inline ::ArrayW<::StringW> getStaticF_InternalKeys();

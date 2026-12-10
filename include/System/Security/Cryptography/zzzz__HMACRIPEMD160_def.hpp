@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/HMACRIPEMD160.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__HMAC_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(HMACRIPEMD160)
 // Forward declare root types
@@ -26,10 +26,10 @@ public:
 
   static inline ::System::Security::Cryptography::HMACRIPEMD160* New_ctor(::ArrayW<uint8_t> key);
 
-  /// @brief Method .ctor, addr 0x5f505f0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f3785c, size 0x24, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5f50614, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f37880, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> key);
 
 protected:

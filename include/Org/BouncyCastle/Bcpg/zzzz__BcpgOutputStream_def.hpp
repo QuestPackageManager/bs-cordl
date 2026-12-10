@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/BcpgOutputStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Utilities/IO/zzzz__BaseOutputStream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BcpgOutputStream)
 namespace Org::BouncyCastle::Bcpg {
@@ -48,13 +48,13 @@ public:
   /// @brief Field partialPower, offset 0x44, size 0x4
   __declspec(property(get = __cordl_internal_get_partialPower, put = __cordl_internal_set_partialPower)) int32_t partialPower;
 
-  /// @brief Method Close, addr 0x394d00c, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x3937824, size 0xa4, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method Finish, addr 0x394cfcc, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method Finish, addr 0x39377e4, size 0x40, virtual false, abstract: false, final false
   inline void Finish();
 
-  /// @brief Method Flush, addr 0x394cfac, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x39377c4, size 0x20, virtual true, abstract: false, final false
   inline void Flush();
 
   static inline ::Org::BouncyCastle::Bcpg::BcpgOutputStream* New_ctor(::System::IO::Stream* outStr);
@@ -67,49 +67,49 @@ public:
 
   static inline ::Org::BouncyCastle::Bcpg::BcpgOutputStream* New_ctor(::System::IO::Stream* outStr, ::Org::BouncyCastle::Bcpg::PacketTag tag, int64_t length, bool oldFormat);
 
-  /// @brief Method PartialFlush, addr 0x394ca4c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method PartialFlush, addr 0x3937264, size 0x80, virtual false, abstract: false, final false
   inline void PartialFlush(bool isLast);
 
-  /// @brief Method Wrap, addr 0x394c410, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Wrap, addr 0x3936c28, size 0x8c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Bcpg::BcpgOutputStream* Wrap(::System::IO::Stream* outStr);
 
-  /// @brief Method Write, addr 0x394cc64, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x393747c, size 0x2c, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method WriteByte, addr 0x394cc38, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x3937450, size 0x2c, virtual true, abstract: false, final false
   inline void WriteByte(uint8_t value);
 
-  /// @brief Method WriteHeader, addr 0x394c528, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method WriteHeader, addr 0x3936d40, size 0x154, virtual false, abstract: false, final false
   inline void WriteHeader(::Org::BouncyCastle::Bcpg::PacketTag tag, bool oldPackets, bool partial, int64_t bodyLen);
 
-  /// @brief Method WriteInt, addr 0x394cd28, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method WriteInt, addr 0x3937540, size 0xb8, virtual true, abstract: false, final false
   inline void WriteInt(int32_t n);
 
-  /// @brief Method WriteLong, addr 0x394cde0, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method WriteLong, addr 0x39375f8, size 0xf8, virtual true, abstract: false, final false
   inline void WriteLong(int64_t n);
 
-  /// @brief Method WriteNewPacketLength, addr 0x394c968, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method WriteNewPacketLength, addr 0x3937180, size 0xe4, virtual false, abstract: false, final false
   inline void WriteNewPacketLength(int64_t bodyLen);
 
-  /// @brief Method WriteObject, addr 0x394c3e8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method WriteObject, addr 0x3936c00, size 0x24, virtual false, abstract: false, final false
   inline void WriteObject(::Org::BouncyCastle::Bcpg::BcpgObject* bcpgObject);
 
-  /// @brief Method WriteObjects, addr 0x394cf44, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method WriteObjects, addr 0x393775c, size 0x68, virtual false, abstract: false, final false
   inline void WriteObjects(/* [ParamArray] */ ::ArrayW<::Org::BouncyCastle::Bcpg::BcpgObject*> v);
 
-  /// @brief Method WritePacket, addr 0x394ced8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method WritePacket, addr 0x39376f0, size 0x24, virtual false, abstract: false, final false
   inline void WritePacket(::Org::BouncyCastle::Bcpg::ContainedPacket* p);
 
-  /// @brief Method WritePacket, addr 0x394cefc, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method WritePacket, addr 0x3937714, size 0x48, virtual false, abstract: false, final false
   inline void WritePacket(::Org::BouncyCastle::Bcpg::PacketTag tag, ::ArrayW<uint8_t> body, bool oldFormat);
 
-  /// @brief Method WritePartial, addr 0x394cacc, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method WritePartial, addr 0x39372e4, size 0x68, virtual false, abstract: false, final false
   inline void WritePartial(uint8_t b);
 
-  /// @brief Method WritePartial, addr 0x394cb34, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method WritePartial, addr 0x393734c, size 0x104, virtual false, abstract: false, final false
   inline void WritePartial(::ArrayW<uint8_t> buffer, int32_t off, int32_t len);
 
-  /// @brief Method WriteShort, addr 0x394cc90, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method WriteShort, addr 0x39374a8, size 0x98, virtual true, abstract: false, final false
   inline void WriteShort(int16_t n);
 
   constexpr ::System::IO::Stream* const& __cordl_internal_get_outStr() const;
@@ -142,19 +142,19 @@ public:
 
   constexpr void __cordl_internal_set_partialPower(int32_t value);
 
-  /// @brief Method .ctor, addr 0x394c374, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3936b8c, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* outStr);
 
-  /// @brief Method .ctor, addr 0x394c49c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3936cb4, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* outStr, ::Org::BouncyCastle::Bcpg::PacketTag tag);
 
-  /// @brief Method .ctor, addr 0x394c844, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x393705c, size 0x124, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* outStr, ::Org::BouncyCastle::Bcpg::PacketTag tag, ::ArrayW<uint8_t> buffer);
 
-  /// @brief Method .ctor, addr 0x394c7ac, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3936fc4, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* outStr, ::Org::BouncyCastle::Bcpg::PacketTag tag, int64_t length);
 
-  /// @brief Method .ctor, addr 0x394c67c, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3936e94, size 0x130, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* outStr, ::Org::BouncyCastle::Bcpg::PacketTag tag, int64_t length, bool oldFormat);
 
 protected:

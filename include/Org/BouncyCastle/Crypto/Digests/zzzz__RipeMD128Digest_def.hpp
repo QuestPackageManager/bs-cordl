@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Digests/RipeMD128Digest.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Crypto/Digests/zzzz__GeneralDigest_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RipeMD128Digest)
 namespace Org::BouncyCastle::Utilities {
@@ -45,77 +45,77 @@ public:
   /// @brief Field xOff, offset 0x40, size 0x4
   __declspec(property(get = __cordl_internal_get_xOff, put = __cordl_internal_set_xOff)) int32_t xOff;
 
-  /// @brief Method Copy, addr 0x39a4f1c, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method Copy, addr 0x398f734, size 0x5c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Utilities::IMemoable* Copy();
 
-  /// @brief Method CopyIn, addr 0x39a3b90, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method CopyIn, addr 0x398e3a8, size 0x5c, virtual false, abstract: false, final false
   inline void CopyIn(::Org::BouncyCastle::Crypto::Digests::RipeMD128Digest* t);
 
-  /// @brief Method DoFinal, addr 0x39a3de0, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method DoFinal, addr 0x398e5f8, size 0x80, virtual true, abstract: false, final false
   inline int32_t DoFinal(::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method F1, addr 0x39a3ef8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method F1, addr 0x398e710, size 0x1c, virtual false, abstract: false, final false
   inline int32_t F1(int32_t a, int32_t b, int32_t c, int32_t d, int32_t x, int32_t s);
 
-  /// @brief Method F1, addr 0x39a3ec0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method F1, addr 0x398e6d8, size 0xc, virtual false, abstract: false, final false
   inline int32_t F1(int32_t x, int32_t y, int32_t z);
 
-  /// @brief Method F2, addr 0x39a3f14, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method F2, addr 0x398e72c, size 0x2c, virtual false, abstract: false, final false
   inline int32_t F2(int32_t a, int32_t b, int32_t c, int32_t d, int32_t x, int32_t s);
 
-  /// @brief Method F2, addr 0x39a3ecc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method F2, addr 0x398e6e4, size 0x10, virtual false, abstract: false, final false
   inline int32_t F2(int32_t x, int32_t y, int32_t z);
 
-  /// @brief Method F3, addr 0x39a3f40, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method F3, addr 0x398e758, size 0x28, virtual false, abstract: false, final false
   inline int32_t F3(int32_t a, int32_t b, int32_t c, int32_t d, int32_t x, int32_t s);
 
-  /// @brief Method F3, addr 0x39a3edc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method F3, addr 0x398e6f4, size 0xc, virtual false, abstract: false, final false
   inline int32_t F3(int32_t x, int32_t y, int32_t z);
 
-  /// @brief Method F4, addr 0x39a3f68, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method F4, addr 0x398e780, size 0x2c, virtual false, abstract: false, final false
   inline int32_t F4(int32_t a, int32_t b, int32_t c, int32_t d, int32_t x, int32_t s);
 
-  /// @brief Method F4, addr 0x39a3ee8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method F4, addr 0x398e700, size 0x10, virtual false, abstract: false, final false
   inline int32_t F4(int32_t x, int32_t y, int32_t z);
 
-  /// @brief Method FF1, addr 0x39a3f94, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method FF1, addr 0x398e7ac, size 0x1c, virtual false, abstract: false, final false
   inline int32_t FF1(int32_t a, int32_t b, int32_t c, int32_t d, int32_t x, int32_t s);
 
-  /// @brief Method FF2, addr 0x39a3fb0, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method FF2, addr 0x398e7c8, size 0x2c, virtual false, abstract: false, final false
   inline int32_t FF2(int32_t a, int32_t b, int32_t c, int32_t d, int32_t x, int32_t s);
 
-  /// @brief Method FF3, addr 0x39a3fdc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method FF3, addr 0x398e7f4, size 0x28, virtual false, abstract: false, final false
   inline int32_t FF3(int32_t a, int32_t b, int32_t c, int32_t d, int32_t x, int32_t s);
 
-  /// @brief Method FF4, addr 0x39a4004, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method FF4, addr 0x398e81c, size 0x2c, virtual false, abstract: false, final false
   inline int32_t FF4(int32_t a, int32_t b, int32_t c, int32_t d, int32_t x, int32_t s);
 
-  /// @brief Method GetDigestSize, addr 0x39a3c30, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetDigestSize, addr 0x398e448, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetDigestSize();
 
   static inline ::Org::BouncyCastle::Crypto::Digests::RipeMD128Digest* New_ctor();
 
   static inline ::Org::BouncyCastle::Crypto::Digests::RipeMD128Digest* New_ctor(::Org::BouncyCastle::Crypto::Digests::RipeMD128Digest* t);
 
-  /// @brief Method ProcessBlock, addr 0x39a4030, size 0xeec, virtual true, abstract: false, final false
+  /// @brief Method ProcessBlock, addr 0x398e848, size 0xeec, virtual true, abstract: false, final false
   inline void ProcessBlock();
 
-  /// @brief Method ProcessLength, addr 0x39a3cf4, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method ProcessLength, addr 0x398e50c, size 0x6c, virtual true, abstract: false, final false
   inline void ProcessLength(int64_t bitLength);
 
-  /// @brief Method ProcessWord, addr 0x39a3c38, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method ProcessWord, addr 0x398e450, size 0xbc, virtual true, abstract: false, final false
   inline void ProcessWord(::ArrayW<uint8_t> input, int32_t inOff);
 
-  /// @brief Method RL, addr 0x39a3eb4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method RL, addr 0x398e6cc, size 0xc, virtual false, abstract: false, final false
   inline int32_t RL(int32_t x, int32_t n);
 
-  /// @brief Method Reset, addr 0x39a3e60, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x398e678, size 0x54, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Reset, addr 0x39a4f78, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x398f790, size 0x90, virtual true, abstract: false, final false
   inline void Reset(::Org::BouncyCastle::Utilities::IMemoable* other);
 
-  /// @brief Method UnpackWord, addr 0x39a3d60, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method UnpackWord, addr 0x398e578, size 0x80, virtual false, abstract: false, final false
   inline void UnpackWord(int32_t word, ::ArrayW<uint8_t> outBytes, int32_t outOff);
 
   constexpr int32_t const& __cordl_internal_get_H0() const;
@@ -154,13 +154,13 @@ public:
 
   constexpr void __cordl_internal_set_xOff(int32_t value);
 
-  /// @brief Method .ctor, addr 0x39a3aa8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x398e2c0, size 0x70, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x39a3b18, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x398e330, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Digests::RipeMD128Digest* t);
 
-  /// @brief Method get_AlgorithmName, addr 0x39a3bec, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x398e404, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
 protected:

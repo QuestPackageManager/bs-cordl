@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/DigestSession.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__DateTime_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DigestSession)
 namespace System::Net {
@@ -78,24 +78,24 @@ public:
   /// @brief Field rng, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_rng, put = setStaticF_rng)) ::System::Security::Cryptography::RandomNumberGenerator* rng;
 
-  /// @brief Method Authenticate, addr 0x6890030, size 0x6a4, virtual false, abstract: false, final false
+  /// @brief Method Authenticate, addr 0x68772a8, size 0x6a4, virtual false, abstract: false, final false
   inline ::System::Net::Authorization* Authenticate(::System::Net::WebRequest* webRequest, ::System::Net::ICredentials* credentials);
 
-  /// @brief Method HA1, addr 0x688fc08, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method HA1, addr 0x6876e80, size 0x170, virtual false, abstract: false, final false
   inline ::StringW HA1(::StringW username, ::StringW password);
 
-  /// @brief Method HA2, addr 0x688fd78, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method HA2, addr 0x6876ff0, size 0x104, virtual false, abstract: false, final false
   inline ::StringW HA2(::System::Net::HttpWebRequest* webRequest);
 
-  /// @brief Method HashToHexString, addr 0x688fa9c, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method HashToHexString, addr 0x6876d14, size 0x16c, virtual false, abstract: false, final false
   inline ::StringW HashToHexString(::StringW toBeHashed);
 
   static inline ::System::Net::DigestSession* New_ctor();
 
-  /// @brief Method Parse, addr 0x688f9b8, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x6876c30, size 0xe4, virtual false, abstract: false, final false
   inline bool Parse(::StringW challenge);
 
-  /// @brief Method Response, addr 0x688fe7c, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method Response, addr 0x68770f4, size 0x1b4, virtual false, abstract: false, final false
   inline ::StringW Response(::StringW username, ::StringW password, ::System::Net::HttpWebRequest* webRequest);
 
   constexpr ::StringW const& __cordl_internal_get__cnonce() const;
@@ -128,30 +128,30 @@ public:
 
   constexpr void __cordl_internal_set_parser(::System::Net::DigestHeaderParser* value);
 
-  /// @brief Method .ctor, addr 0x688f7ec, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6876a64, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Security::Cryptography::RandomNumberGenerator* getStaticF_rng();
 
-  /// @brief Method get_Algorithm, addr 0x688f854, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_Algorithm, addr 0x6876acc, size 0x14, virtual false, abstract: false, final false
   inline ::StringW get_Algorithm();
 
-  /// @brief Method get_CNonce, addr 0x688f8b8, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method get_CNonce, addr 0x6876b30, size 0x100, virtual false, abstract: false, final false
   inline ::StringW get_CNonce();
 
-  /// @brief Method get_LastUse, addr 0x68906d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LastUse, addr 0x687794c, size 0x8, virtual false, abstract: false, final false
   inline ::System::DateTime get_LastUse();
 
-  /// @brief Method get_Nonce, addr 0x688f87c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_Nonce, addr 0x6876af4, size 0x14, virtual false, abstract: false, final false
   inline ::StringW get_Nonce();
 
-  /// @brief Method get_Opaque, addr 0x688f890, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_Opaque, addr 0x6876b08, size 0x14, virtual false, abstract: false, final false
   inline ::StringW get_Opaque();
 
-  /// @brief Method get_QOP, addr 0x688f8a4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_QOP, addr 0x6876b1c, size 0x14, virtual false, abstract: false, final false
   inline ::StringW get_QOP();
 
-  /// @brief Method get_Realm, addr 0x688f868, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_Realm, addr 0x6876ae0, size 0x14, virtual false, abstract: false, final false
   inline ::StringW get_Realm();
 
   static inline void setStaticF_rng(::System::Security::Cryptography::RandomNumberGenerator* value);
@@ -171,7 +171,7 @@ public:
   DigestSession(DigestSession const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12525 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12523 };
 
   /// @brief Field lastUse, offset: 0x10, size: 0x8, def value: None
   ::System::DateTime ___lastUse;

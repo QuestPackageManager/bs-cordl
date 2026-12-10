@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/GPUDrivenRendererDataCallback.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -37,13 +37,13 @@ namespace UnityEngine::Rendering {
 class CORDL_TYPE GPUDrivenRendererDataCallback : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x6fc6dcc, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6fae050, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::GPUDrivenRendererGroupData const> rendererData,
                      ::System::Collections::Generic::IList_1<::UnityW<::UnityEngine::Mesh>>* meshes, ::System::Collections::Generic::IList_1<::UnityW<::UnityEngine::Material>>* materials);
 
   static inline ::UnityEngine::Rendering::GPUDrivenRendererDataCallback* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6fc6d4c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fadfd0, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -61,7 +61,7 @@ public:
   GPUDrivenRendererDataCallback(GPUDrivenRendererDataCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10489 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10487 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

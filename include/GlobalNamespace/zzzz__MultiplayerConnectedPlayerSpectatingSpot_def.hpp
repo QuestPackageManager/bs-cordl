@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerConnectedPlayerSpectatingSpot.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MultiplayerConnectedPlayerSpectatingSpot)
 namespace GlobalNamespace {
 class IBeatSaberConnectedPlayer;
@@ -79,27 +79,27 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IMultiplayerSpectatingSpot"
   constexpr operator ::GlobalNamespace::IMultiplayerSpectatingSpot*() noexcept;
 
-  /// @brief Method HandlePlayerDisconnected, addr 0x5e425a0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandlePlayerDisconnected, addr 0x5e29710, size 0x4, virtual false, abstract: false, final false
   inline void HandlePlayerDisconnected(::GlobalNamespace::IConnectedPlayer* connectedPlayer);
 
-  /// @brief Method HandlePlayerStateChanged, addr 0x5e4259c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandlePlayerStateChanged, addr 0x5e2970c, size 0x4, virtual false, abstract: false, final false
   inline void HandlePlayerStateChanged(::GlobalNamespace::IConnectedPlayer* connectedPlayer);
 
-  /// @brief Method IMultiplayerSpectatingSpot.get_transform, addr 0x5e425a8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method IMultiplayerSpectatingSpot.get_transform, addr 0x5e29718, size 0x8, virtual true, abstract: false, final true
   inline ::UnityW<::UnityEngine::Transform> IMultiplayerSpectatingSpot_get_transform();
 
   static inline ::GlobalNamespace::MultiplayerConnectedPlayerSpectatingSpot* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e4225c, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e293cc, size 0x1ac, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method ReloadBasedOnPlayerCurrentState, addr 0x5e42428, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method ReloadBasedOnPlayerCurrentState, addr 0x5e29598, size 0x174, virtual false, abstract: false, final false
   inline void ReloadBasedOnPlayerCurrentState(::GlobalNamespace::IConnectedPlayer* connectedPlayer);
 
-  /// @brief Method SetIsObserved, addr 0x5e42408, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method SetIsObserved, addr 0x5e29578, size 0x20, virtual true, abstract: false, final true
   inline void SetIsObserved(bool isObserved);
 
-  /// @brief Method Start, addr 0x5e41ef4, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e29064, size 0x1f4, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::GlobalNamespace::IBeatSaberConnectedPlayer* const& __cordl_internal_get__connectedPlayer() const;
@@ -144,40 +144,40 @@ public:
 
   constexpr void __cordl_internal_set_isObservedChangedEvent(::System::Action_1<bool>* value);
 
-  /// @brief Method .ctor, addr 0x5e425a4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e29714, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_hasBeenRemovedEvent, addr 0x5e41b34, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_hasBeenRemovedEvent, addr 0x5e28ca4, size 0xc0, virtual true, abstract: false, final true
   inline void add_hasBeenRemovedEvent(::System::Action_1<::GlobalNamespace::IMultiplayerSpectatingSpot*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_isObservedChangedEvent, addr 0x5e41cb4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_isObservedChangedEvent, addr 0x5e28e24, size 0xc0, virtual false, abstract: false, final false
   inline void add_isObservedChangedEvent(::System::Action_1<bool>* value);
 
-  /// @brief Method get_isMain, addr 0x5e41eec, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isMain, addr 0x5e2905c, size 0x8, virtual true, abstract: false, final true
   inline bool get_isMain();
 
   /// [CompilerGenerated]
-  /// @brief Method get_observable, addr 0x5e41e34, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_observable, addr 0x5e28fa4, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::IMultiplayerObservable* get_observable();
 
-  /// @brief Method get_spotName, addr 0x5e41e44, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_spotName, addr 0x5e28fb4, size 0xa8, virtual true, abstract: false, final true
   inline ::StringW get_spotName();
 
   /// @brief Convert to "::GlobalNamespace::IMultiplayerSpectatingSpot"
   constexpr ::GlobalNamespace::IMultiplayerSpectatingSpot* i___GlobalNamespace__IMultiplayerSpectatingSpot() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_hasBeenRemovedEvent, addr 0x5e41bf4, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_hasBeenRemovedEvent, addr 0x5e28d64, size 0xc0, virtual true, abstract: false, final true
   inline void remove_hasBeenRemovedEvent(::System::Action_1<::GlobalNamespace::IMultiplayerSpectatingSpot*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_isObservedChangedEvent, addr 0x5e41d74, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_isObservedChangedEvent, addr 0x5e28ee4, size 0xc0, virtual false, abstract: false, final false
   inline void remove_isObservedChangedEvent(::System::Action_1<bool>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_observable, addr 0x5e41e3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_observable, addr 0x5e28fac, size 0x8, virtual false, abstract: false, final false
   inline void set_observable(::GlobalNamespace::IMultiplayerObservable* value);
 
 protected:

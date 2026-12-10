@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/X509Certificates/X509KeyUsageExtension.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/X509Certificates/zzzz__X509Extension_def.hpp"
 #include "System/Security/Cryptography/X509Certificates/zzzz__X509KeyUsageFlags_def.hpp"
 #include "System/Security/Cryptography/zzzz__AsnDecodeStatus_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509KeyUsageExtension)
 namespace System::Security::Cryptography::X509Certificates {
@@ -41,16 +41,16 @@ public:
   /// @brief Field _status, offset 0x28, size 0x4
   __declspec(property(get = __cordl_internal_get__status, put = __cordl_internal_set__status)) ::System::Security::Cryptography::AsnDecodeStatus _status;
 
-  /// @brief Method CopyFrom, addr 0x6816f0c, size 0x1c4, virtual true, abstract: false, final false
+  /// @brief Method CopyFrom, addr 0x67fe184, size 0x1c4, virtual true, abstract: false, final false
   inline void CopyFrom(::System::Security::Cryptography::AsnEncodedData* asnEncodedData);
 
-  /// @brief Method Decode, addr 0x6816acc, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method Decode, addr 0x67fdd44, size 0x1b0, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::AsnDecodeStatus Decode(::ArrayW<uint8_t> extension);
 
-  /// @brief Method Encode, addr 0x6816d54, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x67fdfcc, size 0x154, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> Encode();
 
-  /// @brief Method GetValidFlags, addr 0x6816d44, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetValidFlags, addr 0x67fdfbc, size 0x10, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509KeyUsageFlags GetValidFlags(::System::Security::Cryptography::X509Certificates::X509KeyUsageFlags flags);
 
   static inline ::System::Security::Cryptography::X509Certificates::X509KeyUsageExtension* New_ctor();
@@ -59,7 +59,7 @@ public:
 
   static inline ::System::Security::Cryptography::X509Certificates::X509KeyUsageExtension* New_ctor(::System::Security::Cryptography::X509Certificates::X509KeyUsageFlags keyUsages, bool critical);
 
-  /// @brief Method ToString, addr 0x68170d0, size 0x59c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x67fe348, size 0x59c, virtual true, abstract: false, final false
   inline ::StringW ToString(bool multiLine);
 
   constexpr ::System::Security::Cryptography::X509Certificates::X509KeyUsageFlags const& __cordl_internal_get__keyUsages() const;
@@ -74,16 +74,16 @@ public:
 
   constexpr void __cordl_internal_set__status(::System::Security::Cryptography::AsnDecodeStatus value);
 
-  /// @brief Method .ctor, addr 0x6816980, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67fdbf8, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6816a0c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67fdc84, size 0xc0, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::AsnEncodedData* encodedKeyUsage, bool critical);
 
-  /// @brief Method .ctor, addr 0x6816c7c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67fdef4, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::X509Certificates::X509KeyUsageFlags keyUsages, bool critical);
 
-  /// @brief Method get_KeyUsages, addr 0x6816ea8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_KeyUsages, addr 0x67fe120, size 0x64, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509KeyUsageFlags get_KeyUsages();
 
 protected:
@@ -101,7 +101,7 @@ public:
   X509KeyUsageExtension(X509KeyUsageExtension const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12154 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12152 };
 
   /// @brief Field all value: I32(33023)
   static ::System::Security::Cryptography::X509Certificates::X509KeyUsageFlags const all;

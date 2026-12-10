@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FloatTextureProcessor3DMaterialSwitchEffectTarget.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FloatFxGroupEffectTarget_def.hpp"
 #include "GlobalNamespace/zzzz__GridElementController_def.hpp"
 #include "UnityEngine/zzzz__Material_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(FloatTextureProcessor3DMaterialSwitchEffectTarget)
@@ -41,24 +41,24 @@ public:
   /// @brief Field _valueBounds, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__valueBounds, put = __cordl_internal_set__valueBounds)) ::UnityEngine::Vector2 _valueBounds;
 
-  /// @brief Method LateUpdate, addr 0x5deef28, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x5dd6098, size 0x4, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::GlobalNamespace::FloatTextureProcessor3DMaterialSwitchEffectTarget* New_ctor();
 
-  /// @brief Method OnValidate, addr 0x5deee7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x5dd5fec, size 0x4, virtual false, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method SetFloat, addr 0x5deed54, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method SetFloat, addr 0x5dd5ec4, size 0x124, virtual false, abstract: false, final false
   inline void SetFloat(float_t value);
 
-  /// @brief Method SetMaterialsIfNeeded, addr 0x5deee80, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method SetMaterialsIfNeeded, addr 0x5dd5ff0, size 0xa8, virtual false, abstract: false, final false
   inline void SetMaterialsIfNeeded();
 
-  /// @brief Method SetValue, addr 0x5deed50, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x5dd5ec0, size 0x4, virtual true, abstract: false, final false
   inline void SetValue(int32_t groupId, int32_t elementId, float_t value);
 
-  /// @brief Method TriggerValue, addr 0x5deee78, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method TriggerValue, addr 0x5dd5fe8, size 0x4, virtual true, abstract: false, final false
   inline void TriggerValue(int32_t groupId, int32_t elementId, float_t value);
 
   constexpr ::ArrayW<::UnityW<::GlobalNamespace::GridElementController>> const& __cordl_internal_get__gridElementControllers() const;
@@ -91,7 +91,7 @@ public:
 
   constexpr void __cordl_internal_set__valueBounds(::UnityEngine::Vector2 value);
 
-  /// @brief Method .ctor, addr 0x5deef2c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd609c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Pkix/PkixCertPathValidatorException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Security/zzzz__GeneralSecurityException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PkixCertPathValidatorException)
 namespace Org::BouncyCastle::Pkix {
@@ -68,25 +68,25 @@ public:
 
   constexpr void __cordl_internal_set_index(int32_t value);
 
-  /// @brief Method .ctor, addr 0x3883f08, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x386e720, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x3883f14, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x386e72c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x3870350, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x385ab68, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* cause);
 
-  /// @brief Method .ctor, addr 0x3879e48, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3864660, size 0x194, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* cause, ::Org::BouncyCastle::Pkix::PkixCertPath* certPath, int32_t index);
 
-  /// @brief Method get_CertPath, addr 0x3883f54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CertPath, addr 0x386e76c, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Pkix::PkixCertPath* get_CertPath();
 
-  /// @brief Method get_Index, addr 0x3883f5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Index, addr 0x386e774, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Index();
 
-  /// @brief Method get_Message, addr 0x3883f20, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method get_Message, addr 0x386e738, size 0x34, virtual true, abstract: false, final false
   inline ::StringW get_Message();
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UxmlUnsignedLongAttributeDescription.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TypedUxmlAttributeDescription_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(UxmlUnsignedLongAttributeDescription)
 namespace System {
@@ -48,10 +48,10 @@ public:
 
   static inline ::UnityEngine::UIElements::UxmlUnsignedLongAttributeDescription___c* New_ctor();
 
-  /// @brief Method <GetValueFromBag>b__3_0, addr 0x7184004, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method <GetValueFromBag>b__3_0, addr 0x716b288, size 0x40, virtual false, abstract: false, final false
   inline uint64_t _GetValueFromBag_b__3_0(::StringW s, uint64_t l);
 
-  /// @brief Method .ctor, addr 0x7184000, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x716b284, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::UxmlUnsignedLongAttributeDescription___c* getStaticF___9();
@@ -94,15 +94,15 @@ public:
   // Declarations
   using __c = ::UnityEngine::UIElements::UxmlUnsignedLongAttributeDescription___c;
 
-  /// @brief Method ConvertValueToUlong, addr 0x7183f70, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ConvertValueToUlong, addr 0x716b1f4, size 0x3c, virtual false, abstract: false, final false
   static inline uint64_t ConvertValueToUlong(::StringW v, uint64_t defaultValue);
 
-  /// @brief Method GetValueFromBag, addr 0x7183df8, size 0x178, virtual true, abstract: false, final false
+  /// @brief Method GetValueFromBag, addr 0x716b07c, size 0x178, virtual true, abstract: false, final false
   inline uint64_t GetValueFromBag(::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::UxmlUnsignedLongAttributeDescription* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7183d5c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x716afe0, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

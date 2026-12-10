@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/IO/EnumerationOptions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__FileAttributes_def.hpp"
@@ -77,7 +77,7 @@ public:
   __declspec(property(get = __cordl_internal_get__ReturnSpecialDirectories_k__BackingField,
                       put = __cordl_internal_set__ReturnSpecialDirectories_k__BackingField)) bool _ReturnSpecialDirectories_k__BackingField;
 
-  /// @brief Method FromSearchOption, addr 0x605be64, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method FromSearchOption, addr 0x60430d0, size 0x15c, virtual false, abstract: false, final false
   static inline ::System::IO::EnumerationOptions* FromSearchOption(::System::IO::SearchOption searchOption);
 
   static inline ::System::IO::EnumerationOptions* New_ctor();
@@ -118,7 +118,7 @@ public:
 
   constexpr void __cordl_internal_set__ReturnSpecialDirectories_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x605c504, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6043770, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::IO::EnumerationOptions* getStaticF__CompatibleRecursive_k__BackingField();
@@ -128,39 +128,39 @@ public:
   static inline ::System::IO::EnumerationOptions* getStaticF__Default_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_AttributesToSkip, addr 0x605c538, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AttributesToSkip, addr 0x60437a4, size 0x8, virtual false, abstract: false, final false
   inline ::System::IO::FileAttributes get_AttributesToSkip();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Compatible, addr 0x605c3f0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Compatible, addr 0x604365c, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::IO::EnumerationOptions* get_Compatible();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CompatibleRecursive, addr 0x605c44c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_CompatibleRecursive, addr 0x60436b8, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::IO::EnumerationOptions* get_CompatibleRecursive();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Default, addr 0x605c4a8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Default, addr 0x6043714, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::IO::EnumerationOptions* get_Default();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IgnoreInaccessible, addr 0x605c528, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IgnoreInaccessible, addr 0x6043794, size 0x8, virtual false, abstract: false, final false
   inline bool get_IgnoreInaccessible();
 
   /// [CompilerGenerated]
-  /// @brief Method get_MatchCasing, addr 0x605c558, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MatchCasing, addr 0x60437c4, size 0x8, virtual false, abstract: false, final false
   inline ::System::IO::MatchCasing get_MatchCasing();
 
   /// [CompilerGenerated]
-  /// @brief Method get_MatchType, addr 0x605c548, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MatchType, addr 0x60437b4, size 0x8, virtual false, abstract: false, final false
   inline ::System::IO::MatchType get_MatchType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_RecurseSubdirectories, addr 0x605c518, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RecurseSubdirectories, addr 0x6043784, size 0x8, virtual false, abstract: false, final false
   inline bool get_RecurseSubdirectories();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ReturnSpecialDirectories, addr 0x605c560, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ReturnSpecialDirectories, addr 0x60437cc, size 0x8, virtual false, abstract: false, final false
   inline bool get_ReturnSpecialDirectories();
 
   static inline void setStaticF__CompatibleRecursive_k__BackingField(::System::IO::EnumerationOptions* value);
@@ -170,19 +170,19 @@ public:
   static inline void setStaticF__Default_k__BackingField(::System::IO::EnumerationOptions* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_AttributesToSkip, addr 0x605c540, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AttributesToSkip, addr 0x60437ac, size 0x8, virtual false, abstract: false, final false
   inline void set_AttributesToSkip(::System::IO::FileAttributes value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_IgnoreInaccessible, addr 0x605c530, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IgnoreInaccessible, addr 0x604379c, size 0x8, virtual false, abstract: false, final false
   inline void set_IgnoreInaccessible(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_MatchType, addr 0x605c550, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MatchType, addr 0x60437bc, size 0x8, virtual false, abstract: false, final false
   inline void set_MatchType(::System::IO::MatchType value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_RecurseSubdirectories, addr 0x605c520, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RecurseSubdirectories, addr 0x604378c, size 0x8, virtual false, abstract: false, final false
   inline void set_RecurseSubdirectories(bool value);
 
 protected:

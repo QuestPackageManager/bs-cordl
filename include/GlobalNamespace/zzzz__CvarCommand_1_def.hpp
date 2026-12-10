@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CvarCommand_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ConsoleCommandBase_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CvarCommand_1)
 namespace GlobalNamespace {
 struct ConsoleMessage;
@@ -85,7 +85,7 @@ public:
   CvarCommand_1___c(CvarCommand_1___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19761 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19759 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -177,7 +177,7 @@ public:
   CvarCommand_1(CvarCommand_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19762 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19760 };
 
   /// @brief Field _target, offset: 0x38, size: 0x8, def value: None
   ::GlobalNamespace::OptionalArgument_1<::StringW>* ____target;

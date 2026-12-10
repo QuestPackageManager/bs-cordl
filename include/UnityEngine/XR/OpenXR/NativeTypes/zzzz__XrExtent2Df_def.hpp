@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrExtent2Df.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -30,16 +30,16 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrExtent2Df>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrExtent2Df>*();
 
-  /// @brief Method Equals, addr 0x6e7b7a8, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6e62a20, size 0xe8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6e7b724, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6e6299c, size 0x84, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::XR::OpenXR::NativeTypes::XrExtent2Df other);
 
-  /// @brief Method GetHashCode, addr 0x6e7b890, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6e62b08, size 0x84, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method .ctor, addr 0x6e7b71c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e62994, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(float_t width, float_t height);
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrExtent2Df>"
@@ -54,7 +54,7 @@ public:
   constexpr XrExtent2Df(float_t Width, float_t Height) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17551 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17549 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

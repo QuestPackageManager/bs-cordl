@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/TlsEccUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TlsEccUtilities)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -58,133 +58,133 @@ public:
   /// @brief Field CurveNames, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_CurveNames, put = setStaticF_CurveNames)) ::ArrayW<::StringW> CurveNames;
 
-  /// @brief Method AddSupportedEllipticCurvesExtension, addr 0x3730ae8, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method AddSupportedEllipticCurvesExtension, addr 0x371b300, size 0x10c, virtual false, abstract: false, final false
   static inline void AddSupportedEllipticCurvesExtension(::System::Collections::IDictionary* extensions, ::ArrayW<int32_t> namedCurves);
 
-  /// @brief Method AddSupportedPointFormatsExtension, addr 0x3730c98, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method AddSupportedPointFormatsExtension, addr 0x371b4b0, size 0x10c, virtual false, abstract: false, final false
   static inline void AddSupportedPointFormatsExtension(::System::Collections::IDictionary* extensions, ::ArrayW<uint8_t> ecPointFormats);
 
-  /// @brief Method AreOnSameCurve, addr 0x373160c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method AreOnSameCurve, addr 0x371be24, size 0x14, virtual false, abstract: false, final false
   static inline bool AreOnSameCurve(::Org::BouncyCastle::Crypto::Parameters::ECDomainParameters* a, ::Org::BouncyCastle::Crypto::Parameters::ECDomainParameters* b);
 
-  /// @brief Method CalculateECDHBasicAgreement, addr 0x3731ba0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method CalculateECDHBasicAgreement, addr 0x371c3b8, size 0xa4, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> CalculateECDHBasicAgreement(::Org::BouncyCastle::Crypto::Parameters::ECPublicKeyParameters* publicKey,
                                                               ::Org::BouncyCastle::Crypto::Parameters::ECPrivateKeyParameters* privateKey);
 
-  /// @brief Method CheckNamedCurve, addr 0x3732fa4, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method CheckNamedCurve, addr 0x371d7bc, size 0xb0, virtual false, abstract: false, final false
   static inline void CheckNamedCurve(::ArrayW<int32_t> namedCurves, int32_t namedCurve);
 
-  /// @brief Method ContainsEccCipherSuites, addr 0x37314a0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method ContainsEccCipherSuites, addr 0x371bcb8, size 0xb4, virtual false, abstract: false, final false
   static inline bool ContainsEccCipherSuites(::ArrayW<int32_t> cipherSuites);
 
-  /// @brief Method CreateSupportedEllipticCurvesExtension, addr 0x3730bf4, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method CreateSupportedEllipticCurvesExtension, addr 0x371b40c, size 0xa4, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> CreateSupportedEllipticCurvesExtension(::ArrayW<int32_t> namedCurves);
 
-  /// @brief Method CreateSupportedPointFormatsExtension, addr 0x3730da4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method CreateSupportedPointFormatsExtension, addr 0x371b5bc, size 0xc0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> CreateSupportedPointFormatsExtension(::ArrayW<uint8_t> ecPointFormats);
 
-  /// @brief Method DeserializeECFieldElement, addr 0x3731830, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method DeserializeECFieldElement, addr 0x371c048, size 0xd0, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::BigInteger* DeserializeECFieldElement(int32_t fieldSize, ::ArrayW<uint8_t> encoding);
 
-  /// @brief Method DeserializeECPoint, addr 0x3731900, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method DeserializeECPoint, addr 0x371c118, size 0x128, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::EC::ECPoint* DeserializeECPoint(::ArrayW<uint8_t> ecPointFormats, ::Org::BouncyCastle::Math::EC::ECCurve* curve, ::ArrayW<uint8_t> encoding);
 
-  /// @brief Method DeserializeECPublicKey, addr 0x3731a28, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method DeserializeECPublicKey, addr 0x371c240, size 0x178, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Parameters::ECPublicKeyParameters*
   DeserializeECPublicKey(::ArrayW<uint8_t> ecPointFormats, ::Org::BouncyCastle::Crypto::Parameters::ECDomainParameters* curve_params, ::ArrayW<uint8_t> encoding);
 
-  /// @brief Method GenerateECKeyPair, addr 0x3731c44, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method GenerateECKeyPair, addr 0x371c45c, size 0xb8, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::AsymmetricCipherKeyPair* GenerateECKeyPair(::Org::BouncyCastle::Security::SecureRandom* random,
                                                                                         ::Org::BouncyCastle::Crypto::Parameters::ECDomainParameters* ecParams);
 
-  /// @brief Method GenerateEphemeralClientKeyExchange, addr 0x3731cfc, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method GenerateEphemeralClientKeyExchange, addr 0x371c514, size 0x134, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Parameters::ECPrivateKeyParameters* GenerateEphemeralClientKeyExchange(::Org::BouncyCastle::Security::SecureRandom* random,
                                                                                                                     ::ArrayW<uint8_t> ecPointFormats,
                                                                                                                     ::Org::BouncyCastle::Crypto::Parameters::ECDomainParameters* ecParams,
                                                                                                                     ::System::IO::Stream* output);
 
-  /// @brief Method GenerateEphemeralServerKeyExchange, addr 0x3731edc, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method GenerateEphemeralServerKeyExchange, addr 0x371c6f4, size 0x228, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Parameters::ECPrivateKeyParameters* GenerateEphemeralServerKeyExchange(::Org::BouncyCastle::Security::SecureRandom* random, ::ArrayW<int32_t> namedCurves,
                                                                                                                     ::ArrayW<uint8_t> ecPointFormats, ::System::IO::Stream* output);
 
-  /// @brief Method GetNameOfNamedCurve, addr 0x37311d0, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GetNameOfNamedCurve, addr 0x371b9e8, size 0xa8, virtual false, abstract: false, final false
   static inline ::StringW GetNameOfNamedCurve(int32_t namedCurve);
 
-  /// @brief Method GetParametersForNamedCurve, addr 0x37312fc, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method GetParametersForNamedCurve, addr 0x371bb14, size 0x134, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Parameters::ECDomainParameters* GetParametersForNamedCurve(int32_t namedCurve);
 
-  /// @brief Method GetSupportedEllipticCurvesExtension, addr 0x3730e64, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method GetSupportedEllipticCurvesExtension, addr 0x371b67c, size 0xa4, virtual false, abstract: false, final false
   static inline ::ArrayW<int32_t> GetSupportedEllipticCurvesExtension(::System::Collections::IDictionary* extensions);
 
-  /// @brief Method GetSupportedPointFormatsExtension, addr 0x373104c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method GetSupportedPointFormatsExtension, addr 0x371b864, size 0xa4, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> GetSupportedPointFormatsExtension(::System::Collections::IDictionary* extensions);
 
-  /// @brief Method HasAnySupportedNamedCurves, addr 0x3731430, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method HasAnySupportedNamedCurves, addr 0x371bc48, size 0x70, virtual false, abstract: false, final false
   static inline bool HasAnySupportedNamedCurves();
 
-  /// @brief Method IsCompressionPreferred, addr 0x3731620, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method IsCompressionPreferred, addr 0x371be38, size 0x44, virtual false, abstract: false, final false
   static inline bool IsCompressionPreferred(::ArrayW<uint8_t> ecPointFormats, uint8_t compressionFormat);
 
-  /// @brief Method IsEccCipherSuite, addr 0x3731554, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method IsEccCipherSuite, addr 0x371bd6c, size 0xb8, virtual false, abstract: false, final false
   static inline bool IsEccCipherSuite(int32_t cipherSuite);
 
-  /// @brief Method IsSupportedNamedCurve, addr 0x3731278, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method IsSupportedNamedCurve, addr 0x371ba90, size 0x84, virtual false, abstract: false, final false
   static inline bool IsSupportedNamedCurve(int32_t namedCurve);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::TlsEccUtilities* New_ctor();
 
-  /// @brief Method ReadECExponent, addr 0x3732708, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method ReadECExponent, addr 0x371cf20, size 0xd8, virtual false, abstract: false, final false
   static inline int32_t ReadECExponent(int32_t fieldSize, ::System::IO::Stream* input);
 
-  /// @brief Method ReadECFieldElement, addr 0x3732880, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method ReadECFieldElement, addr 0x371d098, size 0xa4, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::BigInteger* ReadECFieldElement(int32_t fieldSize, ::System::IO::Stream* input);
 
-  /// @brief Method ReadECParameter, addr 0x37327e0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method ReadECParameter, addr 0x371cff8, size 0xa0, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::BigInteger* ReadECParameter(::System::IO::Stream* input);
 
-  /// @brief Method ReadECParameters, addr 0x3732924, size 0x680, virtual false, abstract: false, final false
+  /// @brief Method ReadECParameters, addr 0x371d13c, size 0x680, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Parameters::ECDomainParameters* ReadECParameters(::ArrayW<int32_t> namedCurves, ::ArrayW<uint8_t> ecPointFormats, ::System::IO::Stream* input);
 
-  /// @brief Method ReadSupportedEllipticCurvesExtension, addr 0x3730f08, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method ReadSupportedEllipticCurvesExtension, addr 0x371b720, size 0x144, virtual false, abstract: false, final false
   static inline ::ArrayW<int32_t> ReadSupportedEllipticCurvesExtension(::ArrayW<uint8_t> extensionData);
 
-  /// @brief Method ReadSupportedPointFormatsExtension, addr 0x37310f0, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method ReadSupportedPointFormatsExtension, addr 0x371b908, size 0xe0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> ReadSupportedPointFormatsExtension(::ArrayW<uint8_t> extensionData);
 
-  /// @brief Method SerializeECFieldElement, addr 0x3731664, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method SerializeECFieldElement, addr 0x371be7c, size 0x1c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> SerializeECFieldElement(int32_t fieldSize, ::Org::BouncyCastle::Math::BigInteger* x);
 
-  /// @brief Method SerializeECPoint, addr 0x3731680, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method SerializeECPoint, addr 0x371be98, size 0x13c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> SerializeECPoint(::ArrayW<uint8_t> ecPointFormats, ::Org::BouncyCastle::Math::EC::ECPoint* point);
 
-  /// @brief Method SerializeECPublicKey, addr 0x37317bc, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method SerializeECPublicKey, addr 0x371bfd4, size 0x74, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> SerializeECPublicKey(::ArrayW<uint8_t> ecPointFormats, ::Org::BouncyCastle::Crypto::Parameters::ECPublicKeyParameters* keyParameters);
 
-  /// @brief Method ValidateECPublicKey, addr 0x3732704, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ValidateECPublicKey, addr 0x371cf1c, size 0x4, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Parameters::ECPublicKeyParameters* ValidateECPublicKey(::Org::BouncyCastle::Crypto::Parameters::ECPublicKeyParameters* key);
 
-  /// @brief Method WriteECExponent, addr 0x3733054, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method WriteECExponent, addr 0x371d86c, size 0xa4, virtual false, abstract: false, final false
   static inline void WriteECExponent(int32_t k, ::System::IO::Stream* output);
 
-  /// @brief Method WriteECFieldElement, addr 0x3733210, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method WriteECFieldElement, addr 0x371da28, size 0xc0, virtual false, abstract: false, final false
   static inline void WriteECFieldElement(int32_t fieldSize, ::Org::BouncyCastle::Math::BigInteger* x, ::System::IO::Stream* output);
 
-  /// @brief Method WriteECFieldElement, addr 0x3733180, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method WriteECFieldElement, addr 0x371d998, size 0x90, virtual false, abstract: false, final false
   static inline void WriteECFieldElement(::Org::BouncyCastle::Math::EC::ECFieldElement* x, ::System::IO::Stream* output);
 
-  /// @brief Method WriteECParameter, addr 0x37330f8, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method WriteECParameter, addr 0x371d910, size 0x88, virtual false, abstract: false, final false
   static inline void WriteECParameter(::Org::BouncyCastle::Math::BigInteger* x, ::System::IO::Stream* output);
 
-  /// @brief Method WriteECPoint, addr 0x3731e30, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method WriteECPoint, addr 0x371c648, size 0xac, virtual false, abstract: false, final false
   static inline void WriteECPoint(::ArrayW<uint8_t> ecPointFormats, ::Org::BouncyCastle::Math::EC::ECPoint* point, ::System::IO::Stream* output);
 
-  /// @brief Method WriteExplicitECParameters, addr 0x3732104, size 0x520, virtual false, abstract: false, final false
+  /// @brief Method WriteExplicitECParameters, addr 0x371c91c, size 0x520, virtual false, abstract: false, final false
   static inline void WriteExplicitECParameters(::ArrayW<uint8_t> ecPointFormats, ::Org::BouncyCastle::Crypto::Parameters::ECDomainParameters* ecParameters, ::System::IO::Stream* output);
 
-  /// @brief Method WriteNamedECParameters, addr 0x3732624, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method WriteNamedECParameters, addr 0x371ce3c, size 0xe0, virtual false, abstract: false, final false
   static inline void WriteNamedECParameters(int32_t namedCurve, ::System::IO::Stream* output);
 
-  /// @brief Method .ctor, addr 0x37337ac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x371dfc4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<::StringW> getStaticF_CurveNames();

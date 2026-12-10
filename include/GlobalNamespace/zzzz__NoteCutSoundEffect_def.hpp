@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NoteCutSoundEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__AudioClip_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "Zenject/zzzz__MonoMemoryPool_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(NoteCutSoundEffect)
@@ -67,7 +67,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::NoteCutSoundEffect_Pool* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d07f7c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cefb9c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -189,34 +189,34 @@ public:
 
   __declspec(property(get = get_volumeMultiplier, put = set_volumeMultiplier)) float_t volumeMultiplier;
 
-  /// @brief Method Awake, addr 0x5d07394, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5ceefb4, size 0x84, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method ComputeDSPTimes, addr 0x5d07600, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method ComputeDSPTimes, addr 0x5cef220, size 0xac, virtual false, abstract: false, final false
   inline void ComputeDSPTimes(double_t noteDSPTime, float_t aheadTime, float_t timeToPrevNote, float_t timeToNextNote);
 
-  /// @brief Method Init, addr 0x5d07434, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5cef054, size 0x1cc, virtual false, abstract: false, final false
   inline void Init(::UnityEngine::AudioClip* audioClip, ::GlobalNamespace::NoteController* noteController, double_t noteDSPTime, float_t aheadTime, float_t missedTimeOffset, float_t timeToPrevNote,
                    float_t timeToNextNote, ::GlobalNamespace::Saber* saber, bool handleWrongSaberTypeAsGood, float_t volumeMultiplier, bool ignoreSaberSpeed, bool ignoreBadCuts);
 
   static inline ::GlobalNamespace::NoteCutSoundEffect* New_ctor();
 
-  /// @brief Method NoteDidStartDissolving, addr 0x5d07e6c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method NoteDidStartDissolving, addr 0x5cefa8c, size 0x80, virtual false, abstract: false, final false
   inline void NoteDidStartDissolving(::GlobalNamespace::NoteControllerBase* noteController);
 
-  /// @brief Method NoteWasCut, addr 0x5d07c3c, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method NoteWasCut, addr 0x5cef85c, size 0x230, virtual false, abstract: false, final false
   inline void NoteWasCut(::GlobalNamespace::NoteController* noteController, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::NoteCutInfo const> noteCutInfo);
 
-  /// @brief Method OnLateUpdate, addr 0x5d076ac, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method OnLateUpdate, addr 0x5cef2cc, size 0x294, virtual false, abstract: false, final false
   inline void OnLateUpdate();
 
-  /// @brief Method Start, addr 0x5d07418, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5cef038, size 0x1c, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method StopPlayingAndFinish, addr 0x5d07940, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method StopPlayingAndFinish, addr 0x5cef560, size 0x1c4, virtual false, abstract: false, final false
   inline void StopPlayingAndFinish();
 
-  /// @brief Method UpdateTailPriority, addr 0x5d07b04, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method UpdateTailPriority, addr 0x5cef724, size 0x138, virtual false, abstract: false, final false
   inline void UpdateTailPriority(double_t dspTime, double_t tailStartDSPTime);
 
   constexpr float_t const& __cordl_internal_get__aheadTime() const;
@@ -375,19 +375,19 @@ public:
 
   constexpr void __cordl_internal_set__volumeMultiplier(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d07eec, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cefb0c, size 0x90, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_didFinishEvent, addr 0x5d07350, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_didFinishEvent, addr 0x5ceef70, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ILazyCopyHashSet_1<::GlobalNamespace::INoteCutSoundEffectDidFinishEvent*>* get_didFinishEvent();
 
-  /// @brief Method get_time, addr 0x5d07368, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_time, addr 0x5ceef88, size 0x2c, virtual false, abstract: false, final false
   inline float_t get_time();
 
-  /// @brief Method get_volumeMultiplier, addr 0x5d07360, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_volumeMultiplier, addr 0x5ceef80, size 0x8, virtual false, abstract: false, final false
   inline float_t get_volumeMultiplier();
 
-  /// @brief Method set_volumeMultiplier, addr 0x5d07358, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_volumeMultiplier, addr 0x5ceef78, size 0x8, virtual false, abstract: false, final false
   inline void set_volumeMultiplier(float_t value);
 
 protected:

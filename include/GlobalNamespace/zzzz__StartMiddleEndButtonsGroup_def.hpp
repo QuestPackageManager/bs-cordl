@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/StartMiddleEndButtonsGroup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -27,13 +27,13 @@ public:
 
   static inline ::GlobalNamespace::StartMiddleEndButtonsGroup* New_ctor();
 
-  /// @brief Method SetLayoutHorizontal, addr 0x5d77c20, size 0x104, virtual true, abstract: false, final true
+  /// @brief Method SetLayoutHorizontal, addr 0x5d5f4e4, size 0x104, virtual true, abstract: false, final true
   inline void SetLayoutHorizontal();
 
-  /// @brief Method SetLayoutVertical, addr 0x5d77d24, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method SetLayoutVertical, addr 0x5d5f5e8, size 0x4, virtual true, abstract: false, final true
   inline void SetLayoutVertical();
 
-  /// @brief Method .ctor, addr 0x5d77d28, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d5f5ec, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::UnityEngine::UI::ILayoutController"

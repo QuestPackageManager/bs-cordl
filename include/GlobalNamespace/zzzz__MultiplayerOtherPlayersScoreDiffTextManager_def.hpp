@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerOtherPlayersScoreDiffTextManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -65,10 +65,10 @@ public:
 
   static inline ::GlobalNamespace::MultiplayerOtherPlayersScoreDiffTextManager___c* New_ctor();
 
-  /// @brief Method <Update>b__10_0, addr 0x5e3953c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <Update>b__10_0, addr 0x5e206ac, size 0x18, virtual false, abstract: false, final false
   inline bool _Update_b__10_0(::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer* p);
 
-  /// @brief Method .ctor, addr 0x5e39538, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e206a8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::MultiplayerOtherPlayersScoreDiffTextManager___c* getStaticF___9();
@@ -133,24 +133,24 @@ public:
   /// @brief Field _timeToNextUpdate, offset 0x50, size 0x4
   __declspec(property(get = __cordl_internal_get__timeToNextUpdate, put = __cordl_internal_set__timeToNextUpdate)) float_t _timeToNextUpdate;
 
-  /// @brief Method HandleStateChanged, addr 0x5e3935c, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method HandleStateChanged, addr 0x5e204cc, size 0x184, virtual false, abstract: false, final false
   inline void HandleStateChanged(::GlobalNamespace::MultiplayerController_State newState);
 
-  /// @brief Method HideAll, addr 0x5e38af8, size 0x39c, virtual false, abstract: false, final false
+  /// @brief Method HideAll, addr 0x5e1fc68, size 0x39c, virtual false, abstract: false, final false
   inline void HideAll();
 
-  /// @brief Method InitLeftRightPositions, addr 0x5e38e94, size 0x4c8, virtual false, abstract: false, final false
+  /// @brief Method InitLeftRightPositions, addr 0x5e20004, size 0x4c8, virtual false, abstract: false, final false
   inline void InitLeftRightPositions();
 
   static inline ::GlobalNamespace::MultiplayerOtherPlayersScoreDiffTextManager* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e385b0, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e1f720, size 0x110, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5e384bc, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e1f62c, size 0xf4, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5e386c0, size 0x438, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e1f830, size 0x438, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::GlobalNamespace::CoreGameHUDController_InitData* const& __cordl_internal_get__initData() const;
@@ -195,7 +195,7 @@ public:
 
   constexpr void __cordl_internal_set__timeToNextUpdate(float_t value);
 
-  /// @brief Method .ctor, addr 0x5e394e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e20650, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

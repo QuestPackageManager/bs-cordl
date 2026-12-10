@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/LogarithmicAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__PropertyAttribute_def.hpp"
@@ -40,7 +40,7 @@ public:
 
   constexpr void __cordl_internal_set_min(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6bea984, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bd1bfc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t min, int32_t max);
 
 protected:
@@ -58,7 +58,7 @@ public:
   LogarithmicAttribute(LogarithmicAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9010 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9008 };
 
   /// @brief Field min, offset: 0x18, size: 0x4, def value: None
   int32_t ___min;

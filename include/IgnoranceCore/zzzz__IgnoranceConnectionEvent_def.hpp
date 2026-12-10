@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "IgnoranceCore/IgnoranceConnectionEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(IgnoranceConnectionEvent)
@@ -36,7 +36,7 @@ public:
   static constexpr uint8_t TimedOutEventType{ static_cast<uint8_t>(0x2u) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22565 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22481 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

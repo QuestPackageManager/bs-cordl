@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/DebugInspector.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DebugInspector)
 namespace Meta::XR::ImmersiveDebugger {
 class DebugInspector_InspectionRegistry;
@@ -43,12 +43,12 @@ public:
   /// @brief Field handles, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_handles, put = __cordl_internal_set_handles)) ::System::Collections::Generic::List_1<::Meta::XR::ImmersiveDebugger::InspectedHandle*>* handles;
 
-  /// @brief Method Initialize, addr 0x5e93c38, size 0x2e8, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x5e7aea4, size 0x2e8, virtual false, abstract: false, final false
   inline void Initialize(::Meta::XR::ImmersiveDebugger::DebugInspector* owner);
 
   static inline ::Meta::XR::ImmersiveDebugger::DebugInspector_InspectionRegistry* New_ctor();
 
-  /// @brief Method TryGetHandle, addr 0x5e94618, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method TryGetHandle, addr 0x5e7b884, size 0x16c, virtual false, abstract: false, final false
   inline bool TryGetHandle(::UnityEngine::Component* component, ::by_ref<::Meta::XR::ImmersiveDebugger::InspectedHandle*> inspectedHandle);
 
   constexpr ::System::Collections::Generic::List_1<::Meta::XR::ImmersiveDebugger::InspectedHandle*>* const& __cordl_internal_get_handles() const;
@@ -57,10 +57,10 @@ public:
 
   constexpr void __cordl_internal_set_handles(::System::Collections::Generic::List_1<::Meta::XR::ImmersiveDebugger::InspectedHandle*>* value);
 
-  /// @brief Method .ctor, addr 0x5e941b0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e7b41c, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Handles, addr 0x5e94224, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Handles, addr 0x5e7b490, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::Meta::XR::ImmersiveDebugger::InspectedHandle*>* get_Handles();
 
 protected:
@@ -78,7 +78,7 @@ public:
   DebugInspector_InspectionRegistry(DebugInspector_InspectionRegistry const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18900 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18898 };
 
   /// [SerializeField]
   /// @brief Field handles, offset: 0x10, size: 0x8, def value: None
@@ -112,18 +112,18 @@ public:
   /// @brief Field registry, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_registry, put = __cordl_internal_set_registry)) ::Meta::XR::ImmersiveDebugger::DebugInspector_InspectionRegistry* registry;
 
-  /// @brief Method Initialize, addr 0x5e93c20, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x5e7ae8c, size 0x18, virtual false, abstract: false, final false
   inline void Initialize();
 
   static inline ::Meta::XR::ImmersiveDebugger::DebugInspector* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5e9408c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5e7b2f8, size 0x58, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e93f20, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5e7b18c, size 0xb8, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnValidate, addr 0x5e93c1c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x5e7ae88, size 0x4, virtual false, abstract: false, final false
   inline void OnValidate();
 
   constexpr ::StringW const& __cordl_internal_get__category() const;
@@ -138,13 +138,13 @@ public:
 
   constexpr void __cordl_internal_set_registry(::Meta::XR::ImmersiveDebugger::DebugInspector_InspectionRegistry* value);
 
-  /// @brief Method .ctor, addr 0x5e94154, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e7b3c0, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Category, addr 0x5e93c0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Category, addr 0x5e7ae78, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Category();
 
-  /// @brief Method get_Registry, addr 0x5e93c14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Registry, addr 0x5e7ae80, size 0x8, virtual false, abstract: false, final false
   inline ::Meta::XR::ImmersiveDebugger::DebugInspector_InspectionRegistry* get_Registry();
 
 protected:
@@ -162,7 +162,7 @@ public:
   DebugInspector(DebugInspector const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18901 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18899 };
 
   /// [Tooltip("Defines a default category for all inspected data handled by this component. These can still be overriden by specifying another category individually in the inspected data
   /// properties.")] [SerializeField]

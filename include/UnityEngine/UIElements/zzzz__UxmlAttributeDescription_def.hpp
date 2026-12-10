@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UxmlAttributeDescription.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(UxmlAttributeDescription)
@@ -157,11 +157,11 @@ public:
 
   static inline ::UnityEngine::UIElements::UxmlAttributeDescription* New_ctor();
 
-  /// @brief Method TryFindValueInAttributeOverrides, addr 0x7182270, size 0x288, virtual false, abstract: false, final false
+  /// @brief Method TryFindValueInAttributeOverrides, addr 0x71694f4, size 0x288, virtual false, abstract: false, final false
   inline bool TryFindValueInAttributeOverrides(::StringW elementName, ::UnityEngine::UIElements::CreationContext cc,
                                                ::System::Collections::Generic::List_1<::UnityEngine::UIElements::TemplateAsset_AttributeOverride>* attributeOverrides, ::by_ref<::StringW> value);
 
-  /// @brief Method TryGetAttributeOverrideValueFromBagAsString, addr 0x7182868, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method TryGetAttributeOverrideValueFromBagAsString, addr 0x7169aec, size 0x23c, virtual false, abstract: false, final false
   inline bool TryGetAttributeOverrideValueFromBagAsString(::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc, ::by_ref<::StringW> value,
                                                           ::by_ref<::UnityEngine::UIElements::VisualTreeAsset*> sourceAsset);
 
@@ -171,14 +171,14 @@ public:
                                  ::by_ref<T> value);
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method TryGetValueFromBagAsString, addr 0x71824f8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method TryGetValueFromBagAsString, addr 0x716977c, size 0x34, virtual false, abstract: false, final false
   inline bool TryGetValueFromBagAsString(::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc, ::by_ref<::StringW> value);
 
-  /// @brief Method TryGetValueFromBagAsString, addr 0x718252c, size 0x33c, virtual false, abstract: false, final false
+  /// @brief Method TryGetValueFromBagAsString, addr 0x71697b0, size 0x33c, virtual false, abstract: false, final false
   inline bool TryGetValueFromBagAsString(::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc, ::by_ref<::StringW> value,
                                          ::by_ref<::UnityEngine::UIElements::VisualTreeAsset*> sourceAsset);
 
-  /// @brief Method ValidateName, addr 0x7182aa4, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ValidateName, addr 0x7169d28, size 0x9c, virtual false, abstract: false, final false
   inline bool ValidateName();
 
   constexpr ::StringW const& __cordl_internal_get__name_k__BackingField() const;
@@ -217,34 +217,34 @@ public:
 
   constexpr void __cordl_internal_set_m_ObsoleteNames(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x71821a8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x716942c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_name, addr 0x71821b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x716943c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
   /// [CompilerGenerated]
-  /// @brief Method set_name, addr 0x71821c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_name, addr 0x7169444, size 0x8, virtual false, abstract: false, final false
   inline void set_name(::StringW value);
 
-  /// @brief Method set_obsoleteNames, addr 0x71821c8, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method set_obsoleteNames, addr 0x716944c, size 0x88, virtual false, abstract: false, final false
   inline void set_obsoleteNames(::System::Collections::Generic::IEnumerable_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_restriction, addr 0x7182268, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_restriction, addr 0x71694ec, size 0x8, virtual false, abstract: false, final false
   inline void set_restriction(::UnityEngine::UIElements::UxmlTypeRestriction* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_type, addr 0x7182250, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_type, addr 0x71694d4, size 0x8, virtual false, abstract: false, final false
   inline void set_type(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_typeNamespace, addr 0x7182258, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_typeNamespace, addr 0x71694dc, size 0x8, virtual false, abstract: false, final false
   inline void set_typeNamespace(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_use, addr 0x7182260, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_use, addr 0x71694e4, size 0x8, virtual false, abstract: false, final false
   inline void set_use(::UnityEngine::UIElements::UxmlAttributeDescription_Use value);
 
 protected:

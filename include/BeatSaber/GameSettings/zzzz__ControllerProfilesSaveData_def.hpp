@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/GameSettings/ControllerProfilesSaveData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/GameSettings/zzzz__ControllerProfileSaveData_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ControllerProfilesSaveData)
 namespace BeatSaber::GameSettings {
@@ -49,7 +49,7 @@ public:
 
   constexpr void __cordl_internal_set_version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x353c51c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x352fd24, size 0xe0, virtual false, abstract: false, final false
   inline void _ctor(/* [Nullable(new[] { 2, 1 })] */ ::System::Collections::Generic::IEnumerable_1<::BeatSaber::GameSettings::ControllerProfileSaveData*>* profiles);
 
 protected:
@@ -67,7 +67,7 @@ public:
   ControllerProfilesSaveData(ControllerProfilesSaveData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22879 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22795 };
 
   /// @brief Field version, offset: 0x10, size: 0x4, def value: None
   int32_t ___version;

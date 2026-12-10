@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_GlyphValueRecord.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -34,40 +34,40 @@ public:
 
   __declspec(property(get = get_yPlacement, put = set_yPlacement)) float_t yPlacement;
 
-  /// @brief Method .ctor, addr 0x6da44fc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d8b774, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::TMPro::GlyphValueRecord_Legacy valueRecord);
 
-  /// @brief Method .ctor, addr 0x6da4508, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d8b780, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::TextCore::LowLevel::GlyphValueRecord valueRecord);
 
-  /// @brief Method .ctor, addr 0x6da44f0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d8b768, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t xPlacement, float_t yPlacement, float_t xAdvance, float_t yAdvance);
 
-  /// @brief Method get_xAdvance, addr 0x6da44d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_xAdvance, addr 0x6d8b748, size 0x8, virtual false, abstract: false, final false
   inline float_t get_xAdvance();
 
-  /// @brief Method get_xPlacement, addr 0x6da44b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_xPlacement, addr 0x6d8b728, size 0x8, virtual false, abstract: false, final false
   inline float_t get_xPlacement();
 
-  /// @brief Method get_yAdvance, addr 0x6da44e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_yAdvance, addr 0x6d8b758, size 0x8, virtual false, abstract: false, final false
   inline float_t get_yAdvance();
 
-  /// @brief Method get_yPlacement, addr 0x6da44c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_yPlacement, addr 0x6d8b738, size 0x8, virtual false, abstract: false, final false
   inline float_t get_yPlacement();
 
-  /// @brief Method op_Addition, addr 0x6da4514, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Addition, addr 0x6d8b78c, size 0x14, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_GlyphValueRecord op_Addition(::TMPro::TMP_GlyphValueRecord a, ::TMPro::TMP_GlyphValueRecord b);
 
-  /// @brief Method set_xAdvance, addr 0x6da44d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_xAdvance, addr 0x6d8b750, size 0x8, virtual false, abstract: false, final false
   inline void set_xAdvance(float_t value);
 
-  /// @brief Method set_xPlacement, addr 0x6da44b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_xPlacement, addr 0x6d8b730, size 0x8, virtual false, abstract: false, final false
   inline void set_xPlacement(float_t value);
 
-  /// @brief Method set_yAdvance, addr 0x6da44e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_yAdvance, addr 0x6d8b760, size 0x8, virtual false, abstract: false, final false
   inline void set_yAdvance(float_t value);
 
-  /// @brief Method set_yPlacement, addr 0x6da44c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_yPlacement, addr 0x6d8b740, size 0x8, virtual false, abstract: false, final false
   inline void set_yPlacement(float_t value);
 
   // Ctor Parameters []
@@ -80,7 +80,7 @@ public:
   constexpr TMP_GlyphValueRecord(float_t m_XPlacement, float_t m_YPlacement, float_t m_XAdvance, float_t m_YAdvance) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16191 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16189 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

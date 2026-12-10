@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/ConventionBindInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ConventionBindInfo)
 namespace System::Collections::Generic {
 template <typename TKey, typename TValue> class Dictionary_2;
@@ -66,7 +66,7 @@ public:
 
   static inline ::Zenject::ConventionBindInfo___c__DisplayClass7_0* New_ctor();
 
-  /// @brief Method <ShouldIncludeAssembly>b__0, addr 0x7328388, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <ShouldIncludeAssembly>b__0, addr 0x730f610, size 0x24, virtual false, abstract: false, final false
   inline bool _ShouldIncludeAssembly_b__0(::System::Func_2<::System::Reflection::Assembly*, bool>* predicate);
 
   constexpr ::System::Reflection::Assembly* const& __cordl_internal_get_assembly() const;
@@ -75,14 +75,14 @@ public:
 
   constexpr void __cordl_internal_set_assembly(::System::Reflection::Assembly* value);
 
-  /// @brief Method __zenCreate, addr 0x73283ac, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method __zenCreate, addr 0x730f634, size 0x44, virtual false, abstract: false, final false
   static inline ::System::Object* __zenCreate(::ArrayW<::System::Object*> P_0);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x73283f0, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x730f678, size 0x194, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method .ctor, addr 0x73280c8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x730f350, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -100,7 +100,7 @@ public:
   ConventionBindInfo___c__DisplayClass7_0(ConventionBindInfo___c__DisplayClass7_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15071 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15069 };
 
   /// @brief Field assembly, offset: 0x10, size: 0x8, def value: None
   ::System::Reflection::Assembly* ___assembly;
@@ -126,7 +126,7 @@ public:
 
   static inline ::Zenject::ConventionBindInfo___c__DisplayClass8_0* New_ctor();
 
-  /// @brief Method <ShouldIncludeType>b__0, addr 0x7328584, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <ShouldIncludeType>b__0, addr 0x730f80c, size 0x24, virtual false, abstract: false, final false
   inline bool _ShouldIncludeType_b__0(::System::Func_2<::System::Type*, bool>* predicate);
 
   constexpr ::System::Type* const& __cordl_internal_get_type() const;
@@ -135,14 +135,14 @@ public:
 
   constexpr void __cordl_internal_set_type(::System::Type* value);
 
-  /// @brief Method __zenCreate, addr 0x73285a8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method __zenCreate, addr 0x730f830, size 0x44, virtual false, abstract: false, final false
   static inline ::System::Object* __zenCreate(::ArrayW<::System::Object*> P_0);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x73285ec, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x730f874, size 0x194, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method .ctor, addr 0x73281a8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x730f430, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -160,7 +160,7 @@ public:
   ConventionBindInfo___c__DisplayClass8_0(ConventionBindInfo___c__DisplayClass8_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15072 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15070 };
 
   /// @brief Field type, offset: 0x10, size: 0x8, def value: None
   ::System::Type* ___type;
@@ -196,35 +196,35 @@ public:
   /// @brief Field _typeFilters, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__typeFilters, put = __cordl_internal_set__typeFilters)) ::System::Collections::Generic::List_1<::System::Func_2<::System::Type*, bool>*>* _typeFilters;
 
-  /// @brief Method AddAssemblyFilter, addr 0x7327908, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method AddAssemblyFilter, addr 0x730eb90, size 0xb4, virtual false, abstract: false, final false
   inline void AddAssemblyFilter(::System::Func_2<::System::Reflection::Assembly*, bool>* predicate);
 
-  /// @brief Method AddTypeFilter, addr 0x7327f1c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method AddTypeFilter, addr 0x730f1a4, size 0xb4, virtual false, abstract: false, final false
   inline void AddTypeFilter(::System::Func_2<::System::Type*, bool>* predicate);
 
-  /// @brief Method GetAllAssemblies, addr 0x7327fd0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetAllAssemblies, addr 0x730f258, size 0x1c, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::System::Reflection::Assembly*>* GetAllAssemblies();
 
-  /// @brief Method GetTypes, addr 0x73281ac, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method GetTypes, addr 0x730f434, size 0x124, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Type*> GetTypes(::System::Reflection::Assembly* assembly);
 
   static inline ::Zenject::ConventionBindInfo* New_ctor();
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)4)]
-  /// @brief Method NoDomainReloadInit, addr 0x7327e58, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method NoDomainReloadInit, addr 0x730f0e0, size 0xc4, virtual false, abstract: false, final false
   static inline void NoDomainReloadInit();
 
-  /// @brief Method ResolveTypes, addr 0x73269dc, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method ResolveTypes, addr 0x730dc64, size 0x1c0, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::System::Type*>* ResolveTypes();
 
-  /// @brief Method ShouldIncludeAssembly, addr 0x7327fec, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method ShouldIncludeAssembly, addr 0x730f274, size 0xdc, virtual false, abstract: false, final false
   inline bool ShouldIncludeAssembly(::System::Reflection::Assembly* assembly);
 
-  /// @brief Method ShouldIncludeType, addr 0x73280cc, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method ShouldIncludeType, addr 0x730f354, size 0xdc, virtual false, abstract: false, final false
   inline bool ShouldIncludeType(::System::Type* type);
 
   /// [CompilerGenerated]
-  /// @brief Method <ResolveTypes>b__10_0, addr 0x7328384, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <ResolveTypes>b__10_0, addr 0x730f60c, size 0x4, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::System::Type*>* _ResolveTypes_b__10_0(::System::Reflection::Assembly* assembly);
 
   constexpr ::System::Collections::Generic::List_1<::System::Func_2<::System::Reflection::Assembly*, bool>*>* const& __cordl_internal_get__assemblyFilters() const;
@@ -239,7 +239,7 @@ public:
 
   constexpr void __cordl_internal_set__typeFilters(::System::Collections::Generic::List_1<::System::Func_2<::System::Type*, bool>*>* value);
 
-  /// @brief Method .ctor, addr 0x7326918, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x730dba0, size 0xbc, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Collections::Generic::Dictionary_2<::System::Reflection::Assembly*, ::ArrayW<::System::Type*>>* getStaticF__assemblyTypeCache();
@@ -261,7 +261,7 @@ public:
   ConventionBindInfo(ConventionBindInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15073 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15071 };
 
   /// @brief Field _typeFilters, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::System::Func_2<::System::Type*, bool>*>* ____typeFilters;

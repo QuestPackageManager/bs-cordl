@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Controls/TouchPhaseControl.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__InputControl_1_def.hpp"
@@ -26,13 +26,13 @@ public:
   // Declarations
   static inline ::UnityEngine::InputSystem::Controls::TouchPhaseControl* New_ctor();
 
-  /// @brief Method ReadUnprocessedValueFromState, addr 0x6963c0c, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method ReadUnprocessedValueFromState, addr 0x694ae84, size 0x80, virtual true, abstract: false, final false
   inline ::UnityEngine::InputSystem::TouchPhase ReadUnprocessedValueFromState(void* statePtr);
 
-  /// @brief Method WriteValueIntoState, addr 0x6963c8c, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method WriteValueIntoState, addr 0x694af04, size 0x6c, virtual true, abstract: false, final false
   inline void WriteValueIntoState(::UnityEngine::InputSystem::TouchPhase value, void* statePtr);
 
-  /// @brief Method .ctor, addr 0x6963b88, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x694ae00, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -50,7 +50,7 @@ public:
   TouchPhaseControl(TouchPhaseControl const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11108 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11106 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

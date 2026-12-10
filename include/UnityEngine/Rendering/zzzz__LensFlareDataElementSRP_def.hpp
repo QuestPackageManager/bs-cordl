@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/LensFlareDataElementSRP.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -207,7 +207,7 @@ public:
   /// @brief Field visible, offset 0x18, size 0x1
   __declspec(property(get = __cordl_internal_get_visible, put = __cordl_internal_set_visible)) bool visible;
 
-  /// @brief Method Clone, addr 0x6bfa978, size 0x52c, virtual false, abstract: false, final false
+  /// @brief Method Clone, addr 0x6be1bf0, size 0x52c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::LensFlareDataElementSRP* Clone();
 
   static inline ::UnityEngine::Rendering::LensFlareDataElementSRP* New_ctor();
@@ -512,49 +512,49 @@ public:
 
   constexpr void __cordl_internal_set_visible(bool value);
 
-  /// @brief Method .ctor, addr 0x6bfa380, size 0x54c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6be15f8, size 0x54c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_count, addr 0x6bfaeac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_count, addr 0x6be2124, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_count();
 
-  /// @brief Method get_edgeOffset, addr 0x6bfaec4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_edgeOffset, addr 0x6be213c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_edgeOffset();
 
-  /// @brief Method get_fallOff, addr 0x6bfaebc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fallOff, addr 0x6be2134, size 0x8, virtual false, abstract: false, final false
   inline float_t get_fallOff();
 
-  /// @brief Method get_intensityVariation, addr 0x6bfaeb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_intensityVariation, addr 0x6be212c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_intensityVariation();
 
-  /// @brief Method get_localIntensity, addr 0x6bfaea4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_localIntensity, addr 0x6be211c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_localIntensity();
 
-  /// @brief Method get_sdfRoundness, addr 0x6bfaed4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sdfRoundness, addr 0x6be214c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_sdfRoundness();
 
-  /// @brief Method get_sideCount, addr 0x6bfaecc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sideCount, addr 0x6be2144, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_sideCount();
 
-  /// @brief Method set_count, addr 0x6bfa8e0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_count, addr 0x6be1b58, size 0x10, virtual false, abstract: false, final false
   inline void set_count(int32_t value);
 
-  /// @brief Method set_edgeOffset, addr 0x6bfa924, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_edgeOffset, addr 0x6be1b9c, size 0x20, virtual false, abstract: false, final false
   inline void set_edgeOffset(float_t value);
 
-  /// @brief Method set_fallOff, addr 0x6bfa904, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_fallOff, addr 0x6be1b7c, size 0x20, virtual false, abstract: false, final false
   inline void set_fallOff(float_t value);
 
-  /// @brief Method set_intensityVariation, addr 0x6bfa8f0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_intensityVariation, addr 0x6be1b68, size 0x14, virtual false, abstract: false, final false
   inline void set_intensityVariation(float_t value);
 
-  /// @brief Method set_localIntensity, addr 0x6bfa8cc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_localIntensity, addr 0x6be1b44, size 0x14, virtual false, abstract: false, final false
   inline void set_localIntensity(float_t value);
 
-  /// @brief Method set_sdfRoundness, addr 0x6bfa944, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_sdfRoundness, addr 0x6be1bbc, size 0x20, virtual false, abstract: false, final false
   inline void set_sdfRoundness(float_t value);
 
-  /// @brief Method set_sideCount, addr 0x6bfa964, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_sideCount, addr 0x6be1bdc, size 0x14, virtual false, abstract: false, final false
   inline void set_sideCount(int32_t value);
 
 protected:
@@ -572,7 +572,7 @@ public:
   LensFlareDataElementSRP(LensFlareDataElementSRP const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9058 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9056 };
 
   /// @brief Field lensFlareDataSRP, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Rendering::LensFlareDataSRP> ___lensFlareDataSRP;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/IRasterRenderGraphBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstdint>
@@ -65,7 +65,7 @@ public:
   /// @brief Method SetExtendedFeatureFlags, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void SetExtendedFeatureFlags(::UnityEngine::Rendering::RenderGraphModule::ExtendedFeatureFlags extendedFeatureFlags);
 
-  /// @brief Method SetInputAttachment, addr 0x6c40adc, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method SetInputAttachment, addr 0x6c27d54, size 0xd4, virtual true, abstract: false, final false
   inline void SetInputAttachment(::UnityEngine::Rendering::RenderGraphModule::TextureHandle tex, int32_t index, ::UnityEngine::Rendering::RenderGraphModule::AccessFlags flags);
 
   /// @brief Method SetInputAttachment, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -100,7 +100,7 @@ public:
   IRasterRenderGraphBuilder(IRasterRenderGraphBuilder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9323 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9321 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

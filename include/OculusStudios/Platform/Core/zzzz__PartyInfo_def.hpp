@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/Platform/Core/PartyInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PartyInfo)
@@ -32,23 +32,23 @@ public:
 
   __declspec(property(get = get_maxUsers)) uint32_t maxUsers;
 
-  /// @brief Method .ctor, addr 0x6386a24, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636dc90, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(uint32_t currentUsers, uint32_t maxUsers, ::StringW groupId, ::StringW joinKey);
 
   /// [CompilerGenerated]
-  /// @brief Method get_currentUsers, addr 0x6386a04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_currentUsers, addr 0x636dc70, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_currentUsers();
 
   /// [CompilerGenerated]
-  /// @brief Method get_groupId, addr 0x6386a14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_groupId, addr 0x636dc80, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_groupId();
 
   /// [CompilerGenerated]
-  /// @brief Method get_joinKey, addr 0x6386a1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_joinKey, addr 0x636dc88, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_joinKey();
 
   /// [CompilerGenerated]
-  /// @brief Method get_maxUsers, addr 0x6386a0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_maxUsers, addr 0x636dc78, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_maxUsers();
 
   // Ctor Parameters []
@@ -61,7 +61,7 @@ public:
   constexpr PartyInfo(uint32_t _currentUsers_k__BackingField, uint32_t _maxUsers_k__BackingField, ::StringW _groupId_k__BackingField, ::StringW _joinKey_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23305 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23221 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

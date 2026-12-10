@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/UniversalAdditionalLightData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/Universal/zzzz__LightLayerEnum_def.hpp"
@@ -98,7 +98,7 @@ public:
   static ::UnityEngine::Rendering::Universal::UniversalAdditionalLightData_Version const SoftShadowQuality;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13245 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13243 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -226,13 +226,13 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::UniversalAdditionalLightData* New_ctor();
 
-  /// @brief Method SyncLightAndShadowLayers, addr 0x6d3eb1c, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method SyncLightAndShadowLayers, addr 0x6d25d94, size 0xe4, virtual false, abstract: false, final false
   inline void SyncLightAndShadowLayers();
 
-  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize, addr 0x6d3ed60, size 0x12c, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize, addr 0x6d25fd8, size 0x12c, virtual true, abstract: false, final true
   inline void UnityEngine_ISerializationCallbackReceiver_OnAfterDeserialize();
 
-  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize, addr 0x6d3ed48, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize, addr 0x6d25fc0, size 0x18, virtual true, abstract: false, final true
   inline void UnityEngine_ISerializationCallbackReceiver_OnBeforeSerialize();
 
   constexpr int32_t const& __cordl_internal_get_m_AdditionalLightsShadowResolutionTier() const;
@@ -319,7 +319,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Version(::UnityEngine::Rendering::Universal::UniversalAdditionalLightData_Version value);
 
-  /// @brief Method .ctor, addr 0x6d3eeac, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d26124, size 0x1cc, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF_AdditionalLightsShadowDefaultCustomResolution();
@@ -336,37 +336,37 @@ public:
 
   static inline int32_t getStaticF_AdditionalLightsShadowResolutionTierMedium();
 
-  /// @brief Method get_additionalLightsShadowResolutionTier, addr 0x6d3eaf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_additionalLightsShadowResolutionTier, addr 0x6d25d68, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_additionalLightsShadowResolutionTier();
 
-  /// @brief Method get_customShadowLayers, addr 0x6d3eaf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_customShadowLayers, addr 0x6d25d70, size 0x8, virtual false, abstract: false, final false
   inline bool get_customShadowLayers();
 
-  /// @brief Method get_light, addr 0x6d3ea58, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_light, addr 0x6d25cd0, size 0x98, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Light> get_light();
 
-  /// @brief Method get_lightCookieOffset, addr 0x6d3ec10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightCookieOffset, addr 0x6d25e88, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_lightCookieOffset();
 
-  /// @brief Method get_lightCookieSize, addr 0x6d3ec00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightCookieSize, addr 0x6d25e78, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_lightCookieSize();
 
-  /// @brief Method get_lightLayerMask, addr 0x6d3ee8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightLayerMask, addr 0x6d26104, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::LightLayerEnum get_lightLayerMask();
 
-  /// @brief Method get_renderingLayers, addr 0x6d3ec30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_renderingLayers, addr 0x6d25ea8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::RenderingLayerMask get_renderingLayers();
 
-  /// @brief Method get_shadowLayerMask, addr 0x6d3ee9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_shadowLayerMask, addr 0x6d26114, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::LightLayerEnum get_shadowLayerMask();
 
-  /// @brief Method get_shadowRenderingLayers, addr 0x6d3ecbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_shadowRenderingLayers, addr 0x6d25f34, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::RenderingLayerMask get_shadowRenderingLayers();
 
-  /// @brief Method get_softShadowQuality, addr 0x6d3ec20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_softShadowQuality, addr 0x6d25e98, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::SoftShadowQuality get_softShadowQuality();
 
-  /// @brief Method get_usePipelineSettings, addr 0x6d3ea48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_usePipelineSettings, addr 0x6d25cc0, size 0x8, virtual false, abstract: false, final false
   inline bool get_usePipelineSettings();
 
   /// @brief Convert to "::UnityEngine::ISerializationCallbackReceiver"
@@ -389,31 +389,31 @@ public:
 
   static inline void setStaticF_AdditionalLightsShadowResolutionTierMedium(int32_t value);
 
-  /// @brief Method set_customShadowLayers, addr 0x6d3eb00, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_customShadowLayers, addr 0x6d25d78, size 0x1c, virtual false, abstract: false, final false
   inline void set_customShadowLayers(bool value);
 
-  /// @brief Method set_lightCookieOffset, addr 0x6d3ec18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lightCookieOffset, addr 0x6d25e90, size 0x8, virtual false, abstract: false, final false
   inline void set_lightCookieOffset(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_lightCookieSize, addr 0x6d3ec08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lightCookieSize, addr 0x6d25e80, size 0x8, virtual false, abstract: false, final false
   inline void set_lightCookieSize(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_lightLayerMask, addr 0x6d3ee94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lightLayerMask, addr 0x6d2610c, size 0x8, virtual false, abstract: false, final false
   inline void set_lightLayerMask(::UnityEngine::Rendering::Universal::LightLayerEnum value);
 
-  /// @brief Method set_renderingLayers, addr 0x6d3ec38, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method set_renderingLayers, addr 0x6d25eb0, size 0x84, virtual false, abstract: false, final false
   inline void set_renderingLayers(::UnityEngine::RenderingLayerMask value);
 
-  /// @brief Method set_shadowLayerMask, addr 0x6d3eea4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_shadowLayerMask, addr 0x6d2611c, size 0x8, virtual false, abstract: false, final false
   inline void set_shadowLayerMask(::UnityEngine::Rendering::Universal::LightLayerEnum value);
 
-  /// @brief Method set_shadowRenderingLayers, addr 0x6d3ecc4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method set_shadowRenderingLayers, addr 0x6d25f3c, size 0x84, virtual false, abstract: false, final false
   inline void set_shadowRenderingLayers(::UnityEngine::RenderingLayerMask value);
 
-  /// @brief Method set_softShadowQuality, addr 0x6d3ec28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_softShadowQuality, addr 0x6d25ea0, size 0x8, virtual false, abstract: false, final false
   inline void set_softShadowQuality(::UnityEngine::Rendering::Universal::SoftShadowQuality value);
 
-  /// @brief Method set_usePipelineSettings, addr 0x6d3ea50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_usePipelineSettings, addr 0x6d25cc8, size 0x8, virtual false, abstract: false, final false
   inline void set_usePipelineSettings(bool value);
 
 protected:
@@ -431,7 +431,7 @@ public:
   UniversalAdditionalLightData(UniversalAdditionalLightData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13246 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13244 };
 
   /// [Tooltip("Controls if light Shadow Bias parameters use pipeline settings.")]
   /// [SerializeField]

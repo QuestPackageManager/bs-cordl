@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/StartupErrorViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(StartupErrorViewController)
 namespace TMPro {
 class TMP_Text;
@@ -32,15 +32,15 @@ public:
   /// @brief Field _text, offset 0x78, size 0x8
   __declspec(property(get = __cordl_internal_get__text, put = __cordl_internal_set__text)) ::UnityW<::TMPro::TMP_Text> _text;
 
-  /// @brief Method DidActivate, addr 0x5e7bab0, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5e62d1c, size 0xb8, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method HandleQuitButtonPressed, addr 0x5e7bb68, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method HandleQuitButtonPressed, addr 0x5e62dd4, size 0x54, virtual false, abstract: false, final false
   inline void HandleQuitButtonPressed();
 
   static inline ::GlobalNamespace::StartupErrorViewController* New_ctor();
 
-  /// @brief Method SetMessage, addr 0x5e68b24, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetMessage, addr 0x5e4fd90, size 0x20, virtual false, abstract: false, final false
   inline void SetMessage(::StringW message);
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__quitButton() const;
@@ -55,7 +55,7 @@ public:
 
   constexpr void __cordl_internal_set__text(::UnityW<::TMPro::TMP_Text> value);
 
-  /// @brief Method .ctor, addr 0x5e7bbbc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e62e28, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

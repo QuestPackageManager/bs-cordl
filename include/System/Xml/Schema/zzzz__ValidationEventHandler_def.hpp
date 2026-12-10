@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/ValidationEventHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -28,12 +28,12 @@ namespace System::Xml::Schema {
 class CORDL_TYPE ValidationEventHandler : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x6683fd4, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x666b24c, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::System::Object* sender, ::System::Xml::Schema::ValidationEventArgs* e);
 
   static inline ::System::Xml::Schema::ValidationEventHandler* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6683e8c, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x666b104, size 0x148, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -51,7 +51,7 @@ public:
   ValidationEventHandler(ValidationEventHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11693 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11691 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

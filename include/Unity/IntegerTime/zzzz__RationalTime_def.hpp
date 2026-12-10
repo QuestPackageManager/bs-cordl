@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/IntegerTime/RationalTime.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -80,24 +80,24 @@ public:
   constexpr operator ::System::IEquatable_1<::Unity::IntegerTime::RationalTime_TicksPerSecond>*();
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6eec5b0, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6ed3828, size 0x98, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* rhs);
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6eec588, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6ed3800, size 0x28, virtual true, abstract: false, final true
   inline bool Equals(::Unity::IntegerTime::RationalTime_TicksPerSecond rhs);
 
-  /// @brief Method Gcd, addr 0x6eec6c4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method Gcd, addr 0x6ed393c, size 0x30, virtual false, abstract: false, final false
   static inline uint32_t Gcd(uint32_t a, uint32_t b);
 
   /// [IsReadOnly]
-  /// @brief Method GetHashCode, addr 0x6eec648, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6ed38c0, size 0x7c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method Simplify, addr 0x6eec4dc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Simplify, addr 0x6ed3754, size 0xac, virtual false, abstract: false, final false
   static inline void Simplify(::by_ref<uint32_t> num, ::by_ref<uint32_t> den);
 
-  /// @brief Method .ctor, addr 0x6eec464, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ed36dc, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(uint32_t num, uint32_t den);
 
   static inline ::Unity::IntegerTime::RationalTime_TicksPerSecond getStaticF_DefaultTicksPerSecond();
@@ -164,7 +164,7 @@ public:
   constexpr RationalTime_TicksPerSecond(uint32_t m_Numerator, uint32_t m_Denominator) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9518 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9516 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -199,10 +199,10 @@ public:
 
   __declspec(property(get = get_Count)) int64_t Count;
 
-  /// @brief Method get_Count, addr 0x6eec35c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Count, addr 0x6ed35d4, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_Count();
 
-  /// @brief Method op_Explicit, addr 0x6eec364, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x6ed35dc, size 0xac, virtual false, abstract: false, final false
   static inline ::Unity::IntegerTime::DiscreteTime op_Explicit___Unity__IntegerTime__DiscreteTime(::Unity::IntegerTime::RationalTime t);
 
   // Ctor Parameters []
@@ -214,7 +214,7 @@ public:
   constexpr RationalTime(int64_t m_Count, ::Unity::IntegerTime::RationalTime_TicksPerSecond m_TicksPerSecond) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9519 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9517 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

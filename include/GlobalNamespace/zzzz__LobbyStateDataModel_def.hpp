@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LobbyStateDataModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__GameplayServerConfiguration_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LobbyStateDataModel)
 namespace GlobalNamespace {
 struct GameplayServerConfiguration;
@@ -97,22 +97,22 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Activate, addr 0x39f18f4, size 0x814, virtual true, abstract: false, final true
+  /// @brief Method Activate, addr 0x39dc10c, size 0x814, virtual true, abstract: false, final true
   inline void Activate();
 
-  /// @brief Method Deactivate, addr 0x39f2108, size 0x19c, virtual true, abstract: false, final true
+  /// @brief Method Deactivate, addr 0x39dc920, size 0x19c, virtual true, abstract: false, final true
   inline void Deactivate();
 
-  /// @brief Method Dispose, addr 0x39f22a4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x39dcabc, size 0x4, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method GetPlayerById, addr 0x39f22a8, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method GetPlayerById, addr 0x39dcac0, size 0x9c, virtual true, abstract: false, final true
   inline ::GlobalNamespace::IConnectedPlayer* GetPlayerById(::StringW userId);
 
-  /// @brief Method HandleMultiplayerSessionManagerPlayerConnected, addr 0x39f2344, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method HandleMultiplayerSessionManagerPlayerConnected, addr 0x39dcb5c, size 0x190, virtual false, abstract: false, final false
   inline void HandleMultiplayerSessionManagerPlayerConnected(::GlobalNamespace::IBeatSaberConnectedPlayer* player);
 
-  /// @brief Method HandleMultiplayerSessionManagerPlayerDisconnected, addr 0x39f24d4, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method HandleMultiplayerSessionManagerPlayerDisconnected, addr 0x39dccec, size 0x138, virtual false, abstract: false, final false
   inline void HandleMultiplayerSessionManagerPlayerDisconnected(::GlobalNamespace::IBeatSaberConnectedPlayer* player);
 
   static inline ::GlobalNamespace::LobbyStateDataModel* New_ctor();
@@ -159,30 +159,30 @@ public:
 
   constexpr void __cordl_internal_set_playerDisconnectedEvent(::System::Action_1<::GlobalNamespace::IBeatSaberConnectedPlayer*>* value);
 
-  /// @brief Method .ctor, addr 0x39f260c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39dce24, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_playerConnectedEvent, addr 0x39f13e4, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_playerConnectedEvent, addr 0x39dbbfc, size 0xc0, virtual true, abstract: false, final true
   inline void add_playerConnectedEvent(::System::Action_1<::GlobalNamespace::IBeatSaberConnectedPlayer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_playerDisconnectedEvent, addr 0x39f1564, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_playerDisconnectedEvent, addr 0x39dbd7c, size 0xc0, virtual true, abstract: false, final true
   inline void add_playerDisconnectedEvent(::System::Action_1<::GlobalNamespace::IBeatSaberConnectedPlayer*>* value);
 
-  /// @brief Method get_configuration, addr 0x39f18e0, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method get_configuration, addr 0x39dc0f8, size 0x14, virtual true, abstract: false, final true
   inline ::GlobalNamespace::GameplayServerConfiguration get_configuration();
 
-  /// @brief Method get_connectedPlayers, addr 0x39f1830, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_connectedPlayers, addr 0x39dc048, size 0x8, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::List_1<::GlobalNamespace::IBeatSaberConnectedPlayer*>* get_connectedPlayers();
 
-  /// @brief Method get_isConnected, addr 0x39f16e4, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_isConnected, addr 0x39dbefc, size 0xa8, virtual true, abstract: false, final true
   inline bool get_isConnected();
 
-  /// @brief Method get_localPlayer, addr 0x39f178c, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method get_localPlayer, addr 0x39dbfa4, size 0xa4, virtual true, abstract: false, final true
   inline ::GlobalNamespace::IBeatSaberConnectedPlayer* get_localPlayer();
 
-  /// @brief Method get_rawConnectedPlayers, addr 0x39f1838, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_rawConnectedPlayers, addr 0x39dc050, size 0xa8, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::IBeatSaberConnectedPlayer*>* get_rawConnectedPlayers();
 
   /// @brief Convert to "::GlobalNamespace::ILobbyStateDataModel"
@@ -192,11 +192,11 @@ public:
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_playerConnectedEvent, addr 0x39f14a4, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_playerConnectedEvent, addr 0x39dbcbc, size 0xc0, virtual true, abstract: false, final true
   inline void remove_playerConnectedEvent(::System::Action_1<::GlobalNamespace::IBeatSaberConnectedPlayer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_playerDisconnectedEvent, addr 0x39f1624, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_playerDisconnectedEvent, addr 0x39dbe3c, size 0xc0, virtual true, abstract: false, final true
   inline void remove_playerDisconnectedEvent(::System::Action_1<::GlobalNamespace::IBeatSaberConnectedPlayer*>* value);
 
 protected:
@@ -214,7 +214,7 @@ public:
   LobbyStateDataModel(LobbyStateDataModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14577 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14575 };
 
   /// [Inject]
   /// @brief Field _multiplayerSessionManager, offset: 0x10, size: 0x8, def value: None

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/InvocationExpression.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__Expression_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(InvocationExpression)
 namespace System::Linq::Expressions {
@@ -56,17 +56,17 @@ public:
   /// @brief Convert operator to "::System::Linq::Expressions::IArgumentProvider"
   constexpr operator ::System::Linq::Expressions::IArgumentProvider*() noexcept;
 
-  /// @brief Method Accept, addr 0x63decb8, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Accept, addr 0x63c5f30, size 0x24, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* Accept(::System::Linq::Expressions::ExpressionVisitor* visitor);
 
   /// [ExcludeFromCodeCoverage]
-  /// @brief Method GetArgument, addr 0x63dec68, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method GetArgument, addr 0x63c5ee0, size 0x28, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* GetArgument(int32_t index);
 
   static inline ::System::Linq::Expressions::InvocationExpression* New_ctor(::System::Linq::Expressions::Expression* expression, ::System::Type* returnType);
 
   /// [ExcludeFromCodeCoverage]
-  /// @brief Method Rewrite, addr 0x63decdc, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method Rewrite, addr 0x63c5f54, size 0x28, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::InvocationExpression* Rewrite(::System::Linq::Expressions::Expression* lambda, ::ArrayW<::System::Linq::Expressions::Expression*> arguments);
 
   constexpr ::System::Linq::Expressions::Expression* const& __cordl_internal_get__Expression_k__BackingField() const;
@@ -81,21 +81,21 @@ public:
 
   constexpr void __cordl_internal_set__Type_k__BackingField(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x63debe8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63c5e60, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::Linq::Expressions::Expression* expression, ::System::Type* returnType);
 
-  /// @brief Method get_ArgumentCount, addr 0x63dec90, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method get_ArgumentCount, addr 0x63c5f08, size 0x28, virtual true, abstract: false, final false
   inline int32_t get_ArgumentCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Expression, addr 0x63dec60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Expression, addr 0x63c5ed8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* get_Expression();
 
-  /// @brief Method get_NodeType, addr 0x63dec58, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_NodeType, addr 0x63c5ed0, size 0x8, virtual true, abstract: false, final true
   inline ::System::Linq::Expressions::ExpressionType get_NodeType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Type, addr 0x63dec50, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_Type, addr 0x63c5ec8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Type* get_Type();
 
   /// @brief Convert to "::System::Linq::Expressions::IArgumentProvider"
@@ -116,7 +116,7 @@ public:
   InvocationExpression(InvocationExpression const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16734 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16732 };
 
   /// [CompilerGenerated]
   /// @brief Field <Type>k__BackingField, offset: 0x10, size: 0x8, def value: None

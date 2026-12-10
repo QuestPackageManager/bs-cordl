@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Poly2Tri/DelaunayTriangle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/ProBuilder/Poly2Tri/zzzz__FixedArray3_1_def.hpp"
 #include "UnityEngine/ProBuilder/Poly2Tri/zzzz__FixedBitArray3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(DelaunayTriangle)
@@ -54,116 +54,116 @@ public:
   /// @brief Field <IsInterior>k__BackingField, offset 0x46, size 0x1
   __declspec(property(get = __cordl_internal_get__IsInterior_k__BackingField, put = __cordl_internal_set__IsInterior_k__BackingField)) bool _IsInterior_k__BackingField;
 
-  /// @brief Method Area, addr 0x6b17154, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Area, addr 0x6afe3cc, size 0xb8, virtual false, abstract: false, final false
   inline double_t Area();
 
-  /// @brief Method Centroid, addr 0x6b1720c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method Centroid, addr 0x6afe484, size 0xc8, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* Centroid();
 
-  /// @brief Method Contains, addr 0x6b163d4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x6afd64c, size 0x5c, virtual false, abstract: false, final false
   inline bool Contains(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p);
 
-  /// @brief Method EdgeIndex, addr 0x6b16500, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method EdgeIndex, addr 0x6afd778, size 0xd0, virtual false, abstract: false, final false
   inline int32_t EdgeIndex(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p1, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p2);
 
-  /// @brief Method GetConstrainedEdgeAcross, addr 0x6b1734c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetConstrainedEdgeAcross, addr 0x6afe5c4, size 0x1c, virtual false, abstract: false, final false
   inline bool GetConstrainedEdgeAcross(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p);
 
-  /// @brief Method GetConstrainedEdgeCCW, addr 0x6b172d4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetConstrainedEdgeCCW, addr 0x6afe54c, size 0x3c, virtual false, abstract: false, final false
   inline bool GetConstrainedEdgeCCW(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p);
 
-  /// @brief Method GetConstrainedEdgeCW, addr 0x6b17310, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetConstrainedEdgeCW, addr 0x6afe588, size 0x3c, virtual false, abstract: false, final false
   inline bool GetConstrainedEdgeCW(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p);
 
-  /// @brief Method GetDelaunayEdgeAcross, addr 0x6b174a4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetDelaunayEdgeAcross, addr 0x6afe71c, size 0x1c, virtual false, abstract: false, final false
   inline bool GetDelaunayEdgeAcross(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p);
 
-  /// @brief Method GetDelaunayEdgeCCW, addr 0x6b1742c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetDelaunayEdgeCCW, addr 0x6afe6a4, size 0x3c, virtual false, abstract: false, final false
   inline bool GetDelaunayEdgeCCW(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p);
 
-  /// @brief Method GetDelaunayEdgeCW, addr 0x6b17468, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetDelaunayEdgeCW, addr 0x6afe6e0, size 0x3c, virtual false, abstract: false, final false
   inline bool GetDelaunayEdgeCW(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p);
 
-  /// @brief Method IndexCCWFrom, addr 0x6b163a0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method IndexCCWFrom, addr 0x6afd618, size 0x34, virtual false, abstract: false, final false
   inline int32_t IndexCCWFrom(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p);
 
-  /// @brief Method IndexCWFrom, addr 0x6b1636c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method IndexCWFrom, addr 0x6afd5e4, size 0x34, virtual false, abstract: false, final false
   inline int32_t IndexCWFrom(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p);
 
-  /// @brief Method IndexOf, addr 0x6b162bc, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x6afd534, size 0xb0, virtual false, abstract: false, final false
   inline int32_t IndexOf(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p);
 
-  /// @brief Method Legalize, addr 0x6b16ab4, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Legalize, addr 0x6afdd2c, size 0x98, virtual false, abstract: false, final false
   inline void Legalize(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* oPoint, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* nPoint);
 
-  /// @brief Method MarkConstrainedEdge, addr 0x6b1713c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method MarkConstrainedEdge, addr 0x6afe3b4, size 0x18, virtual false, abstract: false, final false
   inline void MarkConstrainedEdge(::UnityEngine::ProBuilder::Poly2Tri::DTSweepConstraint* edge);
 
-  /// @brief Method MarkConstrainedEdge, addr 0x6b170cc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method MarkConstrainedEdge, addr 0x6afe344, size 0xc, virtual false, abstract: false, final false
   inline void MarkConstrainedEdge(int32_t index);
 
-  /// @brief Method MarkConstrainedEdge, addr 0x6b16e08, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method MarkConstrainedEdge, addr 0x6afe080, size 0x30, virtual false, abstract: false, final false
   inline void MarkConstrainedEdge(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* q);
 
-  /// @brief Method MarkEdge, addr 0x6b16f1c, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method MarkEdge, addr 0x6afe194, size 0x1b0, virtual false, abstract: false, final false
   inline void MarkEdge(::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle*>* tList);
 
-  /// @brief Method MarkEdge, addr 0x6b16e38, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method MarkEdge, addr 0x6afe0b0, size 0xe4, virtual false, abstract: false, final false
   inline void MarkEdge(::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* triangle);
 
-  /// @brief Method MarkNeighbor, addr 0x6b16430, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method MarkNeighbor, addr 0x6afd6a8, size 0xd0, virtual false, abstract: false, final false
   inline void MarkNeighbor(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p1, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p2,
                            ::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* t);
 
-  /// @brief Method MarkNeighbor, addr 0x6b165d0, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method MarkNeighbor, addr 0x6afd848, size 0x178, virtual false, abstract: false, final false
   inline void MarkNeighbor(::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* t);
 
-  /// @brief Method MarkNeighborEdges, addr 0x6b16c80, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method MarkNeighborEdges, addr 0x6afdef8, size 0x128, virtual false, abstract: false, final false
   inline void MarkNeighborEdges();
 
-  /// @brief Method NeighborAcrossFrom, addr 0x6b16944, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method NeighborAcrossFrom, addr 0x6afdbbc, size 0x84, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* NeighborAcrossFrom(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* point);
 
-  /// @brief Method NeighborCCWFrom, addr 0x6b168a0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method NeighborCCWFrom, addr 0x6afdb18, size 0xa4, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* NeighborCCWFrom(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* point);
 
-  /// @brief Method NeighborCWFrom, addr 0x6b167fc, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method NeighborCWFrom, addr 0x6afda74, size 0xa4, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* NeighborCWFrom(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* point);
 
   static inline ::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle*
   New_ctor(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p1, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p2, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p3);
 
-  /// @brief Method OppositePoint, addr 0x6b16748, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method OppositePoint, addr 0x6afd9c0, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* OppositePoint(::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* t, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p);
 
-  /// @brief Method PointCCWFrom, addr 0x6b169c8, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method PointCCWFrom, addr 0x6afdc40, size 0x88, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* PointCCWFrom(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* point);
 
-  /// @brief Method PointCWFrom, addr 0x6b16774, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method PointCWFrom, addr 0x6afd9ec, size 0x88, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* PointCWFrom(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* point);
 
-  /// @brief Method RotateCW, addr 0x6b16a50, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method RotateCW, addr 0x6afdcc8, size 0x64, virtual false, abstract: false, final false
   inline void RotateCW();
 
-  /// @brief Method SetConstrainedEdgeAcross, addr 0x6b17400, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method SetConstrainedEdgeAcross, addr 0x6afe678, size 0x2c, virtual false, abstract: false, final false
   inline void SetConstrainedEdgeAcross(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p, bool ce);
 
-  /// @brief Method SetConstrainedEdgeCCW, addr 0x6b17368, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetConstrainedEdgeCCW, addr 0x6afe5e0, size 0x4c, virtual false, abstract: false, final false
   inline void SetConstrainedEdgeCCW(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p, bool ce);
 
-  /// @brief Method SetConstrainedEdgeCW, addr 0x6b173b4, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetConstrainedEdgeCW, addr 0x6afe62c, size 0x4c, virtual false, abstract: false, final false
   inline void SetConstrainedEdgeCW(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p, bool ce);
 
-  /// @brief Method SetDelaunayEdgeAcross, addr 0x6b17558, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method SetDelaunayEdgeAcross, addr 0x6afe7d0, size 0x2c, virtual false, abstract: false, final false
   inline void SetDelaunayEdgeAcross(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p, bool ce);
 
-  /// @brief Method SetDelaunayEdgeCCW, addr 0x6b174c0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetDelaunayEdgeCCW, addr 0x6afe738, size 0x4c, virtual false, abstract: false, final false
   inline void SetDelaunayEdgeCCW(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p, bool ce);
 
-  /// @brief Method SetDelaunayEdgeCW, addr 0x6b1750c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetDelaunayEdgeCW, addr 0x6afe784, size 0x4c, virtual false, abstract: false, final false
   inline void SetDelaunayEdgeCW(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p, bool ce);
 
-  /// @brief Method ToString, addr 0x6b16b4c, size 0x134, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6afddc4, size 0x134, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::UnityEngine::ProBuilder::Poly2Tri::FixedBitArray3 const& __cordl_internal_get_EdgeIsConstrained() const;
@@ -196,16 +196,16 @@ public:
 
   constexpr void __cordl_internal_set__IsInterior_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x6b16258, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6afd4d0, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p1, ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p2,
                     ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* p3);
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsInterior, addr 0x6b16248, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsInterior, addr 0x6afd4c0, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsInterior();
 
   /// [CompilerGenerated]
-  /// @brief Method set_IsInterior, addr 0x6b16250, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IsInterior, addr 0x6afd4c8, size 0x8, virtual false, abstract: false, final false
   inline void set_IsInterior(bool value);
 
 protected:
@@ -223,7 +223,7 @@ public:
   DelaunayTriangle(DelaunayTriangle const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22629 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22545 };
 
   /// @brief Field Points, offset: 0x10, size: 0x18, def value: None
   ::UnityEngine::ProBuilder::Poly2Tri::FixedArray3_1<::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint*> ___Points;

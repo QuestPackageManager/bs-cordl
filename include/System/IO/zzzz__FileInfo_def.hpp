@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/IO/FileInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__FileSystemInfo_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FileInfo)
 namespace System::IO {
@@ -37,10 +37,10 @@ public:
 
   __declspec(property(get = get_Name)) ::StringW Name;
 
-  /// @brief Method AppendText, addr 0x605eb48, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method AppendText, addr 0x6045db4, size 0x64, virtual false, abstract: false, final false
   inline ::System::IO::StreamWriter* AppendText();
 
-  /// @brief Method CreateText, addr 0x605eae4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method CreateText, addr 0x6045d50, size 0x64, virtual false, abstract: false, final false
   inline ::System::IO::StreamWriter* CreateText();
 
   static inline ::System::IO::FileInfo* New_ctor();
@@ -51,25 +51,25 @@ public:
 
   static inline ::System::IO::FileInfo* New_ctor(::StringW originalPath, ::StringW fullPath, ::StringW fileName, bool isNormalized);
 
-  /// @brief Method OpenRead, addr 0x605ebac, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method OpenRead, addr 0x6045e18, size 0x80, virtual false, abstract: false, final false
   inline ::System::IO::FileStream* OpenRead();
 
-  /// @brief Method .ctor, addr 0x605ea44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6045cb0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x605ea4c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6045cb8, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::StringW fileName);
 
-  /// @brief Method .ctor, addr 0x605ec2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6045e98, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x604b1f0, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x603245c, size 0x124, virtual false, abstract: false, final false
   inline void _ctor(::StringW originalPath, ::StringW fullPath, ::StringW fileName, bool isNormalized);
 
-  /// @brief Method get_Length, addr 0x605ea5c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method get_Length, addr 0x6045cc8, size 0x88, virtual false, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_Name, addr 0x605ec34, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x6045ea0, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:

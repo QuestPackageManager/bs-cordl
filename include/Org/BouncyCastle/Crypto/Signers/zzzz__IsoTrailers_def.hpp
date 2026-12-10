@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Signers/IsoTrailers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -29,18 +29,18 @@ public:
   /// @brief Field trailerMap, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_trailerMap, put = setStaticF_trailerMap)) ::System::Collections::IDictionary* trailerMap;
 
-  /// @brief Method CreateTrailerMap, addr 0x36de7c4, size 0x688, virtual false, abstract: false, final false
+  /// @brief Method CreateTrailerMap, addr 0x36c8fdc, size 0x688, virtual false, abstract: false, final false
   static inline ::System::Collections::IDictionary* CreateTrailerMap();
 
-  /// @brief Method GetTrailer, addr 0x36dac8c, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method GetTrailer, addr 0x36c54a4, size 0x17c, virtual false, abstract: false, final false
   static inline int32_t GetTrailer(::Org::BouncyCastle::Crypto::IDigest* digest);
 
   static inline ::Org::BouncyCastle::Crypto::Signers::IsoTrailers* New_ctor();
 
-  /// @brief Method NoTrailerAvailable, addr 0x36dab2c, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method NoTrailerAvailable, addr 0x36c5344, size 0x160, virtual false, abstract: false, final false
   static inline bool NoTrailerAvailable(::Org::BouncyCastle::Crypto::IDigest* digest);
 
-  /// @brief Method .ctor, addr 0x36dee9c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36c96b4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Collections::IDictionary* getStaticF_trailerMap();

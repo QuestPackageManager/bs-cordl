@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleVariableResolver.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__StyleValueHandle_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StyleVariableResolver)
@@ -202,37 +202,37 @@ public:
 
   __declspec(property(get = get_variableContext, put = set_variableContext)) ::UnityEngine::UIElements::StyleVariableContext* variableContext;
 
-  /// @brief Method AddValue, addr 0x7158c1c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method AddValue, addr 0x713fea0, size 0xb8, virtual false, abstract: false, final false
   inline void AddValue(::UnityEngine::UIElements::StyleValueHandle handle);
 
-  /// @brief Method Init, addr 0x7158a50, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x713fcd4, size 0xd8, virtual false, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::StyleProperty* property, ::UnityEngine::UIElements::StyleSheet* sheet, ::ArrayW<::UnityEngine::UIElements::StyleValueHandle> handles);
 
   static inline ::UnityEngine::UIElements::StyleVariableResolver* New_ctor();
 
-  /// @brief Method ParseVarFunction, addr 0x7158dbc, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method ParseVarFunction, addr 0x7140040, size 0xb8, virtual false, abstract: false, final false
   static inline void ParseVarFunction(::UnityEngine::UIElements::StyleSheet* sheet, ::ArrayW<::UnityEngine::UIElements::StyleValueHandle> handles, ::by_ref<int32_t> index, ::by_ref<int32_t> argCount,
                                       ::by_ref<::StringW> variableName);
 
-  /// @brief Method PopContext, addr 0x7158b98, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method PopContext, addr 0x713fe1c, size 0x84, virtual false, abstract: false, final false
   inline void PopContext();
 
-  /// @brief Method PushContext, addr 0x7158b28, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method PushContext, addr 0x713fdac, size 0x70, virtual false, abstract: false, final false
   inline void PushContext(::UnityEngine::UIElements::StyleSheet* sheet, ::ArrayW<::UnityEngine::UIElements::StyleValueHandle> handles);
 
-  /// @brief Method ResolveFallback, addr 0x7159290, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method ResolveFallback, addr 0x7140514, size 0x23c, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleVariableResolver_Result ResolveFallback(::by_ref<int32_t> index, bool appendValues);
 
-  /// @brief Method ResolveVarFunction, addr 0x7158e74, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method ResolveVarFunction, addr 0x71400f8, size 0x194, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleVariableResolver_Result ResolveVarFunction(::by_ref<int32_t> index, int32_t argc, ::StringW varName);
 
-  /// @brief Method ResolveVarFunction, addr 0x7158cd4, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method ResolveVarFunction, addr 0x713ff58, size 0xe8, virtual false, abstract: false, final false
   inline bool ResolveVarFunction(::by_ref<int32_t> index);
 
-  /// @brief Method ResolveVariable, addr 0x7159008, size 0x288, virtual false, abstract: false, final false
+  /// @brief Method ResolveVariable, addr 0x714028c, size 0x288, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleVariableResolver_Result ResolveVariable(::StringW variableName);
 
-  /// @brief Method ValidateResolvedValues, addr 0x71594cc, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method ValidateResolvedValues, addr 0x7140750, size 0x18c, virtual false, abstract: false, final false
   inline bool ValidateResolvedValues();
 
   constexpr ::UnityEngine::UIElements::StyleVariableContext* const& __cordl_internal_get__variableContext_k__BackingField() const;
@@ -277,28 +277,28 @@ public:
 
   constexpr void __cordl_internal_set_m_ResolvedVarStack(::System::Collections::Generic::Stack_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x7159658, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71408dc, size 0x134, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxParser* getStaticF_s_SyntaxParser();
 
-  /// @brief Method get_currentHandles, addr 0x7158a30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_currentHandles, addr 0x713fcb4, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::UIElements::StyleValueHandle> get_currentHandles();
 
-  /// @brief Method get_currentSheet, addr 0x7158a28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_currentSheet, addr 0x713fcac, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UIElements::StyleSheet> get_currentSheet();
 
-  /// @brief Method get_resolvedValues, addr 0x7158a38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_resolvedValues, addr 0x713fcbc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::UIElements::StyleSheets::StylePropertyValue>* get_resolvedValues();
 
   /// [CompilerGenerated]
-  /// @brief Method get_variableContext, addr 0x7158a40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_variableContext, addr 0x713fcc4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleVariableContext* get_variableContext();
 
   static inline void setStaticF_s_SyntaxParser(::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxParser* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_variableContext, addr 0x7158a48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_variableContext, addr 0x713fccc, size 0x8, virtual false, abstract: false, final false
   inline void set_variableContext(::UnityEngine::UIElements::StyleVariableContext* value);
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/Text/TextUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextUtilities)
 namespace UnityEngine::TextCore::Text {
@@ -25,13 +25,13 @@ namespace UnityEngine::TextCore::Text {
 class CORDL_TYPE TextUtilities : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetHashCodeCaseInSensitive, addr 0x70a4d38, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetHashCodeCaseInSensitive, addr 0x708bfbc, size 0x70, virtual false, abstract: false, final false
   static inline int32_t GetHashCodeCaseInSensitive(::StringW s);
 
-  /// @brief Method GetTextFontWeightIndex, addr 0x70a5fa8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetTextFontWeightIndex, addr 0x708d22c, size 0x94, virtual false, abstract: false, final false
   static inline int32_t GetTextFontWeightIndex(::UnityEngine::TextCore::Text::TextFontWeight fontWeight);
 
-  /// @brief Method ToUpperFast, addr 0x70a5f28, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ToUpperFast, addr 0x708d1ac, size 0x80, virtual false, abstract: false, final false
   static inline char16_t ToUpperFast(char16_t c);
 
 protected:
@@ -49,7 +49,7 @@ public:
   TextUtilities(TextUtilities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17924 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17922 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

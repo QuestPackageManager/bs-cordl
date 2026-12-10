@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/Text/RenderedText.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RenderedText)
@@ -47,37 +47,37 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::TextCore::Text::RenderedText>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::TextCore::Text::RenderedText>*();
 
-  /// @brief Method CreateString, addr 0x7096824, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method CreateString, addr 0x707daa8, size 0xdc, virtual false, abstract: false, final false
   inline ::StringW CreateString();
 
-  /// @brief Method Equals, addr 0x709832c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x707f5b0, size 0xb8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7098260, size 0xcc, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x707f4e4, size 0xcc, virtual true, abstract: false, final true
   inline bool Equals(::StringW other);
 
-  /// @brief Method Equals, addr 0x7096d70, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x707dff4, size 0x84, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::TextCore::Text::RenderedText other);
 
-  /// @brief Method GetEnumerator, addr 0x709811c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x707f3a0, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::RenderedText_Enumerator GetEnumerator();
 
-  /// @brief Method GetHashCode, addr 0x70983e4, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x707f668, size 0xac, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method .ctor, addr 0x70980e4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x707f368, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(char16_t repeat, int32_t repeatCount, ::StringW suffix);
 
-  /// @brief Method .ctor, addr 0x7096940, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x707dbc4, size 0x44, virtual false, abstract: false, final false
   inline void _ctor(::StringW value);
 
-  /// @brief Method .ctor, addr 0x709803c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x707f2c0, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::StringW value, int32_t start, int32_t length, ::StringW suffix);
 
-  /// @brief Method .ctor, addr 0x70980a0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x707f324, size 0x44, virtual false, abstract: false, final false
   inline void _ctor(::StringW value, ::StringW suffix);
 
-  /// @brief Method get_CharacterCount, addr 0x70980fc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_CharacterCount, addr 0x707f380, size 0x20, virtual false, abstract: false, final false
   inline int32_t get_CharacterCount();
 
   /// @brief Convert to "::System::IEquatable_1<::StringW>"
@@ -96,7 +96,7 @@ public:
   constexpr RenderedText(::StringW value, int32_t valueStart, int32_t valueLength, ::StringW suffix, char16_t repeat, int32_t repeatCount) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17893 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17891 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -146,13 +146,13 @@ public:
   // Declarations
   __declspec(property(get = get_Current)) char16_t Current;
 
-  /// @brief Method MoveNext, addr 0x709814c, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method MoveNext, addr 0x707f3d0, size 0x114, virtual false, abstract: false, final false
   inline bool MoveNext();
 
-  /// @brief Method .ctor, addr 0x7098138, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x707f3bc, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(/* [IsReadOnly] */ ::by_ref<::UnityEngine::TextCore::Text::RenderedText const> source);
 
-  /// @brief Method get_Current, addr 0x7098490, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Current, addr 0x707f714, size 0x8, virtual false, abstract: false, final false
   inline char16_t get_Current();
 
   // Ctor Parameters []
@@ -165,7 +165,7 @@ public:
   constexpr RenderedText_Enumerator(::UnityEngine::TextCore::Text::RenderedText m_Source, int32_t m_Stage, int32_t m_StageIndex, char16_t m_Current) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17892 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17890 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

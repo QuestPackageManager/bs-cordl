@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "Mono/RuntimeGenericParamInfoHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RuntimeGenericParamInfoHandle)
@@ -37,19 +37,19 @@ public:
 
   __declspec(property(get = get_Constraints)) ::ArrayW<::System::Type*> Constraints;
 
-  /// @brief Method GetConstraints, addr 0x5f024bc, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method GetConstraints, addr 0x5ee9728, size 0x110, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Type*> GetConstraints();
 
-  /// @brief Method GetConstraintsCount, addr 0x5f025e4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method GetConstraintsCount, addr 0x5ee9850, size 0x40, virtual false, abstract: false, final false
   inline int32_t GetConstraintsCount();
 
-  /// @brief Method .ctor, addr 0x5f024b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ee971c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr ptr);
 
-  /// @brief Method get_Attributes, addr 0x5f025cc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Attributes, addr 0x5ee9838, size 0x18, virtual false, abstract: false, final false
   inline ::System::Reflection::GenericParameterAttributes get_Attributes();
 
-  /// @brief Method get_Constraints, addr 0x5f024b8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_Constraints, addr 0x5ee9724, size 0x4, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Type*> get_Constraints();
 
   // Ctor Parameters []

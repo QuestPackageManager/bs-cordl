@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/VolumeComponentMenu.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(VolumeComponentMenu)
 // Forward declare root types
 namespace UnityEngine::Rendering {
@@ -32,7 +32,7 @@ public:
 
   constexpr void __cordl_internal_set_menu(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6c27188, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c0e400, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW menu);
 
 protected:
@@ -50,7 +50,7 @@ public:
   VolumeComponentMenu(VolumeComponentMenu const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9211 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9209 };
 
   /// @brief Field menu, offset: 0x10, size: 0x8, def value: None
   ::StringW ___menu;

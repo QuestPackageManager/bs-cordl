@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/GetArrayItemInstruction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__Instruction_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(GetArrayItemInstruction)
 namespace System::Linq::Expressions::Interpreter {
@@ -35,21 +35,21 @@ public:
 
   static inline ::System::Linq::Expressions::Interpreter::GetArrayItemInstruction* New_ctor();
 
-  /// @brief Method Run, addr 0x63e68b8, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method Run, addr 0x63cdb30, size 0x98, virtual true, abstract: false, final false
   inline int32_t Run(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
-  /// @brief Method .ctor, addr 0x63e6860, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63cdad8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Linq::Expressions::Interpreter::GetArrayItemInstruction* getStaticF_Instance();
 
-  /// @brief Method get_ConsumedStack, addr 0x63e6864, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ConsumedStack, addr 0x63cdadc, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_ConsumedStack();
 
-  /// @brief Method get_InstructionName, addr 0x63e6874, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_InstructionName, addr 0x63cdaec, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_InstructionName();
 
-  /// @brief Method get_ProducedStack, addr 0x63e686c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ProducedStack, addr 0x63cdae4, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_ProducedStack();
 
   static inline void setStaticF_Instance(::System::Linq::Expressions::Interpreter::GetArrayItemInstruction* value);
@@ -69,7 +69,7 @@ public:
   GetArrayItemInstruction(GetArrayItemInstruction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16826 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16824 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

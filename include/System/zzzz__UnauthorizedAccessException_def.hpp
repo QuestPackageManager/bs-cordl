@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/UnauthorizedAccessException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UnauthorizedAccessException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -37,16 +37,16 @@ public:
 
   static inline ::System::UnauthorizedAccessException* New_ctor(::StringW message, ::System::Exception* inner);
 
-  /// @brief Method .ctor, addr 0x60bd09c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a4308, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60bd138, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a43a4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x60bd0f8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a4364, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x60bd118, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a4384, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* inner);
 
 protected:

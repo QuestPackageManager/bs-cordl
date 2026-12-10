@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RemoteStateBuffer_3.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__StateBuffer_3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RemoteStateBuffer_3)
 namespace GlobalNamespace {
@@ -125,7 +125,7 @@ public:
   RemoteStateBuffer_3(RemoteStateBuffer_3 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18874 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18872 };
 
   /// @brief Field kMaxDeltaQueueSize offset 0xffffffff size 0x4
   static constexpr int32_t kMaxDeltaQueueSize{ static_cast<int32_t>(0x40) };

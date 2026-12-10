@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LevelInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapInfo_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(LevelInfo)
 namespace GlobalNamespace {
@@ -61,31 +61,31 @@ public:
 
   constexpr void __cordl_internal_set__songDurationMs_k__BackingField(int32_t value);
 
-  /// @brief Method .ctor, addr 0x3564140, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x354e958, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_beatmaps, addr 0x3564120, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_beatmaps, addr 0x354e938, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::BeatmapInfo*> get_beatmaps();
 
   /// [CompilerGenerated]
-  /// @brief Method get_levelID, addr 0x3564110, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_levelID, addr 0x354e928, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_levelID();
 
   /// [CompilerGenerated]
-  /// @brief Method get_songDurationMs, addr 0x3564130, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_songDurationMs, addr 0x354e948, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_songDurationMs();
 
   /// [CompilerGenerated]
-  /// @brief Method set_beatmaps, addr 0x3564128, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_beatmaps, addr 0x354e940, size 0x8, virtual false, abstract: false, final false
   inline void set_beatmaps(::ArrayW<::GlobalNamespace::BeatmapInfo*> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_levelID, addr 0x3564118, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_levelID, addr 0x354e930, size 0x8, virtual false, abstract: false, final false
   inline void set_levelID(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_songDurationMs, addr 0x3564138, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_songDurationMs, addr 0x354e950, size 0x8, virtual false, abstract: false, final false
   inline void set_songDurationMs(int32_t value);
 
 protected:
@@ -103,7 +103,7 @@ public:
   LevelInfo(LevelInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19561 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19559 };
 
   /// [CompilerGenerated]
   /// @brief Field <levelID>k__BackingField, offset: 0x10, size: 0x8, def value: None

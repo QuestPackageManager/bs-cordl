@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRGrabbable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Collider_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(OVRGrabbable)
 namespace GlobalNamespace {
 class OVRGrabber;
@@ -79,21 +79,21 @@ public:
 
   __declspec(property(get = get_snapPosition)) bool snapPosition;
 
-  /// @brief Method Awake, addr 0x6352f78, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x633a1e4, size 0x154, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method GrabBegin, addr 0x6352e20, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method GrabBegin, addr 0x633a08c, size 0x80, virtual true, abstract: false, final false
   inline void GrabBegin(::GlobalNamespace::OVRGrabber* hand, ::UnityEngine::Collider* grabPoint);
 
-  /// @brief Method GrabEnd, addr 0x6352ea0, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method GrabEnd, addr 0x633a10c, size 0xd8, virtual true, abstract: false, final false
   inline void GrabEnd(::UnityEngine::Vector3 linearVelocity, ::UnityEngine::Vector3 angularVelocity);
 
   static inline ::GlobalNamespace::OVRGrabbable* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x6353134, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x633a3a0, size 0x88, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x63530cc, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method Start, addr 0x633a338, size 0x68, virtual true, abstract: false, final false
   inline void Start();
 
   constexpr bool const& __cordl_internal_get_m_allowOffhandGrab() const;
@@ -144,34 +144,34 @@ public:
 
   constexpr void __cordl_internal_set_m_snapPosition(bool value);
 
-  /// @brief Method .ctor, addr 0x6353270, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x633a4dc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_allowOffhandGrab, addr 0x6352d5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_allowOffhandGrab, addr 0x6339fc8, size 0x8, virtual false, abstract: false, final false
   inline bool get_allowOffhandGrab();
 
-  /// @brief Method get_grabPoints, addr 0x6352e18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_grabPoints, addr 0x633a084, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Collider>> get_grabPoints();
 
-  /// @brief Method get_grabbedBy, addr 0x6352de0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_grabbedBy, addr 0x633a04c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::OVRGrabber> get_grabbedBy();
 
-  /// @brief Method get_grabbedRigidbody, addr 0x6352e00, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_grabbedRigidbody, addr 0x633a06c, size 0x18, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Rigidbody> get_grabbedRigidbody();
 
-  /// @brief Method get_grabbedTransform, addr 0x6352de8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_grabbedTransform, addr 0x633a054, size 0x18, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_grabbedTransform();
 
-  /// @brief Method get_isGrabbed, addr 0x6352d64, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_isGrabbed, addr 0x6339fd0, size 0x64, virtual false, abstract: false, final false
   inline bool get_isGrabbed();
 
-  /// @brief Method get_snapOffset, addr 0x6352dd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_snapOffset, addr 0x633a044, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_snapOffset();
 
-  /// @brief Method get_snapOrientation, addr 0x6352dd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_snapOrientation, addr 0x633a03c, size 0x8, virtual false, abstract: false, final false
   inline bool get_snapOrientation();
 
-  /// @brief Method get_snapPosition, addr 0x6352dc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_snapPosition, addr 0x633a034, size 0x8, virtual false, abstract: false, final false
   inline bool get_snapPosition();
 
 protected:
@@ -189,7 +189,7 @@ public:
   OVRGrabbable(OVRGrabbable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8040 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8038 };
 
   /// [SerializeField]
   /// @brief Field m_allowOffhandGrab, offset: 0x20, size: 0x1, def value: None

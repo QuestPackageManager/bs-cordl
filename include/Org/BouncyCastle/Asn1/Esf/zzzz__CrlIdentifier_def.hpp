@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Esf/CrlIdentifier.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
@@ -58,7 +58,7 @@ public:
   /// @brief Field crlNumber, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_crlNumber, put = __cordl_internal_set_crlNumber)) ::Org::BouncyCastle::Asn1::DerInteger* crlNumber;
 
-  /// @brief Method GetInstance, addr 0x3622098, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x360c8b0, size 0x184, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Esf::CrlIdentifier* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::Esf::CrlIdentifier* New_ctor(::Org::BouncyCastle::Asn1::X509::X509Name* crlIssuer, ::System::DateTime crlIssuedTime);
@@ -68,7 +68,7 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::Esf::CrlIdentifier* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method ToAsn1Object, addr 0x3622560, size 0x198, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x360cd78, size 0x198, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::DerUtcTime* const& __cordl_internal_get_crlIssuedTime() const;
@@ -89,22 +89,22 @@ public:
 
   constexpr void __cordl_internal_set_crlNumber(::Org::BouncyCastle::Asn1::DerInteger* value);
 
-  /// @brief Method .ctor, addr 0x362241c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x360cc34, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::X509::X509Name* crlIssuer, ::System::DateTime crlIssuedTime);
 
-  /// @brief Method .ctor, addr 0x3622424, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x360cc3c, size 0x10c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::X509::X509Name* crlIssuer, ::System::DateTime crlIssuedTime, ::Org::BouncyCastle::Math::BigInteger* crlNumber);
 
-  /// @brief Method .ctor, addr 0x362221c, size 0x200, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x360ca34, size 0x200, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method get_CrlIssuedTime, addr 0x3622538, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_CrlIssuedTime, addr 0x360cd50, size 0x18, virtual false, abstract: false, final false
   inline ::System::DateTime get_CrlIssuedTime();
 
-  /// @brief Method get_CrlIssuer, addr 0x3622530, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CrlIssuer, addr 0x360cd48, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Name* get_CrlIssuer();
 
-  /// @brief Method get_CrlNumber, addr 0x3622550, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_CrlNumber, addr 0x360cd68, size 0x10, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_CrlNumber();
 
 protected:

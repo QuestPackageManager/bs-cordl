@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/IndexMethodByRefUpdater.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__ByRefUpdater_def.hpp"
 #include "System/Linq/Expressions/Interpreter/zzzz__LocalDefinition_def.hpp"
 #include "System/zzzz__Nullable_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(IndexMethodByRefUpdater)
 namespace System::Linq::Expressions::Interpreter {
@@ -57,10 +57,10 @@ public:
                                                                                             ::ArrayW<::System::Linq::Expressions::Interpreter::LocalDefinition> args,
                                                                                             ::System::Reflection::MethodInfo* indexer, int32_t argumentIndex);
 
-  /// @brief Method UndefineTemps, addr 0x6408234, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method UndefineTemps, addr 0x63ef4ac, size 0x10c, virtual true, abstract: false, final false
   inline void UndefineTemps(::System::Linq::Expressions::Interpreter::InstructionList* instructions, ::System::Linq::Expressions::Interpreter::LocalVariables* locals);
 
-  /// @brief Method Update, addr 0x6407fc0, size 0x274, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x63ef238, size 0x274, virtual true, abstract: false, final false
   inline void Update(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame, ::System::Object* value);
 
   constexpr ::ArrayW<::System::Linq::Expressions::Interpreter::LocalDefinition> const& __cordl_internal_get__args() const;
@@ -81,7 +81,7 @@ public:
 
   constexpr void __cordl_internal_set__obj(::System::Nullable_1<::System::Linq::Expressions::Interpreter::LocalDefinition> value);
 
-  /// @brief Method .ctor, addr 0x6407fa4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63ef21c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::System::Nullable_1<::System::Linq::Expressions::Interpreter::LocalDefinition> obj, ::ArrayW<::System::Linq::Expressions::Interpreter::LocalDefinition> args,
                     ::System::Reflection::MethodInfo* indexer, int32_t argumentIndex);
 
@@ -100,7 +100,7 @@ public:
   IndexMethodByRefUpdater(IndexMethodByRefUpdater const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17010 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17008 };
 
   /// @brief Field _indexer, offset: 0x18, size: 0x8, def value: None
   ::System::Reflection::MethodInfo* ____indexer;

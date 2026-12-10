@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_DynamicFontAssetUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TMP_DynamicFontAssetUtilities)
@@ -34,7 +34,7 @@ namespace TMPro {
 struct CORDL_TYPE TMP_DynamicFontAssetUtilities_FontReference {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x6d95ea4, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d7d11c, size 0x23c, virtual false, abstract: false, final false
   inline void _ctor(::StringW fontFilePath, ::StringW faceNameAndStyle, int32_t index);
 
   // Ctor Parameters []
@@ -47,7 +47,7 @@ public:
   constexpr TMP_DynamicFontAssetUtilities_FontReference(::StringW familyName, ::StringW styleName, int32_t faceIndex, ::StringW filePath, uint64_t hashCode) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16169 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16167 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -105,18 +105,18 @@ public:
   /// @brief Field s_SystemFontPaths, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_s_SystemFontPaths, put = __cordl_internal_set_s_SystemFontPaths)) ::ArrayW<::StringW> s_SystemFontPaths;
 
-  /// @brief Method InitializeSystemFontReferenceCache, addr 0x6d958a4, size 0x600, virtual false, abstract: false, final false
+  /// @brief Method InitializeSystemFontReferenceCache, addr 0x6d7cb1c, size 0x600, virtual false, abstract: false, final false
   inline void InitializeSystemFontReferenceCache();
 
   static inline ::TMPro::TMP_DynamicFontAssetUtilities* New_ctor();
 
-  /// @brief Method TryGetSystemFontReference, addr 0x6d960e0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method TryGetSystemFontReference, addr 0x6d7d358, size 0x80, virtual false, abstract: false, final false
   static inline bool TryGetSystemFontReference(::StringW familyName, ::by_ref<::TMPro::TMP_DynamicFontAssetUtilities_FontReference> fontRef);
 
-  /// @brief Method TryGetSystemFontReference, addr 0x6d963e8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method TryGetSystemFontReference, addr 0x6d7d660, size 0x84, virtual false, abstract: false, final false
   static inline bool TryGetSystemFontReference(::StringW familyName, ::StringW styleName, ::by_ref<::TMPro::TMP_DynamicFontAssetUtilities_FontReference> fontRef);
 
-  /// @brief Method TryGetSystemFontReferenceInternal, addr 0x6d96160, size 0x288, virtual false, abstract: false, final false
+  /// @brief Method TryGetSystemFontReferenceInternal, addr 0x6d7d3d8, size 0x288, virtual false, abstract: false, final false
   inline bool TryGetSystemFontReferenceInternal(::StringW familyName, ::StringW styleName, ::by_ref<::TMPro::TMP_DynamicFontAssetUtilities_FontReference> fontRef);
 
   constexpr uint32_t const& __cordl_internal_get_s_RegularStyleNameHashCode() const;
@@ -137,7 +137,7 @@ public:
 
   constexpr void __cordl_internal_set_s_SystemFontPaths(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x6d9646c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d7d6e4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::TMPro::TMP_DynamicFontAssetUtilities* getStaticF_s_Instance();
@@ -159,7 +159,7 @@ public:
   TMP_DynamicFontAssetUtilities(TMP_DynamicFontAssetUtilities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16170 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16168 };
 
   /// @brief Field s_SystemFontLookup, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::Dictionary_2<uint64_t, ::TMPro::TMP_DynamicFontAssetUtilities_FontReference>* ___s_SystemFontLookup;

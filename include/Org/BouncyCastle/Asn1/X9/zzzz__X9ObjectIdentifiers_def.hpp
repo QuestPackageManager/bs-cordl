@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/X9/X9ObjectIdentifiers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(X9ObjectIdentifiers)
 namespace Org::BouncyCastle::Asn1 {
 class DerObjectIdentifier;
@@ -215,7 +215,7 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::X9::X9ObjectIdentifiers* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3930bf0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x391b408, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Org::BouncyCastle::Asn1::DerObjectIdentifier* getStaticF_C2Onb191v4();

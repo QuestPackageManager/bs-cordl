@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ControllerColliderHit.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -126,40 +126,40 @@ public:
 
   constexpr void __cordl_internal_set_m_Push(int32_t value);
 
-  /// @brief Method .ctor, addr 0x7025ac4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x700cd48, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_collider, addr 0x70258d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_collider, addr 0x700cb58, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Collider> get_collider();
 
-  /// @brief Method get_controller, addr 0x70258cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_controller, addr 0x700cb50, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::CharacterController> get_controller();
 
-  /// @brief Method get_gameObject, addr 0x7025a40, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_gameObject, addr 0x700ccc4, size 0x18, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_gameObject();
 
-  /// @brief Method get_moveDirection, addr 0x7025a88, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_moveDirection, addr 0x700cd0c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_moveDirection();
 
-  /// @brief Method get_moveLength, addr 0x7025a94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_moveLength, addr 0x700cd18, size 0x8, virtual false, abstract: false, final false
   inline float_t get_moveLength();
 
-  /// @brief Method get_normal, addr 0x7025a7c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_normal, addr 0x700cd00, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_normal();
 
-  /// @brief Method get_point, addr 0x7025a70, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_point, addr 0x700ccf4, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_point();
 
-  /// @brief Method get_push, addr 0x7025a9c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_push, addr 0x700cd20, size 0x10, virtual false, abstract: false, final false
   inline bool get_push();
 
-  /// @brief Method get_rigidbody, addr 0x70258dc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_rigidbody, addr 0x700cb60, size 0x14, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Rigidbody> get_rigidbody();
 
-  /// @brief Method get_transform, addr 0x7025a58, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_transform, addr 0x700ccdc, size 0x18, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_transform();
 
-  /// @brief Method set_push, addr 0x7025aac, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_push, addr 0x700cd30, size 0x18, virtual false, abstract: false, final false
   inline void set_push(bool value);
 
 protected:
@@ -177,7 +177,7 @@ public:
   ControllerColliderHit(ControllerColliderHit const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19086 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19084 };
 
   /// @brief Field m_Controller, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::CharacterController> ___m_Controller;

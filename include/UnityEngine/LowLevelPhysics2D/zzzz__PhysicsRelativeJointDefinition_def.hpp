@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/LowLevelPhysics2D/PhysicsRelativeJointDefinition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/LowLevelPhysics2D/zzzz__PhysicsBody_def.hpp"
@@ -23,13 +23,13 @@ namespace UnityEngine::LowLevelPhysics2D {
 struct CORDL_TYPE PhysicsRelativeJointDefinition {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x7011f58, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ff91dc, size 0x30, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x700fae0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ff6d64, size 0x94, virtual false, abstract: false, final false
   inline void _ctor(bool useSettings);
 
-  /// @brief Method get_defaultDefinition, addr 0x7011f88, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method get_defaultDefinition, addr 0x6ff920c, size 0x88, virtual false, abstract: false, final false
   static inline ::UnityEngine::LowLevelPhysics2D::PhysicsRelativeJointDefinition get_defaultDefinition();
 
   // Ctor Parameters []
@@ -56,7 +56,7 @@ public:
                                            bool m_CollideConnected) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21575 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21489 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x74 };

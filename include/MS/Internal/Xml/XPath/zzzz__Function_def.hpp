@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "MS/Internal/Xml/XPath/Function.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "MS/Internal/Xml/XPath/zzzz__AstNode_def.hpp"
 #include "System/Xml/XPath/zzzz__XPathResultType_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Function)
@@ -180,7 +180,7 @@ public:
   static ::MS::Internal::Xml::XPath::Function_FunctionType const FuncUserDefined;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11839 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11837 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -255,21 +255,21 @@ public:
 
   constexpr void __cordl_internal_set__prefix(::StringW value);
 
-  /// @brief Method .ctor, addr 0x66dba88, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66c2d00, size 0x104, virtual false, abstract: false, final false
   inline void _ctor(::MS::Internal::Xml::XPath::Function_FunctionType ftype, ::MS::Internal::Xml::XPath::AstNode* arg);
 
-  /// @brief Method .ctor, addr 0x66db95c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66c2bd4, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::MS::Internal::Xml::XPath::Function_FunctionType ftype, ::System::Collections::Generic::List_1<::MS::Internal::Xml::XPath::AstNode*>* argumentList);
 
-  /// @brief Method .ctor, addr 0x66db9e8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66c2c60, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor(::StringW prefix, ::StringW name, ::System::Collections::Generic::List_1<::MS::Internal::Xml::XPath::AstNode*>* argumentList);
 
   static inline ::ArrayW<::System::Xml::XPath::XPathResultType> getStaticF_ReturnTypes();
 
-  /// @brief Method get_ReturnType, addr 0x66dbb94, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method get_ReturnType, addr 0x66c2e0c, size 0x84, virtual true, abstract: false, final false
   inline ::System::Xml::XPath::XPathResultType get_ReturnType();
 
-  /// @brief Method get_Type, addr 0x66dbb8c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Type, addr 0x66c2e04, size 0x8, virtual true, abstract: false, final false
   inline ::MS::Internal::Xml::XPath::AstNode_AstType get_Type();
 
   static inline void setStaticF_ReturnTypes(::ArrayW<::System::Xml::XPath::XPathResultType> value);
@@ -289,7 +289,7 @@ public:
   Function(Function const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11840 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11838 };
 
   /// @brief Field _functionType, offset: 0x10, size: 0x4, def value: None
   ::MS::Internal::Xml::XPath::Function_FunctionType ____functionType;

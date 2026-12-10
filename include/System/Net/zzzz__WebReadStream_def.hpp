@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/WebReadStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__Stream_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__ConfiguredTaskAwaitable_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__ConfiguredTaskAwaitable_def.hpp"
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(WebReadStream)
@@ -72,11 +72,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x67aeee4, size 0x5f8, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x679615c, size 0x5f8, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x67af4dc, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x6796754, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -99,7 +99,7 @@ public:
                                            ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12593 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12591 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };
@@ -187,22 +187,22 @@ public:
   /// @brief Field disposed, offset 0x38, size 0x1
   __declspec(property(get = __cordl_internal_get_disposed, put = __cordl_internal_set_disposed)) bool disposed;
 
-  /// @brief Method BeginRead, addr 0x67ae990, size 0x1c4, virtual true, abstract: false, final false
+  /// @brief Method BeginRead, addr 0x6795c08, size 0x1c4, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginRead(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size, ::System::AsyncCallback* cb, ::System::Object* state);
 
-  /// @brief Method Dispose, addr 0x67aeeb0, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6796128, size 0x34, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method EndRead, addr 0x67aeb54, size 0x130, virtual true, abstract: false, final false
+  /// @brief Method EndRead, addr 0x6795dcc, size 0x130, virtual true, abstract: false, final false
   inline int32_t EndRead(::System::IAsyncResult* r);
 
-  /// @brief Method FinishReading, addr 0x67aed90, size 0x120, virtual true, abstract: false, final false
+  /// @brief Method FinishReading, addr 0x6796008, size 0x120, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* FinishReading(::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method Flush, addr 0x67ae560, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x67957d8, size 0x38, virtual true, abstract: false, final false
   inline void Flush();
 
-  /// @brief Method GetException, addr 0x67ae598, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method GetException, addr 0x6795810, size 0x178, virtual false, abstract: false, final false
   inline ::System::Exception* GetException(::System::Exception* e);
 
   static inline ::System::Net::WebReadStream* New_ctor(::System::Net::WebOperation* operation, ::System::IO::Stream* innerStream);
@@ -210,20 +210,20 @@ public:
   /// @brief Method ProcessReadAsync, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* ProcessReadAsync(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method Read, addr 0x67ae710, size 0x280, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x6795988, size 0x280, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size);
 
   /// [AsyncStateMachine(typeof(System.Net.WebReadStream::<ReadAsync>d__28))]
-  /// @brief Method ReadAsync, addr 0x67aec84, size 0x10c, virtual true, abstract: false, final true
+  /// @brief Method ReadAsync, addr 0x6795efc, size 0x10c, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<int32_t>* ReadAsync(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method Seek, addr 0x67ae4f0, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Seek, addr 0x6795768, size 0x38, virtual true, abstract: false, final false
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin origin);
 
-  /// @brief Method SetLength, addr 0x67ae4b8, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method SetLength, addr 0x6795730, size 0x38, virtual true, abstract: false, final false
   inline void SetLength(int64_t value);
 
-  /// @brief Method Write, addr 0x67ae528, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x67957a0, size 0x38, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
   constexpr ::System::IO::Stream* const& __cordl_internal_get__InnerStream_k__BackingField() const;
@@ -244,33 +244,33 @@ public:
 
   constexpr void __cordl_internal_set_disposed(bool value);
 
-  /// @brief Method .ctor, addr 0x67ae390, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6795608, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::WebOperation* operation, ::System::IO::Stream* innerStream);
 
-  /// @brief Method get_CanRead, addr 0x67ae4a8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x6795720, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x67ae4a0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x6795718, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanWrite, addr 0x67ae4b0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x6795728, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
   /// [CompilerGenerated]
-  /// @brief Method get_InnerStream, addr 0x67ae388, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InnerStream, addr 0x6795600, size 0x8, virtual false, abstract: false, final false
   inline ::System::IO::Stream* get_InnerStream();
 
-  /// @brief Method get_Length, addr 0x67ae3f8, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_Length, addr 0x6795670, size 0x38, virtual true, abstract: false, final false
   inline int64_t get_Length();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Operation, addr 0x67ae380, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Operation, addr 0x67955f8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::WebOperation* get_Operation();
 
-  /// @brief Method get_Position, addr 0x67ae430, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x67956a8, size 0x38, virtual true, abstract: false, final false
   inline int64_t get_Position();
 
-  /// @brief Method set_Position, addr 0x67ae468, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method set_Position, addr 0x67956e0, size 0x38, virtual true, abstract: false, final false
   inline void set_Position(int64_t value);
 
 protected:
@@ -288,7 +288,7 @@ public:
   WebReadStream(WebReadStream const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12594 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12592 };
 
   /// [CompilerGenerated]
   /// @brief Field <Operation>k__BackingField, offset: 0x28, size: 0x8, def value: None

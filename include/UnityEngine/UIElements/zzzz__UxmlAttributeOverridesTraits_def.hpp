@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UxmlAttributeOverridesTraits.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__UxmlTraits_def.hpp"
@@ -34,7 +34,7 @@ public:
 
   constexpr void __cordl_internal_set_m_ElementName(::UnityEngine::UIElements::UxmlStringAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x7181d70, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7168ff4, size 0x90, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

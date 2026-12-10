@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/DotnetExtension/ExternalProcessHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ExternalProcessHelper)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -28,10 +28,10 @@ namespace BGLib::DotnetExtension {
 class CORDL_TYPE ExternalProcessHelper : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetProcessOutputLines, addr 0x35be1d4, size 0x458, virtual false, abstract: false, final false
+  /// @brief Method GetProcessOutputLines, addr 0x35a89ec, size 0x458, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::StringW>* GetProcessOutputLines(::StringW path, ::StringW arguments);
 
-  /// @brief Method StartBackgroundProcess, addr 0x35be160, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method StartBackgroundProcess, addr 0x35a8978, size 0x74, virtual false, abstract: false, final false
   static inline ::System::Diagnostics::Process* StartBackgroundProcess(::StringW path, ::StringW arguments);
 
 protected:
@@ -49,7 +49,7 @@ public:
   ExternalProcessHelper(ExternalProcessHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21327 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21325 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

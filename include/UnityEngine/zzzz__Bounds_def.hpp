@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Bounds.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -65,105 +65,105 @@ public:
   constexpr operator ::System::IFormattable*();
 
   /// [IsReadOnly]
-  /// @brief Method ClosestPoint, addr 0x6f10600, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ClosestPoint, addr 0x6ef7878, size 0x24, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 ClosestPoint(::UnityEngine::Vector3 point);
 
   /// [IsReadOnly]
-  /// @brief Method Contains, addr 0x6f104f0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x6ef7768, size 0x58, virtual false, abstract: false, final false
   inline bool Contains(::UnityEngine::Vector3 point);
 
-  /// @brief Method Encapsulate, addr 0x6f100a0, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method Encapsulate, addr 0x6ef7318, size 0xdc, virtual false, abstract: false, final false
   inline void Encapsulate(::UnityEngine::Bounds bounds);
 
-  /// @brief Method Encapsulate, addr 0x6f0ffac, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Encapsulate, addr 0x6ef7224, size 0x78, virtual false, abstract: false, final false
   inline void Encapsulate(::UnityEngine::Vector3 point);
 
-  /// @brief Method Encapsulate, addr 0x6f10024, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Encapsulate, addr 0x6ef729c, size 0x7c, virtual false, abstract: false, final false
   inline void Encapsulate(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Vector3 const> point);
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6f0fb50, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6ef6dc8, size 0xcc, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6f0fc1c, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6ef6e94, size 0x6c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::Bounds other);
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6f0fc88, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x6ef6f00, size 0x6c, virtual false, abstract: false, final false
   inline bool Equals(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Bounds const> other);
 
-  /// @brief Method Expand, addr 0x6f1017c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method Expand, addr 0x6ef73f4, size 0x30, virtual false, abstract: false, final false
   inline void Expand(::UnityEngine::Vector3 amount);
 
   /// [IsReadOnly]
-  /// @brief Method GetHashCode, addr 0x6f0fab0, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6ef6d28, size 0xa0, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// [FreeFunction("BoundsScripting::ClosestPoint", HasExplicitThis = true, IsThreadSafe = true)]
   /// [IsReadOnly]
-  /// @brief Method Internal_ClosestPoint, addr 0x6f10548, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Internal_ClosestPoint, addr 0x6ef77c0, size 0x64, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 Internal_ClosestPoint(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Vector3 const> point);
 
-  /// @brief Method Internal_ClosestPoint_Injected, addr 0x6f105ac, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Internal_ClosestPoint_Injected, addr 0x6ef7824, size 0x54, virtual false, abstract: false, final false
   static inline void Internal_ClosestPoint_Injected(::by_ref<::UnityEngine::Bounds> _unity_self, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Vector3 const> point, ::by_ref<::UnityEngine::Vector3> ret);
 
   /// [NativeMethod("IsInside", IsThreadSafe = true)]
   /// [IsReadOnly]
-  /// @brief Method Internal_Contains, addr 0x6f104ac, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Internal_Contains, addr 0x6ef7724, size 0x44, virtual false, abstract: false, final false
   inline bool Internal_Contains(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Vector3 const> point);
 
   /// [IsReadOnly]
-  /// @brief Method IntersectRay, addr 0x6f1024c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method IntersectRay, addr 0x6ef74c4, size 0x5c, virtual false, abstract: false, final false
   inline bool IntersectRay(::UnityEngine::Ray ray);
 
   /// [IsReadOnly]
-  /// @brief Method IntersectRay, addr 0x6f102fc, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method IntersectRay, addr 0x6ef7574, size 0x54, virtual false, abstract: false, final false
   inline bool IntersectRay(::UnityEngine::Ray ray, ::by_ref<float_t> distance);
 
   /// [FreeFunction("IntersectRayAABB", IsThreadSafe = true)]
-  /// @brief Method IntersectRayAABB, addr 0x6f102a8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method IntersectRayAABB, addr 0x6ef7520, size 0x54, virtual false, abstract: false, final false
   static inline bool IntersectRayAABB(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Ray const> ray, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Bounds const> bounds, ::by_ref<float_t> dist);
 
   /// [IsReadOnly]
-  /// @brief Method Intersects, addr 0x6f101ac, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Intersects, addr 0x6ef7424, size 0xa0, virtual false, abstract: false, final false
   inline bool Intersects(::UnityEngine::Bounds bounds);
 
-  /// @brief Method SetMinMax, addr 0x6f0ff28, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method SetMinMax, addr 0x6ef71a0, size 0x38, virtual false, abstract: false, final false
   inline void SetMinMax(::UnityEngine::Vector3 min, ::UnityEngine::Vector3 max);
 
-  /// @brief Method SetMinMax, addr 0x6f0ff60, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetMinMax, addr 0x6ef71d8, size 0x4c, virtual false, abstract: false, final false
   inline void SetMinMax(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Vector3 const> min, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Vector3 const> max);
 
   /// [IsReadOnly]
-  /// @brief Method ToString, addr 0x6f10350, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6ef75c8, size 0x10, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// [IsReadOnly]
-  /// @brief Method ToString, addr 0x6f10360, size 0x14c, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x6ef75d8, size 0x14c, virtual true, abstract: false, final true
   inline ::StringW ToString(::StringW format, ::System::IFormatProvider* formatProvider);
 
-  /// @brief Method .ctor, addr 0x6f0fa88, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ef6d00, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 center, ::UnityEngine::Vector3 size);
 
   /// [IsReadOnly]
-  /// @brief Method get_center, addr 0x6f0fcf4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_center, addr 0x6ef6f6c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_center();
 
   /// [IsReadOnly]
-  /// @brief Method get_extents, addr 0x6f0fd44, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_extents, addr 0x6ef6fbc, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_extents();
 
   /// [IsReadOnly]
-  /// @brief Method get_max, addr 0x6f0fdcc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_max, addr 0x6ef7044, size 0x20, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_max();
 
   /// [IsReadOnly]
-  /// @brief Method get_min, addr 0x6f0fd5c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_min, addr 0x6ef6fd4, size 0x20, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_min();
 
   /// [IsReadOnly]
-  /// @brief Method get_size, addr 0x6f0fd0c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_size, addr 0x6ef6f84, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_size();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::Bounds>"
@@ -172,25 +172,25 @@ public:
   /// @brief Convert to "::System::IFormattable"
   constexpr ::System::IFormattable* i___System__IFormattable();
 
-  /// @brief Method op_Equality, addr 0x6f0fe3c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6ef70b4, size 0x74, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::Bounds lhs, ::UnityEngine::Bounds rhs);
 
-  /// @brief Method op_Inequality, addr 0x6f0feb0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6ef7128, size 0x78, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::Bounds lhs, ::UnityEngine::Bounds rhs);
 
-  /// @brief Method set_center, addr 0x6f0fd00, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_center, addr 0x6ef6f78, size 0xc, virtual false, abstract: false, final false
   inline void set_center(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_extents, addr 0x6f0fd50, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_extents, addr 0x6ef6fc8, size 0xc, virtual false, abstract: false, final false
   inline void set_extents(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_max, addr 0x6f0fdec, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_max, addr 0x6ef7064, size 0x50, virtual false, abstract: false, final false
   inline void set_max(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_min, addr 0x6f0fd7c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_min, addr 0x6ef6ff4, size 0x50, virtual false, abstract: false, final false
   inline void set_min(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_size, addr 0x6f0fd24, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_size, addr 0x6ef6f9c, size 0x20, virtual false, abstract: false, final false
   inline void set_size(::UnityEngine::Vector3 value);
 
   // Ctor Parameters []
@@ -202,7 +202,7 @@ public:
   constexpr Bounds(::UnityEngine::Vector3 m_Center, ::UnityEngine::Vector3 m_Extents) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9692 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9690 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

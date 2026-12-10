@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVROverlay.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRManager_def.hpp"
@@ -14,8 +14,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Texture_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(OVROverlay)
@@ -192,7 +192,7 @@ public:
   static ::GlobalNamespace::OVROverlay_OverlayShape const SurfaceProjectedPassthrough;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7384 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7382 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -251,7 +251,7 @@ public:
   static ::GlobalNamespace::OVROverlay_OverlayType const Underlay;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7385 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7383 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -274,18 +274,18 @@ namespace GlobalNamespace {
 class CORDL_TYPE OVROverlay_ExternalSurfaceObjectCreated : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x62cf44c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x62b66b8, size 0x1c, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x62cf468, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x62b66d4, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x62cf438, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x62b66a4, size 0x14, virtual true, abstract: false, final false
   inline void Invoke();
 
   static inline ::GlobalNamespace::OVROverlay_ExternalSurfaceObjectCreated* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x62cf3d0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62b663c, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -303,7 +303,7 @@ public:
   OVROverlay_ExternalSurfaceObjectCreated(OVROverlay_ExternalSurfaceObjectCreated const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7386 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7384 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -329,7 +329,7 @@ public:
                                     ::ArrayW<::System::IntPtr> swapChainPtr) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7387 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7385 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -566,97 +566,97 @@ public:
   /// @brief Field xrDeviceConstructed, offset 0x214, size 0x1
   __declspec(property(get = __cordl_internal_get_xrDeviceConstructed, put = __cordl_internal_set_xrDeviceConstructed)) bool xrDeviceConstructed;
 
-  /// @brief Method Awake, addr 0x62cd484, size 0x424, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x62b46f0, size 0x424, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method BlitSubImage, addr 0x62cbf78, size 0x548, virtual false, abstract: false, final false
+  /// @brief Method BlitSubImage, addr 0x62b31e4, size 0x548, virtual false, abstract: false, final false
   inline void BlitSubImage(::UnityEngine::Texture* src, int32_t width, int32_t height, ::UnityEngine::Material* mat, ::UnityEngine::Rect rect);
 
-  /// @brief Method ComputePoseAndScale, addr 0x62ce014, size 0x3ec, virtual false, abstract: false, final false
+  /// @brief Method ComputePoseAndScale, addr 0x62b5280, size 0x3ec, virtual false, abstract: false, final false
   inline void ComputePoseAndScale(::by_ref<::GlobalNamespace::OVRPose> pose, ::by_ref<::UnityEngine::Vector3> scale, ::by_ref<bool> overlay, ::by_ref<bool> headLocked);
 
-  /// @brief Method ComputeSubmit, addr 0x62ce400, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method ComputeSubmit, addr 0x62b566c, size 0x2c4, virtual false, abstract: false, final false
   inline bool ComputeSubmit(::by_ref<::GlobalNamespace::OVRPose> pose, ::by_ref<::UnityEngine::Vector3> scale, ::by_ref<bool> overlay, ::by_ref<bool> headLocked);
 
-  /// @brief Method CreateLayer, addr 0x62ca548, size 0x458, virtual false, abstract: false, final false
+  /// @brief Method CreateLayer, addr 0x62b17b4, size 0x458, virtual false, abstract: false, final false
   inline bool CreateLayer(int32_t mipLevels, int32_t sampleCount, ::GlobalNamespace::OVRPlugin_EyeTextureFormat etFormat, int32_t flags, ::GlobalNamespace::OVRPlugin_Sizei size,
                           ::GlobalNamespace::OVRPlugin_OverlayShape shape);
 
-  /// @brief Method CreateLayerTextures, addr 0x62ca9a0, size 0x4e8, virtual false, abstract: false, final false
+  /// @brief Method CreateLayerTextures, addr 0x62b1c0c, size 0x4e8, virtual false, abstract: false, final false
   inline bool CreateLayerTextures(bool useMipmaps, ::GlobalNamespace::OVRPlugin_Sizei size, bool isHdr);
 
-  /// @brief Method DestroyLayer, addr 0x62cafb4, size 0x250, virtual false, abstract: false, final false
+  /// @brief Method DestroyLayer, addr 0x62b2220, size 0x250, virtual false, abstract: false, final false
   inline void DestroyLayer();
 
-  /// @brief Method DestroyLayerTextures, addr 0x62cae88, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method DestroyLayerTextures, addr 0x62b20f4, size 0x12c, virtual false, abstract: false, final false
   inline void DestroyLayerTextures();
 
-  /// @brief Method DisableImmediately, addr 0x62cdd20, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method DisableImmediately, addr 0x62b4f8c, size 0x238, virtual false, abstract: false, final false
   inline void DisableImmediately();
 
-  /// @brief Method GetBlitRect, addr 0x62cbe10, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method GetBlitRect, addr 0x62b307c, size 0x168, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect GetBlitRect(int32_t eyeId, int32_t width, int32_t height, bool invertRect);
 
-  /// @brief Method GetCurrentLayerDesc, addr 0x62cb934, size 0x4dc, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentLayerDesc, addr 0x62b2ba0, size 0x4dc, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPlugin_LayerDesc GetCurrentLayerDesc();
 
-  /// @brief Method HandleBeginCameraRendering, addr 0x62cf074, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method HandleBeginCameraRendering, addr 0x62b62e0, size 0xb8, virtual false, abstract: false, final false
   inline void HandleBeginCameraRendering(::UnityEngine::Rendering::ScriptableRenderContext context, ::UnityEngine::Camera* camera);
 
-  /// @brief Method HandlePreRender, addr 0x62cea48, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method HandlePreRender, addr 0x62b5cb4, size 0xb8, virtual false, abstract: false, final false
   inline void HandlePreRender(::UnityEngine::Camera* camera);
 
-  /// @brief Method InitOVROverlay, addr 0x62cdaf8, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method InitOVROverlay, addr 0x62b4d64, size 0x1a4, virtual false, abstract: false, final false
   inline void InitOVROverlay();
 
-  /// @brief Method IsPassthroughShape, addr 0x62ca4e0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method IsPassthroughShape, addr 0x62b174c, size 0x68, virtual false, abstract: false, final false
   static inline bool IsPassthroughShape(::GlobalNamespace::OVROverlay_OverlayShape shape);
 
-  /// @brief Method LatchLayerTextures, addr 0x62cb544, size 0x3f0, virtual false, abstract: false, final false
+  /// @brief Method LatchLayerTextures, addr 0x62b27b0, size 0x3f0, virtual false, abstract: false, final false
   inline bool LatchLayerTextures();
 
-  /// @brief Method NeedsTexturesForShape, addr 0x62ca47c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method NeedsTexturesForShape, addr 0x62b16e8, size 0x64, virtual false, abstract: false, final false
   static inline bool NeedsTexturesForShape(::GlobalNamespace::OVROverlay_OverlayShape shape);
 
   static inline ::GlobalNamespace::OVROverlay* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x62cdf58, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x62b51c4, size 0xbc, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnDisable, addr 0x62cdc9c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x62b4f08, size 0x84, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x62cd954, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x62b4bc0, size 0x1a4, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OpenVROverlayUpdate, addr 0x62ce6c4, size 0x384, virtual false, abstract: false, final false
+  /// @brief Method OpenVROverlayUpdate, addr 0x62b5930, size 0x384, virtual false, abstract: false, final false
   inline bool OpenVROverlayUpdate(::UnityEngine::Vector3 scale, ::GlobalNamespace::OVRPose pose);
 
-  /// @brief Method OverrideOverlayTextureInfo, addr 0x62ca2b4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method OverrideOverlayTextureInfo, addr 0x62b1520, size 0xbc, virtual false, abstract: false, final false
   inline void OverrideOverlayTextureInfo(::UnityEngine::Texture* srcTexture, ::System::IntPtr nativePtr, ::UnityEngine::XR::XRNode node);
 
-  /// @brief Method PopulateLayer, addr 0x62cc4c0, size 0xb30, virtual false, abstract: false, final false
+  /// @brief Method PopulateLayer, addr 0x62b372c, size 0xb30, virtual false, abstract: false, final false
   inline bool PopulateLayer(int32_t mipLevels, bool isHdr, ::GlobalNamespace::OVRPlugin_Sizei size, int32_t sampleCount, int32_t stage);
 
-  /// @brief Method ResetEditorPreview, addr 0x62cd478, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ResetEditorPreview, addr 0x62b46e4, size 0xc, virtual false, abstract: false, final false
   inline void ResetEditorPreview();
 
-  /// @brief Method SetPerLayerColorScaleAndOffset, addr 0x62cb530, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SetPerLayerColorScaleAndOffset, addr 0x62b279c, size 0x14, virtual false, abstract: false, final false
   inline void SetPerLayerColorScaleAndOffset(::UnityEngine::Vector4 scale, ::UnityEngine::Vector4 offset);
 
-  /// @brief Method SetSrcDestRects, addr 0x62cb204, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetSrcDestRects, addr 0x62b2470, size 0x28, virtual false, abstract: false, final false
   inline void SetSrcDestRects(::UnityEngine::Rect srcLeft, ::UnityEngine::Rect srcRight, ::UnityEngine::Rect destLeft, ::UnityEngine::Rect destRight);
 
-  /// @brief Method SetupEditorPreview, addr 0x62ca2b0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SetupEditorPreview, addr 0x62b151c, size 0x4, virtual false, abstract: false, final false
   inline void SetupEditorPreview();
 
-  /// @brief Method SubmitLayer, addr 0x62ccff0, size 0x488, virtual false, abstract: false, final false
+  /// @brief Method SubmitLayer, addr 0x62b425c, size 0x488, virtual false, abstract: false, final false
   inline bool SubmitLayer(bool overlay, bool headLocked, bool noDepthBufferTesting, ::GlobalNamespace::OVRPose pose, ::UnityEngine::Vector3 scale, int32_t frameIndex);
 
-  /// @brief Method TrySubmitLayer, addr 0x62ceb00, size 0x574, virtual false, abstract: false, final false
+  /// @brief Method TrySubmitLayer, addr 0x62b5d6c, size 0x574, virtual false, abstract: false, final false
   inline bool TrySubmitLayer();
 
-  /// @brief Method UpdateTextureRectMatrix, addr 0x62cb22c, size 0x304, virtual false, abstract: false, final false
+  /// @brief Method UpdateTextureRectMatrix, addr 0x62b2498, size 0x304, virtual false, abstract: false, final false
   inline void UpdateTextureRectMatrix();
 
   constexpr ::UnityEngine::Vector2 const& __cordl_internal_get_OpenVRMouseScale() const;
@@ -989,7 +989,7 @@ public:
 
   constexpr void __cordl_internal_set_xrDeviceConstructed(bool value);
 
-  /// @brief Method .ctor, addr 0x62cf12c, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62b6398, size 0x1d0, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__tempRenderTextureId();
@@ -1000,24 +1000,24 @@ public:
 
   static inline ::UnityW<::UnityEngine::Material> getStaticF_tex2DMaterial();
 
-  /// @brief Method get_OpenVROverlayKey, addr 0x62cd8a8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method get_OpenVROverlayKey, addr 0x62b4b14, size 0xac, virtual false, abstract: false, final false
   static inline ::StringW get_OpenVROverlayKey();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isOverlayVisible, addr 0x62ca450, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isOverlayVisible, addr 0x62b16bc, size 0x8, virtual false, abstract: false, final false
   inline bool get_isOverlayVisible();
 
   /// [CompilerGenerated]
-  /// @brief Method get_layerId, addr 0x62ca370, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_layerId, addr 0x62b15dc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_layerId();
 
-  /// @brief Method get_layout, addr 0x62ca380, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method get_layout, addr 0x62b15ec, size 0xd0, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPlugin_LayerLayout get_layout();
 
-  /// @brief Method get_previewInEditor, addr 0x62ca290, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_previewInEditor, addr 0x62b14fc, size 0x8, virtual false, abstract: false, final false
   inline bool get_previewInEditor();
 
-  /// @brief Method get_texturesPerStage, addr 0x62ca460, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_texturesPerStage, addr 0x62b16cc, size 0x1c, virtual false, abstract: false, final false
   inline int32_t get_texturesPerStage();
 
   static inline void setStaticF__tempRenderTextureId(int32_t value);
@@ -1029,14 +1029,14 @@ public:
   static inline void setStaticF_tex2DMaterial(::UnityW<::UnityEngine::Material> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isOverlayVisible, addr 0x62ca458, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isOverlayVisible, addr 0x62b16c4, size 0x8, virtual false, abstract: false, final false
   inline void set_isOverlayVisible(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_layerId, addr 0x62ca378, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_layerId, addr 0x62b15e4, size 0x8, virtual false, abstract: false, final false
   inline void set_layerId(int32_t value);
 
-  /// @brief Method set_previewInEditor, addr 0x62ca298, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_previewInEditor, addr 0x62b1504, size 0x18, virtual false, abstract: false, final false
   inline void set_previewInEditor(bool value);
 
 protected:
@@ -1054,7 +1054,7 @@ public:
   OVROverlay(OVROverlay const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7388 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7386 };
 
   /// @brief Field maxInstances offset 0xffffffff size 0x4
   static constexpr int32_t maxInstances{ static_cast<int32_t>(0xf) };

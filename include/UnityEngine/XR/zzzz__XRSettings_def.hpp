@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/XRSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -81,7 +81,7 @@ public:
   static ::UnityEngine::XR::XRSettings_StereoRenderingMode const SinglePassMultiview;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23945 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23861 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -111,68 +111,68 @@ public:
   // Declarations
   using StereoRenderingMode = ::UnityEngine::XR::XRSettings_StereoRenderingMode;
 
-  /// @brief Method get_deviceEyeTextureDimension, addr 0x730fe68, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_deviceEyeTextureDimension, addr 0x72f70ec, size 0x28, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::TextureDimension get_deviceEyeTextureDimension();
 
   /// [StaticAccessor("GetIVRDeviceScripting()", (UnityEngine.Bindings.StaticAccessorType)3)]
-  /// @brief Method get_enabled, addr 0x730fc58, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_enabled, addr 0x72f6edc, size 0x28, virtual false, abstract: false, final false
   static inline bool get_enabled();
 
-  /// @brief Method get_eyeTextureDesc, addr 0x730fdbc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_eyeTextureDesc, addr 0x72f7040, size 0x70, virtual false, abstract: false, final false
   static inline ::UnityEngine::RenderTextureDescriptor get_eyeTextureDesc();
 
-  /// @brief Method get_eyeTextureDesc_Injected, addr 0x730fe2c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_eyeTextureDesc_Injected, addr 0x72f70b0, size 0x3c, virtual false, abstract: false, final false
   static inline void get_eyeTextureDesc_Injected(::by_ref<::UnityEngine::RenderTextureDescriptor> ret);
 
-  /// @brief Method get_eyeTextureHeight, addr 0x730fd94, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_eyeTextureHeight, addr 0x72f7018, size 0x28, virtual false, abstract: false, final false
   static inline int32_t get_eyeTextureHeight();
 
-  /// @brief Method get_eyeTextureResolutionScale, addr 0x730fd0c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_eyeTextureResolutionScale, addr 0x72f6f90, size 0x28, virtual false, abstract: false, final false
   static inline float_t get_eyeTextureResolutionScale();
 
-  /// @brief Method get_eyeTextureWidth, addr 0x730fd6c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_eyeTextureWidth, addr 0x72f6ff0, size 0x28, virtual false, abstract: false, final false
   static inline int32_t get_eyeTextureWidth();
 
-  /// @brief Method get_isDeviceActive, addr 0x730fc80, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_isDeviceActive, addr 0x72f6f04, size 0x28, virtual false, abstract: false, final false
   static inline bool get_isDeviceActive();
 
-  /// @brief Method get_loadedDeviceName, addr 0x7310018, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method get_loadedDeviceName, addr 0x72f729c, size 0xc4, virtual false, abstract: false, final false
   static inline ::StringW get_loadedDeviceName();
 
-  /// @brief Method get_loadedDeviceName_Injected, addr 0x73100dc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_loadedDeviceName_Injected, addr 0x72f7360, size 0x3c, virtual false, abstract: false, final false
   static inline void get_loadedDeviceName_Injected(::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> ret);
 
-  /// @brief Method get_occlusionMaskScale, addr 0x730ffc8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_occlusionMaskScale, addr 0x72f724c, size 0x28, virtual false, abstract: false, final false
   static inline float_t get_occlusionMaskScale();
 
-  /// @brief Method get_renderViewportScale, addr 0x730fe90, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_renderViewportScale, addr 0x72f7114, size 0x28, virtual false, abstract: false, final false
   static inline float_t get_renderViewportScale();
 
-  /// @brief Method get_renderViewportScaleInternal, addr 0x730feb8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_renderViewportScaleInternal, addr 0x72f713c, size 0x28, virtual false, abstract: false, final false
   static inline float_t get_renderViewportScaleInternal();
 
-  /// @brief Method get_showDeviceView, addr 0x730fca8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_showDeviceView, addr 0x72f6f2c, size 0x28, virtual false, abstract: false, final false
   static inline bool get_showDeviceView();
 
-  /// @brief Method get_stereoRenderingMode, addr 0x7310140, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_stereoRenderingMode, addr 0x72f73c4, size 0x28, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::XRSettings_StereoRenderingMode get_stereoRenderingMode();
 
-  /// @brief Method get_supportedDevices, addr 0x7310118, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_supportedDevices, addr 0x72f739c, size 0x28, virtual false, abstract: false, final false
   static inline ::ArrayW<::StringW> get_supportedDevices();
 
-  /// @brief Method get_useOcclusionMesh, addr 0x730fff0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_useOcclusionMesh, addr 0x72f7274, size 0x28, virtual false, abstract: false, final false
   static inline bool get_useOcclusionMesh();
 
-  /// @brief Method set_eyeTextureResolutionScale, addr 0x730fd34, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method set_eyeTextureResolutionScale, addr 0x72f6fb8, size 0x38, virtual false, abstract: false, final false
   static inline void set_eyeTextureResolutionScale(float_t value);
 
-  /// @brief Method set_renderViewportScale, addr 0x730fee0, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method set_renderViewportScale, addr 0x72f7164, size 0xb0, virtual false, abstract: false, final false
   static inline void set_renderViewportScale(float_t value);
 
-  /// @brief Method set_renderViewportScaleInternal, addr 0x730ff90, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method set_renderViewportScaleInternal, addr 0x72f7214, size 0x38, virtual false, abstract: false, final false
   static inline void set_renderViewportScaleInternal(float_t value);
 
-  /// @brief Method set_showDeviceView, addr 0x730fcd0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method set_showDeviceView, addr 0x72f6f54, size 0x3c, virtual false, abstract: false, final false
   static inline void set_showDeviceView(bool value);
 
 protected:
@@ -190,7 +190,7 @@ public:
   XRSettings(XRSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23946 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23862 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

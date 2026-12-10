@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRScene.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OVRScene)
 namespace GlobalNamespace {
 struct OVRSemanticLabels_Classification;
@@ -33,18 +33,18 @@ namespace GlobalNamespace {
 class CORDL_TYPE OVRScene : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method RequestSpaceSetup, addr 0x626ebe4, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method RequestSpaceSetup, addr 0x6255e50, size 0x108, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRTask_1<bool> RequestSpaceSetup();
 
   /// [Obsolete("Requesting space setup with labels is deprecated (v71) with no replacement.")]
-  /// @brief Method RequestSpaceSetup, addr 0x626ecec, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method RequestSpaceSetup, addr 0x6255f58, size 0x5c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRTask_1<bool> RequestSpaceSetup(::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::OVRSemanticLabels_Classification>* classifications);
 
   /// [Obsolete("Requesting space setup with labels is deprecated (v71) with no replacement.")]
-  /// @brief Method RequestSpaceSetup, addr 0x626eae0, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method RequestSpaceSetup, addr 0x6255d4c, size 0x104, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRTask_1<bool> RequestSpaceSetup(::StringW labels);
 
-  /// @brief Method ValidateRequestString, addr 0x626ed48, size 0x2d8, virtual false, abstract: false, final false
+  /// @brief Method ValidateRequestString, addr 0x6255fb4, size 0x2d8, virtual false, abstract: false, final false
   static inline void ValidateRequestString(::System::Collections::Generic::IEnumerable_1<::StringW>* labels, ::StringW paramName);
 
 protected:
@@ -62,7 +62,7 @@ public:
   OVRScene(OVRScene const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7247 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7245 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

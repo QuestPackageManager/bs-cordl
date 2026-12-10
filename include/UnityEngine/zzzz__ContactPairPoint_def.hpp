@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ContactPairPoint.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector3_def.hpp"
@@ -47,28 +47,28 @@ public:
 
   __declspec(property(get = get_separation)) float_t separation;
 
-  /// @brief Method get_Impulse, addr 0x703cb50, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Impulse, addr 0x7023dd4, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_Impulse();
 
-  /// @brief Method get_Normal, addr 0x703cb44, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Normal, addr 0x7023dc8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_Normal();
 
-  /// @brief Method get_Position, addr 0x703cb30, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Position, addr 0x7023db4, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_Position();
 
-  /// @brief Method get_Separation, addr 0x703cb3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Separation, addr 0x7023dc0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_Separation();
 
-  /// @brief Method get_impulse, addr 0x703cb24, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_impulse, addr 0x7023da8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_impulse();
 
-  /// @brief Method get_normal, addr 0x703cb18, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_normal, addr 0x7023d9c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_normal();
 
-  /// @brief Method get_position, addr 0x703cb04, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_position, addr 0x7023d88, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_position();
 
-  /// @brief Method get_separation, addr 0x703cb10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_separation, addr 0x7023d94, size 0x8, virtual false, abstract: false, final false
   inline float_t get_separation();
 
   // Ctor Parameters []
@@ -83,7 +83,7 @@ public:
                              uint32_t m_InternalFaceIndex1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19122 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19120 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

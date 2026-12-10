@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/TlsRsaUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TlsRsaUtilities)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -30,17 +30,17 @@ namespace Org::BouncyCastle::Crypto::Tls {
 class CORDL_TYPE TlsRsaUtilities : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GenerateEncryptedPreMasterSecret, addr 0x3739f5c, size 0x3fc, virtual false, abstract: false, final false
+  /// @brief Method GenerateEncryptedPreMasterSecret, addr 0x3724774, size 0x3fc, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> GenerateEncryptedPreMasterSecret(::Org::BouncyCastle::Crypto::Tls::TlsContext* context, ::Org::BouncyCastle::Crypto::Parameters::RsaKeyParameters* rsaServerPublicKey,
                                                                    ::System::IO::Stream* output);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::TlsRsaUtilities* New_ctor();
 
-  /// @brief Method SafeDecryptPreMasterSecret, addr 0x373bc00, size 0x410, virtual false, abstract: false, final false
+  /// @brief Method SafeDecryptPreMasterSecret, addr 0x3726418, size 0x410, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> SafeDecryptPreMasterSecret(::Org::BouncyCastle::Crypto::Tls::TlsContext* context, ::Org::BouncyCastle::Crypto::Parameters::RsaKeyParameters* rsaServerPrivateKey,
                                                              ::ArrayW<uint8_t> encryptedPreMasterSecret);
 
-  /// @brief Method .ctor, addr 0x373c010, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3726828, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

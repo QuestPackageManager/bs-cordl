@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "HMUI/HoverHint.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(HoverHint)
 namespace HMUI {
 class HoverHintController;
@@ -69,13 +69,13 @@ public:
 
   static inline ::HMUI::HoverHint* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5cc80c8, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5cafce8, size 0x88, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnPointerEnter, addr 0x5cc7d90, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method OnPointerEnter, addr 0x5caf9b0, size 0x18, virtual true, abstract: false, final true
   inline void OnPointerEnter(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnPointerExit, addr 0x5cc7e84, size 0xcc, virtual true, abstract: false, final true
+  /// @brief Method OnPointerExit, addr 0x5cafaa4, size 0xcc, virtual true, abstract: false, final true
   inline void OnPointerExit(::UnityEngine::EventSystems::PointerEventData* eventData);
 
   constexpr ::UnityW<::HMUI::HoverHintController> const& __cordl_internal_get__hoverHintController() const;
@@ -96,16 +96,16 @@ public:
 
   constexpr void __cordl_internal_set__worldCornersTemp(::ArrayW<::UnityEngine::Vector3> value);
 
-  /// @brief Method .ctor, addr 0x5cc8150, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cafd70, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_size, addr 0x5cc7bd8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method get_size, addr 0x5caf7f8, size 0xb4, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_size();
 
-  /// @brief Method get_text, addr 0x5cc7bc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x5caf7e8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
-  /// @brief Method get_worldCenter, addr 0x5cc7c8c, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method get_worldCenter, addr 0x5caf8ac, size 0x104, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_worldCenter();
 
   /// @brief Convert to "::UnityEngine::EventSystems::IEventSystemHandler"
@@ -117,7 +117,7 @@ public:
   /// @brief Convert to "::UnityEngine::EventSystems::IPointerExitHandler"
   constexpr ::UnityEngine::EventSystems::IPointerExitHandler* i___UnityEngine__EventSystems__IPointerExitHandler() noexcept;
 
-  /// @brief Method set_text, addr 0x5cc7bd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x5caf7f0, size 0x8, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
 protected:
@@ -135,7 +135,7 @@ public:
   HoverHint(HoverHint const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19639 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19637 };
 
   /// [SerializeField]
   /// @brief Field _text, offset: 0x20, size: 0x8, def value: None

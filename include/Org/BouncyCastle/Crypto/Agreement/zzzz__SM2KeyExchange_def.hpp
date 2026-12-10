@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Agreement/SM2KeyExchange.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SM2KeyExchange)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -72,45 +72,45 @@ public:
   /// @brief Field mW, offset 0x40, size 0x4
   __declspec(property(get = __cordl_internal_get_mW, put = __cordl_internal_set_mW)) int32_t mW;
 
-  /// @brief Method AddFieldElement, addr 0x3996a2c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method AddFieldElement, addr 0x3981244, size 0xe0, virtual false, abstract: false, final false
   inline void AddFieldElement(::Org::BouncyCastle::Crypto::IDigest* digest, ::Org::BouncyCastle::Math::EC::ECFieldElement* v);
 
-  /// @brief Method AddUserID, addr 0x3996b0c, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method AddUserID, addr 0x3981324, size 0x18c, virtual false, abstract: false, final false
   inline void AddUserID(::Org::BouncyCastle::Crypto::IDigest* digest, ::ArrayW<uint8_t> userID);
 
-  /// @brief Method CalculateInnerHash, addr 0x3995c40, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method CalculateInnerHash, addr 0x3980458, size 0x220, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> CalculateInnerHash(::Org::BouncyCastle::Crypto::IDigest* digest, ::Org::BouncyCastle::Math::EC::ECPoint* u, ::ArrayW<uint8_t> za, ::ArrayW<uint8_t> zb,
                                               ::Org::BouncyCastle::Math::EC::ECPoint* p1, ::Org::BouncyCastle::Math::EC::ECPoint* p2);
 
-  /// @brief Method CalculateKey, addr 0x39954f0, size 0x1d4, virtual true, abstract: false, final false
+  /// @brief Method CalculateKey, addr 0x397fd08, size 0x1d4, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> CalculateKey(int32_t kLen, ::Org::BouncyCastle::Crypto::ICipherParameters* pubParam);
 
-  /// @brief Method CalculateKeyWithConfirmation, addr 0x3995830, size 0x410, virtual true, abstract: false, final false
+  /// @brief Method CalculateKeyWithConfirmation, addr 0x3980048, size 0x410, virtual true, abstract: false, final false
   inline ::ArrayW<::ArrayW<uint8_t>> CalculateKeyWithConfirmation(int32_t kLen, ::ArrayW<uint8_t> confirmationTag, ::Org::BouncyCastle::Crypto::ICipherParameters* pubParam);
 
-  /// @brief Method CalculateU, addr 0x3996158, size 0x1cc, virtual true, abstract: false, final false
+  /// @brief Method CalculateU, addr 0x3980970, size 0x1cc, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECPoint* CalculateU(::Org::BouncyCastle::Crypto::Parameters::SM2KeyExchangePublicParameters* otherPub);
 
-  /// @brief Method GetZ, addr 0x39956c4, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method GetZ, addr 0x397fedc, size 0x16c, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetZ(::Org::BouncyCastle::Crypto::IDigest* digest, ::ArrayW<uint8_t> userID, ::Org::BouncyCastle::Math::EC::ECPoint* pubPoint);
 
-  /// @brief Method Init, addr 0x3995308, size 0x1e8, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x397fb20, size 0x1e8, virtual true, abstract: false, final false
   inline void Init(::Org::BouncyCastle::Crypto::ICipherParameters* privParam);
 
-  /// @brief Method Kdf, addr 0x39963dc, size 0x650, virtual true, abstract: false, final false
+  /// @brief Method Kdf, addr 0x3980bf4, size 0x650, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> Kdf(::Org::BouncyCastle::Math::EC::ECPoint* u, ::ArrayW<uint8_t> za, ::ArrayW<uint8_t> zb, int32_t klen);
 
   static inline ::Org::BouncyCastle::Crypto::Agreement::SM2KeyExchange* New_ctor();
 
   static inline ::Org::BouncyCastle::Crypto::Agreement::SM2KeyExchange* New_ctor(::Org::BouncyCastle::Crypto::IDigest* digest);
 
-  /// @brief Method Reduce, addr 0x3996324, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Reduce, addr 0x3980b3c, size 0xb8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* Reduce(::Org::BouncyCastle::Math::BigInteger* x);
 
-  /// @brief Method S1, addr 0x3995e60, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method S1, addr 0x3980678, size 0x17c, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> S1(::Org::BouncyCastle::Crypto::IDigest* digest, ::Org::BouncyCastle::Math::EC::ECPoint* u, ::ArrayW<uint8_t> inner);
 
-  /// @brief Method S2, addr 0x3995fdc, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method S2, addr 0x39807f4, size 0x17c, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> S2(::Org::BouncyCastle::Crypto::IDigest* digest, ::Org::BouncyCastle::Math::EC::ECPoint* u, ::ArrayW<uint8_t> inner);
 
   constexpr ::Org::BouncyCastle::Crypto::IDigest* const& __cordl_internal_get_mDigest() const;
@@ -167,10 +167,10 @@ public:
 
   constexpr void __cordl_internal_set_mW(int32_t value);
 
-  /// @brief Method .ctor, addr 0x39952a4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x397fabc, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x3995300, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x397fb18, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IDigest* digest);
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlLoader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlLoader)
 namespace System::Xml {
 class IDtdInfo;
@@ -74,84 +74,84 @@ public:
   /// @brief Field reader, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_reader, put = __cordl_internal_set_reader)) ::System::Xml::XmlReader* reader;
 
-  /// @brief Method CreateInnerXmlReader, addr 0x672add8, size 0x284, virtual false, abstract: false, final false
+  /// @brief Method CreateInnerXmlReader, addr 0x6712050, size 0x284, virtual false, abstract: false, final false
   inline ::System::Xml::XmlReader* CreateInnerXmlReader(::StringW xmlFragment, ::System::Xml::XmlNodeType nt, ::System::Xml::XmlParserContext* context, ::System::Xml::XmlDocument* doc);
 
-  /// @brief Method EntitizeName, addr 0x672b2f4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method EntitizeName, addr 0x671256c, size 0x6c, virtual false, abstract: false, final false
   inline ::StringW EntitizeName(::StringW name);
 
-  /// @brief Method ExpandEntity, addr 0x6726e44, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method ExpandEntity, addr 0x670e0bc, size 0x4c, virtual false, abstract: false, final false
   inline void ExpandEntity(::System::Xml::XmlEntity* ent);
 
-  /// @brief Method ExpandEntityReference, addr 0x67270dc, size 0x5e0, virtual false, abstract: false, final false
+  /// @brief Method ExpandEntityReference, addr 0x670e354, size 0x5e0, virtual false, abstract: false, final false
   inline void ExpandEntityReference(::System::Xml::XmlEntityReference* eref);
 
-  /// @brief Method GetContext, addr 0x672a544, size 0x894, virtual false, abstract: false, final false
+  /// @brief Method GetContext, addr 0x67117bc, size 0x894, virtual false, abstract: false, final false
   inline ::System::Xml::XmlParserContext* GetContext(::System::Xml::XmlNode* node);
 
-  /// @brief Method Load, addr 0x6723c44, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method Load, addr 0x670aebc, size 0x21c, virtual false, abstract: false, final false
   inline void Load(::System::Xml::XmlDocument* doc, ::System::Xml::XmlReader* reader, bool preserveWhitespace);
 
-  /// @brief Method LoadAttributeNode, addr 0x6728284, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method LoadAttributeNode, addr 0x670f4fc, size 0x2fc, virtual false, abstract: false, final false
   inline ::System::Xml::XmlAttribute* LoadAttributeNode();
 
-  /// @brief Method LoadAttributeNodeDirect, addr 0x672a140, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method LoadAttributeNodeDirect, addr 0x67113b8, size 0x144, virtual false, abstract: false, final false
   inline ::System::Xml::XmlAttribute* LoadAttributeNodeDirect();
 
-  /// @brief Method LoadAttributeValue, addr 0x6728d84, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method LoadAttributeValue, addr 0x670fffc, size 0x2f8, virtual false, abstract: false, final false
   inline void LoadAttributeValue(::System::Xml::XmlNode* parent, bool direct);
 
-  /// @brief Method LoadDeclarationNode, addr 0x672875c, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method LoadDeclarationNode, addr 0x670f9d4, size 0x1a4, virtual false, abstract: false, final false
   inline ::System::Xml::XmlDeclaration* LoadDeclarationNode();
 
-  /// @brief Method LoadDefaultAttribute, addr 0x6728bdc, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method LoadDefaultAttribute, addr 0x670fe54, size 0x1a8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlAttribute* LoadDefaultAttribute();
 
-  /// @brief Method LoadDocSequence, addr 0x6727c8c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method LoadDocSequence, addr 0x670ef04, size 0x6c, virtual false, abstract: false, final false
   inline void LoadDocSequence(::System::Xml::XmlDocument* parentDoc);
 
-  /// @brief Method LoadDocumentType, addr 0x6729524, size 0xc1c, virtual false, abstract: false, final false
+  /// @brief Method LoadDocumentType, addr 0x671079c, size 0xc1c, virtual false, abstract: false, final false
   inline void LoadDocumentType(::System::Xml::IDtdInfo* dtdInfo, ::System::Xml::XmlDocumentType* dtNode);
 
-  /// @brief Method LoadDocumentTypeNode, addr 0x6728900, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method LoadDocumentTypeNode, addr 0x670fb78, size 0x1ac, virtual false, abstract: false, final false
   inline ::System::Xml::XmlDocumentType* LoadDocumentTypeNode();
 
-  /// @brief Method LoadEntityReferenceNode, addr 0x6728580, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method LoadEntityReferenceNode, addr 0x670f7f8, size 0x1dc, virtual false, abstract: false, final false
   inline ::System::Xml::XmlEntityReference* LoadEntityReferenceNode(bool direct);
 
-  /// @brief Method LoadInnerXmlAttribute, addr 0x671d558, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method LoadInnerXmlAttribute, addr 0x67047d0, size 0x8, virtual false, abstract: false, final false
   inline void LoadInnerXmlAttribute(::System::Xml::XmlAttribute* node, ::StringW innerxmltext);
 
-  /// @brief Method LoadInnerXmlElement, addr 0x6726af4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method LoadInnerXmlElement, addr 0x670dd6c, size 0x74, virtual false, abstract: false, final false
   inline void LoadInnerXmlElement(::System::Xml::XmlElement* node, ::StringW innerxmltext);
 
-  /// @brief Method LoadNode, addr 0x6727cf8, size 0x58c, virtual false, abstract: false, final false
+  /// @brief Method LoadNode, addr 0x670ef70, size 0x58c, virtual false, abstract: false, final false
   inline ::System::Xml::XmlNode* LoadNode(bool skipOverWhitespace);
 
-  /// @brief Method LoadNodeDirect, addr 0x672907c, size 0x4a8, virtual false, abstract: false, final false
+  /// @brief Method LoadNodeDirect, addr 0x67102f4, size 0x4a8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlNode* LoadNodeDirect();
 
   static inline ::System::Xml::XmlLoader* New_ctor();
 
-  /// @brief Method ParseDocumentType, addr 0x6725568, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method ParseDocumentType, addr 0x670c7e0, size 0x68, virtual false, abstract: false, final false
   inline void ParseDocumentType(::System::Xml::XmlDocumentType* dtNode);
 
-  /// @brief Method ParseDocumentType, addr 0x672a284, size 0x2c0, virtual false, abstract: false, final false
+  /// @brief Method ParseDocumentType, addr 0x67114fc, size 0x2c0, virtual false, abstract: false, final false
   inline void ParseDocumentType(::System::Xml::XmlDocumentType* dtNode, bool bUseResolver, ::System::Xml::XmlResolver* resolver);
 
-  /// @brief Method ParsePartialContent, addr 0x6724ec4, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method ParsePartialContent, addr 0x670c13c, size 0x204, virtual false, abstract: false, final false
   inline ::System::Xml::XmlNamespaceManager* ParsePartialContent(::System::Xml::XmlNode* parentNode, ::StringW innerxmltext, ::System::Xml::XmlNodeType nt);
 
-  /// @brief Method ParseXmlDeclarationValue, addr 0x672057c, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method ParseXmlDeclarationValue, addr 0x67077f4, size 0x26c, virtual false, abstract: false, final false
   static inline void ParseXmlDeclarationValue(::StringW strValue, ::by_ref<::StringW> version, ::by_ref<::StringW> encoding, ::by_ref<::StringW> standalone);
 
-  /// @brief Method ReadCurrentNode, addr 0x67239c4, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method ReadCurrentNode, addr 0x670ac3c, size 0x118, virtual false, abstract: false, final false
   inline ::System::Xml::XmlNode* ReadCurrentNode(::System::Xml::XmlDocument* doc, ::System::Xml::XmlReader* reader);
 
-  /// @brief Method RemoveDuplicateNamespace, addr 0x672b05c, size 0x298, virtual false, abstract: false, final false
+  /// @brief Method RemoveDuplicateNamespace, addr 0x67122d4, size 0x298, virtual false, abstract: false, final false
   inline void RemoveDuplicateNamespace(::System::Xml::XmlElement* elem, ::System::Xml::XmlNamespaceManager* mgr, bool fCheckElemAttrs);
 
-  /// @brief Method UnexpectedNodeType, addr 0x6728aac, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method UnexpectedNodeType, addr 0x670fd24, size 0x130, virtual false, abstract: false, final false
   static inline ::System::Exception* UnexpectedNodeType(::System::Xml::XmlNodeType nodetype);
 
   constexpr ::System::Xml::XmlDocument* const& __cordl_internal_get_doc() const;
@@ -172,7 +172,7 @@ public:
 
   constexpr void __cordl_internal_set_reader(::System::Xml::XmlReader* value);
 
-  /// @brief Method .ctor, addr 0x671d554, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67047cc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -190,7 +190,7 @@ public:
   XmlLoader(XmlLoader const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11366 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11364 };
 
   /// @brief Field doc, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::XmlDocument* ___doc;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/JsonExtensionDataAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -44,23 +44,23 @@ public:
 
   constexpr void __cordl_internal_set__WriteData_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x612dd6c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6114fd8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ReadData, addr 0x612dd5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ReadData, addr 0x6114fc8, size 0x8, virtual false, abstract: false, final false
   inline bool get_ReadData();
 
   /// [CompilerGenerated]
-  /// @brief Method get_WriteData, addr 0x612dd4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_WriteData, addr 0x6114fb8, size 0x8, virtual false, abstract: false, final false
   inline bool get_WriteData();
 
   /// [CompilerGenerated]
-  /// @brief Method set_ReadData, addr 0x612dd64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ReadData, addr 0x6114fd0, size 0x8, virtual false, abstract: false, final false
   inline void set_ReadData(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_WriteData, addr 0x612dd54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_WriteData, addr 0x6114fc0, size 0x8, virtual false, abstract: false, final false
   inline void set_WriteData(bool value);
 
 protected:
@@ -78,7 +78,7 @@ public:
   JsonExtensionDataAttribute(JsonExtensionDataAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13501 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13499 };
 
   /// [CompilerGenerated]
   /// @brief Field <WriteData>k__BackingField, offset: 0x10, size: 0x1, def value: None

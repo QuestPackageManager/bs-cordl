@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/GUITargetAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(GUITargetAttribute)
 namespace System {
@@ -29,7 +29,7 @@ public:
   __declspec(property(get = __cordl_internal_get_displayMask, put = __cordl_internal_set_displayMask)) int32_t displayMask;
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetGUITargetAttrValue, addr 0x6fe7800, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method GetGUITargetAttrValue, addr 0x6fcea84, size 0x174, virtual false, abstract: false, final false
   static inline int32_t GetGUITargetAttrValue(::System::Type* klass, ::StringW methodName);
 
   constexpr int32_t const& __cordl_internal_get_displayMask() const;
@@ -53,7 +53,7 @@ public:
   GUITargetAttribute(GUITargetAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20217 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20215 };
 
   /// @brief Field displayMask, offset: 0x10, size: 0x4, def value: None
   int32_t ___displayMask;

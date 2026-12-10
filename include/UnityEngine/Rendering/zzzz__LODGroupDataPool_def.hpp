@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/LODGroupDataPool.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -124,7 +124,7 @@ public:
   LODGroupDataPool_LodGroupShaderIDs(LODGroupDataPool_LodGroupShaderIDs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18330 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18328 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -177,18 +177,18 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x6ca57f8, size 0xb8, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6c8ca70, size 0xb8, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method FreeLODGroupData, addr 0x6ca5c90, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method FreeLODGroupData, addr 0x6c8cf08, size 0x40, virtual false, abstract: false, final false
   inline void FreeLODGroupData(::Unity::Collections::NativeArray_1<::UnityEngine::EntityId> destroyedLODGroupsID);
 
   static inline ::UnityEngine::Rendering::LODGroupDataPool* New_ctor(::UnityEngine::Rendering::GPUResidentDrawerResources* resources, int32_t initialInstanceCount, bool supportDitheringCrossFade);
 
-  /// @brief Method UpdateLODGroupData, addr 0x6ca5a2c, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method UpdateLODGroupData, addr 0x6c8cca4, size 0x264, virtual false, abstract: false, final false
   inline void UpdateLODGroupData(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::GPUDrivenLODGroupData const> inputData);
 
-  /// @brief Method UpdateLODGroupTransformData, addr 0x6ca58b0, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method UpdateLODGroupTransformData, addr 0x6c8cb28, size 0x17c, virtual false, abstract: false, final false
   inline void UpdateLODGroupTransformData(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::GPUDrivenLODGroupData const> inputData);
 
   constexpr int32_t const& __cordl_internal_get_m_CrossfadedRendererCount() const;
@@ -227,19 +227,19 @@ public:
 
   constexpr void __cordl_internal_set_m_SupportDitheringCrossFade(bool value);
 
-  /// @brief Method .ctor, addr 0x6ca56dc, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c8c954, size 0x11c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::GPUResidentDrawerResources* resources, int32_t initialInstanceCount, bool supportDitheringCrossFade);
 
-  /// @brief Method get_activeLodGroupCount, addr 0x6ca5678, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_activeLodGroupCount, addr 0x6c8c8f0, size 0x64, virtual false, abstract: false, final false
   inline int32_t get_activeLodGroupCount();
 
-  /// @brief Method get_crossfadedRendererCount, addr 0x6ca5670, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_crossfadedRendererCount, addr 0x6c8c8e8, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_crossfadedRendererCount();
 
-  /// @brief Method get_lodGroupCullingData, addr 0x6ca5668, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lodGroupCullingData, addr 0x6c8c8e0, size 0x8, virtual false, abstract: false, final false
   inline ::Unity::Collections::NativeList_1<::UnityEngine::Rendering::LODGroupCullingData> get_lodGroupCullingData();
 
-  /// @brief Method get_lodGroupDataHash, addr 0x6ca565c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_lodGroupDataHash, addr 0x6c8c8d4, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Collections::NativeParallelHashMap_2<int32_t, ::UnityEngine::Rendering::GPUInstanceIndex> get_lodGroupDataHash();
 
   /// @brief Convert to "::System::IDisposable"
@@ -260,7 +260,7 @@ public:
   LODGroupDataPool(LODGroupDataPool const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18331 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18329 };
 
   /// @brief Field m_LODGroupData, offset: 0x10, size: 0x8, def value: None
   ::Unity::Collections::NativeList_1<::UnityEngine::Rendering::LODGroupData> ___m_LODGroupData;

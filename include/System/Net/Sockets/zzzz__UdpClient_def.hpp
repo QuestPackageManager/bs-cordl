@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Sockets/UdpClient.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/Sockets/zzzz__AddressFamily_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(UdpClient)
 namespace System::Net::Sockets {
@@ -75,47 +75,47 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method BeginReceive, addr 0x67d10cc, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method BeginReceive, addr 0x67b8344, size 0x13c, virtual false, abstract: false, final false
   inline ::System::IAsyncResult* BeginReceive(::System::AsyncCallback* requestCallback, ::System::Object* state);
 
-  /// @brief Method BeginSend, addr 0x67d0e28, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method BeginSend, addr 0x67b80a0, size 0x1fc, virtual false, abstract: false, final false
   inline ::System::IAsyncResult* BeginSend(::ArrayW<uint8_t> datagram, int32_t bytes, ::System::Net::IPEndPoint* endPoint, ::System::AsyncCallback* requestCallback, ::System::Object* state);
 
-  /// @brief Method CheckForBroadcast, addr 0x67d0d44, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method CheckForBroadcast, addr 0x67b7fbc, size 0x58, virtual false, abstract: false, final false
   inline void CheckForBroadcast(::System::Net::IPAddress* ipAddress);
 
-  /// @brief Method Dispose, addr 0x67d0cb0, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x67b7f28, size 0x10, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x67d0cc0, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x67b7f38, size 0x84, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method EndReceive, addr 0x67d1208, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method EndReceive, addr 0x67b8480, size 0x1f8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> EndReceive(::System::IAsyncResult* asyncResult, ::by_ref<::System::Net::IPEndPoint*> remoteEP);
 
-  /// @brief Method EndSend, addr 0x67d1024, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method EndSend, addr 0x67b829c, size 0xa8, virtual false, abstract: false, final false
   inline int32_t EndSend(::System::IAsyncResult* asyncResult);
 
-  /// @brief Method FreeResources, addr 0x67d0c5c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method FreeResources, addr 0x67b7ed4, size 0x54, virtual false, abstract: false, final false
   inline void FreeResources();
 
-  /// @brief Method IsBroadcast, addr 0x67d0d9c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method IsBroadcast, addr 0x67b8014, size 0x8c, virtual false, abstract: false, final false
   static inline bool IsBroadcast(::System::Net::IPAddress* address);
 
   static inline ::System::Net::Sockets::UdpClient* New_ctor(::System::Net::Sockets::AddressFamily family);
 
-  /// @brief Method ReceiveAsync, addr 0x67d1548, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method ReceiveAsync, addr 0x67b87c0, size 0x138, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::System::Net::Sockets::UdpReceiveResult>* ReceiveAsync();
 
-  /// @brief Method SendAsync, addr 0x67d1400, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method SendAsync, addr 0x67b8678, size 0x148, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* SendAsync(::ArrayW<uint8_t> datagram, int32_t bytes, ::System::Net::IPEndPoint* endPoint);
 
   /// [CompilerGenerated]
-  /// @brief Method <ReceiveAsync>b__65_0, addr 0x67d1680, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <ReceiveAsync>b__65_0, addr 0x67b88f8, size 0x4, virtual false, abstract: false, final false
   inline ::System::IAsyncResult* _ReceiveAsync_b__65_0(::System::AsyncCallback* callback, ::System::Object* state);
 
   /// [CompilerGenerated]
-  /// @brief Method <ReceiveAsync>b__65_1, addr 0x67d1684, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method <ReceiveAsync>b__65_1, addr 0x67b88fc, size 0x34, virtual false, abstract: false, final false
   inline ::System::Net::Sockets::UdpReceiveResult _ReceiveAsync_b__65_1(::System::IAsyncResult* ar);
 
   constexpr bool const& __cordl_internal_get_m_Active() const;
@@ -154,19 +154,19 @@ public:
 
   constexpr void __cordl_internal_set_m_IsBroadcast(bool value);
 
-  /// @brief Method .ctor, addr 0x67d0aa8, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67b7d20, size 0x138, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::Sockets::AddressFamily family);
 
-  /// @brief Method createClientSocket, addr 0x67d0be0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method createClientSocket, addr 0x67b7e58, size 0x6c, virtual false, abstract: false, final false
   inline void createClientSocket();
 
-  /// @brief Method get_Client, addr 0x67d0c4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Client, addr 0x67b7ec4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::Sockets::Socket* get_Client();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
-  /// @brief Method set_Client, addr 0x67d0c54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Client, addr 0x67b7ecc, size 0x8, virtual false, abstract: false, final false
   inline void set_Client(::System::Net::Sockets::Socket* value);
 
 protected:
@@ -184,7 +184,7 @@ public:
   UdpClient(UdpClient const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12722 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12720 };
 
   /// @brief Field m_ClientSocket, offset: 0x10, size: 0x8, def value: None
   ::System::Net::Sockets::Socket* ___m_ClientSocket;

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/X509Certificates/X509SubjectKeyIdentifierExtension.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/X509Certificates/zzzz__X509Extension_def.hpp"
 #include "System/Security/Cryptography/zzzz__AsnDecodeStatus_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509SubjectKeyIdentifierExtension)
 namespace System::Security::Cryptography::X509Certificates {
@@ -46,22 +46,22 @@ public:
   /// @brief Field _subjectKeyIdentifier, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__subjectKeyIdentifier, put = __cordl_internal_set__subjectKeyIdentifier)) ::ArrayW<uint8_t> _subjectKeyIdentifier;
 
-  /// @brief Method CopyFrom, addr 0x681875c, size 0x1c4, virtual true, abstract: false, final false
+  /// @brief Method CopyFrom, addr 0x67ff9d4, size 0x1c4, virtual true, abstract: false, final false
   inline void CopyFrom(::System::Security::Cryptography::AsnEncodedData* asnEncodedData);
 
-  /// @brief Method Decode, addr 0x6817d90, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method Decode, addr 0x67ff008, size 0x15c, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::AsnDecodeStatus Decode(::ArrayW<uint8_t> extension);
 
-  /// @brief Method Encode, addr 0x681808c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x67ff304, size 0x64, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> Encode();
 
-  /// @brief Method FromHex, addr 0x6818240, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method FromHex, addr 0x67ff4b8, size 0xf4, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> FromHex(::StringW hex);
 
-  /// @brief Method FromHexChar, addr 0x6818920, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method FromHexChar, addr 0x67ffb98, size 0x3c, virtual false, abstract: false, final false
   static inline uint8_t FromHexChar(char16_t c);
 
-  /// @brief Method FromHexChars, addr 0x681895c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method FromHexChars, addr 0x67ffbd4, size 0x9c, virtual false, abstract: false, final false
   static inline uint8_t FromHexChars(char16_t c1, char16_t c2);
 
   static inline ::System::Security::Cryptography::X509Certificates::X509SubjectKeyIdentifierExtension* New_ctor();
@@ -78,7 +78,7 @@ public:
 
   static inline ::System::Security::Cryptography::X509Certificates::X509SubjectKeyIdentifierExtension* New_ctor(::StringW subjectKeyIdentifier, bool critical);
 
-  /// @brief Method ToString, addr 0x68189f8, size 0x268, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x67ffc70, size 0x268, virtual true, abstract: false, final false
   inline ::StringW ToString(bool multiLine);
 
   constexpr ::StringW const& __cordl_internal_get__ski() const;
@@ -99,26 +99,26 @@ public:
 
   constexpr void __cordl_internal_set__subjectKeyIdentifier(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x6817c44, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67feebc, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6817cd0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67fef48, size 0xc0, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::AsnEncodedData* encodedSubjectKeyIdentifier, bool critical);
 
-  /// @brief Method .ctor, addr 0x6818340, size 0x398, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ff5b8, size 0x398, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::X509Certificates::PublicKey* key, ::System::Security::Cryptography::X509Certificates::X509SubjectKeyIdentifierHashAlgorithm algorithm,
                     bool critical);
 
-  /// @brief Method .ctor, addr 0x6818334, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ff5ac, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::X509Certificates::PublicKey* key, bool critical);
 
-  /// @brief Method .ctor, addr 0x6817eec, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ff164, size 0x1a0, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> subjectKeyIdentifier, bool critical);
 
-  /// @brief Method .ctor, addr 0x68180f0, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ff368, size 0x150, virtual false, abstract: false, final false
   inline void _ctor(::StringW subjectKeyIdentifier, bool critical);
 
-  /// @brief Method get_SubjectKeyIdentifier, addr 0x68186d8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_SubjectKeyIdentifier, addr 0x67ff950, size 0x84, virtual false, abstract: false, final false
   inline ::StringW get_SubjectKeyIdentifier();
 
 protected:
@@ -136,7 +136,7 @@ public:
   X509SubjectKeyIdentifierExtension(X509SubjectKeyIdentifierExtension const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12156 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12154 };
 
   /// @brief Field friendlyName offset 0xffffffff size 0x8
   static constexpr ::ConstString friendlyName{ u"Subject Key Identifier" };

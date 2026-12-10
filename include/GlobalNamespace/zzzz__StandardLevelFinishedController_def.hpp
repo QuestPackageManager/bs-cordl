@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/StandardLevelFinishedController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -40,18 +40,18 @@ public:
   __declspec(property(get = __cordl_internal_get__standardLevelSceneSetupData,
                       put = __cordl_internal_set__standardLevelSceneSetupData)) ::GlobalNamespace::StandardLevelScenesTransitionSetupData* _standardLevelSceneSetupData;
 
-  /// @brief Method HandleLevelFinished, addr 0x5e0f834, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleLevelFinished, addr 0x5df69a4, size 0x4, virtual false, abstract: false, final false
   inline void HandleLevelFinished();
 
   static inline ::GlobalNamespace::StandardLevelFinishedController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e0f6fc, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5df686c, size 0x138, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5e0f608, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5df6778, size 0xf4, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method StartLevelFinished, addr 0x5e0f838, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method StartLevelFinished, addr 0x5df69a8, size 0x54, virtual false, abstract: false, final false
   inline void StartLevelFinished();
 
   constexpr ::GlobalNamespace::ILevelEndActions* const& __cordl_internal_get__gameplayManager() const;
@@ -72,7 +72,7 @@ public:
 
   constexpr void __cordl_internal_set__standardLevelSceneSetupData(::GlobalNamespace::StandardLevelScenesTransitionSetupData* value);
 
-  /// @brief Method .ctor, addr 0x5e0f88c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df69fc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

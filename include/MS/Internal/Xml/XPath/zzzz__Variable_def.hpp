@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "MS/Internal/Xml/XPath/Variable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "MS/Internal/Xml/XPath/zzzz__AstNode_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Variable)
 namespace MS::Internal::Xml::XPath {
 struct AstNode_AstType;
@@ -50,13 +50,13 @@ public:
 
   constexpr void __cordl_internal_set__prefix(::StringW value);
 
-  /// @brief Method .ctor, addr 0x66dbdfc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66c3074, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::StringW prefix);
 
-  /// @brief Method get_ReturnType, addr 0x66dbe0c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ReturnType, addr 0x66c3084, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XPath::XPathResultType get_ReturnType();
 
-  /// @brief Method get_Type, addr 0x66dbe04, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Type, addr 0x66c307c, size 0x8, virtual true, abstract: false, final false
   inline ::MS::Internal::Xml::XPath::AstNode_AstType get_Type();
 
 protected:
@@ -74,7 +74,7 @@ public:
   Variable(Variable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11846 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11844 };
 
   /// @brief Field _localname, offset: 0x10, size: 0x8, def value: None
   ::StringW ____localname;

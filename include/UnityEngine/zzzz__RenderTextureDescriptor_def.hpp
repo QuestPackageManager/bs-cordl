@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/RenderTextureDescriptor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Experimental/Rendering/zzzz__GraphicsFormat_def.hpp"
@@ -97,208 +97,208 @@ public:
 
   __declspec(property(get = get_width, put = set_width)) int32_t width;
 
-  /// @brief Method SetOrClearRenderTextureCreationFlag, addr 0x6f5de10, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method SetOrClearRenderTextureCreationFlag, addr 0x6f45088, size 0x1c, virtual false, abstract: false, final false
   inline void SetOrClearRenderTextureCreationFlag(bool value, ::UnityEngine::RenderTextureCreationFlags flag);
 
   /// [ExcludeFromDocs]
-  /// @brief Method .ctor, addr 0x6f5e18c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f45404, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t width, int32_t height);
 
   /// [ExcludeFromDocs]
-  /// @brief Method .ctor, addr 0x6f5e240, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f454b8, size 0x94, virtual false, abstract: false, final false
   inline void _ctor(int32_t width, int32_t height, ::UnityEngine::Experimental::Rendering::GraphicsFormat colorFormat, int32_t depthBufferBits);
 
   /// [ExcludeFromDocs]
-  /// @brief Method .ctor, addr 0x6f5e2d4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f4554c, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(int32_t width, int32_t height, ::UnityEngine::Experimental::Rendering::GraphicsFormat colorFormat, int32_t depthBufferBits, int32_t mipCount);
 
   /// [ExcludeFromDocs]
-  /// @brief Method .ctor, addr 0x6f5da7c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f44cf4, size 0xc0, virtual false, abstract: false, final false
   inline void _ctor(int32_t width, int32_t height, ::UnityEngine::Experimental::Rendering::GraphicsFormat colorFormat, ::UnityEngine::Experimental::Rendering::GraphicsFormat depthStencilFormat);
 
   /// [ExcludeFromDocs]
-  /// @brief Method .ctor, addr 0x6f5e414, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f4568c, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(int32_t width, int32_t height, ::UnityEngine::Experimental::Rendering::GraphicsFormat colorFormat, ::UnityEngine::Experimental::Rendering::GraphicsFormat depthStencilFormat,
                     int32_t mipCount);
 
   /// [ExcludeFromDocs]
-  /// @brief Method .ctor, addr 0x6f5e198, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f45410, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t width, int32_t height, ::UnityEngine::RenderTextureFormat colorFormat);
 
   /// [ExcludeFromDocs]
-  /// @brief Method .ctor, addr 0x6f5e1a0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f45418, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(int32_t width, int32_t height, ::UnityEngine::RenderTextureFormat colorFormat, int32_t depthBufferBits);
 
   /// [ExcludeFromDocs]
-  /// @brief Method .ctor, addr 0x6f5e238, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f454b0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t width, int32_t height, ::UnityEngine::RenderTextureFormat colorFormat, int32_t depthBufferBits, int32_t mipCount);
 
-  /// @brief Method .ctor, addr 0x6f5e33c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f455b4, size 0xd8, virtual false, abstract: false, final false
   inline void _ctor(int32_t width, int32_t height, /* [DefaultValue("RenderTextureFormat.Default")] */ ::UnityEngine::RenderTextureFormat colorFormat,
                     /* [DefaultValue("0")] */ int32_t depthBufferBits, /* [DefaultValue("Texture.GenerateAllMips")] */ int32_t mipCount,
                     /* [DefaultValue("RenderTextureReadWrite.Linear")] */ ::UnityEngine::RenderTextureReadWrite readWrite);
 
-  /// @brief Method get_autoGenerateMips, addr 0x6f5e48c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_autoGenerateMips, addr 0x6f45704, size 0xc, virtual false, abstract: false, final false
   inline bool get_autoGenerateMips();
 
-  /// @brief Method get_bindMS, addr 0x6f5e4e4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_bindMS, addr 0x6f4575c, size 0xc, virtual false, abstract: false, final false
   inline bool get_bindMS();
 
-  /// @brief Method get_colorFormat, addr 0x6f5d8cc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_colorFormat, addr 0x6f44b44, size 0x9c, virtual false, abstract: false, final false
   inline ::UnityEngine::RenderTextureFormat get_colorFormat();
 
-  /// @brief Method get_depthBufferBits, addr 0x6f5dfa8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_depthBufferBits, addr 0x6f45220, size 0x7c, virtual false, abstract: false, final false
   inline int32_t get_depthBufferBits();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_depthStencilFormat, addr 0x6f5de34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_depthStencilFormat, addr 0x6f450ac, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Experimental::Rendering::GraphicsFormat get_depthStencilFormat();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_dimension, addr 0x6f5e14c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dimension, addr 0x6f453c4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::TextureDimension get_dimension();
 
-  /// @brief Method get_enableRandomWrite, addr 0x6f5e4b8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_enableRandomWrite, addr 0x6f45730, size 0xc, virtual false, abstract: false, final false
   inline bool get_enableRandomWrite();
 
-  /// @brief Method get_enableShadingRate, addr 0x6f5e548, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_enableShadingRate, addr 0x6f457c0, size 0xc, virtual false, abstract: false, final false
   inline bool get_enableShadingRate();
 
-  /// @brief Method get_graphicsFormat, addr 0x6f5d8c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_graphicsFormat, addr 0x6f44b3c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Experimental::Rendering::GraphicsFormat get_graphicsFormat();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_height, addr 0x6f5dd28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_height, addr 0x6f44fa0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_height();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_memoryless, addr 0x6f5e17c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_memoryless, addr 0x6f453f4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::RenderTextureMemoryless get_memoryless();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_mipCount, addr 0x6f5dd58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mipCount, addr 0x6f44fd0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_mipCount();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_msaaSamples, addr 0x6f5dd38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_msaaSamples, addr 0x6f44fb0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_msaaSamples();
 
-  /// @brief Method get_sRGB, addr 0x6f5df2c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_sRGB, addr 0x6f451a4, size 0x7c, virtual false, abstract: false, final false
   inline bool get_sRGB();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_shadowSamplingMode, addr 0x6f5e15c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_shadowSamplingMode, addr 0x6f453d4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::ShadowSamplingMode get_shadowSamplingMode();
 
-  /// @brief Method get_useDynamicScale, addr 0x6f5e510, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_useDynamicScale, addr 0x6f45788, size 0xc, virtual false, abstract: false, final false
   inline bool get_useDynamicScale();
 
-  /// @brief Method get_useDynamicScaleExplicit, addr 0x6f5e51c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_useDynamicScaleExplicit, addr 0x6f45794, size 0xc, virtual false, abstract: false, final false
   inline bool get_useDynamicScaleExplicit();
 
-  /// @brief Method get_useMipMap, addr 0x6f5e470, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_useMipMap, addr 0x6f456e8, size 0xc, virtual false, abstract: false, final false
   inline bool get_useMipMap();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_volumeDepth, addr 0x6f5dd48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_volumeDepth, addr 0x6f44fc0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_volumeDepth();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_vrUsage, addr 0x6f5e16c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_vrUsage, addr 0x6f453e4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::VRTextureUsage get_vrUsage();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_width, addr 0x6f5dd18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_width, addr 0x6f44f90, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_width();
 
-  /// @brief Method set_autoGenerateMips, addr 0x6f5e498, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_autoGenerateMips, addr 0x6f45710, size 0x20, virtual false, abstract: false, final false
   inline void set_autoGenerateMips(bool value);
 
-  /// @brief Method set_bindMS, addr 0x6f5e4f0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_bindMS, addr 0x6f45768, size 0x20, virtual false, abstract: false, final false
   inline void set_bindMS(bool value);
 
-  /// @brief Method set_colorFormat, addr 0x6f5de44, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method set_colorFormat, addr 0x6f450bc, size 0xe8, virtual false, abstract: false, final false
   inline void set_colorFormat(::UnityEngine::RenderTextureFormat value);
 
-  /// @brief Method set_createdFromScript, addr 0x6f5d9ac, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_createdFromScript, addr 0x6f44c24, size 0x20, virtual false, abstract: false, final false
   inline void set_createdFromScript(bool value);
 
-  /// @brief Method set_depthBufferBits, addr 0x6f5e120, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_depthBufferBits, addr 0x6f45398, size 0x2c, virtual false, abstract: false, final false
   inline void set_depthBufferBits(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_depthStencilFormat, addr 0x6f5de3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_depthStencilFormat, addr 0x6f450b4, size 0x8, virtual false, abstract: false, final false
   inline void set_depthStencilFormat(::UnityEngine::Experimental::Rendering::GraphicsFormat value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_dimension, addr 0x6f5e154, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_dimension, addr 0x6f453cc, size 0x8, virtual false, abstract: false, final false
   inline void set_dimension(::UnityEngine::Rendering::TextureDimension value);
 
-  /// @brief Method set_enableRandomWrite, addr 0x6f5e4c4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_enableRandomWrite, addr 0x6f4573c, size 0x20, virtual false, abstract: false, final false
   inline void set_enableRandomWrite(bool value);
 
-  /// @brief Method set_enableShadingRate, addr 0x6f5e554, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_enableShadingRate, addr 0x6f457cc, size 0x20, virtual false, abstract: false, final false
   inline void set_enableShadingRate(bool value);
 
-  /// @brief Method set_graphicsFormat, addr 0x6f5dd68, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method set_graphicsFormat, addr 0x6f44fe0, size 0xa8, virtual false, abstract: false, final false
   inline void set_graphicsFormat(::UnityEngine::Experimental::Rendering::GraphicsFormat value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_height, addr 0x6f5dd30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_height, addr 0x6f44fa8, size 0x8, virtual false, abstract: false, final false
   inline void set_height(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_memoryless, addr 0x6f5e184, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_memoryless, addr 0x6f453fc, size 0x8, virtual false, abstract: false, final false
   inline void set_memoryless(::UnityEngine::RenderTextureMemoryless value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_mipCount, addr 0x6f5dd60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_mipCount, addr 0x6f44fd8, size 0x8, virtual false, abstract: false, final false
   inline void set_mipCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_msaaSamples, addr 0x6f5dd40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_msaaSamples, addr 0x6f44fb8, size 0x8, virtual false, abstract: false, final false
   inline void set_msaaSamples(int32_t value);
 
-  /// @brief Method set_sRGB, addr 0x6f5e024, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method set_sRGB, addr 0x6f4529c, size 0xfc, virtual false, abstract: false, final false
   inline void set_sRGB(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_shadowSamplingMode, addr 0x6f5e164, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_shadowSamplingMode, addr 0x6f453dc, size 0x8, virtual false, abstract: false, final false
   inline void set_shadowSamplingMode(::UnityEngine::Rendering::ShadowSamplingMode value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_stencilFormat, addr 0x6f5de2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_stencilFormat, addr 0x6f450a4, size 0x8, virtual false, abstract: false, final false
   inline void set_stencilFormat(::UnityEngine::Experimental::Rendering::GraphicsFormat value);
 
-  /// @brief Method set_useDynamicScale, addr 0x6f5db3c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_useDynamicScale, addr 0x6f44db4, size 0x20, virtual false, abstract: false, final false
   inline void set_useDynamicScale(bool value);
 
-  /// @brief Method set_useDynamicScaleExplicit, addr 0x6f5e528, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_useDynamicScaleExplicit, addr 0x6f457a0, size 0x20, virtual false, abstract: false, final false
   inline void set_useDynamicScaleExplicit(bool value);
 
-  /// @brief Method set_useMipMap, addr 0x6f5e47c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_useMipMap, addr 0x6f456f4, size 0x10, virtual false, abstract: false, final false
   inline void set_useMipMap(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_volumeDepth, addr 0x6f5dd50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_volumeDepth, addr 0x6f44fc8, size 0x8, virtual false, abstract: false, final false
   inline void set_volumeDepth(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_vrUsage, addr 0x6f5e174, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_vrUsage, addr 0x6f453ec, size 0x8, virtual false, abstract: false, final false
   inline void set_vrUsage(::UnityEngine::VRTextureUsage value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_width, addr 0x6f5dd20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_width, addr 0x6f44f98, size 0x8, virtual false, abstract: false, final false
   inline void set_width(int32_t value);
 
   // Ctor Parameters []
@@ -323,7 +323,7 @@ public:
                                     ::UnityEngine::RenderTextureCreationFlags _flags, ::UnityEngine::RenderTextureMemoryless _memoryless_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9824 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9822 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x34 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Util/TokenizerShortBlock.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TokenizerShortBlock)
 // Forward declare root types
@@ -41,7 +41,7 @@ public:
 
   constexpr void __cordl_internal_set_m_next(::System::Security::Util::TokenizerShortBlock* value);
 
-  /// @brief Method .ctor, addr 0x5f489c8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f2fc34, size 0x54, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

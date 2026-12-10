@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SaberSwingRating.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -20,13 +20,13 @@ namespace GlobalNamespace {
 class CORDL_TYPE SaberSwingRating : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method AfterCutStepRating, addr 0x39bd444, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method AfterCutStepRating, addr 0x39a7c5c, size 0x40, virtual false, abstract: false, final false
   static inline float_t AfterCutStepRating(float_t angleDiff, float_t normalDiff);
 
-  /// @brief Method BeforeCutStepRating, addr 0x39bd3d4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method BeforeCutStepRating, addr 0x39a7bec, size 0x40, virtual false, abstract: false, final false
   static inline float_t BeforeCutStepRating(float_t angleDiff, float_t normalDiff);
 
-  /// @brief Method NormalRating, addr 0x39bd414, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method NormalRating, addr 0x39a7c2c, size 0x30, virtual false, abstract: false, final false
   static inline float_t NormalRating(float_t normalDiff);
 
 protected:
@@ -44,7 +44,7 @@ public:
   SaberSwingRating(SaberSwingRating const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14321 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14319 };
 
   /// @brief Field kAfterCutAngleFor1Rating offset 0xffffffff size 0x4
   static constexpr float_t kAfterCutAngleFor1Rating{ static_cast<float_t>(60.0f) };

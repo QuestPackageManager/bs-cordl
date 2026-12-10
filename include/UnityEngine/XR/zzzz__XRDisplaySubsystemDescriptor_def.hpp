@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/XRDisplaySubsystemDescriptor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__IntegratedSubsystemDescriptor_1_def.hpp"
@@ -23,7 +23,7 @@ public:
   // Declarations
   static inline ::UnityEngine::XR::XRDisplaySubsystemDescriptor* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7313db0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72fb038, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -41,7 +41,7 @@ public:
   XRDisplaySubsystemDescriptor(XRDisplaySubsystemDescriptor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22486 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22402 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

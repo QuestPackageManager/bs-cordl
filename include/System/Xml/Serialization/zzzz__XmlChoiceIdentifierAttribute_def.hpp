@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlChoiceIdentifierAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlChoiceIdentifierAttribute)
 namespace System::Text {
 class StringBuilder;
@@ -29,7 +29,7 @@ public:
   /// @brief Field memberName, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_memberName, put = __cordl_internal_set_memberName)) ::StringW memberName;
 
-  /// @brief Method AddKeyHash, addr 0x6758f3c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method AddKeyHash, addr 0x67401b4, size 0x84, virtual false, abstract: false, final false
   inline void AddKeyHash(::System::Text::StringBuilder* sb);
 
   constexpr ::StringW const& __cordl_internal_get_memberName() const;
@@ -38,7 +38,7 @@ public:
 
   constexpr void __cordl_internal_set_memberName(::StringW value);
 
-  /// @brief Method get_MemberName, addr 0x6758f1c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_MemberName, addr 0x6740194, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_MemberName();
 
 protected:
@@ -56,7 +56,7 @@ public:
   XmlChoiceIdentifierAttribute(XmlChoiceIdentifierAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11477 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11475 };
 
   /// @brief Field memberName, offset: 0x10, size: 0x8, def value: None
   ::StringW ___memberName;

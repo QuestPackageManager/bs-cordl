@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Serialization/JsonLinqContract.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Serialization/zzzz__JsonContract_def.hpp"
@@ -26,7 +26,7 @@ public:
   static inline ::Newtonsoft::Json::Serialization::JsonLinqContract* New_ctor(::System::Type* underlyingType);
 
   /// [NullableContext(1)]
-  /// @brief Method .ctor, addr 0x61939bc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x617ac28, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* underlyingType);
 
 protected:
@@ -44,7 +44,7 @@ public:
   JsonLinqContract(JsonLinqContract const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13756 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13754 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

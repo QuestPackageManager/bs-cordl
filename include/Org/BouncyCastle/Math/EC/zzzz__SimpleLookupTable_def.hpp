@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/SimpleLookupTable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Math/EC/zzzz__AbstractECLookupTable_def.hpp"
 #include "Org/BouncyCastle/Math/EC/zzzz__ECPoint_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SimpleLookupTable)
 namespace Org::BouncyCastle::Math::EC {
@@ -30,13 +30,13 @@ public:
   /// @brief Field points, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_points, put = __cordl_internal_set_points)) ::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> points;
 
-  /// @brief Method Copy, addr 0x37e2758, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method Copy, addr 0x37ccf70, size 0x104, virtual false, abstract: false, final false
   static inline ::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> Copy(::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> points, int32_t off, int32_t len);
 
-  /// @brief Method Lookup, addr 0x37e2898, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method Lookup, addr 0x37cd0b0, size 0x4c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECPoint* Lookup(int32_t index);
 
-  /// @brief Method LookupVar, addr 0x37e28e4, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method LookupVar, addr 0x37cd0fc, size 0x30, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECPoint* LookupVar(int32_t index);
 
   static inline ::Org::BouncyCastle::Math::EC::SimpleLookupTable* New_ctor(::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> points, int32_t off, int32_t len);
@@ -47,10 +47,10 @@ public:
 
   constexpr void __cordl_internal_set_points(::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> value);
 
-  /// @brief Method .ctor, addr 0x37e285c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37cd074, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> points, int32_t off, int32_t len);
 
-  /// @brief Method get_Size, addr 0x37e2880, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_Size, addr 0x37cd098, size 0x18, virtual true, abstract: false, final false
   inline int32_t get_Size();
 
 protected:

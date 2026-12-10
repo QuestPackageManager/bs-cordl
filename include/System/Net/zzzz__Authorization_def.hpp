@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Authorization.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Authorization)
 // Forward declare root types
 namespace System::Net {
@@ -55,16 +55,16 @@ public:
 
   constexpr void __cordl_internal_set_m_Message(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6870d90, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6858008, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::StringW token);
 
-  /// @brief Method .ctor, addr 0x6870e2c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68580a4, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::StringW token, bool finished);
 
-  /// @brief Method get_Complete, addr 0x6870ec0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Complete, addr 0x6858138, size 0x8, virtual false, abstract: false, final false
   inline bool get_Complete();
 
-  /// @brief Method get_Message, addr 0x6870eb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Message, addr 0x6858130, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Message();
 
 protected:
@@ -82,7 +82,7 @@ public:
   Authorization(Authorization const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12423 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12421 };
 
   /// @brief Field m_Message, offset: 0x10, size: 0x8, def value: None
   ::StringW ___m_Message;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/XYZColor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(XYZColor)
 namespace UnityEngine {
@@ -33,15 +33,15 @@ public:
   /// @brief Field z, offset 0x18, size 0x4
   __declspec(property(get = __cordl_internal_get_z, put = __cordl_internal_set_z)) float_t z;
 
-  /// @brief Method FromRGB, addr 0x6b02150, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method FromRGB, addr 0x6ae93c8, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::XYZColor* FromRGB(float_t R, float_t G, float_t B);
 
-  /// @brief Method FromRGB, addr 0x6b02148, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method FromRGB, addr 0x6ae93c0, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::XYZColor* FromRGB(::UnityEngine::Color col);
 
   static inline ::UnityEngine::ProBuilder::XYZColor* New_ctor(float_t x, float_t y, float_t z);
 
-  /// @brief Method ToString, addr 0x6b022fc, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6ae9574, size 0xd8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr float_t const& __cordl_internal_get_x() const;
@@ -62,7 +62,7 @@ public:
 
   constexpr void __cordl_internal_set_z(float_t value);
 
-  /// @brief Method .ctor, addr 0x6b0213c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ae93b4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t x, float_t y, float_t z);
 
 protected:
@@ -80,7 +80,7 @@ public:
   XYZColor(XYZColor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17286 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17284 };
 
   /// @brief Field x, offset: 0x10, size: 0x4, def value: None
   float_t ___x;

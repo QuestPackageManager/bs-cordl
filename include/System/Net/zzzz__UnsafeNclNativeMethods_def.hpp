@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/UnsafeNclNativeMethods.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(UnsafeNclNativeMethods)
 namespace System::Net {
@@ -52,7 +52,7 @@ public:
   /// @brief Field m_Strings, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_m_Strings, put = setStaticF_m_Strings)) ::ArrayW<::StringW> m_Strings;
 
-  /// @brief Method ToString, addr 0x688bc30, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x6872ea8, size 0x80, virtual false, abstract: false, final false
   static inline ::StringW ToString(int32_t position);
 
   static inline ::ArrayW<::StringW> getStaticF_m_Strings();
@@ -74,7 +74,7 @@ public:
   HttpApi_UnsafeNclNativeMethods_HTTP_REQUEST_HEADER_ID(HttpApi_UnsafeNclNativeMethods_HTTP_REQUEST_HEADER_ID const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12506 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12504 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -113,7 +113,7 @@ public:
   UnsafeNclNativeMethods_HttpApi(UnsafeNclNativeMethods_HttpApi const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12507 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12505 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -128,10 +128,10 @@ namespace System::Net {
 class CORDL_TYPE UnsafeNclNativeMethods_SecureStringHelper : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CreateSecureString, addr 0x688c4c8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method CreateSecureString, addr 0x6873740, size 0x90, virtual false, abstract: false, final false
   static inline ::System::Security::SecureString* CreateSecureString(::StringW plainString);
 
-  /// @brief Method CreateString, addr 0x688c394, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method CreateString, addr 0x687360c, size 0x134, virtual false, abstract: false, final false
   static inline ::StringW CreateString(::System::Security::SecureString* secureString);
 
 protected:
@@ -149,7 +149,7 @@ public:
   UnsafeNclNativeMethods_SecureStringHelper(UnsafeNclNativeMethods_SecureStringHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12508 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12506 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -183,7 +183,7 @@ public:
   UnsafeNclNativeMethods(UnsafeNclNativeMethods const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12509 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12507 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

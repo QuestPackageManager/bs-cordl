@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/EventAttributeVector3.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -54,13 +54,13 @@ public:
 
   static inline ::UnityEngine::VFX::EventAttributeVector3___c* New_ctor();
 
-  /// @brief Method <.ctor>b__0_0, addr 0x6e4e124, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__0_0, addr 0x6e3539c, size 0x1c, virtual false, abstract: false, final false
   inline bool __ctor_b__0_0(::UnityEngine::VFX::VFXEventAttribute* e, int32_t id);
 
-  /// @brief Method <.ctor>b__0_1, addr 0x6e4e140, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__0_1, addr 0x6e353b8, size 0x1c, virtual false, abstract: false, final false
   inline void __ctor_b__0_1(::UnityEngine::VFX::VFXEventAttribute* e, int32_t id, ::UnityEngine::Vector3 value);
 
-  /// @brief Method .ctor, addr 0x6e4e120, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e35398, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::VFX::EventAttributeVector3___c* getStaticF___9();
@@ -90,7 +90,7 @@ public:
   EventAttributeVector3___c(EventAttributeVector3___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20267 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20265 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -109,7 +109,7 @@ public:
 
   static inline ::UnityEngine::VFX::EventAttributeVector3* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6e4df4c, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e351c4, size 0x180, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -127,7 +127,7 @@ public:
   EventAttributeVector3(EventAttributeVector3 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20268 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20266 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

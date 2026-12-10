@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/FrameTimingManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FrameTimingManager)
 namespace UnityEngine::Bindings {
@@ -28,13 +28,13 @@ namespace UnityEngine {
 class CORDL_TYPE FrameTimingManager : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CaptureFrameTimings, addr 0x6f1a518, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method CaptureFrameTimings, addr 0x6f01790, size 0x28, virtual false, abstract: false, final false
   static inline void CaptureFrameTimings();
 
-  /// @brief Method GetLatestTimings, addr 0x6f1a540, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method GetLatestTimings, addr 0x6f017b8, size 0xd4, virtual false, abstract: false, final false
   static inline uint32_t GetLatestTimings(uint32_t numFrames, ::ArrayW<::UnityEngine::FrameTiming> timings);
 
-  /// @brief Method GetLatestTimings_Injected, addr 0x6f1a614, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetLatestTimings_Injected, addr 0x6f0188c, size 0x44, virtual false, abstract: false, final false
   static inline uint32_t GetLatestTimings_Injected(uint32_t numFrames, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> timings);
 
 protected:
@@ -52,7 +52,7 @@ public:
   FrameTimingManager(FrameTimingManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9721 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9719 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

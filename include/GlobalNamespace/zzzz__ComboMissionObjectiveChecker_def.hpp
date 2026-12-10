@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ComboMissionObjectiveChecker.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SimpleValueMissionObjectiveChecker_def.hpp"
@@ -26,15 +26,15 @@ public:
   /// @brief Field _comboController, offset 0x50, size 0x8
   __declspec(property(get = __cordl_internal_get__comboController, put = __cordl_internal_set__comboController)) ::UnityW<::GlobalNamespace::ComboController> _comboController;
 
-  /// @brief Method HandleComboDidChange, addr 0x5d6eb10, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method HandleComboDidChange, addr 0x5d563d0, size 0x4c, virtual false, abstract: false, final false
   inline void HandleComboDidChange(int32_t combo);
 
-  /// @brief Method Init, addr 0x5d6e874, size 0x188, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x5d56134, size 0x188, virtual true, abstract: false, final false
   inline void Init();
 
   static inline ::GlobalNamespace::ComboMissionObjectiveChecker* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d6e9fc, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5d562bc, size 0x114, virtual false, abstract: false, final false
   inline void OnDestroy();
 
   constexpr ::UnityW<::GlobalNamespace::ComboController> const& __cordl_internal_get__comboController() const;
@@ -43,7 +43,7 @@ public:
 
   constexpr void __cordl_internal_set__comboController(::UnityW<::GlobalNamespace::ComboController> value);
 
-  /// @brief Method .ctor, addr 0x5d6eb5c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d5641c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

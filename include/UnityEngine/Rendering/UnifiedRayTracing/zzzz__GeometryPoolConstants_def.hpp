@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UnifiedRayTracing/GeometryPoolConstants.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -68,7 +68,7 @@ public:
   static constexpr int32_t UvFieldSizeInDWords{ static_cast<int32_t>(0x2) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20528 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20526 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

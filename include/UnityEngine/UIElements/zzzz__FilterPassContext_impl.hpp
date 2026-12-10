@@ -9,7 +9,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::FilterFunction (::UnityEngine::UIElements::FilterPassContext::*)()>(
     &::UnityEngine::UIElements::FilterPassContext::get_filterFunction)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7274240;
+  constexpr static std::size_t addrs = 0x725b4c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::FilterPassContext>(), { "get_filterFunction", {}, {} })));
@@ -22,7 +22,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::FilterPassContext::*)(::UnityEngine::UIElements::FilterFunction)>(
     &::UnityEngine::UIElements::FilterPassContext::set_filterFunction)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7274250;
+  constexpr static std::size_t addrs = 0x725b4d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::FilterPassContext>(),
@@ -35,7 +35,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::FilterPassContext::*)(int32_t)>(&::UnityEngine::UIElements::FilterPassContext::set_filterPassIndex)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7274258;
+  constexpr static std::size_t addrs = 0x725b4dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -48,7 +48,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::FilterPassContext::*)()>(&::UnityEngine::UIElements::FilterPassContext::get_readsGamma)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7274260;
+  constexpr static std::size_t addrs = 0x725b4e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::FilterPassContext>(), { "get_readsGamma", {}, {} })));
@@ -60,7 +60,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::FilterPassContext::*)(bool)>(&::UnityEngine::UIElements::FilterPassContext::set_readsGamma)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7274268;
+  constexpr static std::size_t addrs = 0x725b4ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -73,7 +73,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::FilterPassContext::*)(bool)>(&::UnityEngine::UIElements::FilterPassContext::set_writesGamma)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7274270;
+  constexpr static std::size_t addrs = 0x725b4f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -86,7 +86,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (::UnityEngine::UIElements::FilterPassContext::*)()>(&::UnityEngine::UIElements::FilterPassContext::get_scaledPixelsPerPoint)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7274278;
+  constexpr static std::size_t addrs = 0x725b4fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::FilterPassContext>(), { "get_scaledPixelsPerPoint", {}, {} })));
@@ -98,7 +98,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::FilterPassContext::*)(float_t)>(&::UnityEngine::UIElements::FilterPassContext::set_scaledPixelsPerPoint)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7274280;
+  constexpr static std::size_t addrs = 0x725b504;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

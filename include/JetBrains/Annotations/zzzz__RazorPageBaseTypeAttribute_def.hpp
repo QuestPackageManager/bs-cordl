@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/RazorPageBaseTypeAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RazorPageBaseTypeAttribute)
 // Forward declare root types
 namespace JetBrains::Annotations {
@@ -49,26 +49,26 @@ public:
 
   constexpr void __cordl_internal_set__PageName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7319150, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x73003d8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(/* [NotNull] */ ::StringW baseType);
 
-  /// @brief Method .ctor, addr 0x7319158, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x73003e0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(/* [NotNull] */ ::StringW baseType, ::StringW pageName);
 
   /// [CompilerGenerated]
-  /// @brief Method get_BaseType, addr 0x7319160, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BaseType, addr 0x73003e8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_BaseType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_PageName, addr 0x7319170, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PageName, addr 0x73003f8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_PageName();
 
   /// [CompilerGenerated]
-  /// @brief Method set_BaseType, addr 0x7319168, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BaseType, addr 0x73003f0, size 0x8, virtual false, abstract: false, final false
   inline void set_BaseType(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_PageName, addr 0x7319178, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_PageName, addr 0x7300400, size 0x8, virtual false, abstract: false, final false
   inline void set_PageName(::StringW value);
 
 protected:
@@ -86,7 +86,7 @@ public:
   RazorPageBaseTypeAttribute(RazorPageBaseTypeAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23552 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23468 };
 
   /// [CompilerGenerated]
   /// @brief Field <BaseType>k__BackingField, offset: 0x10, size: 0x8, def value: None

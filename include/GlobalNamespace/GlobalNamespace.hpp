@@ -1858,6 +1858,8 @@ module;
 #include "GlobalNamespace/PlatformLeaderboardsModel.hpp"
 #include "GlobalNamespace/PlatformLoader.hpp"
 #include "GlobalNamespace/PlatformLogger.hpp"
+#include "GlobalNamespace/PlatformPersistenceContainer.hpp"
+#include "GlobalNamespace/PlatformPersistenceContainerInstaller.hpp"
 #include "GlobalNamespace/PlatformUpdater.hpp"
 #include "GlobalNamespace/PlayAudioOnGameEventController.hpp"
 #include "GlobalNamespace/PlaybackRenderer.hpp"

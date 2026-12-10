@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/HeartbeatMode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -20,12 +20,12 @@ namespace Org::BouncyCastle::Crypto::Tls {
 class CORDL_TYPE HeartbeatMode : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method IsValid, addr 0x371b804, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method IsValid, addr 0x370601c, size 0x14, virtual false, abstract: false, final false
   static inline bool IsValid(uint8_t heartbeatMode);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::HeartbeatMode* New_ctor();
 
-  /// @brief Method .ctor, addr 0x371bf2c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3706744, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

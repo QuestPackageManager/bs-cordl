@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/HeartbeatMessage.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__MemoryStream_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(HeartbeatMessage)
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -38,10 +38,10 @@ public:
   // Declarations
   static inline ::Org::BouncyCastle::Crypto::Tls::HeartbeatMessage_PayloadBuffer* New_ctor();
 
-  /// @brief Method ToTruncatedByteArray, addr 0x371be70, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method ToTruncatedByteArray, addr 0x3706688, size 0xb8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> ToTruncatedByteArray(int32_t payloadLength);
 
-  /// @brief Method .ctor, addr 0x371be68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3706680, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -85,12 +85,12 @@ public:
   /// @brief Field mType, offset 0x10, size 0x1
   __declspec(property(get = __cordl_internal_get_mType, put = __cordl_internal_set_mType)) uint8_t mType;
 
-  /// @brief Method Encode, addr 0x371ba94, size 0x214, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x37062ac, size 0x214, virtual true, abstract: false, final false
   inline void Encode(::Org::BouncyCastle::Crypto::Tls::TlsContext* context, ::System::IO::Stream* output);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::HeartbeatMessage* New_ctor(uint8_t type, ::ArrayW<uint8_t> payload, int32_t paddingLength);
 
-  /// @brief Method Parse, addr 0x371bca8, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x37064c0, size 0x1c0, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Tls::HeartbeatMessage* Parse(::System::IO::Stream* input);
 
   constexpr int32_t const& __cordl_internal_get_mPaddingLength() const;
@@ -111,7 +111,7 @@ public:
 
   constexpr void __cordl_internal_set_mType(uint8_t value);
 
-  /// @brief Method .ctor, addr 0x371b97c, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3706194, size 0x104, virtual false, abstract: false, final false
   inline void _ctor(uint8_t type, ::ArrayW<uint8_t> payload, int32_t paddingLength);
 
 protected:

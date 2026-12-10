@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CrossFadeAudioSource.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -80,47 +80,47 @@ public:
 
   __declspec(property(put = set_time)) float_t time;
 
-  /// @brief Method Awake, addr 0x5d05e40, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5ceda60, size 0x1bc, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method CrossFade, addr 0x5d060d4, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method CrossFade, addr 0x5cedcf4, size 0x278, virtual false, abstract: false, final false
   inline void CrossFade(float_t toSongTime, float_t toVolume);
 
-  /// @brief Method InterruptLastPitchGainEffect, addr 0x5d060c0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method InterruptLastPitchGainEffect, addr 0x5cedce0, size 0x14, virtual false, abstract: false, final false
   inline void InterruptLastPitchGainEffect();
 
   static inline ::GlobalNamespace::CrossFadeAudioSource* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d05ffc, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5cedc1c, size 0x8c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Play, addr 0x5d0634c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Play, addr 0x5cedf6c, size 0x18, virtual false, abstract: false, final false
   inline void Play();
 
-  /// @brief Method PlayPitchGainEffect, addr 0x5d06088, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method PlayPitchGainEffect, addr 0x5cedca8, size 0x38, virtual false, abstract: false, final false
   inline void PlayPitchGainEffect(float_t volumeScale);
 
-  /// @brief Method Stop, addr 0x5d06364, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Stop, addr 0x5cedf84, size 0x50, virtual false, abstract: false, final false
   inline void Stop();
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__21_0, addr 0x5d063c4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__21_0, addr 0x5cedfe4, size 0x18, virtual false, abstract: false, final false
   inline void _Awake_b__21_0(float_t val);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__21_1, addr 0x5d063dc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__21_1, addr 0x5cedffc, size 0x18, virtual false, abstract: false, final false
   inline void _Awake_b__21_1(float_t val);
 
   /// [CompilerGenerated]
-  /// @brief Method <CrossFade>b__25_0, addr 0x5d063f4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <CrossFade>b__25_0, addr 0x5cee014, size 0x18, virtual false, abstract: false, final false
   inline void _CrossFade_b__25_0(float_t val);
 
   /// [CompilerGenerated]
-  /// @brief Method <CrossFade>b__25_1, addr 0x5d0640c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <CrossFade>b__25_1, addr 0x5cee02c, size 0x18, virtual false, abstract: false, final false
   inline void _CrossFade_b__25_1(float_t val);
 
   /// [CompilerGenerated]
-  /// @brief Method <CrossFade>b__25_2, addr 0x5d06424, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method <CrossFade>b__25_2, addr 0x5cee044, size 0x34, virtual false, abstract: false, final false
   inline void _CrossFade_b__25_2();
 
   constexpr ::UnityW<::UnityEngine::AudioSource> const& __cordl_internal_get__activeAudioSource() const;
@@ -195,22 +195,22 @@ public:
 
   constexpr void __cordl_internal_set__volumeUpTween(::Tweening::Tween_1<float_t>* value);
 
-  /// @brief Method .ctor, addr 0x5d063b4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cedfd4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_clip, addr 0x5d05d60, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_clip, addr 0x5ced980, size 0x18, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::AudioClip> get_clip();
 
-  /// @brief Method get_isPlaying, addr 0x5d05e28, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_isPlaying, addr 0x5ceda48, size 0x18, virtual false, abstract: false, final false
   inline bool get_isPlaying();
 
-  /// @brief Method set_clip, addr 0x5d05d78, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method set_clip, addr 0x5ced998, size 0x38, virtual false, abstract: false, final false
   inline void set_clip(::UnityEngine::AudioClip* value);
 
-  /// @brief Method set_pitch, addr 0x5d05db0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method set_pitch, addr 0x5ced9d0, size 0x38, virtual false, abstract: false, final false
   inline void set_pitch(float_t value);
 
-  /// @brief Method set_time, addr 0x5d05de8, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method set_time, addr 0x5ceda08, size 0x40, virtual false, abstract: false, final false
   inline void set_time(float_t value);
 
 protected:

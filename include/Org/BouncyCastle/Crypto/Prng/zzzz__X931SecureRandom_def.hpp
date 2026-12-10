@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Prng/X931SecureRandom.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Security/zzzz__SecureRandom_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X931SecureRandom)
 namespace Org::BouncyCastle::Crypto::Prng {
@@ -36,22 +36,22 @@ public:
   /// @brief Field mRandomSource, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_mRandomSource, put = __cordl_internal_set_mRandomSource)) ::Org::BouncyCastle::Security::SecureRandom* mRandomSource;
 
-  /// @brief Method GenerateSeed, addr 0x36d1d2c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GenerateSeed, addr 0x36bc544, size 0x18, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GenerateSeed(int32_t numBytes);
 
   static inline ::Org::BouncyCastle::Crypto::Prng::X931SecureRandom* New_ctor(::Org::BouncyCastle::Security::SecureRandom* randomSource, ::Org::BouncyCastle::Crypto::Prng::X931Rng* drbg,
                                                                               bool predictionResistant);
 
-  /// @brief Method NextBytes, addr 0x36d1c90, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method NextBytes, addr 0x36bc4a8, size 0x9c, virtual true, abstract: false, final false
   inline void NextBytes(::ArrayW<uint8_t> buf, int32_t off, int32_t len);
 
-  /// @brief Method NextBytes, addr 0x36d1bb4, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method NextBytes, addr 0x36bc3cc, size 0xdc, virtual true, abstract: false, final false
   inline void NextBytes(::ArrayW<uint8_t> bytes);
 
-  /// @brief Method SetSeed, addr 0x36d1a6c, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method SetSeed, addr 0x36bc284, size 0xa4, virtual true, abstract: false, final false
   inline void SetSeed(::ArrayW<uint8_t> seed);
 
-  /// @brief Method SetSeed, addr 0x36d1b10, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method SetSeed, addr 0x36bc328, size 0xa4, virtual true, abstract: false, final false
   inline void SetSeed(int64_t seed);
 
   constexpr ::Org::BouncyCastle::Crypto::Prng::X931Rng* const& __cordl_internal_get_mDrbg() const;
@@ -72,7 +72,7 @@ public:
 
   constexpr void __cordl_internal_set_mRandomSource(::Org::BouncyCastle::Security::SecureRandom* value);
 
-  /// @brief Method .ctor, addr 0x36d19e4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36bc1fc, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Security::SecureRandom* randomSource, ::Org::BouncyCastle::Crypto::Prng::X931Rng* drbg, bool predictionResistant);
 
 protected:

@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/PropertyMember.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(PropertyMember)
 namespace System::Collections::Generic {
@@ -48,26 +48,26 @@ public:
   /// @brief Convert operator to "::Unity::Properties::IMemberInfo"
   constexpr operator ::Unity::Properties::IMemberInfo*();
 
-  /// @brief Method GetCustomAttributes, addr 0x704b738, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method GetCustomAttributes, addr 0x70329bc, size 0xc, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerable_1<::System::Attribute*>* GetCustomAttributes();
 
-  /// @brief Method GetValue, addr 0x704b6f0, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method GetValue, addr 0x7032974, size 0x24, virtual true, abstract: false, final true
   inline ::System::Object* GetValue(::System::Object* obj);
 
-  /// @brief Method SetValue, addr 0x704b714, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method SetValue, addr 0x7032998, size 0x24, virtual true, abstract: false, final true
   inline void SetValue(::System::Object* obj, ::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x704b6d0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7032954, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::PropertyInfo* propertyInfo);
 
-  /// @brief Method get_IsReadOnly, addr 0x704b680, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method get_IsReadOnly, addr 0x7032904, size 0x30, virtual true, abstract: false, final true
   inline bool get_IsReadOnly();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x704b678, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_Name, addr 0x70328fc, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_Name();
 
-  /// @brief Method get_ValueType, addr 0x704b6b0, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method get_ValueType, addr 0x7032934, size 0x20, virtual true, abstract: false, final true
   inline ::System::Type* get_ValueType();
 
   /// @brief Convert to "::Unity::Properties::IMemberInfo"
@@ -82,7 +82,7 @@ public:
   constexpr PropertyMember(::System::Reflection::PropertyInfo* m_PropertyInfo, ::StringW _Name_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20777 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20775 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

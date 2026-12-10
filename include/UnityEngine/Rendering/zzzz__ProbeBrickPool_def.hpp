@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ProbeBrickPool.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Rendering/zzzz__LocalKeyword_def.hpp"
 #include "UnityEngine/Rendering/zzzz__ProbeVolumeSHBands_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ProbeBrickPool)
@@ -77,7 +77,7 @@ namespace UnityEngine::Rendering {
 struct CORDL_TYPE ProbeBrickPool_BrickChunkAlloc {
 public:
   // Declarations
-  /// @brief Method flattenIndex, addr 0x6be2128, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method flattenIndex, addr 0x6bc93a0, size 0x14, virtual false, abstract: false, final false
   inline int32_t flattenIndex(int32_t sx, int32_t sy);
 
   // Ctor Parameters []
@@ -89,7 +89,7 @@ public:
   constexpr ProbeBrickPool_BrickChunkAlloc(int32_t x, int32_t y, int32_t z) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8959 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8957 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };
@@ -122,7 +122,7 @@ namespace UnityEngine::Rendering {
 struct CORDL_TYPE ProbeBrickPool_DataLocation {
 public:
   // Declarations
-  /// @brief Method Cleanup, addr 0x6be3214, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method Cleanup, addr 0x6bca48c, size 0xf0, virtual false, abstract: false, final false
   inline void Cleanup();
 
   // Ctor Parameters []
@@ -145,7 +145,7 @@ public:
                                         int32_t depth) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8960 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8958 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x68 };
@@ -337,108 +337,108 @@ public:
   /// @brief Field s_DataUpload_SkyShadingDirection, offset 0xffffffff, size 0x18
   __declspec(property(get = getStaticF_s_DataUpload_SkyShadingDirection, put = setStaticF_s_DataUpload_SkyShadingDirection)) ::UnityEngine::Rendering::LocalKeyword s_DataUpload_SkyShadingDirection;
 
-  /// @brief Method Allocate, addr 0x6be3728, size 0x290, virtual false, abstract: false, final false
+  /// @brief Method Allocate, addr 0x6bca9a0, size 0x290, virtual false, abstract: false, final false
   inline bool Allocate(int32_t numberOfBrickChunks, ::System::Collections::Generic::List_1<::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc>* outAllocations, bool ignoreErrorLog);
 
-  /// @brief Method AllocatePool, addr 0x6be2a60, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method AllocatePool, addr 0x6bc9cd8, size 0x12c, virtual false, abstract: false, final false
   inline void AllocatePool(int32_t width, int32_t height, int32_t depth);
 
-  /// @brief Method Cleanup, addr 0x6be4f9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Cleanup, addr 0x6bcc214, size 0x8, virtual false, abstract: false, final false
   inline void Cleanup();
 
-  /// @brief Method Clear, addr 0x6be36b0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6bca928, size 0x60, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method CreateDataLocation, addr 0x6be2b8c, size 0x5f0, virtual false, abstract: false, final false
+  /// @brief Method CreateDataLocation, addr 0x6bc9e04, size 0x5f0, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::ProbeBrickPool_DataLocation CreateDataLocation(int32_t numProbes, bool compressed, ::UnityEngine::Rendering::ProbeVolumeSHBands bands, ::StringW name,
                                                                                          bool allocateRendertexture, bool allocateValidityData, bool allocateRenderingLayers,
                                                                                          bool allocateSkyOcclusionData, bool allocateSkyShadingDirectionData, bool allocateProbeOcclusionData,
                                                                                          ::by_ref<int32_t> allocatedBytes);
 
-  /// @brief Method CreateDataTexture, addr 0x6be4d6c, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method CreateDataTexture, addr 0x6bcbfe4, size 0x230, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Texture> CreateDataTexture(int32_t width, int32_t height, int32_t depth, ::UnityEngine::Experimental::Rendering::GraphicsFormat format, ::StringW name,
                                                                    bool allocateRendertexture, ::by_ref<int32_t> allocatedBytes);
 
-  /// @brief Method Deallocate, addr 0x6be39b8, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method Deallocate, addr 0x6bcac30, size 0x154, virtual false, abstract: false, final false
   inline void Deallocate(::System::Collections::Generic::List_1<::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc>* allocations);
 
-  /// @brief Method DerivePoolSizeFromBudget, addr 0x6be2a4c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method DerivePoolSizeFromBudget, addr 0x6bc9cc4, size 0x14, virtual false, abstract: false, final false
   static inline void DerivePoolSizeFromBudget(::UnityEngine::Rendering::ProbeVolumeTextureMemoryBudget memoryBudget, ::by_ref<int32_t> width, ::by_ref<int32_t> height, ::by_ref<int32_t> depth);
 
-  /// @brief Method DivRoundUp, addr 0x6be2454, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method DivRoundUp, addr 0x6bc96cc, size 0x10, virtual false, abstract: false, final false
   static inline int32_t DivRoundUp(int32_t x, int32_t y);
 
-  /// @brief Method EnsureTextureValidity, addr 0x6be3304, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method EnsureTextureValidity, addr 0x6bca57c, size 0x94, virtual false, abstract: false, final false
   inline bool EnsureTextureValidity(bool renderingLayers, bool skyOcclusion, bool skyDirection, bool probeOcclusion);
 
-  /// @brief Method EnsureTextureValidity, addr 0x6be3184, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method EnsureTextureValidity, addr 0x6bca3fc, size 0x90, virtual false, abstract: false, final false
   inline void EnsureTextureValidity();
 
-  /// @brief Method EstimateMemoryCost, addr 0x6be4c04, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method EstimateMemoryCost, addr 0x6bcbe7c, size 0x28, virtual false, abstract: false, final false
   static inline int32_t EstimateMemoryCost(int32_t width, int32_t height, int32_t depth, ::UnityEngine::Experimental::Rendering::GraphicsFormat format);
 
-  /// @brief Method EstimateMemoryCostForBlending, addr 0x6be4c2c, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method EstimateMemoryCostForBlending, addr 0x6bcbea4, size 0x140, virtual false, abstract: false, final false
   static inline int32_t EstimateMemoryCostForBlending(::UnityEngine::Rendering::ProbeVolumeTextureMemoryBudget memoryBudget, bool compressed, ::UnityEngine::Rendering::ProbeVolumeSHBands bands);
 
-  /// @brief Method GetChunkCount, addr 0x6be3710, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetChunkCount, addr 0x6bca988, size 0x18, virtual false, abstract: false, final false
   static inline int32_t GetChunkCount(int32_t brickCount);
 
-  /// @brief Method GetChunkSizeInBrickCount, addr 0x6be3398, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetChunkSizeInBrickCount, addr 0x6bca610, size 0x8, virtual false, abstract: false, final false
   static inline int32_t GetChunkSizeInBrickCount();
 
-  /// @brief Method GetChunkSizeInProbeCount, addr 0x6be33a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetChunkSizeInProbeCount, addr 0x6bca618, size 0x8, virtual false, abstract: false, final false
   static inline int32_t GetChunkSizeInProbeCount();
 
-  /// @brief Method GetPoolDimensions, addr 0x6be33b8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetPoolDimensions, addr 0x6bca630, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3Int GetPoolDimensions();
 
-  /// @brief Method GetPoolHeight, addr 0x6be33b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetPoolHeight, addr 0x6bca628, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetPoolHeight();
 
-  /// @brief Method GetPoolWidth, addr 0x6be33a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetPoolWidth, addr 0x6bca620, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetPoolWidth();
 
-  /// @brief Method GetProbeOcclusionTexture, addr 0x6be28dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetProbeOcclusionTexture, addr 0x6bc9b54, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Texture> GetProbeOcclusionTexture();
 
-  /// @brief Method GetRemainingChunkCount, addr 0x6be317c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetRemainingChunkCount, addr 0x6bca3f4, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetRemainingChunkCount();
 
-  /// @brief Method GetRuntimeResources, addr 0x6be33c8, size 0x2e8, virtual false, abstract: false, final false
+  /// @brief Method GetRuntimeResources, addr 0x6bca640, size 0x2e8, virtual false, abstract: false, final false
   inline void GetRuntimeResources(::by_ref<::UnityEngine::Rendering::ProbeReferenceVolume_RuntimeResources> rr);
 
-  /// @brief Method GetSkyOcclusionTexture, addr 0x6be28cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetSkyOcclusionTexture, addr 0x6bc9b44, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Texture> GetSkyOcclusionTexture();
 
-  /// @brief Method GetSkyShadingDirectionIndicesTexture, addr 0x6be28d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetSkyShadingDirectionIndicesTexture, addr 0x6bc9b4c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Texture> GetSkyShadingDirectionIndicesTexture();
 
-  /// @brief Method GetValidityTexture, addr 0x6be28c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetValidityTexture, addr 0x6bc9b3c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Texture> GetValidityTexture();
 
-  /// @brief Method Initialize, addr 0x6be2474, size 0x450, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x6bc96ec, size 0x450, virtual false, abstract: false, final false
   static inline void Initialize();
 
   static inline ::UnityEngine::Rendering::ProbeBrickPool* New_ctor(::UnityEngine::Rendering::ProbeVolumeTextureMemoryBudget memoryBudget, ::UnityEngine::Rendering::ProbeVolumeSHBands shBands,
                                                                    bool allocateValidityData, bool allocateRenderingLayerData, bool allocateSkyOcclusion, bool allocateSkyShadingData,
                                                                    bool allocateProbeOcclusionData);
 
-  /// @brief Method ProbeCountToDataLocSize, addr 0x6be4b98, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method ProbeCountToDataLocSize, addr 0x6bcbe10, size 0x6c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3Int ProbeCountToDataLocSize(int32_t numProbes);
 
-  /// @brief Method Update, addr 0x6be3fbc, size 0xa08, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6bcb234, size 0xa08, virtual false, abstract: false, final false
   inline void Update(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingScratchBuffer* dataBuffer,
                      ::UnityEngine::Rendering::ProbeReferenceVolume_CellStreamingScratchBufferLayout layout,
                      ::System::Collections::Generic::List_1<::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc>* dstLocations, bool updateSharedData, ::UnityEngine::Texture* validityTexture,
                      ::UnityEngine::Rendering::ProbeVolumeSHBands bands, bool skyOcclusion, ::UnityEngine::Texture* skyOcclusionTexture, bool skyShadingDirections,
                      ::UnityEngine::Texture* skyShadingDirectionsTexture, bool probeOcclusion);
 
-  /// @brief Method Update, addr 0x6be3b0c, size 0x4b0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6bcad84, size 0x4b0, virtual false, abstract: false, final false
   inline void Update(::UnityEngine::Rendering::ProbeBrickPool_DataLocation source, ::System::Collections::Generic::List_1<::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc>* srcLocations,
                      ::System::Collections::Generic::List_1<::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc>* dstLocations, int32_t destStartIndex,
                      ::UnityEngine::Rendering::ProbeVolumeSHBands bands);
 
-  /// @brief Method UpdateValidity, addr 0x6be49f8, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method UpdateValidity, addr 0x6bcbc70, size 0x1a0, virtual false, abstract: false, final false
   inline void UpdateValidity(::UnityEngine::Rendering::ProbeBrickPool_DataLocation source,
                              ::System::Collections::Generic::List_1<::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc>* srcLocations,
                              ::System::Collections::Generic::List_1<::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc>* dstLocations, int32_t destStartIndex);
@@ -509,7 +509,7 @@ public:
 
   constexpr void __cordl_internal_set_m_SHBands(::UnityEngine::Rendering::ProbeVolumeSHBands value);
 
-  /// @brief Method .ctor, addr 0x6be28e4, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bc9b5c, size 0x168, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::ProbeVolumeTextureMemoryBudget memoryBudget, ::UnityEngine::Rendering::ProbeVolumeSHBands shBands, bool allocateValidityData,
                     bool allocateRenderingLayerData, bool allocateSkyOcclusion, bool allocateSkyShadingData, bool allocateProbeOcclusionData);
 
@@ -556,7 +556,7 @@ public:
   static inline ::UnityEngine::Rendering::LocalKeyword getStaticF_s_DataUpload_SkyShadingDirection();
 
   /// [CompilerGenerated]
-  /// @brief Method get_estimatedVMemCost, addr 0x6be2464, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_estimatedVMemCost, addr 0x6bc96dc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_estimatedVMemCost();
 
   static inline void setStaticF__Out_L0_L1Rx(int32_t value);
@@ -602,7 +602,7 @@ public:
   static inline void setStaticF_s_DataUpload_SkyShadingDirection(::UnityEngine::Rendering::LocalKeyword value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_estimatedVMemCost, addr 0x6be246c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_estimatedVMemCost, addr 0x6bc96e4, size 0x8, virtual false, abstract: false, final false
   inline void set_estimatedVMemCost(int32_t value);
 
 protected:
@@ -620,7 +620,7 @@ public:
   ProbeBrickPool(ProbeBrickPool const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8961 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8959 };
 
   /// @brief Field kBrickCellCount offset 0xffffffff size 0x4
   static constexpr int32_t kBrickCellCount{ static_cast<int32_t>(0x3) };

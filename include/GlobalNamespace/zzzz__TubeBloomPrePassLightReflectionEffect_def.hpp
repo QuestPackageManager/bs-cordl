@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TubeBloomPrePassLightReflectionEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__LayerMask_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(TubeBloomPrePassLightReflectionEffect)
 namespace GlobalNamespace {
@@ -81,13 +81,13 @@ public:
 
   static inline ::GlobalNamespace::TubeBloomPrePassLightReflectionEffect_TubeBloomPrePassLightWithHitPoint* New_ctor();
 
-  /// @brief Method SetActive, addr 0x5df994c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method SetActive, addr 0x5de0abc, size 0xbc, virtual false, abstract: false, final false
   inline void SetActive(bool enabled, ::UnityEngine::Color mainLightColor);
 
-  /// @brief Method SetCollisionLength, addr 0x5df9b10, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method SetCollisionLength, addr 0x5de0c80, size 0x230, virtual false, abstract: false, final false
   inline void SetCollisionLength(bool rayHitGeometry, ::UnityEngine::RaycastHit hit);
 
-  /// @brief Method SetData, addr 0x5df9a08, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x5de0b78, size 0x108, virtual false, abstract: false, final false
   inline void SetData(float_t remainingLength, float_t startAlpha, ::UnityEngine::Vector3 hitWorldPosition, ::UnityEngine::Vector3 hitReflection);
 
   constexpr bool const& __cordl_internal_get__hitPointState() const;
@@ -132,7 +132,7 @@ public:
 
   constexpr void __cordl_internal_set_showHitPoint(bool value);
 
-  /// @brief Method .ctor, addr 0x5df9d44, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de0eb4, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -230,15 +230,15 @@ public:
                       put = __cordl_internal_set__tubeBloomPrePassLightBounces)) ::ArrayW<::GlobalNamespace::TubeBloomPrePassLightReflectionEffect_TubeBloomPrePassLightWithHitPoint*>
       _tubeBloomPrePassLightBounces;
 
-  /// @brief Method Awake, addr 0x5df94a4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5de0614, size 0x7c, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method LateUpdate, addr 0x5df9520, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x5de0690, size 0x1c8, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::GlobalNamespace::TubeBloomPrePassLightReflectionEffect* New_ctor();
 
-  /// @brief Method RaycastAndSetLightLength, addr 0x5df96e8, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method RaycastAndSetLightLength, addr 0x5de0858, size 0x264, virtual false, abstract: false, final false
   inline bool RaycastAndSetLightLength(::GlobalNamespace::TubeBloomPrePassLightReflectionEffect_TubeBloomPrePassLightWithHitPoint* bounce, ::UnityEngine::Vector3 rayWorldOrigin,
                                        ::UnityEngine::Vector3 rayDirection, ::by_ref<::UnityEngine::Vector3> hitWorldPosition, ::by_ref<::UnityEngine::Vector3> hitReflection, ::by_ref<float_t> length,
                                        ::by_ref<float_t> endAlpha);
@@ -273,7 +273,7 @@ public:
 
   constexpr void __cordl_internal_set__tubeBloomPrePassLightBounces(::ArrayW<::GlobalNamespace::TubeBloomPrePassLightReflectionEffect_TubeBloomPrePassLightWithHitPoint*> value);
 
-  /// @brief Method .ctor, addr 0x5df9d40, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de0eb0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

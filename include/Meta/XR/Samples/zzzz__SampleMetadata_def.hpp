@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/Samples/SampleMetadata.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -25,21 +25,21 @@ public:
   /// @brief Field _timestampOpen, offset 0x20, size 0x4
   __declspec(property(get = __cordl_internal_get__timestampOpen, put = __cordl_internal_set__timestampOpen)) float_t _timestampOpen;
 
-  /// @brief Method Awake, addr 0x62a736c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x628e5d8, size 0x40, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::Meta::XR::Samples::SampleMetadata* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x62a73ac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x628e618, size 0x4, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnEditorShutdown, addr 0x62a7790, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method OnEditorShutdown, addr 0x628e9fc, size 0xc, virtual false, abstract: false, final false
   inline void OnEditorShutdown();
 
-  /// @brief Method SendEvent, addr 0x62a7440, size 0x350, virtual false, abstract: false, final false
+  /// @brief Method SendEvent, addr 0x628e6ac, size 0x350, virtual false, abstract: false, final false
   inline void SendEvent(int32_t eventType);
 
-  /// @brief Method Start, addr 0x62a73b0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x628e61c, size 0x90, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr float_t const& __cordl_internal_get__timestampOpen() const;
@@ -48,7 +48,7 @@ public:
 
   constexpr void __cordl_internal_set__timestampOpen(float_t value);
 
-  /// @brief Method .ctor, addr 0x62a779c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x628ea08, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -66,7 +66,7 @@ public:
   SampleMetadata(SampleMetadata const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8693 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8691 };
 
   /// @brief Field _timestampOpen, offset: 0x20, size: 0x4, def value: None
   float_t ____timestampOpen;

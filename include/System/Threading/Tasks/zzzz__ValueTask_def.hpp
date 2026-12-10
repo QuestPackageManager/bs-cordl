@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/Tasks/ValueTask.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Threading/Tasks/zzzz__Task_1_def.hpp"
@@ -66,10 +66,10 @@ public:
 
   static inline ::System::Threading::Tasks::ValueTaskSourceAsTask_ValueTask___c* New_ctor();
 
-  /// @brief Method <.cctor>b__4_0, addr 0x6112c4c, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__4_0, addr 0x60f9eb8, size 0x2a8, virtual false, abstract: false, final false
   inline void __cctor_b__4_0(::System::Object* state);
 
-  /// @brief Method .ctor, addr 0x6112c48, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60f9eb4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Threading::Tasks::ValueTaskSourceAsTask_ValueTask___c* getStaticF___9();
@@ -131,7 +131,7 @@ public:
 
   constexpr void __cordl_internal_set__token(int16_t value);
 
-  /// @brief Method .ctor, addr 0x61126c0, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60f992c, size 0x124, virtual false, abstract: false, final false
   inline void _ctor(::System::Threading::Tasks::Sources::IValueTaskSource* source, int16_t token);
 
   static inline ::System::Action_1<::System::Object*>* getStaticF_s_completionAction();
@@ -190,46 +190,46 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::System::Threading::Tasks::ValueTask>"
   constexpr operator ::System::IEquatable_1<::System::Threading::Tasks::ValueTask>*();
 
-  /// @brief Method AsTask, addr 0x6112220, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method AsTask, addr 0x60f948c, size 0xd8, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* AsTask();
 
-  /// @brief Method ConfigureAwait, addr 0x6112a20, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ConfigureAwait, addr 0x60f9c8c, size 0x20, virtual false, abstract: false, final false
   inline ::System::Runtime::CompilerServices::ConfiguredValueTaskAwaitable ConfigureAwait(bool continueOnCapturedContext);
 
-  /// @brief Method Equals, addr 0x611213c, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x60f93a8, size 0xc0, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x61121fc, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x60f9468, size 0x24, virtual true, abstract: false, final true
   inline bool Equals(::System::Threading::Tasks::ValueTask other);
 
-  /// @brief Method GetAwaiter, addr 0x6112a14, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetAwaiter, addr 0x60f9c80, size 0xc, virtual false, abstract: false, final false
   inline ::System::Runtime::CompilerServices::ValueTaskAwaiter GetAwaiter();
 
-  /// @brief Method GetHashCode, addr 0x6112124, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x60f9390, size 0x18, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetTaskForValueTaskSource, addr 0x61122f8, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method GetTaskForValueTaskSource, addr 0x60f9564, size 0x2fc, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* GetTaskForValueTaskSource(::System::Threading::Tasks::Sources::IValueTaskSource* t);
 
   /// [StackTraceHidden]
-  /// @brief Method ThrowIfCompletedUnsuccessfully, addr 0x61128f0, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method ThrowIfCompletedUnsuccessfully, addr 0x60f9b5c, size 0x124, virtual false, abstract: false, final false
   inline void ThrowIfCompletedUnsuccessfully();
 
-  /// @brief Method .ctor, addr 0x6112114, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60f9380, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* obj, int16_t token, bool continueOnCapturedContext);
 
-  /// @brief Method .ctor, addr 0x61120f0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60f935c, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::System::Threading::Tasks::Sources::IValueTaskSource* source, int16_t token);
 
-  /// @brief Method .ctor, addr 0x61120cc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60f9338, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::System::Threading::Tasks::Task* task);
 
   static inline ::System::Threading::Tasks::Task* getStaticF_s_canceledTask();
 
-  /// @brief Method get_CompletedTask, addr 0x6112038, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_CompletedTask, addr 0x60f92a4, size 0x94, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task* get_CompletedTask();
 
-  /// @brief Method get_IsCompleted, addr 0x61127e4, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method get_IsCompleted, addr 0x60f9a50, size 0x10c, virtual false, abstract: false, final false
   inline bool get_IsCompleted();
 
   /// @brief Convert to "::System::IEquatable_1<::System::Threading::Tasks::ValueTask>"

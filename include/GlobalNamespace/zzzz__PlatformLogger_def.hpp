@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlatformLogger.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PlatformLogger)
 namespace OculusStudios::Platform::Core {
 class IPlatformLogger;
@@ -29,19 +29,19 @@ public:
   /// @brief Convert operator to "::OculusStudios::Platform::Core::IPlatformLogger"
   constexpr operator ::OculusStudios::Platform::Core::IPlatformLogger*() noexcept;
 
-  /// @brief Method LogError, addr 0x3a32ab8, size 0xb8, virtual true, abstract: false, final true
+  /// @brief Method LogError, addr 0x3a1d3fc, size 0xb8, virtual true, abstract: false, final true
   inline void LogError(::StringW message);
 
-  /// @brief Method LogInfo, addr 0x3a32b70, size 0xb8, virtual true, abstract: false, final true
+  /// @brief Method LogInfo, addr 0x3a1d4b4, size 0xb8, virtual true, abstract: false, final true
   inline void LogInfo(::StringW message);
 
-  /// @brief Method LogSensitive, addr 0x3a32c2c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method LogSensitive, addr 0x3a1d570, size 0x4, virtual true, abstract: false, final true
   inline void LogSensitive(::StringW message);
 
-  /// @brief Method LogVerbose, addr 0x3a32c28, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method LogVerbose, addr 0x3a1d56c, size 0x4, virtual true, abstract: false, final true
   inline void LogVerbose(::StringW message);
 
-  /// @brief Method LogWarning, addr 0x3a32c30, size 0xb8, virtual true, abstract: false, final true
+  /// @brief Method LogWarning, addr 0x3a1d574, size 0xb8, virtual true, abstract: false, final true
   inline void LogWarning(::StringW message);
 
   static inline ::GlobalNamespace::PlatformLogger* New_ctor(::StringW logPrefix);
@@ -52,7 +52,7 @@ public:
 
   constexpr void __cordl_internal_set_logPrefix(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3a31a40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a1c268, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW logPrefix);
 
   /// @brief Convert to "::OculusStudios::Platform::Core::IPlatformLogger"
@@ -73,7 +73,7 @@ public:
   PlatformLogger(PlatformLogger const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21862 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21776 };
 
   /// @brief Field logPrefix, offset: 0x10, size: 0x8, def value: None
   ::StringW ___logPrefix;

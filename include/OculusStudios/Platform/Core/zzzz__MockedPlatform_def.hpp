@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/Platform/Core/MockedPlatform.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(MockedPlatform)
 namespace OculusStudios::Platform::Core {
@@ -92,27 +92,30 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method ClearRichPresenceStatus, addr 0x6388948, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method ClearRichPresenceStatus, addr 0x636fbb8, size 0x4, virtual true, abstract: false, final true
   inline void ClearRichPresenceStatus();
 
-  /// @brief Method Dispose, addr 0x6388928, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x636fb94, size 0x4, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method GetAppVersion, addr 0x6388930, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method GetAppVersion, addr 0x636fba0, size 0x14, virtual true, abstract: false, final true
   inline ::StringW GetAppVersion();
 
-  /// @brief Method GetDestination, addr 0x638894c, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method GetDestination, addr 0x636fbbc, size 0x44, virtual true, abstract: false, final true
   inline ::System::ValueTuple_2<::OculusStudios::Platform::Core::IRichPresenceDefinition*, ::StringW> GetDestination();
 
   static inline ::OculusStudios::Platform::Core::MockedPlatform* New_ctor();
 
-  /// @brief Method OculusStudios.Platform.Core.IPlatformInternal.InitializeAsync, addr 0x6388990, size 0x104, virtual true, abstract: false, final true
+  /// @brief Method OculusStudios.Platform.Core.IPlatformInternal.InitializeAsync, addr 0x636fc00, size 0x104, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task* OculusStudios_Platform_Core_IPlatformInternal_InitializeAsync(::OculusStudios::Platform::Core::PlatformInitParams* initParams);
 
-  /// @brief Method SetRichPresenceStatus, addr 0x6388944, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x636fb98, size 0x4, virtual true, abstract: false, final true
+  inline void Reset();
+
+  /// @brief Method SetRichPresenceStatus, addr 0x636fbb4, size 0x4, virtual true, abstract: false, final true
   inline void SetRichPresenceStatus(::OculusStudios::Platform::Core::RichPresenceRuntimeInstance status);
 
-  /// @brief Method Tick, addr 0x638892c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Tick, addr 0x636fb9c, size 0x4, virtual true, abstract: false, final true
   inline void Tick(float_t deltaTime);
 
   constexpr ::OculusStudios::Platform::Core::MockedEntitlements* const& __cordl_internal_get__entitlements() const;
@@ -133,26 +136,26 @@ public:
 
   constexpr void __cordl_internal_set_destinationRequestedEvent(::System::Action_2<::OculusStudios::Platform::Core::IRichPresenceDefinition*, ::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x6388b48, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636fdb8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_destinationRequestedEvent, addr 0x63887a8, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_destinationRequestedEvent, addr 0x636fa14, size 0xc0, virtual true, abstract: false, final true
   inline void add_destinationRequestedEvent(::System::Action_2<::OculusStudios::Platform::Core::IRichPresenceDefinition*, ::StringW>* value);
 
-  /// @brief Method get_displayName, addr 0x6388708, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_displayName, addr 0x636f974, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_displayName();
 
-  /// @brief Method get_entitlements, addr 0x63887a0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_entitlements, addr 0x636fa0c, size 0x8, virtual true, abstract: false, final false
   inline ::OculusStudios::Platform::Core::IPlatformEntitlements* get_entitlements();
 
-  /// @brief Method get_key, addr 0x638874c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_key, addr 0x636f9b8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_key();
 
-  /// @brief Method get_user, addr 0x6388798, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_user, addr 0x636fa04, size 0x8, virtual true, abstract: false, final false
   inline ::OculusStudios::Platform::Core::IPlatformUser* get_user();
 
-  /// @brief Method get_vendor, addr 0x6388790, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_vendor, addr 0x636f9fc, size 0x8, virtual true, abstract: false, final false
   inline ::OculusStudios::Platform::Core::Vendor get_vendor();
 
   /// @brief Convert to "::OculusStudios::Platform::Core::IPlatform"
@@ -165,7 +168,7 @@ public:
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_destinationRequestedEvent, addr 0x6388868, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_destinationRequestedEvent, addr 0x636fad4, size 0xc0, virtual true, abstract: false, final true
   inline void remove_destinationRequestedEvent(::System::Action_2<::OculusStudios::Platform::Core::IRichPresenceDefinition*, ::StringW>* value);
 
 protected:
@@ -183,7 +186,7 @@ public:
   MockedPlatform(MockedPlatform const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23330 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23246 };
 
   /// @brief Field _entitlements, offset: 0x10, size: 0x8, def value: None
   ::OculusStudios::Platform::Core::MockedEntitlements* ____entitlements;

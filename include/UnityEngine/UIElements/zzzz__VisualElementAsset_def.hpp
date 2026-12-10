@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/VisualElementAsset.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__UxmlAsset_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(VisualElementAsset)
 namespace System::Collections::Generic {
@@ -83,23 +83,23 @@ public:
 
   __declspec(property(get = get_stylesheets)) ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::UIElements::StyleSheet>>* stylesheets;
 
-  /// @brief Method Accepts, addr 0x71878cc, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method Accepts, addr 0x716eb50, size 0x78, virtual true, abstract: false, final false
   inline bool Accepts(::UnityEngine::UIElements::UxmlAsset* asset, ::by_ref<::StringW> errorMessage);
 
-  /// @brief Method IdsPathMatchesAttributeOverrideIdsPath, addr 0x7187214, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method IdsPathMatchesAttributeOverrideIdsPath, addr 0x716e498, size 0x13c, virtual false, abstract: false, final false
   static inline bool IdsPathMatchesAttributeOverrideIdsPath(::System::Collections::Generic::List_1<int32_t>* idsPath, ::System::Collections::Generic::List_1<int32_t>* attributeOverrideIdsPath,
                                                             int32_t templateId);
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method Instantiate, addr 0x7187350, size 0x57c, virtual true, abstract: false, final false
+  /// @brief Method Instantiate, addr 0x716e5d4, size 0x57c, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* Instantiate(::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::VisualElementAsset* New_ctor(::StringW fullTypeName, ::UnityEngine::UIElements::UxmlNamespaceDefinition xmlNamespace);
 
-  /// @brief Method OnVisualTreeAssetChanged, addr 0x7187a84, size 0x144, virtual true, abstract: false, final false
+  /// @brief Method OnVisualTreeAssetChanged, addr 0x716ed08, size 0x144, virtual true, abstract: false, final false
   inline void OnVisualTreeAssetChanged(::UnityEngine::UIElements::VisualTreeAsset* previousVta, ::UnityEngine::UIElements::VisualTreeAsset* newVta);
 
-  /// @brief Method ToString, addr 0x7187944, size 0x140, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x716ebc8, size 0x140, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::ArrayW<::StringW> const& __cordl_internal_get_m_Classes() const;
@@ -138,34 +138,34 @@ public:
 
   constexpr void __cordl_internal_set_m_Stylesheets(::System::Collections::Generic::List_1<::UnityW<::UnityEngine::UIElements::StyleSheet>>* value);
 
-  /// @brief Method .ctor, addr 0x7187148, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x716e3cc, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor(::StringW fullTypeName, ::UnityEngine::UIElements::UxmlNamespaceDefinition xmlNamespace);
 
-  /// @brief Method get_classes, addr 0x7187010, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_classes, addr 0x716e294, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> get_classes();
 
-  /// @brief Method get_hasStylesheetPaths, addr 0x7187098, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_hasStylesheetPaths, addr 0x716e31c, size 0x10, virtual false, abstract: false, final false
   inline bool get_hasStylesheetPaths();
 
-  /// @brief Method get_hasStylesheets, addr 0x7187128, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_hasStylesheets, addr 0x716e3ac, size 0x10, virtual false, abstract: false, final false
   inline bool get_hasStylesheets();
 
-  /// @brief Method get_ruleIndex, addr 0x7187000, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ruleIndex, addr 0x716e284, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_ruleIndex();
 
-  /// @brief Method get_serializedData, addr 0x7187138, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_serializedData, addr 0x716e3bc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UxmlSerializedData* get_serializedData();
 
-  /// @brief Method get_skipClone, addr 0x7187140, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_skipClone, addr 0x716e3c4, size 0x8, virtual false, abstract: false, final false
   inline bool get_skipClone();
 
-  /// @brief Method get_stylesheetPaths, addr 0x7187018, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_stylesheetPaths, addr 0x716e29c, size 0x80, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::StringW>* get_stylesheetPaths();
 
-  /// @brief Method get_stylesheets, addr 0x71870a8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_stylesheets, addr 0x716e32c, size 0x80, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::UIElements::StyleSheet>>* get_stylesheets();
 
-  /// @brief Method set_ruleIndex, addr 0x7187008, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ruleIndex, addr 0x716e28c, size 0x8, virtual false, abstract: false, final false
   inline void set_ruleIndex(int32_t value);
 
 protected:

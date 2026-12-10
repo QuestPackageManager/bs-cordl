@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/BinaryMethodCall.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/Formatters/Binary/zzzz__MessageEnum_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__Type_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BinaryMethodCall)
 namespace System::Runtime::Serialization::Formatters::Binary {
 class __BinaryWriter;
@@ -50,12 +50,12 @@ public:
   /// @brief Field typeName, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_typeName, put = __cordl_internal_set_typeName)) ::StringW typeName;
 
-  /// @brief Method Dump, addr 0x5fad200, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Dump, addr 0x5f9446c, size 0x4, virtual false, abstract: false, final false
   inline void Dump();
 
   static inline ::System::Runtime::Serialization::Formatters::Binary::BinaryMethodCall* New_ctor();
 
-  /// @brief Method Write, addr 0x5fad0dc, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method Write, addr 0x5f94348, size 0x124, virtual false, abstract: false, final false
   inline void Write(::System::Runtime::Serialization::Formatters::Binary::__BinaryWriter* sout);
 
   constexpr ::ArrayW<::System::Type*> const& __cordl_internal_get_argTypes() const;
@@ -100,7 +100,7 @@ public:
 
   constexpr void __cordl_internal_set_typeName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5fad204, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f94470, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

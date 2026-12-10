@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Hierarchy/ItemWithChildren_3.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/Hierarchy/zzzz__Item_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ItemWithChildren_3)
 namespace System::Collections::Generic {
@@ -85,7 +85,7 @@ public:
   ItemWithChildren_3(ItemWithChildren_3 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19043 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19041 };
 
   /// @brief Field _children, offset: 0x48, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<ChildType>* ____children;

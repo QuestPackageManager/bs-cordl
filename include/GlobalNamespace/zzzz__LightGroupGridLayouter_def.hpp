@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightGroupGridLayouter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LightGroupSubsystem_def.hpp"
@@ -96,7 +96,7 @@ public:
 
   constexpr void __cordl_internal_set__transposeOrder(bool value);
 
-  /// @brief Method .ctor, addr 0x5df28b8, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd9a28, size 0x88, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

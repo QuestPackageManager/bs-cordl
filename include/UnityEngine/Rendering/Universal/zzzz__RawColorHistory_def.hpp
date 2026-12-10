@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/RawColorHistory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__CameraHistoryItem_def.hpp"
 #include "UnityEngine/zzzz__Hash128_def.hpp"
 #include "UnityEngine/zzzz__RenderTextureDescriptor_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RawColorHistory)
 namespace UnityEngine::Rendering {
@@ -45,33 +45,33 @@ public:
   /// @brief Field m_Names, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_m_Names, put = setStaticF_m_Names)) ::ArrayW<::StringW> m_Names;
 
-  /// @brief Method Alloc, addr 0x6cf5004, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method Alloc, addr 0x6cdc27c, size 0x15c, virtual false, abstract: false, final false
   inline void Alloc(::by_ref<::UnityEngine::RenderTextureDescriptor> desc, bool xrMultipassEnabled);
 
-  /// @brief Method GetCurrentTexture, addr 0x6cf4ee4, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentTexture, addr 0x6cdc15c, size 0x4c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RTHandle* GetCurrentTexture(int32_t eyeIndex);
 
-  /// @brief Method GetHistoryDescriptor, addr 0x6cf51c4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetHistoryDescriptor, addr 0x6cdc43c, size 0x38, virtual false, abstract: false, final false
   inline ::UnityEngine::RenderTextureDescriptor GetHistoryDescriptor(::by_ref<::UnityEngine::RenderTextureDescriptor> cameraDesc);
 
-  /// @brief Method GetPreviousTexture, addr 0x6cf4f30, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetPreviousTexture, addr 0x6cdc1a8, size 0x4c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RTHandle* GetPreviousTexture(int32_t eyeIndex);
 
-  /// @brief Method IsAllocated, addr 0x6cf4f7c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsAllocated, addr 0x6cdc1f4, size 0x1c, virtual false, abstract: false, final false
   inline bool IsAllocated();
 
-  /// @brief Method IsDirty, addr 0x6cf4f98, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method IsDirty, addr 0x6cdc210, size 0x6c, virtual false, abstract: false, final false
   inline bool IsDirty(::by_ref<::UnityEngine::RenderTextureDescriptor> desc);
 
   static inline ::UnityEngine::Rendering::Universal::RawColorHistory* New_ctor();
 
-  /// @brief Method OnCreate, addr 0x6cf4e98, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method OnCreate, addr 0x6cdc110, size 0x4c, virtual true, abstract: false, final false
   inline void OnCreate(::UnityEngine::Rendering::BufferedRTHandleSystem* owner, uint32_t typeId);
 
-  /// @brief Method Reset, addr 0x6cf5160, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x6cdc3d8, size 0x64, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Update, addr 0x6cf51fc, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6cdc474, size 0xc8, virtual false, abstract: false, final false
   inline bool Update(::by_ref<::UnityEngine::RenderTextureDescriptor> cameraDesc, bool xrMultipassEnabled);
 
   constexpr ::UnityEngine::Hash128 const& __cordl_internal_get_m_DescKey() const;
@@ -92,7 +92,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Ids(::ArrayW<int32_t> value);
 
-  /// @brief Method .ctor, addr 0x6cf52c4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cdc53c, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<::StringW> getStaticF_m_Names();
@@ -114,7 +114,7 @@ public:
   RawColorHistory(RawColorHistory const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13006 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13004 };
 
   /// @brief Field m_Ids, offset: 0x20, size: 0x8, def value: None
   ::ArrayW<int32_t> ___m_Ids;

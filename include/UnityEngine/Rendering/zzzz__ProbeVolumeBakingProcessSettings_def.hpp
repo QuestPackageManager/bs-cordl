@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ProbeVolumeBakingProcessSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__ProbeDilationSettings_def.hpp"
@@ -76,7 +76,7 @@ public:
   static ::UnityEngine::Rendering::ProbeVolumeBakingProcessSettings_SettingsVersion const ThreadedVirtualOffset;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9008 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9006 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -101,16 +101,16 @@ public:
   // Declarations
   using SettingsVersion = ::UnityEngine::Rendering::ProbeVolumeBakingProcessSettings_SettingsVersion;
 
-  /// @brief Method SetDefaults, addr 0x6bea8ec, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method SetDefaults, addr 0x6bd1b64, size 0x3c, virtual false, abstract: false, final false
   inline void SetDefaults();
 
-  /// @brief Method Upgrade, addr 0x6bea954, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method Upgrade, addr 0x6bd1bcc, size 0x30, virtual false, abstract: false, final false
   inline void Upgrade();
 
-  /// @brief Method .ctor, addr 0x6bea928, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bd1ba0, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::ProbeDilationSettings dilationSettings, ::UnityEngine::Rendering::VirtualOffsetSettings virtualOffsetSettings);
 
-  /// @brief Method get_Default, addr 0x6bea8a4, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method get_Default, addr 0x6bd1b1c, size 0x48, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::ProbeVolumeBakingProcessSettings get_Default();
 
   // Ctor Parameters []
@@ -124,7 +124,7 @@ public:
                                              ::UnityEngine::Rendering::VirtualOffsetSettings virtualOffsetSettings) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9009 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9007 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

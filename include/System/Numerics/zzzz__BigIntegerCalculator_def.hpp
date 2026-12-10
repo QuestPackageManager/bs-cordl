@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Numerics/BigIntegerCalculator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BigIntegerCalculator)
 // Forward declare root types
@@ -33,76 +33,76 @@ public:
   /// @brief Field SquareThreshold, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_SquareThreshold, put = setStaticF_SquareThreshold)) int32_t SquareThreshold;
 
-  /// @brief Method Add, addr 0x654d338, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x65345b0, size 0xf4, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> Add(::ArrayW<uint32_t> left, ::ArrayW<uint32_t> right);
 
-  /// @brief Method Add, addr 0x654d254, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x65344cc, size 0xe4, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> Add(::ArrayW<uint32_t> left, uint32_t right);
 
-  /// @brief Method Add, addr 0x654f864, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6536adc, size 0x84, virtual false, abstract: false, final false
   static inline void Add(uint32_t* left, int32_t leftLength, uint32_t* right, int32_t rightLength, uint32_t* bits, int32_t bitsLength);
 
-  /// @brief Method AddDivisor, addr 0x654fe54, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method AddDivisor, addr 0x65370cc, size 0x40, virtual false, abstract: false, final false
   static inline uint32_t AddDivisor(uint32_t* left, int32_t leftLength, uint32_t* right, int32_t rightLength);
 
-  /// @brief Method AddSelf, addr 0x654f8e8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method AddSelf, addr 0x6536b60, size 0x70, virtual false, abstract: false, final false
   static inline void AddSelf(uint32_t* left, int32_t leftLength, uint32_t* right, int32_t rightLength);
 
-  /// @brief Method Compare, addr 0x654d744, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x65349bc, size 0x8c, virtual false, abstract: false, final false
   static inline int32_t Compare(::ArrayW<uint32_t> left, ::ArrayW<uint32_t> right);
 
-  /// @brief Method CreateCopy, addr 0x654f9d0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method CreateCopy, addr 0x6536c48, size 0x80, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> CreateCopy(::ArrayW<uint32_t> value);
 
-  /// @brief Method Divide, addr 0x654eff0, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method Divide, addr 0x6536268, size 0xe0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> Divide(::ArrayW<uint32_t> left, ::ArrayW<uint32_t> right);
 
-  /// @brief Method Divide, addr 0x654ef2c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Divide, addr 0x65361a4, size 0xc4, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> Divide(::ArrayW<uint32_t> left, uint32_t right);
 
-  /// @brief Method Divide, addr 0x654fa50, size 0x304, virtual false, abstract: false, final false
+  /// @brief Method Divide, addr 0x6536cc8, size 0x304, virtual false, abstract: false, final false
   static inline void Divide(uint32_t* left, int32_t leftLength, uint32_t* right, int32_t rightLength, uint32_t* bits, int32_t bitsLength);
 
-  /// @brief Method DivideGuessTooBig, addr 0x654fdcc, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method DivideGuessTooBig, addr 0x6537044, size 0x40, virtual false, abstract: false, final false
   static inline bool DivideGuessTooBig(uint64_t q, uint64_t valHi, uint32_t valLo, uint32_t divHi, uint32_t divLo);
 
-  /// @brief Method LeadingZeros, addr 0x654fd54, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method LeadingZeros, addr 0x6536fcc, size 0x78, virtual false, abstract: false, final false
   static inline int32_t LeadingZeros(uint32_t value);
 
-  /// @brief Method Multiply, addr 0x654ece0, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method Multiply, addr 0x6535f58, size 0xf8, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> Multiply(::ArrayW<uint32_t> left, ::ArrayW<uint32_t> right);
 
-  /// @brief Method Multiply, addr 0x654eb38, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method Multiply, addr 0x6535db0, size 0xdc, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> Multiply(::ArrayW<uint32_t> left, uint32_t right);
 
-  /// @brief Method Multiply, addr 0x655034c, size 0x4b4, virtual false, abstract: false, final false
+  /// @brief Method Multiply, addr 0x65375c4, size 0x4b4, virtual false, abstract: false, final false
   static inline void Multiply(uint32_t* left, int32_t leftLength, uint32_t* right, int32_t rightLength, uint32_t* bits, int32_t bitsLength);
 
-  /// @brief Method Remainder, addr 0x654f2a0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Remainder, addr 0x6536518, size 0xa0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> Remainder(::ArrayW<uint32_t> left, ::ArrayW<uint32_t> right);
 
-  /// @brief Method Remainder, addr 0x654f238, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Remainder, addr 0x65364b0, size 0x68, virtual false, abstract: false, final false
   static inline uint32_t Remainder(::ArrayW<uint32_t> left, uint32_t right);
 
-  /// @brief Method Square, addr 0x654ec14, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Square, addr 0x6535e8c, size 0xcc, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> Square(::ArrayW<uint32_t> value);
 
-  /// @brief Method Square, addr 0x654fe94, size 0x3ec, virtual false, abstract: false, final false
+  /// @brief Method Square, addr 0x653710c, size 0x3ec, virtual false, abstract: false, final false
   static inline void Square(uint32_t* value, int32_t valueLength, uint32_t* bits, int32_t bitsLength);
 
-  /// @brief Method Subtract, addr 0x654d7d0, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method Subtract, addr 0x6534a48, size 0xe8, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> Subtract(::ArrayW<uint32_t> left, ::ArrayW<uint32_t> right);
 
-  /// @brief Method Subtract, addr 0x654d684, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method Subtract, addr 0x65348fc, size 0xc0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> Subtract(::ArrayW<uint32_t> left, uint32_t right);
 
-  /// @brief Method Subtract, addr 0x654f958, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Subtract, addr 0x6536bd0, size 0x78, virtual false, abstract: false, final false
   static inline void Subtract(uint32_t* left, int32_t leftLength, uint32_t* right, int32_t rightLength, uint32_t* bits, int32_t bitsLength);
 
-  /// @brief Method SubtractCore, addr 0x6550280, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method SubtractCore, addr 0x65374f8, size 0xcc, virtual false, abstract: false, final false
   static inline void SubtractCore(uint32_t* left, int32_t leftLength, uint32_t* right, int32_t rightLength, uint32_t* core, int32_t coreLength);
 
-  /// @brief Method SubtractDivisor, addr 0x654fe0c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method SubtractDivisor, addr 0x6537084, size 0x48, virtual false, abstract: false, final false
   static inline uint32_t SubtractDivisor(uint32_t* left, int32_t leftLength, uint32_t* right, int32_t rightLength, uint64_t q);
 
   static inline int32_t getStaticF_AllocationThreshold();
@@ -136,7 +136,7 @@ public:
   BigIntegerCalculator(BigIntegerCalculator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22665 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22581 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

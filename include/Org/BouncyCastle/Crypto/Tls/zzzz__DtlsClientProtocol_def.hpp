@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/DtlsClientProtocol.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Crypto/Tls/zzzz__DtlsProtocol_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DtlsClientProtocol)
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -249,7 +249,7 @@ public:
 
   constexpr void __cordl_internal_set_tlsSession(::Org::BouncyCastle::Crypto::Tls::TlsSession* value);
 
-  /// @brief Method .ctor, addr 0x36f417c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36de994, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -374,63 +374,63 @@ public:
   // Declarations
   using ClientHandshakeState = ::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState;
 
-  /// @brief Method AbortClientHandshake, addr 0x36f42c0, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method AbortClientHandshake, addr 0x36dead8, size 0x50, virtual true, abstract: false, final false
   inline void AbortClientHandshake(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state, ::Org::BouncyCastle::Crypto::Tls::DtlsRecordLayer* recordLayer,
                                    uint8_t alertDescription);
 
-  /// @brief Method ClientHandshake, addr 0x36f4310, size 0x12d8, virtual true, abstract: false, final false
+  /// @brief Method ClientHandshake, addr 0x36deb28, size 0x12d8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::DtlsTransport* ClientHandshake(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state,
                                                                           ::Org::BouncyCastle::Crypto::Tls::DtlsRecordLayer* recordLayer);
 
-  /// @brief Method Connect, addr 0x36f3a40, size 0x73c, virtual true, abstract: false, final false
+  /// @brief Method Connect, addr 0x36de258, size 0x73c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::DtlsTransport* Connect(::Org::BouncyCastle::Crypto::Tls::TlsClient* client, ::Org::BouncyCastle::Crypto::Tls::DatagramTransport* transport);
 
-  /// @brief Method GenerateCertificateVerify, addr 0x36f6054, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method GenerateCertificateVerify, addr 0x36e086c, size 0x88, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GenerateCertificateVerify(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state,
                                                      ::Org::BouncyCastle::Crypto::Tls::DigitallySigned* certificateVerify);
 
-  /// @brief Method GenerateClientHello, addr 0x36f60dc, size 0x5f4, virtual true, abstract: false, final false
+  /// @brief Method GenerateClientHello, addr 0x36e08f4, size 0x5f4, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GenerateClientHello(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state, ::Org::BouncyCastle::Crypto::Tls::TlsClient* client);
 
-  /// @brief Method GenerateClientKeyExchange, addr 0x36f66d0, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method GenerateClientKeyExchange, addr 0x36e0ee8, size 0xf4, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GenerateClientKeyExchange(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state);
 
-  /// @brief Method InvalidateSession, addr 0x36f67c4, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method InvalidateSession, addr 0x36e0fdc, size 0xc8, virtual true, abstract: false, final false
   inline void InvalidateSession(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol* New_ctor(::Org::BouncyCastle::Security::SecureRandom* secureRandom);
 
-  /// @brief Method PatchClientHelloWithCookie, addr 0x36f5c20, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method PatchClientHelloWithCookie, addr 0x36e0438, size 0x130, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> PatchClientHelloWithCookie(::ArrayW<uint8_t> clientHelloBody, ::ArrayW<uint8_t> cookie);
 
-  /// @brief Method ProcessCertificateRequest, addr 0x36f688c, size 0x150, virtual true, abstract: false, final false
+  /// @brief Method ProcessCertificateRequest, addr 0x36e10a4, size 0x150, virtual true, abstract: false, final false
   inline void ProcessCertificateRequest(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state, ::ArrayW<uint8_t> body);
 
-  /// @brief Method ProcessCertificateStatus, addr 0x36f69dc, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method ProcessCertificateStatus, addr 0x36e11f4, size 0xcc, virtual true, abstract: false, final false
   inline void ProcessCertificateStatus(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state, ::ArrayW<uint8_t> body);
 
-  /// @brief Method ProcessHelloVerifyRequest, addr 0x36f6aa8, size 0x1b4, virtual true, abstract: false, final false
+  /// @brief Method ProcessHelloVerifyRequest, addr 0x36e12c0, size 0x1b4, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> ProcessHelloVerifyRequest(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state, ::ArrayW<uint8_t> body);
 
-  /// @brief Method ProcessNewSessionTicket, addr 0x36f6c5c, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method ProcessNewSessionTicket, addr 0x36e1474, size 0x10c, virtual true, abstract: false, final false
   inline void ProcessNewSessionTicket(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state, ::ArrayW<uint8_t> body);
 
-  /// @brief Method ProcessServerCertificate, addr 0x36f6d68, size 0x234, virtual true, abstract: false, final false
+  /// @brief Method ProcessServerCertificate, addr 0x36e1580, size 0x234, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::Certificate* ProcessServerCertificate(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state, ::ArrayW<uint8_t> body);
 
-  /// @brief Method ProcessServerHello, addr 0x36f6f9c, size 0xc6c, virtual true, abstract: false, final false
+  /// @brief Method ProcessServerHello, addr 0x36e17b4, size 0xc6c, virtual true, abstract: false, final false
   inline void ProcessServerHello(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state, ::ArrayW<uint8_t> body);
 
-  /// @brief Method ProcessServerKeyExchange, addr 0x36f7c08, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method ProcessServerKeyExchange, addr 0x36e2420, size 0xfc, virtual true, abstract: false, final false
   inline void ProcessServerKeyExchange(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state, ::ArrayW<uint8_t> body);
 
-  /// @brief Method ProcessServerSupplementalData, addr 0x36f7d04, size 0x100, virtual true, abstract: false, final false
+  /// @brief Method ProcessServerSupplementalData, addr 0x36e251c, size 0x100, virtual true, abstract: false, final false
   inline void ProcessServerSupplementalData(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state, ::ArrayW<uint8_t> body);
 
-  /// @brief Method ReportServerVersion, addr 0x36f7e04, size 0x150, virtual true, abstract: false, final false
+  /// @brief Method ReportServerVersion, addr 0x36e261c, size 0x150, virtual true, abstract: false, final false
   inline void ReportServerVersion(::Org::BouncyCastle::Crypto::Tls::DtlsClientProtocol_ClientHandshakeState* state, ::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* server_version);
 
-  /// @brief Method .ctor, addr 0x36f3a3c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36de254, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Security::SecureRandom* secureRandom);
 
 protected:

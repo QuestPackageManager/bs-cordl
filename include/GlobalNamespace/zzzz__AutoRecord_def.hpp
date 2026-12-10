@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AutoRecord.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapDataItem_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Pose_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -113,22 +113,22 @@ public:
   /// @brief Field kCutStartOffset, offset 0xffffffff, size 0x1c
   __declspec(property(get = getStaticF_kCutStartOffset, put = setStaticF_kCutStartOffset)) ::UnityEngine::Pose kCutStartOffset;
 
-  /// @brief Method AddNoteHandFrames, addr 0x5d4e1c0, size 0x490, virtual false, abstract: false, final false
+  /// @brief Method AddNoteHandFrames, addr 0x5d35a80, size 0x490, virtual false, abstract: false, final false
   static inline void AddNoteHandFrames(::GlobalNamespace::NoteData* note, int32_t noteLineCount, float_t cutStart, float_t cutEnd, ::UnityEngine::Quaternion trackOrientation,
                                        ::ArrayW<::System::Collections::Generic::List_1<::BeatSaber::RecPlay::PoseFrame>*> handFrames, ::ArrayW<::GlobalNamespace::NoteCutDirection> lastCutDirections);
 
-  /// @brief Method AddSliderHandFrames, addr 0x5d4e650, size 0x590, virtual false, abstract: false, final false
+  /// @brief Method AddSliderHandFrames, addr 0x5d35f10, size 0x590, virtual false, abstract: false, final false
   static inline void AddSliderHandFrames(::GlobalNamespace::SliderData* slider, int32_t noteLineCount, float_t cutStart, float_t cutEnd, ::UnityEngine::Quaternion trackOrientation,
                                          ::ArrayW<::System::Collections::Generic::List_1<::BeatSaber::RecPlay::PoseFrame>*> handFrames);
 
-  /// @brief Method CreatePlayerPoseFrames, addr 0x5d4d878, size 0x908, virtual false, abstract: false, final false
+  /// @brief Method CreatePlayerPoseFrames, addr 0x5d35138, size 0x908, virtual false, abstract: false, final false
   static inline ::BeatSaber::RecPlay::PlayerPoseFrames CreatePlayerPoseFrames(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::AutoRecord_Beatmap const> beatmap);
 
-  /// @brief Method LocateCutPosition, addr 0x5d4e180, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method LocateCutPosition, addr 0x5d35a40, size 0x40, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 LocateCutPosition(int32_t lineCount, int32_t line, ::GlobalNamespace::NoteLineLayer layer);
 
   /// [CompilerGenerated]
-  /// @brief Method <CreatePlayerPoseFrames>g__FixFrames|1_0, addr 0x5d4ebe0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method <CreatePlayerPoseFrames>g__FixFrames|1_0, addr 0x5d364a0, size 0x78, virtual false, abstract: false, final false
   static inline int32_t _CreatePlayerPoseFrames_g__FixFrames_1_0(::ArrayW<::BeatSaber::RecPlay::PoseFrame> frames);
 
   static inline ::UnityEngine::Pose getStaticF_kCutEndOffset();

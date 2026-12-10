@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Zenject/SignalCallbackWithLookupWrapper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Guid_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(SignalCallbackWithLookupWrapper)
 namespace System {
 template <typename T> class Action_1;
@@ -75,14 +75,14 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x732002c, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x73072b4, size 0xb0, virtual true, abstract: false, final true
   inline void Dispose();
 
   static inline ::Zenject::SignalCallbackWithLookupWrapper* New_ctor(::Zenject::SignalBindingBindInfo* signalBindInfo, ::System::Type* objectType, ::System::Guid lookupId,
                                                                      ::System::Func_2<::System::Object*, ::System::Action_1<::System::Object*>*>* methodGetter, ::Zenject::SignalBus* signalBus,
                                                                      ::Zenject::DiContainer* container);
 
-  /// @brief Method OnSignalFired, addr 0x731fe58, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method OnSignalFired, addr 0x73070e0, size 0x1d4, virtual false, abstract: false, final false
   inline void OnSignalFired(::System::Object* signal);
 
   constexpr ::Zenject::DiContainer* const& __cordl_internal_get__container() const;
@@ -127,14 +127,14 @@ public:
 
   constexpr void __cordl_internal_set__signalType(::System::Type* value);
 
-  /// @brief Method __zenCreate, addr 0x7320100, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method __zenCreate, addr 0x7307388, size 0x294, virtual false, abstract: false, final false
   static inline ::System::Object* __zenCreate(::ArrayW<::System::Object*> P_0);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x7320394, size 0x4e4, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x730761c, size 0x4e4, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method .ctor, addr 0x731fd28, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7306fb0, size 0x10c, virtual false, abstract: false, final false
   inline void _ctor(::Zenject::SignalBindingBindInfo* signalBindInfo, ::System::Type* objectType, ::System::Guid lookupId,
                     ::System::Func_2<::System::Object*, ::System::Action_1<::System::Object*>*>* methodGetter, ::Zenject::SignalBus* signalBus, ::Zenject::DiContainer* container);
 
@@ -156,7 +156,7 @@ public:
   SignalCallbackWithLookupWrapper(SignalCallbackWithLookupWrapper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15024 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15022 };
 
   /// @brief Field _container, offset: 0x10, size: 0x8, def value: None
   ::Zenject::DiContainer* ____container;

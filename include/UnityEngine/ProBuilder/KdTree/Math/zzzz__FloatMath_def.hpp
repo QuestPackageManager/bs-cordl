@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/KdTree/Math/FloatMath.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/ProBuilder/KdTree/Math/zzzz__TypeMath_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(FloatMath)
@@ -32,42 +32,42 @@ public:
 
   __declspec(property(get = get_Zero)) float_t Zero;
 
-  /// @brief Method Add, addr 0x6b143f8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Add, addr 0x6afb670, size 0x8, virtual true, abstract: false, final false
   inline float_t Add(float_t a, float_t b);
 
-  /// @brief Method AreEqual, addr 0x6b143b4, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method AreEqual, addr 0x6afb62c, size 0xc, virtual true, abstract: false, final false
   inline bool AreEqual(float_t a, float_t b);
 
-  /// @brief Method Compare, addr 0x6b1435c, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method Compare, addr 0x6afb5d4, size 0x58, virtual true, abstract: false, final false
   inline int32_t Compare(float_t a, float_t b);
 
-  /// @brief Method DistanceSquaredBetweenPoints, addr 0x6b14410, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method DistanceSquaredBetweenPoints, addr 0x6afb688, size 0xf8, virtual true, abstract: false, final false
   inline float_t DistanceSquaredBetweenPoints(::ArrayW<float_t> a, ::ArrayW<float_t> b);
 
-  /// @brief Method Multiply, addr 0x6b14408, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Multiply, addr 0x6afb680, size 0x8, virtual true, abstract: false, final false
   inline float_t Multiply(float_t a, float_t b);
 
   static inline ::UnityEngine::ProBuilder::KdTree::Math::FloatMath* New_ctor();
 
-  /// @brief Method Subtract, addr 0x6b14400, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Subtract, addr 0x6afb678, size 0x8, virtual true, abstract: false, final false
   inline float_t Subtract(float_t a, float_t b);
 
-  /// @brief Method .ctor, addr 0x6b14508, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6afb780, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_MaxValue, addr 0x6b143cc, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method get_MaxValue, addr 0x6afb644, size 0xc, virtual true, abstract: false, final false
   inline float_t get_MaxValue();
 
-  /// @brief Method get_MinValue, addr 0x6b143c0, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method get_MinValue, addr 0x6afb638, size 0xc, virtual true, abstract: false, final false
   inline float_t get_MinValue();
 
-  /// @brief Method get_NegativeInfinity, addr 0x6b143e0, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method get_NegativeInfinity, addr 0x6afb658, size 0xc, virtual true, abstract: false, final false
   inline float_t get_NegativeInfinity();
 
-  /// @brief Method get_PositiveInfinity, addr 0x6b143ec, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method get_PositiveInfinity, addr 0x6afb664, size 0xc, virtual true, abstract: false, final false
   inline float_t get_PositiveInfinity();
 
-  /// @brief Method get_Zero, addr 0x6b143d8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Zero, addr 0x6afb650, size 0x8, virtual true, abstract: false, final false
   inline float_t get_Zero();
 
 protected:
@@ -85,7 +85,7 @@ public:
   FloatMath(FloatMath const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23578 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23494 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

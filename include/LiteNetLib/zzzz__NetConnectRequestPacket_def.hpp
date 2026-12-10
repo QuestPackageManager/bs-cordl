@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "LiteNetLib/NetConnectRequestPacket.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NetConnectRequestPacket)
 namespace LiteNetLib::Utils {
@@ -45,13 +45,13 @@ public:
   /// @brief Field TargetAddress, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_TargetAddress, put = __cordl_internal_set_TargetAddress)) ::ArrayW<uint8_t> TargetAddress;
 
-  /// @brief Method FromData, addr 0x5cf0734, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method FromData, addr 0x5cd8354, size 0x15c, virtual false, abstract: false, final false
   static inline ::LiteNetLib::NetConnectRequestPacket* FromData(::LiteNetLib::NetPacket* packet);
 
-  /// @brief Method GetProtocolId, addr 0x5cf068c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetProtocolId, addr 0x5cd82ac, size 0x1c, virtual false, abstract: false, final false
   static inline int32_t GetProtocolId(::LiteNetLib::NetPacket* packet);
 
-  /// @brief Method Make, addr 0x5cf3808, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method Make, addr 0x5cdb428, size 0x148, virtual false, abstract: false, final false
   static inline ::LiteNetLib::NetPacket* Make(::LiteNetLib::Utils::NetDataWriter* connectData, ::System::Net::SocketAddress* addressBytes, int64_t connectId);
 
   static inline ::LiteNetLib::NetConnectRequestPacket* New_ctor(int64_t connectionTime, uint8_t connectionNumber, ::ArrayW<uint8_t> targetAddress, ::LiteNetLib::Utils::NetDataReader* data);
@@ -80,7 +80,7 @@ public:
 
   constexpr void __cordl_internal_set_TargetAddress(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x5cf37e8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cdb408, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(int64_t connectionTime, uint8_t connectionNumber, ::ArrayW<uint8_t> targetAddress, ::LiteNetLib::Utils::NetDataReader* data);
 
 protected:
@@ -101,7 +101,7 @@ public:
   static constexpr int32_t HeaderSize{ static_cast<int32_t>(0xe) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20618 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20616 };
 
   /// @brief Field ConnectionTime, offset: 0x10, size: 0x8, def value: None
   int64_t ___ConnectionTime;

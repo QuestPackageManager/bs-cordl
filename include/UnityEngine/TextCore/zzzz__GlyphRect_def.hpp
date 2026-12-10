@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/GlyphRect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -41,33 +41,33 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::TextCore::GlyphRect>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::TextCore::GlyphRect>*();
 
-  /// @brief Method Equals, addr 0x70597ac, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x7040a30, size 0x70, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x705981c, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x7040aa0, size 0x8c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::TextCore::GlyphRect other);
 
-  /// @brief Method GetHashCode, addr 0x7059748, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x70409cc, size 0x64, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method .ctor, addr 0x705973c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70409c0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t x, int32_t y, int32_t width, int32_t height);
 
   static inline ::UnityEngine::TextCore::GlyphRect getStaticF_s_ZeroGlyphRect();
 
-  /// @brief Method get_height, addr 0x70596d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_height, addr 0x704095c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_height();
 
-  /// @brief Method get_width, addr 0x70596d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_width, addr 0x7040954, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_width();
 
-  /// @brief Method get_x, addr 0x70596c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_x, addr 0x7040944, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_x();
 
-  /// @brief Method get_y, addr 0x70596c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_y, addr 0x704094c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_y();
 
-  /// @brief Method get_zero, addr 0x70596e0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_zero, addr 0x7040964, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::TextCore::GlyphRect get_zero();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::TextCore::GlyphRect>"
@@ -84,7 +84,7 @@ public:
   constexpr GlyphRect(int32_t m_X, int32_t m_Y, int32_t m_Width, int32_t m_Height) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23048 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22964 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

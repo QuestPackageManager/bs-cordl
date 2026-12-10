@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/RecPlay/PlayerPoseSampler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/RecPlay/zzzz__PlayerPoseFrames_def.hpp"
@@ -43,7 +43,7 @@ public:
 
   static inline ::BeatSaber::RecPlay::PlayerPoseSampler* New_ctor();
 
-  /// @brief Method Sample, addr 0x35707fc, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method Sample, addr 0x355b014, size 0x110, virtual false, abstract: false, final false
   inline void Sample(float_t time, ::by_ref<::BeatSaber::RecPlay::PlayerPose> player);
 
   constexpr int32_t const& __cordl_internal_get__headNearestFrame() const;
@@ -76,7 +76,7 @@ public:
 
   constexpr void __cordl_internal_set_offsets(::BeatSaber::RecPlay::PoseOffsets value);
 
-  /// @brief Method .ctor, addr 0x3570b14, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x355b32c, size 0x70, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -94,7 +94,7 @@ public:
   PlayerPoseSampler(PlayerPoseSampler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24148 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24064 };
 
   /// @brief Field offsets, offset: 0x10, size: 0x54, def value: None
   ::BeatSaber::RecPlay::PoseOffsets ___offsets;

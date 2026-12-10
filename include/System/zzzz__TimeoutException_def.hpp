@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/TimeoutException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TimeoutException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -32,13 +32,13 @@ public:
 
   static inline ::System::TimeoutException* New_ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x60b68ec, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x609db58, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60b6968, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x609dbd4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x60b6948, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x609dbb4, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/UnsignedIntDataContract.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/zzzz__PrimitiveDataContract_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UnsignedIntDataContract)
 namespace System::Runtime::Serialization {
 class XmlObjectSerializerReadContext;
@@ -41,19 +41,19 @@ public:
 
   static inline ::System::Runtime::Serialization::UnsignedIntDataContract* New_ctor();
 
-  /// @brief Method ReadXmlValue, addr 0x65c1444, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method ReadXmlValue, addr 0x65a86bc, size 0xa0, virtual true, abstract: false, final false
   inline ::System::Object* ReadXmlValue(::System::Runtime::Serialization::XmlReaderDelegator* reader, ::System::Runtime::Serialization::XmlObjectSerializerReadContext* context);
 
-  /// @brief Method WriteXmlValue, addr 0x65c13ec, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method WriteXmlValue, addr 0x65a8664, size 0x58, virtual true, abstract: false, final false
   inline void WriteXmlValue(::System::Runtime::Serialization::XmlWriterDelegator* writer, ::System::Object* obj, ::System::Runtime::Serialization::XmlObjectSerializerWriteContext* context);
 
-  /// @brief Method .ctor, addr 0x65c12c8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65a8540, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_ReadMethodName, addr 0x65c13a8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ReadMethodName, addr 0x65a8620, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ReadMethodName();
 
-  /// @brief Method get_WriteMethodName, addr 0x65c1364, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_WriteMethodName, addr 0x65a85dc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_WriteMethodName();
 
 protected:
@@ -71,7 +71,7 @@ public:
   UnsignedIntDataContract(UnsignedIntDataContract const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16489 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16487 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/VectorImage.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__GradientSettings_def.hpp"
 #include "UnityEngine/UIElements/zzzz__VectorImageVertex_def.hpp"
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(VectorImage)
@@ -53,7 +53,7 @@ public:
 
   static inline ::UnityEngine::UIElements::VectorImage* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x7190d98, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x717801c, size 0xac, virtual false, abstract: false, final false
   inline void OnDestroy();
 
   constexpr ::UnityW<::UnityEngine::Texture2D> const& __cordl_internal_get_atlas() const;
@@ -92,13 +92,13 @@ public:
 
   constexpr void __cordl_internal_set_vertices(::ArrayW<::UnityEngine::UIElements::VectorImageVertex> value);
 
-  /// @brief Method .ctor, addr 0x7190e44, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71780c8, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_height, addr 0x7190d90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_height, addr 0x7178014, size 0x8, virtual false, abstract: false, final false
   inline float_t get_height();
 
-  /// @brief Method get_width, addr 0x7190d88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_width, addr 0x717800c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_width();
 
 protected:

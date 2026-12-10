@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrSpatialBufferGetInfoEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrStructureType_def.hpp"
@@ -31,22 +31,22 @@ public:
 
   __declspec(property(get = get_type)) ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType type;
 
-  /// @brief Method .ctor, addr 0x6e809e4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e67c5c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(uint64_t bufferId);
 
-  /// @brief Method .ctor, addr 0x6e809d0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e67c48, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(void* next, uint64_t bufferId);
 
   /// [CompilerGenerated]
-  /// @brief Method get_bufferId, addr 0x6e809c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bufferId, addr 0x6e67c40, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_bufferId();
 
   /// [CompilerGenerated]
-  /// @brief Method get_next, addr 0x6e809c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_next, addr 0x6e67c38, size 0x8, virtual false, abstract: false, final false
   inline void* get_next();
 
   /// [CompilerGenerated]
-  /// @brief Method get_type, addr 0x6e809b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6e67c30, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType get_type();
 
   // Ctor Parameters []
@@ -59,7 +59,7 @@ public:
   constexpr XrSpatialBufferGetInfoEXT(::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType _type_k__BackingField, void* _next_k__BackingField, uint64_t _bufferId_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17596 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17594 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

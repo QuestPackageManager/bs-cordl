@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/CollectionDataContractAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CollectionDataContractAttribute)
 // Forward declare root types
 namespace System::Runtime::Serialization {
@@ -142,37 +142,37 @@ public:
 
   constexpr void __cordl_internal_set_valueName(::StringW value);
 
-  /// @brief Method get_IsItemNameSetExplicitly, addr 0x65a3b48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsItemNameSetExplicitly, addr 0x658adc0, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsItemNameSetExplicitly();
 
-  /// @brief Method get_IsKeyNameSetExplicitly, addr 0x65a3b60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsKeyNameSetExplicitly, addr 0x658add8, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsKeyNameSetExplicitly();
 
-  /// @brief Method get_IsNameSetExplicitly, addr 0x65a3b38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsNameSetExplicitly, addr 0x658adb0, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsNameSetExplicitly();
 
-  /// @brief Method get_IsNamespaceSetExplicitly, addr 0x65a3b28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsNamespaceSetExplicitly, addr 0x658ada0, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsNamespaceSetExplicitly();
 
-  /// @brief Method get_IsReference, addr 0x65a3b58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsReference, addr 0x658add0, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsReference();
 
-  /// @brief Method get_IsValueNameSetExplicitly, addr 0x65a3b70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsValueNameSetExplicitly, addr 0x658ade8, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsValueNameSetExplicitly();
 
-  /// @brief Method get_ItemName, addr 0x65a3b40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ItemName, addr 0x658adb8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ItemName();
 
-  /// @brief Method get_KeyName, addr 0x65a3b50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_KeyName, addr 0x658adc8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_KeyName();
 
-  /// @brief Method get_Name, addr 0x65a3b30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x658ada8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_Namespace, addr 0x65a3b20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Namespace, addr 0x658ad98, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Namespace();
 
-  /// @brief Method get_ValueName, addr 0x65a3b68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ValueName, addr 0x658ade0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ValueName();
 
 protected:
@@ -190,7 +190,7 @@ public:
   CollectionDataContractAttribute(CollectionDataContractAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16431 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16429 };
 
   /// @brief Field name, offset: 0x10, size: 0x8, def value: None
   ::StringW ___name;

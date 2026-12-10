@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/ScreenSystem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -73,19 +73,19 @@ public:
 
   __declspec(property(get = get_topScreen)) ::UnityW<::HMUI::Screen> topScreen;
 
-  /// @brief Method Awake, addr 0x35a3f48, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x358e760, size 0xc8, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::HMUI::ScreenSystem* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x35a4010, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x358e828, size 0x18, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method SetBackButton, addr 0x359f88c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SetBackButton, addr 0x358a0a4, size 0x30, virtual false, abstract: false, final false
   inline void SetBackButton(bool visible, bool animated);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__23_0, addr 0x35a402c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__23_0, addr 0x358e844, size 0x1c, virtual false, abstract: false, final false
   inline void _Awake_b__23_0();
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__backButton() const;
@@ -142,33 +142,33 @@ public:
 
   constexpr void __cordl_internal_set_backButtonWasPressedEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x35a4028, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x358e840, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_backButtonWasPressedEvent, addr 0x35a1068, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_backButtonWasPressedEvent, addr 0x358b880, size 0xac, virtual false, abstract: false, final false
   inline void add_backButtonWasPressedEvent(::System::Action* value);
 
-  /// @brief Method get_bottomScreen, addr 0x35a3f38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bottomScreen, addr 0x358e750, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::HMUI::Screen> get_bottomScreen();
 
-  /// @brief Method get_leftScreen, addr 0x35a3f28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftScreen, addr 0x358e740, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::HMUI::Screen> get_leftScreen();
 
-  /// @brief Method get_mainScreen, addr 0x35a3f20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mainScreen, addr 0x358e738, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::HMUI::Screen> get_mainScreen();
 
-  /// @brief Method get_rightScreen, addr 0x35a3f30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightScreen, addr 0x358e748, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::HMUI::Screen> get_rightScreen();
 
-  /// @brief Method get_titleViewController, addr 0x35a3f18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_titleViewController, addr 0x358e730, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::HMUI::TitleViewController> get_titleViewController();
 
-  /// @brief Method get_topScreen, addr 0x35a3f40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_topScreen, addr 0x358e758, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::HMUI::Screen> get_topScreen();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_backButtonWasPressedEvent, addr 0x35a1114, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_backButtonWasPressedEvent, addr 0x358b92c, size 0xac, virtual false, abstract: false, final false
   inline void remove_backButtonWasPressedEvent(::System::Action* value);
 
 protected:
@@ -186,7 +186,7 @@ public:
   ScreenSystem(ScreenSystem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21785 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21699 };
 
   /// [SerializeField]
   /// @brief Field _mainScreen, offset: 0x20, size: 0x8, def value: None

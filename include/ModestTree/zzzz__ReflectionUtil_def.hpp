@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "ModestTree/ReflectionUtil.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ReflectionUtil)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -72,14 +72,14 @@ namespace ModestTree {
 class CORDL_TYPE ReflectionUtil : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CreateArray, addr 0x731d274, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method CreateArray, addr 0x73044fc, size 0x254, virtual false, abstract: false, final false
   static inline ::System::Array* CreateArray(::System::Type* elementType, ::System::Collections::Generic::List_1<::System::Object*>* instances);
 
-  /// @brief Method CreateGenericList, addr 0x731d4c8, size 0x3a0, virtual false, abstract: false, final false
+  /// @brief Method CreateGenericList, addr 0x7304750, size 0x3a0, virtual false, abstract: false, final false
   static inline ::System::Collections::IList* CreateGenericList(::System::Type* elementType, ::System::Collections::Generic::List_1<::System::Object*>* instances);
 
   /// [Extension]
-  /// @brief Method ToDebugString, addr 0x731d9a4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ToDebugString, addr 0x7304c2c, size 0x20, virtual false, abstract: false, final false
   static inline ::StringW ToDebugString(::System::Action* action);
 
   /// [Extension]
@@ -125,7 +125,7 @@ public:
   template <typename TParam1, typename TParam2, typename TParam3, typename TParam4> static inline ::StringW ToDebugString(::System::Func_4<TParam1, TParam2, TParam3, TParam4>* func);
 
   /// [Extension]
-  /// @brief Method ToDebugString, addr 0x731d868, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method ToDebugString, addr 0x7304af0, size 0x13c, virtual false, abstract: false, final false
   static inline ::StringW ToDebugString(::System::Reflection::MethodInfo* method);
 
 protected:
@@ -143,7 +143,7 @@ public:
   ReflectionUtil(ReflectionUtil const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15000 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14998 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

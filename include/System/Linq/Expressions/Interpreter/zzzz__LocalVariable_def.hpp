@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/LocalVariable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(LocalVariable)
 // Forward declare root types
@@ -33,7 +33,7 @@ public:
 
   static inline ::System::Linq::Expressions::Interpreter::LocalVariable* New_ctor(int32_t index, bool closure);
 
-  /// @brief Method ToString, addr 0x640cc18, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x63f3e90, size 0x118, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr int32_t const& __cordl_internal_get_Index() const;
@@ -48,16 +48,16 @@ public:
 
   constexpr void __cordl_internal_set__flags(int32_t value);
 
-  /// @brief Method .ctor, addr 0x640cc04, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63f3e7c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(int32_t index, bool closure);
 
-  /// @brief Method get_InClosure, addr 0x64079e0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_InClosure, addr 0x63eec58, size 0xc, virtual false, abstract: false, final false
   inline bool get_InClosure();
 
-  /// @brief Method get_IsBoxed, addr 0x64079ec, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_IsBoxed, addr 0x63eec64, size 0xc, virtual false, abstract: false, final false
   inline bool get_IsBoxed();
 
-  /// @brief Method set_IsBoxed, addr 0x640cbf4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_IsBoxed, addr 0x63f3e6c, size 0x10, virtual false, abstract: false, final false
   inline void set_IsBoxed(bool value);
 
 protected:
@@ -75,7 +75,7 @@ public:
   LocalVariable(LocalVariable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17037 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17035 };
 
   /// @brief Field Index, offset: 0x10, size: 0x4, def value: None
   int32_t ___Index;

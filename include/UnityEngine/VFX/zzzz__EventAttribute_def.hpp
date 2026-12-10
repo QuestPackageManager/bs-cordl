@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/EventAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -39,7 +39,7 @@ public:
 
   constexpr void __cordl_internal_set_id(::UnityEngine::VFX::Utility::ExposedProperty* value);
 
-  /// @brief Method .ctor, addr 0x6e4db28, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e34da0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -57,7 +57,7 @@ public:
   EventAttribute(EventAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20261 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20259 };
 
   /// @brief Field id, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::VFX::Utility::ExposedProperty* ___id;

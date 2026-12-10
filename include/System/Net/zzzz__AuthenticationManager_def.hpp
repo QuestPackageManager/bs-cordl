@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/AuthenticationManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AuthenticationManager)
 namespace System::Collections {
 class ArrayList;
@@ -47,16 +47,16 @@ public:
   /// @brief Field modules, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_modules, put = setStaticF_modules)) ::System::Collections::ArrayList* modules;
 
-  /// @brief Method Authenticate, addr 0x688ca60, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method Authenticate, addr 0x6873cd8, size 0x104, virtual false, abstract: false, final false
   static inline ::System::Net::Authorization* Authenticate(::StringW challenge, ::System::Net::WebRequest* request, ::System::Net::ICredentials* credentials);
 
-  /// @brief Method DoAuthenticate, addr 0x688cb64, size 0x480, virtual false, abstract: false, final false
+  /// @brief Method DoAuthenticate, addr 0x6873ddc, size 0x480, virtual false, abstract: false, final false
   static inline ::System::Net::Authorization* DoAuthenticate(::StringW challenge, ::System::Net::WebRequest* request, ::System::Net::ICredentials* credentials);
 
-  /// @brief Method EnsureModules, addr 0x688c7f4, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method EnsureModules, addr 0x6873a6c, size 0x264, virtual false, abstract: false, final false
   static inline void EnsureModules();
 
-  /// @brief Method PreAuthenticate, addr 0x688cfe4, size 0x4cc, virtual false, abstract: false, final false
+  /// @brief Method PreAuthenticate, addr 0x687425c, size 0x4cc, virtual false, abstract: false, final false
   static inline ::System::Net::Authorization* PreAuthenticate(::System::Net::WebRequest* request, ::System::Net::ICredentials* credentials);
 
   static inline ::System::Net::ICredentialPolicy* getStaticF_credential_policy();
@@ -86,7 +86,7 @@ public:
   AuthenticationManager(AuthenticationManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12513 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12511 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

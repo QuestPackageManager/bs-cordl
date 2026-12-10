@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/X509/X509V1CertificateGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509V1CertificateGenerator)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -73,45 +73,45 @@ public:
   __declspec(property(get = __cordl_internal_get_tbsGen, put = __cordl_internal_set_tbsGen)) ::Org::BouncyCastle::Asn1::X509::V1TbsCertificateGenerator* tbsGen;
 
   /// [Obsolete("Use Generate with an ISignatureFactory")]
-  /// @brief Method Generate, addr 0x3902b3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x38ed354, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Certificate* Generate(::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* privateKey);
 
   /// [Obsolete("Use Generate with an ISignatureFactory")]
-  /// @brief Method Generate, addr 0x3902b44, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x38ed35c, size 0x80, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Certificate* Generate(::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* privateKey, ::Org::BouncyCastle::Security::SecureRandom* random);
 
-  /// @brief Method Generate, addr 0x3902bc4, size 0x488, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x38ed3dc, size 0x488, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Certificate* Generate(::Org::BouncyCastle::Crypto::ISignatureFactory* signatureCalculatorFactory);
 
-  /// @brief Method GenerateJcaObject, addr 0x390304c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method GenerateJcaObject, addr 0x38ed864, size 0xd4, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Certificate* GenerateJcaObject(::Org::BouncyCastle::Asn1::X509::TbsCertificateStructure* tbsCert, ::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* sigAlg,
                                                                        ::ArrayW<uint8_t> signature);
 
   static inline ::Org::BouncyCastle::X509::X509V1CertificateGenerator* New_ctor();
 
-  /// @brief Method Reset, addr 0x3902650, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x38ece68, size 0x5c, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SetIssuerDN, addr 0x3902798, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetIssuerDN, addr 0x38ecfb0, size 0x18, virtual false, abstract: false, final false
   inline void SetIssuerDN(::Org::BouncyCastle::Asn1::X509::X509Name* issuer);
 
-  /// @brief Method SetNotAfter, addr 0x3902828, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SetNotAfter, addr 0x38ed040, size 0x78, virtual false, abstract: false, final false
   inline void SetNotAfter(::System::DateTime date);
 
-  /// @brief Method SetNotBefore, addr 0x39027b0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SetNotBefore, addr 0x38ecfc8, size 0x78, virtual false, abstract: false, final false
   inline void SetNotBefore(::System::DateTime date);
 
-  /// @brief Method SetPublicKey, addr 0x39028b8, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method SetPublicKey, addr 0x38ed0d0, size 0x110, virtual false, abstract: false, final false
   inline void SetPublicKey(::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* publicKey);
 
-  /// @brief Method SetSerialNumber, addr 0x39026ac, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method SetSerialNumber, addr 0x38ecec4, size 0xec, virtual false, abstract: false, final false
   inline void SetSerialNumber(::Org::BouncyCastle::Math::BigInteger* serialNumber);
 
   /// [Obsolete("Not needed if Generate used with an ISignatureFactory")]
-  /// @brief Method SetSignatureAlgorithm, addr 0x39029c8, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method SetSignatureAlgorithm, addr 0x38ed1e0, size 0x174, virtual false, abstract: false, final false
   inline void SetSignatureAlgorithm(::StringW signatureAlgorithm);
 
-  /// @brief Method SetSubjectDN, addr 0x39028a0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetSubjectDN, addr 0x38ed0b8, size 0x18, virtual false, abstract: false, final false
   inline void SetSubjectDN(::Org::BouncyCastle::Asn1::X509::X509Name* subject);
 
   constexpr ::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* const& __cordl_internal_get_sigAlgId() const;
@@ -138,10 +138,10 @@ public:
 
   constexpr void __cordl_internal_set_tbsGen(::Org::BouncyCastle::Asn1::X509::V1TbsCertificateGenerator* value);
 
-  /// @brief Method .ctor, addr 0x39025f4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38ece0c, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_SignatureAlgNames, addr 0x3903120, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_SignatureAlgNames, addr 0x38ed938, size 0x50, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerable* get_SignatureAlgNames();
 
 protected:

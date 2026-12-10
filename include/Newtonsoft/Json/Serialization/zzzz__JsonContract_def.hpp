@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Serialization/JsonContract.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Serialization/zzzz__JsonContractType_def.hpp"
@@ -80,7 +80,7 @@ public:
 
   static inline ::Newtonsoft::Json::Serialization::JsonContract___c__DisplayClass57_0* New_ctor();
 
-  /// @brief Method <CreateSerializationCallback>b__0, addr 0x6198de8, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method <CreateSerializationCallback>b__0, addr 0x6180054, size 0x10c, virtual false, abstract: false, final false
   inline void _CreateSerializationCallback_b__0(::System::Object* o, ::System::Runtime::Serialization::StreamingContext context);
 
   constexpr ::System::Reflection::MethodInfo* const& __cordl_internal_get_callbackMethodInfo() const;
@@ -89,7 +89,7 @@ public:
 
   constexpr void __cordl_internal_set_callbackMethodInfo(::System::Reflection::MethodInfo* value);
 
-  /// @brief Method .ctor, addr 0x6198de0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x618004c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -107,7 +107,7 @@ public:
   JsonContract___c__DisplayClass57_0(JsonContract___c__DisplayClass57_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13749 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13747 };
 
   /// [Nullable(0)]
   /// @brief Field callbackMethodInfo, offset: 0x10, size: 0x8, def value: None
@@ -134,7 +134,7 @@ public:
 
   static inline ::Newtonsoft::Json::Serialization::JsonContract___c__DisplayClass58_0* New_ctor();
 
-  /// @brief Method <CreateSerializationErrorCallback>b__0, addr 0x6198ef4, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method <CreateSerializationErrorCallback>b__0, addr 0x6180160, size 0x138, virtual false, abstract: false, final false
   inline void _CreateSerializationErrorCallback_b__0(::System::Object* o, ::System::Runtime::Serialization::StreamingContext context, ::Newtonsoft::Json::Serialization::ErrorContext* econtext);
 
   constexpr ::System::Reflection::MethodInfo* const& __cordl_internal_get_callbackMethodInfo() const;
@@ -143,7 +143,7 @@ public:
 
   constexpr void __cordl_internal_set_callbackMethodInfo(::System::Reflection::MethodInfo* value);
 
-  /// @brief Method .ctor, addr 0x6198de4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6180050, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -161,7 +161,7 @@ public:
   JsonContract___c__DisplayClass58_0(JsonContract___c__DisplayClass58_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13750 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13748 };
 
   /// [Nullable(0)]
   /// @brief Field callbackMethodInfo, offset: 0x10, size: 0x8, def value: None
@@ -287,25 +287,25 @@ public:
   __declspec(property(get = __cordl_internal_get__onSerializingCallbacks,
                       put = __cordl_internal_set__onSerializingCallbacks)) ::System::Collections::Generic::List_1<::Newtonsoft::Json::Serialization::SerializationCallback*>* _onSerializingCallbacks;
 
-  /// @brief Method CreateSerializationCallback, addr 0x61915a0, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method CreateSerializationCallback, addr 0x617880c, size 0xa8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Serialization::SerializationCallback* CreateSerializationCallback(::System::Reflection::MethodInfo* callbackMethodInfo);
 
-  /// @brief Method CreateSerializationErrorCallback, addr 0x6191648, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method CreateSerializationErrorCallback, addr 0x61788b4, size 0xa8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Serialization::SerializationErrorCallback* CreateSerializationErrorCallback(::System::Reflection::MethodInfo* callbackMethodInfo);
 
-  /// @brief Method InvokeOnDeserialized, addr 0x6198b70, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method InvokeOnDeserialized, addr 0x617fddc, size 0x134, virtual false, abstract: false, final false
   inline void InvokeOnDeserialized(::System::Object* o, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method InvokeOnDeserializing, addr 0x6198a3c, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method InvokeOnDeserializing, addr 0x617fca8, size 0x134, virtual false, abstract: false, final false
   inline void InvokeOnDeserializing(::System::Object* o, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method InvokeOnError, addr 0x6198ca4, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method InvokeOnError, addr 0x617ff10, size 0x13c, virtual false, abstract: false, final false
   inline void InvokeOnError(::System::Object* o, ::System::Runtime::Serialization::StreamingContext context, ::Newtonsoft::Json::Serialization::ErrorContext* errorContext);
 
-  /// @brief Method InvokeOnSerialized, addr 0x6198908, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method InvokeOnSerialized, addr 0x617fb74, size 0x134, virtual false, abstract: false, final false
   inline void InvokeOnSerialized(::System::Object* o, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method InvokeOnSerializing, addr 0x61987d4, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method InvokeOnSerializing, addr 0x617fa40, size 0x134, virtual false, abstract: false, final false
   inline void InvokeOnSerializing(::System::Object* o, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::Newtonsoft::Json::Serialization::JsonContract* New_ctor(::System::Type* underlyingType);
@@ -436,76 +436,76 @@ public:
 
   constexpr void __cordl_internal_set__onSerializingCallbacks(::System::Collections::Generic::List_1<::Newtonsoft::Json::Serialization::SerializationCallback*>* value);
 
-  /// @brief Method .ctor, addr 0x61982d0, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x617f53c, size 0x15c, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* underlyingType);
 
   /// [NullableContext(2)]
   /// [CompilerGenerated]
-  /// @brief Method get_Converter, addr 0x6198794, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Converter, addr 0x617fa00, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::JsonConverter* get_Converter();
 
-  /// @brief Method get_CreatedType, addr 0x619877c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CreatedType, addr 0x617f9e8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_CreatedType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_DefaultCreator, addr 0x61987b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultCreator, addr 0x617fa20, size 0x8, virtual false, abstract: false, final false
   inline ::System::Func_1<::System::Object*>* get_DefaultCreator();
 
   /// [CompilerGenerated]
-  /// @brief Method get_DefaultCreatorNonPublic, addr 0x61987c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultCreatorNonPublic, addr 0x617fa30, size 0x8, virtual false, abstract: false, final false
   inline bool get_DefaultCreatorNonPublic();
 
   /// [NullableContext(2)]
   /// [CompilerGenerated]
-  /// @brief Method get_InternalConverter, addr 0x61987a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InternalConverter, addr 0x617fa10, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::JsonConverter* get_InternalConverter();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsReference, addr 0x6198784, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsReference, addr 0x617f9f0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<bool> get_IsReference();
 
-  /// @brief Method get_OnDeserializedCallbacks, addr 0x6190d30, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_OnDeserializedCallbacks, addr 0x6177f9c, size 0x80, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::Newtonsoft::Json::Serialization::SerializationCallback*>* get_OnDeserializedCallbacks();
 
-  /// @brief Method get_OnDeserializingCallbacks, addr 0x6190cb0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_OnDeserializingCallbacks, addr 0x6177f1c, size 0x80, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::Newtonsoft::Json::Serialization::SerializationCallback*>* get_OnDeserializingCallbacks();
 
-  /// @brief Method get_OnErrorCallbacks, addr 0x6190db0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_OnErrorCallbacks, addr 0x617801c, size 0x80, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::Newtonsoft::Json::Serialization::SerializationErrorCallback*>* get_OnErrorCallbacks();
 
-  /// @brief Method get_OnSerializedCallbacks, addr 0x6190c30, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_OnSerializedCallbacks, addr 0x6177e9c, size 0x80, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::Newtonsoft::Json::Serialization::SerializationCallback*>* get_OnSerializedCallbacks();
 
-  /// @brief Method get_OnSerializingCallbacks, addr 0x618e9f8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_OnSerializingCallbacks, addr 0x6175c64, size 0x80, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::Newtonsoft::Json::Serialization::SerializationCallback*>* get_OnSerializingCallbacks();
 
   /// [CompilerGenerated]
-  /// @brief Method get_UnderlyingType, addr 0x6198774, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_UnderlyingType, addr 0x617f9e0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_UnderlyingType();
 
   /// [NullableContext(2)]
   /// [CompilerGenerated]
-  /// @brief Method set_Converter, addr 0x619879c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Converter, addr 0x617fa08, size 0x8, virtual false, abstract: false, final false
   inline void set_Converter(::Newtonsoft::Json::JsonConverter* value);
 
-  /// @brief Method set_CreatedType, addr 0x6197a38, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method set_CreatedType, addr 0x617eca4, size 0xc8, virtual false, abstract: false, final false
   inline void set_CreatedType(::System::Type* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_DefaultCreator, addr 0x61987bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_DefaultCreator, addr 0x617fa28, size 0x8, virtual false, abstract: false, final false
   inline void set_DefaultCreator(/* [Nullable(new[] { 2, 1 })] */ ::System::Func_1<::System::Object*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_DefaultCreatorNonPublic, addr 0x61987cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_DefaultCreatorNonPublic, addr 0x617fa38, size 0x8, virtual false, abstract: false, final false
   inline void set_DefaultCreatorNonPublic(bool value);
 
   /// [NullableContext(2)]
   /// [CompilerGenerated]
-  /// @brief Method set_InternalConverter, addr 0x61987ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_InternalConverter, addr 0x617fa18, size 0x8, virtual false, abstract: false, final false
   inline void set_InternalConverter(::Newtonsoft::Json::JsonConverter* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_IsReference, addr 0x619878c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IsReference, addr 0x617f9f8, size 0x8, virtual false, abstract: false, final false
   inline void set_IsReference(::System::Nullable_1<bool> value);
 
 protected:
@@ -523,7 +523,7 @@ public:
   JsonContract(JsonContract const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13751 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13749 };
 
   /// @brief Field IsNullable, offset: 0x10, size: 0x1, def value: None
   bool ___IsNullable;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/InputControl.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/Utilities/zzzz__FourCC_def.hpp"
 #include "UnityEngine/InputSystem/Utilities/zzzz__InternedString_def.hpp"
 #include "UnityEngine/InputSystem/Utilities/zzzz__PrimitiveValue_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -109,7 +109,7 @@ public:
   static ::UnityEngine::InputSystem::InputControl_ControlFlags const UsesStateFromOtherControl;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10665 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10663 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -270,59 +270,59 @@ public:
 
   __declspec(property(get = get_variants)) ::StringW variants;
 
-  /// @brief Method AddProcessor, addr 0x697f6f0, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method AddProcessor, addr 0x6966968, size 0x4, virtual true, abstract: false, final false
   inline void AddProcessor(::System::Object* first);
 
-  /// @brief Method ApplyParameterChanges, addr 0x697eb78, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ApplyParameterChanges, addr 0x6965df0, size 0xc0, virtual false, abstract: false, final false
   inline void ApplyParameterChanges();
 
-  /// @brief Method BakeOffsetIntoStateBlockRecursive, addr 0x697f55c, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method BakeOffsetIntoStateBlockRecursive, addr 0x69667d4, size 0xe8, virtual false, abstract: false, final false
   inline void BakeOffsetIntoStateBlockRecursive(uint32_t offset);
 
-  /// @brief Method CalculateOptimizedControlDataType, addr 0x697eb70, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CalculateOptimizedControlDataType, addr 0x6965de8, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::FourCC CalculateOptimizedControlDataType();
 
-  /// @brief Method CallFinishSetupRecursive, addr 0x697f494, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method CallFinishSetupRecursive, addr 0x696670c, size 0xc8, virtual false, abstract: false, final false
   inline void CallFinishSetupRecursive();
 
   /// @brief Method CompareValue, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline bool CompareValue(void* firstStatePtr, void* secondStatePtr);
 
-  /// @brief Method DebuggerDisplay, addr 0x697e3a4, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method DebuggerDisplay, addr 0x696561c, size 0x16c, virtual false, abstract: false, final false
   inline ::StringW DebuggerDisplay();
 
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method EnsureOptimizationTypeHasNotChanged, addr 0x697f038, size 0x39c, virtual false, abstract: false, final false
+  /// @brief Method EnsureOptimizationTypeHasNotChanged, addr 0x69662b0, size 0x39c, virtual false, abstract: false, final false
   inline void EnsureOptimizationTypeHasNotChanged();
 
-  /// @brief Method EvaluateMagnitude, addr 0x697e304, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method EvaluateMagnitude, addr 0x696557c, size 0x2c, virtual false, abstract: false, final false
   inline float_t EvaluateMagnitude();
 
-  /// @brief Method EvaluateMagnitude, addr 0x697e59c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method EvaluateMagnitude, addr 0x6965814, size 0x8, virtual true, abstract: false, final false
   inline float_t EvaluateMagnitude(void* statePtr);
 
-  /// @brief Method FinishSetup, addr 0x697e8f4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x6965b6c, size 0x4, virtual true, abstract: false, final false
   inline void FinishSetup();
 
-  /// @brief Method GetChildControl, addr 0x697e6c4, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method GetChildControl, addr 0x696593c, size 0x10c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControl* GetChildControl(::StringW path);
 
   /// @brief Method GetChildControl, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename TControl> inline TControl GetChildControl(::StringW path);
 
-  /// @brief Method GetDeviceIndex, addr 0x697e918, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method GetDeviceIndex, addr 0x6965b90, size 0x138, virtual false, abstract: false, final false
   inline int32_t GetDeviceIndex();
 
-  /// @brief Method IsValueConsideredPressed, addr 0x697f644, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method IsValueConsideredPressed, addr 0x69668bc, size 0xac, virtual false, abstract: false, final false
   inline bool IsValueConsideredPressed(float_t value);
 
-  /// @brief Method MakeChildPath, addr 0x697e7d0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method MakeChildPath, addr 0x6965a48, size 0xc0, virtual false, abstract: false, final false
   inline ::StringW MakeChildPath(::StringW path);
 
-  /// @brief Method MarkAsStale, addr 0x697f6f4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method MarkAsStale, addr 0x696696c, size 0xc, virtual false, abstract: false, final false
   inline void MarkAsStale();
 
-  /// @brief Method MarkAsStaleRecursively, addr 0x697ec38, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method MarkAsStaleRecursively, addr 0x6965eb0, size 0x198, virtual false, abstract: false, final false
   inline void MarkAsStaleRecursively();
 
   static inline ::UnityEngine::InputSystem::InputControl* New_ctor();
@@ -336,31 +336,31 @@ public:
   /// @brief Method ReadValueFromStateIntoBuffer, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void ReadValueFromStateIntoBuffer(void* statePtr, void* bufferPtr, int32_t bufferSize);
 
-  /// @brief Method RefreshConfiguration, addr 0x697e914, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method RefreshConfiguration, addr 0x6965b8c, size 0x4, virtual true, abstract: false, final false
   inline void RefreshConfiguration();
 
-  /// @brief Method RefreshConfigurationIfNeeded, addr 0x697dde8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method RefreshConfigurationIfNeeded, addr 0x6965060, size 0x34, virtual false, abstract: false, final false
   inline void RefreshConfigurationIfNeeded();
 
-  /// @brief Method SetOptimizedControlDataType, addr 0x697edd0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method SetOptimizedControlDataType, addr 0x6966048, size 0x94, virtual false, abstract: false, final false
   inline void SetOptimizedControlDataType();
 
-  /// @brief Method SetOptimizedControlDataTypeRecursively, addr 0x697ee64, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method SetOptimizedControlDataTypeRecursively, addr 0x69660dc, size 0x1d4, virtual false, abstract: false, final false
   inline void SetOptimizedControlDataTypeRecursively();
 
-  /// @brief Method ToString, addr 0x697e330, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x69655a8, size 0x74, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method TryGetChildControl, addr 0x697e664, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method TryGetChildControl, addr 0x69658dc, size 0x60, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControl* TryGetChildControl(::StringW path);
 
   /// @brief Method TryGetChildControl, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename TControl> inline TControl TryGetChildControl(::StringW path);
 
-  /// @brief Method WriteValueFromBufferIntoState, addr 0x697e5a4, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method WriteValueFromBufferIntoState, addr 0x696581c, size 0x60, virtual true, abstract: false, final false
   inline void WriteValueFromBufferIntoState(void* bufferPtr, int32_t bufferSize, void* statePtr);
 
-  /// @brief Method WriteValueFromObjectIntoState, addr 0x697e604, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method WriteValueFromObjectIntoState, addr 0x696587c, size 0x60, virtual true, abstract: false, final false
   inline void WriteValueFromObjectIntoState(::System::Object* value, void* statePtr);
 
   constexpr int32_t const& __cordl_internal_get_m_AliasCount() const;
@@ -507,88 +507,88 @@ public:
 
   constexpr void __cordl_internal_set_m_Variants(::UnityEngine::InputSystem::Utilities::InternedString value);
 
-  /// @brief Method .ctor, addr 0x697e890, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6965b08, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Item, addr 0x697e21c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6965494, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControl* get_Item(::StringW path);
 
-  /// @brief Method get_aliases, addr 0x697e09c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_aliases, addr 0x6965314, size 0x58, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::Utilities::InternedString> get_aliases();
 
-  /// @brief Method get_children, addr 0x697dfec, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_children, addr 0x6965264, size 0x58, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::InputControl*> get_children();
 
-  /// @brief Method get_currentStatePtr, addr 0x697e588, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_currentStatePtr, addr 0x6965800, size 0x14, virtual false, abstract: false, final false
   inline void* get_currentStatePtr();
 
-  /// @brief Method get_defaultStatePtr, addr 0x697ea64, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_defaultStatePtr, addr 0x6965cdc, size 0x4c, virtual false, abstract: false, final false
   inline void* get_defaultStatePtr();
 
-  /// @brief Method get_device, addr 0x697dfdc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_device, addr 0x6965254, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* get_device();
 
-  /// @brief Method get_displayName, addr 0x697dd88, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_displayName, addr 0x6965000, size 0x60, virtual false, abstract: false, final false
   inline ::StringW get_displayName();
 
-  /// @brief Method get_dontReset, addr 0x697f42c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_dontReset, addr 0x69666a4, size 0xc, virtual false, abstract: false, final false
   inline bool get_dontReset();
 
-  /// @brief Method get_hasDefaultState, addr 0x697f484, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_hasDefaultState, addr 0x69666fc, size 0x10, virtual false, abstract: false, final false
   inline bool get_hasDefaultState();
 
-  /// @brief Method get_isButton, addr 0x697f400, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isButton, addr 0x6966678, size 0xc, virtual false, abstract: false, final false
   inline bool get_isButton();
 
-  /// @brief Method get_isConfigUpToDate, addr 0x697e8f8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isConfigUpToDate, addr 0x6965b70, size 0xc, virtual false, abstract: false, final false
   inline bool get_isConfigUpToDate();
 
-  /// @brief Method get_isSetupFinished, addr 0x697f3d4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isSetupFinished, addr 0x696664c, size 0xc, virtual false, abstract: false, final false
   inline bool get_isSetupFinished();
 
-  /// @brief Method get_layout, addr 0x697df9c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_layout, addr 0x6965214, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_layout();
 
-  /// @brief Method get_magnitude, addr 0x697e300, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_magnitude, addr 0x6965578, size 0x4, virtual false, abstract: false, final false
   inline float_t get_magnitude();
 
-  /// @brief Method get_name, addr 0x697dd68, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x6964fe0, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
-  /// @brief Method get_noiseMaskPtr, addr 0x697eab0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_noiseMaskPtr, addr 0x6965d28, size 0x4c, virtual false, abstract: false, final false
   inline void* get_noiseMaskPtr();
 
-  /// @brief Method get_noisy, addr 0x697e100, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_noisy, addr 0x6965378, size 0xc, virtual false, abstract: false, final false
   inline bool get_noisy();
 
-  /// @brief Method get_optimizedControlDataType, addr 0x697eb68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_optimizedControlDataType, addr 0x6965de0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::FourCC get_optimizedControlDataType();
 
-  /// @brief Method get_parent, addr 0x697dfe4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_parent, addr 0x696525c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControl* get_parent();
 
-  /// @brief Method get_path, addr 0x697de70, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_path, addr 0x69650e8, size 0x3c, virtual false, abstract: false, final false
   inline ::StringW get_path();
 
-  /// @brief Method get_previousFrameStatePtr, addr 0x697ea50, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_previousFrameStatePtr, addr 0x6965cc8, size 0x14, virtual false, abstract: false, final false
   inline void* get_previousFrameStatePtr();
 
-  /// @brief Method get_shortDisplayName, addr 0x697de24, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_shortDisplayName, addr 0x696509c, size 0x44, virtual false, abstract: false, final false
   inline ::StringW get_shortDisplayName();
 
-  /// @brief Method get_stateBlock, addr 0x697e0f4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_stateBlock, addr 0x696536c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::LowLevel::InputStateBlock get_stateBlock();
 
-  /// @brief Method get_stateOffsetRelativeToDeviceRoot, addr 0x697eafc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_stateOffsetRelativeToDeviceRoot, addr 0x6965d74, size 0x6c, virtual false, abstract: false, final false
   inline uint32_t get_stateOffsetRelativeToDeviceRoot();
 
-  /// @brief Method get_synthetic, addr 0x697e1f0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_synthetic, addr 0x6965468, size 0xc, virtual false, abstract: false, final false
   inline bool get_synthetic();
 
-  /// @brief Method get_usages, addr 0x697e044, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_usages, addr 0x69652bc, size 0x58, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::Utilities::InternedString> get_usages();
 
-  /// @brief Method get_usesStateFromOtherControl, addr 0x697f458, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_usesStateFromOtherControl, addr 0x69666d0, size 0xc, virtual false, abstract: false, final false
   inline bool get_usesStateFromOtherControl();
 
   /// @brief Method get_valueSizeInBytes, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -597,34 +597,34 @@ public:
   /// @brief Method get_valueType, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Type* get_valueType();
 
-  /// @brief Method get_variants, addr 0x697dfbc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_variants, addr 0x6965234, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_variants();
 
-  /// @brief Method set_displayName, addr 0x697de1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_displayName, addr 0x6965094, size 0x8, virtual false, abstract: false, final false
   inline void set_displayName(::StringW value);
 
-  /// @brief Method set_dontReset, addr 0x697f438, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_dontReset, addr 0x69666b0, size 0x20, virtual false, abstract: false, final false
   inline void set_dontReset(bool value);
 
-  /// @brief Method set_isButton, addr 0x697f40c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_isButton, addr 0x6966684, size 0x20, virtual false, abstract: false, final false
   inline void set_isButton(bool value);
 
-  /// @brief Method set_isConfigUpToDate, addr 0x697e904, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_isConfigUpToDate, addr 0x6965b7c, size 0x10, virtual false, abstract: false, final false
   inline void set_isConfigUpToDate(bool value);
 
-  /// @brief Method set_isSetupFinished, addr 0x697f3e0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_isSetupFinished, addr 0x6966658, size 0x20, virtual false, abstract: false, final false
   inline void set_isSetupFinished(bool value);
 
-  /// @brief Method set_noisy, addr 0x697e10c, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method set_noisy, addr 0x6965384, size 0xe4, virtual false, abstract: false, final false
   inline void set_noisy(bool value);
 
-  /// @brief Method set_shortDisplayName, addr 0x697de68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_shortDisplayName, addr 0x69650e0, size 0x8, virtual false, abstract: false, final false
   inline void set_shortDisplayName(::StringW value);
 
-  /// @brief Method set_synthetic, addr 0x697e1fc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_synthetic, addr 0x6965474, size 0x20, virtual false, abstract: false, final false
   inline void set_synthetic(bool value);
 
-  /// @brief Method set_usesStateFromOtherControl, addr 0x697f464, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_usesStateFromOtherControl, addr 0x69666dc, size 0x20, virtual false, abstract: false, final false
   inline void set_usesStateFromOtherControl(bool value);
 
 protected:
@@ -642,7 +642,7 @@ public:
   InputControl(InputControl const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10666 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10664 };
 
   /// @brief Field m_StateBlock, offset: 0x10, size: 0x10, def value: None
   ::UnityEngine::InputSystem::LowLevel::InputStateBlock ___m_StateBlock;

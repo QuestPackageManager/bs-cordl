@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/RuntimeModule.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Reflection/zzzz__Module_def.hpp"
 #include "System/zzzz__IntPtr_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RuntimeModule)
 namespace System::Reflection {
@@ -77,28 +77,28 @@ public:
   /// @brief Field token, offset 0x3c, size 0x4
   __declspec(property(get = __cordl_internal_get_token, put = __cordl_internal_set_token)) int32_t token;
 
-  /// @brief Method GetCustomAttributes, addr 0x5fe447c, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fcb6e8, size 0x74, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetCustomAttributes(::System::Type* attributeType, bool inherit);
 
-  /// @brief Method GetCustomAttributes, addr 0x5fe4410, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fcb67c, size 0x6c, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetCustomAttributes(bool inherit);
 
-  /// @brief Method GetGuidInternal, addr 0x5fe46e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetGuidInternal, addr 0x5fcb94c, size 0x4, virtual false, abstract: false, final false
   static inline void GetGuidInternal(::System::IntPtr _cordl_module, ::ArrayW<uint8_t> guid);
 
-  /// @brief Method GetModuleVersionId, addr 0x5fe4674, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method GetModuleVersionId, addr 0x5fcb8e0, size 0x6c, virtual true, abstract: false, final false
   inline ::System::Guid GetModuleVersionId();
 
-  /// @brief Method GetObjectData, addr 0x5fe4564, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x5fcb7d0, size 0x94, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method GetRuntimeAssembly, addr 0x5fe45f8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetRuntimeAssembly, addr 0x5fcb864, size 0x7c, virtual false, abstract: false, final false
   inline ::System::Reflection::RuntimeAssembly* GetRuntimeAssembly();
 
-  /// @brief Method IsDefined, addr 0x5fe44f0, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method IsDefined, addr 0x5fcb75c, size 0x74, virtual true, abstract: false, final false
   inline bool IsDefined(::System::Type* attributeType, bool inherit);
 
-  /// @brief Method IsResource, addr 0x5fe4408, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method IsResource, addr 0x5fcb674, size 0x8, virtual true, abstract: false, final false
   inline bool IsResource();
 
   static inline ::System::Reflection::RuntimeModule* New_ctor();
@@ -145,16 +145,16 @@ public:
 
   constexpr void __cordl_internal_set_token(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5fe46e4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fcb950, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Assembly, addr 0x5fe43e8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Assembly, addr 0x5fcb654, size 0x8, virtual true, abstract: false, final false
   inline ::System::Reflection::Assembly* get_Assembly();
 
-  /// @brief Method get_ModuleVersionId, addr 0x5fe43f8, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method get_ModuleVersionId, addr 0x5fcb664, size 0x10, virtual true, abstract: false, final false
   inline ::System::Guid get_ModuleVersionId();
 
-  /// @brief Method get_ScopeName, addr 0x5fe43f0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ScopeName, addr 0x5fcb65c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_ScopeName();
 
 protected:

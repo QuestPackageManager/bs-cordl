@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Jobs/IJobFilterExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -82,7 +82,7 @@ public:
   constexpr JobFilterProducer_1_IJobFilterExtensions_JobWrapper(::Unity::Collections::NativeList_1<int32_t> outputIndices, int32_t appendCount, T JobData) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15789 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15787 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -143,7 +143,7 @@ public:
   JobFilterProducer_1_IJobFilterExtensions_ExecuteJobFunction(JobFilterProducer_1_IJobFilterExtensions_ExecuteJobFunction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15790 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15788 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -189,7 +189,7 @@ public:
   constexpr IJobFilterExtensions_JobFilterProducer_1();
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15791 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15789 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };
@@ -282,7 +282,7 @@ public:
   IJobFilterExtensions(IJobFilterExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15792 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15790 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

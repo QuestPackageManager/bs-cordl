@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Ocsp/OcscpRespStatus.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Ocsp/zzzz__OcspRespStatus_def.hpp"
@@ -22,7 +22,7 @@ public:
   // Declarations
   static inline ::Org::BouncyCastle::Ocsp::OcscpRespStatus* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3828578, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3812d90, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

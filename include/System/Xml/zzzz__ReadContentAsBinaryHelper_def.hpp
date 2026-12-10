@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/ReadContentAsBinaryHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ReadContentAsBinaryHelper)
@@ -78,7 +78,7 @@ public:
   static ::System::Xml::ReadContentAsBinaryHelper_State const None;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11261 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11259 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -133,36 +133,36 @@ public:
   /// @brief Field valueOffset, offset 0x1c, size 0x4
   __declspec(property(get = __cordl_internal_get_valueOffset, put = __cordl_internal_set_valueOffset)) int32_t valueOffset;
 
-  /// @brief Method CreateOrReset, addr 0x661746c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method CreateOrReset, addr 0x65fe6e4, size 0x78, virtual false, abstract: false, final false
   static inline ::System::Xml::ReadContentAsBinaryHelper* CreateOrReset(::System::Xml::ReadContentAsBinaryHelper* helper, ::System::Xml::XmlReader* reader);
 
-  /// @brief Method Finish, addr 0x6617b30, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method Finish, addr 0x65feda8, size 0x148, virtual false, abstract: false, final false
   inline void Finish();
 
-  /// @brief Method Init, addr 0x66176d4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x65fe94c, size 0x2c, virtual false, abstract: false, final false
   inline bool Init();
 
-  /// @brief Method InitBase64Decoder, addr 0x6617868, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method InitBase64Decoder, addr 0x65feae0, size 0x70, virtual false, abstract: false, final false
   inline void InitBase64Decoder();
 
-  /// @brief Method InitBinHexDecoder, addr 0x6617ac0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method InitBinHexDecoder, addr 0x65fed38, size 0x70, virtual false, abstract: false, final false
   inline void InitBinHexDecoder();
 
-  /// @brief Method MoveToNextContentNode, addr 0x6617c78, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method MoveToNextContentNode, addr 0x65feef0, size 0xf4, virtual false, abstract: false, final false
   inline bool MoveToNextContentNode(bool moveIfOnContentNode);
 
   static inline ::System::Xml::ReadContentAsBinaryHelper* New_ctor(::System::Xml::XmlReader* reader);
 
-  /// @brief Method ReadContentAsBase64, addr 0x66174f0, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method ReadContentAsBase64, addr 0x65fe768, size 0x1e4, virtual false, abstract: false, final false
   inline int32_t ReadContentAsBase64(::ArrayW<uint8_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method ReadContentAsBinHex, addr 0x66178d8, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method ReadContentAsBinHex, addr 0x65feb50, size 0x1e8, virtual false, abstract: false, final false
   inline int32_t ReadContentAsBinHex(::ArrayW<uint8_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method ReadContentAsBinary, addr 0x6617700, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method ReadContentAsBinary, addr 0x65fe978, size 0x168, virtual false, abstract: false, final false
   inline int32_t ReadContentAsBinary(::ArrayW<uint8_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method Reset, addr 0x66174e4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x65fe75c, size 0xc, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr ::System::Xml::Base64Decoder* const& __cordl_internal_get_base64Decoder() const;
@@ -225,7 +225,7 @@ public:
 
   constexpr void __cordl_internal_set_valueOffset(int32_t value);
 
-  /// @brief Method .ctor, addr 0x66173e0, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65fe658, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlReader* reader);
 
 protected:
@@ -243,7 +243,7 @@ public:
   ReadContentAsBinaryHelper(ReadContentAsBinaryHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11262 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11260 };
 
   /// @brief Field reader, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::XmlReader* ___reader;

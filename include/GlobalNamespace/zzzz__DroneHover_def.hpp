@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/DroneHover.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -59,7 +59,7 @@ public:
 
   constexpr void __cordl_internal_set_offset(float_t value);
 
-  /// @brief Method .ctor, addr 0x5cff2c4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ce6ee4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -133,21 +133,21 @@ public:
   __declspec(property(get = __cordl_internal_get__tiltTransforms,
                       put = __cordl_internal_set__tiltTransforms)) ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Transform>>* _tiltTransforms;
 
-  /// @brief Method GetNoise, addr 0x5cff1ac, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method GetNoise, addr 0x5ce6dcc, size 0x100, virtual false, abstract: false, final false
   inline float_t GetNoise(float_t time, float_t offset);
 
-  /// @brief Method GetNoiseVec3, addr 0x5cfee1c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetNoiseVec3, addr 0x5ce6a3c, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 GetNoiseVec3(float_t time);
 
   static inline ::GlobalNamespace::DroneHover* New_ctor();
 
-  /// @brief Method Start, addr 0x5cfec98, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5ce68b8, size 0x30, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5cfecc8, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5ce68e8, size 0x154, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateTiltTransform, addr 0x5cfee9c, size 0x310, virtual false, abstract: false, final false
+  /// @brief Method UpdateTiltTransform, addr 0x5ce6abc, size 0x310, virtual false, abstract: false, final false
   inline void UpdateTiltTransform();
 
   constexpr ::System::Collections::Generic::List_1<::GlobalNamespace::DroneHover_SineLayer*>* const& __cordl_internal_get__compoundSins() const;
@@ -204,7 +204,7 @@ public:
 
   constexpr void __cordl_internal_set__tiltTransforms(::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Transform>>* value);
 
-  /// @brief Method .ctor, addr 0x5cff2ac, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ce6ecc, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

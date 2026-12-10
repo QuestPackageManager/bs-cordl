@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RegionToLocalizationKeyPair.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__Region_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(RegionToLocalizationKeyPair)
 namespace GlobalNamespace {
@@ -24,7 +24,7 @@ namespace GlobalNamespace {
 struct CORDL_TYPE RegionToLocalizationKeyPair {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x354823c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x353ba44, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::Region region, ::StringW localizationKey);
 
   // Ctor Parameters []
@@ -36,7 +36,7 @@ public:
   constexpr RegionToLocalizationKeyPair(::GlobalNamespace::Region region, ::StringW localizationKey) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24517 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24433 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

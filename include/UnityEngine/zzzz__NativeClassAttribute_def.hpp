@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/NativeClassAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NativeClassAttribute)
 // Forward declare root types
 namespace UnityEngine {
@@ -48,18 +48,18 @@ public:
 
   constexpr void __cordl_internal_set__QualifiedNativeName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7052a30, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7039cb4, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::StringW qualifiedCppName);
 
-  /// @brief Method .ctor, addr 0x7052a98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7039d1c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW qualifiedCppName, ::StringW declaration);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Declaration, addr 0x7052a28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Declaration, addr 0x7039cac, size 0x8, virtual false, abstract: false, final false
   inline void set_Declaration(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_QualifiedNativeName, addr 0x7052a20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_QualifiedNativeName, addr 0x7039ca4, size 0x8, virtual false, abstract: false, final false
   inline void set_QualifiedNativeName(::StringW value);
 
 protected:
@@ -77,7 +77,7 @@ public:
   NativeClassAttribute(NativeClassAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23661 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23577 };
 
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]
   /// [CompilerGenerated]

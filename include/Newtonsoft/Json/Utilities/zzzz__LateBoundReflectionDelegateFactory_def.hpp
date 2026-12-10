@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/LateBoundReflectionDelegateFactory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Utilities/zzzz__ReflectionDelegateFactory_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(LateBoundReflectionDelegateFactory)
 namespace Newtonsoft::Json::Serialization {
 template <typename T> class ObjectConstructor_1;
@@ -128,10 +128,10 @@ public:
 
   static inline ::Newtonsoft::Json::Utilities::LateBoundReflectionDelegateFactory___c__DisplayClass3_0* New_ctor();
 
-  /// @brief Method <CreateParameterizedConstructor>b__0, addr 0x6183ec8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <CreateParameterizedConstructor>b__0, addr 0x616b134, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _CreateParameterizedConstructor_b__0(/* [Nullable(new[] { 1, 2 })] */ ::ArrayW<::System::Object*> a);
 
-  /// @brief Method <CreateParameterizedConstructor>b__1, addr 0x6183ef8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method <CreateParameterizedConstructor>b__1, addr 0x616b164, size 0x34, virtual false, abstract: false, final false
   inline ::System::Object* _CreateParameterizedConstructor_b__1(/* [Nullable(new[] { 1, 2 })] */ ::ArrayW<::System::Object*> a);
 
   constexpr ::System::Reflection::ConstructorInfo* const& __cordl_internal_get_c() const;
@@ -146,7 +146,7 @@ public:
 
   constexpr void __cordl_internal_set_method(::System::Reflection::MethodBase* value);
 
-  /// @brief Method .ctor, addr 0x6183e68, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x616b0d4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -164,7 +164,7 @@ public:
   LateBoundReflectionDelegateFactory___c__DisplayClass3_0(LateBoundReflectionDelegateFactory___c__DisplayClass3_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13681 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13679 };
 
   /// [Nullable(0)]
   /// @brief Field c, offset: 0x10, size: 0x8, def value: None
@@ -240,7 +240,7 @@ public:
   LateBoundReflectionDelegateFactory___c__DisplayClass4_0_1(LateBoundReflectionDelegateFactory___c__DisplayClass4_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13682 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13680 };
 
   /// [Nullable(0)]
   /// @brief Field c, offset: 0x10, size: 0x8, def value: None
@@ -310,7 +310,7 @@ public:
   LateBoundReflectionDelegateFactory___c__DisplayClass5_0_1(LateBoundReflectionDelegateFactory___c__DisplayClass5_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13683 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13681 };
 
   /// [Nullable(0)]
   /// @brief Field type, offset: 0x10, size: 0x8, def value: None
@@ -367,7 +367,7 @@ public:
   LateBoundReflectionDelegateFactory___c__DisplayClass6_0_1(LateBoundReflectionDelegateFactory___c__DisplayClass6_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13684 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13682 };
 
   /// [Nullable(0)]
   /// @brief Field propertyInfo, offset: 0x10, size: 0x8, def value: None
@@ -420,7 +420,7 @@ public:
   LateBoundReflectionDelegateFactory___c__DisplayClass7_0_1(LateBoundReflectionDelegateFactory___c__DisplayClass7_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13685 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13683 };
 
   /// [Nullable(0)]
   /// @brief Field fieldInfo, offset: 0x10, size: 0x8, def value: None
@@ -473,7 +473,7 @@ public:
   LateBoundReflectionDelegateFactory___c__DisplayClass8_0_1(LateBoundReflectionDelegateFactory___c__DisplayClass8_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13686 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13684 };
 
   /// [Nullable(0)]
   /// @brief Field fieldInfo, offset: 0x10, size: 0x8, def value: None
@@ -526,7 +526,7 @@ public:
   LateBoundReflectionDelegateFactory___c__DisplayClass9_0_1(LateBoundReflectionDelegateFactory___c__DisplayClass9_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13687 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13685 };
 
   /// [Nullable(0)]
   /// @brief Field propertyInfo, offset: 0x10, size: 0x8, def value: None
@@ -574,7 +574,7 @@ public:
   /// @brief Method CreateMethodCall, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: false, final false
   template <typename T> inline ::Newtonsoft::Json::Utilities::MethodCall_2<T, ::System::Object*>* CreateMethodCall(::System::Reflection::MethodBase* method);
 
-  /// @brief Method CreateParameterizedConstructor, addr 0x6183d1c, size 0x14c, virtual true, abstract: false, final false
+  /// @brief Method CreateParameterizedConstructor, addr 0x616af88, size 0x14c, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Serialization::ObjectConstructor_1<::System::Object*>* CreateParameterizedConstructor(::System::Reflection::MethodBase* method);
 
   /// @brief Method CreateSet, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: false, final false
@@ -585,12 +585,12 @@ public:
 
   static inline ::Newtonsoft::Json::Utilities::LateBoundReflectionDelegateFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6183e6c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x616b0d8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Newtonsoft::Json::Utilities::LateBoundReflectionDelegateFactory* getStaticF__instance();
 
-  /// @brief Method get_Instance, addr 0x6183cc0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Instance, addr 0x616af2c, size 0x5c, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Utilities::ReflectionDelegateFactory* get_Instance();
 
   static inline void setStaticF__instance(::Newtonsoft::Json::Utilities::LateBoundReflectionDelegateFactory* value);
@@ -610,7 +610,7 @@ public:
   LateBoundReflectionDelegateFactory(LateBoundReflectionDelegateFactory const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13688 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13686 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

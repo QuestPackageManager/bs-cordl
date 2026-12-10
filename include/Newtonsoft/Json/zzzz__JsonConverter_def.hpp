@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/JsonConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -52,13 +52,13 @@ public:
   /// @brief Method WriteJson, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void WriteJson(::Newtonsoft::Json::JsonWriter* writer, /* [Nullable(2)] */ ::System::Object* value, ::Newtonsoft::Json::JsonSerializer* serializer);
 
-  /// @brief Method .ctor, addr 0x612d6a8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6114914, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_CanRead, addr 0x612d698, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x6114904, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanWrite, addr 0x612d6a0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x611490c, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
 protected:
@@ -76,7 +76,7 @@ public:
   JsonConverter(JsonConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13495 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13493 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

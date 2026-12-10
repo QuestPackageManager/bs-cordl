@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Generators/SCrypt.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SCrypt)
 namespace System {
@@ -24,36 +24,36 @@ namespace Org::BouncyCastle::Crypto::Generators {
 class CORDL_TYPE SCrypt : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method BlockMix, addr 0x369521c, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method BlockMix, addr 0x367fa34, size 0x120, virtual false, abstract: false, final false
   static inline void BlockMix(::ArrayW<uint32_t> B, ::ArrayW<uint32_t> X1, ::ArrayW<uint32_t> X2, ::ArrayW<uint32_t> Y, int32_t r);
 
-  /// @brief Method Clear, addr 0x36953c4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x367fbdc, size 0x30, virtual false, abstract: false, final false
   static inline void Clear(::System::Array* array);
 
-  /// @brief Method ClearAll, addr 0x36953f4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ClearAll, addr 0x367fc0c, size 0x5c, virtual false, abstract: false, final false
   static inline void ClearAll(/* [ParamArray] */ ::ArrayW<::System::Array*> arrays);
 
-  /// @brief Method Generate, addr 0x369483c, size 0x2f0, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x367f054, size 0x2f0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Generate(::ArrayW<uint8_t> P, ::ArrayW<uint8_t> S, int32_t N, int32_t r, int32_t p, int32_t dkLen);
 
-  /// @brief Method IsPowerOf2, addr 0x3694b2c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsPowerOf2, addr 0x367f344, size 0x10, virtual false, abstract: false, final false
   static inline bool IsPowerOf2(int32_t x);
 
-  /// @brief Method MFcrypt, addr 0x3694b3c, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method MFcrypt, addr 0x367f354, size 0x1f4, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> MFcrypt(::ArrayW<uint8_t> P, ::ArrayW<uint8_t> S, int32_t N, int32_t r, int32_t p, int32_t dkLen);
 
   static inline ::Org::BouncyCastle::Crypto::Generators::SCrypt* New_ctor();
 
-  /// @brief Method SMix, addr 0x3694e4c, size 0x3d0, virtual false, abstract: false, final false
+  /// @brief Method SMix, addr 0x367f664, size 0x3d0, virtual false, abstract: false, final false
   static inline void SMix(::ArrayW<uint32_t> B, int32_t BOff, int32_t N, int32_t d, int32_t r);
 
-  /// @brief Method SingleIterationPBKDF2, addr 0x3694d30, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method SingleIterationPBKDF2, addr 0x367f548, size 0x11c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> SingleIterationPBKDF2(::ArrayW<uint8_t> P, ::ArrayW<uint8_t> S, int32_t dkLen);
 
-  /// @brief Method Xor, addr 0x369533c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Xor, addr 0x367fb54, size 0x88, virtual false, abstract: false, final false
   static inline void Xor(::ArrayW<uint32_t> a, ::ArrayW<uint32_t> b, int32_t bOff, ::ArrayW<uint32_t> output);
 
-  /// @brief Method .ctor, addr 0x3695450, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x367fc68, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SwitchGameObjectArrayEffectTarget.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FloatFxGroupEffectTarget_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -78,13 +78,13 @@ public:
 
   static inline ::GlobalNamespace::SwitchGameObjectArrayEffectTarget* New_ctor();
 
-  /// @brief Method SetFloat, addr 0x5df03bc, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method SetFloat, addr 0x5dd752c, size 0xb0, virtual false, abstract: false, final false
   inline void SetFloat(float_t value);
 
-  /// @brief Method SetValue, addr 0x5df03b8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x5dd7528, size 0x4, virtual true, abstract: false, final false
   inline void SetValue(int32_t groupId, int32_t elementId, float_t value);
 
-  /// @brief Method TriggerValue, addr 0x5df046c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method TriggerValue, addr 0x5dd75dc, size 0x4, virtual true, abstract: false, final false
   inline void TriggerValue(int32_t groupId, int32_t elementId, float_t value);
 
   constexpr ::ArrayW<::GlobalNamespace::SwitchGameObjectArrayEffectTarget_GameObjectActivation> const& __cordl_internal_get_gameObjects() const;
@@ -93,7 +93,7 @@ public:
 
   constexpr void __cordl_internal_set_gameObjects(::ArrayW<::GlobalNamespace::SwitchGameObjectArrayEffectTarget_GameObjectActivation> value);
 
-  /// @brief Method .ctor, addr 0x5df0470, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd75e0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

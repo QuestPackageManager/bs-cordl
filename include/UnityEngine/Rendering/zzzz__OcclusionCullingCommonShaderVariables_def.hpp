@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/OcclusionCullingCommonShaderVariables.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector4_def.hpp"
@@ -84,7 +84,7 @@ public:
   constexpr OcclusionCullingCommonShaderVariables___FacingDirWorldSpace_e__FixedBuffer(float_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18357 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18355 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };
@@ -122,7 +122,7 @@ public:
   constexpr OcclusionCullingCommonShaderVariables___OccluderMipBounds_e__FixedBuffer(uint32_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18358 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18356 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x80 };
@@ -160,7 +160,7 @@ public:
   constexpr OcclusionCullingCommonShaderVariables___RadialDirWorldSpace_e__FixedBuffer(float_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18359 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18357 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };
@@ -198,7 +198,7 @@ public:
   constexpr OcclusionCullingCommonShaderVariables___ViewOriginWorldSpace_e__FixedBuffer(float_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18360 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18358 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };
@@ -236,7 +236,7 @@ public:
   constexpr OcclusionCullingCommonShaderVariables___ViewProjMatrix_e__FixedBuffer(float_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18361 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18359 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x180 };
@@ -278,7 +278,7 @@ public:
 
   using __ViewProjMatrix_e__FixedBuffer = ::UnityEngine::Rendering::OcclusionCullingCommonShaderVariables___ViewProjMatrix_e__FixedBuffer;
 
-  /// @brief Method .ctor, addr 0x6ca7c60, size 0x3a8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c8eed8, size 0x3a8, virtual false, abstract: false, final false
   inline void _ctor(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::OccluderContext const> occluderCtx,
                     /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::InstanceOcclusionTestSubviewSettings const> subviewSettings, bool occlusionOverlayCountVisible,
                     bool overrideOcclusionTestToAlwaysPass);
@@ -309,7 +309,7 @@ public:
                                                   int32_t _OccluderSubviewIndices, int32_t _CullingSplitIndices, int32_t _CullingSplitMask) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18362 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18360 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x360 };

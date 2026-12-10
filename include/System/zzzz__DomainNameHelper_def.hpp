@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/DomainNameHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DomainNameHelper)
 // Forward declare root types
@@ -21,37 +21,37 @@ namespace System {
 class CORDL_TYPE DomainNameHelper : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method IdnEquivalent, addr 0x67deb44, size 0x288, virtual false, abstract: false, final false
+  /// @brief Method IdnEquivalent, addr 0x67c5dbc, size 0x288, virtual false, abstract: false, final false
   static inline ::StringW IdnEquivalent(char16_t* hostname, int32_t start, int32_t end, ::by_ref<bool> allAscii, ::by_ref<bool> atLeastOneValidIdn);
 
-  /// @brief Method IdnEquivalent, addr 0x67dedcc, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method IdnEquivalent, addr 0x67c6044, size 0x1f0, virtual false, abstract: false, final false
   static inline ::StringW IdnEquivalent(char16_t* hostname, int32_t start, int32_t end, ::by_ref<bool> allAscii, ::by_ref<::StringW> bidiStrippedHost);
 
-  /// @brief Method IsASCIILetterOrDigit, addr 0x67de8d0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method IsASCIILetterOrDigit, addr 0x67c5b48, size 0x3c, virtual false, abstract: false, final false
   static inline bool IsASCIILetterOrDigit(char16_t character, ::by_ref<bool> notCanonical);
 
-  /// @brief Method IsIdnAce, addr 0x67df008, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method IsIdnAce, addr 0x67c6280, size 0x90, virtual false, abstract: false, final false
   static inline bool IsIdnAce(::StringW input, int32_t index);
 
-  /// @brief Method IsIdnAce, addr 0x67defbc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method IsIdnAce, addr 0x67c6234, size 0x4c, virtual false, abstract: false, final false
   static inline bool IsIdnAce(char16_t* input, int32_t index);
 
-  /// @brief Method IsValid, addr 0x67de75c, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method IsValid, addr 0x67c59d4, size 0x174, virtual false, abstract: false, final false
   static inline bool IsValid(char16_t* name, uint16_t pos, ::by_ref<int32_t> returnedEnd, ::by_ref<bool> notCanonical, bool notImplicitFile);
 
-  /// @brief Method IsValidByIri, addr 0x67de958, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method IsValidByIri, addr 0x67c5bd0, size 0x1ec, virtual false, abstract: false, final false
   static inline bool IsValidByIri(char16_t* name, uint16_t pos, ::by_ref<int32_t> returnedEnd, ::by_ref<bool> notCanonical, bool notImplicitFile);
 
-  /// @brief Method IsValidDomainLabelCharacter, addr 0x67de90c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method IsValidDomainLabelCharacter, addr 0x67c5b84, size 0x4c, virtual false, abstract: false, final false
   static inline bool IsValidDomainLabelCharacter(char16_t character, ::by_ref<bool> notCanonical);
 
-  /// @brief Method ParseCanonicalName, addr 0x67de5cc, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method ParseCanonicalName, addr 0x67c5844, size 0x190, virtual false, abstract: false, final false
   static inline ::StringW ParseCanonicalName(::StringW str, int32_t start, int32_t end, ::by_ref<bool> loopback);
 
-  /// @brief Method UnicodeEquivalent, addr 0x67df1b4, size 0x4d4, virtual false, abstract: false, final false
+  /// @brief Method UnicodeEquivalent, addr 0x67c642c, size 0x4d4, virtual false, abstract: false, final false
   static inline ::StringW UnicodeEquivalent(char16_t* hostname, int32_t start, int32_t end, ::by_ref<bool> allAscii, ::by_ref<bool> atLeastOneValidIdn);
 
-  /// @brief Method UnicodeEquivalent, addr 0x67df098, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method UnicodeEquivalent, addr 0x67c6310, size 0x11c, virtual false, abstract: false, final false
   static inline ::StringW UnicodeEquivalent(::StringW idnHost, char16_t* hostname, int32_t start, int32_t end);
 
 protected:
@@ -69,7 +69,7 @@ public:
   DomainNameHelper(DomainNameHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12020 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12018 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

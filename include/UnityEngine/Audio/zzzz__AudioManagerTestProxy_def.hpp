@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Audio/AudioManagerTestProxy.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -21,12 +21,12 @@ class CORDL_TYPE AudioManagerTestProxy : public ::System::Object {
 public:
   // Declarations
   /// [NativeMethod(Name = "AudioManagerTestProxy::ComputeAudibilityConsistency", IsFreeFunction = true)]
-  /// @brief Method ComputeAudibilityConsistency, addr 0x6ee24c8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method ComputeAudibilityConsistency, addr 0x6ec9740, size 0x28, virtual false, abstract: false, final false
   static inline bool ComputeAudibilityConsistency();
 
   static inline ::UnityEngine::Audio::AudioManagerTestProxy* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6ee24f0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ec9768, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -44,7 +44,7 @@ public:
   AudioManagerTestProxy(AudioManagerTestProxy const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20378 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20376 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

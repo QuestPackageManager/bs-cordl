@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/LowLevel/Unsafe/UnsafeBitArrayDebugView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Collections/LowLevel/Unsafe/zzzz__UnsafeBitArray_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(UnsafeBitArrayDebugView)
 namespace Unity::Collections::LowLevel::Unsafe {
 struct UnsafeBitArray;
@@ -37,10 +37,10 @@ public:
 
   constexpr void __cordl_internal_set_Data(::Unity::Collections::LowLevel::Unsafe::UnsafeBitArray value);
 
-  /// @brief Method .ctor, addr 0x69355f4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x691c86c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Collections::LowLevel::Unsafe::UnsafeBitArray data);
 
-  /// @brief Method get_Bits, addr 0x6935608, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method get_Bits, addr 0x691c880, size 0xa0, virtual false, abstract: false, final false
   inline ::ArrayW<bool> get_Bits();
 
 protected:
@@ -58,7 +58,7 @@ public:
   UnsafeBitArrayDebugView(UnsafeBitArrayDebugView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16042 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16040 };
 
   /// @brief Field Data, offset: 0x10, size: 0x18, def value: None
   ::Unity::Collections::LowLevel::Unsafe::UnsafeBitArray ___Data;

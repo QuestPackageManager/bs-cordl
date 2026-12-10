@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/ValidationUtil.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ValidationUtil)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -55,17 +55,17 @@ public:
 
   static inline ::Zenject::ValidationUtil___c* New_ctor();
 
-  /// @brief Method <CreateDefaultArgs>b__0_0, addr 0x737917c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method <CreateDefaultArgs>b__0_0, addr 0x7360404, size 0x68, virtual false, abstract: false, final false
   inline ::Zenject::TypeValuePair _CreateDefaultArgs_b__0_0(::System::Type* x);
 
-  /// @brief Method __zenCreate, addr 0x73791e4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method __zenCreate, addr 0x736046c, size 0x44, virtual false, abstract: false, final false
   static inline ::System::Object* __zenCreate(::ArrayW<::System::Object*> P_0);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x7379228, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x73604b0, size 0x194, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method .ctor, addr 0x7379178, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7360400, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Zenject::ValidationUtil___c* getStaticF___9();
@@ -91,7 +91,7 @@ public:
   ValidationUtil___c(ValidationUtil___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15734 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15732 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -108,7 +108,7 @@ public:
   // Declarations
   using __c = ::Zenject::ValidationUtil___c;
 
-  /// @brief Method CreateDefaultArgs, addr 0x7379004, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method CreateDefaultArgs, addr 0x736028c, size 0x120, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::Zenject::TypeValuePair>* CreateDefaultArgs(/* [ParamArray] */ ::ArrayW<::System::Type*> argTypes);
 
 protected:
@@ -126,7 +126,7 @@ public:
   ValidationUtil(ValidationUtil const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15735 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15733 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

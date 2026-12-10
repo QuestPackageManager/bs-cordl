@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/Multiplier/NafR2LMultiplier.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Math/EC/Multiplier/zzzz__AbstractECMultiplier_def.hpp"
@@ -26,12 +26,12 @@ namespace Org::BouncyCastle::Math::EC::Multiplier {
 class CORDL_TYPE NafR2LMultiplier : public ::Org::BouncyCastle::Math::EC::Multiplier::AbstractECMultiplier {
 public:
   // Declarations
-  /// @brief Method MultiplyPositive, addr 0x37bec54, size 0x14c, virtual true, abstract: false, final false
+  /// @brief Method MultiplyPositive, addr 0x37a946c, size 0x14c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECPoint* MultiplyPositive(::Org::BouncyCastle::Math::EC::ECPoint* p, ::Org::BouncyCastle::Math::BigInteger* k);
 
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::NafR2LMultiplier* New_ctor();
 
-  /// @brief Method .ctor, addr 0x37beda0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37a95b8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

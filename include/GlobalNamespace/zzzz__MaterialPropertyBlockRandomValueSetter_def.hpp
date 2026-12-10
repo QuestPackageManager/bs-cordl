@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MaterialPropertyBlockRandomValueSetter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MaterialPropertyBlock_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Renderer_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MaterialPropertyBlockRandomValueSetter)
@@ -43,18 +43,18 @@ public:
   /// @brief Field _renderers, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__renderers, put = __cordl_internal_set__renderers)) ::ArrayW<::UnityW<::UnityEngine::Renderer>> _renderers;
 
-  /// @brief Method ApplyParams, addr 0x5cc0364, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method ApplyParams, addr 0x5ca7f84, size 0x1f8, virtual false, abstract: false, final false
   inline void ApplyParams();
 
   static inline ::GlobalNamespace::MaterialPropertyBlockRandomValueSetter* New_ctor();
 
-  /// @brief Method OnValidate, addr 0x5cc055c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x5ca817c, size 0x28, virtual false, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method RefreshPropertyId, addr 0x5cc0584, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method RefreshPropertyId, addr 0x5ca81a4, size 0x20, virtual false, abstract: false, final false
   inline void RefreshPropertyId();
 
-  /// @brief Method Start, addr 0x5cc0360, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5ca7f80, size 0x4, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::ArrayW<::UnityEngine::MaterialPropertyBlock*> const& __cordl_internal_get__materialPropertyBlocks() const;
@@ -93,7 +93,7 @@ public:
 
   constexpr void __cordl_internal_set__renderers(::ArrayW<::UnityW<::UnityEngine::Renderer>> value);
 
-  /// @brief Method .ctor, addr 0x5cc05a4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca81c4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -111,7 +111,7 @@ public:
   MaterialPropertyBlockRandomValueSetter(MaterialPropertyBlockRandomValueSetter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19976 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19974 };
 
   /// [SerializeField]
   /// @brief Field _renderers, offset: 0x20, size: 0x8, def value: None

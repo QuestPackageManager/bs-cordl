@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Hierarchy/SceneItem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/Hierarchy/zzzz__ItemWithChildren_3_def.hpp"
 #include "UnityEngine/SceneManagement/zzzz__Scene_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SceneItem)
 namespace Meta::XR::ImmersiveDebugger::Hierarchy {
 class GameObjectItem;
@@ -36,24 +36,24 @@ public:
 
   __declspec(property(get = get_Valid)) bool Valid;
 
-  /// @brief Method BuildHandle, addr 0x5ebef70, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method BuildHandle, addr 0x5ea61dc, size 0x18, virtual true, abstract: false, final false
   inline ::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle BuildHandle();
 
-  /// @brief Method CompareChildren, addr 0x5ebee50, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method CompareChildren, addr 0x5ea60bc, size 0x6c, virtual true, abstract: false, final false
   inline bool CompareChildren(::UnityEngine::GameObject* lhs, ::UnityEngine::GameObject* rhs);
 
-  /// @brief Method FetchExpectedChildren, addr 0x5ebef88, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method FetchExpectedChildren, addr 0x5ea61f4, size 0xc, virtual true, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::GameObject>> FetchExpectedChildren();
 
   static inline ::Meta::XR::ImmersiveDebugger::Hierarchy::SceneItem* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5ebef94, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ea6200, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Label, addr 0x5ebeebc, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method get_Label, addr 0x5ea6128, size 0x6c, virtual true, abstract: false, final false
   inline ::StringW get_Label();
 
-  /// @brief Method get_Valid, addr 0x5ebef28, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method get_Valid, addr 0x5ea6194, size 0x48, virtual true, abstract: false, final false
   inline bool get_Valid();
 
 protected:
@@ -71,7 +71,7 @@ public:
   SceneItem(SceneItem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19046 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19044 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

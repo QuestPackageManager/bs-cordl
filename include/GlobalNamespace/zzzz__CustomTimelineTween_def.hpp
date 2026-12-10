@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CustomTimelineTween.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Transform_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(CustomTimelineTween)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -30,7 +30,7 @@ public:
 
   static inline ::GlobalNamespace::CustomTimelineTween* New_ctor();
 
-  /// @brief Method OnValidate, addr 0x5d5b80c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x5d430cc, size 0xcc, virtual false, abstract: false, final false
   inline void OnValidate();
 
   constexpr ::ArrayW<::UnityEngine::Vector3> const& __cordl_internal_get_startPositions() const;
@@ -45,7 +45,7 @@ public:
 
   constexpr void __cordl_internal_set_transforms(::ArrayW<::UnityW<::UnityEngine::Transform>> value);
 
-  /// @brief Method .ctor, addr 0x5d5b8d8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d43198, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

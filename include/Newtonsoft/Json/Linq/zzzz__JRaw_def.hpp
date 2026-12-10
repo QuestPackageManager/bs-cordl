@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Linq/JRaw.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Linq/zzzz__JValue_def.hpp"
@@ -63,11 +63,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x61d0fd4, size 0x574, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x61b8240, size 0x574, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x61d1548, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x61b87b4, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(/* [Nullable(0)] */ ::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -88,7 +88,7 @@ public:
                                    ::Newtonsoft::Json::JsonTextWriter* _jsonWriter_5__3, ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13846 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13844 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -149,14 +149,14 @@ public:
   // Declarations
   using _CreateAsync_d__0 = ::Newtonsoft::Json::Linq::JRaw__CreateAsync_d__0;
 
-  /// @brief Method CloneToken, addr 0x61d0f64, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method CloneToken, addr 0x61b81d0, size 0x70, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* CloneToken(/* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonCloneSettings* settings);
 
-  /// @brief Method Create, addr 0x61d0c70, size 0x2f4, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x61b7edc, size 0x2f4, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JRaw* Create(::Newtonsoft::Json::JsonReader* reader);
 
   /// [AsyncStateMachine(typeof(Newtonsoft.Json.Linq.JRaw::<CreateAsync>d__0))]
-  /// @brief Method CreateAsync, addr 0x61d0b60, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method CreateAsync, addr 0x61b7dcc, size 0xf0, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task_1<::Newtonsoft::Json::Linq::JRaw*>* CreateAsync(::Newtonsoft::Json::JsonReader* reader, ::System::Threading::CancellationToken cancellationToken);
 
   static inline ::Newtonsoft::Json::Linq::JRaw* New_ctor(::Newtonsoft::Json::Linq::JRaw* other);
@@ -166,14 +166,14 @@ public:
   /// @brief [NullableContext(2)]
   static inline ::Newtonsoft::Json::Linq::JRaw* New_ctor(::System::Object* rawJson);
 
-  /// @brief Method .ctor, addr 0x61d0c50, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b7ebc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::Linq::JRaw* other);
 
-  /// @brief Method .ctor, addr 0x61d0c5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b7ec8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::Linq::JRaw* other, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonCloneSettings* settings);
 
   /// [NullableContext(2)]
-  /// @brief Method .ctor, addr 0x61d0c64, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b7ed0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* rawJson);
 
 protected:
@@ -191,7 +191,7 @@ public:
   JRaw(JRaw const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13847 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13845 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/SafeHandleAccess.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -23,13 +23,13 @@ namespace UnityEngine::UIElements {
 struct CORDL_TYPE SafeHandleAccess {
 public:
   // Declarations
-  /// @brief Method IsNull, addr 0x72afa14, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsNull, addr 0x7296c98, size 0x10, virtual false, abstract: false, final false
   inline bool IsNull();
 
-  /// @brief Method .ctor, addr 0x72afa0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7296c90, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr ptr);
 
-  /// @brief Method op_Implicit, addr 0x72afa24, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x7296ca8, size 0x40, virtual false, abstract: false, final false
   static inline ::System::IntPtr op_Implicit___System__IntPtr(::UnityEngine::UIElements::SafeHandleAccess a);
 
   // Ctor Parameters []

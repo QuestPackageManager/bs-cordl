@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/SetupDragAndDropArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__StartDragArgs_def.hpp"
@@ -31,7 +31,7 @@ namespace UnityEngine::UIElements {
 struct CORDL_TYPE SetupDragAndDropArgs {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x7257494, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x723e718, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::VisualElement* draggedElement, ::System::Collections::Generic::IEnumerable_1<int32_t>* selectedIds,
                     ::UnityEngine::UIElements::StartDragArgs startDragArgs);
 

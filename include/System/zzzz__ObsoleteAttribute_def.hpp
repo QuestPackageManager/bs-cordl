@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/ObsoleteAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ObsoleteAttribute)
 // Forward declare root types
 namespace System {
@@ -49,19 +49,19 @@ public:
 
   constexpr void __cordl_internal_set__message(::StringW value);
 
-  /// @brief Method .ctor, addr 0x60adb14, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6094d80, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60adb20, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6094d8c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x60adb2c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6094d98, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, bool error);
 
-  /// @brief Method get_IsError, addr 0x60adb40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsError, addr 0x6094dac, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsError();
 
-  /// @brief Method get_Message, addr 0x60adb38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Message, addr 0x6094da4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Message();
 
 protected:

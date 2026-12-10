@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/HierarchyIcons/Defines.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Defines)
 namespace OculusStudios::HierarchyIcons {
 struct Icon;
@@ -51,7 +51,7 @@ public:
   Defines(Defines const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24408 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24324 };
 
   /// @brief Field kIconsFolder offset 0xffffffff size 0x8
   static constexpr ::ConstString kIconsFolder{ u"Packages/com.oculusstudios.beatgames.editortools/HierarchyIcons/Icons/" };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/NativeQueue_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Collections/zzzz__UnsafeQueue_1_def.hpp"
@@ -127,7 +127,7 @@ public:
   constexpr NativeQueue_1_Enumerator(::Unity::Collections::UnsafeQueue_1_Enumerator<T> m_Enumerator) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15959 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15957 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -211,7 +211,7 @@ public:
   constexpr NativeQueue_1_ReadOnly(::Unity::Collections::UnsafeQueue_1_ReadOnly<T> m_ReadOnly) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15960 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15958 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -249,7 +249,7 @@ public:
   constexpr NativeQueue_1_ParallelWriter(::Unity::Collections::UnsafeQueue_1_ParallelWriter<T> unsafeWriter) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15961 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15959 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -356,7 +356,7 @@ public:
   constexpr NativeQueue_1(::Unity::Collections::UnsafeQueue_1<T>* m_Queue) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15962 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15960 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

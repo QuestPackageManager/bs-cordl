@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Bson/BsonValue.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Bson/zzzz__BsonToken_def.hpp"
@@ -50,13 +50,13 @@ public:
 
   constexpr void __cordl_internal_set__value(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x6205014, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61ec280, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* value, ::Newtonsoft::Json::Bson::BsonType type);
 
-  /// @brief Method get_Type, addr 0x6205028, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Type, addr 0x61ec294, size 0x8, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Bson::BsonType get_Type();
 
-  /// @brief Method get_Value, addr 0x6205020, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x61ec28c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Value();
 
 protected:
@@ -74,7 +74,7 @@ public:
   BsonValue(BsonValue const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13946 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13944 };
 
   /// @brief Field _value, offset: 0x20, size: 0x8, def value: None
   ::System::Object* ____value;

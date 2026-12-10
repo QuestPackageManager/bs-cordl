@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LevelScenesTransitionSetupData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ScenesTransitionSetupData_def.hpp"
@@ -56,11 +56,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5d630c8, size 0x420, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5d4a988, size 0x420, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5d634e8, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5d4ada8, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -144,7 +144,7 @@ public:
   __declspec(property(get = get_transformedBeatmapData)) ::GlobalNamespace::IReadonlyBeatmapData* transformedBeatmapData;
 
   /// [AsyncStateMachine(typeof(LevelScenesTransitionSetupData::<BeforeScenesWillBeActivatedAsync>d__11))]
-  /// @brief Method BeforeScenesWillBeActivatedAsync, addr 0x5d63004, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method BeforeScenesWillBeActivatedAsync, addr 0x5d4a8c4, size 0xb4, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* BeforeScenesWillBeActivatedAsync();
 
   static inline ::GlobalNamespace::LevelScenesTransitionSetupData* New_ctor();
@@ -169,29 +169,29 @@ public:
 
   /// [CompilerGenerated]
   /// [DebuggerHidden]
-  /// @brief Method <>n__0, addr 0x5d630c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <>n__0, addr 0x5d4a980, size 0x8, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* __n__0();
 
-  /// @brief Method .ctor, addr 0x5d630b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4a978, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_gameplayAdditionalInformationSetupData, addr 0x5d62ff4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_gameplayAdditionalInformationSetupData, addr 0x5d4a8b4, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayAdditionalInformationSetupData* get_gameplayAdditionalInformationSetupData();
 
   /// [CompilerGenerated]
-  /// @brief Method get_gameplayCoreSceneSetupData, addr 0x5d62fe4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_gameplayCoreSceneSetupData, addr 0x5d4a8a4, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayCoreSceneSetupData* get_gameplayCoreSceneSetupData();
 
-  /// @brief Method get_transformedBeatmapData, addr 0x5d62fcc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_transformedBeatmapData, addr 0x5d4a88c, size 0x18, virtual false, abstract: false, final false
   inline ::GlobalNamespace::IReadonlyBeatmapData* get_transformedBeatmapData();
 
   /// [CompilerGenerated]
-  /// @brief Method set_gameplayAdditionalInformationSetupData, addr 0x5d62ffc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_gameplayAdditionalInformationSetupData, addr 0x5d4a8bc, size 0x8, virtual false, abstract: false, final false
   inline void set_gameplayAdditionalInformationSetupData(::GlobalNamespace::GameplayAdditionalInformationSetupData* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_gameplayCoreSceneSetupData, addr 0x5d62fec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_gameplayCoreSceneSetupData, addr 0x5d4a8ac, size 0x8, virtual false, abstract: false, final false
   inline void set_gameplayCoreSceneSetupData(::GlobalNamespace::GameplayCoreSceneSetupData* value);
 
 protected:

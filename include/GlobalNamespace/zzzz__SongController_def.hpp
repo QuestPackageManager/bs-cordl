@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SongController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -36,10 +36,10 @@ public:
   /// @brief Method ResumeSong, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void ResumeSong();
 
-  /// @brief Method SendSongDidFinishEvent, addr 0x5e500bc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method SendSongDidFinishEvent, addr 0x5e37328, size 0x1c, virtual false, abstract: false, final false
   inline void SendSongDidFinishEvent();
 
-  /// @brief Method SendSongDidStartEvent, addr 0x5e5011c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method SendSongDidStartEvent, addr 0x5e37388, size 0x1c, virtual false, abstract: false, final false
   inline void SendSongDidStartEvent();
 
   /// @brief Method StopSong, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -57,23 +57,23 @@ public:
 
   constexpr void __cordl_internal_set_songDidStartEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e5033c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e375a8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_songDidFinishEvent, addr 0x5e504c0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_songDidFinishEvent, addr 0x5e3772c, size 0xac, virtual false, abstract: false, final false
   inline void add_songDidFinishEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_songDidStartEvent, addr 0x5e50368, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_songDidStartEvent, addr 0x5e375d4, size 0xac, virtual false, abstract: false, final false
   inline void add_songDidStartEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_songDidFinishEvent, addr 0x5e5056c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_songDidFinishEvent, addr 0x5e377d8, size 0xac, virtual false, abstract: false, final false
   inline void remove_songDidFinishEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_songDidStartEvent, addr 0x5e50414, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_songDidStartEvent, addr 0x5e37680, size 0xac, virtual false, abstract: false, final false
   inline void remove_songDidStartEvent(::System::Action* value);
 
 protected:

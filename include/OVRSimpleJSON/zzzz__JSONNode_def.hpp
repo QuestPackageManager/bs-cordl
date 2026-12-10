@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "OVRSimpleJSON/JSONNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OVRSimpleJSON/zzzz__JSONContainerType_def.hpp"
 #include "System/Collections/Generic/zzzz__Dictionary_2_def.hpp"
 #include "System/Collections/Generic/zzzz__List_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -187,7 +187,7 @@ public:
   static ::OVRSimpleJSON::Enumerator_JSONNode_Type const Object;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8141 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8139 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -216,19 +216,19 @@ public:
 
   __declspec(property(get = get_IsValid)) bool IsValid;
 
-  /// @brief Method MoveNext, addr 0x627d210, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method MoveNext, addr 0x626447c, size 0x9c, virtual false, abstract: false, final false
   inline bool MoveNext();
 
-  /// @brief Method .ctor, addr 0x627d11c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6264388, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1_Enumerator<::OVRSimpleJSON::JSONNode*> aArrayEnum);
 
-  /// @brief Method .ctor, addr 0x627d148, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62643b4, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::Dictionary_2_Enumerator<::StringW, ::OVRSimpleJSON::JSONNode*> aDictEnum);
 
-  /// @brief Method get_Current, addr 0x627d16c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_Current, addr 0x62643d8, size 0xa4, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::KeyValuePair_2<::StringW, ::OVRSimpleJSON::JSONNode*> get_Current();
 
-  /// @brief Method get_IsValid, addr 0x627d10c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsValid, addr 0x6264378, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsValid();
 
   // Ctor Parameters []
@@ -242,7 +242,7 @@ public:
                                 ::System::Collections::Generic::List_1_Enumerator<::OVRSimpleJSON::JSONNode*> m_Array) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8142 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8140 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -277,22 +277,22 @@ public:
   // Declarations
   __declspec(property(get = get_Current)) ::OVRSimpleJSON::JSONNode* Current;
 
-  /// @brief Method GetEnumerator, addr 0x627d398, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x6264604, size 0x10, virtual false, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode_ValueEnumerator GetEnumerator();
 
-  /// @brief Method MoveNext, addr 0x627d394, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method MoveNext, addr 0x6264600, size 0x4, virtual false, abstract: false, final false
   inline bool MoveNext();
 
-  /// @brief Method .ctor, addr 0x627d2ac, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6264518, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1_Enumerator<::OVRSimpleJSON::JSONNode*> aArrayEnum);
 
-  /// @brief Method .ctor, addr 0x627d2e0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x626454c, size 0x60, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::Dictionary_2_Enumerator<::StringW, ::OVRSimpleJSON::JSONNode*> aDictEnum);
 
-  /// @brief Method .ctor, addr 0x627d340, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62645ac, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::OVRSimpleJSON::JSONNode_Enumerator aEnumerator);
 
-  /// @brief Method get_Current, addr 0x627d348, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_Current, addr 0x62645b4, size 0x4c, virtual false, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* get_Current();
 
   // Ctor Parameters []
@@ -303,7 +303,7 @@ public:
   constexpr JSONNode_ValueEnumerator(::OVRSimpleJSON::JSONNode_Enumerator m_Enumerator) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8143 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8141 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -328,22 +328,22 @@ public:
   // Declarations
   __declspec(property(get = get_Current)) ::StringW Current;
 
-  /// @brief Method GetEnumerator, addr 0x627d48c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x62646f8, size 0x10, virtual false, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode_KeyEnumerator GetEnumerator();
 
-  /// @brief Method MoveNext, addr 0x627d488, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method MoveNext, addr 0x62646f4, size 0x4, virtual false, abstract: false, final false
   inline bool MoveNext();
 
-  /// @brief Method .ctor, addr 0x627d3a8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6264614, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1_Enumerator<::OVRSimpleJSON::JSONNode*> aArrayEnum);
 
-  /// @brief Method .ctor, addr 0x627d3dc, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6264648, size 0x60, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::Dictionary_2_Enumerator<::StringW, ::OVRSimpleJSON::JSONNode*> aDictEnum);
 
-  /// @brief Method .ctor, addr 0x627d43c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62646a8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::OVRSimpleJSON::JSONNode_Enumerator aEnumerator);
 
-  /// @brief Method get_Current, addr 0x627d444, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_Current, addr 0x62646b0, size 0x44, virtual false, abstract: false, final false
   inline ::StringW get_Current();
 
   // Ctor Parameters []
@@ -354,7 +354,7 @@ public:
   constexpr JSONNode_KeyEnumerator(::OVRSimpleJSON::JSONNode_Enumerator m_Enumerator) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8144 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8142 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -402,24 +402,24 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x627d5c4, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6264830, size 0x14, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method GetEnumerator, addr 0x627d5d8, size 0x60, virtual true, abstract: false, final true
+  /// @brief Method GetEnumerator, addr 0x6264844, size 0x60, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::System::Collections::Generic::KeyValuePair_2<::StringW, ::OVRSimpleJSON::JSONNode*>>* GetEnumerator();
 
-  /// @brief Method MoveNext, addr 0x627d5bc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6264828, size 0x8, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   static inline ::OVRSimpleJSON::JSONNode_LinqEnumerator* New_ctor(::OVRSimpleJSON::JSONNode* aNode);
 
-  /// @brief Method Reset, addr 0x627d638, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x62648a4, size 0xa4, virtual true, abstract: false, final true
   inline void Reset();
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x627d6dc, size 0x60, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6264948, size 0x60, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x627d554, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x62647c0, size 0x68, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   constexpr ::OVRSimpleJSON::JSONNode_Enumerator const& __cordl_internal_get_m_Enumerator() const;
@@ -434,10 +434,10 @@ public:
 
   constexpr void __cordl_internal_set_m_Node(::OVRSimpleJSON::JSONNode* value);
 
-  /// @brief Method .ctor, addr 0x627d49c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6264708, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor(::OVRSimpleJSON::JSONNode* aNode);
 
-  /// @brief Method get_Current, addr 0x627d54c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_Current, addr 0x62647b8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::KeyValuePair_2<::StringW, ::OVRSimpleJSON::JSONNode*> get_Current();
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::System::Collections::Generic::KeyValuePair_2<::StringW,::OVRSimpleJSON::JSONNode*>>"
@@ -472,7 +472,7 @@ public:
   JSONNode_LinqEnumerator(JSONNode_LinqEnumerator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8145 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8143 };
 
   /// @brief Field m_Node, offset: 0x10, size: 0x8, def value: None
   ::OVRSimpleJSON::JSONNode* ___m_Node;
@@ -527,34 +527,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x627d760, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x62649cc, size 0x18, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::OVRSimpleJSON::JSONNode__get_Children_d__43* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<OVRSimpleJSON.JSONNode>.GetEnumerator, addr 0x627d7c0, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<OVRSimpleJSON.JSONNode>.GetEnumerator, addr 0x6264a2c, size 0x8c, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::OVRSimpleJSON::JSONNode*>* System_Collections_Generic_IEnumerable_OVRSimpleJSON_JSONNode__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<OVRSimpleJSON.JSONNode>.get_Current, addr 0x627d778, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<OVRSimpleJSON.JSONNode>.get_Current, addr 0x62649e4, size 0x8, virtual true, abstract: false, final true
   inline ::OVRSimpleJSON::JSONNode* System_Collections_Generic_IEnumerator_OVRSimpleJSON_JSONNode__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x627d84c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6264ab8, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x627d780, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x62649ec, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x627d7b8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6264a24, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x627d75c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x62649c8, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -576,7 +576,7 @@ public:
   constexpr void __cordl_internal_set___l__initialThreadId(int32_t value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x627d73c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62649a8, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::OVRSimpleJSON::JSONNode*>"
@@ -609,7 +609,7 @@ public:
   JSONNode__get_Children_d__43(JSONNode__get_Children_d__43 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8146 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8144 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -678,34 +678,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x627d91c, size 0x43c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6264b88, size 0x43c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::OVRSimpleJSON::JSONNode__get_DeepChildren_d__45* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<OVRSimpleJSON.JSONNode>.GetEnumerator, addr 0x627df08, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<OVRSimpleJSON.JSONNode>.GetEnumerator, addr 0x6265174, size 0x98, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::OVRSimpleJSON::JSONNode*>* System_Collections_Generic_IEnumerable_OVRSimpleJSON_JSONNode__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<OVRSimpleJSON.JSONNode>.get_Current, addr 0x627dec0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<OVRSimpleJSON.JSONNode>.get_Current, addr 0x626512c, size 0x8, virtual true, abstract: false, final true
   inline ::OVRSimpleJSON::JSONNode* System_Collections_Generic_IEnumerator_OVRSimpleJSON_JSONNode__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x627dfa0, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x626520c, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x627dec8, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6265134, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x627df00, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x626516c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x627d870, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x6264adc, size 0xac, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -744,14 +744,14 @@ public:
 
   constexpr void __cordl_internal_set___l__initialThreadId(int32_t value);
 
-  /// @brief Method <>m__Finally1, addr 0x627de0c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally1, addr 0x6265078, size 0xb4, virtual false, abstract: false, final false
   inline void __m__Finally1();
 
-  /// @brief Method <>m__Finally2, addr 0x627dd58, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally2, addr 0x6264fc4, size 0xb4, virtual false, abstract: false, final false
   inline void __m__Finally2();
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x627d850, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6264abc, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::OVRSimpleJSON::JSONNode*>"
@@ -784,7 +784,7 @@ public:
   JSONNode__get_DeepChildren_d__45(JSONNode__get_DeepChildren_d__45 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8147 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8145 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -919,141 +919,141 @@ public:
   /// @brief Field m_EscapeBuilder, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_m_EscapeBuilder, put = setStaticF_m_EscapeBuilder)) ::System::Text::StringBuilder* m_EscapeBuilder;
 
-  /// @brief Method Add, addr 0x6371368, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method Add, addr 0x63585d4, size 0x68, virtual true, abstract: false, final false
   inline void Add(::OVRSimpleJSON::JSONNode* aItem);
 
-  /// @brief Method Add, addr 0x6371364, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Add, addr 0x63585d0, size 0x4, virtual true, abstract: false, final false
   inline void Add(::StringW aKey, ::OVRSimpleJSON::JSONNode* aItem);
 
-  /// @brief Method Clear, addr 0x63713e8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Clear, addr 0x6358654, size 0x4, virtual true, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Clone, addr 0x63713ec, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Clone, addr 0x6358658, size 0x8, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* Clone();
 
-  /// @brief Method Equals, addr 0x637257c, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x63597e8, size 0xc, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Escape, addr 0x63726d8, size 0x34c, virtual false, abstract: false, final false
+  /// @brief Method Escape, addr 0x6359944, size 0x34c, virtual false, abstract: false, final false
   static inline ::StringW Escape(::StringW aText);
 
-  /// @brief Method GetContainer, addr 0x6372c60, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetContainer, addr 0x6359ecc, size 0x90, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* GetContainer(::OVRSimpleJSON::JSONContainerType aType);
 
   /// @brief Method GetEnumerator, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::OVRSimpleJSON::JSONNode_Enumerator GetEnumerator();
 
-  /// @brief Method GetHashCode, addr 0x6372588, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x63597f4, size 0x14, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetValueOrDefault, addr 0x63714d4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetValueOrDefault, addr 0x6358740, size 0x8, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* GetValueOrDefault(::StringW aKey, ::OVRSimpleJSON::JSONNode* aDefault);
 
-  /// @brief Method HasKey, addr 0x63714cc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method HasKey, addr 0x6358738, size 0x8, virtual true, abstract: false, final false
   inline bool HasKey(::StringW aKey);
 
   static inline ::OVRSimpleJSON::JSONNode* New_ctor();
 
-  /// @brief Method Parse, addr 0x636c5ac, size 0x890, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x6353818, size 0x890, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* Parse(::StringW aJSON);
 
-  /// @brief Method ParseElement, addr 0x6372a24, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method ParseElement, addr 0x6359c90, size 0x23c, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* ParseElement(::StringW token, bool quoted);
 
-  /// @brief Method ReadColor, addr 0x6374230, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ReadColor, addr 0x635b49c, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::Color ReadColor();
 
-  /// @brief Method ReadColor, addr 0x6374abc, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method ReadColor, addr 0x635bd28, size 0x2ac, virtual false, abstract: false, final false
   inline ::UnityEngine::Color ReadColor(::UnityEngine::Color aDefault);
 
-  /// @brief Method ReadMatrix, addr 0x6375494, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method ReadMatrix, addr 0x635c700, size 0x278, virtual false, abstract: false, final false
   inline ::UnityEngine::Matrix4x4 ReadMatrix();
 
-  /// @brief Method ReadQuaternion, addr 0x6374254, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method ReadQuaternion, addr 0x635b4c0, size 0x58, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion ReadQuaternion();
 
-  /// @brief Method ReadQuaternion, addr 0x6374d68, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method ReadQuaternion, addr 0x635bfd4, size 0x240, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion ReadQuaternion(::UnityEngine::Quaternion aDefault);
 
-  /// @brief Method ReadRect, addr 0x63742cc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ReadRect, addr 0x635b538, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect ReadRect();
 
-  /// @brief Method ReadRect, addr 0x6374fa8, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method ReadRect, addr 0x635c214, size 0x240, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect ReadRect(::UnityEngine::Rect aDefault);
 
-  /// @brief Method ReadRectOffset, addr 0x63742f0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ReadRectOffset, addr 0x635b55c, size 0x84, virtual false, abstract: false, final false
   inline ::UnityEngine::RectOffset* ReadRectOffset();
 
-  /// @brief Method ReadRectOffset, addr 0x63751e8, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method ReadRectOffset, addr 0x635c454, size 0x2ac, virtual false, abstract: false, final false
   inline ::UnityEngine::RectOffset* ReadRectOffset(::UnityEngine::RectOffset* aDefault);
 
-  /// @brief Method ReadVector2, addr 0x63740ec, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method ReadVector2, addr 0x635b358, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 ReadVector2();
 
-  /// @brief Method ReadVector2, addr 0x6374374, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method ReadVector2, addr 0x635b5e0, size 0x148, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 ReadVector2(::UnityEngine::Vector2 aDefault);
 
-  /// @brief Method ReadVector2, addr 0x63744bc, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method ReadVector2, addr 0x635b728, size 0xdc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 ReadVector2(::StringW aXName, ::StringW aYName);
 
-  /// @brief Method ReadVector3, addr 0x6374150, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method ReadVector3, addr 0x635b3bc, size 0x58, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 ReadVector3();
 
-  /// @brief Method ReadVector3, addr 0x6374598, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method ReadVector3, addr 0x635b804, size 0x1c8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 ReadVector3(::UnityEngine::Vector3 aDefault);
 
-  /// @brief Method ReadVector3, addr 0x6374760, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method ReadVector3, addr 0x635b9cc, size 0x11c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 ReadVector3(::StringW aXName, ::StringW aYName, ::StringW aZName);
 
-  /// @brief Method ReadVector4, addr 0x63741b8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method ReadVector4, addr 0x635b424, size 0x58, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector4 ReadVector4();
 
-  /// @brief Method ReadVector4, addr 0x637487c, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method ReadVector4, addr 0x635bae8, size 0x240, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector4 ReadVector4(::UnityEngine::Vector4 aDefault);
 
-  /// @brief Method Remove, addr 0x63713d8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Remove, addr 0x6358644, size 0x8, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* Remove(int32_t aIndex);
 
-  /// @brief Method Remove, addr 0x63713d0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Remove, addr 0x635863c, size 0x8, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* Remove(::StringW aKey);
 
-  /// @brief Method Remove, addr 0x63713e0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Remove, addr 0x635864c, size 0x8, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* Remove(::OVRSimpleJSON::JSONNode* aNode);
 
-  /// @brief Method ToString, addr 0x63714dc, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6358748, size 0x90, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ToString, addr 0x637156c, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x63587d8, size 0x9c, virtual true, abstract: false, final false
   inline ::StringW ToString(int32_t aIndent);
 
-  /// @brief Method WriteColor, addr 0x63734ec, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method WriteColor, addr 0x635a758, size 0x260, virtual false, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* WriteColor(::UnityEngine::Color aCol);
 
-  /// @brief Method WriteMatrix, addr 0x637570c, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method WriteMatrix, addr 0x635c978, size 0x1e8, virtual false, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* WriteMatrix(::UnityEngine::Matrix4x4 aMatrix);
 
-  /// @brief Method WriteQuaternion, addr 0x63737e4, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method WriteQuaternion, addr 0x635aa50, size 0x260, virtual false, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* WriteQuaternion(::UnityEngine::Quaternion aRot);
 
-  /// @brief Method WriteRect, addr 0x6373adc, size 0x2b4, virtual false, abstract: false, final false
+  /// @brief Method WriteRect, addr 0x635ad48, size 0x2b4, virtual false, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* WriteRect(::UnityEngine::Rect aRect);
 
-  /// @brief Method WriteRectOffset, addr 0x6373e00, size 0x2dc, virtual false, abstract: false, final false
+  /// @brief Method WriteRectOffset, addr 0x635b06c, size 0x2dc, virtual false, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* WriteRectOffset(::UnityEngine::RectOffset* aRect);
 
   /// @brief Method WriteToStringBuilder, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void WriteToStringBuilder(::System::Text::StringBuilder* aSB, int32_t aIndent, int32_t aIndentInc, ::OVRSimpleJSON::JSONTextMode aMode);
 
-  /// @brief Method WriteVector2, addr 0x6372da8, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method WriteVector2, addr 0x635a014, size 0x130, virtual false, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* WriteVector2(::UnityEngine::Vector2 aVec, ::StringW aXName, ::StringW aYName);
 
-  /// @brief Method WriteVector3, addr 0x6372fbc, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method WriteVector3, addr 0x635a228, size 0x1a0, virtual false, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* WriteVector3(::UnityEngine::Vector3 aVec, ::StringW aXName, ::StringW aYName, ::StringW aZName);
 
-  /// @brief Method WriteVector4, addr 0x63731f4, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method WriteVector4, addr 0x635a460, size 0x260, virtual false, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* WriteVector4(::UnityEngine::Vector4 aVec);
 
-  /// @brief Method .ctor, addr 0x63758f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x635cb60, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::OVRSimpleJSON::JSONContainerType getStaticF_ColorContainerType();
@@ -1074,177 +1074,177 @@ public:
 
   static inline ::System::Text::StringBuilder* getStaticF_m_EscapeBuilder();
 
-  /// @brief Method get_AsArray, addr 0x6371c04, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method get_AsArray, addr 0x6358e70, size 0x7c, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONArray* get_AsArray();
 
-  /// @brief Method get_AsBool, addr 0x637188c, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method get_AsBool, addr 0x6358af8, size 0x90, virtual true, abstract: false, final false
   inline bool get_AsBool();
 
-  /// @brief Method get_AsDouble, addr 0x63716e0, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method get_AsDouble, addr 0x635894c, size 0xa8, virtual true, abstract: false, final false
   inline double_t get_AsDouble();
 
-  /// @brief Method get_AsFloat, addr 0x6371858, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_AsFloat, addr 0x6358ac4, size 0x20, virtual true, abstract: false, final false
   inline float_t get_AsFloat();
 
-  /// @brief Method get_AsInt, addr 0x6371810, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method get_AsInt, addr 0x6358a7c, size 0x34, virtual true, abstract: false, final false
   inline int32_t get_AsInt();
 
-  /// @brief Method get_AsLong, addr 0x63719ac, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method get_AsLong, addr 0x6358c18, size 0xa4, virtual true, abstract: false, final false
   inline int64_t get_AsLong();
 
-  /// @brief Method get_AsObject, addr 0x6371c80, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method get_AsObject, addr 0x6358eec, size 0x7c, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONObject* get_AsObject();
 
-  /// @brief Method get_AsULong, addr 0x6371ad8, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method get_AsULong, addr 0x6358d44, size 0xa4, virtual true, abstract: false, final false
   inline uint64_t get_AsULong();
 
   /// [IteratorStateMachine(typeof(OVRSimpleJSON.JSONNode::<get_Children>d__43))]
-  /// @brief Method get_Children, addr 0x63713f4, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method get_Children, addr 0x6358660, size 0x68, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::OVRSimpleJSON::JSONNode*>* get_Children();
 
-  /// @brief Method get_Count, addr 0x6371320, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Count, addr 0x635858c, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Count();
 
   /// [IteratorStateMachine(typeof(OVRSimpleJSON.JSONNode::<get_DeepChildren>d__45))]
-  /// @brief Method get_DeepChildren, addr 0x637145c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_DeepChildren, addr 0x63586c8, size 0x70, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::OVRSimpleJSON::JSONNode*>* get_DeepChildren();
 
-  /// @brief Method get_EscapeBuilder, addr 0x637259c, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method get_EscapeBuilder, addr 0x6359808, size 0x13c, virtual false, abstract: false, final false
   static inline ::System::Text::StringBuilder* get_EscapeBuilder();
 
-  /// @brief Method get_Inline, addr 0x6371358, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Inline, addr 0x63585c4, size 0x8, virtual true, abstract: false, final false
   inline bool get_Inline();
 
-  /// @brief Method get_IsArray, addr 0x6371348, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsArray, addr 0x63585b4, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsArray();
 
-  /// @brief Method get_IsBoolean, addr 0x6371338, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsBoolean, addr 0x63585a4, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsBoolean();
 
-  /// @brief Method get_IsNull, addr 0x6371340, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsNull, addr 0x63585ac, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsNull();
 
-  /// @brief Method get_IsNumber, addr 0x6371328, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsNumber, addr 0x6358594, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsNumber();
 
-  /// @brief Method get_IsObject, addr 0x6371350, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsObject, addr 0x63585bc, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsObject();
 
-  /// @brief Method get_IsString, addr 0x6371330, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsString, addr 0x635859c, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsString();
 
-  /// @brief Method get_Item, addr 0x63712c0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Item, addr 0x635852c, size 0x8, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* get_Item(int32_t aIndex);
 
-  /// @brief Method get_Item, addr 0x63712cc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6358538, size 0x8, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* get_Item(::StringW aKey);
 
-  /// @brief Method get_Keys, addr 0x6371668, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_Keys, addr 0x63588d4, size 0x3c, virtual false, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode_KeyEnumerator get_Keys();
 
-  /// @brief Method get_Linq, addr 0x6371608, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_Linq, addr 0x6358874, size 0x60, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::System::Collections::Generic::KeyValuePair_2<::StringW, ::OVRSimpleJSON::JSONNode*>>* get_Linq();
 
   /// @brief Method get_Tag, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::OVRSimpleJSON::JSONNodeType get_Tag();
 
-  /// @brief Method get_Value, addr 0x63712d8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Value, addr 0x6358544, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Value();
 
-  /// @brief Method get_Values, addr 0x63716a4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_Values, addr 0x6358910, size 0x3c, virtual false, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode_ValueEnumerator get_Values();
 
-  /// @brief Method op_Equality, addr 0x636ce3c, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x63540a8, size 0x17c, virtual false, abstract: false, final false
   static inline bool op_Equality(::OVRSimpleJSON::JSONNode* a, ::System::Object* b);
 
-  /// @brief Method op_Implicit, addr 0x6373454, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635a6c0, size 0x98, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(::UnityEngine::Color aCol);
 
-  /// @brief Method op_Implicit, addr 0x6372538, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x63597a4, size 0x44, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(::System::Collections::Generic::KeyValuePair_2<::StringW, ::OVRSimpleJSON::JSONNode*> aKeyValue);
 
-  /// @brief Method op_Implicit, addr 0x6373a44, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635acb0, size 0x98, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(::UnityEngine::Rect aRect);
 
-  /// @brief Method op_Implicit, addr 0x6373d90, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635affc, size 0x70, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(::UnityEngine::RectOffset* aRect);
 
-  /// @brief Method op_Implicit, addr 0x637374c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635a9b8, size 0x98, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(::UnityEngine::Quaternion aRot);
 
-  /// @brief Method op_Implicit, addr 0x6372cf0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6359f5c, size 0xb8, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(::UnityEngine::Vector2 aVec);
 
-  /// @brief Method op_Implicit, addr 0x6372ed8, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635a144, size 0xe4, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(::UnityEngine::Vector3 aVec);
 
-  /// @brief Method op_Implicit, addr 0x637315c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635a3c8, size 0x98, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(::UnityEngine::Vector4 aVec);
 
-  /// @brief Method op_Implicit, addr 0x637244c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x63596b8, size 0x60, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(bool b);
 
-  /// @brief Method op_Implicit, addr 0x6371e20, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635908c, size 0x68, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(double_t n);
 
-  /// @brief Method op_Implicit, addr 0x6371f14, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6359180, size 0x68, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(float_t n);
 
-  /// @brief Method op_Implicit, addr 0x6372008, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6359274, size 0x60, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(int32_t n);
 
-  /// @brief Method op_Implicit, addr 0x63720f4, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6359360, size 0x120, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(int64_t n);
 
-  /// @brief Method op_Implicit, addr 0x63722a0, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635950c, size 0x120, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(uint64_t n);
 
-  /// @brief Method op_Implicit, addr 0x6371cfc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6358f68, size 0x9c, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNode* op_Implicit___OVRSimpleJSON__JSONNode_(::StringW s);
 
-  /// @brief Method op_Implicit, addr 0x6371d98, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6359004, size 0x88, virtual false, abstract: false, final false
   static inline ::StringW op_Implicit___StringW(::OVRSimpleJSON::JSONNode* d);
 
-  /// @brief Method op_Implicit, addr 0x6374210, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635b47c, size 0x20, virtual false, abstract: false, final false
   static inline ::UnityEngine::Color op_Implicit___UnityEngine__Color(::OVRSimpleJSON::JSONNode* aNode);
 
-  /// @brief Method op_Implicit, addr 0x6374244, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635b4b0, size 0x10, virtual false, abstract: false, final false
   static inline ::UnityEngine::Quaternion op_Implicit___UnityEngine__Quaternion(::OVRSimpleJSON::JSONNode* aNode);
 
-  /// @brief Method op_Implicit, addr 0x63742ac, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635b518, size 0x20, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rect op_Implicit___UnityEngine__Rect(::OVRSimpleJSON::JSONNode* aNode);
 
-  /// @brief Method op_Implicit, addr 0x63742e0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635b54c, size 0x10, virtual false, abstract: false, final false
   static inline ::UnityEngine::RectOffset* op_Implicit___UnityEngine__RectOffset_(::OVRSimpleJSON::JSONNode* aNode);
 
-  /// @brief Method op_Implicit, addr 0x63740dc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635b348, size 0x10, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 op_Implicit___UnityEngine__Vector2(::OVRSimpleJSON::JSONNode* aNode);
 
-  /// @brief Method op_Implicit, addr 0x6374140, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635b3ac, size 0x10, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 op_Implicit___UnityEngine__Vector3(::OVRSimpleJSON::JSONNode* aNode);
 
-  /// @brief Method op_Implicit, addr 0x63741a8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635b414, size 0x10, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector4 op_Implicit___UnityEngine__Vector4(::OVRSimpleJSON::JSONNode* aNode);
 
-  /// @brief Method op_Implicit, addr 0x63724ac, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6359718, size 0x8c, virtual false, abstract: false, final false
   static inline bool op_Implicit_bool(::OVRSimpleJSON::JSONNode* d);
 
-  /// @brief Method op_Implicit, addr 0x6371e88, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x63590f4, size 0x8c, virtual false, abstract: false, final false
   static inline double_t op_Implicit_double_t(::OVRSimpleJSON::JSONNode* d);
 
-  /// @brief Method op_Implicit, addr 0x6371f7c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x63591e8, size 0x8c, virtual false, abstract: false, final false
   static inline float_t op_Implicit_float_t(::OVRSimpleJSON::JSONNode* d);
 
-  /// @brief Method op_Implicit, addr 0x6372068, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x63592d4, size 0x8c, virtual false, abstract: false, final false
   static inline int32_t op_Implicit_int32_t(::OVRSimpleJSON::JSONNode* d);
 
-  /// @brief Method op_Implicit, addr 0x6372214, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6359480, size 0x8c, virtual false, abstract: false, final false
   static inline int64_t op_Implicit_int64_t(::OVRSimpleJSON::JSONNode* d);
 
-  /// @brief Method op_Implicit, addr 0x63723c0, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x635962c, size 0x8c, virtual false, abstract: false, final false
   static inline uint64_t op_Implicit_uint64_t(::OVRSimpleJSON::JSONNode* d);
 
-  /// @brief Method op_Inequality, addr 0x636cfb8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6354224, size 0x74, virtual false, abstract: false, final false
   static inline bool op_Inequality(::OVRSimpleJSON::JSONNode* a, ::System::Object* b);
 
   static inline void setStaticF_ColorContainerType(::OVRSimpleJSON::JSONContainerType value);
@@ -1265,34 +1265,34 @@ public:
 
   static inline void setStaticF_m_EscapeBuilder(::System::Text::StringBuilder* value);
 
-  /// @brief Method set_AsBool, addr 0x637191c, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method set_AsBool, addr 0x6358b88, size 0x90, virtual true, abstract: false, final false
   inline void set_AsBool(bool value);
 
-  /// @brief Method set_AsDouble, addr 0x6371788, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method set_AsDouble, addr 0x63589f4, size 0x88, virtual true, abstract: false, final false
   inline void set_AsDouble(double_t value);
 
-  /// @brief Method set_AsFloat, addr 0x6371878, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method set_AsFloat, addr 0x6358ae4, size 0x14, virtual true, abstract: false, final false
   inline void set_AsFloat(float_t value);
 
-  /// @brief Method set_AsInt, addr 0x6371844, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method set_AsInt, addr 0x6358ab0, size 0x14, virtual true, abstract: false, final false
   inline void set_AsInt(int32_t value);
 
-  /// @brief Method set_AsLong, addr 0x6371a50, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method set_AsLong, addr 0x6358cbc, size 0x88, virtual true, abstract: false, final false
   inline void set_AsLong(int64_t value);
 
-  /// @brief Method set_AsULong, addr 0x6371b7c, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method set_AsULong, addr 0x6358de8, size 0x88, virtual true, abstract: false, final false
   inline void set_AsULong(uint64_t value);
 
-  /// @brief Method set_Inline, addr 0x6371360, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_Inline, addr 0x63585cc, size 0x4, virtual true, abstract: false, final false
   inline void set_Inline(bool value);
 
-  /// @brief Method set_Item, addr 0x63712c8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_Item, addr 0x6358534, size 0x4, virtual true, abstract: false, final false
   inline void set_Item(int32_t aIndex, ::OVRSimpleJSON::JSONNode* value);
 
-  /// @brief Method set_Item, addr 0x63712d4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_Item, addr 0x6358540, size 0x4, virtual true, abstract: false, final false
   inline void set_Item(::StringW aKey, ::OVRSimpleJSON::JSONNode* value);
 
-  /// @brief Method set_Value, addr 0x637131c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_Value, addr 0x6358588, size 0x4, virtual true, abstract: false, final false
   inline void set_Value(::StringW value);
 
 protected:
@@ -1310,7 +1310,7 @@ public:
   JSONNode(JSONNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8148 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8146 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapCharacteristicExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapCharacteristic_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BeatmapCharacteristicExtensions)
 namespace GlobalNamespace {
@@ -37,58 +37,58 @@ public:
   __declspec(property(get = getStaticF_kAllBeatmapCharacteristics, put = setStaticF_kAllBeatmapCharacteristics)) ::ArrayW<::GlobalNamespace::BeatmapCharacteristic> kAllBeatmapCharacteristics;
 
   /// [Extension]
-  /// @brief Method AsEnum, addr 0x39c0fa0, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method AsEnum, addr 0x39ab7b8, size 0x214, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::BeatmapCharacteristic AsEnum(::GlobalNamespace::BeatmapCharacteristicSO* so);
 
   /// [Extension]
-  /// @brief Method BeatmapCharacteristicFromSerializedName, addr 0x39c14d8, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method BeatmapCharacteristicFromSerializedName, addr 0x39abcf0, size 0x170, virtual false, abstract: false, final false
   static inline bool BeatmapCharacteristicFromSerializedName(::StringW name, ::by_ref<::GlobalNamespace::BeatmapCharacteristic> characteristic);
 
   /// [Extension]
-  /// @brief Method CompoundIdPartName, addr 0x39c1648, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method CompoundIdPartName, addr 0x39abe60, size 0xcc, virtual false, abstract: false, final false
   static inline ::StringW CompoundIdPartName(::GlobalNamespace::BeatmapCharacteristic characteristic);
 
   /// [Extension]
-  /// @brief Method ContainsRotationEvents, addr 0x39bbc7c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ContainsRotationEvents, addr 0x39a6494, size 0x10, virtual false, abstract: false, final false
   static inline bool ContainsRotationEvents(::GlobalNamespace::BeatmapCharacteristic characteristic);
 
-  /// @brief Method GetAllBeatmapCharacteristics, addr 0x39c1460, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetAllBeatmapCharacteristics, addr 0x39abc78, size 0x78, virtual false, abstract: false, final false
   static inline ::System::ReadOnlySpan_1<::GlobalNamespace::BeatmapCharacteristic> GetAllBeatmapCharacteristics();
 
   /// [Extension]
-  /// @brief Method HintLocalizationKey, addr 0x39c18c0, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method HintLocalizationKey, addr 0x39ac0d8, size 0xcc, virtual false, abstract: false, final false
   static inline ::StringW HintLocalizationKey(::GlobalNamespace::BeatmapCharacteristic characteristic);
 
   /// [Extension]
-  /// @brief Method LocalizedHint, addr 0x39c1860, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method LocalizedHint, addr 0x39ac078, size 0x60, virtual false, abstract: false, final false
   static inline ::StringW LocalizedHint(::GlobalNamespace::BeatmapCharacteristic characteristic);
 
   /// [Extension]
-  /// @brief Method LocalizedName, addr 0x39c1734, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method LocalizedName, addr 0x39abf4c, size 0x60, virtual false, abstract: false, final false
   static inline ::StringW LocalizedName(::GlobalNamespace::BeatmapCharacteristic characteristic);
 
   /// [Extension]
-  /// @brief Method NameLocalizationKey, addr 0x39c1794, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method NameLocalizationKey, addr 0x39abfac, size 0xcc, virtual false, abstract: false, final false
   static inline ::StringW NameLocalizationKey(::GlobalNamespace::BeatmapCharacteristic characteristic);
 
   /// [Extension]
-  /// @brief Method NumberOfColors, addr 0x39c1724, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method NumberOfColors, addr 0x39abf3c, size 0x10, virtual false, abstract: false, final false
   static inline int32_t NumberOfColors(::GlobalNamespace::BeatmapCharacteristic characteristic);
 
   /// [Extension]
-  /// @brief Method Requires360Movement, addr 0x39c1718, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Requires360Movement, addr 0x39abf30, size 0xc, virtual false, abstract: false, final false
   static inline bool Requires360Movement(::GlobalNamespace::BeatmapCharacteristic characteristic);
 
   /// [Extension]
-  /// @brief Method SerializedName, addr 0x39c12d4, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method SerializedName, addr 0x39abaec, size 0xcc, virtual false, abstract: false, final false
   static inline ::StringW SerializedName(::GlobalNamespace::BeatmapCharacteristic characteristic);
 
   /// [Extension]
-  /// @brief Method SerializedName, addr 0x39c198c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method SerializedName, addr 0x39ac1a4, size 0x88, virtual false, abstract: false, final false
   static inline ::StringW SerializedName(::GlobalNamespace::BeatmapCharacteristicSO* so);
 
   /// [Extension]
-  /// @brief Method SortingOrder, addr 0x39c1714, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SortingOrder, addr 0x39abf2c, size 0x4, virtual false, abstract: false, final false
   static inline int32_t SortingOrder(::GlobalNamespace::BeatmapCharacteristic characteristic);
 
   static inline ::ArrayW<::GlobalNamespace::BeatmapCharacteristic> getStaticF_kAllBeatmapCharacteristics();
@@ -110,7 +110,7 @@ public:
   BeatmapCharacteristicExtensions(BeatmapCharacteristicExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14336 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14334 };
 
   /// @brief Field kDegree360HintLocalizationKey offset 0xffffffff size 0x8
   static constexpr ::ConstString kDegree360HintLocalizationKey{ u"LEVEL_360DEGREE_HINT" };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/SecurityParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SecurityParameters)
 // Forward declare root types
@@ -90,7 +90,7 @@ public:
   /// @brief Field verifyDataLength, offset 0x20, size 0x4
   __declspec(property(get = __cordl_internal_get_verifyDataLength, put = __cordl_internal_set_verifyDataLength)) int32_t verifyDataLength;
 
-  /// @brief Method Clear, addr 0x371ebec, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method Clear, addr 0x3709404, size 0x84, virtual true, abstract: false, final false
   inline void Clear();
 
   static inline ::Org::BouncyCastle::Crypto::Tls::SecurityParameters* New_ctor();
@@ -185,43 +185,43 @@ public:
 
   constexpr void __cordl_internal_set_verifyDataLength(int32_t value);
 
-  /// @brief Method .ctor, addr 0x371ecd0, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37094e8, size 0x30, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_CipherSuite, addr 0x371ec78, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CipherSuite, addr 0x3709490, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_CipherSuite();
 
-  /// @brief Method get_ClientRandom, addr 0x371eca0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ClientRandom, addr 0x37094b8, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_ClientRandom();
 
-  /// @brief Method get_CompressionAlgorithm, addr 0x371ec80, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CompressionAlgorithm, addr 0x3709498, size 0x8, virtual true, abstract: false, final false
   inline uint8_t get_CompressionAlgorithm();
 
-  /// @brief Method get_Entity, addr 0x371ec70, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Entity, addr 0x3709488, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Entity();
 
-  /// @brief Method get_IsExtendedMasterSecret, addr 0x371ecc8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsExtendedMasterSecret, addr 0x37094e0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsExtendedMasterSecret();
 
-  /// @brief Method get_MasterSecret, addr 0x371ec98, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_MasterSecret, addr 0x37094b0, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_MasterSecret();
 
-  /// @brief Method get_PrfAlgorithm, addr 0x371ec88, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_PrfAlgorithm, addr 0x37094a0, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_PrfAlgorithm();
 
-  /// @brief Method get_PskIdentity, addr 0x371ecb8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_PskIdentity, addr 0x37094d0, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_PskIdentity();
 
-  /// @brief Method get_ServerRandom, addr 0x371eca8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ServerRandom, addr 0x37094c0, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_ServerRandom();
 
-  /// @brief Method get_SessionHash, addr 0x371ecb0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SessionHash, addr 0x37094c8, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_SessionHash();
 
-  /// @brief Method get_SrpIdentity, addr 0x371ecc0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SrpIdentity, addr 0x37094d8, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_SrpIdentity();
 
-  /// @brief Method get_VerifyDataLength, addr 0x371ec90, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_VerifyDataLength, addr 0x37094a8, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_VerifyDataLength();
 
 protected:

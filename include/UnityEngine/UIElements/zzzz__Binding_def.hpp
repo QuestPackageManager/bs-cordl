@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Binding.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__BindingUpdateTrigger_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Binding)
 namespace UnityEngine::UIElements {
 struct BindingActivationContext;
@@ -51,36 +51,36 @@ public:
   /// @brief [CreateProperty]
   __declspec(property(get = get_updateTrigger, put = set_updateTrigger)) ::UnityEngine::UIElements::BindingUpdateTrigger updateTrigger;
 
-  /// @brief Method ClearDirty, addr 0x70c4358, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ClearDirty, addr 0x70ab5dc, size 0x8, virtual false, abstract: false, final false
   inline void ClearDirty();
 
-  /// @brief Method GetGlobalLogLevel, addr 0x70c3fd4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetGlobalLogLevel, addr 0x70ab258, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::BindingLogLevel GetGlobalLogLevel();
 
-  /// @brief Method GetPanelLogLevel, addr 0x70c4158, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method GetPanelLogLevel, addr 0x70ab3dc, size 0x9c, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::BindingLogLevel GetPanelLogLevel(::UnityEngine::UIElements::IPanel* panel);
 
-  /// @brief Method MarkDirty, addr 0x70c434c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method MarkDirty, addr 0x70ab5d0, size 0xc, virtual false, abstract: false, final false
   inline void MarkDirty();
 
   static inline ::UnityEngine::UIElements::Binding* New_ctor();
 
-  /// @brief Method OnActivated, addr 0x70c4360, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnActivated, addr 0x70ab5e4, size 0x4, virtual true, abstract: false, final false
   inline void OnActivated(/* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingActivationContext const> context);
 
-  /// @brief Method OnDataSourceChanged, addr 0x70c4368, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnDataSourceChanged, addr 0x70ab5ec, size 0x4, virtual true, abstract: false, final false
   inline void OnDataSourceChanged(/* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::DataSourceContextChanged const> context);
 
-  /// @brief Method OnDeactivated, addr 0x70c4364, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnDeactivated, addr 0x70ab5e8, size 0x4, virtual true, abstract: false, final false
   inline void OnDeactivated(/* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingActivationContext const> context);
 
-  /// @brief Method ResetPanelLogLevel, addr 0x70c4290, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method ResetPanelLogLevel, addr 0x70ab514, size 0x90, virtual false, abstract: false, final false
   static inline void ResetPanelLogLevel(::UnityEngine::UIElements::IPanel* panel);
 
-  /// @brief Method SetGlobalLogLevel, addr 0x70c3f74, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method SetGlobalLogLevel, addr 0x70ab1f8, size 0x60, virtual false, abstract: false, final false
   static inline void SetGlobalLogLevel(::UnityEngine::UIElements::BindingLogLevel logLevel);
 
-  /// @brief Method SetPanelLogLevel, addr 0x70c4030, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method SetPanelLogLevel, addr 0x70ab2b4, size 0xd0, virtual false, abstract: false, final false
   static inline void SetPanelLogLevel(::UnityEngine::UIElements::IPanel* panel, ::UnityEngine::UIElements::BindingLogLevel logLevel);
 
   constexpr ::StringW const& __cordl_internal_get__property_k__BackingField() const;
@@ -101,16 +101,16 @@ public:
 
   constexpr void __cordl_internal_set_m_UpdateTrigger(::UnityEngine::UIElements::BindingUpdateTrigger value);
 
-  /// @brief Method .ctor, addr 0x70c4340, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70ab5c4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_isDirty, addr 0x70c4328, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isDirty, addr 0x70ab5ac, size 0x8, virtual false, abstract: false, final false
   inline bool get_isDirty();
 
-  /// @brief Method get_updateTrigger, addr 0x70c4330, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_updateTrigger, addr 0x70ab5b4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::BindingUpdateTrigger get_updateTrigger();
 
-  /// @brief Method set_updateTrigger, addr 0x70c4338, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_updateTrigger, addr 0x70ab5bc, size 0x8, virtual false, abstract: false, final false
   inline void set_updateTrigger(::UnityEngine::UIElements::BindingUpdateTrigger value);
 
 protected:

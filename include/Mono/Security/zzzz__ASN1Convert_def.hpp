@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/ASN1Convert.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ASN1Convert)
 namespace Mono::Security {
@@ -28,22 +28,22 @@ namespace Mono::Security {
 class CORDL_TYPE ASN1Convert : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method FromInt32, addr 0x5ede808, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method FromInt32, addr 0x5ec5a74, size 0x168, virtual false, abstract: false, final false
   static inline ::Mono::Security::ASN1* FromInt32(int32_t value);
 
-  /// @brief Method FromOid, addr 0x5ede988, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method FromOid, addr 0x5ec5bf4, size 0xe4, virtual false, abstract: false, final false
   static inline ::Mono::Security::ASN1* FromOid(::StringW oid);
 
-  /// @brief Method FromUnsignedBigInteger, addr 0x5edea6c, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method FromUnsignedBigInteger, addr 0x5ec5cd8, size 0x100, virtual false, abstract: false, final false
   static inline ::Mono::Security::ASN1* FromUnsignedBigInteger(::ArrayW<uint8_t> big);
 
-  /// @brief Method ToDateTime, addr 0x5edeec8, size 0x5b4, virtual false, abstract: false, final false
+  /// @brief Method ToDateTime, addr 0x5ec6134, size 0x5b4, virtual false, abstract: false, final false
   static inline ::System::DateTime ToDateTime(::Mono::Security::ASN1* time);
 
-  /// @brief Method ToInt32, addr 0x5edeb6c, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method ToInt32, addr 0x5ec5dd8, size 0x104, virtual false, abstract: false, final false
   static inline int32_t ToInt32(::Mono::Security::ASN1* asn1);
 
-  /// @brief Method ToOid, addr 0x5edec70, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method ToOid, addr 0x5ec5edc, size 0x258, virtual false, abstract: false, final false
   static inline ::StringW ToOid(::Mono::Security::ASN1* asn1);
 
 protected:
@@ -61,7 +61,7 @@ public:
   ASN1Convert(ASN1Convert const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20005 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20003 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

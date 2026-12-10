@@ -29,7 +29,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::Noise3DTexturesGenerator::*)()>(&::GlobalNamespace::Noise3DTexturesGenerator::Awake)> {
   constexpr static std::size_t size = 0x21c;
-  constexpr static std::size_t addrs = 0x63a3c5c;
+  constexpr static std::size_t addrs = 0x638aed4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::Noise3DTexturesGenerator*>(), { "Awake", {}, {} })));
@@ -42,7 +42,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::ArrayW<::UnityEngine::Color32> (*)(int32_t, int32_t, int32_t, float_t, int32_t, float_t)>(
     &::GlobalNamespace::Noise3DTexturesGenerator::CreateNoisePixels)> {
   constexpr static std::size_t size = 0x33c;
-  constexpr static std::size_t addrs = 0x63a3e78;
+  constexpr static std::size_t addrs = 0x638b0f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -59,7 +59,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::Noise3DTexturesGenerator::*)()>(&::GlobalNamespace::Noise3DTexturesGenerator::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x63a41b4;
+  constexpr static std::size_t addrs = 0x638b42c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::Noise3DTexturesGenerator*>(), { ".ctor", {}, {} })));

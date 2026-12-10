@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ColorSchemeTableCell.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__TableCell_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ColorSchemeTableCell)
 namespace GlobalNamespace {
 class ColorSchemeView;
@@ -47,7 +47,7 @@ public:
 
   static inline ::GlobalNamespace::ColorSchemeTableCell* New_ctor();
 
-  /// @brief Method SetColors, addr 0x5d753a4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SetColors, addr 0x5d5cc68, size 0x78, virtual false, abstract: false, final false
   inline void SetColors(::UnityEngine::Color saberAColor, ::UnityEngine::Color saberBColor, ::UnityEngine::Color environment0Color, ::UnityEngine::Color environment1Color,
                         ::UnityEngine::Color environmentColor0Boost, ::UnityEngine::Color environmentColor1Boost, ::UnityEngine::Color obstacleColor);
 
@@ -69,16 +69,16 @@ public:
 
   constexpr void __cordl_internal_set__text(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5d75878, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d5d13c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_text, addr 0x5d75858, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x5d5d11c, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
-  /// @brief Method set_showEditIcon, addr 0x5d75368, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_showEditIcon, addr 0x5d5cc2c, size 0x1c, virtual false, abstract: false, final false
   inline void set_showEditIcon(bool value);
 
-  /// @brief Method set_text, addr 0x5d75384, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x5d5cc48, size 0x20, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
 protected:

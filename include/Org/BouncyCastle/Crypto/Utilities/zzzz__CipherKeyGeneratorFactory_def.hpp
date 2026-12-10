@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Utilities/CipherKeyGeneratorFactory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -29,15 +29,15 @@ namespace Org::BouncyCastle::Crypto::Utilities {
 class CORDL_TYPE CipherKeyGeneratorFactory : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CreateCipherKeyGenerator, addr 0x374aebc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method CreateCipherKeyGenerator, addr 0x37356d4, size 0xac, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::CipherKeyGenerator* CreateCipherKeyGenerator(::Org::BouncyCastle::Security::SecureRandom* random, int32_t keySize);
 
-  /// @brief Method CreateKeyGenerator, addr 0x374aa70, size 0x44c, virtual false, abstract: false, final false
+  /// @brief Method CreateKeyGenerator, addr 0x3735288, size 0x44c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::CipherKeyGenerator* CreateKeyGenerator(::Org::BouncyCastle::Asn1::DerObjectIdentifier* algorithm, ::Org::BouncyCastle::Security::SecureRandom* random);
 
   static inline ::Org::BouncyCastle::Crypto::Utilities::CipherKeyGeneratorFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x374aa6c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3735284, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

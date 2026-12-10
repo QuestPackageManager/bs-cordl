@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Error.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Error)
 namespace System {
 class Exception;
@@ -23,25 +23,25 @@ namespace System::Linq {
 class CORDL_TYPE Error : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ArgumentNull, addr 0x63b6240, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method ArgumentNull, addr 0x639d4b8, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Exception* ArgumentNull(::StringW s);
 
-  /// @brief Method ArgumentOutOfRange, addr 0x63b62a0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method ArgumentOutOfRange, addr 0x639d518, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Exception* ArgumentOutOfRange(::StringW s);
 
-  /// @brief Method MoreThanOneElement, addr 0x63b6300, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method MoreThanOneElement, addr 0x639d578, size 0x80, virtual false, abstract: false, final false
   static inline ::System::Exception* MoreThanOneElement();
 
-  /// @brief Method MoreThanOneMatch, addr 0x63b6380, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method MoreThanOneMatch, addr 0x639d5f8, size 0x80, virtual false, abstract: false, final false
   static inline ::System::Exception* MoreThanOneMatch();
 
-  /// @brief Method NoElements, addr 0x63b6400, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method NoElements, addr 0x639d678, size 0x80, virtual false, abstract: false, final false
   static inline ::System::Exception* NoElements();
 
-  /// @brief Method NoMatch, addr 0x63b6480, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method NoMatch, addr 0x639d6f8, size 0x80, virtual false, abstract: false, final false
   static inline ::System::Exception* NoMatch();
 
-  /// @brief Method NotSupported, addr 0x63b6500, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method NotSupported, addr 0x639d778, size 0x58, virtual false, abstract: false, final false
   static inline ::System::Exception* NotSupported();
 
 protected:
@@ -59,7 +59,7 @@ public:
   Error(Error const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16621 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16619 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

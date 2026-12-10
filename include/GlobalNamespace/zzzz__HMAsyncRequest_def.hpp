@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/HMAsyncRequest.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__HMAutoincrementedRequestId_def.hpp"
@@ -40,18 +40,18 @@ namespace GlobalNamespace {
 class CORDL_TYPE HMAsyncRequest_CancelHander : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x5ca3140, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x5c8ad60, size 0x20, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::GlobalNamespace::HMAsyncRequest* request, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x5ca3160, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x5c8ad80, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x5ca312c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x5c8ad4c, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::GlobalNamespace::HMAsyncRequest* request);
 
   static inline ::GlobalNamespace::HMAsyncRequest_CancelHander* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x5ca2fe8, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c8ac08, size 0x144, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -69,7 +69,7 @@ public:
   HMAsyncRequest_CancelHander(HMAsyncRequest_CancelHander const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22192 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22108 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -96,7 +96,7 @@ public:
 
   __declspec(property(get = get_cancelled)) bool cancelled;
 
-  /// @brief Method Cancel, addr 0x5ca2f60, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method Cancel, addr 0x5c8ab80, size 0x28, virtual true, abstract: false, final false
   inline void Cancel();
 
   static inline ::GlobalNamespace::HMAsyncRequest* New_ctor();
@@ -113,16 +113,16 @@ public:
 
   constexpr void __cordl_internal_set__cancelled(bool value);
 
-  /// @brief Method .ctor, addr 0x5ca2f88, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c8aba8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_CancelHandler, addr 0x5ca2f48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CancelHandler, addr 0x5c8ab68, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::HMAsyncRequest_CancelHander* get_CancelHandler();
 
-  /// @brief Method get_cancelled, addr 0x5ca2f58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_cancelled, addr 0x5c8ab78, size 0x8, virtual false, abstract: false, final false
   inline bool get_cancelled();
 
-  /// @brief Method set_CancelHandler, addr 0x5ca2f50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CancelHandler, addr 0x5c8ab70, size 0x8, virtual false, abstract: false, final false
   inline void set_CancelHandler(::GlobalNamespace::HMAsyncRequest_CancelHander* value);
 
 protected:
@@ -140,7 +140,7 @@ public:
   HMAsyncRequest(HMAsyncRequest const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22193 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22109 };
 
   /// @brief Field _cancelled, offset: 0x18, size: 0x1, def value: None
   bool ____cancelled;

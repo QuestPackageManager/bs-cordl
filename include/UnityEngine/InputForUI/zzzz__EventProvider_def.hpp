@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputForUI/EventProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/InputForUI/zzzz__EventSanitizer_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(EventProvider)
@@ -83,7 +83,7 @@ public:
                                        ::System::Collections::Generic::HashSet_1<::UnityEngine::InputForUI::Event_Type>* _types) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22602 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22518 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -130,10 +130,10 @@ public:
 
   static inline ::UnityEngine::InputForUI::EventProvider___c* New_ctor();
 
-  /// @brief Method <Subscribe>b__7_0, addr 0x6ffa124, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <Subscribe>b__7_0, addr 0x6fe13a8, size 0x18, virtual false, abstract: false, final false
   inline int32_t _Subscribe_b__7_0(::UnityEngine::InputForUI::EventProvider_Registration a, ::UnityEngine::InputForUI::EventProvider_Registration b);
 
-  /// @brief Method .ctor, addr 0x6ffa120, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fe13a4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputForUI::EventProvider___c* getStaticF___9();
@@ -159,7 +159,7 @@ public:
   EventProvider___c(EventProvider___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22603 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22519 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -180,7 +180,7 @@ public:
 
   static inline ::UnityEngine::InputForUI::EventProvider___c__DisplayClass8_0* New_ctor();
 
-  /// @brief Method <Unsubscribe>b__0, addr 0x6ffa13c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method <Unsubscribe>b__0, addr 0x6fe13c0, size 0x34, virtual false, abstract: false, final false
   inline bool _Unsubscribe_b__0(::UnityEngine::InputForUI::EventProvider_Registration x);
 
   constexpr ::UnityEngine::InputForUI::EventConsumer* const& __cordl_internal_get_handler() const;
@@ -189,7 +189,7 @@ public:
 
   constexpr void __cordl_internal_set_handler(::UnityEngine::InputForUI::EventConsumer* value);
 
-  /// @brief Method .ctor, addr 0x6ff9108, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fe038c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -207,7 +207,7 @@ public:
   EventProvider___c__DisplayClass8_0(EventProvider___c__DisplayClass8_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22604 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22520 };
 
   /// @brief Field handler, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::InputForUI::EventConsumer* ___handler;
@@ -255,36 +255,36 @@ public:
   /// @brief Field s_sanitizer, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_sanitizer, put = setStaticF_s_sanitizer)) ::UnityEngine::InputForUI::EventSanitizer s_sanitizer;
 
-  /// @brief Method Bootstrap, addr 0x6ff8f54, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Bootstrap, addr 0x6fe01d8, size 0x78, virtual false, abstract: false, final false
   static inline void Bootstrap();
 
-  /// @brief Method Dispatch, addr 0x6ff953c, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method Dispatch, addr 0x6fe07c0, size 0x234, virtual false, abstract: false, final false
   static inline void Dispatch(/* [IsReadOnly] */ ::by_ref<::UnityEngine::InputForUI::Event const> ev);
 
-  /// @brief Method Initialize, addr 0x6ff91b0, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x6fe0434, size 0x1d8, virtual false, abstract: false, final false
   static inline void Initialize();
 
   /// [RequiredByNativeCode]
-  /// @brief Method NotifyUpdate, addr 0x6ff9a68, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method NotifyUpdate, addr 0x6fe0cec, size 0x1b0, virtual false, abstract: false, final false
   static inline void NotifyUpdate();
 
-  /// @brief Method OnFocusChanged, addr 0x6ff9984, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method OnFocusChanged, addr 0x6fe0c08, size 0xe4, virtual false, abstract: false, final false
   static inline void OnFocusChanged(bool focus);
 
-  /// @brief Method SetEnabled, addr 0x6ff910c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method SetEnabled, addr 0x6fe0390, size 0xa4, virtual false, abstract: false, final false
   static inline void SetEnabled(bool enable);
 
-  /// @brief Method SetInputSystemProvider, addr 0x6ff9e10, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method SetInputSystemProvider, addr 0x6fe1094, size 0x90, virtual false, abstract: false, final false
   static inline void SetInputSystemProvider(::UnityEngine::InputForUI::IEventProviderImpl* impl);
 
-  /// @brief Method Shutdown, addr 0x6ff9388, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method Shutdown, addr 0x6fe060c, size 0x1b4, virtual false, abstract: false, final false
   static inline void Shutdown();
 
-  /// @brief Method Subscribe, addr 0x6ff8cdc, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method Subscribe, addr 0x6fdff60, size 0x278, virtual false, abstract: false, final false
   static inline void Subscribe(::UnityEngine::InputForUI::EventConsumer* handler, int32_t priority, ::System::Nullable_1<int32_t> playerId,
                                /* [ParamArray] */ ::ArrayW<::UnityEngine::InputForUI::Event_Type> type);
 
-  /// @brief Method Unsubscribe, addr 0x6ff8fcc, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method Unsubscribe, addr 0x6fe0250, size 0x13c, virtual false, abstract: false, final false
   static inline void Unsubscribe(::UnityEngine::InputForUI::EventConsumer* handler);
 
   static inline ::System::Collections::Generic::List_1<::UnityEngine::InputForUI::EventProvider_Registration>* getStaticF__registrations();
@@ -330,7 +330,7 @@ public:
   EventProvider(EventProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22605 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22521 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

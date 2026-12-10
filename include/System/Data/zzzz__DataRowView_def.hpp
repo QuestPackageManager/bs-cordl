@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Data/DataRowView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DataRowView)
 namespace System::ComponentModel {
@@ -104,72 +104,72 @@ public:
   /// @brief Convert operator to "::System::ComponentModel::INotifyPropertyChanged"
   constexpr operator ::System::ComponentModel::INotifyPropertyChanged*() noexcept;
 
-  /// @brief Method CreateChildView, addr 0x6483974, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method CreateChildView, addr 0x646abec, size 0x8, virtual false, abstract: false, final false
   inline ::System::Data::DataView* CreateChildView(::System::Data::DataRelation* relation);
 
-  /// @brief Method CreateChildView, addr 0x64879ec, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method CreateChildView, addr 0x646ec64, size 0x1a4, virtual false, abstract: false, final false
   inline ::System::Data::DataView* CreateChildView(::System::Data::DataRelation* relation, bool followParent);
 
-  /// @brief Method EndEdit, addr 0x6487b98, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method EndEdit, addr 0x646ee10, size 0x4c, virtual true, abstract: false, final true
   inline void EndEdit();
 
-  /// @brief Method Equals, addr 0x648791c, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x646eb94, size 0xc, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
-  /// @brief Method GetColumnValue, addr 0x647c770, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method GetColumnValue, addr 0x64639e8, size 0x34, virtual false, abstract: false, final false
   inline ::System::Object* GetColumnValue(::System::Data::DataColumn* column);
 
-  /// @brief Method GetHashCode, addr 0x6487928, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x646eba0, size 0x1c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetRecord, addr 0x64879a4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method GetRecord, addr 0x646ec1c, size 0x24, virtual false, abstract: false, final false
   inline int32_t GetRecord();
 
-  /// @brief Method HasRecord, addr 0x64879c8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method HasRecord, addr 0x646ec40, size 0x24, virtual false, abstract: false, final false
   inline bool HasRecord();
 
   static inline ::System::Data::DataRowView* New_ctor(::System::Data::DataView* dataView, ::System::Data::DataRow* row);
 
-  /// @brief Method RaisePropertyChangedEvent, addr 0x6487c08, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method RaisePropertyChangedEvent, addr 0x646ee80, size 0x94, virtual false, abstract: false, final false
   inline void RaisePropertyChangedEvent(::StringW propName);
 
-  /// @brief Method SetColumnValue, addr 0x647c904, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method SetColumnValue, addr 0x6463b7c, size 0x8c, virtual false, abstract: false, final false
   inline void SetColumnValue(::System::Data::DataColumn* column, ::System::Object* value);
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetAttributes, addr 0x6487c9c, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetAttributes, addr 0x646ef14, size 0x5c, virtual true, abstract: false, final true
   inline ::System::ComponentModel::AttributeCollection* System_ComponentModel_ICustomTypeDescriptor_GetAttributes();
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetClassName, addr 0x6487cf8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetClassName, addr 0x646ef70, size 0x8, virtual true, abstract: false, final true
   inline ::StringW System_ComponentModel_ICustomTypeDescriptor_GetClassName();
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetComponentName, addr 0x6487d00, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetComponentName, addr 0x646ef78, size 0x8, virtual true, abstract: false, final true
   inline ::StringW System_ComponentModel_ICustomTypeDescriptor_GetComponentName();
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetConverter, addr 0x6487d08, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetConverter, addr 0x646ef80, size 0x8, virtual true, abstract: false, final true
   inline ::System::ComponentModel::TypeConverter* System_ComponentModel_ICustomTypeDescriptor_GetConverter();
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent, addr 0x6487d10, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent, addr 0x646ef88, size 0x8, virtual true, abstract: false, final true
   inline ::System::ComponentModel::EventDescriptor* System_ComponentModel_ICustomTypeDescriptor_GetDefaultEvent();
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty, addr 0x6487d18, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty, addr 0x646ef90, size 0x8, virtual true, abstract: false, final true
   inline ::System::ComponentModel::PropertyDescriptor* System_ComponentModel_ICustomTypeDescriptor_GetDefaultProperty();
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetEditor, addr 0x6487d20, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetEditor, addr 0x646ef98, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_ComponentModel_ICustomTypeDescriptor_GetEditor(::System::Type* editorBaseType);
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetEvents, addr 0x6487d28, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetEvents, addr 0x646efa0, size 0x5c, virtual true, abstract: false, final true
   inline ::System::ComponentModel::EventDescriptorCollection* System_ComponentModel_ICustomTypeDescriptor_GetEvents();
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetEvents, addr 0x6487d84, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetEvents, addr 0x646effc, size 0x5c, virtual true, abstract: false, final true
   inline ::System::ComponentModel::EventDescriptorCollection* System_ComponentModel_ICustomTypeDescriptor_GetEvents(::ArrayW<::System::Attribute*> attributes);
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetProperties, addr 0x6487de0, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetProperties, addr 0x646f058, size 0xa0, virtual true, abstract: false, final true
   inline ::System::ComponentModel::PropertyDescriptorCollection* System_ComponentModel_ICustomTypeDescriptor_GetProperties();
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetProperties, addr 0x6487e80, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetProperties, addr 0x646f0f8, size 0x98, virtual true, abstract: false, final true
   inline ::System::ComponentModel::PropertyDescriptorCollection* System_ComponentModel_ICustomTypeDescriptor_GetProperties(::ArrayW<::System::Attribute*> attributes);
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner, addr 0x6487f18, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner, addr 0x646f190, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* System_ComponentModel_ICustomTypeDescriptor_GetPropertyOwner(::System::ComponentModel::PropertyDescriptor* pd);
 
   constexpr ::System::ComponentModel::PropertyChangedEventHandler* const& __cordl_internal_get_PropertyChanged() const;
@@ -196,21 +196,21 @@ public:
 
   constexpr void __cordl_internal_set__row(::System::Data::DataRow* value);
 
-  /// @brief Method .ctor, addr 0x6487914, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x646eb8c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataView* dataView, ::System::Data::DataRow* row);
 
   static inline ::System::ComponentModel::PropertyDescriptorCollection* getStaticF_s_zeroPropertyDescriptorCollection();
 
-  /// @brief Method get_DataView, addr 0x6487944, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DataView, addr 0x646ebbc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Data::DataView* get_DataView();
 
-  /// @brief Method get_IsNew, addr 0x6487be4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_IsNew, addr 0x646ee5c, size 0x24, virtual false, abstract: false, final false
   inline bool get_IsNew();
 
-  /// @brief Method get_Row, addr 0x6487b90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Row, addr 0x646ee08, size 0x8, virtual false, abstract: false, final false
   inline ::System::Data::DataRow* get_Row();
 
-  /// @brief Method get_RowVersionDefault, addr 0x648794c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_RowVersionDefault, addr 0x646ebc4, size 0x58, virtual false, abstract: false, final false
   inline ::System::Data::DataRowVersion get_RowVersionDefault();
 
   /// @brief Convert to "::System::ComponentModel::ICustomTypeDescriptor"
@@ -236,7 +236,7 @@ public:
   DataRowView(DataRowView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14034 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14032 };
 
   /// @brief Field _dataView, offset: 0x10, size: 0x8, def value: None
   ::System::Data::DataView* ____dataView;

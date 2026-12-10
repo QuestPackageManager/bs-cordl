@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/DefaultDragAndDropClient.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__DragAndDropData_def.hpp"
 #include "UnityEngine/UIElements/zzzz__DragVisualMode_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DefaultDragAndDropClient)
 namespace System::Collections::Generic {
 template <typename T> class IReadOnlyList_1;
@@ -70,24 +70,24 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::IDragAndDrop"
   constexpr operator ::UnityEngine::UIElements::IDragAndDrop*() noexcept;
 
-  /// @brief Method AcceptDrag, addr 0x7255c98, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method AcceptDrag, addr 0x723cf1c, size 0x4, virtual true, abstract: false, final true
   inline void AcceptDrag();
 
-  /// @brief Method DragCleanup, addr 0x7255ca4, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method DragCleanup, addr 0x723cf28, size 0x54, virtual true, abstract: false, final true
   inline void DragCleanup();
 
-  /// @brief Method GetGenericData, addr 0x7255410, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method GetGenericData, addr 0x723c694, size 0x64, virtual true, abstract: false, final false
   inline ::System::Object* GetGenericData(::StringW key);
 
   static inline ::UnityEngine::UIElements::DefaultDragAndDropClient* New_ctor();
 
-  /// @brief Method SetVisualMode, addr 0x7255c9c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetVisualMode, addr 0x723cf20, size 0x8, virtual true, abstract: false, final true
   inline void SetVisualMode(::UnityEngine::UIElements::DragVisualMode mode);
 
-  /// @brief Method StartDrag, addr 0x7255474, size 0x684, virtual true, abstract: false, final true
+  /// @brief Method StartDrag, addr 0x723c6f8, size 0x684, virtual true, abstract: false, final true
   inline void StartDrag(::UnityEngine::UIElements::StartDragArgs args, ::UnityEngine::Vector3 pointerPosition);
 
-  /// @brief Method UpdateDrag, addr 0x7255af8, size 0x1a0, virtual true, abstract: false, final true
+  /// @brief Method UpdateDrag, addr 0x723cd7c, size 0x1a0, virtual true, abstract: false, final true
   inline void UpdateDrag(::UnityEngine::Vector3 pointerPosition);
 
   constexpr ::UnityEngine::UIElements::Label* const& __cordl_internal_get_m_DraggedInfoLabel() const;
@@ -114,13 +114,13 @@ public:
 
   constexpr void __cordl_internal_set_m_VisualMode(::UnityEngine::UIElements::DragVisualMode value);
 
-  /// @brief Method .ctor, addr 0x725535c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x723c5e0, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_data, addr 0x7255cf8, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method get_data, addr 0x723cf7c, size 0x4, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::DragAndDropData* get_data();
 
-  /// @brief Method get_source, addr 0x72553bc, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method get_source, addr 0x723c640, size 0x54, virtual true, abstract: false, final false
   inline ::System::Object* get_source();
 
   /// @brief Convert to "::UnityEngine::UIElements::IDragAndDrop"

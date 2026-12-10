@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/ServerNameList.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ServerNameList)
 namespace System::Collections {
@@ -32,15 +32,15 @@ public:
   /// @brief Field mServerNameList, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_mServerNameList, put = __cordl_internal_set_mServerNameList)) ::System::Collections::IList* mServerNameList;
 
-  /// @brief Method CheckNameType, addr 0x371f5c4, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method CheckNameType, addr 0x3709ddc, size 0xac, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> CheckNameType(::ArrayW<uint8_t> nameTypesSeen, uint8_t nameType);
 
-  /// @brief Method Encode, addr 0x371f130, size 0x494, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x3709948, size 0x494, virtual true, abstract: false, final false
   inline void Encode(::System::IO::Stream* output);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::ServerNameList* New_ctor(::System::Collections::IList* serverNameList);
 
-  /// @brief Method Parse, addr 0x371f670, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x3709e88, size 0x2a8, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Tls::ServerNameList* Parse(::System::IO::Stream* input);
 
   constexpr ::System::Collections::IList* const& __cordl_internal_get_mServerNameList() const;
@@ -49,10 +49,10 @@ public:
 
   constexpr void __cordl_internal_set_mServerNameList(::System::Collections::IList* value);
 
-  /// @brief Method .ctor, addr 0x371f0d0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37098e8, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IList* serverNameList);
 
-  /// @brief Method get_ServerNames, addr 0x371f128, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ServerNames, addr 0x3709940, size 0x8, virtual true, abstract: false, final false
   inline ::System::Collections::IList* get_ServerNames();
 
 protected:

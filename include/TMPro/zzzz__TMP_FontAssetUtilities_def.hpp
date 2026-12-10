@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_FontAssetUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TMP_FontAssetUtilities)
 namespace System::Collections::Generic {
@@ -58,50 +58,50 @@ public:
   /// @brief Field s_Instance, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_Instance, put = setStaticF_s_Instance)) ::TMPro::TMP_FontAssetUtilities* s_Instance;
 
-  /// @brief Method GetCharacterFromFontAsset, addr 0x6da2640, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method GetCharacterFromFontAsset, addr 0x6d898b8, size 0x164, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_Character* GetCharacterFromFontAsset(uint32_t unicode, ::TMPro::TMP_FontAsset* sourceFontAsset, bool includeFallbacks, ::TMPro::FontStyles fontStyle,
                                                                   ::TMPro::FontWeight fontWeight, ::by_ref<bool> isAlternativeTypeface);
 
-  /// @brief Method GetCharacterFromFontAsset_Internal, addr 0x6da27a4, size 0x4a8, virtual false, abstract: false, final false
+  /// @brief Method GetCharacterFromFontAsset_Internal, addr 0x6d89a1c, size 0x4a8, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_Character* GetCharacterFromFontAsset_Internal(uint32_t unicode, ::TMPro::TMP_FontAsset* sourceFontAsset, bool includeFallbacks, ::TMPro::FontStyles fontStyle,
                                                                            ::TMPro::FontWeight fontWeight, ::by_ref<bool> isAlternativeTypeface);
 
-  /// @brief Method GetCharacterFromFontAssets, addr 0x6da2e18, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method GetCharacterFromFontAssets, addr 0x6d8a090, size 0x22c, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_Character* GetCharacterFromFontAssets(uint32_t unicode, ::TMPro::TMP_FontAsset* sourceFontAsset,
                                                                    ::System::Collections::Generic::List_1<::UnityW<::TMPro::TMP_FontAsset>>* fontAssets, bool includeFallbacks,
                                                                    ::TMPro::FontStyles fontStyle, ::TMPro::FontWeight fontWeight, ::by_ref<bool> isAlternativeTypeface);
 
-  /// @brief Method GetCodePoint, addr 0x6da39d8, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method GetCodePoint, addr 0x6d8ac50, size 0xf8, virtual false, abstract: false, final false
   static inline uint32_t GetCodePoint(::ArrayW<uint32_t> codesPoints, ::by_ref<int32_t> index);
 
-  /// @brief Method GetCodePoint, addr 0x6da38d8, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method GetCodePoint, addr 0x6d8ab50, size 0x100, virtual false, abstract: false, final false
   static inline uint32_t GetCodePoint(::StringW text, ::by_ref<int32_t> index);
 
-  /// @brief Method GetSpriteCharacterFromSpriteAsset, addr 0x6da358c, size 0x34c, virtual false, abstract: false, final false
+  /// @brief Method GetSpriteCharacterFromSpriteAsset, addr 0x6d8a804, size 0x34c, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_SpriteCharacter* GetSpriteCharacterFromSpriteAsset(uint32_t unicode, ::TMPro::TMP_SpriteAsset* spriteAsset, bool includeFallbacks);
 
-  /// @brief Method GetSpriteCharacterFromSpriteAsset_Internal, addr 0x6da3384, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method GetSpriteCharacterFromSpriteAsset_Internal, addr 0x6d8a5fc, size 0x208, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_SpriteCharacter* GetSpriteCharacterFromSpriteAsset_Internal(uint32_t unicode, ::TMPro::TMP_SpriteAsset* spriteAsset, bool includeFallbacks);
 
-  /// @brief Method GetTextElementFromTextAssets, addr 0x6da3044, size 0x340, virtual false, abstract: false, final false
+  /// @brief Method GetTextElementFromTextAssets, addr 0x6d8a2bc, size 0x340, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_TextElement* GetTextElementFromTextAssets(uint32_t unicode, ::TMPro::TMP_FontAsset* sourceFontAsset,
                                                                        ::System::Collections::Generic::List_1<::UnityW<::TMPro::TMP_Asset>>* textAssets, bool includeFallbacks,
                                                                        ::TMPro::FontStyles fontStyle, ::TMPro::FontWeight fontWeight, ::by_ref<bool> isAlternativeTypeface);
 
   static inline ::TMPro::TMP_FontAssetUtilities* New_ctor();
 
-  /// @brief Method SearchFallbacksForCharacter, addr 0x6da2c4c, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method SearchFallbacksForCharacter, addr 0x6d89ec4, size 0x1cc, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_Character* SearchFallbacksForCharacter(uint32_t unicode, ::TMPro::TMP_FontAsset* sourceFontAsset, ::TMPro::FontStyles fontStyle, ::TMPro::FontWeight fontWeight,
                                                                     ::by_ref<bool> isAlternativeTypeface);
 
-  /// @brief Method .ctor, addr 0x6da25e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d89858, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Collections::Generic::HashSet_1<int32_t>* getStaticF_k_SearchedAssets();
 
   static inline ::TMPro::TMP_FontAssetUtilities* getStaticF_s_Instance();
 
-  /// @brief Method get_instance, addr 0x6da25e4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_instance, addr 0x6d8985c, size 0x5c, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_FontAssetUtilities* get_instance();
 
   static inline void setStaticF_k_SearchedAssets(::System::Collections::Generic::HashSet_1<int32_t>* value);
@@ -123,7 +123,7 @@ public:
   TMP_FontAssetUtilities(TMP_FontAssetUtilities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16187 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16185 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

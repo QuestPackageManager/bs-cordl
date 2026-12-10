@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Settings/PerformanceToolSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -28,7 +28,7 @@ public:
   constexpr PerformanceToolSettings(bool recordFps, bool showFps, bool showMemory, bool saveScreenshot) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22958 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22874 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };

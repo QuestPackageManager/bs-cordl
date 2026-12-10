@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Text/DecoderFallbackException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__ArgumentException_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DecoderFallbackException)
 namespace System::Runtime::Serialization {
@@ -53,13 +53,13 @@ public:
 
   constexpr void __cordl_internal_set__index(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6122764, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61099d0, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6122728, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6109994, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::ArrayW<uint8_t> bytesUnknown, int32_t index);
 
-  /// @brief Method .ctor, addr 0x61227c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6109a30, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
 protected:

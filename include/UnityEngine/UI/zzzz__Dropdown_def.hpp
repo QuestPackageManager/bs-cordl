@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UI/Dropdown.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/UI/zzzz__Selectable_def.hpp"
 #include "UnityEngine/zzzz__Component_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Dropdown)
@@ -168,10 +168,10 @@ public:
 
   static inline ::UnityEngine::UI::Dropdown_DropdownItem* New_ctor();
 
-  /// @brief Method OnCancel, addr 0x70b4770, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method OnCancel, addr 0x709b9f4, size 0xa8, virtual true, abstract: false, final false
   inline void OnCancel(::UnityEngine::EventSystems::BaseEventData* eventData);
 
-  /// @brief Method OnPointerEnter, addr 0x70b46e4, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method OnPointerEnter, addr 0x709b968, size 0x8c, virtual true, abstract: false, final false
   inline void OnPointerEnter(::UnityEngine::EventSystems::PointerEventData* eventData);
 
   constexpr ::UnityW<::UnityEngine::UI::Image> const& __cordl_internal_get_m_Image() const;
@@ -198,19 +198,19 @@ public:
 
   constexpr void __cordl_internal_set_m_Toggle(::UnityW<::UnityEngine::UI::Toggle> value);
 
-  /// @brief Method .ctor, addr 0x70b4818, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x709ba9c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_image, addr 0x70b46b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_image, addr 0x709b938, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Image> get_image();
 
-  /// @brief Method get_rectTransform, addr 0x70b46c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rectTransform, addr 0x709b948, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::RectTransform> get_rectTransform();
 
-  /// @brief Method get_text, addr 0x70b46a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x709b928, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Text> get_text();
 
-  /// @brief Method get_toggle, addr 0x70b46d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_toggle, addr 0x709b958, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Toggle> get_toggle();
 
   /// @brief Convert to "::UnityEngine::EventSystems::ICancelHandler"
@@ -222,16 +222,16 @@ public:
   /// @brief Convert to "::UnityEngine::EventSystems::IPointerEnterHandler"
   constexpr ::UnityEngine::EventSystems::IPointerEnterHandler* i___UnityEngine__EventSystems__IPointerEnterHandler() noexcept;
 
-  /// @brief Method set_image, addr 0x70b46bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_image, addr 0x709b940, size 0x8, virtual false, abstract: false, final false
   inline void set_image(::UnityEngine::UI::Image* value);
 
-  /// @brief Method set_rectTransform, addr 0x70b46cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rectTransform, addr 0x709b950, size 0x8, virtual false, abstract: false, final false
   inline void set_rectTransform(::UnityEngine::RectTransform* value);
 
-  /// @brief Method set_text, addr 0x70b46ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x709b930, size 0x8, virtual false, abstract: false, final false
   inline void set_text(::UnityEngine::UI::Text* value);
 
-  /// @brief Method set_toggle, addr 0x70b46dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_toggle, addr 0x709b960, size 0x8, virtual false, abstract: false, final false
   inline void set_toggle(::UnityEngine::UI::Toggle* value);
 
 protected:
@@ -249,7 +249,7 @@ public:
   Dropdown_DropdownItem(Dropdown_DropdownItem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17951 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17949 };
 
   /// [SerializeField]
   /// @brief Field m_Text, offset: 0x20, size: 0x8, def value: None
@@ -318,28 +318,28 @@ public:
 
   constexpr void __cordl_internal_set_m_Text(::StringW value);
 
-  /// @brief Method .ctor, addr 0x70b0b18, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7097d9c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x70b22ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7099530, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Sprite* image);
 
-  /// @brief Method .ctor, addr 0x70b2150, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70993d4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW text);
 
-  /// @brief Method .ctor, addr 0x70b483c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x709bac0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW text, ::UnityEngine::Sprite* image);
 
-  /// @brief Method get_image, addr 0x70b482c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_image, addr 0x709bab0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Sprite> get_image();
 
-  /// @brief Method get_text, addr 0x70b481c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x709baa0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
-  /// @brief Method set_image, addr 0x70b4834, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_image, addr 0x709bab8, size 0x8, virtual false, abstract: false, final false
   inline void set_image(::UnityEngine::Sprite* value);
 
-  /// @brief Method set_text, addr 0x70b4824, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x709baa8, size 0x8, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
 protected:
@@ -357,7 +357,7 @@ public:
   Dropdown_OptionData(Dropdown_OptionData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17952 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17950 };
 
   /// [SerializeField]
   /// @brief Field m_Text, offset: 0x10, size: 0x8, def value: None
@@ -397,13 +397,13 @@ public:
 
   constexpr void __cordl_internal_set_m_Options(::System::Collections::Generic::List_1<::UnityEngine::UI::Dropdown_OptionData*>* value);
 
-  /// @brief Method .ctor, addr 0x70b1aec, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7098d70, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_options, addr 0x70b4844, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_options, addr 0x709bac8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::UI::Dropdown_OptionData*>* get_options();
 
-  /// @brief Method set_options, addr 0x70b484c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_options, addr 0x709bad0, size 0x8, virtual false, abstract: false, final false
   inline void set_options(::System::Collections::Generic::List_1<::UnityEngine::UI::Dropdown_OptionData*>* value);
 
 protected:
@@ -421,7 +421,7 @@ public:
   Dropdown_OptionDataList(Dropdown_OptionDataList const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17953 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17951 };
 
   /// [SerializeField]
   /// @brief Field m_Options, offset: 0x10, size: 0x8, def value: None
@@ -444,7 +444,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UI::Dropdown_DropdownEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x70b1b60, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7098de4, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -462,7 +462,7 @@ public:
   Dropdown_DropdownEvent(Dropdown_DropdownEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17954 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17952 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -486,7 +486,7 @@ public:
 
   static inline ::UnityEngine::UI::Dropdown___c__DisplayClass63_0* New_ctor();
 
-  /// @brief Method <Show>b__0, addr 0x70b4854, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <Show>b__0, addr 0x709bad8, size 0x24, virtual false, abstract: false, final false
   inline void _Show_b__0(bool x);
 
   constexpr ::UnityW<::UnityEngine::UI::Dropdown> const& __cordl_internal_get___4__this() const;
@@ -501,7 +501,7 @@ public:
 
   constexpr void __cordl_internal_set_item(::UnityW<::UnityEngine::UI::Dropdown_DropdownItem> value);
 
-  /// @brief Method .ctor, addr 0x70b381c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x709aaa0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -519,7 +519,7 @@ public:
   Dropdown___c__DisplayClass63_0(Dropdown___c__DisplayClass63_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17955 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17953 };
 
   /// @brief Field item, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::UI::Dropdown_DropdownItem> ___item;
@@ -570,26 +570,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x70b487c, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x709bb00, size 0xac, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::UI::Dropdown__DelayedDestroyDropdownList_d__75* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x70b4928, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x709bbac, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x70b4930, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x709bbb4, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x70b4968, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x709bbec, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x70b4878, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x709bafc, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -617,7 +617,7 @@ public:
   constexpr void __cordl_internal_set_delay(float_t value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x70b44f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x709b77c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -644,7 +644,7 @@ public:
   Dropdown__DelayedDestroyDropdownList_d__75(Dropdown__DelayedDestroyDropdownList_d__75 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17956 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17954 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -769,51 +769,51 @@ public:
   /// @brief Convert operator to "::UnityEngine::EventSystems::ISubmitHandler"
   constexpr operator ::UnityEngine::EventSystems::ISubmitHandler*() noexcept;
 
-  /// @brief Method AddItem, addr 0x70b3820, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method AddItem, addr 0x709aaa4, size 0x2f8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Dropdown_DropdownItem> AddItem(::UnityEngine::UI::Dropdown_OptionData* data, bool selected, ::UnityEngine::UI::Dropdown_DropdownItem* itemTemplate,
                                                                     ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::UI::Dropdown_DropdownItem>>* items);
 
-  /// @brief Method AddOptions, addr 0x70b1ffc, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method AddOptions, addr 0x7099280, size 0x154, virtual false, abstract: false, final false
   inline void AddOptions(::System::Collections::Generic::List_1<::StringW>* options);
 
-  /// @brief Method AddOptions, addr 0x70b1f78, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method AddOptions, addr 0x70991fc, size 0x84, virtual false, abstract: false, final false
   inline void AddOptions(::System::Collections::Generic::List_1<::UnityEngine::UI::Dropdown_OptionData*>* options);
 
-  /// @brief Method AddOptions, addr 0x70b2158, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method AddOptions, addr 0x70993dc, size 0x154, virtual false, abstract: false, final false
   inline void AddOptions(::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Sprite>>* options);
 
-  /// @brief Method AlphaFadeList, addr 0x70b4354, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method AlphaFadeList, addr 0x709b5d8, size 0x84, virtual false, abstract: false, final false
   inline void AlphaFadeList(float_t duration, float_t alpha);
 
-  /// @brief Method AlphaFadeList, addr 0x70b3b18, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method AlphaFadeList, addr 0x709ad9c, size 0x138, virtual false, abstract: false, final false
   inline void AlphaFadeList(float_t duration, float_t start, float_t end);
 
-  /// @brief Method Awake, addr 0x70b1bac, size 0x100, virtual true, abstract: false, final false
+  /// @brief Method Awake, addr 0x7098e30, size 0x100, virtual true, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method ClearOptions, addr 0x70b22b4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ClearOptions, addr 0x7099538, size 0x80, virtual false, abstract: false, final false
   inline void ClearOptions();
 
-  /// @brief Method CreateBlocker, addr 0x70b3c50, size 0x560, virtual true, abstract: false, final false
+  /// @brief Method CreateBlocker, addr 0x709aed4, size 0x560, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> CreateBlocker(::UnityEngine::Canvas* rootCanvas);
 
-  /// @brief Method CreateDropdownList, addr 0x70b420c, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method CreateDropdownList, addr 0x709b490, size 0x74, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> CreateDropdownList(::UnityEngine::GameObject* _cordl_template);
 
-  /// @brief Method CreateItem, addr 0x70b42dc, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method CreateItem, addr 0x709b560, size 0x74, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Dropdown_DropdownItem> CreateItem(::UnityEngine::UI::Dropdown_DropdownItem* itemTemplate);
 
   /// [IteratorStateMachine(typeof(UnityEngine.UI.Dropdown::<DelayedDestroyDropdownList>d__75))]
-  /// @brief Method DelayedDestroyDropdownList, addr 0x70b4494, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method DelayedDestroyDropdownList, addr 0x709b718, size 0x64, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* DelayedDestroyDropdownList(float_t delay);
 
-  /// @brief Method DestroyBlocker, addr 0x70b41b0, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method DestroyBlocker, addr 0x709b434, size 0x5c, virtual true, abstract: false, final false
   inline void DestroyBlocker(::UnityEngine::GameObject* blocker);
 
-  /// @brief Method DestroyDropdownList, addr 0x70b4280, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method DestroyDropdownList, addr 0x709b504, size 0x5c, virtual true, abstract: false, final false
   inline void DestroyDropdownList(::UnityEngine::GameObject* dropdownList);
 
-  /// @brief Method DestroyItem, addr 0x70b4350, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method DestroyItem, addr 0x709b5d4, size 0x4, virtual true, abstract: false, final false
   inline void DestroyItem(::UnityEngine::UI::Dropdown_DropdownItem* item);
 
   /// @brief Method GetOrAddComponent, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -821,48 +821,48 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::Component*>)
   static inline T GetOrAddComponent(::UnityEngine::GameObject* go);
 
-  /// @brief Method Hide, addr 0x70b371c, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method Hide, addr 0x709a9a0, size 0x100, virtual false, abstract: false, final false
   inline void Hide();
 
-  /// @brief Method ImmediateDestroyDropdownList, addr 0x70b1dd0, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method ImmediateDestroyDropdownList, addr 0x7099054, size 0x1a8, virtual false, abstract: false, final false
   inline void ImmediateDestroyDropdownList();
 
   static inline ::UnityEngine::UI::Dropdown* New_ctor();
 
-  /// @brief Method OnCancel, addr 0x70b3718, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnCancel, addr 0x709a99c, size 0x4, virtual true, abstract: false, final false
   inline void OnCancel(::UnityEngine::EventSystems::BaseEventData* eventData);
 
-  /// @brief Method OnDisable, addr 0x70b1d38, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x7098fbc, size 0x98, virtual true, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnPointerClick, addr 0x70b29fc, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnPointerClick, addr 0x7099c80, size 0x4, virtual true, abstract: false, final false
   inline void OnPointerClick(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnSelectItem, addr 0x70b4500, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method OnSelectItem, addr 0x709b784, size 0x138, virtual false, abstract: false, final false
   inline void OnSelectItem(::UnityEngine::UI::Toggle* toggle);
 
-  /// @brief Method OnSubmit, addr 0x70b3714, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnSubmit, addr 0x709a998, size 0x4, virtual true, abstract: false, final false
   inline void OnSubmit(::UnityEngine::EventSystems::BaseEventData* eventData);
 
-  /// @brief Method RefreshShownValue, addr 0x70b0b1c, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method RefreshShownValue, addr 0x7097da0, size 0x1f8, virtual false, abstract: false, final false
   inline void RefreshShownValue();
 
-  /// @brief Method Set, addr 0x70b187c, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method Set, addr 0x7098b00, size 0x160, virtual false, abstract: false, final false
   inline void Set(int32_t value, bool sendCallback);
 
-  /// @brief Method SetAlpha, addr 0x70b43d8, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method SetAlpha, addr 0x709b65c, size 0xbc, virtual false, abstract: false, final false
   inline void SetAlpha(float_t alpha);
 
-  /// @brief Method SetValueWithoutNotify, addr 0x70b19dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetValueWithoutNotify, addr 0x7098c60, size 0x8, virtual false, abstract: false, final false
   inline void SetValueWithoutNotify(int32_t input);
 
-  /// @brief Method SetupTemplate, addr 0x70b2334, size 0x6c8, virtual false, abstract: false, final false
+  /// @brief Method SetupTemplate, addr 0x70995b8, size 0x6c8, virtual false, abstract: false, final false
   inline void SetupTemplate(::UnityEngine::Canvas* rootCanvas);
 
-  /// @brief Method Show, addr 0x70b2a00, size 0xd14, virtual false, abstract: false, final false
+  /// @brief Method Show, addr 0x7099c84, size 0xd14, virtual false, abstract: false, final false
   inline void Show();
 
-  /// @brief Method Start, addr 0x70b1cac, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method Start, addr 0x7098f30, size 0x8c, virtual true, abstract: false, final false
   inline void Start();
 
   constexpr float_t const& __cordl_internal_get_m_AlphaFadeSpeed() const;
@@ -949,36 +949,36 @@ public:
 
   constexpr void __cordl_internal_set_validTemplate(bool value);
 
-  /// @brief Method .ctor, addr 0x70b19e4, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7098c68, size 0x108, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UI::Dropdown_OptionData* getStaticF_s_NoOptionData();
 
-  /// @brief Method get_alphaFadeSpeed, addr 0x70b185c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_alphaFadeSpeed, addr 0x7098ae0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_alphaFadeSpeed();
 
-  /// @brief Method get_captionImage, addr 0x70b180c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_captionImage, addr 0x7098a90, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Image> get_captionImage();
 
-  /// @brief Method get_captionText, addr 0x70b1804, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_captionText, addr 0x7098a88, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Text> get_captionText();
 
-  /// @brief Method get_itemImage, addr 0x70b1824, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_itemImage, addr 0x7098aa8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Image> get_itemImage();
 
-  /// @brief Method get_itemText, addr 0x70b181c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_itemText, addr 0x7098aa0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Text> get_itemText();
 
-  /// @brief Method get_onValueChanged, addr 0x70b184c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_onValueChanged, addr 0x7098ad0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::Dropdown_DropdownEvent* get_onValueChanged();
 
-  /// @brief Method get_options, addr 0x70b0b00, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_options, addr 0x7097d84, size 0x18, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::UI::Dropdown_OptionData*>* get_options();
 
-  /// @brief Method get_template, addr 0x70b17fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_template, addr 0x7098a80, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::RectTransform> get_template();
 
-  /// @brief Method get_value, addr 0x70b186c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x7098af0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_value();
 
   /// @brief Convert to "::UnityEngine::EventSystems::ICancelHandler"
@@ -995,31 +995,31 @@ public:
 
   static inline void setStaticF_s_NoOptionData(::UnityEngine::UI::Dropdown_OptionData* value);
 
-  /// @brief Method set_alphaFadeSpeed, addr 0x70b1864, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_alphaFadeSpeed, addr 0x7098ae8, size 0x8, virtual false, abstract: false, final false
   inline void set_alphaFadeSpeed(float_t value);
 
-  /// @brief Method set_captionImage, addr 0x70b1814, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_captionImage, addr 0x7098a98, size 0x8, virtual false, abstract: false, final false
   inline void set_captionImage(::UnityEngine::UI::Image* value);
 
-  /// @brief Method set_captionText, addr 0x70b0af0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_captionText, addr 0x7097d74, size 0x8, virtual false, abstract: false, final false
   inline void set_captionText(::UnityEngine::UI::Text* value);
 
-  /// @brief Method set_itemImage, addr 0x70b182c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_itemImage, addr 0x7098ab0, size 0x8, virtual false, abstract: false, final false
   inline void set_itemImage(::UnityEngine::UI::Image* value);
 
-  /// @brief Method set_itemText, addr 0x70b0af8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_itemText, addr 0x7097d7c, size 0x8, virtual false, abstract: false, final false
   inline void set_itemText(::UnityEngine::UI::Text* value);
 
-  /// @brief Method set_onValueChanged, addr 0x70b1854, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_onValueChanged, addr 0x7098ad8, size 0x8, virtual false, abstract: false, final false
   inline void set_onValueChanged(::UnityEngine::UI::Dropdown_DropdownEvent* value);
 
-  /// @brief Method set_options, addr 0x70b1834, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_options, addr 0x7098ab8, size 0x18, virtual false, abstract: false, final false
   inline void set_options(::System::Collections::Generic::List_1<::UnityEngine::UI::Dropdown_OptionData*>* value);
 
-  /// @brief Method set_template, addr 0x70b0ae8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_template, addr 0x7097d6c, size 0x8, virtual false, abstract: false, final false
   inline void set_template(::UnityEngine::RectTransform* value);
 
-  /// @brief Method set_value, addr 0x70b1874, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_value, addr 0x7098af8, size 0x8, virtual false, abstract: false, final false
   inline void set_value(int32_t value);
 
 protected:
@@ -1037,7 +1037,7 @@ public:
   Dropdown(Dropdown const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17957 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17955 };
 
   /// @brief Field kHighSortingLayer offset 0xffffffff size 0x4
   static constexpr int32_t kHighSortingLayer{ static_cast<int32_t>(0x7530) };

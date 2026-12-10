@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Generators/RsaKeyPairGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RsaKeyPairGenerator)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -57,13 +57,13 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IAsymmetricCipherKeyPairGenerator"
   constexpr operator ::Org::BouncyCastle::Crypto::IAsymmetricCipherKeyPairGenerator*() noexcept;
 
-  /// @brief Method ChooseRandomPrime, addr 0x36944c4, size 0x234, virtual true, abstract: false, final false
+  /// @brief Method ChooseRandomPrime, addr 0x367ecdc, size 0x234, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* ChooseRandomPrime(int32_t bitlength, ::Org::BouncyCastle::Math::BigInteger* e);
 
-  /// @brief Method GenerateKeyPair, addr 0x3694148, size 0x37c, virtual true, abstract: false, final false
+  /// @brief Method GenerateKeyPair, addr 0x367e960, size 0x37c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::AsymmetricCipherKeyPair* GenerateKeyPair();
 
-  /// @brief Method Init, addr 0x3694028, size 0x120, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x367e840, size 0x120, virtual true, abstract: false, final false
   inline void Init(::Org::BouncyCastle::Crypto::KeyGenerationParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Generators::RsaKeyPairGenerator* New_ctor();
@@ -74,7 +74,7 @@ public:
 
   constexpr void __cordl_internal_set_parameters(::Org::BouncyCastle::Crypto::Parameters::RsaKeyGenerationParameters* value);
 
-  /// @brief Method .ctor, addr 0x3694838, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x367f050, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Org::BouncyCastle::Math::BigInteger* getStaticF_DefaultPublicExponent();

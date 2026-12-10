@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/StringHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StringHandle)
@@ -86,7 +86,7 @@ public:
   static ::System::Xml::StringHandle_StringHandleType const UTF8;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16346 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16344 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -133,60 +133,60 @@ public:
   /// @brief Field type, offset 0x18, size 0x4
   __declspec(property(get = __cordl_internal_get_type, put = __cordl_internal_set_type)) ::System::Xml::StringHandle_StringHandleType type;
 
-  /// @brief Method CompareTo, addr 0x655cb08, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method CompareTo, addr 0x6543d80, size 0x84, virtual false, abstract: false, final false
   inline int32_t CompareTo(::System::Xml::StringHandle* that);
 
-  /// @brief Method Equals, addr 0x655cb8c, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6543e04, size 0xb0, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals2, addr 0x655c7f4, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method Equals2, addr 0x6543a6c, size 0xd8, virtual false, abstract: false, final false
   inline bool Equals2(int32_t key2, ::System::Xml::XmlBufferReader* bufferReader2);
 
-  /// @brief Method Equals2, addr 0x655c974, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method Equals2, addr 0x6543bec, size 0xdc, virtual false, abstract: false, final false
   inline bool Equals2(int32_t offset2, int32_t length2, ::System::Xml::XmlBufferReader* bufferReader2);
 
-  /// @brief Method Equals2, addr 0x655c1f0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Equals2, addr 0x6543468, size 0x70, virtual false, abstract: false, final false
   inline bool Equals2(::StringW s2);
 
-  /// @brief Method Equals2, addr 0x655ca50, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Equals2, addr 0x6543cc8, size 0x68, virtual false, abstract: false, final false
   inline bool Equals2(::System::Xml::StringHandle* s2);
 
-  /// @brief Method Equals2, addr 0x655c8cc, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Equals2, addr 0x6543b44, size 0xa8, virtual false, abstract: false, final false
   inline bool Equals2(::System::Xml::XmlDictionaryString* xmlString2);
 
-  /// @brief Method GetHashCode, addr 0x655cc3c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6543eb4, size 0x20, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetString, addr 0x655c5bc, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method GetString, addr 0x6543834, size 0x164, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetString(::by_ref<int32_t> offset, ::by_ref<int32_t> length);
 
-  /// @brief Method GetString, addr 0x655c4c8, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method GetString, addr 0x6543740, size 0xf4, virtual false, abstract: false, final false
   inline ::StringW GetString();
 
-  /// @brief Method GetString, addr 0x655c39c, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method GetString, addr 0x6543614, size 0x12c, virtual false, abstract: false, final false
   inline ::StringW GetString(::System::Xml::XmlNameTable* nameTable);
 
   static inline ::System::Xml::StringHandle* New_ctor(::System::Xml::XmlBufferReader* bufferReader);
 
-  /// @brief Method SetValue, addr 0x655c1a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x6543418, size 0x8, virtual false, abstract: false, final false
   inline void SetValue(int32_t key);
 
-  /// @brief Method SetValue, addr 0x655c16c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x65433e4, size 0x10, virtual false, abstract: false, final false
   inline void SetValue(int32_t offset, int32_t length);
 
-  /// @brief Method SetValue, addr 0x655c17c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x65433f4, size 0x24, virtual false, abstract: false, final false
   inline void SetValue(int32_t offset, int32_t length, bool escaped);
 
-  /// @brief Method SetValue, addr 0x655c1a8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x6543420, size 0x18, virtual false, abstract: false, final false
   inline void SetValue(::System::Xml::StringHandle* value);
 
-  /// @brief Method ToPrefixHandle, addr 0x655c380, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method ToPrefixHandle, addr 0x65435f8, size 0x1c, virtual false, abstract: false, final false
   inline void ToPrefixHandle(::System::Xml::PrefixHandle* prefix);
 
-  /// @brief Method ToString, addr 0x655c7f0, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6543a68, size 0x4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method TryGetDictionaryString, addr 0x655c720, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method TryGetDictionaryString, addr 0x6543998, size 0xd0, virtual false, abstract: false, final false
   inline bool TryGetDictionaryString(::by_ref<::System::Xml::XmlDictionaryString*> value);
 
   constexpr ::System::Xml::XmlBufferReader* const& __cordl_internal_get_bufferReader() const;
@@ -219,27 +219,27 @@ public:
 
   constexpr void __cordl_internal_set_type(::System::Xml::StringHandle_StringHandleType value);
 
-  /// @brief Method .ctor, addr 0x655c158, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65433d0, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlBufferReader* bufferReader);
 
   static inline ::ArrayW<::StringW> getStaticF_constStrings();
 
-  /// @brief Method get_IsEmpty, addr 0x655c1c0, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_IsEmpty, addr 0x6543438, size 0x30, virtual false, abstract: false, final false
   inline bool get_IsEmpty();
 
-  /// @brief Method get_IsXmlns, addr 0x655c260, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method get_IsXmlns, addr 0x65434d8, size 0x120, virtual false, abstract: false, final false
   inline bool get_IsXmlns();
 
-  /// @brief Method op_Equality, addr 0x655cac8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6543d40, size 0x10, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Xml::StringHandle* s1, ::StringW s2);
 
-  /// @brief Method op_Equality, addr 0x655caf8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6543d70, size 0x10, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Xml::StringHandle* s1, ::System::Xml::StringHandle* s2);
 
-  /// @brief Method op_Equality, addr 0x655cab8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6543d30, size 0x10, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Xml::StringHandle* s1, ::System::Xml::XmlDictionaryString* xmlString2);
 
-  /// @brief Method op_Inequality, addr 0x655cad8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6543d50, size 0x20, virtual false, abstract: false, final false
   static inline bool op_Inequality(::System::Xml::StringHandle* s1, ::StringW s2);
 
   static inline void setStaticF_constStrings(::ArrayW<::StringW> value);
@@ -259,7 +259,7 @@ public:
   StringHandle(StringHandle const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16347 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16345 };
 
   /// @brief Field bufferReader, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::XmlBufferReader* ___bufferReader;

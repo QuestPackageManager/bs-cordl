@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/CodeTypeReference.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/zzzz__CodeTypeReferenceOptions_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CodeTypeReference)
 namespace System::Collections::Generic {
@@ -55,10 +55,10 @@ public:
   __declspec(property(get = __cordl_internal_get_typeArguments,
                       put = __cordl_internal_set_typeArguments)) ::System::Collections::Generic::List_1<::System::Runtime::Serialization::CodeTypeReference*>* typeArguments;
 
-  /// @brief Method Initialize, addr 0x65e166c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x65c88e4, size 0x8, virtual false, abstract: false, final false
   inline void Initialize(::StringW typeName);
 
-  /// @brief Method Initialize, addr 0x65e0e2c, size 0x838, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x65c80a4, size 0x838, virtual false, abstract: false, final false
   inline void Initialize(::StringW typeName, ::System::Runtime::Serialization::CodeTypeReferenceOptions options);
 
   static inline ::System::Runtime::Serialization::CodeTypeReference* New_ctor(::System::Runtime::Serialization::CodeTypeReference* arrayType, int32_t rank);
@@ -67,7 +67,7 @@ public:
 
   static inline ::System::Runtime::Serialization::CodeTypeReference* New_ctor(::StringW typeName, ::System::Runtime::Serialization::CodeTypeReferenceOptions codeTypeReferenceOption);
 
-  /// @brief Method RipOffAssemblyInformationFromTypeName, addr 0x65e1674, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method RipOffAssemblyInformationFromTypeName, addr 0x65c88ec, size 0x1e0, virtual false, abstract: false, final false
   inline ::StringW RipOffAssemblyInformationFromTypeName(::StringW typeName);
 
   constexpr ::System::Runtime::Serialization::CodeTypeReference* const& __cordl_internal_get_arrayElementType() const;
@@ -106,25 +106,25 @@ public:
 
   constexpr void __cordl_internal_set_typeArguments(::System::Collections::Generic::List_1<::System::Runtime::Serialization::CodeTypeReference*>* value);
 
-  /// @brief Method .ctor, addr 0x65e18fc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65c8b74, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::CodeTypeReference* arrayType, int32_t rank);
 
-  /// @brief Method .ctor, addr 0x65e1664, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65c88dc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW typeName);
 
-  /// @brief Method .ctor, addr 0x65e0e28, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65c80a0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::StringW typeName, ::System::Runtime::Serialization::CodeTypeReferenceOptions codeTypeReferenceOption);
 
-  /// @brief Method get_BaseType, addr 0x65e190c, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method get_BaseType, addr 0x65c8b84, size 0x144, virtual false, abstract: false, final false
   inline ::StringW get_BaseType();
 
-  /// @brief Method get_Options, addr 0x65e1a50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Options, addr 0x65c8cc8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::CodeTypeReferenceOptions get_Options();
 
-  /// @brief Method get_TypeArguments, addr 0x65e1854, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_TypeArguments, addr 0x65c8acc, size 0xa8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::System::Runtime::Serialization::CodeTypeReference*>* get_TypeArguments();
 
-  /// @brief Method set_Options, addr 0x65e1a58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Options, addr 0x65c8cd0, size 0x8, virtual false, abstract: false, final false
   inline void set_Options(::System::Runtime::Serialization::CodeTypeReferenceOptions value);
 
 protected:
@@ -142,7 +142,7 @@ public:
   CodeTypeReference(CodeTypeReference const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16576 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16574 };
 
   /// @brief Field baseType, offset: 0x10, size: 0x8, def value: None
   ::StringW ___baseType;

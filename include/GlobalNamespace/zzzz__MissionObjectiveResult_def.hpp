@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MissionObjectiveResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -59,31 +59,31 @@ public:
 
   constexpr void __cordl_internal_set__value_k__BackingField(int32_t value);
 
-  /// @brief Method .ctor, addr 0x3a0e4a0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f8cb8, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::MissionObjective* missionObjective, bool cleared, int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_cleared, addr 0x3a0e480, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_cleared, addr 0x39f8c98, size 0x8, virtual false, abstract: false, final false
   inline bool get_cleared();
 
   /// [CompilerGenerated]
-  /// @brief Method get_missionObjective, addr 0x3a0e470, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_missionObjective, addr 0x39f8c88, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::MissionObjective* get_missionObjective();
 
   /// [CompilerGenerated]
-  /// @brief Method get_value, addr 0x3a0e490, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x39f8ca8, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_value();
 
   /// [CompilerGenerated]
-  /// @brief Method set_cleared, addr 0x3a0e488, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_cleared, addr 0x39f8ca0, size 0x8, virtual false, abstract: false, final false
   inline void set_cleared(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_missionObjective, addr 0x3a0e478, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_missionObjective, addr 0x39f8c90, size 0x8, virtual false, abstract: false, final false
   inline void set_missionObjective(::GlobalNamespace::MissionObjective* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_value, addr 0x3a0e498, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_value, addr 0x39f8cb0, size 0x8, virtual false, abstract: false, final false
   inline void set_value(int32_t value);
 
 protected:
@@ -101,7 +101,7 @@ public:
   MissionObjectiveResult(MissionObjectiveResult const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14750 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14748 };
 
   /// [CompilerGenerated]
   /// @brief Field <missionObjective>k__BackingField, offset: 0x10, size: 0x8, def value: None

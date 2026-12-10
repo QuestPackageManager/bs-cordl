@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/BootConfigData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -30,7 +30,7 @@ public:
   static inline ::UnityEngine::BootConfigData* New_ctor(::System::IntPtr nativeHandle);
 
   /// [RequiredByNativeCode]
-  /// @brief Method WrapBootConfigData, addr 0x6ef9718, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method WrapBootConfigData, addr 0x6ee0990, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::BootConfigData* WrapBootConfigData(::System::IntPtr nativeHandle);
 
   constexpr ::System::IntPtr const& __cordl_internal_get_m_Ptr() const;
@@ -39,7 +39,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Ptr(::System::IntPtr value);
 
-  /// @brief Method .ctor, addr 0x6ef9774, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ee09ec, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr nativeHandle);
 
 protected:
@@ -57,7 +57,7 @@ public:
   BootConfigData(BootConfigData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9657 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9655 };
 
   /// @brief Field m_Ptr, offset: 0x10, size: 0x8, def value: None
   ::System::IntPtr ___m_Ptr;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Interface/MonoRemoteCertificateValidationCallback.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MonoRemoteCertificateValidationCallback)
 namespace Mono::Security::Interface {
 struct MonoSslPolicyErrors;
@@ -35,13 +35,13 @@ namespace Mono::Security::Interface {
 class CORDL_TYPE MonoRemoteCertificateValidationCallback : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x5ef2abc, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x5ed9d28, size 0x14, virtual true, abstract: false, final false
   inline bool Invoke(::StringW targetHost, ::System::Security::Cryptography::X509Certificates::X509Certificate* certificate, ::System::Security::Cryptography::X509Certificates::X509Chain* chain,
                      ::Mono::Security::Interface::MonoSslPolicyErrors sslPolicyErrors);
 
   static inline ::Mono::Security::Interface::MonoRemoteCertificateValidationCallback* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x5ef2a3c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ed9ca8, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -59,7 +59,7 @@ public:
   MonoRemoteCertificateValidationCallback(MonoRemoteCertificateValidationCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20047 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20045 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

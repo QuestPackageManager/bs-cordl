@@ -8,7 +8,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::ComponentModel::CategoryAttribute* (*)()>(&::System::ComponentModel::CategoryAttribute::get_Default)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x682fa2c;
+  constexpr static std::size_t addrs = 0x6816ca4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::ComponentModel::CategoryAttribute*>(), { "get_Default", {}, {} })));
@@ -20,7 +20,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::ComponentModel::CategoryAttribute::*)()>(&::System::ComponentModel::CategoryAttribute::_ctor)> {
   constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x682faec;
+  constexpr static std::size_t addrs = 0x6816d64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::ComponentModel::CategoryAttribute*>(), { ".ctor", {}, {} })));
@@ -32,7 +32,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::ComponentModel::CategoryAttribute::*)(::StringW)>(&::System::ComponentModel::CategoryAttribute::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x682fb3c;
+  constexpr static std::size_t addrs = 0x6816db4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -45,7 +45,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::ComponentModel::CategoryAttribute::*)()>(&::System::ComponentModel::CategoryAttribute::get_Category)> {
   constexpr static std::size_t size = 0x40;
-  constexpr static std::size_t addrs = 0x682fb48;
+  constexpr static std::size_t addrs = 0x6816dc0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::ComponentModel::CategoryAttribute*>(), { "get_Category", {}, {} })));
@@ -57,7 +57,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::ComponentModel::CategoryAttribute::*)(::System::Object*)>(&::System::ComponentModel::CategoryAttribute::Equals)> {
   constexpr static std::size_t size = 0x144;
-  constexpr static std::size_t addrs = 0x682fb88;
+  constexpr static std::size_t addrs = 0x6816e00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -70,7 +70,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::ComponentModel::CategoryAttribute::*)()>(&::System::ComponentModel::CategoryAttribute::GetHashCode)> {
   constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x682fccc;
+  constexpr static std::size_t addrs = 0x6816f44;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -83,7 +83,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::ComponentModel::CategoryAttribute::*)(::StringW)>(&::System::ComponentModel::CategoryAttribute::GetLocalizedString)> {
   constexpr static std::size_t size = 0x40c;
-  constexpr static std::size_t addrs = 0x682fd1c;
+  constexpr static std::size_t addrs = 0x6816f94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -96,7 +96,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::ComponentModel::CategoryAttribute::*)()>(&::System::ComponentModel::CategoryAttribute::IsDefaultAttribute)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x6830128;
+  constexpr static std::size_t addrs = 0x68173a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

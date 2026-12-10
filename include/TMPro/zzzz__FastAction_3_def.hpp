@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/FastAction_3.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -84,7 +84,7 @@ public:
   FastAction_3(FastAction_3 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16128 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16126 };
 
   /// @brief Field delegates, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::LinkedList_1<::System::Action_3<A, B, C>*>* ___delegates;

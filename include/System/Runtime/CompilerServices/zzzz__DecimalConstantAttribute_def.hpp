@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/DecimalConstantAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -40,10 +40,10 @@ public:
   constexpr void __cordl_internal_set__dec(::System::Decimal value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method .ctor, addr 0x5fc4e2c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fac098, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(uint8_t scale, uint8_t sign, uint32_t hi, uint32_t mid, uint32_t low);
 
-  /// @brief Method get_Value, addr 0x5fc4ea0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x5fac10c, size 0xc, virtual false, abstract: false, final false
   inline ::System::Decimal get_Value();
 
 protected:

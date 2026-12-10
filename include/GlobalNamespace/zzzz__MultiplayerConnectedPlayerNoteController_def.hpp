@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerConnectedPlayerNoteController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__NoteController_def.hpp"
@@ -25,12 +25,12 @@ public:
   /// @brief Field _visualsWrapperGo, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get__visualsWrapperGo, put = __cordl_internal_set__visualsWrapperGo)) ::UnityW<::UnityEngine::GameObject> _visualsWrapperGo;
 
-  /// @brief Method HiddenStateDidChange, addr 0x5e16380, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method HiddenStateDidChange, addr 0x5dfd4f0, size 0x20, virtual true, abstract: false, final false
   inline void HiddenStateDidChange(bool hide);
 
   static inline ::GlobalNamespace::MultiplayerConnectedPlayerNoteController* New_ctor();
 
-  /// @brief Method Pause, addr 0x5e163a0, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method Pause, addr 0x5dfd510, size 0x10, virtual true, abstract: false, final false
   inline void Pause(bool pause);
 
   constexpr ::UnityW<::UnityEngine::GameObject> const& __cordl_internal_get__visualsWrapperGo() const;
@@ -39,7 +39,7 @@ public:
 
   constexpr void __cordl_internal_set__visualsWrapperGo(::UnityW<::UnityEngine::GameObject> value);
 
-  /// @brief Method .ctor, addr 0x5e160e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dfd250, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

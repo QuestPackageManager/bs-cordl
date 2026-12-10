@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RelativeScoreAndImmediateRankCounter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__RankModel_def.hpp"
@@ -63,18 +63,18 @@ public:
   __declspec(property(get = __cordl_internal_get_relativeScoreOrImmediateRankDidChangeEvent,
                       put = __cordl_internal_set_relativeScoreOrImmediateRankDidChangeEvent)) ::System::Action* relativeScoreOrImmediateRankDidChangeEvent;
 
-  /// @brief Method HandleScoreDidChange, addr 0x5e043f4, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method HandleScoreDidChange, addr 0x5deb564, size 0x140, virtual false, abstract: false, final false
   inline void HandleScoreDidChange(int32_t scoreWithoutModifiers, int32_t scoreWithModifiers);
 
   static inline ::GlobalNamespace::RelativeScoreAndImmediateRankCounter* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e042b8, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5deb428, size 0x13c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5e04140, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5deb2b0, size 0x178, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method UpdateRelativeScoreAndImmediateRank, addr 0x5e04534, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method UpdateRelativeScoreAndImmediateRank, addr 0x5deb6a4, size 0x8c, virtual false, abstract: false, final false
   inline void UpdateRelativeScoreAndImmediateRank(int32_t score, int32_t modifiedScore, int32_t maxPossibleScore, int32_t maxPossibleModifiedScore);
 
   constexpr ::GlobalNamespace::GameplayModifiers* const& __cordl_internal_get__gameplayModifiers() const;
@@ -113,31 +113,31 @@ public:
 
   constexpr void __cordl_internal_set_relativeScoreOrImmediateRankDidChangeEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e045c0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5deb730, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_relativeScoreOrImmediateRankDidChangeEvent, addr 0x5e03570, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_relativeScoreOrImmediateRankDidChangeEvent, addr 0x5dea6e0, size 0xac, virtual false, abstract: false, final false
   inline void add_relativeScoreOrImmediateRankDidChangeEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_immediateRank, addr 0x5e04130, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_immediateRank, addr 0x5deb2a0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::RankModel_Rank get_immediateRank();
 
   /// [CompilerGenerated]
-  /// @brief Method get_relativeScore, addr 0x5e04120, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_relativeScore, addr 0x5deb290, size 0x8, virtual false, abstract: false, final false
   inline float_t get_relativeScore();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_relativeScoreOrImmediateRankDidChangeEvent, addr 0x5e04074, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_relativeScoreOrImmediateRankDidChangeEvent, addr 0x5deb1e4, size 0xac, virtual false, abstract: false, final false
   inline void remove_relativeScoreOrImmediateRankDidChangeEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_immediateRank, addr 0x5e04138, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_immediateRank, addr 0x5deb2a8, size 0x8, virtual false, abstract: false, final false
   inline void set_immediateRank(::GlobalNamespace::RankModel_Rank value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_relativeScore, addr 0x5e04128, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_relativeScore, addr 0x5deb298, size 0x8, virtual false, abstract: false, final false
   inline void set_relativeScore(float_t value);
 
 protected:

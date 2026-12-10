@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Generators/NaccacheSternKeyPairGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NaccacheSternKeyPairGenerator)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -51,10 +51,10 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IAsymmetricCipherKeyPairGenerator"
   constexpr operator ::Org::BouncyCastle::Crypto::IAsymmetricCipherKeyPairGenerator*() noexcept;
 
-  /// @brief Method GenerateKeyPair, addr 0x368e124, size 0xf34, virtual true, abstract: false, final true
+  /// @brief Method GenerateKeyPair, addr 0x367893c, size 0xf34, virtual true, abstract: false, final true
   inline ::Org::BouncyCastle::Crypto::AsymmetricCipherKeyPair* GenerateKeyPair();
 
-  /// @brief Method Init, addr 0x368e070, size 0xb4, virtual true, abstract: false, final true
+  /// @brief Method Init, addr 0x3678888, size 0xb4, virtual true, abstract: false, final true
   inline void Init(::Org::BouncyCastle::Crypto::KeyGenerationParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Generators::NaccacheSternKeyPairGenerator* New_ctor();
@@ -65,13 +65,13 @@ public:
 
   constexpr void __cordl_internal_set_param(::Org::BouncyCastle::Crypto::Parameters::NaccacheSternKeyGenerationParameters* value);
 
-  /// @brief Method .ctor, addr 0x368f77c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3679f94, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method findFirstPrimes, addr 0x368f058, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method findFirstPrimes, addr 0x3679870, size 0x194, virtual false, abstract: false, final false
   static inline ::System::Collections::IList* findFirstPrimes(int32_t count);
 
-  /// @brief Method generatePrime, addr 0x368f66c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method generatePrime, addr 0x3679e84, size 0x78, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::BigInteger* generatePrime(int32_t bitLength, int32_t certainty, ::Org::BouncyCastle::Security::SecureRandom* rand);
 
   static inline ::ArrayW<int32_t> getStaticF_smallPrimes();
@@ -79,7 +79,7 @@ public:
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IAsymmetricCipherKeyPairGenerator"
   constexpr ::Org::BouncyCastle::Crypto::IAsymmetricCipherKeyPairGenerator* i___Org__BouncyCastle__Crypto__IAsymmetricCipherKeyPairGenerator() noexcept;
 
-  /// @brief Method permuteList, addr 0x368f1ec, size 0x480, virtual false, abstract: false, final false
+  /// @brief Method permuteList, addr 0x3679a04, size 0x480, virtual false, abstract: false, final false
   static inline ::System::Collections::IList* permuteList(::System::Collections::IList* arr, ::Org::BouncyCastle::Security::SecureRandom* rand);
 
   static inline void setStaticF_smallPrimes(::ArrayW<int32_t> value);

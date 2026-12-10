@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Zenject/TransientProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TransientProvider)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -80,7 +80,7 @@ public:
 
   static inline ::Zenject::TransientProvider___c__DisplayClass11_0* New_ctor();
 
-  /// @brief Method <GetAllInstancesWithInjectSplit>b__0, addr 0x7367efc, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method <GetAllInstancesWithInjectSplit>b__0, addr 0x734f184, size 0x104, virtual false, abstract: false, final false
   inline void _GetAllInstancesWithInjectSplit_b__0();
 
   constexpr ::Zenject::TransientProvider* const& __cordl_internal_get___4__this() const;
@@ -113,14 +113,14 @@ public:
 
   constexpr void __cordl_internal_set_instanceType(::System::Type* value);
 
-  /// @brief Method __zenCreate, addr 0x7368000, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method __zenCreate, addr 0x734f288, size 0x44, virtual false, abstract: false, final false
   static inline ::System::Object* __zenCreate(::ArrayW<::System::Object*> P_0);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x7368044, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x734f2cc, size 0x194, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method .ctor, addr 0x7367ef8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x734f180, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -138,7 +138,7 @@ public:
   TransientProvider___c__DisplayClass11_0(TransientProvider___c__DisplayClass11_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15675 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15673 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::TransientProvider* _____4__this;
@@ -204,14 +204,14 @@ public:
   /// @brief Convert operator to "::Zenject::IProvider"
   constexpr operator ::Zenject::IProvider*() noexcept;
 
-  /// @brief Method GetAllInstancesWithInjectSplit, addr 0x7367ca8, size 0x250, virtual true, abstract: false, final true
+  /// @brief Method GetAllInstancesWithInjectSplit, addr 0x734ef30, size 0x250, virtual true, abstract: false, final true
   inline void GetAllInstancesWithInjectSplit(::Zenject::InjectContext* context, ::System::Collections::Generic::List_1<::Zenject::TypeValuePair>* args, ::by_ref<::System::Action*> injectAction,
                                              ::System::Collections::Generic::List_1<::System::Object*>* buffer);
 
-  /// @brief Method GetInstanceType, addr 0x7367bf8, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method GetInstanceType, addr 0x734ee80, size 0xa0, virtual true, abstract: false, final true
   inline ::System::Type* GetInstanceType(::Zenject::InjectContext* context);
 
-  /// @brief Method GetTypeToCreate, addr 0x7367c98, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetTypeToCreate, addr 0x734ef20, size 0x10, virtual false, abstract: false, final false
   inline ::System::Type* GetTypeToCreate(::System::Type* contractType);
 
   static inline ::Zenject::TransientProvider* New_ctor(::System::Type* concreteType, ::Zenject::DiContainer* container,
@@ -248,14 +248,14 @@ public:
 
   constexpr void __cordl_internal_set__instantiateCallback(::System::Action_2<::Zenject::InjectContext*, ::System::Object*>* value);
 
-  /// @brief Method .ctor, addr 0x73679d4, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x734ec5c, size 0x1bc, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* concreteType, ::Zenject::DiContainer* container, ::System::Collections::Generic::IEnumerable_1<::Zenject::TypeValuePair>* extraArguments, ::StringW bindingContext,
                     ::System::Object* concreteIdentifier, ::System::Action_2<::Zenject::InjectContext*, ::System::Object*>* instantiateCallback);
 
-  /// @brief Method get_IsCached, addr 0x7367b90, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_IsCached, addr 0x734ee18, size 0x8, virtual true, abstract: false, final true
   inline bool get_IsCached();
 
-  /// @brief Method get_TypeVariesBasedOnMemberType, addr 0x7367b98, size 0x60, virtual true, abstract: false, final true
+  /// @brief Method get_TypeVariesBasedOnMemberType, addr 0x734ee20, size 0x60, virtual true, abstract: false, final true
   inline bool get_TypeVariesBasedOnMemberType();
 
   /// @brief Convert to "::Zenject::IProvider"
@@ -276,7 +276,7 @@ public:
   TransientProvider(TransientProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15676 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15674 };
 
   /// @brief Field _container, offset: 0x10, size: 0x8, def value: None
   ::Zenject::DiContainer* ____container;

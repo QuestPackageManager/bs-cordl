@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/DistanceObjectiveValueFormatterSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ObjectiveValueFormatterSO_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DistanceObjectiveValueFormatterSO)
 // Forward declare root types
@@ -21,12 +21,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE DistanceObjectiveValueFormatterSO : public ::GlobalNamespace::ObjectiveValueFormatterSO {
 public:
   // Declarations
-  /// @brief Method FormatValue, addr 0x3a0e024, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method FormatValue, addr 0x39f883c, size 0x94, virtual true, abstract: false, final false
   inline ::StringW FormatValue(int32_t value);
 
   static inline ::GlobalNamespace::DistanceObjectiveValueFormatterSO* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3a0e0b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f88d0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -44,7 +44,7 @@ public:
   DistanceObjectiveValueFormatterSO(DistanceObjectiveValueFormatterSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14741 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14739 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

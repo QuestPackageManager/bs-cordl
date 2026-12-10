@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PrivacyPolicyView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PrivacyPolicyView)
@@ -125,18 +125,18 @@ public:
   /// @brief Field _settingsManager, offset 0x50, size 0x8
   __declspec(property(get = __cordl_internal_get__settingsManager, put = __cordl_internal_set__settingsManager)) ::GlobalNamespace::SettingsManager* _settingsManager;
 
-  /// @brief Method Activate, addr 0x5d2bbbc, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method Activate, addr 0x5d1347c, size 0x160, virtual false, abstract: false, final false
   inline void Activate(::HMUI::ButtonBinder* buttonBinder, bool firstActivation);
 
   static inline ::GlobalNamespace::PrivacyPolicyView* New_ctor();
 
-  /// @brief Method OnApplicationFocus, addr 0x5d2c13c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method OnApplicationFocus, addr 0x5d139fc, size 0x10, virtual false, abstract: false, final false
   inline void OnApplicationFocus(bool focus);
 
-  /// @brief Method OpenLink, addr 0x5d2c0cc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method OpenLink, addr 0x5d1398c, size 0x70, virtual false, abstract: false, final false
   inline void OpenLink();
 
-  /// @brief Method SetLinkState, addr 0x5d2c068, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method SetLinkState, addr 0x5d13928, size 0x64, virtual false, abstract: false, final false
   inline void SetLinkState(::GlobalNamespace::PrivacyPolicyView_LinkState linkState);
 
   constexpr ::UnityW<::GlobalNamespace::LocalizedTextAsset> const& __cordl_internal_get__koreanLocalizedTextAsset() const;
@@ -181,7 +181,7 @@ public:
 
   constexpr void __cordl_internal_set__settingsManager(::GlobalNamespace::SettingsManager* value);
 
-  /// @brief Method .ctor, addr 0x5d2c14c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d13a0c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

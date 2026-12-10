@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Dynamic/InvokeMemberBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Dynamic/zzzz__DynamicMetaObjectBinder_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InvokeMemberBinder)
 namespace System::Dynamic {
 class DynamicMetaObject;
@@ -34,14 +34,14 @@ public:
   /// @brief Field <Name>k__BackingField, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__Name_k__BackingField, put = __cordl_internal_set__Name_k__BackingField)) ::StringW _Name_k__BackingField;
 
-  /// @brief Method Bind, addr 0x6421c4c, size 0xbc, virtual true, abstract: false, final true
+  /// @brief Method Bind, addr 0x6408ec4, size 0xbc, virtual true, abstract: false, final true
   inline ::System::Dynamic::DynamicMetaObject* Bind(::System::Dynamic::DynamicMetaObject* target, ::ArrayW<::System::Dynamic::DynamicMetaObject*> args);
 
   /// @brief Method FallbackInvoke, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Dynamic::DynamicMetaObject* FallbackInvoke(::System::Dynamic::DynamicMetaObject* target, ::ArrayW<::System::Dynamic::DynamicMetaObject*> args,
                                                               ::System::Dynamic::DynamicMetaObject* errorSuggestion);
 
-  /// @brief Method FallbackInvokeMember, addr 0x6420878, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method FallbackInvokeMember, addr 0x6407af0, size 0x10, virtual false, abstract: false, final false
   inline ::System::Dynamic::DynamicMetaObject* FallbackInvokeMember(::System::Dynamic::DynamicMetaObject* target, ::ArrayW<::System::Dynamic::DynamicMetaObject*> args);
 
   /// @brief Method FallbackInvokeMember, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -61,11 +61,11 @@ public:
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_IgnoreCase, addr 0x6421c44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IgnoreCase, addr 0x6408ebc, size 0x8, virtual false, abstract: false, final false
   inline bool get_IgnoreCase();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x6421c3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x6408eb4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -83,7 +83,7 @@ public:
   InvokeMemberBinder(InvokeMemberBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17231 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17229 };
 
   /// [CompilerGenerated]
   /// @brief Field <Name>k__BackingField, offset: 0x18, size: 0x8, def value: None

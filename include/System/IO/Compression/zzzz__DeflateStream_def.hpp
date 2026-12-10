@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/IO/Compression/DeflateStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/Compression/zzzz__CompressionMode_def.hpp"
 #include "System/IO/zzzz__Stream_def.hpp"
 #include "System/zzzz__MulticastDelegate_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DeflateStream)
 namespace System::IO::Compression {
@@ -87,18 +87,18 @@ namespace System::IO::Compression {
 class CORDL_TYPE DeflateStream_ReadMethod : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x685af10, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x6842188, size 0x74, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::ArrayW<uint8_t> array, int32_t offset, int32_t count, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x685b444, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x68426bc, size 0x24, virtual true, abstract: false, final false
   inline int32_t EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x685b748, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x68429c0, size 0x14, virtual true, abstract: false, final false
   inline int32_t Invoke(::ArrayW<uint8_t> array, int32_t offset, int32_t count);
 
   static inline ::System::IO::Compression::DeflateStream_ReadMethod* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x685ae90, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6842108, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -116,7 +116,7 @@ public:
   DeflateStream_ReadMethod(DeflateStream_ReadMethod const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12377 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12375 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -131,18 +131,18 @@ namespace System::IO::Compression {
 class CORDL_TYPE DeflateStream_WriteMethod : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x685b278, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x68424f0, size 0x74, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::ArrayW<uint8_t> array, int32_t offset, int32_t count, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x685b5b0, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x6842828, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x685b75c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x68429d4, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::ArrayW<uint8_t> array, int32_t offset, int32_t count);
 
   static inline ::System::IO::Compression::DeflateStream_WriteMethod* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x685b1f8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6842470, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -160,7 +160,7 @@ public:
   DeflateStream_WriteMethod(DeflateStream_WriteMethod const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12378 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12376 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -204,25 +204,25 @@ public:
   /// @brief Field native, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get_native, put = __cordl_internal_set_native)) ::System::IO::Compression::DeflateStreamNative* native;
 
-  /// @brief Method BeginRead, addr 0x685ac1c, size 0x274, virtual true, abstract: false, final false
+  /// @brief Method BeginRead, addr 0x6841e94, size 0x274, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginRead(::ArrayW<uint8_t> array, int32_t offset, int32_t count, ::System::AsyncCallback* asyncCallback, ::System::Object* asyncState);
 
-  /// @brief Method BeginWrite, addr 0x685af84, size 0x274, virtual true, abstract: false, final false
+  /// @brief Method BeginWrite, addr 0x68421fc, size 0x274, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginWrite(::ArrayW<uint8_t> array, int32_t offset, int32_t count, ::System::AsyncCallback* asyncCallback, ::System::Object* asyncState);
 
-  /// @brief Method Dispose, addr 0x685a434, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x68416ac, size 0xb8, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method EndRead, addr 0x685b2ec, size 0x158, virtual true, abstract: false, final false
+  /// @brief Method EndRead, addr 0x6842564, size 0x158, virtual true, abstract: false, final false
   inline int32_t EndRead(::System::IAsyncResult* asyncResult);
 
-  /// @brief Method EndWrite, addr 0x685b468, size 0x148, virtual true, abstract: false, final false
+  /// @brief Method EndWrite, addr 0x68426e0, size 0x148, virtual true, abstract: false, final false
   inline void EndWrite(::System::IAsyncResult* asyncResult);
 
-  /// @brief Method Finalize, addr 0x685a3e0, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x6841658, size 0x54, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method Flush, addr 0x685ab14, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x6841d8c, size 0xb0, virtual true, abstract: false, final false
   inline void Flush();
 
   static inline ::System::IO::Compression::DeflateStream* New_ctor(::System::IO::Stream* compressedStream, ::System::IO::Compression::CompressionMode mode, bool leaveOpen, bool gzip);
@@ -235,34 +235,34 @@ public:
 
   static inline ::System::IO::Compression::DeflateStream* New_ctor(::System::IO::Stream* stream, ::System::IO::Compression::CompressionMode mode, bool leaveOpen, int32_t windowsBits);
 
-  /// @brief Method Read, addr 0x685a6bc, size 0x1d0, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x6841934, size 0x1d0, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> array, int32_t offset, int32_t count);
 
-  /// @brief Method ReadAsyncMemory, addr 0x6859fb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ReadAsyncMemory, addr 0x684122c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::ValueTask_1<int32_t> ReadAsyncMemory(::System::Memory_1<uint8_t> destination, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method ReadCore, addr 0x6859ae8, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method ReadCore, addr 0x6840d60, size 0x128, virtual false, abstract: false, final false
   inline int32_t ReadCore(::System::Span_1<uint8_t> destination);
 
-  /// @brief Method ReadInternal, addr 0x685a600, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method ReadInternal, addr 0x6841878, size 0x40, virtual false, abstract: false, final false
   inline int32_t ReadInternal(::ArrayW<uint8_t> array, int32_t offset, int32_t count);
 
-  /// @brief Method Seek, addr 0x685b5bc, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Seek, addr 0x6842834, size 0x38, virtual true, abstract: false, final false
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin origin);
 
-  /// @brief Method SetLength, addr 0x685b5f4, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method SetLength, addr 0x684286c, size 0x38, virtual true, abstract: false, final false
   inline void SetLength(int64_t value);
 
-  /// @brief Method Write, addr 0x685a938, size 0x1dc, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x6841bb0, size 0x1dc, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> array, int32_t offset, int32_t count);
 
-  /// @brief Method WriteAsyncMemory, addr 0x685a09c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method WriteAsyncMemory, addr 0x6841314, size 0x8, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::ValueTask WriteAsyncMemory(::System::ReadOnlyMemory_1<uint8_t> source, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method WriteCore, addr 0x6859db4, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method WriteCore, addr 0x684102c, size 0x9c, virtual false, abstract: false, final false
   inline void WriteCore(::System::ReadOnlySpan_1<uint8_t> source);
 
-  /// @brief Method WriteInternal, addr 0x685a88c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method WriteInternal, addr 0x6841b04, size 0x3c, virtual false, abstract: false, final false
   inline void WriteInternal(::ArrayW<uint8_t> array, int32_t offset, int32_t count);
 
   constexpr ::System::IO::Stream* const& __cordl_internal_get_base_stream() const;
@@ -295,37 +295,37 @@ public:
 
   constexpr void __cordl_internal_set_native(::System::IO::Compression::DeflateStreamNative* value);
 
-  /// @brief Method .ctor, addr 0x685a140, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68413b8, size 0x158, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* compressedStream, ::System::IO::Compression::CompressionMode mode, bool leaveOpen, bool gzip);
 
-  /// @brief Method .ctor, addr 0x685a3d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6841650, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::System::IO::Compression::CompressionLevel compressionLevel, bool leaveOpen, bool gzip);
 
-  /// @brief Method .ctor, addr 0x68596e0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6840958, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::System::IO::Compression::CompressionLevel compressionLevel, bool leaveOpen, int32_t windowsBits);
 
-  /// @brief Method .ctor, addr 0x685a134, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68413ac, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::System::IO::Compression::CompressionMode mode);
 
-  /// @brief Method .ctor, addr 0x6859630, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68408a8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::System::IO::Compression::CompressionMode mode, bool leaveOpen, int32_t windowsBits);
 
-  /// @brief Method get_CanRead, addr 0x685b62c, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x68428a4, size 0x34, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x685b660, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x68428d8, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanWrite, addr 0x685b668, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x68428e0, size 0x38, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_Length, addr 0x685b6a0, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_Length, addr 0x6842918, size 0x38, virtual true, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_Position, addr 0x685b6d8, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x6842950, size 0x38, virtual true, abstract: false, final false
   inline int64_t get_Position();
 
-  /// @brief Method set_Position, addr 0x685b710, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method set_Position, addr 0x6842988, size 0x38, virtual true, abstract: false, final false
   inline void set_Position(int64_t value);
 
 protected:
@@ -343,7 +343,7 @@ public:
   DeflateStream(DeflateStream const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12379 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12377 };
 
   /// @brief Field base_stream, offset: 0x28, size: 0x8, def value: None
   ::System::IO::Stream* ___base_stream;

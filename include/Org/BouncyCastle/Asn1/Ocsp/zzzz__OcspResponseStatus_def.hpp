@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Ocsp/OcspResponseStatus.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__DerEnumerated_def.hpp"
@@ -27,10 +27,10 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::Ocsp::OcspResponseStatus* New_ctor(int32_t value);
 
-  /// @brief Method .ctor, addr 0x370ba54, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36f626c, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::DerEnumerated* value);
 
-  /// @brief Method .ctor, addr 0x370c5a4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36f6dbc, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(int32_t value);
 
 protected:

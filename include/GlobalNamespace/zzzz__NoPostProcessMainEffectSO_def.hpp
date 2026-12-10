@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NoPostProcessMainEffectSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__MainEffectSO_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(NoPostProcessMainEffectSO)
 namespace UnityEngine::Rendering {
@@ -71,24 +71,24 @@ public:
 
   __declspec(property(get = get_hasPostProcessEffect)) bool hasPostProcessEffect;
 
-  /// @brief Method CreateFullScreenTriangleVertexPosition, addr 0x639e83c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method CreateFullScreenTriangleVertexPosition, addr 0x6385ab4, size 0xb4, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::Vector3> CreateFullScreenTriangleVertexPosition(float_t z);
 
-  /// @brief Method InitTriangleMeshIfNeeded, addr 0x639e468, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method InitTriangleMeshIfNeeded, addr 0x63856e0, size 0x1c4, virtual false, abstract: false, final false
   inline void InitTriangleMeshIfNeeded();
 
   static inline ::GlobalNamespace::NoPostProcessMainEffectSO* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x639e62c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x63858a4, size 0x30, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x639e334, size 0x134, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x63855ac, size 0x134, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method PostRender, addr 0x639e6d4, size 0x168, virtual true, abstract: false, final false
+  /// @brief Method PostRender, addr 0x638594c, size 0x168, virtual true, abstract: false, final false
   inline void PostRender(::UnityEngine::Rendering::RasterCommandBuffer* cmd, float_t fade);
 
-  /// @brief Method PreRender, addr 0x639e65c, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method PreRender, addr 0x63858d4, size 0x78, virtual true, abstract: false, final false
   inline void PreRender(::UnityEngine::Rendering::IBaseCommandBuffer* cmd);
 
   constexpr float_t const& __cordl_internal_get__baseColorBoost() const;
@@ -145,10 +145,10 @@ public:
 
   constexpr void __cordl_internal_set_clearScreenAlpha(bool value);
 
-  /// @brief Method .ctor, addr 0x639e8f0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6385b68, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_hasPostProcessEffect, addr 0x639e32c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_hasPostProcessEffect, addr 0x63855a4, size 0x8, virtual true, abstract: false, final false
   inline bool get_hasPostProcessEffect();
 
 protected:
@@ -166,7 +166,7 @@ public:
   NoPostProcessMainEffectSO(NoPostProcessMainEffectSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21196 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21194 };
 
   /// [SerializeField]
   /// @brief Field _fadeShader, offset: 0x18, size: 0x8, def value: None

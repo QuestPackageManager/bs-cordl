@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/GraphQL/Client/MultipartFile.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MultipartFile)
@@ -32,7 +32,7 @@ public:
   constexpr MultipartFile(::StringW key, ::StringW filename, ::ArrayW<uint8_t> bytes, ::StringW contentType) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21154 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21152 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

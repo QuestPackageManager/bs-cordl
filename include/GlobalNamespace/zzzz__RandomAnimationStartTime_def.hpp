@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RandomAnimationStartTime.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -33,10 +33,10 @@ public:
 
   static inline ::GlobalNamespace::RandomAnimationStartTime* New_ctor();
 
-  /// @brief Method PlayAnimation, addr 0x5ca3a50, size 0x2bc, virtual false, abstract: false, final false
+  /// @brief Method PlayAnimation, addr 0x5c8b670, size 0x2bc, virtual false, abstract: false, final false
   inline void PlayAnimation();
 
-  /// @brief Method Start, addr 0x5ca3a4c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5c8b66c, size 0x4, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::UnityEngine::Animation> const& __cordl_internal_get__animation() const;
@@ -51,7 +51,7 @@ public:
 
   constexpr void __cordl_internal_set__random(::GlobalNamespace::IRandom* value);
 
-  /// @brief Method .ctor, addr 0x5ca3d0c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c8b92c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -69,7 +69,7 @@ public:
   RandomAnimationStartTime(RandomAnimationStartTime const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22198 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22114 };
 
   /// [SerializeField]
   /// @brief Field _animation, offset: 0x20, size: 0x8, def value: None

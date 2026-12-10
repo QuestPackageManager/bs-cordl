@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TimelineUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TimelineUtils)
 namespace UnityEngine::Timeline {
 class TimelineAsset;
@@ -28,7 +28,7 @@ class CORDL_TYPE TimelineUtils : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method FindTrackAssetByName, addr 0x5d5e4d0, size 0x3cc, virtual false, abstract: false, final false
+  /// @brief Method FindTrackAssetByName, addr 0x5d45d90, size 0x3cc, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Timeline::TrackAsset> FindTrackAssetByName(::UnityEngine::Timeline::TimelineAsset* timeline, ::StringW name);
 
 protected:

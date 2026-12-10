@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RadeonRays/Transform.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Mathematics/zzzz__float4_def.hpp"
@@ -26,22 +26,22 @@ namespace UnityEngine::Rendering::RadeonRays {
 struct CORDL_TYPE Transform {
 public:
   // Declarations
-  /// @brief Method Identity, addr 0x6e3ac90, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Identity, addr 0x6e21f08, size 0x28, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RadeonRays::Transform Identity();
 
-  /// @brief Method Inverse, addr 0x6e3ae68, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method Inverse, addr 0x6e220e0, size 0xfc, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RadeonRays::Transform Inverse();
 
-  /// @brief Method Scale, addr 0x6e3acf4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Scale, addr 0x6e21f6c, size 0x20, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RadeonRays::Transform Scale(::Unity::Mathematics::float3 scale);
 
-  /// @brief Method TRS, addr 0x6e3ad14, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method TRS, addr 0x6e21f8c, size 0x154, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RadeonRays::Transform TRS(::Unity::Mathematics::float3 translation, ::Unity::Mathematics::float3 rotation, ::Unity::Mathematics::float3 scale);
 
-  /// @brief Method Translation, addr 0x6e3acb8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Translation, addr 0x6e21f30, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RadeonRays::Transform Translation(::Unity::Mathematics::float3 translation);
 
-  /// @brief Method .ctor, addr 0x6e3ac74, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e21eec, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::float4 row0, ::Unity::Mathematics::float4 row1, ::Unity::Mathematics::float4 row2);
 
   // Ctor Parameters []
@@ -53,7 +53,7 @@ public:
   constexpr Transform(::Unity::Mathematics::float4 row0, ::Unity::Mathematics::float4 row1, ::Unity::Mathematics::float4 row2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20497 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20495 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

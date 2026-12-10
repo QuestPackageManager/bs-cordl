@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Signers/ECGost3410Signer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ECGost3410Signer)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -62,18 +62,18 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IDsaExt"
   constexpr operator ::Org::BouncyCastle::Crypto::IDsaExt*() noexcept;
 
-  /// @brief Method CreateBasePointMultiplier, addr 0x36d5120, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method CreateBasePointMultiplier, addr 0x36bf938, size 0x44, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::Multiplier::ECMultiplier* CreateBasePointMultiplier();
 
-  /// @brief Method GenerateSignature, addr 0x36d4a5c, size 0x3bc, virtual true, abstract: false, final false
+  /// @brief Method GenerateSignature, addr 0x36bf274, size 0x3bc, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Math::BigInteger*> GenerateSignature(::ArrayW<uint8_t> message);
 
-  /// @brief Method Init, addr 0x36d483c, size 0x1fc, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x36bf054, size 0x1fc, virtual true, abstract: false, final false
   inline void Init(bool forSigning, ::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Signers::ECGost3410Signer* New_ctor();
 
-  /// @brief Method VerifySignature, addr 0x36d4e18, size 0x308, virtual true, abstract: false, final false
+  /// @brief Method VerifySignature, addr 0x36bf630, size 0x308, virtual true, abstract: false, final false
   inline bool VerifySignature(::ArrayW<uint8_t> message, ::Org::BouncyCastle::Math::BigInteger* r, ::Org::BouncyCastle::Math::BigInteger* s);
 
   constexpr bool const& __cordl_internal_get_forSigning() const;
@@ -94,13 +94,13 @@ public:
 
   constexpr void __cordl_internal_set_random(::Org::BouncyCastle::Security::SecureRandom* value);
 
-  /// @brief Method .ctor, addr 0x36d5164, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36bf97c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AlgorithmName, addr 0x36d4824, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x36bf03c, size 0x18, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
-  /// @brief Method get_Order, addr 0x36d4a38, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_Order, addr 0x36bf250, size 0x24, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_Order();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IDsa"

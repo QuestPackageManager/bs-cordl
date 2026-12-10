@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/MipmapLimitDescriptor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(MipmapLimitDescriptor)
 // Forward declare root types
@@ -24,17 +24,17 @@ public:
 
   __declspec(property(get = get_useMipmapLimit)) bool useMipmapLimit;
 
-  /// @brief Method .ctor, addr 0x6f5e584, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f457fc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(bool useMipmapLimit, ::StringW groupName);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_groupName, addr 0x6f5e57c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_groupName, addr 0x6f457f4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_groupName();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_useMipmapLimit, addr 0x6f5e574, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useMipmapLimit, addr 0x6f457ec, size 0x8, virtual false, abstract: false, final false
   inline bool get_useMipmapLimit();
 
   // Ctor Parameters []
@@ -46,7 +46,7 @@ public:
   constexpr MipmapLimitDescriptor(bool _useMipmapLimit_k__BackingField, ::StringW _groupName_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9825 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9823 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

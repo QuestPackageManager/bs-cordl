@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MockPlayerInstance.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ConnectionFailedReason_def.hpp"
@@ -12,7 +12,7 @@ CORDL_MODULE_INIT
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
 #include "System/zzzz__Nullable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MockPlayerInstance)
@@ -151,10 +151,10 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x5edc014, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x5ec3280, size 0x4, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method MoveNext, addr 0x5edbf80, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5ec31ec, size 0x94, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   static inline ::GlobalNamespace::MockPlayerInstance_FsmTickRunnable* New_ctor(::GlobalNamespace::MockPlayerInstance* instance, ::System::Threading::CancellationToken cancellationToken);
@@ -171,7 +171,7 @@ public:
 
   constexpr void __cordl_internal_set__instance(::GlobalNamespace::MockPlayerInstance* value);
 
-  /// @brief Method .ctor, addr 0x5edbf78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ec31e4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::MockPlayerInstance* instance, ::System::Threading::CancellationToken cancellationToken);
 
   /// @brief Convert to "::GlobalNamespace::IStandaloneThreadRunnable"
@@ -195,7 +195,7 @@ public:
   MockPlayerInstance_FsmTickRunnable(MockPlayerInstance_FsmTickRunnable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23104 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23020 };
 
   /// @brief Field _instance, offset: 0x10, size: 0x8, def value: None
   ::GlobalNamespace::MockPlayerInstance* ____instance;
@@ -264,7 +264,7 @@ public:
   MockPlayerInstance___c__DisplayClass27_0_1(MockPlayerInstance___c__DisplayClass27_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23105 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23021 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::GlobalNamespace::MockPlayerInstance* _____4__this;
@@ -287,11 +287,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5edc018, size 0x294, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5ec3284, size 0x294, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5edc2ac, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5ec3518, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -308,7 +308,7 @@ public:
                                                    ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23106 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23022 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -350,11 +350,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5edc318, size 0x3a4, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5ec3584, size 0x3a4, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5edc6bc, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5ec3928, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -374,7 +374,7 @@ public:
                                                ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23107 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23023 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -426,11 +426,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5edc728, size 0x184, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5ec3994, size 0x184, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5edc8ac, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5ec3b18, size 0x8, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -447,7 +447,7 @@ public:
                                            ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23108 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23024 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -561,41 +561,41 @@ public:
     requires(::cordl_internals::type_constraint<T, ::GlobalNamespace::IConnectionManager*> && ::cordl_internals::reference_type_constraint<T>)
   inline void ConnectToServer(::GlobalNamespace::IConnectionInitParams_1<T>* connectionInitParams);
 
-  /// @brief Method Dispose, addr 0x5edbc68, size 0xb8, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x5ec2ed4, size 0xb8, virtual true, abstract: false, final true
   inline void Dispose();
 
   /// [AsyncStateMachine(typeof(MockPlayerInstance::<DisposeAsync>d__34))]
-  /// @brief Method DisposeAsync, addr 0x5edbbb8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method DisposeAsync, addr 0x5ec2e24, size 0xb0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* DisposeAsync();
 
-  /// @brief Method HandleConnectionFailedEvent, addr 0x5edbb5c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method HandleConnectionFailedEvent, addr 0x5ec2dc8, size 0x5c, virtual false, abstract: false, final false
   inline void HandleConnectionFailedEvent(::GlobalNamespace::ConnectionFailedReason reason);
 
-  /// @brief Method HandleDisconnectedEvent, addr 0x5edbb00, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method HandleDisconnectedEvent, addr 0x5ec2d6c, size 0x5c, virtual false, abstract: false, final false
   inline void HandleDisconnectedEvent(::GlobalNamespace::DisconnectedReason reason);
 
   static inline ::GlobalNamespace::MockPlayerInstance* New_ctor(::BGNet::Core::ITimeProvider* timeProvider, ::BGNet::Core::ITaskUtility* taskUtility,
                                                                 ::GlobalNamespace::IMockBeatmapDataProvider* beatmapDataProvider, ::GlobalNamespace::IConnectionManager* connectionManager);
 
   /// [AsyncStateMachine(typeof(MockPlayerInstance::<RunAsync>d__28))]
-  /// @brief Method RunAsync, addr 0x5edb968, size 0xc4, virtual true, abstract: false, final true
+  /// @brief Method RunAsync, addr 0x5ec2bd4, size 0xc4, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task* RunAsync(::GlobalNamespace::IStandaloneThreadRunner* runner, ::System::Threading::CancellationToken token);
 
   /// [AsyncStateMachine(typeof(MockPlayerInstance::<Stop>d__31))]
-  /// @brief Method Stop, addr 0x5edba5c, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method Stop, addr 0x5ec2cc8, size 0xa4, virtual true, abstract: false, final true
   inline void Stop();
 
-  /// @brief Method Tick, addr 0x5edb954, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Tick, addr 0x5ec2bc0, size 0x14, virtual false, abstract: false, final false
   inline void Tick();
 
-  /// @brief Method WhenReady, addr 0x5edba2c, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method WhenReady, addr 0x5ec2c98, size 0x18, virtual true, abstract: false, final true
   inline void WhenReady(::System::Action* action);
 
-  /// @brief Method WhenReadyAsync, addr 0x5edba44, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method WhenReadyAsync, addr 0x5ec2cb0, size 0x18, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task* WhenReadyAsync(::System::Func_1<::System::Threading::Tasks::Task*>* action);
 
   /// [CompilerGenerated]
-  /// @brief Method <DisposeAsync>b__34_0, addr 0x5edbd20, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method <DisposeAsync>b__34_0, addr 0x5ec2f8c, size 0x258, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* _DisposeAsync_b__34_0();
 
   constexpr ::System::Threading::CancellationTokenSource* const& __cordl_internal_get__cancellationTokenSource() const;
@@ -676,25 +676,25 @@ public:
 
   constexpr void __cordl_internal_set__userName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5edb4f4, size 0x45c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ec2760, size 0x45c, virtual false, abstract: false, final false
   inline void _ctor(::BGNet::Core::ITimeProvider* timeProvider, ::BGNet::Core::ITaskUtility* taskUtility, ::GlobalNamespace::IMockBeatmapDataProvider* beatmapDataProvider,
                     ::GlobalNamespace::IConnectionManager* connectionManager);
 
   /// [CompilerGenerated]
-  /// @brief Method get_connectionFailedReason, addr 0x5edb4e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_connectionFailedReason, addr 0x5ec2750, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::GlobalNamespace::ConnectionFailedReason> get_connectionFailedReason();
 
   /// [CompilerGenerated]
-  /// @brief Method get_disconnectedReason, addr 0x5edb4d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_disconnectedReason, addr 0x5ec2740, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::GlobalNamespace::DisconnectedReason> get_disconnectedReason();
 
-  /// @brief Method get_id, addr 0x5edb4bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_id, addr 0x5ec2728, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_id();
 
-  /// @brief Method get_userId, addr 0x5edb4c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_userId, addr 0x5ec2730, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_userId();
 
-  /// @brief Method get_userName, addr 0x5edb4cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_userName, addr 0x5ec2738, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_userName();
 
   /// @brief Convert to "::GlobalNamespace::IStandaloneMonobehavior"
@@ -704,11 +704,11 @@ public:
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_connectionFailedReason, addr 0x5edb4ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_connectionFailedReason, addr 0x5ec2758, size 0x8, virtual false, abstract: false, final false
   inline void set_connectionFailedReason(::System::Nullable_1<::GlobalNamespace::ConnectionFailedReason> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_disconnectedReason, addr 0x5edb4dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_disconnectedReason, addr 0x5ec2748, size 0x8, virtual false, abstract: false, final false
   inline void set_disconnectedReason(::System::Nullable_1<::GlobalNamespace::DisconnectedReason> value);
 
 protected:
@@ -726,7 +726,7 @@ public:
   MockPlayerInstance(MockPlayerInstance const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23109 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23025 };
 
   /// @brief Field _id, offset: 0x10, size: 0x8, def value: None
   ::StringW ____id;

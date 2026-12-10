@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FileDifficultyBeatmap.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FileDifficultyBeatmap)
 namespace System::Threading::Tasks {
 template <typename TResult> class Task_1;
@@ -32,17 +32,17 @@ public:
   __declspec(property(get = __cordl_internal_get__lightshowPath, put = __cordl_internal_set__lightshowPath)) ::StringW _lightshowPath;
 
   /// [NullableContext(2)]
-  /// @brief Method GetBeatmapString, addr 0x39de47c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetBeatmapString, addr 0x39c8c94, size 0x7c, virtual false, abstract: false, final false
   inline ::StringW GetBeatmapString();
 
-  /// @brief Method GetBeatmapStringAsync, addr 0x39de2f4, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method GetBeatmapStringAsync, addr 0x39c8b0c, size 0xc4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::StringW>* GetBeatmapStringAsync();
 
   /// [NullableContext(2)]
-  /// @brief Method GetLightshowString, addr 0x39de4f8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetLightshowString, addr 0x39c8d10, size 0x80, virtual false, abstract: false, final false
   inline ::StringW GetLightshowString();
 
-  /// @brief Method GetLightshowStringAsync, addr 0x39de3b8, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method GetLightshowStringAsync, addr 0x39c8bd0, size 0xc4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::StringW>* GetLightshowStringAsync();
 
   static inline ::GlobalNamespace::FileDifficultyBeatmap* New_ctor(::StringW beatmapPath, ::StringW lightshowPath);
@@ -59,7 +59,7 @@ public:
 
   constexpr void __cordl_internal_set__lightshowPath(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39de2ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39c8b04, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW beatmapPath, ::StringW lightshowPath);
 
 protected:
@@ -77,7 +77,7 @@ public:
   FileDifficultyBeatmap(FileDifficultyBeatmap const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14457 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14455 };
 
   /// @brief Field _beatmapPath, offset: 0x10, size: 0x8, def value: None
   ::StringW ____beatmapPath;

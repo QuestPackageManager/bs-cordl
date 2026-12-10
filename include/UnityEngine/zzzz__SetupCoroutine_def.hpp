@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/SetupCoroutine.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SetupCoroutine)
 namespace System::Collections {
 class IEnumerator;
@@ -31,11 +31,11 @@ class CORDL_TYPE SetupCoroutine : public ::System::Object {
 public:
   // Declarations
   /// [RequiredByNativeCode]
-  /// @brief Method InvokeMember, addr 0x6f76910, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method InvokeMember, addr 0x6f5db88, size 0xf8, virtual false, abstract: false, final false
   static inline ::System::Object* InvokeMember(::System::Object* behaviour, ::StringW name, ::System::Object* variable);
 
   /// [RequiredByNativeCode]
-  /// @brief Method InvokeMoveNext, addr 0x6f767f8, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method InvokeMoveNext, addr 0x6f5da70, size 0x118, virtual false, abstract: false, final false
   static inline void InvokeMoveNext(::System::Collections::IEnumerator* enumerator, ::System::IntPtr returnValueAddress);
 
 protected:
@@ -53,7 +53,7 @@ public:
   SetupCoroutine(SetupCoroutine const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9929 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9927 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

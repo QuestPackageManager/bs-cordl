@@ -18,7 +18,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::LensFlareDataElementSRP::*)()>(&::UnityEngine::Rendering::LensFlareDataElementSRP::_ctor)> {
   constexpr static std::size_t size = 0x54c;
-  constexpr static std::size_t addrs = 0x6bfa380;
+  constexpr static std::size_t addrs = 0x6be15f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::LensFlareDataElementSRP*>(), { ".ctor", {}, {} })));
@@ -31,7 +31,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::LensFlareDataElementSRP* (::UnityEngine::Rendering::LensFlareDataElementSRP::*)()>(
     &::UnityEngine::Rendering::LensFlareDataElementSRP::Clone)> {
   constexpr static std::size_t size = 0x52c;
-  constexpr static std::size_t addrs = 0x6bfa978;
+  constexpr static std::size_t addrs = 0x6be1bf0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::LensFlareDataElementSRP*>(), { "Clone", {}, {} })));
@@ -43,7 +43,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (::UnityEngine::Rendering::LensFlareDataElementSRP::*)()>(&::UnityEngine::Rendering::LensFlareDataElementSRP::get_localIntensity)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bfaea4;
+  constexpr static std::size_t addrs = 0x6be211c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::LensFlareDataElementSRP*>(), { "get_localIntensity", {}, {} })));
@@ -55,7 +55,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::LensFlareDataElementSRP::*)(float_t)>(&::UnityEngine::Rendering::LensFlareDataElementSRP::set_localIntensity)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6bfa8cc;
+  constexpr static std::size_t addrs = 0x6be1b44;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -68,7 +68,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::LensFlareDataElementSRP::*)()>(&::UnityEngine::Rendering::LensFlareDataElementSRP::get_count)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bfaeac;
+  constexpr static std::size_t addrs = 0x6be2124;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::LensFlareDataElementSRP*>(), { "get_count", {}, {} })));
@@ -80,7 +80,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::LensFlareDataElementSRP::*)(int32_t)>(&::UnityEngine::Rendering::LensFlareDataElementSRP::set_count)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x6bfa8e0;
+  constexpr static std::size_t addrs = 0x6be1b58;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -93,7 +93,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (::UnityEngine::Rendering::LensFlareDataElementSRP::*)()>(&::UnityEngine::Rendering::LensFlareDataElementSRP::get_intensityVariation)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bfaeb4;
+  constexpr static std::size_t addrs = 0x6be212c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -107,7 +107,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::LensFlareDataElementSRP::*)(float_t)>(
     &::UnityEngine::Rendering::LensFlareDataElementSRP::set_intensityVariation)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6bfa8f0;
+  constexpr static std::size_t addrs = 0x6be1b68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -120,7 +120,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (::UnityEngine::Rendering::LensFlareDataElementSRP::*)()>(&::UnityEngine::Rendering::LensFlareDataElementSRP::get_fallOff)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bfaebc;
+  constexpr static std::size_t addrs = 0x6be2134;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::LensFlareDataElementSRP*>(), { "get_fallOff", {}, {} })));
@@ -132,7 +132,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::LensFlareDataElementSRP::*)(float_t)>(&::UnityEngine::Rendering::LensFlareDataElementSRP::set_fallOff)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x6bfa904;
+  constexpr static std::size_t addrs = 0x6be1b7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -145,7 +145,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (::UnityEngine::Rendering::LensFlareDataElementSRP::*)()>(&::UnityEngine::Rendering::LensFlareDataElementSRP::get_edgeOffset)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bfaec4;
+  constexpr static std::size_t addrs = 0x6be213c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::LensFlareDataElementSRP*>(), { "get_edgeOffset", {}, {} })));
@@ -157,7 +157,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::LensFlareDataElementSRP::*)(float_t)>(&::UnityEngine::Rendering::LensFlareDataElementSRP::set_edgeOffset)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x6bfa924;
+  constexpr static std::size_t addrs = 0x6be1b9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -170,7 +170,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::LensFlareDataElementSRP::*)()>(&::UnityEngine::Rendering::LensFlareDataElementSRP::get_sideCount)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bfaecc;
+  constexpr static std::size_t addrs = 0x6be2144;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::LensFlareDataElementSRP*>(), { "get_sideCount", {}, {} })));
@@ -182,7 +182,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::LensFlareDataElementSRP::*)(int32_t)>(&::UnityEngine::Rendering::LensFlareDataElementSRP::set_sideCount)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6bfa964;
+  constexpr static std::size_t addrs = 0x6be1bdc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -195,7 +195,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (::UnityEngine::Rendering::LensFlareDataElementSRP::*)()>(&::UnityEngine::Rendering::LensFlareDataElementSRP::get_sdfRoundness)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bfaed4;
+  constexpr static std::size_t addrs = 0x6be214c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::LensFlareDataElementSRP*>(), { "get_sdfRoundness", {}, {} })));
@@ -207,7 +207,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::LensFlareDataElementSRP::*)(float_t)>(&::UnityEngine::Rendering::LensFlareDataElementSRP::set_sdfRoundness)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x6bfa944;
+  constexpr static std::size_t addrs = 0x6be1bbc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

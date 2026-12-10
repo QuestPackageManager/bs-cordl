@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/TypedObject.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Decimal_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TypedObject)
 namespace System::Xml::Schema {
@@ -66,19 +66,19 @@ public:
 
   constexpr void __cordl_internal_set_isDecimal(bool value);
 
-  /// @brief Method .ctor, addr 0x6781964, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6768bdc, size 0x54, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6781904, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6768b7c, size 0x60, virtual false, abstract: false, final false
   inline void _ctor(int32_t dim);
 
-  /// @brief Method get_Dvalue, addr 0x6781d4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Dvalue, addr 0x6768fc4, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Decimal> get_Dvalue();
 
-  /// @brief Method get_IsDecimal, addr 0x6781d3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsDecimal, addr 0x6768fb4, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsDecimal();
 
-  /// @brief Method set_IsDecimal, addr 0x6781d44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IsDecimal, addr 0x6768fbc, size 0x8, virtual false, abstract: false, final false
   inline void set_IsDecimal(bool value);
 
 protected:
@@ -96,7 +96,7 @@ public:
   TypedObject_DecimalStruct(TypedObject_DecimalStruct const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11554 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11552 };
 
   /// @brief Field isDecimal, offset: 0x10, size: 0x1, def value: None
   bool ___isDecimal;
@@ -153,18 +153,18 @@ public:
   /// @brief Field xsdtype, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_xsdtype, put = __cordl_internal_set_xsdtype)) ::System::Xml::Schema::XmlSchemaDatatype* xsdtype;
 
-  /// @brief Method Equals, addr 0x6781ad0, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x6768d48, size 0x26c, virtual false, abstract: false, final false
   inline bool Equals(::System::Xml::Schema::TypedObject* other);
 
-  /// @brief Method ListDValueEquals, addr 0x67819b8, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method ListDValueEquals, addr 0x6768c30, size 0x118, virtual false, abstract: false, final false
   inline bool ListDValueEquals(::System::Xml::Schema::TypedObject* other);
 
   static inline ::System::Xml::Schema::TypedObject* New_ctor(::System::Object* obj, ::StringW svalue, ::System::Xml::Schema::XmlSchemaDatatype* xsdtype);
 
-  /// @brief Method SetDecimal, addr 0x67816ac, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method SetDecimal, addr 0x6768924, size 0x258, virtual false, abstract: false, final false
   inline void SetDecimal();
 
-  /// @brief Method ToString, addr 0x67816a4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x676891c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr int32_t const& __cordl_internal_get_dim() const;
@@ -203,25 +203,25 @@ public:
 
   constexpr void __cordl_internal_set_xsdtype(::System::Xml::Schema::XmlSchemaDatatype* value);
 
-  /// @brief Method .ctor, addr 0x6781554, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67687cc, size 0x150, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* obj, ::StringW svalue, ::System::Xml::Schema::XmlSchemaDatatype* xsdtype);
 
-  /// @brief Method get_Dim, addr 0x6781504, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Dim, addr 0x676877c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Dim();
 
-  /// @brief Method get_Dvalue, addr 0x678152c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Dvalue, addr 0x67687a4, size 0x18, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Decimal> get_Dvalue();
 
-  /// @brief Method get_IsDecimal, addr 0x6781514, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_IsDecimal, addr 0x676878c, size 0x18, virtual false, abstract: false, final false
   inline bool get_IsDecimal();
 
-  /// @brief Method get_IsList, addr 0x678150c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsList, addr 0x6768784, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsList();
 
-  /// @brief Method get_Type, addr 0x678154c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Type, addr 0x67687c4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDatatype* get_Type();
 
-  /// @brief Method get_Value, addr 0x6781544, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x67687bc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Value();
 
 protected:
@@ -239,7 +239,7 @@ public:
   TypedObject(TypedObject const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11555 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11553 };
 
   /// @brief Field dstruct, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::Schema::TypedObject_DecimalStruct* ___dstruct;

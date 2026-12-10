@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/HardwareCategories.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__HardwareCategory_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(HardwareCategories)
 namespace GlobalNamespace {
 struct HardwareCategory;
@@ -30,23 +30,23 @@ public:
   /// @brief Field _platformOverride, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF__platformOverride, put = setStaticF__platformOverride)) ::GlobalNamespace::HardwareCategory _platformOverride;
 
-  /// @brief Method ClearPlatformOverride, addr 0x35376b8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method ClearPlatformOverride, addr 0x352aec0, size 0x4c, virtual false, abstract: false, final false
   static inline void ClearPlatformOverride();
 
-  /// @brief Method GetHardwareCategory, addr 0x3537708, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetHardwareCategory, addr 0x352af10, size 0xbc, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::HardwareCategory GetHardwareCategory();
 
-  /// @brief Method GetHardwareCategoryWithEditorOverride, addr 0x3537704, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetHardwareCategoryWithEditorOverride, addr 0x352af0c, size 0x4, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::HardwareCategory GetHardwareCategoryWithEditorOverride();
 
-  /// @brief Method GetPlatformOverride, addr 0x3537608, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method GetPlatformOverride, addr 0x352ae10, size 0x58, virtual false, abstract: false, final false
   static inline bool GetPlatformOverride(::by_ref<::GlobalNamespace::HardwareCategory> hardwareCategory);
 
   /// [NullableContext(1)]
-  /// @brief Method IsStandaloneMobileGPU, addr 0x35377c4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method IsStandaloneMobileGPU, addr 0x352afcc, size 0xbc, virtual false, abstract: false, final false
   static inline bool IsStandaloneMobileGPU(::StringW graphicsDeviceVendor, ::StringW graphicsDeviceName);
 
-  /// @brief Method SetPlatformOverride, addr 0x3537660, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method SetPlatformOverride, addr 0x352ae68, size 0x58, virtual false, abstract: false, final false
   static inline void SetPlatformOverride(::GlobalNamespace::HardwareCategory hardwareCategory);
 
   static inline bool getStaticF__isPlatformOverriden();
@@ -72,7 +72,7 @@ public:
   HardwareCategories(HardwareCategories const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22860 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22776 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

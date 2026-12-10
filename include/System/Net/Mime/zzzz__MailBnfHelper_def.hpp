@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Mime/MailBnfHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MailBnfHelper)
 // Forward declare root types
@@ -94,25 +94,25 @@ public:
   /// @brief Field s_months, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_months, put = setStaticF_s_months)) ::ArrayW<::StringW> s_months;
 
-  /// @brief Method CreateCharactersAllowedInAtoms, addr 0x67d2afc, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method CreateCharactersAllowedInAtoms, addr 0x67b9d74, size 0x1e4, virtual false, abstract: false, final false
   static inline ::ArrayW<bool> CreateCharactersAllowedInAtoms();
 
-  /// @brief Method CreateCharactersAllowedInComments, addr 0x67d3120, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method CreateCharactersAllowedInComments, addr 0x67ba398, size 0x174, virtual false, abstract: false, final false
   static inline ::ArrayW<bool> CreateCharactersAllowedInComments();
 
-  /// @brief Method CreateCharactersAllowedInDomainLiterals, addr 0x67d2e20, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method CreateCharactersAllowedInDomainLiterals, addr 0x67ba098, size 0x140, virtual false, abstract: false, final false
   static inline ::ArrayW<bool> CreateCharactersAllowedInDomainLiterals();
 
-  /// @brief Method CreateCharactersAllowedInHeaderNames, addr 0x67d2f60, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method CreateCharactersAllowedInHeaderNames, addr 0x67ba1d8, size 0xc4, virtual false, abstract: false, final false
   static inline ::ArrayW<bool> CreateCharactersAllowedInHeaderNames();
 
-  /// @brief Method CreateCharactersAllowedInQuotedStrings, addr 0x67d2ce0, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method CreateCharactersAllowedInQuotedStrings, addr 0x67b9f58, size 0x140, virtual false, abstract: false, final false
   static inline ::ArrayW<bool> CreateCharactersAllowedInQuotedStrings();
 
-  /// @brief Method CreateCharactersAllowedInTokens, addr 0x67d3024, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method CreateCharactersAllowedInTokens, addr 0x67ba29c, size 0xfc, virtual false, abstract: false, final false
   static inline ::ArrayW<bool> CreateCharactersAllowedInTokens();
 
-  /// @brief Method IsAllowedWhiteSpace, addr 0x67d3294, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method IsAllowedWhiteSpace, addr 0x67ba50c, size 0xd4, virtual false, abstract: false, final false
   static inline bool IsAllowedWhiteSpace(char16_t c);
 
   static inline int32_t getStaticF_Ascii7bitMaxValue();
@@ -226,7 +226,7 @@ public:
   MailBnfHelper(MailBnfHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12729 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12727 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

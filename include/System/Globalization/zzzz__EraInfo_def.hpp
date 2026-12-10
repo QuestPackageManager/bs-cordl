@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Globalization/EraInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EraInfo)
 // Forward declare root types
@@ -98,10 +98,10 @@ public:
 
   constexpr void __cordl_internal_set_yearOffset(int32_t value);
 
-  /// @brief Method .ctor, addr 0x601da20, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6004c8c, size 0xd8, virtual false, abstract: false, final false
   inline void _ctor(int32_t era, int32_t startYear, int32_t startMonth, int32_t startDay, int32_t yearOffset, int32_t minEraYear, int32_t maxEraYear);
 
-  /// @brief Method .ctor, addr 0x601daf8, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6004d64, size 0xec, virtual false, abstract: false, final false
   inline void _ctor(int32_t era, int32_t startYear, int32_t startMonth, int32_t startDay, int32_t yearOffset, int32_t minEraYear, int32_t maxEraYear, ::StringW eraName, ::StringW abbrevEraName,
                     ::StringW englishEraName);
 

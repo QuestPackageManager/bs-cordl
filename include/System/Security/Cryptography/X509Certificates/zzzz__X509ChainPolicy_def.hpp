@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/X509Certificates/X509ChainPolicy.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/X509Certificates/zzzz__X509RevocationFlag_def.hpp"
@@ -85,7 +85,7 @@ public:
 
   static inline ::System::Security::Cryptography::X509Certificates::X509ChainPolicy* New_ctor();
 
-  /// @brief Method Reset, addr 0x681493c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x67fbbb4, size 0xf4, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr ::System::Security::Cryptography::OidCollection* const& __cordl_internal_get_apps() const;
@@ -142,28 +142,28 @@ public:
 
   constexpr void __cordl_internal_set_vtime(::System::DateTime value);
 
-  /// @brief Method .ctor, addr 0x6814938, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67fbbb0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_ExtraStore, addr 0x6814a30, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method get_ExtraStore, addr 0x67fbca8, size 0x234, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509Certificate2Collection* get_ExtraStore();
 
-  /// @brief Method get_RevocationFlag, addr 0x6814c64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RevocationFlag, addr 0x67fbedc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509RevocationFlag get_RevocationFlag();
 
-  /// @brief Method get_RevocationMode, addr 0x6814c6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RevocationMode, addr 0x67fbee4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509RevocationMode get_RevocationMode();
 
-  /// @brief Method get_VerificationFlags, addr 0x6814cd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_VerificationFlags, addr 0x67fbf48, size 0x8, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509VerificationFlags get_VerificationFlags();
 
-  /// @brief Method get_VerificationTime, addr 0x6814d34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_VerificationTime, addr 0x67fbfac, size 0x8, virtual false, abstract: false, final false
   inline ::System::DateTime get_VerificationTime();
 
-  /// @brief Method set_RevocationMode, addr 0x6814c74, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_RevocationMode, addr 0x67fbeec, size 0x5c, virtual false, abstract: false, final false
   inline void set_RevocationMode(::System::Security::Cryptography::X509Certificates::X509RevocationMode value);
 
-  /// @brief Method set_VerificationFlags, addr 0x6814cd8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_VerificationFlags, addr 0x67fbf50, size 0x5c, virtual false, abstract: false, final false
   inline void set_VerificationFlags(::System::Security::Cryptography::X509Certificates::X509VerificationFlags value);
 
 protected:
@@ -181,7 +181,7 @@ public:
   X509ChainPolicy(X509ChainPolicy const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12147 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12145 };
 
   /// @brief Field apps, offset: 0x10, size: 0x8, def value: None
   ::System::Security::Cryptography::OidCollection* ___apps;

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AndroidJavaProxy.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AndroidJavaProxy)
 namespace System {
@@ -50,22 +50,22 @@ public:
   /// @brief Field s_JavaLangSystemClass, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_JavaLangSystemClass, put = setStaticF_s_JavaLangSystemClass)) ::UnityEngine::GlobalJavaObjectRef* s_JavaLangSystemClass;
 
-  /// @brief Method Finalize, addr 0x6eba16c, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x6ea13e4, size 0x78, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method GetProxyObject, addr 0x6ebc620, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetProxyObject, addr 0x6ea3898, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::AndroidJavaObject* GetProxyObject();
 
-  /// @brief Method GetRawProxy, addr 0x6ebc4fc, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetRawProxy, addr 0x6ea3774, size 0xbc, virtual false, abstract: false, final false
   inline ::System::IntPtr GetRawProxy();
 
-  /// @brief Method Invoke, addr 0x6eb9de4, size 0x37c, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6ea105c, size 0x37c, virtual true, abstract: false, final false
   inline ::System::IntPtr Invoke(::StringW methodName, ::System::IntPtr javaArgs);
 
-  /// @brief Method Invoke, addr 0x6eba1e4, size 0x94c, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6ea145c, size 0x94c, virtual true, abstract: false, final false
   inline ::UnityEngine::AndroidJavaObject* Invoke(::StringW methodName, ::ArrayW<::System::Object*> args);
 
-  /// @brief Method Invoke, addr 0x6ebb660, size 0x1a8, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6ea28d8, size 0x1a8, virtual true, abstract: false, final false
   inline ::UnityEngine::AndroidJavaObject* Invoke(::StringW methodName, ::ArrayW<::UnityEngine::AndroidJavaObject*> javaArgs);
 
   static inline ::UnityEngine::AndroidJavaProxy* New_ctor(::StringW javaInterface);
@@ -84,27 +84,27 @@ public:
 
   constexpr void __cordl_internal_set_proxyObject(::System::IntPtr value);
 
-  /// @brief Method .ctor, addr 0x6eb9cac, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ea0f24, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::StringW javaInterface);
 
-  /// @brief Method .ctor, addr 0x6eba164, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ea13dc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::AndroidJavaClass* javaInterface);
 
-  /// @brief Method equals, addr 0x6ebc3a0, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method equals, addr 0x6ea3618, size 0x58, virtual true, abstract: false, final false
   inline bool equals(::UnityEngine::AndroidJavaObject* obj);
 
   static inline ::System::IntPtr getStaticF_s_HashCodeMethodID();
 
   static inline ::UnityEngine::GlobalJavaObjectRef* getStaticF_s_JavaLangSystemClass();
 
-  /// @brief Method hashCode, addr 0x6ebc3f8, size 0x104, virtual true, abstract: false, final false
+  /// @brief Method hashCode, addr 0x6ea3670, size 0x104, virtual true, abstract: false, final false
   inline int32_t hashCode();
 
   static inline void setStaticF_s_HashCodeMethodID(::System::IntPtr value);
 
   static inline void setStaticF_s_JavaLangSystemClass(::UnityEngine::GlobalJavaObjectRef* value);
 
-  /// @brief Method toString, addr 0x6ebc5b8, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method toString, addr 0x6ea3830, size 0x68, virtual true, abstract: false, final false
   inline ::StringW toString();
 
 protected:
@@ -122,7 +122,7 @@ public:
   AndroidJavaProxy(AndroidJavaProxy const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20708 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20706 };
 
   /// @brief Field javaInterface, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::AndroidJavaClass* ___javaInterface;

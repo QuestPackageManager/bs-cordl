@@ -11,7 +11,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Type* (*)(::System::Runtime::Serialization::IDataContractSurrogate*, ::System::Type*)>(
     &::System::Runtime::Serialization::DataContractSurrogateCaller::GetDataContractType)> {
   constexpr static std::size_t size = 0xec;
-  constexpr static std::size_t addrs = 0x65bc85c;
+  constexpr static std::size_t addrs = 0x65a3ad4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -26,7 +26,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (*)(::System::Runtime::Serialization::IDataContractSurrogate*, ::System::Object*, ::System::Type*, ::System::Type*)>(
     &::System::Runtime::Serialization::DataContractSurrogateCaller::GetObjectToSerialize)> {
   constexpr static std::size_t size = 0xf4;
-  constexpr static std::size_t addrs = 0x65bc948;
+  constexpr static std::size_t addrs = 0x65a3bc0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (*)(::System::Runtime::Serialization::IDataContractSurrogate*, ::System::Object*, ::System::Type*, ::System::Type*)>(
     &::System::Runtime::Serialization::DataContractSurrogateCaller::GetDeserializedObject)> {
   constexpr static std::size_t size = 0xf4;
-  constexpr static std::size_t addrs = 0x65bca3c;
+  constexpr static std::size_t addrs = 0x65a3cb4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

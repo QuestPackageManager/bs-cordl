@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/ButtonBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -39,16 +39,16 @@ public:
       get = __cordl_internal_get__bindings,
       put = __cordl_internal_set__bindings)) ::System::Collections::Generic::List_1<::System::Tuple_2<::UnityW<::UnityEngine::UI::Button>, ::UnityEngine::Events::UnityAction*>*>* _bindings;
 
-  /// @brief Method AddBinding, addr 0x5cc3d3c, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method AddBinding, addr 0x5cab95c, size 0x160, virtual false, abstract: false, final false
   inline void AddBinding(::UnityEngine::UI::Button* button, ::System::Action* action);
 
-  /// @brief Method AddBindings, addr 0x5cc3ec4, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method AddBindings, addr 0x5cabae4, size 0x13c, virtual false, abstract: false, final false
   inline void AddBindings(::System::Collections::Generic::List_1<::System::Tuple_2<::UnityW<::UnityEngine::UI::Button>, ::System::Action*>*>* bindingData);
 
-  /// @brief Method ClearBindings, addr 0x5cc4000, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method ClearBindings, addr 0x5cabc20, size 0x1f0, virtual false, abstract: false, final false
   inline void ClearBindings();
 
-  /// @brief Method Init, addr 0x5cc3c98, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5cab8b8, size 0x74, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::HMUI::ButtonBinder* New_ctor();
@@ -63,13 +63,13 @@ public:
 
   constexpr void __cordl_internal_set__bindings(::System::Collections::Generic::List_1<::System::Tuple_2<::UnityW<::UnityEngine::UI::Button>, ::UnityEngine::Events::UnityAction*>*>* value);
 
-  /// @brief Method .ctor, addr 0x5cc3c94, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cab8b4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5cc3e9c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cababc, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1<::System::Tuple_2<::UnityW<::UnityEngine::UI::Button>, ::System::Action*>*>* bindingData);
 
-  /// @brief Method .ctor, addr 0x5cc3d0c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cab92c, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UI::Button* button, ::System::Action* action);
 
 protected:
@@ -87,7 +87,7 @@ public:
   ButtonBinder(ButtonBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19619 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19617 };
 
   /// @brief Field _bindings, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::System::Tuple_2<::UnityW<::UnityEngine::UI::Button>, ::UnityEngine::Events::UnityAction*>*>* ____bindings;

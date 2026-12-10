@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/MeshGenerationResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/zzzz__MeshGenerationStatus_def.hpp"
@@ -73,53 +73,53 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::XR::MeshGenerationResult>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::XR::MeshGenerationResult>*();
 
-  /// @brief Method Equals, addr 0x7314754, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x72fb9dc, size 0x94, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x73147e8, size 0x16c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x72fba70, size 0x16c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::XR::MeshGenerationResult other);
 
-  /// @brief Method GetHashCode, addr 0x7314954, size 0x1c4, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x72fbbdc, size 0x1c4, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_Attributes, addr 0x7314728, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Attributes, addr 0x72fb9b0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::MeshVertexAttributes get_Attributes();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_Mesh, addr 0x7314710, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Mesh, addr 0x72fb998, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Mesh> get_Mesh();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_MeshCollider, addr 0x7314718, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MeshCollider, addr 0x72fb9a0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::MeshCollider> get_MeshCollider();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_MeshId, addr 0x7314704, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_MeshId, addr 0x72fb98c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::MeshId get_MeshId();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_Position, addr 0x7314730, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Position, addr 0x72fb9b8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_Position();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_Rotation, addr 0x731473c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Rotation, addr 0x72fb9c4, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion get_Rotation();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_Scale, addr 0x7314748, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Scale, addr 0x72fb9d0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_Scale();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_Status, addr 0x7314720, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Status, addr 0x72fb9a8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::MeshGenerationStatus get_Status();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::XR::MeshGenerationResult>"
@@ -142,7 +142,7 @@ public:
                                  ::UnityEngine::Quaternion _Rotation_k__BackingField, ::UnityEngine::Vector3 _Scale_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22494 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22410 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x58 };

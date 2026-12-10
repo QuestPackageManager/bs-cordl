@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SharedSpatialAnchorErrorHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SharedSpatialAnchorErrorHandler)
 namespace GlobalNamespace {
 struct OVRSpatialAnchor_OperationResult;
@@ -42,27 +42,27 @@ public:
   /// @brief Field cloudPermissionMsg, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_cloudPermissionMsg, put = __cordl_internal_set_cloudPermissionMsg)) ::StringW cloudPermissionMsg;
 
-  /// @brief Method Awake, addr 0x5e87368, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e6e5d4, size 0xa8, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method LogWarning, addr 0x5e8748c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method LogWarning, addr 0x5e6e6f8, size 0xac, virtual false, abstract: false, final false
   inline void LogWarning(::StringW msg);
 
   static inline ::GlobalNamespace::SharedSpatialAnchorErrorHandler* New_ctor();
 
-  /// @brief Method OnAnchorCreate, addr 0x5e87410, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method OnAnchorCreate, addr 0x5e6e67c, size 0x7c, virtual false, abstract: false, final false
   inline void OnAnchorCreate(::GlobalNamespace::OVRSpatialAnchor* _, ::GlobalNamespace::OVRSpatialAnchor_OperationResult result);
 
-  /// @brief Method OnAnchorErase, addr 0x5e876c4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method OnAnchorErase, addr 0x5e6e930, size 0xb4, virtual false, abstract: false, final false
   inline void OnAnchorErase(::GlobalNamespace::OVRSpatialAnchor* anchor, ::GlobalNamespace::OVRSpatialAnchor_OperationResult result);
 
-  /// @brief Method OnAnchorEraseAll, addr 0x5e87654, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method OnAnchorEraseAll, addr 0x5e6e8c0, size 0x70, virtual false, abstract: false, final false
   inline void OnAnchorEraseAll(::GlobalNamespace::OVRSpatialAnchor_OperationResult result);
 
-  /// @brief Method OnAnchorShare, addr 0x5e87538, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method OnAnchorShare, addr 0x5e6e7a4, size 0x7c, virtual false, abstract: false, final false
   inline void OnAnchorShare(::System::Collections::Generic::List_1<::UnityW<::GlobalNamespace::OVRSpatialAnchor>>* _, ::GlobalNamespace::OVRSpatialAnchor_OperationResult result);
 
-  /// @brief Method OnSharedSpatialAnchorLoad, addr 0x5e875b4, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method OnSharedSpatialAnchorLoad, addr 0x5e6e820, size 0xa0, virtual false, abstract: false, final false
   inline void OnSharedSpatialAnchorLoad(::System::Collections::Generic::List_1<::UnityW<::GlobalNamespace::OVRSpatialAnchor>>* loadedAnchors,
                                         ::GlobalNamespace::OVRSpatialAnchor_OperationResult result);
 
@@ -84,7 +84,7 @@ public:
 
   constexpr void __cordl_internal_set_cloudPermissionMsg(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5e87778, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e6e9e4, size 0x50, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -102,7 +102,7 @@ public:
   SharedSpatialAnchorErrorHandler(SharedSpatialAnchorErrorHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22130 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22046 };
 
   /// [Tooltip("Disables the message alerts in headset.")]
   /// @brief Field DisableRuntimeGUIAlerts, offset: 0x20, size: 0x1, def value: None

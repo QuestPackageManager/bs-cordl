@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/Switch.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/zzzz__ButtonWithIcon_def.hpp"
@@ -48,16 +48,16 @@ public:
 
   static inline ::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Switch* New_ctor();
 
-  /// @brief Method OnStateChanged, addr 0x5eb2744, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method OnStateChanged, addr 0x5e999b0, size 0x5c, virtual false, abstract: false, final false
   inline void OnStateChanged();
 
-  /// @brief Method SetToggleIcons, addr 0x5eb27f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetToggleIcons, addr 0x5e99a60, size 0x8, virtual false, abstract: false, final false
   inline void SetToggleIcons(::UnityEngine::Texture2D* onState, ::UnityEngine::Texture2D* offState);
 
-  /// @brief Method Start, addr 0x5eb27b0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e99a1c, size 0x44, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method UpdateIcon, addr 0x5eb27fc, size 0x16c, virtual true, abstract: false, final false
+  /// @brief Method UpdateIcon, addr 0x5e99a68, size 0x16c, virtual true, abstract: false, final false
   inline void UpdateIcon();
 
   constexpr ::System::Action_1<bool>* const& __cordl_internal_get__StateChanged_k__BackingField() const;
@@ -84,29 +84,29 @@ public:
 
   constexpr void __cordl_internal_set__toggleIconOn(::UnityW<::UnityEngine::Texture2D> value);
 
-  /// @brief Method .ctor, addr 0x5eb2968, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e99bd4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_State, addr 0x5eb265c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method get_State, addr 0x5e998c8, size 0xac, virtual false, abstract: false, final false
   inline bool get_State();
 
   /// [CompilerGenerated]
-  /// @brief Method get_StateChanged, addr 0x5eb27a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_StateChanged, addr 0x5e99a0c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Action_1<bool>* get_StateChanged();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Tweak, addr 0x5eb264c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Tweak, addr 0x5e998b8, size 0x8, virtual false, abstract: false, final false
   inline ::Meta::XR::ImmersiveDebugger::Manager::Tweak* get_Tweak();
 
-  /// @brief Method set_State, addr 0x5eb2708, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method set_State, addr 0x5e99974, size 0x3c, virtual false, abstract: false, final false
   inline void set_State(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_StateChanged, addr 0x5eb27a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_StateChanged, addr 0x5e99a14, size 0x8, virtual false, abstract: false, final false
   inline void set_StateChanged(::System::Action_1<bool>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Tweak, addr 0x5eb2654, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Tweak, addr 0x5e998c0, size 0x8, virtual false, abstract: false, final false
   inline void set_Tweak(::Meta::XR::ImmersiveDebugger::Manager::Tweak* value);
 
 protected:
@@ -124,7 +124,7 @@ public:
   Switch(Switch const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18982 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18980 };
 
   /// @brief Field _toggleIconOn, offset: 0xa8, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Texture2D> ____toggleIconOn;

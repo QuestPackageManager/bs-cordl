@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/MarkerPacket.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__ContainedPacket_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MarkerPacket)
 namespace Org::BouncyCastle::Bcpg {
@@ -30,7 +30,7 @@ public:
   /// @brief Field marker, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_marker, put = __cordl_internal_set_marker)) ::ArrayW<uint8_t> marker;
 
-  /// @brief Method Encode, addr 0x394e87c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x3939094, size 0x20, virtual true, abstract: false, final false
   inline void Encode(::Org::BouncyCastle::Bcpg::BcpgOutputStream* bcpgOut);
 
   static inline ::Org::BouncyCastle::Bcpg::MarkerPacket* New_ctor(::Org::BouncyCastle::Bcpg::BcpgInputStream* bcpgIn);
@@ -41,7 +41,7 @@ public:
 
   constexpr void __cordl_internal_set_marker(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x394b7f8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3936010, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::BcpgInputStream* bcpgIn);
 
 protected:

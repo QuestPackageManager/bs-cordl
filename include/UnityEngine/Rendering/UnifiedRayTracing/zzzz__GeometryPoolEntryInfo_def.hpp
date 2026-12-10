@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UnifiedRayTracing/GeometryPoolEntryInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -20,7 +20,7 @@ namespace UnityEngine::Rendering::UnifiedRayTracing {
 struct CORDL_TYPE GeometryPoolEntryInfo {
 public:
   // Declarations
-  /// @brief Method NewDefault, addr 0x6e40c04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method NewDefault, addr 0x6e27e7c, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::UnifiedRayTracing::GeometryPoolEntryInfo NewDefault();
 
   // Ctor Parameters []
@@ -32,7 +32,7 @@ public:
   constexpr GeometryPoolEntryInfo(bool valid, uint32_t refCount) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20519 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20517 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

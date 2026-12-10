@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/JsonNameTable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(JsonNameTable)
 // Forward declare root types
@@ -28,7 +28,7 @@ public:
 
   static inline ::Newtonsoft::Json::JsonNameTable* New_ctor();
 
-  /// @brief Method .ctor, addr 0x61293cc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6110638, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -46,7 +46,7 @@ public:
   JsonNameTable(JsonNameTable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13503 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13501 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

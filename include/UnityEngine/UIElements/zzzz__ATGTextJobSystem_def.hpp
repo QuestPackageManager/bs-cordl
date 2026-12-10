@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ATGTextJobSystem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/InteropServices/zzzz__GCHandle_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "Unity/Profiling/zzzz__ProfilerMarker_def.hpp"
 #include "UnityEngine/UIElements/zzzz__MeshGenerationNode_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TempMeshAllocator_def.hpp"
-#include "beatsaber-hook/shared/valuew.hpp"
+#include "beatsaber-hook/valuew.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -159,7 +159,7 @@ public:
   __declspec(property(get = __cordl_internal_get_vertices,
                       put = __cordl_internal_set_vertices)) ::System::Collections::Generic::List_1<::Unity::Collections::NativeSlice_1<::UnityEngine::UIElements::Vertex>>* vertices;
 
-  /// @brief Method Clear, addr 0x7162bfc, size 0x408, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x7149e80, size 0x408, virtual false, abstract: false, final false
   inline void Clear();
 
   static inline ::UnityEngine::UIElements::ATGTextJobSystem_ManagedJobData* New_ctor();
@@ -244,7 +244,7 @@ public:
 
   constexpr void __cordl_internal_set_vertices(::System::Collections::Generic::List_1<::Unity::Collections::NativeSlice_1<::UnityEngine::UIElements::Vertex>>* value);
 
-  /// @brief Method .ctor, addr 0x7163004, size 0x290, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x714a288, size 0x290, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -345,7 +345,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobFor"
   constexpr operator ::Unity::Jobs::IJobFor*();
 
-  /// @brief Method Execute, addr 0x7163294, size 0x118, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x714a518, size 0x118, virtual true, abstract: false, final true
   inline void Execute(int32_t index);
 
   /// @brief Convert to "::Unity::Jobs::IJobFor"
@@ -385,7 +385,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobFor"
   constexpr operator ::Unity::Jobs::IJobFor*();
 
-  /// @brief Method Execute, addr 0x716070c, size 0x2bc, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x7147990, size 0x2bc, virtual true, abstract: false, final true
   inline void Execute(int32_t index);
 
   /// @brief Convert to "::Unity::Jobs::IJobFor"
@@ -432,7 +432,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobFor"
   constexpr operator ::Unity::Jobs::IJobFor*();
 
-  /// @brief Method Execute, addr 0x71633ac, size 0x1ec, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x714a630, size 0x1ec, virtual true, abstract: false, final true
   inline void Execute(int32_t index);
 
   /// @brief Convert to "::Unity::Jobs::IJobFor"
@@ -482,19 +482,19 @@ public:
 
   static inline ::UnityEngine::UIElements::ATGTextJobSystem___c* New_ctor();
 
-  /// @brief Method <.cctor>b__26_0, addr 0x71635f0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__26_0, addr 0x714a874, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::ATGTextJobSystem_ManagedJobData* __cctor_b__26_0();
 
-  /// @brief Method <.cctor>b__26_1, addr 0x7163644, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__26_1, addr 0x714a8c8, size 0x14, virtual false, abstract: false, final false
   inline void __cctor_b__26_1(::UnityEngine::UIElements::ATGTextJobSystem_ManagedJobData* inst);
 
-  /// @brief Method <.cctor>b__26_2, addr 0x7163658, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__26_2, addr 0x714a8dc, size 0x94, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<int32_t, ::System::Collections::Generic::HashSet_1<uint32_t>*>* __cctor_b__26_2();
 
-  /// @brief Method <.cctor>b__26_3, addr 0x71636ec, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__26_3, addr 0x714a970, size 0x14c, virtual false, abstract: false, final false
   inline void __cctor_b__26_3(::System::Collections::Generic::Dictionary_2<int32_t, ::System::Collections::Generic::HashSet_1<uint32_t>*>* dict);
 
-  /// @brief Method .ctor, addr 0x71635ec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x714a870, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::ATGTextJobSystem___c* getStaticF___9();
@@ -589,10 +589,10 @@ public:
   /// @brief Field textJobDatasHandle, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_textJobDatasHandle, put = __cordl_internal_set_textJobDatasHandle)) ::System::Runtime::InteropServices::GCHandle textJobDatasHandle;
 
-  /// @brief Method AddDrawEntries, addr 0x7161268, size 0x3c4, virtual false, abstract: false, final false
+  /// @brief Method AddDrawEntries, addr 0x71484ec, size 0x3c4, virtual false, abstract: false, final false
   inline void AddDrawEntries(Il2CppObject* mgc, ::System::Object* _);
 
-  /// @brief Method ConvertMeshInfoToUIRVertex, addr 0x71619e4, size 0xe48, virtual false, abstract: false, final false
+  /// @brief Method ConvertMeshInfoToUIRVertex, addr 0x7148c68, size 0xe48, virtual false, abstract: false, final false
   static inline void ConvertMeshInfoToUIRVertex(
       ::System::Span_1<::UnityEngine::TextCore::Text::ATGMeshInfo> meshInfos, ::UnityEngine::UIElements::TempMeshAllocator alloc, ::UnityEngine::UIElements::TextElement* visualElement,
       ::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<int32_t>*>*>* textElementIndicesByMesh,
@@ -601,21 +601,21 @@ public:
       ::by_ref<::System::Collections::Generic::List_1<::Unity::Collections::NativeSlice_1<uint16_t>>*> indicesArray,
       ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::TextCore::LowLevel::GlyphRenderMode>*> renderModes, ::by_ref<::System::Collections::Generic::List_1<float_t>*> sdfScales);
 
-  /// @brief Method GenerateText, addr 0x7160314, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method GenerateText, addr 0x7147598, size 0x1b8, virtual false, abstract: false, final false
   inline void GenerateText(Il2CppObject* mgc, ::UnityEngine::UIElements::TextElement* textElement);
 
-  /// @brief Method GenerateTextJobified, addr 0x71604cc, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method GenerateTextJobified, addr 0x7147750, size 0x240, virtual false, abstract: false, final false
   inline void GenerateTextJobified(Il2CppObject* mgc, ::System::Object* _);
 
   static inline ::UnityEngine::UIElements::ATGTextJobSystem* New_ctor();
 
-  /// @brief Method PopulateGlyphs, addr 0x71609c8, size 0x8a0, virtual false, abstract: false, final false
+  /// @brief Method PopulateGlyphs, addr 0x7147c4c, size 0x8a0, virtual false, abstract: false, final false
   inline void PopulateGlyphs(Il2CppObject* mgc, ::System::Object* _);
 
-  /// @brief Method PrepareShapingBeforeLayout, addr 0x715fd68, size 0x538, virtual false, abstract: false, final false
+  /// @brief Method PrepareShapingBeforeLayout, addr 0x7146fec, size 0x538, virtual false, abstract: false, final false
   inline void PrepareShapingBeforeLayout(::UnityEngine::UIElements::BaseVisualElementPanel* panel);
 
-  /// @brief Method PrepareTextElementForJobsOnMainThread, addr 0x715fc30, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method PrepareTextElementForJobsOnMainThread, addr 0x7146eb4, size 0x138, virtual false, abstract: false, final false
   static inline bool PrepareTextElementForJobsOnMainThread(::UnityEngine::UIElements::TextElement* textElement);
 
   constexpr bool const& __cordl_internal_get_hasPendingTextWork() const;
@@ -660,7 +660,7 @@ public:
 
   constexpr void __cordl_internal_set_textJobDatasHandle(::System::Runtime::InteropServices::GCHandle value);
 
-  /// @brief Method .ctor, addr 0x715fab4, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7146d38, size 0x17c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_k_ATGTextJobMarker();

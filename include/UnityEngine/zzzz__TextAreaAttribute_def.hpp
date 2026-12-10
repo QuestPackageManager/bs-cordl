@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextAreaAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__PropertyAttribute_def.hpp"
@@ -43,10 +43,10 @@ public:
 
   constexpr void __cordl_internal_set_minLines(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6f6ffd8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f57250, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6f6ffe8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f57260, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t minLines, int32_t maxLines);
 
 protected:
@@ -64,7 +64,7 @@ public:
   TextAreaAttribute(TextAreaAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9877 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9875 };
 
   /// @brief Field minLines, offset: 0x18, size: 0x4, def value: None
   int32_t ___minLines;

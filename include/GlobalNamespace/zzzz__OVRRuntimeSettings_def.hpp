@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRRuntimeSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRHandSkeletonVersion_def.hpp"
 #include "GlobalNamespace/zzzz__OVRManager_def.hpp"
 #include "GlobalNamespace/zzzz__OVRPlugin_def.hpp"
 #include "GlobalNamespace/zzzz__OVRRuntimeAssetsBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OVRRuntimeSettings)
 namespace GlobalNamespace {
 struct OVRHandSkeletonVersion;
@@ -76,10 +76,10 @@ public:
   /// @brief Field telemetryProjectGuid, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_telemetryProjectGuid, put = __cordl_internal_set_telemetryProjectGuid)) ::StringW telemetryProjectGuid;
 
-  /// @brief Method GetRuntimeSettings, addr 0x631690c, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method GetRuntimeSettings, addr 0x62fdb78, size 0x174, virtual false, abstract: false, final false
   static inline ::UnityW<::GlobalNamespace::OVRRuntimeSettings> GetRuntimeSettings();
 
-  /// @brief Method HandleSettingsCreated, addr 0x6316b7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleSettingsCreated, addr 0x62fdde8, size 0x4, virtual false, abstract: false, final false
   static inline void HandleSettingsCreated(::GlobalNamespace::OVRRuntimeSettings* settings);
 
   static inline ::GlobalNamespace::OVRRuntimeSettings* New_ctor();
@@ -132,57 +132,57 @@ public:
 
   constexpr void __cordl_internal_set_telemetryProjectGuid(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6316b80, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62fddec, size 0x70, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::OVRHandSkeletonVersion getStaticF_NewProjectDefaultSkeletonVersion();
 
   static inline ::UnityW<::GlobalNamespace::OVRRuntimeSettings> getStaticF__instance();
 
-  /// @brief Method get_BodyTrackingFidelity, addr 0x6316b5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BodyTrackingFidelity, addr 0x62fddc8, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPlugin_BodyTrackingFidelity2 get_BodyTrackingFidelity();
 
-  /// @brief Method get_BodyTrackingJointSet, addr 0x6316b6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BodyTrackingJointSet, addr 0x62fddd8, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPlugin_BodyJointSet get_BodyTrackingJointSet();
 
-  /// @brief Method get_EnableFaceTrackingVisemesOutput, addr 0x6316aa0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_EnableFaceTrackingVisemesOutput, addr 0x62fdd0c, size 0x8, virtual false, abstract: false, final false
   inline bool get_EnableFaceTrackingVisemesOutput();
 
-  /// @brief Method get_HandSkeletonVersion, addr 0x6316858, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HandSkeletonVersion, addr 0x62fdac4, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRHandSkeletonVersion get_HandSkeletonVersion();
 
-  /// @brief Method get_Instance, addr 0x6316868, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_Instance, addr 0x62fdad4, size 0xa4, virtual false, abstract: false, final false
   static inline ::UnityW<::GlobalNamespace::OVRRuntimeSettings> get_Instance();
 
-  /// @brief Method get_RequestsAudioFaceTracking, addr 0x6316a90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RequestsAudioFaceTracking, addr 0x62fdcfc, size 0x8, virtual false, abstract: false, final false
   inline bool get_RequestsAudioFaceTracking();
 
-  /// @brief Method get_RequestsVisualFaceTracking, addr 0x6316a80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RequestsVisualFaceTracking, addr 0x62fdcec, size 0x8, virtual false, abstract: false, final false
   inline bool get_RequestsVisualFaceTracking();
 
-  /// @brief Method get_TelemetryProjectGuid, addr 0x6316b18, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_TelemetryProjectGuid, addr 0x62fdd84, size 0x44, virtual false, abstract: false, final false
   inline ::StringW get_TelemetryProjectGuid();
 
   static inline void setStaticF_NewProjectDefaultSkeletonVersion(::GlobalNamespace::OVRHandSkeletonVersion value);
 
   static inline void setStaticF__instance(::UnityW<::GlobalNamespace::OVRRuntimeSettings> value);
 
-  /// @brief Method set_BodyTrackingFidelity, addr 0x6316b64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BodyTrackingFidelity, addr 0x62fddd0, size 0x8, virtual false, abstract: false, final false
   inline void set_BodyTrackingFidelity(::GlobalNamespace::OVRPlugin_BodyTrackingFidelity2 value);
 
-  /// @brief Method set_BodyTrackingJointSet, addr 0x6316b74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BodyTrackingJointSet, addr 0x62fdde0, size 0x8, virtual false, abstract: false, final false
   inline void set_BodyTrackingJointSet(::GlobalNamespace::OVRPlugin_BodyJointSet value);
 
-  /// @brief Method set_EnableFaceTrackingVisemesOutput, addr 0x6316aa8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_EnableFaceTrackingVisemesOutput, addr 0x62fdd14, size 0x70, virtual false, abstract: false, final false
   inline void set_EnableFaceTrackingVisemesOutput(bool value);
 
-  /// @brief Method set_HandSkeletonVersion, addr 0x6316860, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_HandSkeletonVersion, addr 0x62fdacc, size 0x8, virtual false, abstract: false, final false
   inline void set_HandSkeletonVersion(::GlobalNamespace::OVRHandSkeletonVersion value);
 
-  /// @brief Method set_RequestsAudioFaceTracking, addr 0x6316a98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RequestsAudioFaceTracking, addr 0x62fdd04, size 0x8, virtual false, abstract: false, final false
   inline void set_RequestsAudioFaceTracking(bool value);
 
-  /// @brief Method set_RequestsVisualFaceTracking, addr 0x6316a88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RequestsVisualFaceTracking, addr 0x62fdcf4, size 0x8, virtual false, abstract: false, final false
   inline void set_RequestsVisualFaceTracking(bool value);
 
 protected:
@@ -200,7 +200,7 @@ public:
   OVRRuntimeSettings(OVRRuntimeSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7779 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7777 };
 
   /// @brief Field _assetName offset 0xffffffff size 0x8
   static constexpr ::ConstString _assetName{ u"OculusRuntimeSettings" };

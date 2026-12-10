@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Scripting/APIUpdating/MovedFromAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
 #include "UnityEngine/Scripting/APIUpdating/zzzz__MovedFromAttributeData_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MovedFromAttribute)
 // Forward declare root types
 namespace UnityEngine::Scripting::APIUpdating {
@@ -35,10 +35,10 @@ public:
 
   constexpr void __cordl_internal_set_data(::UnityEngine::Scripting::APIUpdating::MovedFromAttributeData value);
 
-  /// @brief Method .ctor, addr 0x6f982fc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f7f580, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(bool autoUpdateAPI, ::StringW sourceNamespace, ::StringW sourceAssembly, ::StringW sourceClassName);
 
-  /// @brief Method .ctor, addr 0x6f98330, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f7f5b4, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW sourceNamespace);
 
 protected:
@@ -56,7 +56,7 @@ public:
   MovedFromAttribute(MovedFromAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10082 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10080 };
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
   /// @brief Field data, offset: 0x10, size: 0x20, def value: None

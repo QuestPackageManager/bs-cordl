@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/CullContextData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
@@ -36,18 +36,18 @@ public:
   /// @brief Field m_RenderContext, offset 0x10, size 0x10
   __declspec(property(get = __cordl_internal_get_m_RenderContext, put = __cordl_internal_set_m_RenderContext)) ::System::Nullable_1<::UnityEngine::Rendering::ScriptableRenderContext> m_RenderContext;
 
-  /// @brief Method Cull, addr 0x6c2fa34, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method Cull, addr 0x6c16cac, size 0xf0, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::CullingResults Cull(::by_ref<::UnityEngine::Rendering::ScriptableCullingParameters> parameters);
 
-  /// @brief Method CullShadowCasters, addr 0x6c2fb24, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method CullShadowCasters, addr 0x6c16d9c, size 0x118, virtual false, abstract: false, final false
   inline void CullShadowCasters(::UnityEngine::Rendering::CullingResults cullingResults, ::UnityEngine::Rendering::ShadowCastersCullingInfos shadowCastersCullingInfos);
 
   static inline ::UnityEngine::Rendering::Universal::CullContextData* New_ctor();
 
-  /// @brief Method Reset, addr 0x6c2f9c8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x6c16c40, size 0x8, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SetRenderContext, addr 0x6c2f9d0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method SetRenderContext, addr 0x6c16c48, size 0x64, virtual false, abstract: false, final false
   inline void SetRenderContext(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::ScriptableRenderContext const> renderContext);
 
   constexpr ::System::Nullable_1<::UnityEngine::Rendering::ScriptableRenderContext> const& __cordl_internal_get_m_RenderContext() const;
@@ -56,7 +56,7 @@ public:
 
   constexpr void __cordl_internal_set_m_RenderContext(::System::Nullable_1<::UnityEngine::Rendering::ScriptableRenderContext> value);
 
-  /// @brief Method .ctor, addr 0x6c2fc3c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c16eb4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -74,7 +74,7 @@ public:
   CullContextData(CullContextData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9277 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9275 };
 
   /// @brief Field m_RenderContext, offset: 0x10, size: 0x10, def value: None
   ::System::Nullable_1<::UnityEngine::Rendering::ScriptableRenderContext> ___m_RenderContext;

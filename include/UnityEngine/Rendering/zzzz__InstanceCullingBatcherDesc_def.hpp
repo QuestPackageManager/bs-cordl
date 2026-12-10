@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/InstanceCullingBatcherDesc.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -22,7 +22,7 @@ namespace UnityEngine::Rendering {
 struct CORDL_TYPE InstanceCullingBatcherDesc {
 public:
   // Declarations
-  /// @brief Method NewDefault, addr 0x6c8ca74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method NewDefault, addr 0x6c73cec, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::InstanceCullingBatcherDesc NewDefault();
 
   // Ctor Parameters []
@@ -33,7 +33,7 @@ public:
   constexpr InstanceCullingBatcherDesc(::UnityEngine::Rendering::OnCullingCompleteCallback* onCompleteCallback) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18224 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18222 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

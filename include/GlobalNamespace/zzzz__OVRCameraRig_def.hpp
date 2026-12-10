@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRCameraRig.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Matrix4x4_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OVRCameraRig)
 namespace System {
 template <typename T> class Action_1;
@@ -208,45 +208,45 @@ public:
   /// @brief Field usePerEyeCameras, offset 0xa8, size 0x1
   __declspec(property(get = __cordl_internal_get_usePerEyeCameras, put = __cordl_internal_set_usePerEyeCameras)) bool usePerEyeCameras;
 
-  /// @brief Method Awake, addr 0x626ff38, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method Awake, addr 0x62571a4, size 0x18, virtual true, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method CheckForAnchorsInParent, addr 0x62727c8, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method CheckForAnchorsInParent, addr 0x6259a34, size 0xe8, virtual false, abstract: false, final false
   inline void CheckForAnchorsInParent();
 
-  /// @brief Method CheckForTrackingSpaceChangesAndRaiseEvent, addr 0x6271728, size 0x158, virtual true, abstract: false, final false
+  /// @brief Method CheckForTrackingSpaceChangesAndRaiseEvent, addr 0x6258994, size 0x158, virtual true, abstract: false, final false
   inline void CheckForTrackingSpaceChangesAndRaiseEvent();
 
-  /// @brief Method ComputeTrackReferenceMatrix, addr 0x62724e8, size 0x2e0, virtual true, abstract: false, final false
+  /// @brief Method ComputeTrackReferenceMatrix, addr 0x6259754, size 0x2e0, virtual true, abstract: false, final false
   inline ::UnityEngine::Matrix4x4 ComputeTrackReferenceMatrix();
 
-  /// @brief Method ConfigureAnchor, addr 0x6272278, size 0x270, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAnchor, addr 0x62594e4, size 0x270, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> ConfigureAnchor(::UnityEngine::Transform* root, ::StringW name);
 
-  /// @brief Method EnsureGameObjectIntegrity, addr 0x62718a0, size 0x9d8, virtual true, abstract: false, final false
+  /// @brief Method EnsureGameObjectIntegrity, addr 0x6258b0c, size 0x9d8, virtual true, abstract: false, final false
   inline void EnsureGameObjectIntegrity();
 
-  /// @brief Method FixedUpdate, addr 0x6270038, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method FixedUpdate, addr 0x62572a4, size 0x20, virtual true, abstract: false, final false
   inline void FixedUpdate();
 
   static inline ::GlobalNamespace::OVRCameraRig* New_ctor();
 
-  /// @brief Method OnBeforeRenderCallback, addr 0x627163c, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method OnBeforeRenderCallback, addr 0x62588a8, size 0xec, virtual true, abstract: false, final false
   inline void OnBeforeRenderCallback();
 
-  /// @brief Method OnDestroy, addr 0x627007c, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x62572e8, size 0xd8, virtual true, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method RaiseUpdatedAnchorsEvent, addr 0x6271880, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method RaiseUpdatedAnchorsEvent, addr 0x6258aec, size 0x20, virtual true, abstract: false, final false
   inline void RaiseUpdatedAnchorsEvent();
 
-  /// @brief Method Start, addr 0x626ff50, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method Start, addr 0x62571bc, size 0xe8, virtual true, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x6270058, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x62572c4, size 0x24, virtual true, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateAnchors, addr 0x6270154, size 0x1380, virtual true, abstract: false, final false
+  /// @brief Method UpdateAnchors, addr 0x62573c0, size 0x1380, virtual true, abstract: false, final false
   inline void UpdateAnchors(bool updateEyeAnchors, bool updateHandAnchors);
 
   /// [CompilerGenerated]
@@ -495,149 +495,149 @@ public:
 
   constexpr void __cordl_internal_set_usePerEyeCameras(bool value);
 
-  /// @brief Method .ctor, addr 0x62728b0, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6259b1c, size 0x1f4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_TrackingSpaceChanged, addr 0x626fdb8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_TrackingSpaceChanged, addr 0x6257024, size 0xc0, virtual false, abstract: false, final false
   inline void add_TrackingSpaceChanged(::System::Action_1<::UnityW<::UnityEngine::Transform>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_UpdatedAnchors, addr 0x626fc38, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_UpdatedAnchors, addr 0x6256ea4, size 0xc0, virtual false, abstract: false, final false
   inline void add_UpdatedAnchors(::System::Action_1<::UnityW<::GlobalNamespace::OVRCameraRig>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_centerEyeAnchor, addr 0x626fb68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_centerEyeAnchor, addr 0x6256dd4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_centerEyeAnchor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_leftControllerAnchor, addr 0x626fc08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftControllerAnchor, addr 0x6256e74, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_leftControllerAnchor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_leftControllerInHandAnchor, addr 0x626fbc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftControllerInHandAnchor, addr 0x6256e34, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_leftControllerInHandAnchor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_leftEyeAnchor, addr 0x626fb58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftEyeAnchor, addr 0x6256dc4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_leftEyeAnchor();
 
-  /// @brief Method get_leftEyeCamera, addr 0x626fb10, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_leftEyeCamera, addr 0x6256d7c, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Camera> get_leftEyeCamera();
 
   /// [CompilerGenerated]
-  /// @brief Method get_leftHandAnchor, addr 0x626fb88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftHandAnchor, addr 0x6256df4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_leftHandAnchor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_leftHandAnchorDetached, addr 0x626fba8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftHandAnchorDetached, addr 0x6256e14, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_leftHandAnchorDetached();
 
   /// [CompilerGenerated]
-  /// @brief Method get_leftHandOnControllerAnchor, addr 0x626fbd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftHandOnControllerAnchor, addr 0x6256e44, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_leftHandOnControllerAnchor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_rightControllerAnchor, addr 0x626fc18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightControllerAnchor, addr 0x6256e84, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_rightControllerAnchor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_rightControllerInHandAnchor, addr 0x626fbe8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightControllerInHandAnchor, addr 0x6256e54, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_rightControllerInHandAnchor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_rightEyeAnchor, addr 0x626fb78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightEyeAnchor, addr 0x6256de4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_rightEyeAnchor();
 
-  /// @brief Method get_rightEyeCamera, addr 0x626fb2c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_rightEyeCamera, addr 0x6256d98, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Camera> get_rightEyeCamera();
 
   /// [CompilerGenerated]
-  /// @brief Method get_rightHandAnchor, addr 0x626fb98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightHandAnchor, addr 0x6256e04, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_rightHandAnchor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_rightHandAnchorDetached, addr 0x626fbb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightHandAnchorDetached, addr 0x6256e24, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_rightHandAnchorDetached();
 
   /// [CompilerGenerated]
-  /// @brief Method get_rightHandOnControllerAnchor, addr 0x626fbf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightHandOnControllerAnchor, addr 0x6256e64, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_rightHandOnControllerAnchor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_trackerAnchor, addr 0x626fc28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_trackerAnchor, addr 0x6256e94, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_trackerAnchor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_trackingSpace, addr 0x626fb48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_trackingSpace, addr 0x6256db4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_trackingSpace();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_TrackingSpaceChanged, addr 0x626fe78, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_TrackingSpaceChanged, addr 0x62570e4, size 0xc0, virtual false, abstract: false, final false
   inline void remove_TrackingSpaceChanged(::System::Action_1<::UnityW<::UnityEngine::Transform>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_UpdatedAnchors, addr 0x626fcf8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_UpdatedAnchors, addr 0x6256f64, size 0xc0, virtual false, abstract: false, final false
   inline void remove_UpdatedAnchors(::System::Action_1<::UnityW<::GlobalNamespace::OVRCameraRig>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_centerEyeAnchor, addr 0x626fb70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_centerEyeAnchor, addr 0x6256ddc, size 0x8, virtual false, abstract: false, final false
   inline void set_centerEyeAnchor(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_leftControllerAnchor, addr 0x626fc10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_leftControllerAnchor, addr 0x6256e7c, size 0x8, virtual false, abstract: false, final false
   inline void set_leftControllerAnchor(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_leftControllerInHandAnchor, addr 0x626fbd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_leftControllerInHandAnchor, addr 0x6256e3c, size 0x8, virtual false, abstract: false, final false
   inline void set_leftControllerInHandAnchor(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_leftEyeAnchor, addr 0x626fb60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_leftEyeAnchor, addr 0x6256dcc, size 0x8, virtual false, abstract: false, final false
   inline void set_leftEyeAnchor(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_leftHandAnchor, addr 0x626fb90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_leftHandAnchor, addr 0x6256dfc, size 0x8, virtual false, abstract: false, final false
   inline void set_leftHandAnchor(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_leftHandAnchorDetached, addr 0x626fbb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_leftHandAnchorDetached, addr 0x6256e1c, size 0x8, virtual false, abstract: false, final false
   inline void set_leftHandAnchorDetached(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_leftHandOnControllerAnchor, addr 0x626fbe0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_leftHandOnControllerAnchor, addr 0x6256e4c, size 0x8, virtual false, abstract: false, final false
   inline void set_leftHandOnControllerAnchor(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_rightControllerAnchor, addr 0x626fc20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rightControllerAnchor, addr 0x6256e8c, size 0x8, virtual false, abstract: false, final false
   inline void set_rightControllerAnchor(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_rightControllerInHandAnchor, addr 0x626fbf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rightControllerInHandAnchor, addr 0x6256e5c, size 0x8, virtual false, abstract: false, final false
   inline void set_rightControllerInHandAnchor(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_rightEyeAnchor, addr 0x626fb80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rightEyeAnchor, addr 0x6256dec, size 0x8, virtual false, abstract: false, final false
   inline void set_rightEyeAnchor(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_rightHandAnchor, addr 0x626fba0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rightHandAnchor, addr 0x6256e0c, size 0x8, virtual false, abstract: false, final false
   inline void set_rightHandAnchor(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_rightHandAnchorDetached, addr 0x626fbc0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rightHandAnchorDetached, addr 0x6256e2c, size 0x8, virtual false, abstract: false, final false
   inline void set_rightHandAnchorDetached(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_rightHandOnControllerAnchor, addr 0x626fc00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rightHandOnControllerAnchor, addr 0x6256e6c, size 0x8, virtual false, abstract: false, final false
   inline void set_rightHandOnControllerAnchor(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_trackerAnchor, addr 0x626fc30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_trackerAnchor, addr 0x6256e9c, size 0x8, virtual false, abstract: false, final false
   inline void set_trackerAnchor(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_trackingSpace, addr 0x626fb50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_trackingSpace, addr 0x6256dbc, size 0x8, virtual false, abstract: false, final false
   inline void set_trackingSpace(::UnityEngine::Transform* value);
 
 protected:
@@ -655,7 +655,7 @@ public:
   OVRCameraRig(OVRCameraRig const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7253 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7251 };
 
   /// [CompilerGenerated]
   /// @brief Field <trackingSpace>k__BackingField, offset: 0x20, size: 0x8, def value: None

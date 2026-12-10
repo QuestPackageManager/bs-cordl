@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/ParsingInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__DateTimeParse_def.hpp"
@@ -27,7 +27,7 @@ namespace System {
 struct CORDL_TYPE ParsingInfo {
 public:
   // Declarations
-  /// @brief Method Init, addr 0x6096170, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x607d3dc, size 0xc, virtual false, abstract: false, final false
   inline void Init();
 
   // Ctor Parameters []

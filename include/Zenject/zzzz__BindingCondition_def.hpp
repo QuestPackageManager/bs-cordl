@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/BindingCondition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -34,18 +34,18 @@ namespace Zenject {
 class CORDL_TYPE BindingCondition : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x7352270, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x73394f8, size 0x20, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::Zenject::InjectContext* c, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x7352290, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x7339518, size 0x24, virtual true, abstract: false, final false
   inline bool EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x735225c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x73394e4, size 0x14, virtual true, abstract: false, final false
   inline bool Invoke(::Zenject::InjectContext* c);
 
   static inline ::Zenject::BindingCondition* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x7352118, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x73393a0, size 0x144, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -63,7 +63,7 @@ public:
   BindingCondition(BindingCondition const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15536 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15534 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

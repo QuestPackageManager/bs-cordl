@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NoteDebrisPoolInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__ScriptableObjectInstaller_def.hpp"
@@ -51,7 +51,7 @@ public:
   __declspec(property(get = __cordl_internal_get__noteDebrisHDConditionVariable, put = __cordl_internal_set__noteDebrisHDConditionVariable)) ::UnityW<::GlobalNamespace::BoolSO>
       _noteDebrisHDConditionVariable;
 
-  /// @brief Method InstallBindings, addr 0x5e57da4, size 0x208, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x5e3f010, size 0x208, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::NoteDebrisPoolInstaller* New_ctor();
@@ -98,7 +98,7 @@ public:
 
   constexpr void __cordl_internal_set__noteDebrisHDConditionVariable(::UnityW<::GlobalNamespace::BoolSO> value);
 
-  /// @brief Method .ctor, addr 0x5e57fac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e3f218, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

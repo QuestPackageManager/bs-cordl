@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/ProxyController_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -70,7 +70,7 @@ public:
   ProxyController_1(ProxyController_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18988 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18986 };
 
   /// [CompilerGenerated]
   /// @brief Field <Target>k__BackingField, offset: 0x10, size: 0x8, def value: None

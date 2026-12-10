@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TubeLightTrack.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Timeline/zzzz__TrackAsset_def.hpp"
@@ -24,7 +24,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::TubeLightTrack* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d5f470, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d46d30, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

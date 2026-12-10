@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/AddInstruction_AddUInt64.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__AddInstruction_def.hpp"
@@ -25,10 +25,10 @@ public:
   // Declarations
   static inline ::GlobalNamespace::AddInstruction_AddUInt64* New_ctor();
 
-  /// @brief Method Run, addr 0x63e4ae8, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method Run, addr 0x63cbd60, size 0x10c, virtual true, abstract: false, final false
   inline int32_t Run(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
-  /// @brief Method .ctor, addr 0x63e45a8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63cb820, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -46,7 +46,7 @@ public:
   AddInstruction_AddUInt64(AddInstruction_AddUInt64 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16802 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16800 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

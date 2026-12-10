@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/GraphQL/Client/GraphQLError.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(GraphQLError)
 namespace OculusStudios::GraphQL::Client {
@@ -211,127 +211,127 @@ public:
 
   constexpr void __cordl_internal_set__Type_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6379374, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63605e0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_APIErrorCode, addr 0x63792c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_APIErrorCode, addr 0x6360530, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<int32_t> get_APIErrorCode();
 
   /// [CompilerGenerated]
-  /// @brief Method get_AllowUserRetry, addr 0x6379334, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AllowUserRetry, addr 0x63605a0, size 0x8, virtual false, abstract: false, final false
   inline bool get_AllowUserRetry();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Code, addr 0x63792b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Code, addr 0x6360520, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<int32_t> get_Code();
 
   /// [CompilerGenerated]
-  /// @brief Method get_DebugInfo, addr 0x63792f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DebugInfo, addr 0x6360560, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_DebugInfo();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Description, addr 0x63792e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Description, addr 0x6360550, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Description();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Exception, addr 0x6379364, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Exception, addr 0x63605d0, size 0x8, virtual false, abstract: false, final false
   inline ::OculusStudios::GraphQL::Client::GraphQLErrorException* get_Exception();
 
   /// [CompilerGenerated]
-  /// @brief Method get_FBTraceId, addr 0x6379354, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FBTraceId, addr 0x63605c0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_FBTraceId();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsSilent, addr 0x6379304, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsSilent, addr 0x6360570, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsSilent();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsTransient, addr 0x6379314, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsTransient, addr 0x6360580, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsTransient();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Message, addr 0x6379284, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Message, addr 0x63604f0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Message();
 
   /// [CompilerGenerated]
-  /// @brief Method get_QueryPath, addr 0x6379344, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_QueryPath, addr 0x63605b0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_QueryPath();
 
   /// [CompilerGenerated]
-  /// @brief Method get_RequiresReauth, addr 0x6379324, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RequiresReauth, addr 0x6360590, size 0x8, virtual false, abstract: false, final false
   inline bool get_RequiresReauth();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Severity, addr 0x6379294, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Severity, addr 0x6360500, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Severity();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Summary, addr 0x63792d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Summary, addr 0x6360540, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Summary();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Type, addr 0x63792a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Type, addr 0x6360510, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Type();
 
   /// [CompilerGenerated]
-  /// @brief Method set_APIErrorCode, addr 0x63792cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_APIErrorCode, addr 0x6360538, size 0x8, virtual false, abstract: false, final false
   inline void set_APIErrorCode(::System::Nullable_1<int32_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_AllowUserRetry, addr 0x637933c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AllowUserRetry, addr 0x63605a8, size 0x8, virtual false, abstract: false, final false
   inline void set_AllowUserRetry(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Code, addr 0x63792bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Code, addr 0x6360528, size 0x8, virtual false, abstract: false, final false
   inline void set_Code(::System::Nullable_1<int32_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_DebugInfo, addr 0x63792fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_DebugInfo, addr 0x6360568, size 0x8, virtual false, abstract: false, final false
   inline void set_DebugInfo(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Description, addr 0x63792ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Description, addr 0x6360558, size 0x8, virtual false, abstract: false, final false
   inline void set_Description(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Exception, addr 0x637936c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Exception, addr 0x63605d8, size 0x8, virtual false, abstract: false, final false
   inline void set_Exception(::OculusStudios::GraphQL::Client::GraphQLErrorException* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_FBTraceId, addr 0x637935c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_FBTraceId, addr 0x63605c8, size 0x8, virtual false, abstract: false, final false
   inline void set_FBTraceId(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_IsSilent, addr 0x637930c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IsSilent, addr 0x6360578, size 0x8, virtual false, abstract: false, final false
   inline void set_IsSilent(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_IsTransient, addr 0x637931c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IsTransient, addr 0x6360588, size 0x8, virtual false, abstract: false, final false
   inline void set_IsTransient(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Message, addr 0x637928c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Message, addr 0x63604f8, size 0x8, virtual false, abstract: false, final false
   inline void set_Message(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_QueryPath, addr 0x637934c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_QueryPath, addr 0x63605b8, size 0x8, virtual false, abstract: false, final false
   inline void set_QueryPath(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_RequiresReauth, addr 0x637932c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RequiresReauth, addr 0x6360598, size 0x8, virtual false, abstract: false, final false
   inline void set_RequiresReauth(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Severity, addr 0x637929c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Severity, addr 0x6360508, size 0x8, virtual false, abstract: false, final false
   inline void set_Severity(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Summary, addr 0x63792dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Summary, addr 0x6360548, size 0x8, virtual false, abstract: false, final false
   inline void set_Summary(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Type, addr 0x63792ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Type, addr 0x6360518, size 0x8, virtual false, abstract: false, final false
   inline void set_Type(::StringW value);
 
 protected:
@@ -349,7 +349,7 @@ public:
   GraphQLError(GraphQLError const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21101 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21099 };
 
   /// [CompilerGenerated]
   /// @brief Field <Message>k__BackingField, offset: 0x10, size: 0x8, def value: None

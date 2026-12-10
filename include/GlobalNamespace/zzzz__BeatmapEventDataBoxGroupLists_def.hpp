@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapEventDataBoxGroupLists.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -58,19 +58,19 @@ public:
   /// @brief Field _updateBeatmapDataOnInsert, offset 0x28, size 0x1
   __declspec(property(get = __cordl_internal_get__updateBeatmapDataOnInsert, put = __cordl_internal_set__updateBeatmapDataOnInsert)) bool _updateBeatmapDataOnInsert;
 
-  /// @brief Method Insert, addr 0x39ca274, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method Insert, addr 0x39b4a8c, size 0x128, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapEventDataBoxGroup*>* Insert(int32_t groupId, ::GlobalNamespace::BeatmapEventDataBoxGroup* beatmapEventDataBoxGroup);
 
   static inline ::GlobalNamespace::BeatmapEventDataBoxGroupLists* New_ctor(::GlobalNamespace::BeatmapData* beatmapData, ::GlobalNamespace::IBeatToTimeConverter* beatToTimeConverter,
                                                                            bool updateBeatmapDataOnInsert, ::GlobalNamespace::IBeatmapLightEventConverter* lightEventConverter);
 
-  /// @brief Method Remove, addr 0x39ca39c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x39b4bb4, size 0xc0, virtual false, abstract: false, final false
   inline void Remove(int32_t groupId, ::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapEventDataBoxGroup*>* nodeToDelete);
 
-  /// @brief Method SyncWithBeatmapData, addr 0x39ca5b8, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method SyncWithBeatmapData, addr 0x39b4dd0, size 0x150, virtual false, abstract: false, final false
   inline void SyncWithBeatmapData();
 
-  /// @brief Method ToggleUpdateBeatmapDataOnInsert, addr 0x39ca45c, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method ToggleUpdateBeatmapDataOnInsert, addr 0x39b4c74, size 0x15c, virtual false, abstract: false, final false
   inline void ToggleUpdateBeatmapDataOnInsert(bool enableUpdateOnInsert);
 
   constexpr ::GlobalNamespace::IBeatToTimeConverter* const& __cordl_internal_get__beatToTimeConverter() const;
@@ -103,7 +103,7 @@ public:
 
   constexpr void __cordl_internal_set__updateBeatmapDataOnInsert(bool value);
 
-  /// @brief Method .ctor, addr 0x39ca1ac, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39b49c4, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::BeatmapData* beatmapData, ::GlobalNamespace::IBeatToTimeConverter* beatToTimeConverter, bool updateBeatmapDataOnInsert,
                     ::GlobalNamespace::IBeatmapLightEventConverter* lightEventConverter);
 
@@ -122,7 +122,7 @@ public:
   BeatmapEventDataBoxGroupLists(BeatmapEventDataBoxGroupLists const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14375 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14373 };
 
   /// @brief Field _beatmapEventDataBoxGroupListDict, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::BeatmapEventDataBoxGroupList*>* ____beatmapEventDataBoxGroupListDict;

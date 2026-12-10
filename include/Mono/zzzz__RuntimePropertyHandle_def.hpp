@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Mono/RuntimePropertyHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -29,16 +29,16 @@ public:
   // Declarations
   __declspec(property(get = get_Value)) ::System::IntPtr Value;
 
-  /// @brief Method Equals, addr 0x5f02734, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5ee99a0, size 0xe8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x5f0281c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5ee9a88, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method .ctor, addr 0x5f02724, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ee9990, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr v);
 
-  /// @brief Method get_Value, addr 0x5f0272c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x5ee9998, size 0x8, virtual false, abstract: false, final false
   inline ::System::IntPtr get_Value();
 
   // Ctor Parameters []

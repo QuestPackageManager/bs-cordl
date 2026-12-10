@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/ImmutableCollectionsUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ImmutableCollectionsUtils)
 namespace Newtonsoft::Json::Serialization {
 template <typename T> class ObjectConstructor_1;
@@ -106,31 +106,31 @@ public:
 
   constexpr void __cordl_internal_set__CreatedTypeName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x61801f8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6167464, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW contractTypeName, ::StringW createdTypeName, ::StringW builderTypeName);
 
   /// [CompilerGenerated]
-  /// @brief Method get_BuilderTypeName, addr 0x6180224, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BuilderTypeName, addr 0x6167490, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_BuilderTypeName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ContractTypeName, addr 0x6180204, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ContractTypeName, addr 0x6167470, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ContractTypeName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CreatedTypeName, addr 0x6180214, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CreatedTypeName, addr 0x6167480, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_CreatedTypeName();
 
   /// [CompilerGenerated]
-  /// @brief Method set_BuilderTypeName, addr 0x618022c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BuilderTypeName, addr 0x6167498, size 0x8, virtual false, abstract: false, final false
   inline void set_BuilderTypeName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ContractTypeName, addr 0x618020c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ContractTypeName, addr 0x6167478, size 0x8, virtual false, abstract: false, final false
   inline void set_ContractTypeName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_CreatedTypeName, addr 0x618021c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CreatedTypeName, addr 0x6167488, size 0x8, virtual false, abstract: false, final false
   inline void set_CreatedTypeName(::StringW value);
 
 protected:
@@ -148,7 +148,7 @@ public:
   ImmutableCollectionsUtils_ImmutableCollectionTypeInfo(ImmutableCollectionsUtils_ImmutableCollectionTypeInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13670 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13668 };
 
   /// [CompilerGenerated]
   /// @brief Field <ContractTypeName>k__BackingField, offset: 0x10, size: 0x8, def value: None
@@ -194,14 +194,14 @@ public:
   static inline ::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils___c* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <TryBuildImmutableForArrayContract>b__24_1, addr 0x618028c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method <TryBuildImmutableForArrayContract>b__24_1, addr 0x61674f8, size 0x94, virtual false, abstract: false, final false
   inline bool _TryBuildImmutableForArrayContract_b__24_1(::System::Reflection::MethodInfo* m);
 
   /// [NullableContext(0)]
-  /// @brief Method <TryBuildImmutableForDictionaryContract>b__25_1, addr 0x6180320, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method <TryBuildImmutableForDictionaryContract>b__25_1, addr 0x616758c, size 0x144, virtual false, abstract: false, final false
   inline bool _TryBuildImmutableForDictionaryContract_b__25_1(::System::Reflection::MethodInfo* m);
 
-  /// @brief Method .ctor, addr 0x6180288, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61674f4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils___c* getStaticF___9();
@@ -231,7 +231,7 @@ public:
   ImmutableCollectionsUtils___c(ImmutableCollectionsUtils___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13671 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13669 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -253,7 +253,7 @@ public:
   static inline ::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils___c__DisplayClass24_0* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <TryBuildImmutableForArrayContract>b__0, addr 0x6180464, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <TryBuildImmutableForArrayContract>b__0, addr 0x61676d0, size 0x1c, virtual false, abstract: false, final false
   inline bool _TryBuildImmutableForArrayContract_b__0(::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils_ImmutableCollectionTypeInfo* d);
 
   constexpr ::StringW const& __cordl_internal_get_name() const;
@@ -262,7 +262,7 @@ public:
 
   constexpr void __cordl_internal_set_name(::StringW value);
 
-  /// @brief Method .ctor, addr 0x617f4cc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6166738, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -280,7 +280,7 @@ public:
   ImmutableCollectionsUtils___c__DisplayClass24_0(ImmutableCollectionsUtils___c__DisplayClass24_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13672 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13670 };
 
   /// [Nullable(0)]
   /// @brief Field name, offset: 0x10, size: 0x8, def value: None
@@ -308,7 +308,7 @@ public:
   static inline ::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils___c__DisplayClass25_0* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <TryBuildImmutableForDictionaryContract>b__0, addr 0x6180480, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <TryBuildImmutableForDictionaryContract>b__0, addr 0x61676ec, size 0x1c, virtual false, abstract: false, final false
   inline bool _TryBuildImmutableForDictionaryContract_b__0(::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils_ImmutableCollectionTypeInfo* d);
 
   constexpr ::StringW const& __cordl_internal_get_name() const;
@@ -317,7 +317,7 @@ public:
 
   constexpr void __cordl_internal_set_name(::StringW value);
 
-  /// @brief Method .ctor, addr 0x617f970, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6166bdc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -335,7 +335,7 @@ public:
   ImmutableCollectionsUtils___c__DisplayClass25_0(ImmutableCollectionsUtils___c__DisplayClass25_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13673 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13671 };
 
   /// [Nullable(0)]
   /// @brief Field name, offset: 0x10, size: 0x8, def value: None
@@ -374,12 +374,12 @@ public:
   __declspec(property(get = getStaticF_DictionaryContractImmutableCollectionDefinitions, put = setStaticF_DictionaryContractImmutableCollectionDefinitions)) ::System::Collections::Generic::IList_1<
       ::Newtonsoft::Json::Utilities::ImmutableCollectionsUtils_ImmutableCollectionTypeInfo*>* DictionaryContractImmutableCollectionDefinitions;
 
-  /// @brief Method TryBuildImmutableForArrayContract, addr 0x617f080, size 0x44c, virtual false, abstract: false, final false
+  /// @brief Method TryBuildImmutableForArrayContract, addr 0x61662ec, size 0x44c, virtual false, abstract: false, final false
   static inline bool
   TryBuildImmutableForArrayContract(::System::Type* underlyingType, ::System::Type* collectionItemType, /* [Nullable(2)] [NotNullWhen(true)] */ ::by_ref<::System::Type*> createdType,
                                     /* [Nullable(new[] { 2, 1 })] [NotNullWhen(true)] */ ::by_ref<::Newtonsoft::Json::Serialization::ObjectConstructor_1<::System::Object*>*> parameterizedCreator);
 
-  /// @brief Method TryBuildImmutableForDictionaryContract, addr 0x617f4d0, size 0x4a0, virtual false, abstract: false, final false
+  /// @brief Method TryBuildImmutableForDictionaryContract, addr 0x616673c, size 0x4a0, virtual false, abstract: false, final false
   static inline bool TryBuildImmutableForDictionaryContract(
       ::System::Type* underlyingType, ::System::Type* keyItemType, ::System::Type* valueItemType, /* [Nullable(2)] [NotNullWhen(true)] */ ::by_ref<::System::Type*> createdType,
       /* [Nullable(new[] { 2, 1 })] [NotNullWhen(true)] */ ::by_ref<::Newtonsoft::Json::Serialization::ObjectConstructor_1<::System::Object*>*> parameterizedCreator);
@@ -474,7 +474,7 @@ public:
   static constexpr ::ConstString ImmutableStackTypeName{ u"System.Collections.Immutable.ImmutableStack" };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13674 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13672 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

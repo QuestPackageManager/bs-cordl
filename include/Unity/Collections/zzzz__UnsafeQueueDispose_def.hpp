@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/UnsafeQueueDispose.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Collections/zzzz__AllocatorManager_def.hpp"
@@ -24,7 +24,7 @@ namespace Unity::Collections {
 struct CORDL_TYPE UnsafeQueueDispose {
 public:
   // Declarations
-  /// @brief Method Dispose, addr 0x69305b0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6917828, size 0x10, virtual false, abstract: false, final false
   inline void Dispose();
 
   // Ctor Parameters []
@@ -36,7 +36,7 @@ public:
   constexpr UnsafeQueueDispose(::Unity::Collections::UnsafeQueueData* m_Buffer, ::Unity::Collections::AllocatorManager_AllocatorHandle m_AllocatorLabel) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16020 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16018 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

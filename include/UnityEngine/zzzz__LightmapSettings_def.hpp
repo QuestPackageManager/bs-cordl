@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/LightmapSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(LightmapSettings)
 namespace System {
 struct IntPtr;
@@ -43,51 +43,51 @@ public:
   static inline ::UnityEngine::LightmapSettings* New_ctor();
 
   /// [NativeName("ResetAndAwakeFromLoad")]
-  /// @brief Method Reset, addr 0x6f1a974, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x6f01bec, size 0x28, virtual false, abstract: false, final false
   static inline void Reset();
 
-  /// @brief Method .ctor, addr 0x6f1a65c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f018d4, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_bakedColorSpace, addr 0x6f1a9a8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_bakedColorSpace, addr 0x6f01c20, size 0x28, virtual false, abstract: false, final false
   static inline ::UnityEngine::ColorSpace get_bakedColorSpace();
 
-  /// @brief Method get_lightProbes, addr 0x6f1a77c, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method get_lightProbes, addr 0x6f019f4, size 0x114, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::LightProbes> get_lightProbes();
 
-  /// @brief Method get_lightProbes_Injected, addr 0x6f1a890, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_lightProbes_Injected, addr 0x6f01b08, size 0x28, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_lightProbes_Injected();
 
   /// [FreeFunction]
-  /// @brief Method get_lightmaps, addr 0x6f1a6b4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_lightmaps, addr 0x6f0192c, size 0x28, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::LightmapData*> get_lightmaps();
 
-  /// @brief Method get_lightmapsMode, addr 0x6f1a718, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_lightmapsMode, addr 0x6f01990, size 0x28, virtual false, abstract: false, final false
   static inline ::UnityEngine::LightmapsMode get_lightmapsMode();
 
-  /// @brief Method get_lightmapsModeLegacy, addr 0x6f1a99c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightmapsModeLegacy, addr 0x6f01c14, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityEngine::LightmapsModeLegacy get_lightmapsModeLegacy();
 
-  /// @brief Method set_bakedColorSpace, addr 0x6f1a9f8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method set_bakedColorSpace, addr 0x6f01c70, size 0x4, virtual false, abstract: false, final false
   static inline void set_bakedColorSpace(::UnityEngine::ColorSpace value);
 
   /// [FreeFunction]
   /// [NativeName("SetLightProbes")]
-  /// @brief Method set_lightProbes, addr 0x6f1a8b8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method set_lightProbes, addr 0x6f01b30, size 0x80, virtual false, abstract: false, final false
   static inline void set_lightProbes(::UnityEngine::LightProbes* value);
 
-  /// @brief Method set_lightProbes_Injected, addr 0x6f1a938, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method set_lightProbes_Injected, addr 0x6f01bb0, size 0x3c, virtual false, abstract: false, final false
   static inline void set_lightProbes_Injected(::System::IntPtr value);
 
   /// [FreeFunction(ThrowsException = true)]
-  /// @brief Method set_lightmaps, addr 0x6f1a6dc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method set_lightmaps, addr 0x6f01954, size 0x3c, virtual false, abstract: false, final false
   static inline void set_lightmaps(/* [UnityMarshalAs((UnityEngine.Bindings.NativeType)0)] */ ::ArrayW<::UnityEngine::LightmapData*> value);
 
   /// [FreeFunction(ThrowsException = true)]
-  /// @brief Method set_lightmapsMode, addr 0x6f1a740, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method set_lightmapsMode, addr 0x6f019b8, size 0x3c, virtual false, abstract: false, final false
   static inline void set_lightmapsMode(::UnityEngine::LightmapsMode value);
 
-  /// @brief Method set_lightmapsModeLegacy, addr 0x6f1a9a4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method set_lightmapsModeLegacy, addr 0x6f01c1c, size 0x4, virtual false, abstract: false, final false
   static inline void set_lightmapsModeLegacy(::UnityEngine::LightmapsModeLegacy value);
 
 protected:
@@ -105,7 +105,7 @@ public:
   LightmapSettings(LightmapSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9723 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9721 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

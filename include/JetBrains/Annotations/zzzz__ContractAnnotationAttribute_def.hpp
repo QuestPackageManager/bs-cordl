@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/ContractAnnotationAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ContractAnnotationAttribute)
 // Forward declare root types
 namespace JetBrains::Annotations {
@@ -48,26 +48,26 @@ public:
 
   constexpr void __cordl_internal_set__ForceFullStates_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x7318d4c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72fffd4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(/* [NotNull] */ ::StringW contract);
 
-  /// @brief Method .ctor, addr 0x7318d58, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72fffe0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(/* [NotNull] */ ::StringW contract, bool forceFullStates);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Contract, addr 0x7318d64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Contract, addr 0x72fffec, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Contract();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ForceFullStates, addr 0x7318d74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ForceFullStates, addr 0x72ffffc, size 0x8, virtual false, abstract: false, final false
   inline bool get_ForceFullStates();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Contract, addr 0x7318d6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Contract, addr 0x72ffff4, size 0x8, virtual false, abstract: false, final false
   inline void set_Contract(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ForceFullStates, addr 0x7318d7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ForceFullStates, addr 0x7300004, size 0x8, virtual false, abstract: false, final false
   inline void set_ForceFullStates(bool value);
 
 protected:
@@ -85,7 +85,7 @@ public:
   ContractAnnotationAttribute(ContractAnnotationAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23492 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23408 };
 
   /// [CompilerGenerated]
   /// @brief Field <Contract>k__BackingField, offset: 0x10, size: 0x8, def value: None

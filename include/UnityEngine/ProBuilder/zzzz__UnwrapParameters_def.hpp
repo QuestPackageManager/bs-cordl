@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/UnwrapParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(UnwrapParameters)
 // Forward declare root types
@@ -45,10 +45,10 @@ public:
 
   static inline ::UnityEngine::ProBuilder::UnwrapParameters* New_ctor(::UnityEngine::ProBuilder::UnwrapParameters* other);
 
-  /// @brief Method Reset, addr 0x6b4b890, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x6b32b08, size 0x10, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method ToString, addr 0x6b4b908, size 0x1a0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6b32b80, size 0x1a0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr float_t const& __cordl_internal_get_m_AngleError() const;
@@ -75,34 +75,34 @@ public:
 
   constexpr void __cordl_internal_set_m_PackMargin(float_t value);
 
-  /// @brief Method .ctor, addr 0x6b438d0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b2ab48, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6b4b8a0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b32b18, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ProBuilder::UnwrapParameters* other);
 
-  /// @brief Method get_angleError, addr 0x6b4b870, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_angleError, addr 0x6b32ae8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_angleError();
 
-  /// @brief Method get_areaError, addr 0x6b4b880, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_areaError, addr 0x6b32af8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_areaError();
 
-  /// @brief Method get_hardAngle, addr 0x6b4b850, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hardAngle, addr 0x6b32ac8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_hardAngle();
 
-  /// @brief Method get_packMargin, addr 0x6b4b860, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_packMargin, addr 0x6b32ad8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_packMargin();
 
-  /// @brief Method set_angleError, addr 0x6b4b878, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_angleError, addr 0x6b32af0, size 0x8, virtual false, abstract: false, final false
   inline void set_angleError(float_t value);
 
-  /// @brief Method set_areaError, addr 0x6b4b888, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_areaError, addr 0x6b32b00, size 0x8, virtual false, abstract: false, final false
   inline void set_areaError(float_t value);
 
-  /// @brief Method set_hardAngle, addr 0x6b4b858, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_hardAngle, addr 0x6b32ad0, size 0x8, virtual false, abstract: false, final false
   inline void set_hardAngle(float_t value);
 
-  /// @brief Method set_packMargin, addr 0x6b4b868, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_packMargin, addr 0x6b32ae0, size 0x8, virtual false, abstract: false, final false
   inline void set_packMargin(float_t value);
 
 protected:
@@ -120,7 +120,7 @@ public:
   UnwrapParameters(UnwrapParameters const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17387 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17385 };
 
   /// @brief Field k_AngleError offset 0xffffffff size 0x4
   static constexpr float_t k_AngleError{ static_cast<float_t>(8.0f) };

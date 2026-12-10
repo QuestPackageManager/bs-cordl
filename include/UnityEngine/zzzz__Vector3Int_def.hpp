@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Vector3Int.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Vector3Int)
@@ -76,36 +76,36 @@ public:
   constexpr operator ::System::IFormattable*();
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6f6bf6c, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6f531e4, size 0x98, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6f6c004, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6f5327c, size 0x30, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::Vector3Int other);
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6f6c034, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x6f532ac, size 0x38, virtual false, abstract: false, final false
   inline bool Equals(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Vector3Int const> other);
 
   /// [IsReadOnly]
-  /// @brief Method GetHashCode, addr 0x6f6c06c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6f532e4, size 0x20, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method Max, addr 0x6f6bea0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Max, addr 0x6f53118, size 0x28, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3Int Max(::UnityEngine::Vector3Int lhs, ::UnityEngine::Vector3Int rhs);
 
-  /// @brief Method Min, addr 0x6f6be78, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Min, addr 0x6f530f0, size 0x28, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3Int Min(::UnityEngine::Vector3Int lhs, ::UnityEngine::Vector3Int rhs);
 
   /// [IsReadOnly]
-  /// @brief Method ToString, addr 0x6f6c08c, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6f53304, size 0x10, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// [IsReadOnly]
-  /// @brief Method ToString, addr 0x6f6c09c, size 0x12c, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x6f53314, size 0x12c, virtual true, abstract: false, final true
   inline ::StringW ToString(::StringW format, ::System::IFormatProvider* formatProvider);
 
-  /// @brief Method .ctor, addr 0x6f6be6c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f530e4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t x, int32_t y, int32_t z);
 
   static inline ::UnityEngine::Vector3Int getStaticF_s_Back();
@@ -124,22 +124,22 @@ public:
 
   static inline ::UnityEngine::Vector3Int getStaticF_s_Zero();
 
-  /// @brief Method get_one, addr 0x6f6c218, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_one, addr 0x6f53490, size 0x50, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3Int get_one();
 
   /// [IsReadOnly]
-  /// @brief Method get_x, addr 0x6f6be3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_x, addr 0x6f530b4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_x();
 
   /// [IsReadOnly]
-  /// @brief Method get_y, addr 0x6f6be4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_y, addr 0x6f530c4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_y();
 
   /// [IsReadOnly]
-  /// @brief Method get_z, addr 0x6f6be5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_z, addr 0x6f530d4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_z();
 
-  /// @brief Method get_zero, addr 0x6f6c1c8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_zero, addr 0x6f53440, size 0x50, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3Int get_zero();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::Vector3Int>"
@@ -148,22 +148,22 @@ public:
   /// @brief Convert to "::System::IFormattable"
   constexpr ::System::IFormattable* i___System__IFormattable();
 
-  /// @brief Method op_Addition, addr 0x6f6bedc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method op_Addition, addr 0x6f53154, size 0x1c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3Int op_Addition(::UnityEngine::Vector3Int a, ::UnityEngine::Vector3Int b);
 
-  /// @brief Method op_Division, addr 0x6f6bf2c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method op_Division, addr 0x6f531a4, size 0x18, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3Int op_Division(::UnityEngine::Vector3Int a, int32_t b);
 
-  /// @brief Method op_Equality, addr 0x6f6bf44, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6f531bc, size 0x28, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::Vector3Int lhs, ::UnityEngine::Vector3Int rhs);
 
-  /// @brief Method op_Implicit, addr 0x6f6bec8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6f53140, size 0x14, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 op_Implicit___UnityEngine__Vector3(::UnityEngine::Vector3Int v);
 
-  /// @brief Method op_Multiply, addr 0x6f6bf14, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x6f5318c, size 0x18, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3Int op_Multiply(::UnityEngine::Vector3Int a, int32_t b);
 
-  /// @brief Method op_Subtraction, addr 0x6f6bef8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method op_Subtraction, addr 0x6f53170, size 0x1c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3Int op_Subtraction(::UnityEngine::Vector3Int a, ::UnityEngine::Vector3Int b);
 
   static inline void setStaticF_s_Back(::UnityEngine::Vector3Int value);
@@ -182,13 +182,13 @@ public:
 
   static inline void setStaticF_s_Zero(::UnityEngine::Vector3Int value);
 
-  /// @brief Method set_x, addr 0x6f6be44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_x, addr 0x6f530bc, size 0x8, virtual false, abstract: false, final false
   inline void set_x(int32_t value);
 
-  /// @brief Method set_y, addr 0x6f6be54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_y, addr 0x6f530cc, size 0x8, virtual false, abstract: false, final false
   inline void set_y(int32_t value);
 
-  /// @brief Method set_z, addr 0x6f6be64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_z, addr 0x6f530dc, size 0x8, virtual false, abstract: false, final false
   inline void set_z(int32_t value);
 
   // Ctor Parameters []
@@ -200,7 +200,7 @@ public:
   constexpr Vector3Int(int32_t m_X, int32_t m_Y, int32_t m_Z) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9854 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9852 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };

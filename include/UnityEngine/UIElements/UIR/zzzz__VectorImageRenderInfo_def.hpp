@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/VectorImageRenderInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/UIR/zzzz__Alloc_def.hpp"
@@ -41,7 +41,7 @@ public:
 
   static inline ::UnityEngine::UIElements::UIR::VectorImageRenderInfo* New_ctor();
 
-  /// @brief Method Reset, addr 0x71c7eb0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x71af134, size 0x14, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr ::UnityW<::UnityEngine::Texture2D> const& __cordl_internal_get_atlas() const;
@@ -68,7 +68,7 @@ public:
 
   constexpr void __cordl_internal_set_useCount(int32_t value);
 
-  /// @brief Method .ctor, addr 0x71c7e54, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71af0d8, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

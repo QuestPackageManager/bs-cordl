@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/KSStruct.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__LocatedActiveAxis_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(KSStruct)
 namespace System::Xml::Schema {
@@ -54,7 +54,7 @@ public:
 
   constexpr void __cordl_internal_set_ks(::System::Xml::Schema::KeySequence* value);
 
-  /// @brief Method .ctor, addr 0x67813f8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6768670, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::KeySequence* ks, int32_t dim);
 
 protected:
@@ -72,7 +72,7 @@ public:
   KSStruct(KSStruct const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11553 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11551 };
 
   /// @brief Field depth, offset: 0x10, size: 0x4, def value: None
   int32_t ___depth;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlTypeMapMemberList.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Serialization/zzzz__XmlTypeMapMemberElement_def.hpp"
@@ -21,7 +21,7 @@ public:
   // Declarations
   static inline ::System::Xml::Serialization::XmlTypeMapMemberList* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6778310, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x675f588, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -39,7 +39,7 @@ public:
   XmlTypeMapMemberList(XmlTypeMapMemberList const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11523 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11521 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

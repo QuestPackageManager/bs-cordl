@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlNodeEventArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__EventArgs_def.hpp"
@@ -64,7 +64,7 @@ public:
 
   constexpr void __cordl_internal_set_xmlNode(::System::Xml::XmlNode* value);
 
-  /// @brief Method .ctor, addr 0x6750a6c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6737ce4, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlNode* xmlNode, int32_t lineNumber, int32_t linePosition, ::System::Object* o);
 
 protected:
@@ -82,7 +82,7 @@ public:
   XmlNodeEventArgs(XmlNodeEventArgs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11454 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11452 };
 
   /// @brief Field o, offset: 0x10, size: 0x8, def value: None
   ::System::Object* ___o;

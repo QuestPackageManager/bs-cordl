@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/ShadowSliceData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__ShadowSplitData_def.hpp"
@@ -22,7 +22,7 @@ namespace UnityEngine::Rendering::Universal {
 struct CORDL_TYPE ShadowSliceData {
 public:
   // Declarations
-  /// @brief Method Clear, addr 0x6d30da4, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6d1801c, size 0x90, virtual false, abstract: false, final false
   inline void Clear();
 
   // Ctor Parameters []
@@ -38,7 +38,7 @@ public:
                             int32_t resolution, ::UnityEngine::Rendering::ShadowSplitData splitData) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13211 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13209 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1c8 };

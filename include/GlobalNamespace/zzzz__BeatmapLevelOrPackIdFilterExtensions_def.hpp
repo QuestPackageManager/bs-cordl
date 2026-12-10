@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapLevelOrPackIdFilterExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -24,19 +24,19 @@ class CORDL_TYPE BeatmapLevelOrPackIdFilterExtensions : public ::System::Object 
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method ShouldAllowEmpty, addr 0x3a05f54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ShouldAllowEmpty, addr 0x39f076c, size 0x8, virtual false, abstract: false, final false
   static inline bool ShouldAllowEmpty(::GlobalNamespace::BeatmapLevelOrPackIdFilter filter);
 
   /// [Extension]
-  /// @brief Method ShouldAllowLevels, addr 0x3a05f40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ShouldAllowLevels, addr 0x39f0758, size 0x8, virtual false, abstract: false, final false
   static inline bool ShouldAllowLevels(::GlobalNamespace::BeatmapLevelOrPackIdFilter filter);
 
   /// [Extension]
-  /// @brief Method ShouldAllowPacks, addr 0x3a05f2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ShouldAllowPacks, addr 0x39f0744, size 0x8, virtual false, abstract: false, final false
   static inline bool ShouldAllowPacks(::GlobalNamespace::BeatmapLevelOrPackIdFilter filter);
 
   /// [Extension]
-  /// @brief Method WithoutEmpty, addr 0x3a05f68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method WithoutEmpty, addr 0x39f0780, size 0x8, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::BeatmapLevelOrPackIdFilter WithoutEmpty(::GlobalNamespace::BeatmapLevelOrPackIdFilter filter);
 
 protected:
@@ -54,7 +54,7 @@ public:
   BeatmapLevelOrPackIdFilterExtensions(BeatmapLevelOrPackIdFilterExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14660 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14658 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

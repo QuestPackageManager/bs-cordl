@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Cms/EncryptedContentInfoParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -49,7 +49,7 @@ public:
   /// @brief Field _encryptedContent, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__encryptedContent, put = __cordl_internal_set__encryptedContent)) ::Org::BouncyCastle::Asn1::Asn1TaggedObjectParser* _encryptedContent;
 
-  /// @brief Method GetEncryptedContent, addr 0x3608ef4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetEncryptedContent, addr 0x35f370c, size 0xbc, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::IAsn1Convertible* GetEncryptedContent(int32_t tag);
 
   static inline ::Org::BouncyCastle::Asn1::Cms::EncryptedContentInfoParser* New_ctor(::Org::BouncyCastle::Asn1::Asn1SequenceParser* seq);
@@ -72,13 +72,13 @@ public:
 
   constexpr void __cordl_internal_set__encryptedContent(::Org::BouncyCastle::Asn1::Asn1TaggedObjectParser* value);
 
-  /// @brief Method .ctor, addr 0x3607634, size 0x2b4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35f1e4c, size 0x2b4, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1SequenceParser* seq);
 
-  /// @brief Method get_ContentEncryptionAlgorithm, addr 0x3608eec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ContentEncryptionAlgorithm, addr 0x35f3704, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* get_ContentEncryptionAlgorithm();
 
-  /// @brief Method get_ContentType, addr 0x3608ee4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ContentType, addr 0x35f36fc, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::DerObjectIdentifier* get_ContentType();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MaterialPropertyBlockLocalScaleAnimator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__MaterialPropertyBlockAnimator_def.hpp"
@@ -28,7 +28,7 @@ public:
 
   static inline ::GlobalNamespace::MaterialPropertyBlockLocalScaleAnimator* New_ctor();
 
-  /// @brief Method SetProperty, addr 0x5cbf400, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method SetProperty, addr 0x5ca7020, size 0x54, virtual true, abstract: false, final false
   inline void SetProperty();
 
   constexpr ::UnityW<::UnityEngine::Transform> const& __cordl_internal_get__targetTransform() const;
@@ -37,7 +37,7 @@ public:
 
   constexpr void __cordl_internal_set__targetTransform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x5cbf454, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca7074, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -55,7 +55,7 @@ public:
   MaterialPropertyBlockLocalScaleAnimator(MaterialPropertyBlockLocalScaleAnimator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19971 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19969 };
 
   /// [Space]
   /// [SerializeField]

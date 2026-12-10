@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/Text/SpriteCharacter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/TextCore/Text/zzzz__TextElement_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SpriteCharacter)
 // Forward declare root types
 namespace UnityEngine::TextCore::Text {
@@ -33,10 +33,10 @@ public:
 
   constexpr void __cordl_internal_set_m_Name(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7092470, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70796f4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_name, addr 0x709156c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x70787f0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
 protected:
@@ -54,7 +54,7 @@ public:
   SpriteCharacter(SpriteCharacter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17868 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17866 };
 
   /// [SerializeField]
   /// @brief Field m_Name, offset: 0x30, size: 0x8, def value: None

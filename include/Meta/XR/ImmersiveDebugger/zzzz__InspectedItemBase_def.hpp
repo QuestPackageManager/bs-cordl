@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/InspectedItemBase.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InspectedItemBase)
 // Forward declare root types
 namespace Meta::XR::ImmersiveDebugger {
@@ -53,18 +53,18 @@ public:
 
   constexpr void __cordl_internal_set_typeName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5e95ad8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e7cd44, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Valid, addr 0x5e95ac8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Valid, addr 0x5e7cd34, size 0x8, virtual false, abstract: false, final false
   inline bool get_Valid();
 
-  /// @brief Method get_Visible, addr 0x5e95124, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_Visible, addr 0x5e7c390, size 0x20, virtual false, abstract: false, final false
   inline bool get_Visible();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Valid, addr 0x5e95ad0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Valid, addr 0x5e7cd3c, size 0x8, virtual false, abstract: false, final false
   inline void set_Valid(bool value);
 
 protected:
@@ -82,7 +82,7 @@ public:
   InspectedItemBase(InspectedItemBase const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18905 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18903 };
 
   /// [SerializeField]
   /// @brief Field enabled, offset: 0x10, size: 0x1, def value: None

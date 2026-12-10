@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/MemoryPool_4.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__MemoryPoolBase_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(MemoryPool_4)
 namespace System {
 class Object;
@@ -109,7 +109,7 @@ public:
   MemoryPool_4(MemoryPool_4 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15418 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15416 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

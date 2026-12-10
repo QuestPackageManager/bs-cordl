@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Utilities/Asn1Dump.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Asn1Dump)
 namespace Org::BouncyCastle::Asn1 {
@@ -40,33 +40,33 @@ public:
   /// @brief Field NewLine, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_NewLine, put = setStaticF_NewLine)) ::StringW NewLine;
 
-  /// @brief Method AsString, addr 0x3802aa4, size 0x2564, virtual false, abstract: false, final false
+  /// @brief Method AsString, addr 0x37ed2bc, size 0x2564, virtual false, abstract: false, final false
   static inline void AsString(::StringW indent, bool verbose, ::Org::BouncyCastle::Asn1::Asn1Object* obj, ::System::Text::StringBuilder* buf);
 
-  /// @brief Method DumpAsString, addr 0x3805dd4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method DumpAsString, addr 0x37f05ec, size 0x5c, virtual false, abstract: false, final false
   static inline ::StringW DumpAsString(::Org::BouncyCastle::Asn1::Asn1Encodable* obj);
 
-  /// @brief Method DumpAsString, addr 0x3805e30, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method DumpAsString, addr 0x37f0648, size 0xe4, virtual false, abstract: false, final false
   static inline ::StringW DumpAsString(::Org::BouncyCastle::Asn1::Asn1Encodable* obj, bool verbose);
 
   /// [Obsolete("Use version accepting Asn1Encodable")]
-  /// @brief Method DumpAsString, addr 0x3805c48, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method DumpAsString, addr 0x37f0460, size 0x18c, virtual false, abstract: false, final false
   static inline ::StringW DumpAsString(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::Utilities::Asn1Dump* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3802aa0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37ed2b8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method calculateAscString, addr 0x3805f14, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method calculateAscString, addr 0x37f072c, size 0xc0, virtual false, abstract: false, final false
   static inline ::StringW calculateAscString(::ArrayW<uint8_t> bytes, int32_t off, int32_t len);
 
-  /// @brief Method dumpBinaryDataAsString, addr 0x3805008, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method dumpBinaryDataAsString, addr 0x37ef820, size 0x2ac, virtual false, abstract: false, final false
   static inline ::StringW dumpBinaryDataAsString(::StringW indent, ::ArrayW<uint8_t> bytes);
 
   static inline ::StringW getStaticF_NewLine();
 
-  /// @brief Method outputApplicationSpecific, addr 0x38052b4, size 0x994, virtual false, abstract: false, final false
+  /// @brief Method outputApplicationSpecific, addr 0x37efacc, size 0x994, virtual false, abstract: false, final false
   static inline ::StringW outputApplicationSpecific(::StringW type, ::StringW indent, bool verbose, ::Org::BouncyCastle::Asn1::DerApplicationSpecific* app);
 
   static inline void setStaticF_NewLine(::StringW value);

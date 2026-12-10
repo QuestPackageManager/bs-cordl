@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/NativeTextDispose.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -24,7 +24,7 @@ namespace Unity::Collections {
 struct CORDL_TYPE NativeTextDispose {
 public:
   // Declarations
-  /// @brief Method Dispose, addr 0x692ded4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x691514c, size 0x8, virtual false, abstract: false, final false
   inline void Dispose();
 
   // Ctor Parameters []
@@ -35,7 +35,7 @@ public:
   constexpr NativeTextDispose(::Unity::Collections::LowLevel::Unsafe::UnsafeText* m_TextData) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15991 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15989 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

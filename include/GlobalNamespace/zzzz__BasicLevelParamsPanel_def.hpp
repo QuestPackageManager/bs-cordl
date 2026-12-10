@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BasicLevelParamsPanel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -47,13 +47,13 @@ public:
 
   constexpr void __cordl_internal_set__durationText(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5dc08e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5da7a50, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method set_bpm, addr 0x5dc089c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_bpm, addr 0x5da7a0c, size 0x44, virtual false, abstract: false, final false
   inline void set_bpm(float_t value);
 
-  /// @brief Method set_duration, addr 0x5dc0868, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method set_duration, addr 0x5da79d8, size 0x34, virtual false, abstract: false, final false
   inline void set_duration(float_t value);
 
 protected:
@@ -71,7 +71,7 @@ public:
   BasicLevelParamsPanel(BasicLevelParamsPanel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7125 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7123 };
 
   /// [SerializeField]
   /// @brief Field _durationText, offset: 0x20, size: 0x8, def value: None

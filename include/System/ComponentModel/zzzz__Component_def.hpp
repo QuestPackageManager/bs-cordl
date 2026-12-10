@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/Component.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MarshalByRefObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Component)
 namespace System::ComponentModel {
 class EventHandlerList;
@@ -68,21 +68,21 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x6830574, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x68177ec, size 0x70, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x68305e4, size 0x31c, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x681785c, size 0x31c, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method Finalize, addr 0x6830508, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x6817780, size 0x50, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method GetService, addr 0x6830900, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method GetService, addr 0x6817b78, size 0xc4, virtual true, abstract: false, final false
   inline ::System::Object* GetService(::System::Type* service);
 
   static inline ::System::ComponentModel::Component* New_ctor();
 
-  /// @brief Method ToString, addr 0x6830a78, size 0x13c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6817cf0, size 0x13c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::System::ComponentModel::EventHandlerList* const& __cordl_internal_get_events() const;
@@ -97,21 +97,21 @@ public:
 
   constexpr void __cordl_internal_set_site(::System::ComponentModel::ISite* value);
 
-  /// @brief Method .ctor, addr 0x6830bb4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6817e2c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Object* getStaticF_EventDisposed();
 
-  /// @brief Method get_CanRaiseEvents, addr 0x6830558, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanRaiseEvents, addr 0x68177d0, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanRaiseEvents();
 
-  /// @brief Method get_CanRaiseEventsInternal, addr 0x6830560, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_CanRaiseEventsInternal, addr 0x68177d8, size 0xc, virtual false, abstract: false, final false
   inline bool get_CanRaiseEventsInternal();
 
-  /// @brief Method get_DesignMode, addr 0x68309c4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method get_DesignMode, addr 0x6817c3c, size 0xb4, virtual false, abstract: false, final false
   inline bool get_DesignMode();
 
-  /// @brief Method get_Site, addr 0x683056c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Site, addr 0x68177e4, size 0x8, virtual true, abstract: false, final false
   inline ::System::ComponentModel::ISite* get_Site();
 
   /// @brief Convert to "::System::ComponentModel::IComponent"
@@ -137,7 +137,7 @@ public:
   Component(Component const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12259 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12257 };
 
   /// @brief Field site, offset: 0x18, size: 0x8, def value: None
   ::System::ComponentModel::ISite* ___site;

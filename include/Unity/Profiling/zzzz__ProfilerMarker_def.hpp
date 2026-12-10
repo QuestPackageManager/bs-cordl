@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Unity/Profiling/ProfilerMarker.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(ProfilerMarker)
 namespace System {
@@ -43,10 +43,10 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x6eece08, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6ed4080, size 0x4c, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method .ctor, addr 0x6eecd84, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ed3ffc, size 0x48, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr markerPtr);
 
   /// @brief Convert to "::System::IDisposable"
@@ -60,7 +60,7 @@ public:
   constexpr ProfilerMarker_AutoScope(::System::IntPtr m_Ptr) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9525 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9523 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -89,13 +89,13 @@ public:
   using AutoScope = ::Unity::Profiling::ProfilerMarker_AutoScope;
 
   /// [Pure]
-  /// @brief Method Auto, addr 0x6eecd3c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method Auto, addr 0x6ed3fb4, size 0x48, virtual false, abstract: false, final false
   inline ::Unity::Profiling::ProfilerMarker_AutoScope Auto();
 
-  /// @brief Method .ctor, addr 0x6eecd18, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ed3f90, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Profiling::ProfilerCategory category, ::StringW name);
 
-  /// @brief Method .ctor, addr 0x6eecb9c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ed3e14, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
   // Ctor Parameters []
@@ -106,7 +106,7 @@ public:
   constexpr ProfilerMarker(::System::IntPtr m_Ptr) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9526 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9524 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

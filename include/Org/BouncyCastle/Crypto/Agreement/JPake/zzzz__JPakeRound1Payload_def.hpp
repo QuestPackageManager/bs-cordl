@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Agreement/JPake/JPakeRound1Payload.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Math/zzzz__BigInteger_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(JPakeRound1Payload)
 namespace Org::BouncyCastle::Math {
 class BigInteger;
@@ -85,23 +85,23 @@ public:
 
   constexpr void __cordl_internal_set_participantId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x398d5c4, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3977ddc, size 0x1a4, virtual false, abstract: false, final false
   inline void _ctor(::StringW participantId, ::Org::BouncyCastle::Math::BigInteger* gx1, ::Org::BouncyCastle::Math::BigInteger* gx2,
                     ::ArrayW<::Org::BouncyCastle::Math::BigInteger*> knowledgeProofForX1, ::ArrayW<::Org::BouncyCastle::Math::BigInteger*> knowledgeProofForX2);
 
-  /// @brief Method get_Gx1, addr 0x398f570, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Gx1, addr 0x3979d88, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_Gx1();
 
-  /// @brief Method get_Gx2, addr 0x398f578, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Gx2, addr 0x3979d90, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_Gx2();
 
-  /// @brief Method get_KnowledgeProofForX1, addr 0x398f580, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method get_KnowledgeProofForX1, addr 0x3979d98, size 0x80, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Math::BigInteger*> get_KnowledgeProofForX1();
 
-  /// @brief Method get_KnowledgeProofForX2, addr 0x398f600, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method get_KnowledgeProofForX2, addr 0x3979e18, size 0x80, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Math::BigInteger*> get_KnowledgeProofForX2();
 
-  /// @brief Method get_ParticipantId, addr 0x398f568, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ParticipantId, addr 0x3979d80, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_ParticipantId();
 
 protected:

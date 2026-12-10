@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RoomAdjustSettingsViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
@@ -56,60 +56,60 @@ public:
   /// @brief Field _zStepValuePicker, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get__zStepValuePicker, put = __cordl_internal_set__zStepValuePicker)) ::UnityW<::GlobalNamespace::StepValuePicker> _zStepValuePicker;
 
-  /// @brief Method DidActivate, addr 0x5e7a33c, size 0x478, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5e615a8, size 0x478, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method Move, addr 0x5e7a928, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Move, addr 0x5e61b94, size 0x5c, virtual false, abstract: false, final false
   inline void Move(::UnityEngine::Vector3 move);
 
   static inline ::GlobalNamespace::RoomAdjustSettingsViewController* New_ctor();
 
-  /// @brief Method RefreshRoomOffsetValuePicker, addr 0x5e7aa34, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method RefreshRoomOffsetValuePicker, addr 0x5e61ca0, size 0xd4, virtual false, abstract: false, final false
   inline void RefreshRoomOffsetValuePicker(::GlobalNamespace::StepValuePicker* stepValuePicker, float_t value);
 
-  /// @brief Method RefreshTexts, addr 0x5e7a7b4, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method RefreshTexts, addr 0x5e61a20, size 0x174, virtual false, abstract: false, final false
   inline void RefreshTexts();
 
-  /// @brief Method ResetRoom, addr 0x5e7a9e4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method ResetRoom, addr 0x5e61c50, size 0x50, virtual false, abstract: false, final false
   inline void ResetRoom();
 
-  /// @brief Method Rotate, addr 0x5e7a984, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Rotate, addr 0x5e61bf0, size 0x60, virtual false, abstract: false, final false
   inline void Rotate(float_t rotation);
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__10_0, addr 0x5e7ab0c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__10_0, addr 0x5e61d78, size 0x14, virtual false, abstract: false, final false
   inline void _DidActivate_b__10_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__10_1, addr 0x5e7ab20, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__10_1, addr 0x5e61d8c, size 0x14, virtual false, abstract: false, final false
   inline void _DidActivate_b__10_1();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__10_2, addr 0x5e7ab34, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__10_2, addr 0x5e61da0, size 0x14, virtual false, abstract: false, final false
   inline void _DidActivate_b__10_2();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__10_3, addr 0x5e7ab48, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__10_3, addr 0x5e61db4, size 0x14, virtual false, abstract: false, final false
   inline void _DidActivate_b__10_3();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__10_4, addr 0x5e7ab5c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__10_4, addr 0x5e61dc8, size 0x14, virtual false, abstract: false, final false
   inline void _DidActivate_b__10_4();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__10_5, addr 0x5e7ab70, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__10_5, addr 0x5e61ddc, size 0x14, virtual false, abstract: false, final false
   inline void _DidActivate_b__10_5();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__10_6, addr 0x5e7ab84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__10_6, addr 0x5e61df0, size 0x8, virtual false, abstract: false, final false
   inline void _DidActivate_b__10_6();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__10_7, addr 0x5e7ab8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__10_7, addr 0x5e61df8, size 0x8, virtual false, abstract: false, final false
   inline void _DidActivate_b__10_7();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__10_8, addr 0x5e7ab94, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__10_8, addr 0x5e61e00, size 0x4, virtual false, abstract: false, final false
   inline void _DidActivate_b__10_8();
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__resetButton() const;
@@ -154,7 +154,7 @@ public:
 
   constexpr void __cordl_internal_set__zStepValuePicker(::UnityW<::GlobalNamespace::StepValuePicker> value);
 
-  /// @brief Method .ctor, addr 0x5e7ab08, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e61d74, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

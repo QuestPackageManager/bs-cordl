@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CustomLevelsSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -30,7 +30,7 @@ public:
 
   constexpr void __cordl_internal_set_enabled(bool value);
 
-  /// @brief Method .ctor, addr 0x39b9cf4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a450c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(bool enabled);
 
 protected:
@@ -48,7 +48,7 @@ public:
   CustomLevelsSettings(CustomLevelsSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14272 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14270 };
 
   /// @brief Field enabled, offset: 0x10, size: 0x1, def value: None
   bool ___enabled;

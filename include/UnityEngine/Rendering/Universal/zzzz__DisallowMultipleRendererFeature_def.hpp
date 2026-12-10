@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/DisallowMultipleRendererFeature.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DisallowMultipleRendererFeature)
 // Forward declare root types
 namespace UnityEngine::Rendering::Universal {
@@ -34,15 +34,15 @@ public:
 
   constexpr void __cordl_internal_set__customTitle_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6d25084, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0c2fc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW customTitle);
 
   /// [CompilerGenerated]
-  /// @brief Method get_customTitle, addr 0x6d2507c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_customTitle, addr 0x6d0c2f4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_customTitle();
 
   /// [CompilerGenerated]
-  /// @brief Method set_customTitle, addr 0x6d25074, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_customTitle, addr 0x6d0c2ec, size 0x8, virtual false, abstract: false, final false
   inline void set_customTitle(::StringW value);
 
 protected:
@@ -60,7 +60,7 @@ public:
   DisallowMultipleRendererFeature(DisallowMultipleRendererFeature const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13159 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13157 };
 
   /// [CompilerGenerated]
   /// @brief Field <customTitle>k__BackingField, offset: 0x10, size: 0x8, def value: None

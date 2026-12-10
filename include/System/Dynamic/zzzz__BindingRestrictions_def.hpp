@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Dynamic/BindingRestrictions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -84,7 +84,7 @@ public:
   constexpr TestBuilder_BindingRestrictions_AndNode(int32_t Depth, ::System::Linq::Expressions::Expression* Node) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17200 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17198 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -121,15 +121,15 @@ public:
   /// @brief Field _unique, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__unique, put = __cordl_internal_set__unique)) ::System::Collections::Generic::HashSet_1<::System::Dynamic::BindingRestrictions*>* _unique;
 
-  /// @brief Method Append, addr 0x641b164, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Append, addr 0x64023dc, size 0xa8, virtual false, abstract: false, final false
   inline void Append(::System::Dynamic::BindingRestrictions* restrictions);
 
   static inline ::System::Dynamic::BindingRestrictions_TestBuilder* New_ctor();
 
-  /// @brief Method Push, addr 0x641b20c, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method Push, addr 0x6402484, size 0x138, virtual false, abstract: false, final false
   inline void Push(::System::Linq::Expressions::Expression* node, int32_t depth);
 
-  /// @brief Method ToExpression, addr 0x641b344, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method ToExpression, addr 0x64025bc, size 0xe4, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* ToExpression();
 
   constexpr ::System::Collections::Generic::Stack_1<::System::Dynamic::TestBuilder_BindingRestrictions_AndNode>* const& __cordl_internal_get__tests() const;
@@ -144,7 +144,7 @@ public:
 
   constexpr void __cordl_internal_set__unique(::System::Collections::Generic::HashSet_1<::System::Dynamic::BindingRestrictions*>* value);
 
-  /// @brief Method .ctor, addr 0x641b428, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64026a0, size 0xbc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -162,7 +162,7 @@ public:
   BindingRestrictions_TestBuilder(BindingRestrictions_TestBuilder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17201 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17199 };
 
   /// @brief Field _unique, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::HashSet_1<::System::Dynamic::BindingRestrictions*>* ____unique;
@@ -202,7 +202,7 @@ public:
   BindingRestrictions_BindingRestrictionsProxy(BindingRestrictions_BindingRestrictionsProxy const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17206 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17204 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -237,24 +237,24 @@ public:
   /// @brief Method GetExpression, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Linq::Expressions::Expression* GetExpression();
 
-  /// @brief Method GetInstanceRestriction, addr 0x641af10, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetInstanceRestriction, addr 0x6402188, size 0x94, virtual false, abstract: false, final false
   static inline ::System::Dynamic::BindingRestrictions* GetInstanceRestriction(::System::Linq::Expressions::Expression* expression, ::System::Object* instance);
 
-  /// @brief Method GetTypeRestriction, addr 0x641ac98, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetTypeRestriction, addr 0x6401f10, size 0xbc, virtual false, abstract: false, final false
   static inline ::System::Dynamic::BindingRestrictions* GetTypeRestriction(::System::Linq::Expressions::Expression* expression, ::System::Type* type);
 
-  /// @brief Method GetTypeRestriction, addr 0x641adbc, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method GetTypeRestriction, addr 0x6402034, size 0xc4, virtual false, abstract: false, final false
   static inline ::System::Dynamic::BindingRestrictions* GetTypeRestriction(::System::Dynamic::DynamicMetaObject* obj);
 
-  /// @brief Method Merge, addr 0x641ab34, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method Merge, addr 0x6401dac, size 0xfc, virtual false, abstract: false, final false
   inline ::System::Dynamic::BindingRestrictions* Merge(::System::Dynamic::BindingRestrictions* restrictions);
 
   static inline ::System::Dynamic::BindingRestrictions* New_ctor();
 
-  /// @brief Method ToExpression, addr 0x641b040, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ToExpression, addr 0x64022b8, size 0xc, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* ToExpression();
 
-  /// @brief Method .ctor, addr 0x641ab30, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6401da8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Dynamic::BindingRestrictions* getStaticF_Empty();
@@ -276,7 +276,7 @@ public:
   BindingRestrictions(BindingRestrictions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17207 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17205 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

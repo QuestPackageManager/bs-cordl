@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/VRControllersRecorderExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,7 +27,7 @@ class CORDL_TYPE VRControllersRecorderExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method ToVRControllersRecorderMode, addr 0x5d34980, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method ToVRControllersRecorderMode, addr 0x5d1c240, size 0x18, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::VRControllersRecorder_Mode ToVRControllersRecorderMode(::GlobalNamespace::PlaymodeOptions playmodeOptions);
 
 protected:

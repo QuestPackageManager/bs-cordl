@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Microsoft/Win32/SafeHandles/SafeProcessHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Microsoft/Win32/SafeHandles/zzzz__SafeHandleZeroOrMinusOneIsInvalid_def.hpp"
@@ -29,13 +29,13 @@ public:
 
   static inline ::Microsoft::Win32::SafeHandles::SafeProcessHandle* New_ctor(::System::IntPtr handle);
 
-  /// @brief Method ReleaseHandle, addr 0x643d7c0, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method ReleaseHandle, addr 0x6424a38, size 0x9c, virtual true, abstract: false, final false
   inline bool ReleaseHandle();
 
-  /// @brief Method .ctor, addr 0x643d570, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64247e8, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr existingHandle, bool ownsHandle);
 
-  /// @brief Method .ctor, addr 0x643d760, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64249d8, size 0x60, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr handle);
 
   static inline ::Microsoft::Win32::SafeHandles::SafeProcessHandle* getStaticF_InvalidHandle();
@@ -57,7 +57,7 @@ public:
   SafeProcessHandle(SafeProcessHandle const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11992 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11990 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

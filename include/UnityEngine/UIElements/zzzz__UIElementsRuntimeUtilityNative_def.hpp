@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIElementsRuntimeUtilityNative.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -36,34 +36,34 @@ public:
   /// @brief Field UpdatePanelsCallback, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_UpdatePanelsCallback, put = setStaticF_UpdatePanelsCallback)) ::System::Action* UpdatePanelsCallback;
 
-  /// @brief Method RegisterRenderingCallbacks, addr 0x72a8a20, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method RegisterRenderingCallbacks, addr 0x728fca4, size 0x28, virtual false, abstract: false, final false
   static inline void RegisterRenderingCallbacks();
 
   /// [RequiredByNativeCode]
-  /// @brief Method RenderOffscreenPanels, addr 0x72a88f0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method RenderOffscreenPanels, addr 0x728fb74, size 0x68, virtual false, abstract: false, final false
   static inline void RenderOffscreenPanels();
 
   /// [RequiredByNativeCode]
-  /// @brief Method RepaintPanels, addr 0x72a8880, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method RepaintPanels, addr 0x728fb04, size 0x70, virtual false, abstract: false, final false
   static inline void RepaintPanels(bool onlyOffscreen);
 
-  /// @brief Method SetRenderingCallbacks, addr 0x72a89a8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SetRenderingCallbacks, addr 0x728fc2c, size 0x78, virtual false, abstract: false, final false
   static inline void SetRenderingCallbacks(::System::Action_1<bool>* repaintPanels, ::System::Action* renderOffscreenPanels);
 
-  /// @brief Method SetUpdateCallback, addr 0x72a8958, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method SetUpdateCallback, addr 0x728fbdc, size 0x50, virtual false, abstract: false, final false
   static inline void SetUpdateCallback(::System::Action* callback);
 
-  /// @brief Method UnregisterRenderingCallbacks, addr 0x72a8ab0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method UnregisterRenderingCallbacks, addr 0x728fd34, size 0x28, virtual false, abstract: false, final false
   static inline void UnregisterRenderingCallbacks();
 
-  /// @brief Method UnsetRenderingCallbacks, addr 0x72a8a48, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method UnsetRenderingCallbacks, addr 0x728fccc, size 0x68, virtual false, abstract: false, final false
   static inline void UnsetRenderingCallbacks();
 
   /// [RequiredByNativeCode]
-  /// @brief Method UpdatePanels, addr 0x72a8818, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method UpdatePanels, addr 0x728fa9c, size 0x68, virtual false, abstract: false, final false
   static inline void UpdatePanels();
 
-  /// @brief Method VisualElementCreation, addr 0x72a8ad8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method VisualElementCreation, addr 0x728fd5c, size 0x28, virtual false, abstract: false, final false
   static inline void VisualElementCreation();
 
   static inline ::System::Action* getStaticF_RenderOffscreenPanelsCallback();

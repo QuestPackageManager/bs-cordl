@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/SegmentedControl.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__SegmentedControlCell_def.hpp"
@@ -82,7 +82,7 @@ public:
   SegmentedControl_IDataSource(SegmentedControl_IDataSource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23958 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23874 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -144,7 +144,7 @@ public:
 
   __declspec(property(get = get_selectedCellNumber)) int32_t selectedCellNumber;
 
-  /// @brief Method CreateCells, addr 0x63af984, size 0x644, virtual false, abstract: false, final false
+  /// @brief Method CreateCells, addr 0x6396bfc, size 0x644, virtual false, abstract: false, final false
   inline void CreateCells();
 
   /// @brief Method GetReusableCell, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -152,21 +152,21 @@ public:
     requires(::cordl_internals::type_constraint<T, ::HMUI::SegmentedControlCell*>)
   inline T GetReusableCell(::UnityEngine::Object* prefab);
 
-  /// @brief Method HandleCellSelectionDidChange, addr 0x63affd4, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method HandleCellSelectionDidChange, addr 0x639724c, size 0x174, virtual false, abstract: false, final false
   inline void HandleCellSelectionDidChange(::HMUI::SelectableCell* selectableCell, ::HMUI::SelectableCell_TransitionType transitionType, ::System::Object* changeOwner);
 
-  /// @brief Method HandleNonInteractableCellWasPressed, addr 0x63b0148, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method HandleNonInteractableCellWasPressed, addr 0x63973c0, size 0xb8, virtual false, abstract: false, final false
   inline void HandleNonInteractableCellWasPressed(::HMUI::SelectableCell* selectableCell);
 
   static inline ::HMUI::SegmentedControl* New_ctor();
 
-  /// @brief Method ReloadData, addr 0x63ae6a4, size 0x474, virtual false, abstract: false, final false
+  /// @brief Method ReloadData, addr 0x639591c, size 0x474, virtual false, abstract: false, final false
   inline void ReloadData();
 
-  /// @brief Method SelectCellWithNumber, addr 0x63b027c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method SelectCellWithNumber, addr 0x63974f4, size 0xac, virtual false, abstract: false, final false
   inline void SelectCellWithNumber(int32_t selectCellNumber);
 
-  /// @brief Method SetCallbackForCell, addr 0x63b0200, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method SetCallbackForCell, addr 0x6397478, size 0x7c, virtual false, abstract: false, final false
   inline void SetCallbackForCell(int32_t cellNumber, ::System::Action_1<int32_t>* callback);
 
   constexpr ::System::Collections::Generic::Dictionary_2<int32_t, ::System::Action_1<int32_t>*>* const& __cordl_internal_get__callbacks() const;
@@ -244,35 +244,35 @@ public:
 
   constexpr void __cordl_internal_set_didSelectCellEvent(::System::Action_2<::UnityW<::HMUI::SegmentedControl>, int32_t>* value);
 
-  /// @brief Method .ctor, addr 0x63af008, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6396280, size 0x20c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didPressNonInteractableCellEvent, addr 0x63af7ec, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didPressNonInteractableCellEvent, addr 0x6396a64, size 0xc0, virtual false, abstract: false, final false
   inline void add_didPressNonInteractableCellEvent(::System::Action_2<::UnityW<::HMUI::SegmentedControl>, int32_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didSelectCellEvent, addr 0x63af66c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didSelectCellEvent, addr 0x63968e4, size 0xc0, virtual false, abstract: false, final false
   inline void add_didSelectCellEvent(::System::Action_2<::UnityW<::HMUI::SegmentedControl>, int32_t>* value);
 
-  /// @brief Method get_cells, addr 0x63af97c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_cells, addr 0x6396bf4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::UnityW<::HMUI::SegmentedControlCell>>* get_cells();
 
-  /// @brief Method get_dataSource, addr 0x63af96c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dataSource, addr 0x6396be4, size 0x8, virtual false, abstract: false, final false
   inline ::HMUI::SegmentedControl_IDataSource* get_dataSource();
 
-  /// @brief Method get_selectedCellNumber, addr 0x63af974, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectedCellNumber, addr 0x6396bec, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_selectedCellNumber();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didPressNonInteractableCellEvent, addr 0x63af8ac, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didPressNonInteractableCellEvent, addr 0x6396b24, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didPressNonInteractableCellEvent(::System::Action_2<::UnityW<::HMUI::SegmentedControl>, int32_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didSelectCellEvent, addr 0x63af72c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didSelectCellEvent, addr 0x63969a4, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didSelectCellEvent(::System::Action_2<::UnityW<::HMUI::SegmentedControl>, int32_t>* value);
 
-  /// @brief Method set_dataSource, addr 0x63ae65c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_dataSource, addr 0x63958d4, size 0x8, virtual false, abstract: false, final false
   inline void set_dataSource(::HMUI::SegmentedControl_IDataSource* value);
 
 protected:
@@ -290,7 +290,7 @@ public:
   SegmentedControl(SegmentedControl const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23959 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23875 };
 
   /// [SerializeField]
   /// [NullAllowed((NullAllowedContext)0)]

@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SelectRegionViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__CompletableViewController_1_def.hpp"
 #include "GlobalNamespace/zzzz__RegionToLocalizationKeyPair_def.hpp"
 #include "GlobalNamespace/zzzz__Region_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SelectRegionViewController)
 namespace GlobalNamespace {
@@ -57,10 +57,10 @@ public:
 
   static inline ::GlobalNamespace::SelectRegionViewController___c* New_ctor();
 
-  /// @brief Method <DidActivate>b__3_1, addr 0x5dbd830, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__3_1, addr 0x5da499c, size 0xc, virtual false, abstract: false, final false
   inline ::StringW _DidActivate_b__3_1(::GlobalNamespace::RegionToLocalizationKeyPair p);
 
-  /// @brief Method .ctor, addr 0x5dbd82c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5da4998, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::SelectRegionViewController___c* getStaticF___9();
@@ -86,7 +86,7 @@ public:
   SelectRegionViewController___c(SelectRegionViewController___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7119 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7117 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -113,19 +113,19 @@ public:
   /// @brief Field _regionSelectionDropdown, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get__regionSelectionDropdown, put = __cordl_internal_set__regionSelectionDropdown)) ::UnityW<::HMUI::SimpleTextDropdown> _regionSelectionDropdown;
 
-  /// @brief Method DidActivate, addr 0x5dbd3a4, size 0x248, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5da4510, size 0x248, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method HandleRegionSelectionDropdownDidSelectCell, addr 0x5dbd6d4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method HandleRegionSelectionDropdownDidSelectCell, addr 0x5da4840, size 0x44, virtual false, abstract: false, final false
   inline void HandleRegionSelectionDropdownDidSelectCell(::HMUI::DropdownWithTableView* dropdown, int32_t idx);
 
   static inline ::GlobalNamespace::SelectRegionViewController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5dbd5ec, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5da4758, size 0xe8, virtual true, abstract: false, final false
   inline void OnDestroy();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__3_0, addr 0x5dbd75c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__3_0, addr 0x5da48c8, size 0x7c, virtual false, abstract: false, final false
   inline void _DidActivate_b__3_0();
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__continueButton() const;
@@ -146,7 +146,7 @@ public:
 
   constexpr void __cordl_internal_set__regionSelectionDropdown(::UnityW<::HMUI::SimpleTextDropdown> value);
 
-  /// @brief Method .ctor, addr 0x5dbd718, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5da4884, size 0x44, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -164,7 +164,7 @@ public:
   SelectRegionViewController(SelectRegionViewController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7120 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7118 };
 
   /// [SerializeField]
   /// @brief Field _continueButton, offset: 0x80, size: 0x8, def value: None

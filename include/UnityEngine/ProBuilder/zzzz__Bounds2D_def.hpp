@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Bounds2D.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Bounds2D)
 namespace System::Collections::Generic {
@@ -59,25 +59,25 @@ public:
 
   __declspec(property(get = get_size, put = set_size)) ::UnityEngine::Vector2 size;
 
-  /// @brief Method Center, addr 0x6afe500, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method Center, addr 0x6ae5778, size 0x2a8, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 Center(::System::Collections::Generic::IList_1<::UnityEngine::Vector2>* points);
 
-  /// @brief Method Center, addr 0x6afe7a8, size 0x450, virtual false, abstract: false, final false
+  /// @brief Method Center, addr 0x6ae5a20, size 0x450, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 Center(::System::Collections::Generic::IList_1<::UnityEngine::Vector2>* points, ::System::Collections::Generic::IList_1<int32_t>* indexes);
 
-  /// @brief Method Center, addr 0x6aff050, size 0x4f0, virtual false, abstract: false, final false
+  /// @brief Method Center, addr 0x6ae62c8, size 0x4f0, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 Center(::System::Collections::Generic::IList_1<::UnityEngine::Vector4>* points, ::System::Collections::Generic::IEnumerable_1<int32_t>* indexes);
 
-  /// @brief Method ContainsPoint, addr 0x6afe1cc, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method ContainsPoint, addr 0x6ae5444, size 0x48, virtual false, abstract: false, final false
   inline bool ContainsPoint(::UnityEngine::Vector2 point);
 
-  /// @brief Method Intersects, addr 0x6afe408, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Intersects, addr 0x6ae5680, size 0x38, virtual false, abstract: false, final false
   inline bool Intersects(::UnityEngine::ProBuilder::Bounds2D* bounds);
 
-  /// @brief Method Intersects, addr 0x6afe440, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method Intersects, addr 0x6ae56b8, size 0xc0, virtual false, abstract: false, final false
   inline bool Intersects(::UnityEngine::Rect rect);
 
-  /// @brief Method IntersectsLineSegment, addr 0x6afe214, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method IntersectsLineSegment, addr 0x6ae548c, size 0x180, virtual false, abstract: false, final false
   inline bool IntersectsLineSegment(::UnityEngine::Vector2 lineStart, ::UnityEngine::Vector2 lineEnd);
 
   static inline ::UnityEngine::ProBuilder::Bounds2D* New_ctor();
@@ -92,16 +92,16 @@ public:
 
   static inline ::UnityEngine::ProBuilder::Bounds2D* New_ctor(::System::Collections::Generic::IList_1<::UnityEngine::Vector2>* points, ::System::Collections::Generic::IList_1<int32_t>* indexes);
 
-  /// @brief Method SetWithPoints, addr 0x6afd66c, size 0x304, virtual false, abstract: false, final false
+  /// @brief Method SetWithPoints, addr 0x6ae48e4, size 0x304, virtual false, abstract: false, final false
   inline void SetWithPoints(::System::Collections::Generic::IList_1<::UnityEngine::Vector2>* points);
 
-  /// @brief Method SetWithPoints, addr 0x6afd9f8, size 0x570, virtual false, abstract: false, final false
+  /// @brief Method SetWithPoints, addr 0x6ae4c70, size 0x570, virtual false, abstract: false, final false
   inline void SetWithPoints(::System::Collections::Generic::IList_1<::UnityEngine::Vector2>* points, ::System::Collections::Generic::IList_1<int32_t>* indexes);
 
-  /// @brief Method Size, addr 0x6afebf8, size 0x458, virtual false, abstract: false, final false
+  /// @brief Method Size, addr 0x6ae5e70, size 0x458, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 Size(::System::Collections::Generic::IList_1<::UnityEngine::Vector2>* points, ::System::Collections::Generic::IList_1<int32_t>* indexes);
 
-  /// @brief Method ToString, addr 0x6aff540, size 0x13c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6ae67b8, size 0x13c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::UnityEngine::Vector2 const& __cordl_internal_get_center() const;
@@ -122,34 +122,34 @@ public:
 
   constexpr void __cordl_internal_set_m_Size(::UnityEngine::Vector2 value);
 
-  /// @brief Method .ctor, addr 0x6afd4e4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ae475c, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6afd550, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ae47c8, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector2 center, ::UnityEngine::Vector2 size);
 
-  /// @brief Method .ctor, addr 0x6afe0c4, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ae533c, size 0x108, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::UnityEngine::Vector2> points, int32_t length);
 
-  /// @brief Method .ctor, addr 0x6afdf68, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ae51e0, size 0x15c, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::UnityEngine::Vector3> points, ::ArrayW<::UnityEngine::ProBuilder::Edge> edges);
 
-  /// @brief Method .ctor, addr 0x6afd5ec, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ae4864, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::IList_1<::UnityEngine::Vector2>* points);
 
-  /// @brief Method .ctor, addr 0x6afd970, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ae4be8, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::IList_1<::UnityEngine::Vector2>* points, ::System::Collections::Generic::IList_1<int32_t>* indexes);
 
-  /// @brief Method get_corners, addr 0x6afd418, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method get_corners, addr 0x6ae4690, size 0xcc, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Vector2> get_corners();
 
-  /// @brief Method get_extents, addr 0x6afd410, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_extents, addr 0x6ae4688, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_extents();
 
-  /// @brief Method get_size, addr 0x6afd3f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_size, addr 0x6ae4668, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_size();
 
-  /// @brief Method set_size, addr 0x6afd3f8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_size, addr 0x6ae4670, size 0x18, virtual false, abstract: false, final false
   inline void set_size(::UnityEngine::Vector2 value);
 
 protected:
@@ -167,7 +167,7 @@ public:
   Bounds2D(Bounds2D const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17277 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17275 };
 
   /// @brief Field center, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Vector2 ___center;

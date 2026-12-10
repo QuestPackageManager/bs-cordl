@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Text/EncoderFallbackBuffer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -55,16 +55,16 @@ public:
   /// @brief Method GetNextChar, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline char16_t GetNextChar();
 
-  /// @brief Method InternalFallback, addr 0x5f28ddc, size 0x184, virtual true, abstract: false, final false
+  /// @brief Method InternalFallback, addr 0x5f10048, size 0x184, virtual true, abstract: false, final false
   inline bool InternalFallback(char16_t ch, ::by_ref<char16_t*> chars);
 
-  /// @brief Method InternalGetNextChar, addr 0x5f28dac, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method InternalGetNextChar, addr 0x5f10018, size 0x30, virtual false, abstract: false, final false
   inline char16_t InternalGetNextChar();
 
-  /// @brief Method InternalInitialize, addr 0x5f28d94, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method InternalInitialize, addr 0x5f10000, size 0x18, virtual false, abstract: false, final false
   inline void InternalInitialize(char16_t* charStart, char16_t* charEnd, ::System::Text::EncoderNLS* encoder, bool setEncoder);
 
-  /// @brief Method InternalReset, addr 0x5f28d7c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method InternalReset, addr 0x5f0ffe8, size 0x18, virtual false, abstract: false, final false
   inline void InternalReset();
 
   /// @brief Method MovePrevious, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -72,10 +72,10 @@ public:
 
   static inline ::System::Text::EncoderFallbackBuffer* New_ctor();
 
-  /// @brief Method Reset, addr 0x5f28d54, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x5f0ffc0, size 0x28, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method ThrowLastCharRecursive, addr 0x5f28f60, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method ThrowLastCharRecursive, addr 0x5f101cc, size 0x88, virtual false, abstract: false, final false
   inline void ThrowLastCharRecursive(int32_t charRecursive);
 
   constexpr bool const& __cordl_internal_get_bFallingBack() const;
@@ -120,7 +120,7 @@ public:
 
   constexpr void __cordl_internal_set_setEncoder(bool value);
 
-  /// @brief Method .ctor, addr 0x5f28374, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f0f5e0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_Remaining, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false

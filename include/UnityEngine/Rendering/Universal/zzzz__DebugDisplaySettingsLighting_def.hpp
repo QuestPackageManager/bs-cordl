@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/DebugDisplaySettingsLighting.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -136,7 +136,7 @@ public:
   DebugDisplaySettingsLighting_Strings(DebugDisplaySettingsLighting_Strings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12829 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12827 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -157,16 +157,16 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::WidgetFactory_DebugDisplaySettingsLighting___c__DisplayClass0_0* New_ctor();
 
-  /// @brief Method <CreateLightingDebugMode>b__0, addr 0x6cb73a0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <CreateLightingDebugMode>b__0, addr 0x6c9e618, size 0x58, virtual false, abstract: false, final false
   inline int32_t _CreateLightingDebugMode_b__0();
 
-  /// @brief Method <CreateLightingDebugMode>b__1, addr 0x6cb73f8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <CreateLightingDebugMode>b__1, addr 0x6c9e670, size 0x64, virtual false, abstract: false, final false
   inline void _CreateLightingDebugMode_b__1(int32_t value);
 
-  /// @brief Method <CreateLightingDebugMode>b__2, addr 0x6cb745c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <CreateLightingDebugMode>b__2, addr 0x6c9e6d4, size 0x58, virtual false, abstract: false, final false
   inline int32_t _CreateLightingDebugMode_b__2();
 
-  /// @brief Method <CreateLightingDebugMode>b__3, addr 0x6cb74b4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <CreateLightingDebugMode>b__3, addr 0x6c9e72c, size 0x64, virtual false, abstract: false, final false
   inline void _CreateLightingDebugMode_b__3(int32_t value);
 
   constexpr ::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting_SettingsPanel* const& __cordl_internal_get_panel() const;
@@ -175,7 +175,7 @@ public:
 
   constexpr void __cordl_internal_set_panel(::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting_SettingsPanel* value);
 
-  /// @brief Method .ctor, addr 0x6cb6e4c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c9e0c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -193,7 +193,7 @@ public:
   WidgetFactory_DebugDisplaySettingsLighting___c__DisplayClass0_0(WidgetFactory_DebugDisplaySettingsLighting___c__DisplayClass0_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12830 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12828 };
 
   /// @brief Field panel, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting_SettingsPanel* ___panel;
@@ -219,10 +219,10 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::WidgetFactory_DebugDisplaySettingsLighting___c__DisplayClass1_0* New_ctor();
 
-  /// @brief Method <CreateLightingFeatures>b__0, addr 0x6cb7518, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method <CreateLightingFeatures>b__0, addr 0x6c9e790, size 0x88, virtual false, abstract: false, final false
   inline ::System::Enum* _CreateLightingFeatures_b__0();
 
-  /// @brief Method <CreateLightingFeatures>b__1, addr 0x6cb75a0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method <CreateLightingFeatures>b__1, addr 0x6c9e818, size 0xa4, virtual false, abstract: false, final false
   inline void _CreateLightingFeatures_b__1(::System::Enum* value);
 
   constexpr ::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting_SettingsPanel* const& __cordl_internal_get_panel() const;
@@ -231,7 +231,7 @@ public:
 
   constexpr void __cordl_internal_set_panel(::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting_SettingsPanel* value);
 
-  /// @brief Method .ctor, addr 0x6cb7064, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c9e2dc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -249,7 +249,7 @@ public:
   WidgetFactory_DebugDisplaySettingsLighting___c__DisplayClass1_0(WidgetFactory_DebugDisplaySettingsLighting___c__DisplayClass1_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12831 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12829 };
 
   /// @brief Field panel, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting_SettingsPanel* ___panel;
@@ -275,16 +275,16 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::WidgetFactory_DebugDisplaySettingsLighting___c__DisplayClass2_0* New_ctor();
 
-  /// @brief Method <CreateHDRDebugMode>b__0, addr 0x6cb7644, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <CreateHDRDebugMode>b__0, addr 0x6c9e8bc, size 0x58, virtual false, abstract: false, final false
   inline int32_t _CreateHDRDebugMode_b__0();
 
-  /// @brief Method <CreateHDRDebugMode>b__1, addr 0x6cb769c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <CreateHDRDebugMode>b__1, addr 0x6c9e914, size 0x64, virtual false, abstract: false, final false
   inline void _CreateHDRDebugMode_b__1(int32_t value);
 
-  /// @brief Method <CreateHDRDebugMode>b__2, addr 0x6cb7700, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <CreateHDRDebugMode>b__2, addr 0x6c9e978, size 0x58, virtual false, abstract: false, final false
   inline int32_t _CreateHDRDebugMode_b__2();
 
-  /// @brief Method <CreateHDRDebugMode>b__3, addr 0x6cb7758, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <CreateHDRDebugMode>b__3, addr 0x6c9e9d0, size 0x64, virtual false, abstract: false, final false
   inline void _CreateHDRDebugMode_b__3(int32_t value);
 
   constexpr ::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting_SettingsPanel* const& __cordl_internal_get_panel() const;
@@ -293,7 +293,7 @@ public:
 
   constexpr void __cordl_internal_set_panel(::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting_SettingsPanel* value);
 
-  /// @brief Method .ctor, addr 0x6cb739c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c9e614, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -311,7 +311,7 @@ public:
   WidgetFactory_DebugDisplaySettingsLighting___c__DisplayClass2_0(WidgetFactory_DebugDisplaySettingsLighting___c__DisplayClass2_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12832 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12830 };
 
   /// @brief Field panel, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting_SettingsPanel* ___panel;
@@ -337,13 +337,13 @@ public:
 
   using __c__DisplayClass2_0 = ::UnityEngine::Rendering::Universal::WidgetFactory_DebugDisplaySettingsLighting___c__DisplayClass2_0;
 
-  /// @brief Method CreateHDRDebugMode, addr 0x6cb7068, size 0x334, virtual false, abstract: false, final false
+  /// @brief Method CreateHDRDebugMode, addr 0x6c9e2e0, size 0x334, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::DebugUI_Widget* CreateHDRDebugMode(::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting_SettingsPanel* panel);
 
-  /// @brief Method CreateLightingDebugMode, addr 0x6cb6b18, size 0x334, virtual false, abstract: false, final false
+  /// @brief Method CreateLightingDebugMode, addr 0x6c9dd90, size 0x334, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::DebugUI_Widget* CreateLightingDebugMode(::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting_SettingsPanel* panel);
 
-  /// @brief Method CreateLightingFeatures, addr 0x6cb6e50, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method CreateLightingFeatures, addr 0x6c9e0c8, size 0x214, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::DebugUI_Widget* CreateLightingFeatures(::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting_SettingsPanel* panel);
 
 protected:
@@ -361,7 +361,7 @@ public:
   DebugDisplaySettingsLighting_WidgetFactory(DebugDisplaySettingsLighting_WidgetFactory const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12833 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12831 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -379,7 +379,7 @@ public:
   // Declarations
   static inline ::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting_SettingsPanel* New_ctor(::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting* data);
 
-  /// @brief Method .ctor, addr 0x6cb6810, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c9da88, size 0x1fc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting* data);
 
 protected:
@@ -397,7 +397,7 @@ public:
   DebugDisplaySettingsLighting_SettingsPanel(DebugDisplaySettingsLighting_SettingsPanel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12834 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12832 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -450,7 +450,7 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::DebugDisplaySettingsLighting* New_ctor();
 
-  /// @brief Method UnityEngine.Rendering.IDebugDisplaySettingsData.CreatePanel, addr 0x6cb67b4, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Rendering.IDebugDisplaySettingsData.CreatePanel, addr 0x6c9da2c, size 0x5c, virtual true, abstract: false, final true
   inline ::UnityEngine::Rendering::IDebugDisplaySettingsPanelDisposable* UnityEngine_Rendering_IDebugDisplaySettingsData_CreatePanel();
 
   constexpr ::UnityEngine::Rendering::Universal::HDRDebugMode const& __cordl_internal_get__hdrDebugMode_k__BackingField() const;
@@ -471,28 +471,28 @@ public:
 
   constexpr void __cordl_internal_set__lightingFeatureFlags_k__BackingField(::UnityEngine::Rendering::Universal::DebugLightingFeatureFlags value);
 
-  /// @brief Method .ctor, addr 0x6cb6a0c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c9dc84, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AreAnySettingsActive, addr 0x6cb6770, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method get_AreAnySettingsActive, addr 0x6c9d9e8, size 0x28, virtual true, abstract: false, final true
   inline bool get_AreAnySettingsActive();
 
-  /// @brief Method get_IsLightingActive, addr 0x6cb67ac, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_IsLightingActive, addr 0x6c9da24, size 0x8, virtual true, abstract: false, final true
   inline bool get_IsLightingActive();
 
-  /// @brief Method get_IsPostProcessingAllowed, addr 0x6cb6798, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method get_IsPostProcessingAllowed, addr 0x6c9da10, size 0x14, virtual true, abstract: false, final true
   inline bool get_IsPostProcessingAllowed();
 
   /// [CompilerGenerated]
-  /// @brief Method get_hdrDebugMode, addr 0x6cb6760, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hdrDebugMode, addr 0x6c9d9d8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::HDRDebugMode get_hdrDebugMode();
 
   /// [CompilerGenerated]
-  /// @brief Method get_lightingDebugMode, addr 0x6cb6740, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightingDebugMode, addr 0x6c9d9b8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DebugLightingMode get_lightingDebugMode();
 
   /// [CompilerGenerated]
-  /// @brief Method get_lightingFeatureFlags, addr 0x6cb6750, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightingFeatureFlags, addr 0x6c9d9c8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DebugLightingFeatureFlags get_lightingFeatureFlags();
 
   /// @brief Convert to "::UnityEngine::Rendering::IDebugDisplaySettingsData"
@@ -502,15 +502,15 @@ public:
   constexpr ::UnityEngine::Rendering::IDebugDisplaySettingsQuery* i___UnityEngine__Rendering__IDebugDisplaySettingsQuery() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_hdrDebugMode, addr 0x6cb6768, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_hdrDebugMode, addr 0x6c9d9e0, size 0x8, virtual false, abstract: false, final false
   inline void set_hdrDebugMode(::UnityEngine::Rendering::Universal::HDRDebugMode value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_lightingDebugMode, addr 0x6cb6748, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lightingDebugMode, addr 0x6c9d9c0, size 0x8, virtual false, abstract: false, final false
   inline void set_lightingDebugMode(::UnityEngine::Rendering::Universal::DebugLightingMode value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_lightingFeatureFlags, addr 0x6cb6758, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lightingFeatureFlags, addr 0x6c9d9d0, size 0x8, virtual false, abstract: false, final false
   inline void set_lightingFeatureFlags(::UnityEngine::Rendering::Universal::DebugLightingFeatureFlags value);
 
 protected:
@@ -528,7 +528,7 @@ public:
   DebugDisplaySettingsLighting(DebugDisplaySettingsLighting const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12835 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12833 };
 
   /// [CompilerGenerated]
   /// @brief Field <lightingDebugMode>k__BackingField, offset: 0x10, size: 0x4, def value: None

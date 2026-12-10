@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/ColorLookup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__VolumeComponent_def.hpp"
@@ -39,16 +39,16 @@ public:
   /// @brief Convert operator to "::UnityEngine::Rendering::IPostProcessComponent"
   constexpr operator ::UnityEngine::Rendering::IPostProcessComponent*() noexcept;
 
-  /// @brief Method IsActive, addr 0x6cfb608, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method IsActive, addr 0x6ce2880, size 0x44, virtual true, abstract: false, final true
   inline bool IsActive();
 
   /// [Obsolete("Unused. #from(2023.1)")]
-  /// @brief Method IsTileCompatible, addr 0x6cfb8c4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method IsTileCompatible, addr 0x6ce2b3c, size 0x8, virtual true, abstract: false, final true
   inline bool IsTileCompatible();
 
   static inline ::UnityEngine::Rendering::Universal::ColorLookup* New_ctor();
 
-  /// @brief Method ValidateLUT, addr 0x6cfb64c, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method ValidateLUT, addr 0x6ce28c4, size 0x278, virtual false, abstract: false, final false
   inline bool ValidateLUT();
 
   constexpr ::UnityEngine::Rendering::ClampedFloatParameter* const& __cordl_internal_get_contribution() const;
@@ -63,7 +63,7 @@ public:
 
   constexpr void __cordl_internal_set_texture(::UnityEngine::Rendering::TextureParameter* value);
 
-  /// @brief Method .ctor, addr 0x6cfb8cc, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ce2b44, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::UnityEngine::Rendering::IPostProcessComponent"
@@ -84,7 +84,7 @@ public:
   ColorLookup(ColorLookup const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13038 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13036 };
 
   /// [Tooltip("A 2D Lookup Texture (LUT) to use for color grading.")]
   /// @brief Field texture, offset: 0x38, size: 0x8, def value: None

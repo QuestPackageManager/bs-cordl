@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Audio/IAudioGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Object_def.hpp"
@@ -67,7 +67,7 @@ public:
   IAudioGenerator(IAudioGenerator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20441 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20439 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -92,13 +92,13 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::Object*> && ::cordl_internals::type_constraint<T, ::UnityEngine::Audio::IAudioGenerator*>)
   inline void Set(T value);
 
-  /// @brief Method .ctor, addr 0x6ee9de0, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ed1058, size 0xbc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Audio::IAudioGenerator* audioGenerator);
 
-  /// @brief Method get_definition, addr 0x6ee9cd8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_definition, addr 0x6ed0f50, size 0x4c, virtual false, abstract: false, final false
   inline ::UnityEngine::Audio::IAudioGenerator* get_definition();
 
-  /// @brief Method set_definition, addr 0x6ee9d24, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method set_definition, addr 0x6ed0f9c, size 0xbc, virtual false, abstract: false, final false
   inline void set_definition(::UnityEngine::Audio::IAudioGenerator* value);
 
   // Ctor Parameters []
@@ -109,7 +109,7 @@ public:
   constexpr IAudioGenerator_Serializable(::UnityW<::UnityEngine::Object> Reference) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20440 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20438 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

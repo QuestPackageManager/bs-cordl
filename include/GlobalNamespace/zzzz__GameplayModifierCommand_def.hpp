@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameplayModifierCommand.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ConsoleCommandBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GameplayModifierCommand)
 namespace GlobalNamespace {
 struct ConsoleMessage;
@@ -49,18 +49,18 @@ public:
 
   __declspec(property(get = get_description)) ::StringW description;
 
-  /// @brief Method ExecuteAsync, addr 0x35844e8, size 0x1d0, virtual true, abstract: false, final false
+  /// @brief Method ExecuteAsync, addr 0x356ed00, size 0x1d0, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<bool>* ExecuteAsync(::System::Collections::Generic::List_1<::GlobalNamespace::ConsoleMessage>* messages);
 
-  /// @brief Method GetGameplayModifierString, addr 0x3585cbc, size 0x728, virtual false, abstract: false, final false
+  /// @brief Method GetGameplayModifierString, addr 0x35704d4, size 0x728, virtual false, abstract: false, final false
   inline ::StringW GetGameplayModifierString();
 
   static inline ::GlobalNamespace::GameplayModifierCommand* New_ctor();
 
-  /// @brief Method PrintModifierState, addr 0x3585124, size 0xb98, virtual false, abstract: false, final false
+  /// @brief Method PrintModifierState, addr 0x356f93c, size 0xb98, virtual false, abstract: false, final false
   inline void PrintModifierState(::StringW modifierName, ::System::Collections::Generic::List_1<::GlobalNamespace::ConsoleMessage>* messages);
 
-  /// @brief Method SetModifierState, addr 0x35846b8, size 0xa6c, virtual false, abstract: false, final false
+  /// @brief Method SetModifierState, addr 0x356eed0, size 0xa6c, virtual false, abstract: false, final false
   inline bool SetModifierState(::StringW modifierName, bool state, ::System::Collections::Generic::List_1<::GlobalNamespace::ConsoleMessage>* messages);
 
   constexpr ::GlobalNamespace::OptionalArgument_1<::StringW>* const& __cordl_internal_get__modifierName() const;
@@ -81,13 +81,13 @@ public:
 
   constexpr void __cordl_internal_set__set(::GlobalNamespace::OptionalArgument_1<bool>* value);
 
-  /// @brief Method .ctor, addr 0x35863e4, size 0x490, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3570bfc, size 0x490, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_commandName, addr 0x3584460, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_commandName, addr 0x356ec78, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_commandName();
 
-  /// @brief Method get_description, addr 0x35844a4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_description, addr 0x356ecbc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_description();
 
 protected:
@@ -105,7 +105,7 @@ public:
   GameplayModifierCommand(GameplayModifierCommand const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19780 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19778 };
 
   /// [Inject]
   /// @brief Field _playerDataModel, offset: 0x38, size: 0x8, def value: None

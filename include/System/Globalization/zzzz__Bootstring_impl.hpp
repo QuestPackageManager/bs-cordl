@@ -8,7 +8,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Globalization::Bootstring::*)(char16_t, int32_t, int32_t, int32_t, int32_t, int32_t, int32_t, int32_t)>(
     &::System::Globalization::Bootstring::_ctor)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x603505c;
+  constexpr static std::size_t addrs = 0x601c2c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -25,7 +25,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::Globalization::Bootstring::*)(::StringW, int32_t)>(&::System::Globalization::Bootstring::Encode)> {
   constexpr static std::size_t size = 0x304;
-  constexpr static std::size_t addrs = 0x60346c0;
+  constexpr static std::size_t addrs = 0x601b92c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -38,7 +38,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<char16_t (::System::Globalization::Bootstring::*)(int32_t)>(&::System::Globalization::Bootstring::EncodeDigit)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6035078;
+  constexpr static std::size_t addrs = 0x601c2e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -51,7 +51,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Globalization::Bootstring::*)(char16_t)>(&::System::Globalization::Bootstring::DecodeDigit)> {
   constexpr static std::size_t size = 0x40;
-  constexpr static std::size_t addrs = 0x6035104;
+  constexpr static std::size_t addrs = 0x601c370;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -64,7 +64,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Globalization::Bootstring::*)(int32_t, int32_t, bool)>(&::System::Globalization::Bootstring::Adapt)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x6035090;
+  constexpr static std::size_t addrs = 0x601c2fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -78,7 +78,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::Globalization::Bootstring::*)(::StringW, int32_t)>(&::System::Globalization::Bootstring::Decode)> {
   constexpr static std::size_t size = 0x2b8;
-  constexpr static std::size_t addrs = 0x6034da4;
+  constexpr static std::size_t addrs = 0x601c010;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

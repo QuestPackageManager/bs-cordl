@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Mono/Unity/Debug.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Debug)
 namespace Mono::Security::Interface {
 struct AlertDescription;
@@ -29,10 +29,10 @@ namespace Mono::Unity {
 class CORDL_TYPE Debug : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CheckAndThrow, addr 0x642a160, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method CheckAndThrow, addr 0x64113d8, size 0x98, virtual false, abstract: false, final false
   static inline void CheckAndThrow(::Mono::Unity::UnityTls_unitytls_errorstate errorState, ::StringW context, ::Mono::Security::Interface::AlertDescription defaultAlert);
 
-  /// @brief Method CheckAndThrow, addr 0x642a1f8, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method CheckAndThrow, addr 0x6411470, size 0xd0, virtual false, abstract: false, final false
   static inline void CheckAndThrow(::Mono::Unity::UnityTls_unitytls_errorstate errorState, ::Mono::Unity::UnityTls_unitytls_x509verify_result verifyResult, ::StringW context,
                                    ::Mono::Security::Interface::AlertDescription defaultAlert);
 
@@ -51,7 +51,7 @@ public:
   Debug(Debug const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11886 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11884 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Ucs4Decoder1234.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__Ucs4Decoder_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Ucs4Decoder1234)
 // Forward declare root types
@@ -21,12 +21,12 @@ namespace System::Xml {
 class CORDL_TYPE Ucs4Decoder1234 : public ::System::Xml::Ucs4Decoder {
 public:
   // Declarations
-  /// @brief Method GetFullChars, addr 0x6749458, size 0x200, virtual true, abstract: false, final false
+  /// @brief Method GetFullChars, addr 0x67306d0, size 0x200, virtual true, abstract: false, final false
   inline int32_t GetFullChars(::ArrayW<uint8_t> bytes, int32_t byteIndex, int32_t byteCount, ::ArrayW<char16_t> chars, int32_t charIndex);
 
   static inline ::System::Xml::Ucs4Decoder1234* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6748aa4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x672fd1c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -44,7 +44,7 @@ public:
   Ucs4Decoder1234(Ucs4Decoder1234 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11423 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11421 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

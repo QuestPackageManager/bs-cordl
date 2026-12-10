@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/GraphQL/Client/GraphQLErrorException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GraphQLErrorException)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -62,31 +62,31 @@ public:
 
   constexpr void __cordl_internal_set__StackTrace_k__BackingField(::System::Collections::Generic::List_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x63793a8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6360614, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Class, addr 0x6379378, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Class, addr 0x63605e4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Class();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Message, addr 0x6379388, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Message, addr 0x63605f4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Message();
 
   /// [CompilerGenerated]
-  /// @brief Method get_StackTrace, addr 0x6379398, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_StackTrace, addr 0x6360604, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::StringW>* get_StackTrace();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Class, addr 0x6379380, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Class, addr 0x63605ec, size 0x8, virtual false, abstract: false, final false
   inline void set_Class(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Message, addr 0x6379390, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Message, addr 0x63605fc, size 0x8, virtual false, abstract: false, final false
   inline void set_Message(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_StackTrace, addr 0x63793a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_StackTrace, addr 0x636060c, size 0x8, virtual false, abstract: false, final false
   inline void set_StackTrace(::System::Collections::Generic::List_1<::StringW>* value);
 
 protected:
@@ -104,7 +104,7 @@ public:
   GraphQLErrorException(GraphQLErrorException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21102 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21100 };
 
   /// [CompilerGenerated]
   /// @brief Field <Class>k__BackingField, offset: 0x10, size: 0x8, def value: None

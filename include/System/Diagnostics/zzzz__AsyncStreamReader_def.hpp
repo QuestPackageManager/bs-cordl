@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/AsyncStreamReader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AsyncStreamReader)
 namespace System::IO {
@@ -66,16 +66,16 @@ public:
   /// @brief Field syncObject, offset 0x48, size 0x8
   __declspec(property(get = __cordl_internal_get_syncObject, put = __cordl_internal_set_syncObject)) ::System::Object* syncObject;
 
-  /// @brief Method CancelOperation, addr 0x68010b4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method CancelOperation, addr 0x67e832c, size 0xc, virtual false, abstract: false, final false
   inline void CancelOperation();
 
-  /// @brief Method Close, addr 0x6800d20, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x67e7f98, size 0x10, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method Dispose, addr 0x6800d30, size 0x384, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x67e7fa8, size 0x384, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method WaitUtilEOF, addr 0x68010c0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method WaitUtilEOF, addr 0x67e8338, size 0x44, virtual false, abstract: false, final false
   inline void WaitUtilEOF();
 
   constexpr ::System::IAsyncResult* const& __cordl_internal_get_asyncReadResult() const;
@@ -147,7 +147,7 @@ public:
   AsyncStreamReader(AsyncStreamReader const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12086 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12084 };
 
   /// @brief Field stream, offset: 0x10, size: 0x8, def value: None
   ::System::IO::Stream* ___stream;

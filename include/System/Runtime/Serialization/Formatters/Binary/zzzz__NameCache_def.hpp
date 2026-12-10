@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/NameCache.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NameCache)
 namespace System::Collections::Concurrent {
 template <typename TKey, typename TValue> class ConcurrentDictionary_2;
@@ -32,12 +32,12 @@ public:
   /// @brief Field name, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_name, put = __cordl_internal_set_name)) ::StringW name;
 
-  /// @brief Method GetCachedValue, addr 0x5fb8f20, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetCachedValue, addr 0x5fa018c, size 0xb0, virtual false, abstract: false, final false
   inline ::System::Object* GetCachedValue(::StringW name);
 
   static inline ::System::Runtime::Serialization::Formatters::Binary::NameCache* New_ctor();
 
-  /// @brief Method SetCachedValue, addr 0x5fb93c4, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method SetCachedValue, addr 0x5fa0630, size 0x98, virtual false, abstract: false, final false
   inline void SetCachedValue(::System::Object* value);
 
   constexpr ::StringW const& __cordl_internal_get_name() const;
@@ -46,7 +46,7 @@ public:
 
   constexpr void __cordl_internal_set_name(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5fb5594, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f9c800, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Collections::Concurrent::ConcurrentDictionary_2<::StringW, ::System::Object*>* getStaticF_ht();

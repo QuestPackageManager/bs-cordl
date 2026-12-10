@@ -48,7 +48,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::LowLevelPhysics2D::PhysicsBody::*)()>(&::UnityEngine::LowLevelPhysics2D::PhysicsBody::ToString)> {
   constexpr static std::size_t size = 0x244;
-  constexpr static std::size_t addrs = 0x7012f20;
+  constexpr static std::size_t addrs = 0x6ffa1a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -61,7 +61,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::LowLevelPhysics2D::PhysicsBody::*)(::System::Object*)>(&::UnityEngine::LowLevelPhysics2D::PhysicsBody::Equals)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x70131f0;
+  constexpr static std::size_t addrs = 0x6ffa474;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -75,7 +75,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::LowLevelPhysics2D::PhysicsBody::*)(::UnityEngine::LowLevelPhysics2D::PhysicsBody)>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsBody::Equals)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x7013258;
+  constexpr static std::size_t addrs = 0x6ffa4dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -89,7 +89,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::LowLevelPhysics2D::PhysicsBody::*)()>(&::UnityEngine::LowLevelPhysics2D::PhysicsBody::GetHashCode)> {
   constexpr static std::size_t size = 0x88;
-  constexpr static std::size_t addrs = 0x7013290;
+  constexpr static std::size_t addrs = 0x6ffa514;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -102,7 +102,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::LowLevelPhysics2D::PhysicsBody::*)()>(&::UnityEngine::LowLevelPhysics2D::PhysicsBody::get_isValid)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x7013164;
+  constexpr static std::size_t addrs = 0x6ffa3e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsBody>(), { "get_isValid", {}, {} })));
@@ -115,7 +115,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsBody_BodyType (::UnityEngine::LowLevelPhysics2D::PhysicsBody::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsBody::get_type)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x70131ac;
+  constexpr static std::size_t addrs = 0x6ffa430;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsBody>(), { "get_type", {}, {} })));
@@ -127,7 +127,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::LowLevelPhysics2D::PhysicsBody::*)()>(&::UnityEngine::LowLevelPhysics2D::PhysicsBody::get_callbackTarget)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x7013318;
+  constexpr static std::size_t addrs = 0x6ffa59c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsBody>(), { "get_callbackTarget", {}, {} })));
@@ -191,7 +191,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsBody (::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::get_body)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x701335c;
+  constexpr static std::size_t addrs = 0x6ffa5e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -205,7 +205,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteMode (::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::get_transformWriteMode)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7013364;
+  constexpr static std::size_t addrs = 0x6ffa5e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -219,7 +219,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsTransform (::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::get_physicsTransform)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x701336c;
+  constexpr static std::size_t addrs = 0x6ffa5f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -233,7 +233,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Vector2 (::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::get_linearVelocity)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7013378;
+  constexpr static std::size_t addrs = 0x6ffa5fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -247,7 +247,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::get_angularVelocity)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7013380;
+  constexpr static std::size_t addrs = 0x6ffa604;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -261,7 +261,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Vector3 (::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::get_positionFrom)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x7013388;
+  constexpr static std::size_t addrs = 0x6ffa60c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -275,7 +275,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::*)(::UnityEngine::Vector3)>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::set_positionFrom)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x7013394;
+  constexpr static std::size_t addrs = 0x6ffa618;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween>(),
@@ -289,7 +289,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Quaternion (::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::get_rotationFrom)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x70133a0;
+  constexpr static std::size_t addrs = 0x6ffa624;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -303,7 +303,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::*)(::UnityEngine::Quaternion)>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween::set_rotationFrom)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x70133ac;
+  constexpr static std::size_t addrs = 0x6ffa630;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteTween>(),

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TimelineArrayReference.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__DirectionalLight_def.hpp"
@@ -9,7 +9,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__CanvasGroup_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Transform_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TimelineArrayReference)
@@ -160,7 +160,7 @@ public:
 
   constexpr void __cordl_internal_set_arrayType(::GlobalNamespace::TimelineArrayReference_ArrayTypes value);
 
-  /// @brief Method .ctor, addr 0x5d5e4cc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d45d8c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

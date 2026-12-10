@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AddressableAssets/AssetReferenceT_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/AddressableAssets/zzzz__AssetReference_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AssetReferenceT_1)
 namespace UnityEngine::ResourceManagement::AsyncOperations {
 template <typename TObject> struct AsyncOperationHandle_1;
@@ -57,7 +57,7 @@ public:
   AssetReferenceT_1(AssetReferenceT_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20142 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20140 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

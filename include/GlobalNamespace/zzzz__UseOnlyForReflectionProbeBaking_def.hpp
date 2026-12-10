@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/UseOnlyForReflectionProbeBaking.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -19,12 +19,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE UseOnlyForReflectionProbeBaking : public ::UnityEngine::MonoBehaviour {
 public:
   // Declarations
-  /// @brief Method Awake, addr 0x5d381a4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5d1fa64, size 0x24, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::UseOnlyForReflectionProbeBaking* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d381c8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1fa88, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

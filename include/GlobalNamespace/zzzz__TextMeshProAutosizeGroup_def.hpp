@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TextMeshProAutosizeGroup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "TMPro/zzzz__TMP_Text_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(TextMeshProAutosizeGroup)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -26,7 +26,7 @@ public:
 
   static inline ::GlobalNamespace::TextMeshProAutosizeGroup* New_ctor();
 
-  /// @brief Method Start, addr 0x5cc14b8, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5ca90d8, size 0x118, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::ArrayW<::UnityW<::TMPro::TMP_Text>> const& __cordl_internal_get__texts() const;
@@ -35,7 +35,7 @@ public:
 
   constexpr void __cordl_internal_set__texts(::ArrayW<::UnityW<::TMPro::TMP_Text>> value);
 
-  /// @brief Method .ctor, addr 0x5cc15d0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca91f0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -53,7 +53,7 @@ public:
   TextMeshProAutosizeGroup(TextMeshProAutosizeGroup const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19603 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19601 };
 
   /// [SerializeField]
   /// @brief Field _texts, offset: 0x20, size: 0x8, def value: None

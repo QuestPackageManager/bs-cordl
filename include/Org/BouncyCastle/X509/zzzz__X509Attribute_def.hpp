@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/X509/X509Attribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(X509Attribute)
 namespace Org::BouncyCastle::Asn1::X509 {
 class AttributeX509;
@@ -38,7 +38,7 @@ public:
   /// @brief Field attr, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_attr, put = __cordl_internal_set_attr)) ::Org::BouncyCastle::Asn1::X509::AttributeX509* attr;
 
-  /// @brief Method GetValues, addr 0x38f70f0, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method GetValues, addr 0x38e1908, size 0x114, virtual false, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Asn1::Asn1Encodable*> GetValues();
 
   static inline ::Org::BouncyCastle::X509::X509Attribute* New_ctor(::Org::BouncyCastle::Asn1::Asn1Encodable* at);
@@ -47,7 +47,7 @@ public:
 
   static inline ::Org::BouncyCastle::X509::X509Attribute* New_ctor(::StringW oid, ::Org::BouncyCastle::Asn1::Asn1EncodableVector* value);
 
-  /// @brief Method ToAsn1Object, addr 0x38f7204, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x38e1a1c, size 0x1c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::X509::AttributeX509* const& __cordl_internal_get_attr() const;
@@ -56,16 +56,16 @@ public:
 
   constexpr void __cordl_internal_set_attr(::Org::BouncyCastle::Asn1::X509::AttributeX509* value);
 
-  /// @brief Method .ctor, addr 0x38f6f24, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38e173c, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Encodable* at);
 
-  /// @brief Method .ctor, addr 0x38f6f44, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38e175c, size 0xc0, virtual false, abstract: false, final false
   inline void _ctor(::StringW oid, ::Org::BouncyCastle::Asn1::Asn1Encodable* value);
 
-  /// @brief Method .ctor, addr 0x38f7004, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38e181c, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor(::StringW oid, ::Org::BouncyCastle::Asn1::Asn1EncodableVector* value);
 
-  /// @brief Method get_Oid, addr 0x38f70cc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_Oid, addr 0x38e18e4, size 0x24, virtual false, abstract: false, final false
   inline ::StringW get_Oid();
 
 protected:

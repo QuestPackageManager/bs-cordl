@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Http/Headers/EntityTagHeaderValue.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EntityTagHeaderValue)
 namespace System::Collections::Generic {
@@ -52,27 +52,27 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method Equals, addr 0x6540118, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6527390, size 0xb4, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x65401cc, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6527444, size 0x4c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::Net::Http::Headers::EntityTagHeaderValue* New_ctor();
 
-  /// @brief Method System.ICloneable.Clone, addr 0x6540114, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.ICloneable.Clone, addr 0x652738c, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* System_ICloneable_Clone();
 
-  /// @brief Method ToString, addr 0x6540608, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6527880, size 0x68, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method TryParse, addr 0x6540554, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method TryParse, addr 0x65277cc, size 0xb4, virtual false, abstract: false, final false
   static inline bool TryParse(::StringW input, int32_t minimalCount, ::by_ref<::System::Collections::Generic::List_1<::System::Net::Http::Headers::EntityTagHeaderValue*>*> result);
 
-  /// @brief Method TryParse, addr 0x6540218, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method TryParse, addr 0x6527490, size 0xf4, virtual false, abstract: false, final false
   static inline bool TryParse(::StringW input, ::by_ref<::System::Net::Http::Headers::EntityTagHeaderValue*> parsedValue);
 
-  /// @brief Method TryParseElement, addr 0x654030c, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method TryParseElement, addr 0x6527584, size 0x1f0, virtual false, abstract: false, final false
   static inline bool TryParseElement(::System::Net::Http::Headers::Lexer* lexer, ::by_ref<::System::Net::Http::Headers::EntityTagHeaderValue*> parsedValue,
                                      ::by_ref<::System::Net::Http::Headers::Token> t);
 
@@ -88,17 +88,17 @@ public:
 
   constexpr void __cordl_internal_set__Tag_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x65400f0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6527368, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Net::Http::Headers::EntityTagHeaderValue* getStaticF_any();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsWeak, addr 0x65400f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsWeak, addr 0x652736c, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsWeak();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Tag, addr 0x6540104, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Tag, addr 0x652737c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Tag();
 
   /// @brief Convert to "::System::ICloneable"
@@ -107,11 +107,11 @@ public:
   static inline void setStaticF_any(::System::Net::Http::Headers::EntityTagHeaderValue* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_IsWeak, addr 0x65400fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IsWeak, addr 0x6527374, size 0x8, virtual false, abstract: false, final false
   inline void set_IsWeak(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Tag, addr 0x654010c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Tag, addr 0x6527384, size 0x8, virtual false, abstract: false, final false
   inline void set_Tag(::StringW value);
 
 protected:
@@ -129,7 +129,7 @@ public:
   EntityTagHeaderValue(EntityTagHeaderValue const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21017 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21015 };
 
   /// [CompilerGenerated]
   /// @brief Field <IsWeak>k__BackingField, offset: 0x10, size: 0x1, def value: None

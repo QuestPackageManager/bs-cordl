@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapDataStats.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__Range_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BeatmapDataStats)
@@ -200,16 +200,16 @@ public:
   /// @brief Field kObjectRange, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_kObjectRange, put = setStaticF_kObjectRange)) ::System::Range kObjectRange;
 
-  /// @brief Method CountItems, addr 0x5d3f4cc, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method CountItems, addr 0x5d26d8c, size 0x1d8, virtual false, abstract: false, final false
   static inline ::System::Span_1<int32_t> CountItems(::ArrayW<::GlobalNamespace::BeatmapDataItem*> items);
 
-  /// @brief Method CountItems, addr 0x5d3f6a4, size 0x3f0, virtual false, abstract: false, final false
+  /// @brief Method CountItems, addr 0x5d26f64, size 0x3f0, virtual false, abstract: false, final false
   static inline int32_t CountItems(::ArrayW<::GlobalNamespace::BeatmapDataItem*> items, ::System::Span_1<int32_t> objects, ::System::Span_1<int32_t> events);
 
-  /// @brief Method GenerateReport, addr 0x5d3fb08, size 0x558, virtual false, abstract: false, final false
+  /// @brief Method GenerateReport, addr 0x5d273c8, size 0x558, virtual false, abstract: false, final false
   static inline ::StringW GenerateReport(::System::Span_1<int32_t> counts);
 
-  /// @brief Method SumCounts, addr 0x5d3fa94, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method SumCounts, addr 0x5d27354, size 0x74, virtual false, abstract: false, final false
   static inline int32_t SumCounts(::System::Span_1<int32_t> counts);
 
   static inline int32_t getStaticF_kEventCount();

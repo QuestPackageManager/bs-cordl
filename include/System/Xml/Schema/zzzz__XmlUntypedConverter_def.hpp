@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlUntypedConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlListConverter_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlUntypedConverter)
@@ -52,119 +52,119 @@ public:
   /// @brief Field allowListToList, offset 0x30, size 0x1
   __declspec(property(get = __cordl_internal_get_allowListToList, put = __cordl_internal_set_allowListToList)) bool allowListToList;
 
-  /// @brief Method ChangeListType, addr 0x66c0ee4, size 0x2cc, virtual true, abstract: false, final false
+  /// @brief Method ChangeListType, addr 0x66a815c, size 0x2cc, virtual true, abstract: false, final false
   inline ::System::Object* ChangeListType(::System::Object* value, ::System::Type* destinationType, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
-  /// @brief Method ChangeType, addr 0x66bf040, size 0xb30, virtual true, abstract: false, final false
+  /// @brief Method ChangeType, addr 0x66a62b8, size 0xb30, virtual true, abstract: false, final false
   inline ::System::Object* ChangeType(::StringW value, ::System::Type* destinationType, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
-  /// @brief Method ChangeType, addr 0x66be7a8, size 0x194, virtual true, abstract: false, final false
+  /// @brief Method ChangeType, addr 0x66a5a20, size 0x194, virtual true, abstract: false, final false
   inline ::System::Object* ChangeType(::System::DateTime value, ::System::Type* destinationType);
 
-  /// @brief Method ChangeType, addr 0x66be93c, size 0x20c, virtual true, abstract: false, final false
+  /// @brief Method ChangeType, addr 0x66a5bb4, size 0x20c, virtual true, abstract: false, final false
   inline ::System::Object* ChangeType(::System::Decimal value, ::System::Type* destinationType);
 
-  /// @brief Method ChangeType, addr 0x66bfb70, size 0x1374, virtual true, abstract: false, final false
+  /// @brief Method ChangeType, addr 0x66a6de8, size 0x1374, virtual true, abstract: false, final false
   inline ::System::Object* ChangeType(::System::Object* value, ::System::Type* destinationType, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
-  /// @brief Method ChangeType, addr 0x66be4a8, size 0x19c, virtual true, abstract: false, final false
+  /// @brief Method ChangeType, addr 0x66a5720, size 0x19c, virtual true, abstract: false, final false
   inline ::System::Object* ChangeType(bool value, ::System::Type* destinationType);
 
-  /// @brief Method ChangeType, addr 0x66beb48, size 0x198, virtual true, abstract: false, final false
+  /// @brief Method ChangeType, addr 0x66a5dc0, size 0x198, virtual true, abstract: false, final false
   inline ::System::Object* ChangeType(double_t value, ::System::Type* destinationType);
 
-  /// @brief Method ChangeType, addr 0x66bece0, size 0x1b0, virtual true, abstract: false, final false
+  /// @brief Method ChangeType, addr 0x66a5f58, size 0x1b0, virtual true, abstract: false, final false
   inline ::System::Object* ChangeType(int32_t value, ::System::Type* destinationType);
 
-  /// @brief Method ChangeType, addr 0x66bee90, size 0x1b0, virtual true, abstract: false, final false
+  /// @brief Method ChangeType, addr 0x66a6108, size 0x1b0, virtual true, abstract: false, final false
   inline ::System::Object* ChangeType(int64_t value, ::System::Type* destinationType);
 
-  /// @brief Method ChangeTypeWildcardDestination, addr 0x66bc488, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method ChangeTypeWildcardDestination, addr 0x66a3700, size 0x128, virtual false, abstract: false, final false
   inline ::System::Object* ChangeTypeWildcardDestination(::System::Object* value, ::System::Type* destinationType, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
-  /// @brief Method ChangeTypeWildcardSource, addr 0x66be644, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method ChangeTypeWildcardSource, addr 0x66a58bc, size 0x164, virtual false, abstract: false, final false
   inline ::System::Object* ChangeTypeWildcardSource(::System::Object* value, ::System::Type* destinationType, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
   static inline ::System::Xml::Schema::XmlUntypedConverter* New_ctor();
 
   static inline ::System::Xml::Schema::XmlUntypedConverter* New_ctor(::System::Xml::Schema::XmlUntypedConverter* atomicConverter, bool allowListToList);
 
-  /// @brief Method SupportsType, addr 0x66c11b0, size 0x448, virtual false, abstract: false, final false
+  /// @brief Method SupportsType, addr 0x66a8428, size 0x448, virtual false, abstract: false, final false
   inline bool SupportsType(::System::Type* clrType);
 
-  /// @brief Method ToBoolean, addr 0x66bc24c, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method ToBoolean, addr 0x66a34c4, size 0xa8, virtual true, abstract: false, final false
   inline bool ToBoolean(::StringW value);
 
-  /// @brief Method ToBoolean, addr 0x66bc2f4, size 0x194, virtual true, abstract: false, final false
+  /// @brief Method ToBoolean, addr 0x66a356c, size 0x194, virtual true, abstract: false, final false
   inline bool ToBoolean(::System::Object* value);
 
-  /// @brief Method ToDateTime, addr 0x66bc5b0, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method ToDateTime, addr 0x66a3828, size 0xa8, virtual true, abstract: false, final false
   inline ::System::DateTime ToDateTime(::StringW value);
 
-  /// @brief Method ToDateTime, addr 0x66bc658, size 0x190, virtual true, abstract: false, final false
+  /// @brief Method ToDateTime, addr 0x66a38d0, size 0x190, virtual true, abstract: false, final false
   inline ::System::DateTime ToDateTime(::System::Object* value);
 
-  /// @brief Method ToDateTimeOffset, addr 0x66bc7e8, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method ToDateTimeOffset, addr 0x66a3a60, size 0xa8, virtual true, abstract: false, final false
   inline ::System::DateTimeOffset ToDateTimeOffset(::StringW value);
 
-  /// @brief Method ToDateTimeOffset, addr 0x66bc890, size 0x190, virtual true, abstract: false, final false
+  /// @brief Method ToDateTimeOffset, addr 0x66a3b08, size 0x190, virtual true, abstract: false, final false
   inline ::System::DateTimeOffset ToDateTimeOffset(::System::Object* value);
 
-  /// @brief Method ToDecimal, addr 0x66bca20, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method ToDecimal, addr 0x66a3c98, size 0xa8, virtual true, abstract: false, final false
   inline ::System::Decimal ToDecimal(::StringW value);
 
-  /// @brief Method ToDecimal, addr 0x66bcac8, size 0x1a8, virtual true, abstract: false, final false
+  /// @brief Method ToDecimal, addr 0x66a3d40, size 0x1a8, virtual true, abstract: false, final false
   inline ::System::Decimal ToDecimal(::System::Object* value);
 
-  /// @brief Method ToDouble, addr 0x66bcc70, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method ToDouble, addr 0x66a3ee8, size 0xa8, virtual true, abstract: false, final false
   inline double_t ToDouble(::StringW value);
 
-  /// @brief Method ToDouble, addr 0x66bcd18, size 0x194, virtual true, abstract: false, final false
+  /// @brief Method ToDouble, addr 0x66a3f90, size 0x194, virtual true, abstract: false, final false
   inline double_t ToDouble(::System::Object* value);
 
-  /// @brief Method ToInt32, addr 0x66bceac, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method ToInt32, addr 0x66a4124, size 0xb8, virtual true, abstract: false, final false
   inline int32_t ToInt32(::StringW value);
 
-  /// @brief Method ToInt32, addr 0x66bcf64, size 0x1ac, virtual true, abstract: false, final false
+  /// @brief Method ToInt32, addr 0x66a41dc, size 0x1ac, virtual true, abstract: false, final false
   inline int32_t ToInt32(::System::Object* value);
 
-  /// @brief Method ToInt64, addr 0x66bd110, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method ToInt64, addr 0x66a4388, size 0xb8, virtual true, abstract: false, final false
   inline int64_t ToInt64(::StringW value);
 
-  /// @brief Method ToInt64, addr 0x66bd1c8, size 0x1ac, virtual true, abstract: false, final false
+  /// @brief Method ToInt64, addr 0x66a4440, size 0x1ac, virtual true, abstract: false, final false
   inline int64_t ToInt64(::System::Object* value);
 
-  /// @brief Method ToSingle, addr 0x66bd374, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method ToSingle, addr 0x66a45ec, size 0xa8, virtual true, abstract: false, final false
   inline float_t ToSingle(::StringW value);
 
-  /// @brief Method ToSingle, addr 0x66bd41c, size 0x194, virtual true, abstract: false, final false
+  /// @brief Method ToSingle, addr 0x66a4694, size 0x194, virtual true, abstract: false, final false
   inline float_t ToSingle(::System::Object* value);
 
-  /// @brief Method ToString, addr 0x66bd60c, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x66a4884, size 0x5c, virtual true, abstract: false, final false
   inline ::StringW ToString(::System::DateTime value);
 
-  /// @brief Method ToString, addr 0x66bd668, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x66a48e0, size 0x6c, virtual true, abstract: false, final false
   inline ::StringW ToString(::System::DateTimeOffset value);
 
-  /// @brief Method ToString, addr 0x66bd6d4, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x66a494c, size 0x6c, virtual true, abstract: false, final false
   inline ::StringW ToString(::System::Decimal value);
 
-  /// @brief Method ToString, addr 0x66bd900, size 0xba8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x66a4b78, size 0xba8, virtual true, abstract: false, final false
   inline ::StringW ToString(::System::Object* value, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
-  /// @brief Method ToString, addr 0x66bd5b0, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x66a4828, size 0x5c, virtual true, abstract: false, final false
   inline ::StringW ToString(bool value);
 
-  /// @brief Method ToString, addr 0x66bd740, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x66a49b8, size 0x64, virtual true, abstract: false, final false
   inline ::StringW ToString(double_t value);
 
-  /// @brief Method ToString, addr 0x66bd89c, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x66a4b14, size 0x64, virtual true, abstract: false, final false
   inline ::StringW ToString(float_t value);
 
-  /// @brief Method ToString, addr 0x66bd7a4, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x66a4a1c, size 0x7c, virtual true, abstract: false, final false
   inline ::StringW ToString(int32_t value);
 
-  /// @brief Method ToString, addr 0x66bd820, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x66a4a98, size 0x7c, virtual true, abstract: false, final false
   inline ::StringW ToString(int64_t value);
 
   constexpr bool const& __cordl_internal_get_allowListToList() const;
@@ -173,10 +173,10 @@ public:
 
   constexpr void __cordl_internal_set_allowListToList(bool value);
 
-  /// @brief Method .ctor, addr 0x66bc018, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66a3290, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x66bc128, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66a33a0, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::XmlUntypedConverter* atomicConverter, bool allowListToList);
 
   static inline ::System::Xml::Schema::XmlValueConverter* getStaticF_Untyped();
@@ -202,7 +202,7 @@ public:
   XmlUntypedConverter(XmlUntypedConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11812 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11810 };
 
   /// @brief Field allowListToList, offset: 0x30, size: 0x1, def value: None
   bool ___allowListToList;

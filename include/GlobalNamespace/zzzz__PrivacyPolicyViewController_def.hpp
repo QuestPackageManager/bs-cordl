@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PrivacyPolicyViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__CompletableViewController_def.hpp"
@@ -37,10 +37,10 @@ public:
   /// @brief Field _showIAcceptPrompt, offset 0x98, size 0x1
   __declspec(property(get = __cordl_internal_get__showIAcceptPrompt, put = __cordl_internal_set__showIAcceptPrompt)) bool _showIAcceptPrompt;
 
-  /// @brief Method DidActivate, addr 0x5e761b8, size 0x1b0, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5e5d424, size 0x1b0, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method Init, addr 0x5e76368, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5e5d5d4, size 0x8, virtual false, abstract: false, final false
   inline void Init(bool showIAcceptPrompt);
 
   static inline ::GlobalNamespace::PrivacyPolicyViewController* New_ctor();
@@ -69,7 +69,7 @@ public:
 
   constexpr void __cordl_internal_set__showIAcceptPrompt(bool value);
 
-  /// @brief Method .ctor, addr 0x5e76370, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e5d5dc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

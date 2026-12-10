@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Utilities/CipherFactory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CipherFactory)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -39,16 +39,16 @@ public:
   /// @brief Field rc2Ekb, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_rc2Ekb, put = setStaticF_rc2Ekb)) ::ArrayW<int16_t> rc2Ekb;
 
-  /// @brief Method CreateCipher, addr 0x374a640, size 0x394, virtual false, abstract: false, final false
+  /// @brief Method CreateCipher, addr 0x3734e58, size 0x394, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::BufferedBlockCipher* CreateCipher(::Org::BouncyCastle::Asn1::DerObjectIdentifier* algorithm);
 
-  /// @brief Method CreateContentCipher, addr 0x3749ee8, size 0x758, virtual false, abstract: false, final false
+  /// @brief Method CreateContentCipher, addr 0x3734700, size 0x758, virtual false, abstract: false, final false
   static inline ::System::Object* CreateContentCipher(bool forEncryption, ::Org::BouncyCastle::Crypto::ICipherParameters* encKey,
                                                       ::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* encryptionAlgID);
 
   static inline ::Org::BouncyCastle::Crypto::Utilities::CipherFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3749ee4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37346fc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<int16_t> getStaticF_rc2Ekb();

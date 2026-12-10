@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Mono/Net/Security/AsyncReadOrWriteRequest.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Mono/Net/Security/zzzz__AsyncProtocolRequest_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AsyncReadOrWriteRequest)
 namespace Mono::Net::Security {
@@ -41,7 +41,7 @@ public:
 
   static inline ::Mono::Net::Security::AsyncReadOrWriteRequest* New_ctor(::Mono::Net::Security::MobileAuthenticatedStream* parent, bool sync, ::ArrayW<uint8_t> buffer, int32_t offset, int32_t size);
 
-  /// @brief Method ToString, addr 0x6431700, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6418978, size 0x8c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr int32_t const& __cordl_internal_get__CurrentSize_k__BackingField() const;
@@ -56,19 +56,19 @@ public:
 
   constexpr void __cordl_internal_set__UserBuffer_k__BackingField(::Mono::Net::Security::BufferOffsetSize* value);
 
-  /// @brief Method .ctor, addr 0x6431660, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64188d8, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor(::Mono::Net::Security::MobileAuthenticatedStream* parent, bool sync, ::ArrayW<uint8_t> buffer, int32_t offset, int32_t size);
 
   /// [CompilerGenerated]
-  /// @brief Method get_CurrentSize, addr 0x6431650, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CurrentSize, addr 0x64188c8, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_CurrentSize();
 
   /// [CompilerGenerated]
-  /// @brief Method get_UserBuffer, addr 0x6431648, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_UserBuffer, addr 0x64188c0, size 0x8, virtual false, abstract: false, final false
   inline ::Mono::Net::Security::BufferOffsetSize* get_UserBuffer();
 
   /// [CompilerGenerated]
-  /// @brief Method set_CurrentSize, addr 0x6431658, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CurrentSize, addr 0x64188d0, size 0x8, virtual false, abstract: false, final false
   inline void set_CurrentSize(int32_t value);
 
 protected:
@@ -86,7 +86,7 @@ public:
   AsyncReadOrWriteRequest(AsyncReadOrWriteRequest const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11956 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11954 };
 
   /// [CompilerGenerated]
   /// @brief Field <UserBuffer>k__BackingField, offset: 0x38, size: 0x8, def value: None

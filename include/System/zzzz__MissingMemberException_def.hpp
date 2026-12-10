@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/MissingMemberException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MemberAccessException_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MissingMemberException)
 namespace System::Runtime::Serialization {
@@ -39,10 +39,10 @@ public:
   /// @brief Field Signature, offset 0xa0, size 0x8
   __declspec(property(get = __cordl_internal_get_Signature, put = __cordl_internal_set_Signature)) ::ArrayW<uint8_t> Signature;
 
-  /// @brief Method FormatSignature, addr 0x60c1130, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method FormatSignature, addr 0x60a839c, size 0x14, virtual false, abstract: false, final false
   static inline ::StringW FormatSignature(::ArrayW<uint8_t> signature);
 
-  /// @brief Method GetObjectData, addr 0x60c0fdc, size 0x154, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x60a8248, size 0x154, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::MissingMemberException* New_ctor();
@@ -69,16 +69,16 @@ public:
 
   constexpr void __cordl_internal_set_Signature(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x60c0c1c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a7e88, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60c0c7c, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a7ee8, size 0x17c, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x60c0bb4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a7e20, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method get_Message, addr 0x60c0eec, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method get_Message, addr 0x60a8158, size 0xf0, virtual true, abstract: false, final false
   inline ::StringW get_Message();
 
 protected:

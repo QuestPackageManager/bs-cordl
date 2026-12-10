@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/DefaultTlsClient.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Crypto/Tls/zzzz__AbstractTlsClient_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DefaultTlsClient)
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -33,25 +33,25 @@ public:
   /// @brief Field mDHVerifier, offset 0x50, size 0x8
   __declspec(property(get = __cordl_internal_get_mDHVerifier, put = __cordl_internal_set_mDHVerifier)) ::Org::BouncyCastle::Crypto::Tls::TlsDHVerifier* mDHVerifier;
 
-  /// @brief Method CreateDHKeyExchange, addr 0x36ef3c4, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method CreateDHKeyExchange, addr 0x36d9bdc, size 0x80, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::TlsKeyExchange* CreateDHKeyExchange(int32_t keyExchange);
 
-  /// @brief Method CreateDheKeyExchange, addr 0x36ef444, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method CreateDheKeyExchange, addr 0x36d9c5c, size 0x80, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::TlsKeyExchange* CreateDheKeyExchange(int32_t keyExchange);
 
-  /// @brief Method CreateECDHKeyExchange, addr 0x36ef4c4, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method CreateECDHKeyExchange, addr 0x36d9cdc, size 0x8c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::TlsKeyExchange* CreateECDHKeyExchange(int32_t keyExchange);
 
-  /// @brief Method CreateECDheKeyExchange, addr 0x36ef550, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method CreateECDheKeyExchange, addr 0x36d9d68, size 0x8c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::TlsKeyExchange* CreateECDheKeyExchange(int32_t keyExchange);
 
-  /// @brief Method CreateRsaKeyExchange, addr 0x36ef5dc, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method CreateRsaKeyExchange, addr 0x36d9df4, size 0x64, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::TlsKeyExchange* CreateRsaKeyExchange();
 
-  /// @brief Method GetCipherSuites, addr 0x36ef1f4, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method GetCipherSuites, addr 0x36d9a0c, size 0x78, virtual true, abstract: false, final false
   inline ::ArrayW<int32_t> GetCipherSuites();
 
-  /// @brief Method GetKeyExchange, addr 0x36ef26c, size 0x158, virtual true, abstract: false, final false
+  /// @brief Method GetKeyExchange, addr 0x36d9a84, size 0x158, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::TlsKeyExchange* GetKeyExchange();
 
   static inline ::Org::BouncyCastle::Crypto::Tls::DefaultTlsClient* New_ctor();
@@ -67,13 +67,13 @@ public:
 
   constexpr void __cordl_internal_set_mDHVerifier(::Org::BouncyCastle::Crypto::Tls::TlsDHVerifier* value);
 
-  /// @brief Method .ctor, addr 0x36ef0c8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36d98e0, size 0x54, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x36ef11c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36d9934, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Tls::TlsCipherFactory* cipherFactory);
 
-  /// @brief Method .ctor, addr 0x36ef1e8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36d9a00, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Tls::TlsCipherFactory* cipherFactory, ::Org::BouncyCastle::Crypto::Tls::TlsDHVerifier* dhVerifier);
 
 protected:

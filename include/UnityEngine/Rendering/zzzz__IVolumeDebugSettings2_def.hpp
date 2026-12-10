@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/IVolumeDebugSettings2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(IVolumeDebugSettings2)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -57,7 +57,7 @@ public:
   IVolumeDebugSettings2(IVolumeDebugSettings2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8924 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8922 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

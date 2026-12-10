@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Utilities/PredictiveParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -23,22 +23,22 @@ namespace UnityEngine::InputSystem::Utilities {
 struct CORDL_TYPE PredictiveParser {
 public:
   // Declarations
-  /// @brief Method AcceptInt, addr 0x696e318, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method AcceptInt, addr 0x6955590, size 0x58, virtual false, abstract: false, final false
   inline void AcceptInt(::System::ReadOnlySpan_1<char16_t> str);
 
-  /// @brief Method AcceptSingleChar, addr 0x696e1b4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method AcceptSingleChar, addr 0x695542c, size 0x34, virtual false, abstract: false, final false
   inline bool AcceptSingleChar(::System::ReadOnlySpan_1<char16_t> str, char16_t c);
 
-  /// @brief Method AcceptString, addr 0x696e1e8, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method AcceptString, addr 0x6955460, size 0x130, virtual false, abstract: false, final false
   inline bool AcceptString(::System::ReadOnlySpan_1<char16_t> input, ::by_ref<::System::ReadOnlySpan_1<char16_t>> output);
 
-  /// @brief Method ExpectInt, addr 0x696de98, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method ExpectInt, addr 0x6955110, size 0x11c, virtual false, abstract: false, final false
   inline int32_t ExpectInt(::System::ReadOnlySpan_1<char16_t> str);
 
-  /// @brief Method ExpectSingleChar, addr 0x696dda0, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method ExpectSingleChar, addr 0x6955018, size 0xf8, virtual false, abstract: false, final false
   inline void ExpectSingleChar(::System::ReadOnlySpan_1<char16_t> str, char16_t c);
 
-  /// @brief Method ExpectString, addr 0x696dfb4, size 0x200, virtual false, abstract: false, final false
+  /// @brief Method ExpectString, addr 0x695522c, size 0x200, virtual false, abstract: false, final false
   inline ::System::ReadOnlySpan_1<char16_t> ExpectString(::System::ReadOnlySpan_1<char16_t> str);
 
   // Ctor Parameters []
@@ -49,7 +49,7 @@ public:
   constexpr PredictiveParser(int32_t m_Position) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11164 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11162 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };

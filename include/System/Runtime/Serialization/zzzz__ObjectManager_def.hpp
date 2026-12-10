@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/ObjectManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/zzzz__ObjectHolder_def.hpp"
 #include "System/Runtime/Serialization/zzzz__StreamingContext_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ObjectManager)
 namespace System::Reflection {
@@ -94,84 +94,84 @@ public:
   /// @brief Field m_topObject, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_m_topObject, put = __cordl_internal_set_m_topObject)) ::System::Object* m_topObject;
 
-  /// @brief Method AddObjectHolder, addr 0x5fa4d78, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method AddObjectHolder, addr 0x5f8bfe4, size 0x108, virtual false, abstract: false, final false
   inline void AddObjectHolder(::System::Runtime::Serialization::ObjectHolder* holder);
 
-  /// @brief Method AddOnDeserialization, addr 0x5fa8110, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method AddOnDeserialization, addr 0x5f8f37c, size 0x8c, virtual true, abstract: false, final false
   inline void AddOnDeserialization(::System::Runtime::Serialization::DeserializationEventHandler* handler);
 
-  /// @brief Method AddOnDeserialized, addr 0x5fa819c, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method AddOnDeserialized, addr 0x5f8f408, size 0x9c, virtual true, abstract: false, final false
   inline void AddOnDeserialized(::System::Object* obj);
 
-  /// @brief Method CanCallGetType, addr 0x5fa4bb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method CanCallGetType, addr 0x5f8be20, size 0x8, virtual false, abstract: false, final false
   inline bool CanCallGetType(::System::Object* obj);
 
-  /// @brief Method CompleteISerializableObject, addr 0x5fa55b4, size 0x288, virtual false, abstract: false, final false
+  /// @brief Method CompleteISerializableObject, addr 0x5f8c820, size 0x288, virtual false, abstract: false, final false
   inline void CompleteISerializableObject(::System::Object* obj, ::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method CompleteObject, addr 0x5fa608c, size 0x5d8, virtual false, abstract: false, final false
+  /// @brief Method CompleteObject, addr 0x5f8d2f8, size 0x5d8, virtual false, abstract: false, final false
   inline void CompleteObject(::System::Runtime::Serialization::ObjectHolder* holder, bool bObjectFullyComplete);
 
-  /// @brief Method DoFixups, addr 0x5fa7538, size 0x2e4, virtual true, abstract: false, final false
+  /// @brief Method DoFixups, addr 0x5f8e7a4, size 0x2e4, virtual true, abstract: false, final false
   inline void DoFixups();
 
-  /// @brief Method DoNewlyRegisteredObjectFixups, addr 0x5fa5d1c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method DoNewlyRegisteredObjectFixups, addr 0x5f8cf88, size 0xd8, virtual false, abstract: false, final false
   inline void DoNewlyRegisteredObjectFixups(::System::Runtime::Serialization::ObjectHolder* holder);
 
-  /// @brief Method DoValueTypeFixup, addr 0x5fa58a0, size 0x47c, virtual false, abstract: false, final false
+  /// @brief Method DoValueTypeFixup, addr 0x5f8cb0c, size 0x47c, virtual false, abstract: false, final false
   inline bool DoValueTypeFixup(::System::Reflection::FieldInfo* memberToFix, ::System::Runtime::Serialization::ObjectHolder* holder, ::System::Object* value);
 
-  /// @brief Method FindObjectHolder, addr 0x5fa4c3c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method FindObjectHolder, addr 0x5f8bea8, size 0x60, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::ObjectHolder* FindObjectHolder(int64_t objectID);
 
-  /// @brief Method FindOrCreateObjectHolder, addr 0x5fa4c9c, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method FindOrCreateObjectHolder, addr 0x5f8bf08, size 0xa8, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::ObjectHolder* FindOrCreateObjectHolder(int64_t objectID);
 
-  /// @brief Method FixupSpecialObject, addr 0x5fa5130, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method FixupSpecialObject, addr 0x5f8c39c, size 0x224, virtual false, abstract: false, final false
   inline void FixupSpecialObject(::System::Runtime::Serialization::ObjectHolder* holder);
 
-  /// @brief Method GetCompletionInfo, addr 0x5fa4e80, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method GetCompletionInfo, addr 0x5f8c0ec, size 0x264, virtual false, abstract: false, final false
   inline bool GetCompletionInfo(::System::Runtime::Serialization::FixupHolder* fixup, ::by_ref<::System::Runtime::Serialization::ObjectHolder*> holder, ::by_ref<::System::Object*> member,
                                 bool bThrowIfMissing);
 
-  /// @brief Method GetConstructor, addr 0x5fa741c, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method GetConstructor, addr 0x5f8e688, size 0x11c, virtual false, abstract: false, final false
   static inline ::System::Reflection::RuntimeConstructorInfo* GetConstructor(::System::RuntimeType* t);
 
-  /// @brief Method GetObject, addr 0x5fa687c, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetObject, addr 0x5f8dae8, size 0xa8, virtual true, abstract: false, final false
   inline ::System::Object* GetObject(int64_t objectID);
 
   static inline ::System::Runtime::Serialization::ObjectManager* New_ctor(::System::Runtime::Serialization::ISurrogateSelector* selector, ::System::Runtime::Serialization::StreamingContext context,
                                                                           bool checkSecurity, bool isCrossAppDomain);
 
-  /// @brief Method RaiseDeserializationEvent, addr 0x5fa80c4, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method RaiseDeserializationEvent, addr 0x5f8f330, size 0x4c, virtual true, abstract: false, final false
   inline void RaiseDeserializationEvent();
 
-  /// @brief Method RaiseOnDeserializedEvent, addr 0x5fa8238, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method RaiseOnDeserializedEvent, addr 0x5f8f4a4, size 0x90, virtual true, abstract: false, final false
   inline void RaiseOnDeserializedEvent(::System::Object* obj);
 
-  /// @brief Method RaiseOnDeserializingEvent, addr 0x5fa82c8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method RaiseOnDeserializingEvent, addr 0x5f8f534, size 0x90, virtual false, abstract: false, final false
   inline void RaiseOnDeserializingEvent(::System::Object* obj);
 
-  /// @brief Method RecordArrayElementFixup, addr 0x5fa7f78, size 0x14c, virtual true, abstract: false, final false
+  /// @brief Method RecordArrayElementFixup, addr 0x5f8f1e4, size 0x14c, virtual true, abstract: false, final false
   inline void RecordArrayElementFixup(int64_t arrayToBeFixed, ::ArrayW<int32_t> indices, int64_t objectRequired);
 
-  /// @brief Method RecordDelayedFixup, addr 0x5fa7e2c, size 0x14c, virtual true, abstract: false, final false
+  /// @brief Method RecordDelayedFixup, addr 0x5f8f098, size 0x14c, virtual true, abstract: false, final false
   inline void RecordDelayedFixup(int64_t objectToBeFixed, ::StringW memberName, int64_t objectRequired);
 
-  /// @brief Method RecordFixup, addr 0x5fa7b9c, size 0x284, virtual true, abstract: false, final false
+  /// @brief Method RecordFixup, addr 0x5f8ee08, size 0x284, virtual true, abstract: false, final false
   inline void RecordFixup(int64_t objectToBeFixed, ::System::Reflection::MemberInfo* member, int64_t objectRequired);
 
-  /// @brief Method RegisterFixup, addr 0x5fa798c, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method RegisterFixup, addr 0x5f8ebf8, size 0xd0, virtual false, abstract: false, final false
   inline void RegisterFixup(::System::Runtime::Serialization::FixupHolder* fixup, int64_t objectToBeFixed, int64_t objectRequired);
 
-  /// @brief Method RegisterObject, addr 0x5fa6b00, size 0x5bc, virtual false, abstract: false, final false
+  /// @brief Method RegisterObject, addr 0x5f8dd6c, size 0x5bc, virtual false, abstract: false, final false
   inline void RegisterObject(::System::Object* obj, int64_t objectID, ::System::Runtime::Serialization::SerializationInfo* info, int64_t idOfContainingObj, ::System::Reflection::MemberInfo* member,
                              ::ArrayW<int32_t> arrayIndex);
 
-  /// @brief Method RegisterString, addr 0x5fa6924, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method RegisterString, addr 0x5f8db90, size 0x100, virtual false, abstract: false, final false
   inline void RegisterString(::StringW obj, int64_t objectID, ::System::Runtime::Serialization::SerializationInfo* info, int64_t idOfContainingObj, ::System::Reflection::MemberInfo* member);
 
-  /// @brief Method ResolveObjectReference, addr 0x5fa5df4, size 0x288, virtual false, abstract: false, final false
+  /// @brief Method ResolveObjectReference, addr 0x5f8d060, size 0x288, virtual false, abstract: false, final false
   inline bool ResolveObjectReference(::System::Runtime::Serialization::ObjectHolder* holder);
 
   constexpr ::System::Runtime::Serialization::StreamingContext const& __cordl_internal_get_m_context() const;
@@ -222,16 +222,16 @@ public:
 
   constexpr void __cordl_internal_set_m_topObject(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x5fa4b3c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f8bda8, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::ISurrogateSelector* selector, ::System::Runtime::Serialization::StreamingContext context, bool checkSecurity, bool isCrossAppDomain);
 
-  /// @brief Method get_SpecialFixupObjects, addr 0x5fa4bcc, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_SpecialFixupObjects, addr 0x5f8be38, size 0x68, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::ObjectHolderList* get_SpecialFixupObjects();
 
-  /// @brief Method get_TopObject, addr 0x5fa4bc4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TopObject, addr 0x5f8be30, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_TopObject();
 
-  /// @brief Method set_TopObject, addr 0x5fa4bbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_TopObject, addr 0x5f8be28, size 0x8, virtual false, abstract: false, final false
   inline void set_TopObject(::System::Object* value);
 
 protected:

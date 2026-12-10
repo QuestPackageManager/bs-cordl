@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/RSAPKCS1SignatureDescription.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__SignatureDescription_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RSAPKCS1SignatureDescription)
 // Forward declare root types
 namespace System::Security::Cryptography {
@@ -31,7 +31,7 @@ public:
 
   constexpr void __cordl_internal_set__hashAlgorithm(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f5b768, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f429d4, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor(::StringW hashAlgorithm, ::StringW digestAlgorithm);
 
 protected:

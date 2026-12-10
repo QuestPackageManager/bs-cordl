@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/Debugger.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Debugger)
 // Forward declare root types
@@ -25,16 +25,16 @@ public:
   /// @brief Field DefaultCategory, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_DefaultCategory, put = setStaticF_DefaultCategory)) ::StringW DefaultCategory;
 
-  /// @brief Method IsLogging, addr 0x6035a64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsLogging, addr 0x601ccd0, size 0x8, virtual false, abstract: false, final false
   static inline bool IsLogging();
 
-  /// @brief Method Log, addr 0x6035a70, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method Log, addr 0x601ccdc, size 0x58, virtual false, abstract: false, final false
   static inline void Log(int32_t level, ::StringW category, ::StringW message);
 
-  /// @brief Method Log_icall, addr 0x6035a6c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Log_icall, addr 0x601ccd8, size 0x4, virtual false, abstract: false, final false
   static inline void Log_icall(int32_t level, ::by_ref<::StringW> category, ::by_ref<::StringW> message);
 
-  /// @brief Method NotifyOfCrossThreadDependency, addr 0x6035ac8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method NotifyOfCrossThreadDependency, addr 0x601cd34, size 0x4, virtual false, abstract: false, final false
   static inline void NotifyOfCrossThreadDependency();
 
   static inline ::StringW getStaticF_DefaultCategory();

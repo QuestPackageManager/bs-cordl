@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/RSA.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__AsymmetricAlgorithm_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RSA)
 namespace System::Security::Cryptography {
@@ -26,16 +26,16 @@ namespace System::Security::Cryptography {
 class CORDL_TYPE RSA : public ::System::Security::Cryptography::AsymmetricAlgorithm {
 public:
   // Declarations
-  /// @brief Method Create, addr 0x5f56c0c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5f3de78, size 0x64, virtual false, abstract: false, final false
   static inline ::System::Security::Cryptography::RSA* Create();
 
-  /// @brief Method EncryptValue, addr 0x5f56c84, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method EncryptValue, addr 0x5f3def0, size 0x50, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> EncryptValue(::ArrayW<uint8_t> rgb);
 
   /// @brief Method ExportParameters, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Security::Cryptography::RSAParameters ExportParameters(bool includePrivateParameters);
 
-  /// @brief Method FromXmlString, addr 0x5f56cd4, size 0x584, virtual true, abstract: false, final false
+  /// @brief Method FromXmlString, addr 0x5f3df40, size 0x584, virtual true, abstract: false, final false
   inline void FromXmlString(::StringW xmlString);
 
   /// @brief Method ImportParameters, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -43,10 +43,10 @@ public:
 
   static inline ::System::Security::Cryptography::RSA* New_ctor();
 
-  /// @brief Method ToXmlString, addr 0x5f57270, size 0x46c, virtual true, abstract: false, final false
+  /// @brief Method ToXmlString, addr 0x5f3e4dc, size 0x46c, virtual true, abstract: false, final false
   inline ::StringW ToXmlString(bool includePrivateParameters);
 
-  /// @brief Method .ctor, addr 0x5f56c08, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f3de74, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

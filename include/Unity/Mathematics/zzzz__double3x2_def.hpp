@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Unity/Mathematics/double3x2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Mathematics/zzzz__double3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -63,57 +63,57 @@ public:
   /// @brief Convert operator to "::System::IFormattable"
   constexpr operator ::System::IFormattable*();
 
-  /// @brief Method Equals, addr 0x6aa196c, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6a88be4, size 0xcc, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* o);
 
-  /// @brief Method Equals, addr 0x6aa1900, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6a88b78, size 0x6c, virtual true, abstract: false, final true
   inline bool Equals(::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method GetHashCode, addr 0x6aa1a38, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6a88cb0, size 0xa0, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x6aa1ad8, size 0x220, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6a88d50, size 0x220, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ToString, addr 0x6aa1cf8, size 0x21c, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x6a88f70, size 0x21c, virtual true, abstract: false, final true
   inline ::StringW ToString(::StringW format, ::System::IFormatProvider* formatProvider);
 
-  /// @brief Method .ctor, addr 0x6aa0ba8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a87e20, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::double3 c0, ::Unity::Mathematics::double3 c1);
 
-  /// @brief Method .ctor, addr 0x6aa0bb8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a87e30, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(double_t m00, double_t m01, double_t m10, double_t m11, double_t m20, double_t m21);
 
-  /// @brief Method .ctor, addr 0x6aa0bf8, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a87e70, size 0x48, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::bool3x2 v);
 
-  /// @brief Method .ctor, addr 0x6aa0cf4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a87f6c, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::float3x2 v);
 
-  /// @brief Method .ctor, addr 0x6aa0c54, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a87ecc, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::int3x2 v);
 
-  /// @brief Method .ctor, addr 0x6aa0ca4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a87f1c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::uint3x2 v);
 
-  /// @brief Method .ctor, addr 0x6aa0bd8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a87e50, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(bool v);
 
-  /// @brief Method .ctor, addr 0x6aa0bc8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a87e40, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(double_t v);
 
-  /// @brief Method .ctor, addr 0x6aa0ce0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a87f58, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(float_t v);
 
-  /// @brief Method .ctor, addr 0x6aa0c40, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a87eb8, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(int32_t v);
 
-  /// @brief Method .ctor, addr 0x6aa0c90, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a87f08, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(uint32_t v);
 
   static inline ::Unity::Mathematics::double3x2 getStaticF_zero();
 
-  /// @brief Method get_Item, addr 0x6aa18f4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6a88b6c, size 0xc, virtual false, abstract: false, final false
   inline ::by_ref<::Unity::Mathematics::double3> get_Item(int32_t index);
 
   /// @brief Convert to "::System::IEquatable_1<::Unity::Mathematics::double3x2>"
@@ -122,142 +122,142 @@ public:
   /// @brief Convert to "::System::IFormattable"
   constexpr ::System::IFormattable* i___System__IFormattable();
 
-  /// @brief Method op_Addition, addr 0x6aa0ecc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Addition, addr 0x6a88144, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Addition(::Unity::Mathematics::double3x2 lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Addition, addr 0x6aa0ef4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method op_Addition, addr 0x6a8816c, size 0x24, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Addition(::Unity::Mathematics::double3x2 lhs, double_t rhs);
 
-  /// @brief Method op_Addition, addr 0x6aa0f18, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method op_Addition, addr 0x6a88190, size 0x24, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Addition(double_t lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Decrement, addr 0x6aa1264, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method op_Decrement, addr 0x6a884dc, size 0x2c, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Decrement(::Unity::Mathematics::double3x2 val);
 
-  /// @brief Method op_Division, addr 0x6aa0fac, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Division, addr 0x6a88224, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Division(::Unity::Mathematics::double3x2 lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Division, addr 0x6aa0fd4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method op_Division, addr 0x6a8824c, size 0x24, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Division(::Unity::Mathematics::double3x2 lhs, double_t rhs);
 
-  /// @brief Method op_Division, addr 0x6aa0ff8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method op_Division, addr 0x6a88270, size 0x24, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Division(double_t lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Equality, addr 0x6aa16e4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6a8895c, size 0x60, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_Equality(::Unity::Mathematics::double3x2 lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Equality, addr 0x6aa1744, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6a889bc, size 0x54, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_Equality(::Unity::Mathematics::double3x2 lhs, double_t rhs);
 
-  /// @brief Method op_Equality, addr 0x6aa1798, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6a88a10, size 0x54, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_Equality(double_t lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Explicit, addr 0x6aa0d58, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x6a87fd0, size 0x48, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Explicit___Unity__Mathematics__double3x2(::Unity::Mathematics::bool3x2 v);
 
-  /// @brief Method op_Explicit, addr 0x6aa0d38, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x6a87fb0, size 0x20, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Explicit___Unity__Mathematics__double3x2(bool v);
 
-  /// @brief Method op_GreaterThan, addr 0x6aa14a0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThan, addr 0x6a88718, size 0x60, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_GreaterThan(::Unity::Mathematics::double3x2 lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_GreaterThan, addr 0x6aa1500, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThan, addr 0x6a88778, size 0x54, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_GreaterThan(::Unity::Mathematics::double3x2 lhs, double_t rhs);
 
-  /// @brief Method op_GreaterThan, addr 0x6aa1554, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThan, addr 0x6a887cc, size 0x54, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_GreaterThan(double_t lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_GreaterThanOrEqual, addr 0x6aa15a8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThanOrEqual, addr 0x6a88820, size 0x60, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_GreaterThanOrEqual(::Unity::Mathematics::double3x2 lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_GreaterThanOrEqual, addr 0x6aa1608, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThanOrEqual, addr 0x6a88880, size 0x54, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_GreaterThanOrEqual(::Unity::Mathematics::double3x2 lhs, double_t rhs);
 
-  /// @brief Method op_GreaterThanOrEqual, addr 0x6aa165c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThanOrEqual, addr 0x6a888d4, size 0x54, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_GreaterThanOrEqual(double_t lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Implicit, addr 0x6aa0e44, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a880bc, size 0x20, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Implicit___Unity__Mathematics__double3x2(::Unity::Mathematics::float3x2 v);
 
-  /// @brief Method op_Implicit, addr 0x6aa0db4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a8802c, size 0x34, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Implicit___Unity__Mathematics__double3x2(::Unity::Mathematics::int3x2 v);
 
-  /// @brief Method op_Implicit, addr 0x6aa0dfc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a88074, size 0x34, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Implicit___Unity__Mathematics__double3x2(::Unity::Mathematics::uint3x2 v);
 
-  /// @brief Method op_Implicit, addr 0x6aa0d28, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a87fa0, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Implicit___Unity__Mathematics__double3x2(double_t v);
 
-  /// @brief Method op_Implicit, addr 0x6aa0e30, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a880a8, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Implicit___Unity__Mathematics__double3x2(float_t v);
 
-  /// @brief Method op_Implicit, addr 0x6aa0da0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a88018, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Implicit___Unity__Mathematics__double3x2(int32_t v);
 
-  /// @brief Method op_Implicit, addr 0x6aa0de8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a88060, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Implicit___Unity__Mathematics__double3x2(uint32_t v);
 
-  /// @brief Method op_Increment, addr 0x6aa1238, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method op_Increment, addr 0x6a884b0, size 0x2c, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Increment(::Unity::Mathematics::double3x2 val);
 
-  /// @brief Method op_Inequality, addr 0x6aa17ec, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6a88a64, size 0x60, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_Inequality(::Unity::Mathematics::double3x2 lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Inequality, addr 0x6aa184c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6a88ac4, size 0x54, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_Inequality(::Unity::Mathematics::double3x2 lhs, double_t rhs);
 
-  /// @brief Method op_Inequality, addr 0x6aa18a0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6a88b18, size 0x54, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_Inequality(double_t lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_LessThan, addr 0x6aa1290, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_LessThan, addr 0x6a88508, size 0x60, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_LessThan(::Unity::Mathematics::double3x2 lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_LessThan, addr 0x6aa12f0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_LessThan, addr 0x6a88568, size 0x54, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_LessThan(::Unity::Mathematics::double3x2 lhs, double_t rhs);
 
-  /// @brief Method op_LessThan, addr 0x6aa1344, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_LessThan, addr 0x6a885bc, size 0x54, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_LessThan(double_t lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_LessThanOrEqual, addr 0x6aa1398, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_LessThanOrEqual, addr 0x6a88610, size 0x60, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_LessThanOrEqual(::Unity::Mathematics::double3x2 lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_LessThanOrEqual, addr 0x6aa13f8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_LessThanOrEqual, addr 0x6a88670, size 0x54, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_LessThanOrEqual(::Unity::Mathematics::double3x2 lhs, double_t rhs);
 
-  /// @brief Method op_LessThanOrEqual, addr 0x6aa144c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_LessThanOrEqual, addr 0x6a886c4, size 0x54, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3x2 op_LessThanOrEqual(double_t lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Modulus, addr 0x6aa101c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method op_Modulus, addr 0x6a88294, size 0xbc, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Modulus(::Unity::Mathematics::double3x2 lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Modulus, addr 0x6aa10d8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method op_Modulus, addr 0x6a88350, size 0xb4, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Modulus(::Unity::Mathematics::double3x2 lhs, double_t rhs);
 
-  /// @brief Method op_Modulus, addr 0x6aa118c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method op_Modulus, addr 0x6a88404, size 0xac, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Modulus(double_t lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Multiply, addr 0x6aa0e64, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x6a880dc, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Multiply(::Unity::Mathematics::double3x2 lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Multiply, addr 0x6aa0e8c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x6a88104, size 0x20, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Multiply(::Unity::Mathematics::double3x2 lhs, double_t rhs);
 
-  /// @brief Method op_Multiply, addr 0x6aa0eac, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x6a88124, size 0x20, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Multiply(double_t lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Subtraction, addr 0x6aa0f3c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Subtraction, addr 0x6a881b4, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Subtraction(::Unity::Mathematics::double3x2 lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_Subtraction, addr 0x6aa0f64, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method op_Subtraction, addr 0x6a881dc, size 0x24, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Subtraction(::Unity::Mathematics::double3x2 lhs, double_t rhs);
 
-  /// @brief Method op_Subtraction, addr 0x6aa0f88, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method op_Subtraction, addr 0x6a88200, size 0x24, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_Subtraction(double_t lhs, ::Unity::Mathematics::double3x2 rhs);
 
-  /// @brief Method op_UnaryNegation, addr 0x6aa16b0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method op_UnaryNegation, addr 0x6a88928, size 0x20, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_UnaryNegation(::Unity::Mathematics::double3x2 val);
 
-  /// @brief Method op_UnaryPlus, addr 0x6aa16d0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_UnaryPlus, addr 0x6a88948, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::double3x2 op_UnaryPlus(::Unity::Mathematics::double3x2 val);
 
   static inline void setStaticF_zero(::Unity::Mathematics::double3x2 value);
@@ -271,7 +271,7 @@ public:
   constexpr double3x2(::Unity::Mathematics::double3 c0, ::Unity::Mathematics::double3 c1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13399 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13397 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

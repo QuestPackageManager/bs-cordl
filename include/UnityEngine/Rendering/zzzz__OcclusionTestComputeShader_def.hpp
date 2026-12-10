@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/OcclusionTestComputeShader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__LocalKeyword_def.hpp"
@@ -23,7 +23,7 @@ namespace UnityEngine::Rendering {
 struct CORDL_TYPE OcclusionTestComputeShader {
 public:
   // Declarations
-  /// @brief Method Init, addr 0x6ca6d68, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6c8dfe0, size 0x84, virtual false, abstract: false, final false
   inline void Init(::UnityEngine::ComputeShader* cs);
 
   // Ctor Parameters []
@@ -35,7 +35,7 @@ public:
   constexpr OcclusionTestComputeShader(::UnityW<::UnityEngine::ComputeShader> cs, ::UnityEngine::Rendering::LocalKeyword occlusionDebugKeyword) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18345 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18343 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerPositionHUDController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -68,10 +68,10 @@ public:
 
   static inline ::GlobalNamespace::MultiplayerPositionHUDController* New_ctor();
 
-  /// @brief Method Start, addr 0x5e03bdc, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5dead4c, size 0x174, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5e03d50, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5deaec0, size 0x1c4, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::UnityEngine::CanvasGroup> const& __cordl_internal_get__canvasGroup() const;
@@ -122,10 +122,10 @@ public:
 
   constexpr void __cordl_internal_set__scoreProvider(::UnityW<::GlobalNamespace::MultiplayerScoreProvider> value);
 
-  /// @brief Method .ctor, addr 0x5e03f14, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5deb084, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method set_alpha, addr 0x5e03bc4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_alpha, addr 0x5dead34, size 0x18, virtual false, abstract: false, final false
   inline void set_alpha(float_t value);
 
 protected:

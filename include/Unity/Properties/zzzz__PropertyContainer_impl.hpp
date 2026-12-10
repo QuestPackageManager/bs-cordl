@@ -17,7 +17,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Properties::GetPropertyVisitor_PropertyContainer___c::*)()>(
     &::Unity::Properties::GetPropertyVisitor_PropertyContainer___c::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x7047e08;
+  constexpr static std::size_t addrs = 0x702f08c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Properties::GetPropertyVisitor_PropertyContainer___c*>(), { ".ctor", {}, {} })));
@@ -30,7 +30,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::Properties::PropertyContainer_GetPropertyVisitor* (::Unity::Properties::GetPropertyVisitor_PropertyContainer___c::*)()>(
     &::Unity::Properties::GetPropertyVisitor_PropertyContainer___c::__cctor_b__5_0)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x7047e0c;
+  constexpr static std::size_t addrs = 0x702f090;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Properties::GetPropertyVisitor_PropertyContainer___c::*)(::Unity::Properties::PropertyContainer_GetPropertyVisitor*)>(
     &::Unity::Properties::GetPropertyVisitor_PropertyContainer___c::__cctor_b__5_1)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x7047e50;
+  constexpr static std::size_t addrs = 0x702f0d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -84,7 +84,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Properties::PropertyContainer_GetPropertyVisitor::*)()>(&::Unity::Properties::PropertyContainer_GetPropertyVisitor::Reset)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x7047bbc;
+  constexpr static std::size_t addrs = 0x702ee40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::Unity::Properties::PropertyContainer_GetPropertyVisitor*>(),
@@ -97,7 +97,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Properties::PropertyContainer_GetPropertyVisitor::*)()>(&::Unity::Properties::PropertyContainer_GetPropertyVisitor::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x7047c1c;
+  constexpr static std::size_t addrs = 0x702eea0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Properties::PropertyContainer_GetPropertyVisitor*>(), { ".ctor", {}, {} })));

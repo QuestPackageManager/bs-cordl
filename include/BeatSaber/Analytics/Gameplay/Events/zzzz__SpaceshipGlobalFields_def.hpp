@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Gameplay/Events/SpaceshipGlobalFields.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SpaceshipGlobalFields)
 // Forward declare root types
@@ -26,18 +26,18 @@ public:
   /// @brief Field _appId, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF__appId, put = setStaticF__appId)) uint64_t _appId;
 
-  /// @brief Method SetGlobalAppID, addr 0x3504a10, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method SetGlobalAppID, addr 0x34f8218, size 0x50, virtual false, abstract: false, final false
   static inline void SetGlobalAppID(uint64_t appId);
 
   static inline uint64_t getStaticF__appId();
 
-  /// @brief Method get_appId, addr 0x3504a60, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_appId, addr 0x34f8268, size 0x4c, virtual false, abstract: false, final false
   static inline uint64_t get_appId();
 
-  /// @brief Method get_buildVersion, addr 0x3504724, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_buildVersion, addr 0x34f7f2c, size 0x54, virtual false, abstract: false, final false
   static inline ::StringW get_buildVersion();
 
-  /// @brief Method get_userType, addr 0x3504aac, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_userType, addr 0x34f82b4, size 0x44, virtual false, abstract: false, final false
   static inline ::StringW get_userType();
 
   static inline void setStaticF__appId(uint64_t value);
@@ -57,7 +57,7 @@ public:
   SpaceshipGlobalFields(SpaceshipGlobalFields const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22904 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22820 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

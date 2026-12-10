@@ -11,7 +11,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::InputSystem::InputActionReference> (::GlobalNamespace::ControllerConfiguration::*)()>(
     &::GlobalNamespace::ControllerConfiguration::get_positionActionReference)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5d70f10;
+  constexpr static std::size_t addrs = 0x5d587d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::ControllerConfiguration*>(), { "get_positionActionReference", {}, {} })));
@@ -24,7 +24,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::ControllerConfiguration::*)(::UnityEngine::InputSystem::InputActionReference*)>(
     &::GlobalNamespace::ControllerConfiguration::set_positionActionReference)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5d70f18;
+  constexpr static std::size_t addrs = 0x5d587d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -39,7 +39,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::InputSystem::InputActionReference> (::GlobalNamespace::ControllerConfiguration::*)()>(
     &::GlobalNamespace::ControllerConfiguration::get_orientationActionReference)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5d70f20;
+  constexpr static std::size_t addrs = 0x5d587e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -53,7 +53,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::ControllerConfiguration::*)(::UnityEngine::InputSystem::InputActionReference*)>(
     &::GlobalNamespace::ControllerConfiguration::set_orientationActionReference)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5d70f28;
+  constexpr static std::size_t addrs = 0x5d587e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -68,7 +68,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::InputSystem::InputActionReference> (::GlobalNamespace::ControllerConfiguration::*)()>(
     &::GlobalNamespace::ControllerConfiguration::get_thumbstickActionReference)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5d70f30;
+  constexpr static std::size_t addrs = 0x5d587f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -82,7 +82,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::ControllerConfiguration::*)(::UnityEngine::InputSystem::InputActionReference*)>(
     &::GlobalNamespace::ControllerConfiguration::set_thumbstickActionReference)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5d70f38;
+  constexpr static std::size_t addrs = 0x5d587f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -97,7 +97,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::InputSystem::InputActionReference> (::GlobalNamespace::ControllerConfiguration::*)()>(
     &::GlobalNamespace::ControllerConfiguration::get_triggerActionReference)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5d70f40;
+  constexpr static std::size_t addrs = 0x5d58800;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::ControllerConfiguration*>(), { "get_triggerActionReference", {}, {} })));
@@ -110,7 +110,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::ControllerConfiguration::*)(::UnityEngine::InputSystem::InputActionReference*)>(
     &::GlobalNamespace::ControllerConfiguration::set_triggerActionReference)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5d70f48;
+  constexpr static std::size_t addrs = 0x5d58808;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -125,7 +125,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::GlobalNamespace::UnityXRController* (::GlobalNamespace::ControllerConfiguration::*)(::UnityEngine::XR::XRNode)>(
     &::GlobalNamespace::ControllerConfiguration::CreateUnityXRController)> {
   constexpr static std::size_t size = 0xe4;
-  constexpr static std::size_t addrs = 0x5d70f50;
+  constexpr static std::size_t addrs = 0x5d58810;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -138,7 +138,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::ControllerConfiguration::*)()>(&::GlobalNamespace::ControllerConfiguration::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5d71110;
+  constexpr static std::size_t addrs = 0x5d589d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::ControllerConfiguration*>(), { ".ctor", {}, {} })));

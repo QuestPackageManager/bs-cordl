@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/Member.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/zzzz__Controller_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Member)
 namespace Meta::XR::ImmersiveDebugger::Manager {
 class ActionHook;
@@ -132,55 +132,55 @@ public:
   /// @brief Convert operator to "::Meta::XR::ImmersiveDebugger::UserInterface::IMember"
   constexpr operator ::Meta::XR::ImmersiveDebugger::UserInterface::IMember*() noexcept;
 
-  /// @brief Method AddSlider, addr 0x5ea9a4c, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method AddSlider, addr 0x5e90cb8, size 0x1b0, virtual false, abstract: false, final false
   inline void AddSlider(::Meta::XR::ImmersiveDebugger::Manager::Tweak* tweak);
 
-  /// @brief Method AddToggle, addr 0x5ea9bfc, size 0x28c, virtual false, abstract: false, final false
+  /// @brief Method AddToggle, addr 0x5e90e68, size 0x28c, virtual false, abstract: false, final false
   inline void AddToggle(::Meta::XR::ImmersiveDebugger::Manager::Tweak* tweak);
 
-  /// @brief Method GetAction, addr 0x5ea8c30, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method GetAction, addr 0x5e8fe9c, size 0x84, virtual true, abstract: false, final true
   inline ::Meta::XR::ImmersiveDebugger::Manager::ActionHook* GetAction();
 
-  /// @brief Method GetGizmo, addr 0x5ea8f30, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method GetGizmo, addr 0x5e9019c, size 0x84, virtual true, abstract: false, final true
   inline ::Meta::XR::ImmersiveDebugger::Manager::GizmoHook* GetGizmo();
 
-  /// @brief Method GetTweak, addr 0x5ea98a0, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method GetTweak, addr 0x5e90b0c, size 0x84, virtual true, abstract: false, final true
   inline ::Meta::XR::ImmersiveDebugger::Manager::Tweak* GetTweak();
 
-  /// @brief Method GetWatch, addr 0x5ea919c, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method GetWatch, addr 0x5e90408, size 0x84, virtual true, abstract: false, final true
   inline ::Meta::XR::ImmersiveDebugger::Manager::Watch* GetWatch();
 
   static inline ::Meta::XR::ImmersiveDebugger::UserInterface::Member* New_ctor();
 
-  /// @brief Method OnTransparencyChanged, addr 0x5ea8bbc, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method OnTransparencyChanged, addr 0x5e8fe28, size 0x74, virtual true, abstract: false, final false
   inline void OnTransparencyChanged();
 
-  /// @brief Method RegisterAction, addr 0x5ea8cb4, size 0x260, virtual true, abstract: false, final true
+  /// @brief Method RegisterAction, addr 0x5e8ff20, size 0x260, virtual true, abstract: false, final true
   inline void RegisterAction(::Meta::XR::ImmersiveDebugger::Manager::ActionHook* action);
 
-  /// @brief Method RegisterDescriptor, addr 0x5ea4dd4, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method RegisterDescriptor, addr 0x5e8c040, size 0x1b8, virtual false, abstract: false, final false
   inline void RegisterDescriptor();
 
-  /// @brief Method RegisterEnum, addr 0x5ea96cc, size 0xe0, virtual true, abstract: false, final true
+  /// @brief Method RegisterEnum, addr 0x5e90938, size 0xe0, virtual true, abstract: false, final true
   inline void RegisterEnum(::Meta::XR::ImmersiveDebugger::Manager::TweakEnum* tweak);
 
-  /// @brief Method RegisterGizmo, addr 0x5ea8fb4, size 0x1e8, virtual true, abstract: false, final true
+  /// @brief Method RegisterGizmo, addr 0x5e90220, size 0x1e8, virtual true, abstract: false, final true
   inline void RegisterGizmo(::Meta::XR::ImmersiveDebugger::Manager::GizmoHook* gizmo);
 
-  /// @brief Method RegisterTexture, addr 0x5ea97ac, size 0xf4, virtual true, abstract: false, final true
+  /// @brief Method RegisterTexture, addr 0x5e90a18, size 0xf4, virtual true, abstract: false, final true
   inline void RegisterTexture(::Meta::XR::ImmersiveDebugger::Manager::WatchTexture* watchTexture);
 
-  /// @brief Method RegisterTweak, addr 0x5ea9924, size 0x128, virtual true, abstract: false, final true
+  /// @brief Method RegisterTweak, addr 0x5e90b90, size 0x128, virtual true, abstract: false, final true
   inline void RegisterTweak(::Meta::XR::ImmersiveDebugger::Manager::Tweak* tweak);
 
-  /// @brief Method RegisterWatch, addr 0x5ea9220, size 0xd4, virtual true, abstract: false, final true
+  /// @brief Method RegisterWatch, addr 0x5e9048c, size 0xd4, virtual true, abstract: false, final true
   inline void RegisterWatch(::Meta::XR::ImmersiveDebugger::Manager::Watch* watch);
 
-  /// @brief Method Setup, addr 0x5ea87d8, size 0x344, virtual true, abstract: false, final false
+  /// @brief Method Setup, addr 0x5e8fa44, size 0x344, virtual true, abstract: false, final false
   inline void Setup(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller* owner);
 
   /// [CompilerGenerated]
-  /// @brief Method <AddToggle>b__37_0, addr 0x5ea9e94, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method <AddToggle>b__37_0, addr 0x5e91100, size 0x34, virtual false, abstract: false, final false
   inline void _AddToggle_b__37_0();
 
   constexpr ::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ButtonForAction> const& __cordl_internal_get__action() const;
@@ -267,28 +267,28 @@ public:
 
   constexpr void __cordl_internal_set__verticalFlex(::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Flex> value);
 
-  /// @brief Method .ctor, addr 0x5ea9e88, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e910f4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Description, addr 0x5ea8720, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_Description, addr 0x5e8f98c, size 0x1c, virtual false, abstract: false, final false
   inline ::StringW get_Description();
 
-  /// @brief Method get_Title, addr 0x5ea853c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_Title, addr 0x5e8f7a8, size 0x2c, virtual false, abstract: false, final false
   inline ::StringW get_Title();
 
   /// @brief Convert to "::Meta::XR::ImmersiveDebugger::UserInterface::IMember"
   constexpr ::Meta::XR::ImmersiveDebugger::UserInterface::IMember* i___Meta__XR__ImmersiveDebugger__UserInterface__IMember() noexcept;
 
-  /// @brief Method set_Description, addr 0x5ea4f8c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_Description, addr 0x5e8c1f8, size 0x1c, virtual false, abstract: false, final false
   inline void set_Description(::StringW value);
 
-  /// @brief Method set_PillColor, addr 0x5ea4fa8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method set_PillColor, addr 0x5e8c214, size 0x9c, virtual false, abstract: false, final false
   inline void set_PillColor(::UnityEngine::Color value);
 
-  /// @brief Method set_PillStyle, addr 0x5ea873c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method set_PillStyle, addr 0x5e8f9a8, size 0x9c, virtual false, abstract: false, final false
   inline void set_PillStyle(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ImageStyle* value);
 
-  /// @brief Method set_Title, addr 0x5ea4d98, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method set_Title, addr 0x5e8c004, size 0x3c, virtual false, abstract: false, final false
   inline void set_Title(::StringW value);
 
 protected:
@@ -306,7 +306,7 @@ public:
   Member(Member const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18953 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18951 };
 
   /// @brief Field _title, offset: 0x70, size: 0x8, def value: None
   ::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Label> ____title;

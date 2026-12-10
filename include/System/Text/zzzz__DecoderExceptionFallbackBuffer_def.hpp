@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Text/DecoderExceptionFallbackBuffer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Text/zzzz__DecoderFallbackBuffer_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DecoderExceptionFallbackBuffer)
 // Forward declare root types
@@ -23,21 +23,21 @@ public:
   // Declarations
   __declspec(property(get = get_Remaining)) int32_t Remaining;
 
-  /// @brief Method Fallback, addr 0x612253c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Fallback, addr 0x61097a8, size 0x8, virtual true, abstract: false, final false
   inline bool Fallback(::ArrayW<uint8_t> bytesUnknown, int32_t index);
 
-  /// @brief Method GetNextChar, addr 0x6122718, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetNextChar, addr 0x6109984, size 0x8, virtual true, abstract: false, final false
   inline char16_t GetNextChar();
 
   static inline ::System::Text::DecoderExceptionFallbackBuffer* New_ctor();
 
-  /// @brief Method Throw, addr 0x6122544, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method Throw, addr 0x61097b0, size 0x1d4, virtual false, abstract: false, final false
   inline void Throw(::ArrayW<uint8_t> bytesUnknown, int32_t index);
 
-  /// @brief Method .ctor, addr 0x61224c8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6109734, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Remaining, addr 0x6122720, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Remaining, addr 0x610998c, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Remaining();
 
 protected:

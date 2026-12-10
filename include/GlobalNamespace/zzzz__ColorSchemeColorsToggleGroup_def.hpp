@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ColorSchemeColorsToggleGroup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -84,49 +84,49 @@ public:
   __declspec(property(get = __cordl_internal_get_selectedColorDidChangeEvent,
                       put = __cordl_internal_set_selectedColorDidChangeEvent)) ::System::Action_1<::UnityEngine::Color>* selectedColorDidChangeEvent;
 
-  /// @brief Method Awake, addr 0x5d74520, size 0x474, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5d5bde4, size 0x474, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method CreateColorSchemeFromEditedColors, addr 0x5d749ec, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method CreateColorSchemeFromEditedColors, addr 0x5d5c2b0, size 0x1c4, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ColorScheme* CreateColorSchemeFromEditedColors();
 
-  /// @brief Method HandleToggleWasSelected, addr 0x5d749ac, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method HandleToggleWasSelected, addr 0x5d5c270, size 0x40, virtual false, abstract: false, final false
   inline void HandleToggleWasSelected(::GlobalNamespace::ColorSchemeColorToggleController* toggleController, bool isOn);
 
   static inline ::GlobalNamespace::ColorSchemeColorsToggleGroup* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d74994, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5d5c258, size 0x18, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method SetColorScheme, addr 0x5d74440, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method SetColorScheme, addr 0x5d5bd04, size 0xe0, virtual false, abstract: false, final false
   inline void SetColorScheme(::GlobalNamespace::ColorScheme* colorScheme);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__17_0, addr 0x5d74bb4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__17_0, addr 0x5d5c478, size 0x10, virtual false, abstract: false, final false
   inline void _Awake_b__17_0(bool isOn);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__17_1, addr 0x5d74bc4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__17_1, addr 0x5d5c488, size 0x10, virtual false, abstract: false, final false
   inline void _Awake_b__17_1(bool isOn);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__17_2, addr 0x5d74bd4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__17_2, addr 0x5d5c498, size 0x10, virtual false, abstract: false, final false
   inline void _Awake_b__17_2(bool isOn);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__17_3, addr 0x5d74be4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__17_3, addr 0x5d5c4a8, size 0x10, virtual false, abstract: false, final false
   inline void _Awake_b__17_3(bool isOn);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__17_4, addr 0x5d74bf4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__17_4, addr 0x5d5c4b8, size 0x10, virtual false, abstract: false, final false
   inline void _Awake_b__17_4(bool isOn);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__17_5, addr 0x5d74c04, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__17_5, addr 0x5d5c4c8, size 0x10, virtual false, abstract: false, final false
   inline void _Awake_b__17_5(bool isOn);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__17_6, addr 0x5d74c14, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__17_6, addr 0x5d5c4d8, size 0x10, virtual false, abstract: false, final false
   inline void _Awake_b__17_6(bool isOn);
 
   constexpr ::GlobalNamespace::ColorScheme* const& __cordl_internal_get__colorScheme() const;
@@ -195,21 +195,21 @@ public:
 
   constexpr void __cordl_internal_set_selectedColorDidChangeEvent(::System::Action_1<::UnityEngine::Color>* value);
 
-  /// @brief Method .ctor, addr 0x5d74bb0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d5c474, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_selectedColorDidChangeEvent, addr 0x5d74298, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_selectedColorDidChangeEvent, addr 0x5d5bb5c, size 0xc0, virtual false, abstract: false, final false
   inline void add_selectedColorDidChangeEvent(::System::Action_1<::UnityEngine::Color>* value);
 
-  /// @brief Method get_color, addr 0x5d74418, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_color, addr 0x5d5bcdc, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_color();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_selectedColorDidChangeEvent, addr 0x5d74358, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_selectedColorDidChangeEvent, addr 0x5d5bc1c, size 0xc0, virtual false, abstract: false, final false
   inline void remove_selectedColorDidChangeEvent(::System::Action_1<::UnityEngine::Color>* value);
 
-  /// @brief Method set_color, addr 0x5d7442c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_color, addr 0x5d5bcf0, size 0x14, virtual false, abstract: false, final false
   inline void set_color(::UnityEngine::Color value);
 
 protected:

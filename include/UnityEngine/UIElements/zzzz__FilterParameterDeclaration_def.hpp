@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/FilterParameterDeclaration.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__FilterParameter_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(FilterParameterDeclaration)
 namespace UnityEngine::UIElements {
@@ -30,16 +30,16 @@ public:
   /// @brief [CreateProperty]
   __declspec(property(get = get_name, put = set_name)) ::StringW name;
 
-  /// @brief Method get_interpolationDefaultValue, addr 0x7273ed0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_interpolationDefaultValue, addr 0x725b154, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::FilterParameter get_interpolationDefaultValue();
 
-  /// @brief Method get_name, addr 0x7273ec0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x725b144, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
-  /// @brief Method set_interpolationDefaultValue, addr 0x7273ee4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_interpolationDefaultValue, addr 0x725b168, size 0x14, virtual false, abstract: false, final false
   inline void set_interpolationDefaultValue(::UnityEngine::UIElements::FilterParameter value);
 
-  /// @brief Method set_name, addr 0x7273ec8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_name, addr 0x725b14c, size 0x8, virtual false, abstract: false, final false
   inline void set_name(::StringW value);
 
   // Ctor Parameters []

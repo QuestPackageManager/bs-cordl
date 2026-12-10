@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/DictionaryPool_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -69,7 +69,7 @@ public:
   DictionaryPool_2___c(DictionaryPool_2___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8802 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8800 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -118,7 +118,7 @@ public:
   DictionaryPool_2(DictionaryPool_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8803 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8801 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/VRControllersRecorder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/zzzz__SerializationBinder_def.hpp"
@@ -9,8 +9,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Pose_def.hpp"
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -244,7 +244,7 @@ public:
 
   constexpr void __cordl_internal_set_recordingRelativePath(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5d33da8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1b668, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW recordingRelativePath, ::GlobalNamespace::VRControllersRecorder_Mode mode);
 
 protected:
@@ -287,12 +287,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE VRControllersRecorder_TypeSerializationBinder : public ::System::Runtime::Serialization::SerializationBinder {
 public:
   // Declarations
-  /// @brief Method BindToType, addr 0x5d33db4, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method BindToType, addr 0x5d1b674, size 0x7c, virtual true, abstract: false, final false
   inline ::System::Type* BindToType(::StringW assemblyName, ::StringW typeName);
 
   static inline ::GlobalNamespace::VRControllersRecorder_TypeSerializationBinder* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d33118, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1a9d8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -525,7 +525,7 @@ public:
 
   constexpr void __cordl_internal_set__zRot3(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d33e30, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1b6f0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -681,7 +681,7 @@ public:
 
   constexpr void __cordl_internal_set__keyframes(::ArrayW<::GlobalNamespace::SavedData_VRControllersRecorder_KeyframeSerializable*> value);
 
-  /// @brief Method .ctor, addr 0x5d32674, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d19f34, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -752,16 +752,16 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::GlobalNamespace::VRControllersRecorder_Keyframe*>"
   constexpr operator ::System::IEquatable_1<::GlobalNamespace::VRControllersRecorder_Keyframe*>*() noexcept;
 
-  /// @brief Method Equals, addr 0x5d3450c, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5d1bdcc, size 0xac, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x5d343a4, size 0x168, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x5d1bc64, size 0x168, virtual true, abstract: false, final true
   inline bool Equals(::GlobalNamespace::VRControllersRecorder_Keyframe* other);
 
-  /// @brief Method FromSerializable, addr 0x5d33efc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method FromSerializable, addr 0x5d1b7bc, size 0x9c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::VRControllersRecorder_Keyframe* FromSerializable(::GlobalNamespace::SavedData_VRControllersRecorder_KeyframeSerializable* ks);
 
-  /// @brief Method GetHashCode, addr 0x5d345b8, size 0x124, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5d1be78, size 0x124, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::GlobalNamespace::VRControllersRecorder_Keyframe* New_ctor(::UnityEngine::Pose leftController, ::UnityEngine::Pose rightController, ::UnityEngine::Pose head, float_t time);
@@ -769,16 +769,16 @@ public:
   static inline ::GlobalNamespace::VRControllersRecorder_Keyframe* New_ctor(::UnityEngine::Vector3 pos1, ::UnityEngine::Vector3 pos2, ::UnityEngine::Vector3 pos3, ::UnityEngine::Quaternion rot1,
                                                                             ::UnityEngine::Quaternion rot2, ::UnityEngine::Quaternion rot3, float_t time);
 
-  /// @brief Method ReadFrom, addr 0x5d34048, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method ReadFrom, addr 0x5d1b908, size 0x164, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::VRControllersRecorder_Keyframe* ReadFrom(::System::IO::BinaryReader* reader);
 
-  /// @brief Method ToConstructorString, addr 0x5d341ac, size 0x1f8, virtual true, abstract: false, final true
+  /// @brief Method ToConstructorString, addr 0x5d1ba6c, size 0x1f8, virtual true, abstract: false, final true
   inline ::StringW ToConstructorString();
 
-  /// @brief Method ToSerializable, addr 0x5d32678, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ToSerializable, addr 0x5d19f38, size 0x84, virtual false, abstract: false, final false
   inline ::GlobalNamespace::SavedData_VRControllersRecorder_KeyframeSerializable* ToSerializable();
 
-  /// @brief Method WriteTo, addr 0x5d33f98, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method WriteTo, addr 0x5d1b858, size 0xb0, virtual false, abstract: false, final false
   inline void WriteTo(::System::IO::BinaryWriter* writer);
 
   constexpr ::UnityEngine::Vector3 const& __cordl_internal_get_pos1() const;
@@ -823,20 +823,20 @@ public:
 
   constexpr void __cordl_internal_set_time(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d321f0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d19ab0, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Pose leftController, ::UnityEngine::Pose rightController, ::UnityEngine::Pose head, float_t time);
 
-  /// @brief Method .ctor, addr 0x5d33eb8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1b778, size 0x44, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 pos1, ::UnityEngine::Vector3 pos2, ::UnityEngine::Vector3 pos3, ::UnityEngine::Quaternion rot1, ::UnityEngine::Quaternion rot2,
                     ::UnityEngine::Quaternion rot3, float_t time);
 
-  /// @brief Method get_headPose, addr 0x5d33e8c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_headPose, addr 0x5d1b74c, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityEngine::Pose get_headPose();
 
-  /// @brief Method get_leftControllerPose, addr 0x5d33e34, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_leftControllerPose, addr 0x5d1b6f4, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityEngine::Pose get_leftControllerPose();
 
-  /// @brief Method get_rightControllerPose, addr 0x5d33e60, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_rightControllerPose, addr 0x5d1b720, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityEngine::Pose get_rightControllerPose();
 
   /// @brief Convert to "::GlobalNamespace::IConstructorStringGenerator"
@@ -919,10 +919,10 @@ public:
 
   static inline ::GlobalNamespace::State_VRControllersRecorder___c* New_ctor();
 
-  /// @brief Method <WriteTo>b__12_0, addr 0x5d3496c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <WriteTo>b__12_0, addr 0x5d1c22c, size 0x14, virtual false, abstract: false, final false
   inline void _WriteTo_b__12_0(::System::IO::BinaryWriter* binaryWriter, ::GlobalNamespace::VRControllersRecorder_Keyframe* keyframe);
 
-  /// @brief Method .ctor, addr 0x5d34968, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1c228, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::State_VRControllersRecorder___c* getStaticF___9();
@@ -982,10 +982,10 @@ public:
 
   __declspec(property(get = get_version)) uint32_t version;
 
-  /// @brief Method AddKeyframe, addr 0x5d32264, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method AddKeyframe, addr 0x5d19b24, size 0xb4, virtual false, abstract: false, final false
   inline void AddKeyframe(::GlobalNamespace::VRControllersRecorder_Keyframe* keyframe);
 
-  /// @brief Method FromSavedData, addr 0x5d32d4c, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method FromSavedData, addr 0x5d1a60c, size 0x1c0, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::VRControllersRecorder_State* FromSavedData(::GlobalNamespace::VRControllersRecorder_SavedData* data, ::UnityEngine::Pose leftControllerOffset,
                                                                               ::UnityEngine::Pose rightControllerOffset);
 
@@ -1000,13 +1000,13 @@ public:
   static inline ::GlobalNamespace::VRControllersRecorder_State* New_ctor(::System::Collections::Generic::List_1<::GlobalNamespace::VRControllersRecorder_Keyframe*>* keyframes,
                                                                          ::UnityEngine::Pose leftControllerOffset, ::UnityEngine::Pose rightControllerOffset, uint32_t version);
 
-  /// @brief Method ReadFrom, addr 0x5d32f0c, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method ReadFrom, addr 0x5d1a7cc, size 0x170, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::VRControllersRecorder_State* ReadFrom(::System::IO::BinaryReader* reader);
 
-  /// @brief Method Upgrade, addr 0x5d34860, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Upgrade, addr 0x5d1c120, size 0xb4, virtual false, abstract: false, final false
   inline ::GlobalNamespace::VRControllersRecorder_State* Upgrade(::UnityEngine::Pose newLeftControllerOffset, ::UnityEngine::Pose newRightControllerOffset);
 
-  /// @brief Method WriteTo, addr 0x5d3273c, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method WriteTo, addr 0x5d19ffc, size 0x160, virtual false, abstract: false, final false
   inline void WriteTo(::System::IO::BinaryWriter* writer);
 
   constexpr ::System::Collections::Generic::List_1<::GlobalNamespace::VRControllersRecorder_Keyframe*>* const& __cordl_internal_get__keyframes() const;
@@ -1033,25 +1033,25 @@ public:
 
   constexpr void __cordl_internal_set_rightControllerOffset(::UnityEngine::Pose value);
 
-  /// @brief Method .ctor, addr 0x5d31044, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d18904, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5d346dc, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1bf9c, size 0xe4, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::VRControllersRecorder_Keyframe*>* keyframes, ::UnityEngine::Pose leftControllerOffset,
                     ::UnityEngine::Pose rightControllerOffset);
 
-  /// @brief Method .ctor, addr 0x5d347f8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1c0b8, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1<::GlobalNamespace::VRControllersRecorder_Keyframe*>* keyframes, ::UnityEngine::Pose leftControllerOffset,
                     ::UnityEngine::Pose rightControllerOffset);
 
-  /// @brief Method .ctor, addr 0x5d347c0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1c080, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1<::GlobalNamespace::VRControllersRecorder_Keyframe*>* keyframes, ::UnityEngine::Pose leftControllerOffset,
                     ::UnityEngine::Pose rightControllerOffset, uint32_t version);
 
-  /// @brief Method get_keyframes, addr 0x5d34850, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_keyframes, addr 0x5d1c110, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::VRControllersRecorder_Keyframe*>* get_keyframes();
 
-  /// @brief Method get_version, addr 0x5d34858, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_version, addr 0x5d1c118, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_version();
 
 protected:
@@ -1211,79 +1211,79 @@ public:
 
   __declspec(property(get = get_path)) ::StringW path;
 
-  /// @brief Method CheckNodes, addr 0x5d30a24, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method CheckNodes, addr 0x5d182e4, size 0x268, virtual false, abstract: false, final false
   inline void CheckNodes();
 
-  /// @brief Method CreateAnimationClipFromRecording, addr 0x5d3314c, size 0xbf0, virtual false, abstract: false, final false
+  /// @brief Method CreateAnimationClipFromRecording, addr 0x5d1aa0c, size 0xbf0, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::AnimationClip> CreateAnimationClipFromRecording(::StringW recordingFilePath);
 
-  /// @brief Method GetBinaryFormatter, addr 0x5d3307c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method GetBinaryFormatter, addr 0x5d1a93c, size 0x9c, virtual false, abstract: false, final false
   static inline ::System::Runtime::Serialization::Formatters::Binary::BinaryFormatter* GetBinaryFormatter();
 
-  /// @brief Method GetSavedData, addr 0x5d32440, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method GetSavedData, addr 0x5d19d00, size 0x234, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::VRControllersRecorder_SavedData* GetSavedData(::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::VRControllersRecorder_Keyframe*>* keyframes);
 
-  /// @brief Method HandleControllerAnchorUpdate, addr 0x5d310b8, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method HandleControllerAnchorUpdate, addr 0x5d18978, size 0x1b4, virtual false, abstract: false, final false
   inline void HandleControllerAnchorUpdate(::GlobalNamespace::VRController* controller, ::UnityEngine::Pose poseOffset);
 
   /// [Inject]
-  /// @brief Method InjectDependencies, addr 0x5d30344, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method InjectDependencies, addr 0x5d17c04, size 0x34, virtual false, abstract: false, final false
   inline void InjectDependencies(::GlobalNamespace::AudioTimeSyncController* audioTimeSyncController, ::GlobalNamespace::VRControllersRecorder_InitData* initData);
 
-  /// @brief Method LateUpdate, addr 0x5d32400, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x5d19cc0, size 0x10, virtual false, abstract: false, final false
   inline void LateUpdate();
 
-  /// @brief Method Load, addr 0x5d30c8c, size 0x3b8, virtual false, abstract: false, final false
+  /// @brief Method Load, addr 0x5d1854c, size 0x3b8, virtual false, abstract: false, final false
   inline bool Load();
 
-  /// @brief Method LoadSavedData, addr 0x5d32cbc, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method LoadSavedData, addr 0x5d1a57c, size 0x90, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::VRControllersRecorder_SavedData* LoadSavedData(::System::IO::Stream* dataStream);
 
-  /// @brief Method LoadState, addr 0x5d328e8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method LoadState, addr 0x5d1a1a8, size 0x98, virtual false, abstract: false, final false
   inline ::GlobalNamespace::VRControllersRecorder_State* LoadState(::System::IO::Stream* stream);
 
-  /// @brief Method LoadState, addr 0x5d329d0, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method LoadState, addr 0x5d1a290, size 0x268, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::VRControllersRecorder_State* LoadState(::System::IO::Stream* stream, ::UnityEngine::Pose leftControllerOffset, ::UnityEngine::Pose rightControllerOffset);
 
-  /// @brief Method LoadStateWithDefaultOffset, addr 0x5d32c38, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method LoadStateWithDefaultOffset, addr 0x5d1a4f8, size 0x84, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::VRControllersRecorder_State* LoadStateWithDefaultOffset(::System::IO::Stream* stream);
 
   static inline ::GlobalNamespace::VRControllersRecorder* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d3126c, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5d18b2c, size 0xec, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method PlaybackTick, addr 0x5d316e8, size 0x70c, virtual false, abstract: false, final false
+  /// @brief Method PlaybackTick, addr 0x5d18fa8, size 0x70c, virtual false, abstract: false, final false
   inline void PlaybackTick();
 
-  /// @brief Method ReadHeader, addr 0x5d3289c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method ReadHeader, addr 0x5d1a15c, size 0x4c, virtual false, abstract: false, final false
   static inline uint32_t ReadHeader(::System::IO::BinaryReader* reader);
 
-  /// @brief Method RecordTick, addr 0x5d31f14, size 0x2dc, virtual false, abstract: false, final false
+  /// @brief Method RecordTick, addr 0x5d197d4, size 0x2dc, virtual false, abstract: false, final false
   inline void RecordTick();
 
-  /// @brief Method Save, addr 0x5d31358, size 0x314, virtual false, abstract: false, final false
+  /// @brief Method Save, addr 0x5d18c18, size 0x314, virtual false, abstract: false, final false
   inline void Save();
 
-  /// @brief Method SerializeSavedData, addr 0x5d3311c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SerializeSavedData, addr 0x5d1a9dc, size 0x30, virtual false, abstract: false, final false
   static inline void SerializeSavedData(::System::IO::Stream* dataStream, ::GlobalNamespace::VRControllersRecorder_SavedData* savedData);
 
-  /// @brief Method SetBeatmapEditorPlaybackSettings, addr 0x5d3166c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method SetBeatmapEditorPlaybackSettings, addr 0x5d18f2c, size 0x7c, virtual false, abstract: false, final false
   inline void SetBeatmapEditorPlaybackSettings(::GlobalNamespace::BeatmapEditorStartTestLevelData_RecordingData recordingData);
 
-  /// @brief Method SetPositionAndRotation, addr 0x5d31df4, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method SetPositionAndRotation, addr 0x5d196b4, size 0x120, virtual false, abstract: false, final false
   inline void SetPositionAndRotation(::UnityEngine::Transform* transf, ::UnityEngine::Vector3 targetPos, ::UnityEngine::Quaternion targetRot, float_t t);
 
-  /// @brief Method Start, addr 0x5d304f0, size 0x534, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5d17db0, size 0x534, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5d32318, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d19bd8, size 0xe8, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method WriteHeader, addr 0x5d326fc, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method WriteHeader, addr 0x5d19fbc, size 0x40, virtual false, abstract: false, final false
   static inline void WriteHeader(::System::IO::BinaryWriter* writer);
 
-  /// @brief Method WriteTo, addr 0x5d32410, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method WriteTo, addr 0x5d19cd0, size 0x30, virtual false, abstract: false, final false
   static inline void WriteTo(::System::IO::BinaryWriter* writer, ::GlobalNamespace::VRControllersRecorder_State* state);
 
   constexpr bool const& __cordl_internal_get__adjustSabersPositionBasedOnHeadPosition() const;
@@ -1454,19 +1454,19 @@ public:
 
   constexpr void __cordl_internal_set__state(::GlobalNamespace::VRControllersRecorder_State* value);
 
-  /// @brief Method .ctor, addr 0x5d33d3c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1b5fc, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_changeToNonVRCamera, addr 0x5d304e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_changeToNonVRCamera, addr 0x5d17da8, size 0x8, virtual false, abstract: false, final false
   inline bool get_changeToNonVRCamera();
 
-  /// @brief Method get_currentPoses, addr 0x5d30378, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method get_currentPoses, addr 0x5d17c38, size 0x168, virtual false, abstract: false, final false
   inline ::System::ValueTuple_3<::UnityEngine::Pose, ::UnityEngine::Pose, ::UnityEngine::Pose> get_currentPoses();
 
-  /// @brief Method get_path, addr 0x5d32980, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_path, addr 0x5d1a240, size 0x50, virtual false, abstract: false, final false
   inline ::StringW get_path();
 
-  /// @brief Method set_changeToNonVRCamera, addr 0x5d304e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_changeToNonVRCamera, addr 0x5d17da0, size 0x8, virtual false, abstract: false, final false
   inline void set_changeToNonVRCamera(bool value);
 
 protected:

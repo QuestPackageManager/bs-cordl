@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderTargetBinding.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__RenderBufferLoadAction_def.hpp"
 #include "UnityEngine/Rendering/zzzz__RenderBufferStoreAction_def.hpp"
 #include "UnityEngine/Rendering/zzzz__RenderTargetFlags_def.hpp"
 #include "UnityEngine/Rendering/zzzz__RenderTargetIdentifier_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(RenderTargetBinding)
 namespace UnityEngine::Rendering {
@@ -50,25 +50,25 @@ public:
 
   __declspec(property(get = get_flags)) ::UnityEngine::Rendering::RenderTargetFlags flags;
 
-  /// @brief Method get_colorLoadActions, addr 0x6fa3288, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_colorLoadActions, addr 0x6f8a50c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Rendering::RenderBufferLoadAction> get_colorLoadActions();
 
-  /// @brief Method get_colorRenderTargets, addr 0x6fa3268, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_colorRenderTargets, addr 0x6f8a4ec, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Rendering::RenderTargetIdentifier> get_colorRenderTargets();
 
-  /// @brief Method get_colorStoreActions, addr 0x6fa3290, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_colorStoreActions, addr 0x6f8a514, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Rendering::RenderBufferStoreAction> get_colorStoreActions();
 
-  /// @brief Method get_depthLoadAction, addr 0x6fa3298, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_depthLoadAction, addr 0x6f8a51c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderBufferLoadAction get_depthLoadAction();
 
-  /// @brief Method get_depthRenderTarget, addr 0x6fa3270, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_depthRenderTarget, addr 0x6f8a4f4, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderTargetIdentifier get_depthRenderTarget();
 
-  /// @brief Method get_depthStoreAction, addr 0x6fa32a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_depthStoreAction, addr 0x6f8a524, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderBufferStoreAction get_depthStoreAction();
 
-  /// @brief Method get_flags, addr 0x6fa32a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_flags, addr 0x6f8a52c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderTargetFlags get_flags();
 
   // Ctor Parameters []
@@ -88,7 +88,7 @@ public:
                                 ::UnityEngine::Rendering::RenderTargetFlags m_Flags) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10338 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10336 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };

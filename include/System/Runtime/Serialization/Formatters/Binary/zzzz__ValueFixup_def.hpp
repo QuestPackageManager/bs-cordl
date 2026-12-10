@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/ValueFixup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/Formatters/Binary/zzzz__ValueFixupEnum_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ValueFixup)
 namespace System::Reflection {
@@ -62,7 +62,7 @@ public:
   /// @brief Field valueInfo, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_valueInfo, put = setStaticF_valueInfo)) ::System::Reflection::MemberInfo* valueInfo;
 
-  /// @brief Method Fixup, addr 0x5fb77bc, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method Fixup, addr 0x5f9ea28, size 0x2fc, virtual false, abstract: false, final false
   inline void Fixup(::System::Runtime::Serialization::Formatters::Binary::ParseRecord* record, ::System::Runtime::Serialization::Formatters::Binary::ParseRecord* parent);
 
   static inline ::System::Runtime::Serialization::Formatters::Binary::ValueFixup* New_ctor(::System::Array* arrayObj, ::ArrayW<int32_t> indexMap);
@@ -112,10 +112,10 @@ public:
 
   constexpr void __cordl_internal_set_valueFixupEnum(::System::Runtime::Serialization::Formatters::Binary::ValueFixupEnum value);
 
-  /// @brief Method .ctor, addr 0x5fb83c4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f9f630, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::System::Array* arrayObj, ::ArrayW<int32_t> indexMap);
 
-  /// @brief Method .ctor, addr 0x5fb8840, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f9faac, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* memberObject, ::StringW memberName, ::System::Runtime::Serialization::Formatters::Binary::ReadObjectInfo* objectInfo);
 
   static inline ::System::Reflection::MemberInfo* getStaticF_valueInfo();

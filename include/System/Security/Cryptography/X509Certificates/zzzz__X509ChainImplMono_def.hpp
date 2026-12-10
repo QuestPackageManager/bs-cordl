@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/X509Certificates/X509ChainImplMono.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/X509Certificates/zzzz__StoreLocation_def.hpp"
 #include "System/Security/Cryptography/X509Certificates/zzzz__X509ChainImpl_def.hpp"
 #include "System/Security/Cryptography/X509Certificates/zzzz__X509ChainStatus_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509ChainImplMono)
 namespace Mono::Security::X509 {
@@ -132,85 +132,85 @@ public:
   /// @brief Field working_public_key, offset 0x40, size 0x8
   __declspec(property(get = __cordl_internal_get_working_public_key, put = __cordl_internal_set_working_public_key)) ::System::Security::Cryptography::AsymmetricAlgorithm* working_public_key;
 
-  /// @brief Method AddStatus, addr 0x6811d04, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method AddStatus, addr 0x67f8f7c, size 0x4, virtual true, abstract: false, final false
   inline void AddStatus(::System::Security::Cryptography::X509Certificates::X509ChainStatusFlags error);
 
   /// [MonoTODO("Not totally RFC3280 compliant, but neither is MS implementation...")]
-  /// @brief Method Build, addr 0x6811d08, size 0x5c0, virtual true, abstract: false, final false
+  /// @brief Method Build, addr 0x67f8f80, size 0x5c0, virtual true, abstract: false, final false
   inline bool Build(::System::Security::Cryptography::X509Certificates::X509Certificate2* certificate);
 
-  /// @brief Method BuildChainFrom, addr 0x68122c8, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method BuildChainFrom, addr 0x67f9540, size 0xdc, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509ChainStatusFlags BuildChainFrom(::System::Security::Cryptography::X509Certificates::X509Certificate2* certificate);
 
-  /// @brief Method CheckCrls, addr 0x6814574, size 0x354, virtual false, abstract: false, final false
+  /// @brief Method CheckCrls, addr 0x67fb7ec, size 0x354, virtual false, abstract: false, final false
   static inline ::Mono::Security::X509::X509Crl* CheckCrls(::StringW subject, ::StringW ski, ::Mono::Security::X509::X509Store* store);
 
-  /// @brief Method CheckRevocation, addr 0x6813b28, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method CheckRevocation, addr 0x67fada0, size 0xc8, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509ChainStatusFlags CheckRevocation(::System::Security::Cryptography::X509Certificates::X509Certificate2* certificate, int32_t ca,
                                                                                                   bool online);
 
-  /// @brief Method CheckRevocation, addr 0x6813bf0, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method CheckRevocation, addr 0x67fae68, size 0x1e8, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509ChainStatusFlags CheckRevocation(::System::Security::Cryptography::X509Certificates::X509Certificate2* certificate,
                                                                                                   ::System::Security::Cryptography::X509Certificates::X509Certificate2* ca_cert, bool online);
 
-  /// @brief Method CheckRevocationOnChain, addr 0x6813594, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method CheckRevocationOnChain, addr 0x67fa80c, size 0x1d4, virtual false, abstract: false, final false
   inline void CheckRevocationOnChain(::System::Security::Cryptography::X509Certificates::X509ChainStatusFlags flag);
 
-  /// @brief Method FindCrl, addr 0x6813dd8, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method FindCrl, addr 0x67fb050, size 0x178, virtual false, abstract: false, final false
   inline ::Mono::Security::X509::X509Crl* FindCrl(::System::Security::Cryptography::X509Certificates::X509Certificate2* caCertificate);
 
-  /// @brief Method FindParent, addr 0x6812be4, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method FindParent, addr 0x67f9e5c, size 0x118, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509Certificate2* FindParent(::System::Security::Cryptography::X509Certificates::X509Certificate2* certificate);
 
-  /// @brief Method GetAuthorityKeyIdentifier, addr 0x6812f58, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetAuthorityKeyIdentifier, addr 0x67fa1d0, size 0xa0, virtual false, abstract: false, final false
   static inline ::StringW GetAuthorityKeyIdentifier(::System::Security::Cryptography::X509Certificates::X509Certificate2* certificate);
 
-  /// @brief Method GetAuthorityKeyIdentifier, addr 0x6813a94, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetAuthorityKeyIdentifier, addr 0x67fad0c, size 0x94, virtual false, abstract: false, final false
   static inline ::StringW GetAuthorityKeyIdentifier(::Mono::Security::X509::X509Crl* crl);
 
-  /// @brief Method GetAuthorityKeyIdentifier, addr 0x6813930, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method GetAuthorityKeyIdentifier, addr 0x67faba8, size 0x164, virtual false, abstract: false, final false
   static inline ::StringW GetAuthorityKeyIdentifier(::Mono::Security::X509::X509Extension* ext);
 
-  /// @brief Method GetSubjectKeyIdentifier, addr 0x6812ff8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetSubjectKeyIdentifier, addr 0x67fa270, size 0xb0, virtual false, abstract: false, final false
   inline ::StringW GetSubjectKeyIdentifier(::System::Security::Cryptography::X509Certificates::X509Certificate2* certificate);
 
-  /// @brief Method IsChainComplete, addr 0x6812cfc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method IsChainComplete, addr 0x67f9f74, size 0xc0, virtual false, abstract: false, final false
   inline bool IsChainComplete(::System::Security::Cryptography::X509Certificates::X509Certificate2* certificate);
 
-  /// @brief Method IsSelfIssued, addr 0x68130a8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method IsSelfIssued, addr 0x67fa320, size 0x44, virtual false, abstract: false, final false
   inline bool IsSelfIssued(::System::Security::Cryptography::X509Certificates::X509Certificate2* certificate);
 
-  /// @brief Method IsSignedWith, addr 0x68137fc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method IsSignedWith, addr 0x67faa74, size 0x3c, virtual false, abstract: false, final false
   inline bool IsSignedWith(::System::Security::Cryptography::X509Certificates::X509Certificate2* _cordl_signed, ::System::Security::Cryptography::AsymmetricAlgorithm* pubkey);
 
   static inline ::System::Security::Cryptography::X509Certificates::X509ChainImplMono* New_ctor(bool useMachineContext);
 
-  /// @brief Method PrepareForNextCertificate, addr 0x68133a0, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method PrepareForNextCertificate, addr 0x67fa618, size 0x1f4, virtual false, abstract: false, final false
   inline void PrepareForNextCertificate(int32_t n);
 
-  /// @brief Method Process, addr 0x68130ec, size 0x2b4, virtual false, abstract: false, final false
+  /// @brief Method Process, addr 0x67fa364, size 0x2b4, virtual false, abstract: false, final false
   inline void Process(int32_t n);
 
-  /// @brief Method ProcessCertificateExtensions, addr 0x6813838, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method ProcessCertificateExtensions, addr 0x67faab0, size 0xf8, virtual false, abstract: false, final false
   inline void ProcessCertificateExtensions(::System::Security::Cryptography::X509Certificates::X509ChainElement* element);
 
-  /// @brief Method ProcessCrlEntryExtensions, addr 0x6813f50, size 0x2f4, virtual false, abstract: false, final false
+  /// @brief Method ProcessCrlEntryExtensions, addr 0x67fb1c8, size 0x2f4, virtual false, abstract: false, final false
   inline bool ProcessCrlEntryExtensions(::Mono::Security::X509::X509Crl_X509CrlEntry* entry);
 
-  /// @brief Method ProcessCrlExtensions, addr 0x6814244, size 0x330, virtual false, abstract: false, final false
+  /// @brief Method ProcessCrlExtensions, addr 0x67fb4bc, size 0x330, virtual false, abstract: false, final false
   inline bool ProcessCrlExtensions(::Mono::Security::X509::X509Crl* crl);
 
-  /// @brief Method Reset, addr 0x68124b8, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x67f9730, size 0xfc, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SelectBestFromCollection, addr 0x6812dbc, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method SelectBestFromCollection, addr 0x67fa034, size 0x19c, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509Certificate2* SelectBestFromCollection(::System::Security::Cryptography::X509Certificates::X509Certificate2* child,
                                                                                                         ::System::Security::Cryptography::X509Certificates::X509Certificate2Collection* c);
 
-  /// @brief Method ValidateChain, addr 0x68123a4, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method ValidateChain, addr 0x67f961c, size 0x114, virtual false, abstract: false, final false
   inline void ValidateChain(::System::Security::Cryptography::X509Certificates::X509ChainStatusFlags flag);
 
-  /// @brief Method WrapUp, addr 0x6813768, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method WrapUp, addr 0x67fa9e0, size 0x94, virtual false, abstract: false, final false
   inline void WrapUp();
 
   constexpr ::System::Security::Cryptography::X509Certificates::X509ChainElement* const& __cordl_internal_get_bce_restriction() const;
@@ -303,39 +303,39 @@ public:
 
   constexpr void __cordl_internal_set_working_public_key(::System::Security::Cryptography::AsymmetricAlgorithm* value);
 
-  /// @brief Method .ctor, addr 0x6811c44, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67f8ebc, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor(bool useMachineContext);
 
   static inline ::ArrayW<::System::Security::Cryptography::X509Certificates::X509ChainStatus> getStaticF_Empty();
 
-  /// @brief Method get_CertificateAuthorities, addr 0x6812864, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_CertificateAuthorities, addr 0x67f9adc, size 0xc8, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509Certificate2Collection* get_CertificateAuthorities();
 
-  /// @brief Method get_CertificateCollection, addr 0x6812b14, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method get_CertificateCollection, addr 0x67f9d8c, size 0xd0, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509Certificate2Collection* get_CertificateCollection();
 
-  /// @brief Method get_ChainElements, addr 0x6811cf4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ChainElements, addr 0x67f8f6c, size 0x8, virtual true, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509ChainElementCollection* get_ChainElements();
 
-  /// @brief Method get_ChainPolicy, addr 0x6811cfc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ChainPolicy, addr 0x67f8f74, size 0x8, virtual true, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509ChainPolicy* get_ChainPolicy();
 
-  /// @brief Method get_IsValid, addr 0x6811cec, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsValid, addr 0x67f8f64, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsValid();
 
-  /// @brief Method get_LMCAStore, addr 0x681292c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method get_LMCAStore, addr 0x67f9ba4, size 0xf4, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509Store* get_LMCAStore();
 
-  /// @brief Method get_LMRootStore, addr 0x681267c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method get_LMRootStore, addr 0x67f98f4, size 0xf4, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509Store* get_LMRootStore();
 
-  /// @brief Method get_Roots, addr 0x68125b4, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_Roots, addr 0x67f982c, size 0xc8, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509Certificate2Collection* get_Roots();
 
-  /// @brief Method get_UserCAStore, addr 0x6812a20, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method get_UserCAStore, addr 0x67f9c98, size 0xf4, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509Store* get_UserCAStore();
 
-  /// @brief Method get_UserRootStore, addr 0x6812770, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method get_UserRootStore, addr 0x67f99e8, size 0xf4, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509Store* get_UserRootStore();
 
   static inline void setStaticF_Empty(::ArrayW<::System::Security::Cryptography::X509Certificates::X509ChainStatus> value);
@@ -355,7 +355,7 @@ public:
   X509ChainImplMono(X509ChainImplMono const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12146 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12144 };
 
   /// @brief Field location, offset: 0x10, size: 0x4, def value: None
   ::System::Security::Cryptography::X509Certificates::StoreLocation ___location;

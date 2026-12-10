@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OneTimeLightColorEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -42,7 +42,7 @@ public:
 
   static inline ::GlobalNamespace::OneTimeLightColorEffect* New_ctor();
 
-  /// @brief Method Update, addr 0x5de25a8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5dc9718, size 0x5c, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr float_t const& __cordl_internal_get__alpha() const;
@@ -69,7 +69,7 @@ public:
 
   constexpr void __cordl_internal_set__lightsId(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5de2604, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dc9774, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

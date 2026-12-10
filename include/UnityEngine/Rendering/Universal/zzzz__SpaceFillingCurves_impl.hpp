@@ -8,7 +8,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t)>(&::UnityEngine::Rendering::Universal::SpaceFillingCurves::Part1By1)> {
   constexpr static std::size_t size = 0x24;
-  constexpr static std::size_t addrs = 0x6d332a0;
+  constexpr static std::size_t addrs = 0x6d1a518;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -21,7 +21,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t)>(&::UnityEngine::Rendering::Universal::SpaceFillingCurves::Compact1By1)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6d332c4;
+  constexpr static std::size_t addrs = 0x6d1a53c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -34,7 +34,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(::Unity::Mathematics::uint2)>(&::UnityEngine::Rendering::Universal::SpaceFillingCurves::EncodeMorton2D)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x6d332ec;
+  constexpr static std::size_t addrs = 0x6d1a564;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -48,7 +48,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::Mathematics::uint2 (*)(uint32_t)>(&::UnityEngine::Rendering::Universal::SpaceFillingCurves::DecodeMorton2D)> {
   constexpr static std::size_t size = 0x58;
-  constexpr static std::size_t addrs = 0x6d33360;
+  constexpr static std::size_t addrs = 0x6d1a5d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

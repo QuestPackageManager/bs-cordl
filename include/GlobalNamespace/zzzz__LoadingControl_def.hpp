@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LoadingControl.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(LoadingControl)
 namespace HMUI {
@@ -71,28 +71,28 @@ public:
 
   __declspec(property(get = get_isLoading)) bool isLoading;
 
-  /// @brief Method Awake, addr 0x5e5c6a4, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e43910, size 0xc8, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method Hide, addr 0x5e5c96c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Hide, addr 0x5e43bd8, size 0x24, virtual false, abstract: false, final false
   inline void Hide();
 
   static inline ::GlobalNamespace::LoadingControl* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e5c76c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e439d8, size 0x18, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method ShowDownloadingProgress, addr 0x5e5c8c0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method ShowDownloadingProgress, addr 0x5e43b2c, size 0xac, virtual false, abstract: false, final false
   inline void ShowDownloadingProgress(::StringW text, float_t downloadingProgress);
 
-  /// @brief Method ShowLoading, addr 0x5e5c784, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method ShowLoading, addr 0x5e439f0, size 0x8c, virtual false, abstract: false, final false
   inline void ShowLoading(::StringW text);
 
-  /// @brief Method ShowText, addr 0x5e5c810, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method ShowText, addr 0x5e43a7c, size 0xb0, virtual false, abstract: false, final false
   inline void ShowText(::StringW text, bool showRefreshButton);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__14_0, addr 0x5e5c994, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__14_0, addr 0x5e43c00, size 0x1c, virtual false, abstract: false, final false
   inline void _Awake_b__14_0();
 
   constexpr ::HMUI::ButtonBinder* const& __cordl_internal_get__buttonBinder() const;
@@ -155,18 +155,18 @@ public:
 
   constexpr void __cordl_internal_set_didPressRefreshButtonEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e5c990, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e43bfc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didPressRefreshButtonEvent, addr 0x5e5c534, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didPressRefreshButtonEvent, addr 0x5e437a0, size 0xac, virtual false, abstract: false, final false
   inline void add_didPressRefreshButtonEvent(::System::Action* value);
 
-  /// @brief Method get_isLoading, addr 0x5e5c68c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_isLoading, addr 0x5e438f8, size 0x18, virtual false, abstract: false, final false
   inline bool get_isLoading();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didPressRefreshButtonEvent, addr 0x5e5c5e0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didPressRefreshButtonEvent, addr 0x5e4384c, size 0xac, virtual false, abstract: false, final false
   inline void remove_didPressRefreshButtonEvent(::System::Action* value);
 
 protected:

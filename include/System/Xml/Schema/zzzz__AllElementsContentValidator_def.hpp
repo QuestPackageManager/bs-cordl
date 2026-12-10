@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/AllElementsContentValidator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__ContentValidator_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AllElementsContentValidator)
 namespace System::Collections {
@@ -60,24 +60,24 @@ public:
   /// @brief Field particles, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_particles, put = __cordl_internal_set_particles)) ::ArrayW<::System::Object*> particles;
 
-  /// @brief Method AddElement, addr 0x66207bc, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method AddElement, addr 0x6607a34, size 0x124, virtual false, abstract: false, final false
   inline bool AddElement(::System::Xml::XmlQualifiedName* name, ::System::Object* particle, bool isEmptiable);
 
-  /// @brief Method CompleteValidation, addr 0x6620aac, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method CompleteValidation, addr 0x6607d24, size 0x50, virtual true, abstract: false, final false
   inline bool CompleteValidation(::System::Xml::Schema::ValidationState* context);
 
-  /// @brief Method ExpectedElements, addr 0x6620afc, size 0x3bc, virtual true, abstract: false, final false
+  /// @brief Method ExpectedElements, addr 0x6607d74, size 0x3bc, virtual true, abstract: false, final false
   inline ::System::Collections::ArrayList* ExpectedElements(::System::Xml::Schema::ValidationState* context, bool isRequiredOnly);
 
-  /// @brief Method ExpectedParticles, addr 0x6620eb8, size 0x46c, virtual true, abstract: false, final false
+  /// @brief Method ExpectedParticles, addr 0x6608130, size 0x46c, virtual true, abstract: false, final false
   inline ::System::Collections::ArrayList* ExpectedParticles(::System::Xml::Schema::ValidationState* context, bool isRequiredOnly, ::System::Xml::Schema::XmlSchemaSet* schemaSet);
 
-  /// @brief Method InitValidation, addr 0x6620900, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method InitValidation, addr 0x6607b78, size 0x9c, virtual true, abstract: false, final false
   inline void InitValidation(::System::Xml::Schema::ValidationState* context);
 
   static inline ::System::Xml::Schema::AllElementsContentValidator* New_ctor(::System::Xml::Schema::XmlSchemaContentType contentType, int32_t size, bool isEmptiable);
 
-  /// @brief Method ValidateElement, addr 0x662099c, size 0x110, virtual true, abstract: false, final false
+  /// @brief Method ValidateElement, addr 0x6607c14, size 0x110, virtual true, abstract: false, final false
   inline ::System::Object* ValidateElement(::System::Xml::XmlQualifiedName* name, ::System::Xml::Schema::ValidationState* context, ::by_ref<int32_t> errorCode);
 
   constexpr int32_t const& __cordl_internal_get_countRequired() const;
@@ -104,10 +104,10 @@ public:
 
   constexpr void __cordl_internal_set_particles(::ArrayW<::System::Object*> value);
 
-  /// @brief Method .ctor, addr 0x66206a8, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6607920, size 0x114, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::XmlSchemaContentType contentType, int32_t size, bool isEmptiable);
 
-  /// @brief Method get_IsEmptiable, addr 0x66208e0, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_IsEmptiable, addr 0x6607b58, size 0x20, virtual true, abstract: false, final false
   inline bool get_IsEmptiable();
 
 protected:
@@ -125,7 +125,7 @@ public:
   AllElementsContentValidator(AllElementsContentValidator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11578 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11576 };
 
   /// @brief Field elements, offset: 0x18, size: 0x8, def value: None
   ::System::Collections::Hashtable* ___elements;

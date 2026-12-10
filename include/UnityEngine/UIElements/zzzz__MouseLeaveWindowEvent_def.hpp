@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/MouseLeaveWindowEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -43,10 +43,10 @@ public:
 
   static inline ::UnityEngine::UIElements::MouseLeaveWindowEvent___c* New_ctor();
 
-  /// @brief Method <.cctor>b__0_0, addr 0x726ca98, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__0_0, addr 0x7253d1c, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::MouseLeaveWindowEvent* __cctor_b__0_0();
 
-  /// @brief Method .ctor, addr 0x726ca94, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7253d18, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::MouseLeaveWindowEvent___c* getStaticF___9();
@@ -86,24 +86,24 @@ public:
   // Declarations
   using __c = ::UnityEngine::UIElements::MouseLeaveWindowEvent___c;
 
-  /// @brief Method Dispatch, addr 0x726c9b8, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method Dispatch, addr 0x7253c3c, size 0x88, virtual true, abstract: false, final false
   inline void Dispatch(::UnityEngine::UIElements::BaseVisualElementPanel* panel);
 
-  /// @brief Method GetPooled, addr 0x726c76c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method GetPooled, addr 0x72539f0, size 0xb8, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::MouseLeaveWindowEvent* GetPooled(::UnityEngine::Event* systemEvent);
 
-  /// @brief Method Init, addr 0x726c618, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x725389c, size 0x84, virtual true, abstract: false, final false
   inline void Init();
 
-  /// @brief Method LocalInit, addr 0x726c69c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method LocalInit, addr 0x7253920, size 0x4c, virtual false, abstract: false, final false
   inline void LocalInit();
 
   static inline ::UnityEngine::UIElements::MouseLeaveWindowEvent* New_ctor();
 
-  /// @brief Method PostDispatch, addr 0x726c8a4, size 0x114, virtual true, abstract: false, final false
+  /// @brief Method PostDispatch, addr 0x7253b28, size 0x114, virtual true, abstract: false, final false
   inline void PostDispatch(::UnityEngine::UIElements::IPanel* panel);
 
-  /// @brief Method .ctor, addr 0x726c6e8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x725396c, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

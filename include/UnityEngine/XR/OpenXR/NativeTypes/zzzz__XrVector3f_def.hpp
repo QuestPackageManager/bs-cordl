@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrVector3f.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -34,35 +34,35 @@ public:
   constexpr operator ::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrVector3f>*();
 
   /// [IsReadOnly]
-  /// @brief Method AsVector3, addr 0x6e7c0d0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method AsVector3, addr 0x6e63348, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 AsVector3();
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6e7c0e0, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6e63358, size 0x84, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6e7bb40, size 0xbc, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6e62db8, size 0xbc, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::XR::OpenXR::NativeTypes::XrVector3f other);
 
-  /// @brief Method FromSessionSpaceCoordinates, addr 0x6e7b9a0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method FromSessionSpaceCoordinates, addr 0x6e62c18, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::NativeTypes::XrVector3f FromSessionSpaceCoordinates(::UnityEngine::Vector3 position);
 
-  /// @brief Method FromSessionSpaceCoordinates, addr 0x6e7c0cc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method FromSessionSpaceCoordinates, addr 0x6e63344, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::NativeTypes::XrVector3f FromSessionSpaceCoordinates(float_t x, float_t y, float_t z);
 
   /// [IsReadOnly]
-  /// @brief Method GetHashCode, addr 0x6e7c164, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6e633dc, size 0x94, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// [IsReadOnly]
-  /// @brief Method ToSessionSpaceVector3, addr 0x6e7b9ec, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ToSessionSpaceVector3, addr 0x6e62c64, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 ToSessionSpaceVector3();
 
-  /// @brief Method .ctor, addr 0x6e7b940, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e62bb8, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 value);
 
-  /// @brief Method .ctor, addr 0x6e7c0bc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e63334, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(float_t x, float_t y, float_t z);
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrVector3f>"
@@ -77,7 +77,7 @@ public:
   constexpr XrVector3f(float_t X, float_t Y, float_t Z) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17564 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17562 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };

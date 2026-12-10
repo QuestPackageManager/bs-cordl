@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Engines/NaccacheSternEngine.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/zzzz__IList_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NaccacheSternEngine)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -55,27 +55,27 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IAsymmetricBlockCipher"
   constexpr operator ::Org::BouncyCastle::Crypto::IAsymmetricBlockCipher*() noexcept;
 
-  /// @brief Method AddCryptedBlocks, addr 0x36674e0, size 0x210, virtual true, abstract: false, final false
+  /// @brief Method AddCryptedBlocks, addr 0x3651cf8, size 0x210, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> AddCryptedBlocks(::ArrayW<uint8_t> block1, ::ArrayW<uint8_t> block2);
 
-  /// @brief Method Encrypt, addr 0x3667400, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method Encrypt, addr 0x3651c18, size 0xe0, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> Encrypt(::Org::BouncyCastle::Math::BigInteger* plain);
 
-  /// @brief Method GetInputBlockSize, addr 0x36666a8, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetInputBlockSize, addr 0x3650ec0, size 0x58, virtual true, abstract: false, final false
   inline int32_t GetInputBlockSize();
 
-  /// @brief Method GetOutputBlockSize, addr 0x3666700, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetOutputBlockSize, addr 0x3650f18, size 0x58, virtual true, abstract: false, final false
   inline int32_t GetOutputBlockSize();
 
-  /// @brief Method Init, addr 0x3666124, size 0x580, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x365093c, size 0x580, virtual true, abstract: false, final false
   inline void Init(bool forEncryption, ::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Engines::NaccacheSternEngine* New_ctor();
 
-  /// @brief Method ProcessBlock, addr 0x3666758, size 0x8b8, virtual true, abstract: false, final false
+  /// @brief Method ProcessBlock, addr 0x3650f70, size 0x8b8, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> ProcessBlock(::ArrayW<uint8_t> inBytes, int32_t inOff, int32_t length);
 
-  /// @brief Method ProcessData, addr 0x36676f0, size 0x20c, virtual true, abstract: false, final false
+  /// @brief Method ProcessData, addr 0x3651f08, size 0x20c, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> ProcessData(::ArrayW<uint8_t> data);
 
   constexpr bool const& __cordl_internal_get_forEncryption() const;
@@ -96,19 +96,19 @@ public:
 
   constexpr void __cordl_internal_set_lookup(::ArrayW<::System::Collections::IList*> value);
 
-  /// @brief Method .ctor, addr 0x36678fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3652114, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method chineseRemainder, addr 0x3667010, size 0x3f0, virtual false, abstract: false, final false
+  /// @brief Method chineseRemainder, addr 0x3651828, size 0x3f0, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::BigInteger* chineseRemainder(::System::Collections::IList* congruences, ::System::Collections::IList* primes);
 
-  /// @brief Method get_AlgorithmName, addr 0x36660e0, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method get_AlgorithmName, addr 0x36508f8, size 0x44, virtual true, abstract: false, final true
   inline ::StringW get_AlgorithmName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IAsymmetricBlockCipher"
   constexpr ::Org::BouncyCastle::Crypto::IAsymmetricBlockCipher* i___Org__BouncyCastle__Crypto__IAsymmetricBlockCipher() noexcept;
 
-  /// @brief Method set_Debug, addr 0x36666a4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_Debug, addr 0x3650ebc, size 0x4, virtual true, abstract: false, final false
   inline void set_Debug(bool value);
 
 protected:

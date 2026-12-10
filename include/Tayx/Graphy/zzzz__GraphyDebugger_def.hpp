@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Tayx/Graphy/GraphyDebugger.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Tayx/Graphy/Utils/zzzz__G_Singleton_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -181,7 +181,7 @@ public:
   static ::Tayx::Graphy::GraphyDebugger_DebugVariable const Ram_Reserved;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22248 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22164 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -248,7 +248,7 @@ public:
   static ::Tayx::Graphy::GraphyDebugger_DebugComparer const Less_than;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22249 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22165 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -303,7 +303,7 @@ public:
   static ::Tayx::Graphy::GraphyDebugger_ConditionEvaluation const Only_one_condition_has_to_be_met;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22250 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22166 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -362,7 +362,7 @@ public:
   static ::Tayx::Graphy::GraphyDebugger_MessageType const Warning;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22251 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22167 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -394,7 +394,7 @@ public:
   constexpr GraphyDebugger_DebugCondition(::Tayx::Graphy::GraphyDebugger_DebugVariable Variable, ::Tayx::Graphy::GraphyDebugger_DebugComparer Comparer, float_t Value) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22252 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22168 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };
@@ -484,12 +484,12 @@ public:
   /// @brief Field timePassed, offset 0x6c, size 0x4
   __declspec(property(get = __cordl_internal_get_timePassed, put = __cordl_internal_set_timePassed)) float_t timePassed;
 
-  /// @brief Method Executed, addr 0x689d4c8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Executed, addr 0x6884740, size 0xc, virtual false, abstract: false, final false
   inline void Executed();
 
   static inline ::Tayx::Graphy::GraphyDebugger_DebugPacket* New_ctor();
 
-  /// @brief Method Update, addr 0x689cd2c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6883fa4, size 0x80, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr bool const& __cordl_internal_get_Active() const;
@@ -594,10 +594,10 @@ public:
 
   constexpr void __cordl_internal_set_timePassed(float_t value);
 
-  /// @brief Method .ctor, addr 0x689c358, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68835d0, size 0x104, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Check, addr 0x689d4d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Check, addr 0x688474c, size 0x8, virtual false, abstract: false, final false
   inline bool get_Check();
 
 protected:
@@ -615,7 +615,7 @@ public:
   GraphyDebugger_DebugPacket(GraphyDebugger_DebugPacket const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22253 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22169 };
 
   /// [Tooltip("If false, it won\'t be checked")]
   /// @brief Field Active, offset: 0x10, size: 0x1, def value: None
@@ -732,10 +732,10 @@ public:
 
   static inline ::Tayx::Graphy::GraphyDebugger___c* New_ctor();
 
-  /// @brief Method <CheckDebugPackets>b__24_0, addr 0x689d534, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method <CheckDebugPackets>b__24_0, addr 0x68847ac, size 0xc, virtual false, abstract: false, final false
   inline bool _CheckDebugPackets_b__24_0(::Tayx::Graphy::GraphyDebugger_DebugPacket* packet);
 
-  /// @brief Method .ctor, addr 0x689d530, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68847a8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Tayx::Graphy::GraphyDebugger___c* getStaticF___9();
@@ -761,7 +761,7 @@ public:
   GraphyDebugger___c(GraphyDebugger___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22254 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22170 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -782,7 +782,7 @@ public:
 
   static inline ::Tayx::Graphy::GraphyDebugger___c__DisplayClass18_0* New_ctor();
 
-  /// @brief Method <GetFirstDebugPacketWithId>b__0, addr 0x689d540, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <GetFirstDebugPacketWithId>b__0, addr 0x68847b8, size 0x20, virtual false, abstract: false, final false
   inline bool _GetFirstDebugPacketWithId_b__0(::Tayx::Graphy::GraphyDebugger_DebugPacket* x);
 
   constexpr int32_t const& __cordl_internal_get_packetId() const;
@@ -791,7 +791,7 @@ public:
 
   constexpr void __cordl_internal_set_packetId(int32_t value);
 
-  /// @brief Method .ctor, addr 0x689c838, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6883ab0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -809,7 +809,7 @@ public:
   GraphyDebugger___c__DisplayClass18_0(GraphyDebugger___c__DisplayClass18_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22255 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22171 };
 
   /// @brief Field packetId, offset: 0x10, size: 0x4, def value: None
   int32_t ___packetId;
@@ -835,7 +835,7 @@ public:
 
   static inline ::Tayx::Graphy::GraphyDebugger___c__DisplayClass19_0* New_ctor();
 
-  /// @brief Method <GetAllDebugPacketsWithId>b__0, addr 0x689d560, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <GetAllDebugPacketsWithId>b__0, addr 0x68847d8, size 0x20, virtual false, abstract: false, final false
   inline bool _GetAllDebugPacketsWithId_b__0(::Tayx::Graphy::GraphyDebugger_DebugPacket* x);
 
   constexpr int32_t const& __cordl_internal_get_packetId() const;
@@ -844,7 +844,7 @@ public:
 
   constexpr void __cordl_internal_set_packetId(int32_t value);
 
-  /// @brief Method .ctor, addr 0x689c91c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6883b94, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -862,7 +862,7 @@ public:
   GraphyDebugger___c__DisplayClass19_0(GraphyDebugger___c__DisplayClass19_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22256 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22172 };
 
   /// @brief Field packetId, offset: 0x10, size: 0x4, def value: None
   int32_t ___packetId;
@@ -888,7 +888,7 @@ public:
 
   static inline ::Tayx::Graphy::GraphyDebugger___c__DisplayClass21_0* New_ctor();
 
-  /// @brief Method <RemoveAllDebugPacketsWithId>b__0, addr 0x689d580, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <RemoveAllDebugPacketsWithId>b__0, addr 0x68847f8, size 0x20, virtual false, abstract: false, final false
   inline bool _RemoveAllDebugPacketsWithId_b__0(::Tayx::Graphy::GraphyDebugger_DebugPacket* x);
 
   constexpr int32_t const& __cordl_internal_get_packetId() const;
@@ -897,7 +897,7 @@ public:
 
   constexpr void __cordl_internal_set_packetId(int32_t value);
 
-  /// @brief Method .ctor, addr 0x689caac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6883d24, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -915,7 +915,7 @@ public:
   GraphyDebugger___c__DisplayClass21_0(GraphyDebugger___c__DisplayClass21_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22257 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22173 };
 
   /// @brief Field packetId, offset: 0x10, size: 0x4, def value: None
   int32_t ___packetId;
@@ -968,62 +968,62 @@ public:
   /// @brief Field m_ramMonitor, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_m_ramMonitor, put = __cordl_internal_set_m_ramMonitor)) ::UnityW<::Tayx::Graphy::Ram::G_RamMonitor> m_ramMonitor;
 
-  /// @brief Method AddCallbackToAllDebugPacketWithId, addr 0x689cb88, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method AddCallbackToAllDebugPacketWithId, addr 0x6883e00, size 0x1a4, virtual false, abstract: false, final false
   inline void AddCallbackToAllDebugPacketWithId(::System::Action* callback, int32_t id);
 
-  /// @brief Method AddCallbackToFirstDebugPacketWithId, addr 0x689cab0, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method AddCallbackToFirstDebugPacketWithId, addr 0x6883d28, size 0xd8, virtual false, abstract: false, final false
   inline void AddCallbackToFirstDebugPacketWithId(::System::Action* callback, int32_t id);
 
-  /// @brief Method AddNewDebugPacket, addr 0x689c104, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method AddNewDebugPacket, addr 0x688337c, size 0xb4, virtual false, abstract: false, final false
   inline void AddNewDebugPacket(::Tayx::Graphy::GraphyDebugger_DebugPacket* newDebugPacket);
 
-  /// @brief Method AddNewDebugPacket, addr 0x689c1b8, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method AddNewDebugPacket, addr 0x6883430, size 0x1a0, virtual false, abstract: false, final false
   inline void AddNewDebugPacket(int32_t newId, ::Tayx::Graphy::GraphyDebugger_DebugCondition newDebugCondition, ::Tayx::Graphy::GraphyDebugger_MessageType newMessageType, ::StringW newMessage,
                                 bool newDebugBreak, ::System::Action* newCallback);
 
-  /// @brief Method AddNewDebugPacket, addr 0x689c578, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method AddNewDebugPacket, addr 0x68837f0, size 0x134, virtual false, abstract: false, final false
   inline void AddNewDebugPacket(int32_t newId, ::Tayx::Graphy::GraphyDebugger_DebugCondition newDebugCondition, ::Tayx::Graphy::GraphyDebugger_MessageType newMessageType, ::StringW newMessage,
                                 bool newDebugBreak, ::System::Collections::Generic::List_1<::System::Action*>* newCallbacks);
 
-  /// @brief Method AddNewDebugPacket, addr 0x689c45c, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method AddNewDebugPacket, addr 0x68836d4, size 0x11c, virtual false, abstract: false, final false
   inline void AddNewDebugPacket(int32_t newId, ::System::Collections::Generic::List_1<::Tayx::Graphy::GraphyDebugger_DebugCondition>* newDebugConditions,
                                 ::Tayx::Graphy::GraphyDebugger_MessageType newMessageType, ::StringW newMessage, bool newDebugBreak, ::System::Action* newCallback);
 
-  /// @brief Method AddNewDebugPacket, addr 0x689c6ac, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method AddNewDebugPacket, addr 0x6883924, size 0xb0, virtual false, abstract: false, final false
   inline void AddNewDebugPacket(int32_t newId, ::System::Collections::Generic::List_1<::Tayx::Graphy::GraphyDebugger_DebugCondition>* newDebugConditions,
                                 ::Tayx::Graphy::GraphyDebugger_MessageType newMessageType, ::StringW newMessage, bool newDebugBreak,
                                 ::System::Collections::Generic::List_1<::System::Action*>* newCallbacks);
 
-  /// @brief Method CheckDebugPackets, addr 0x689bd34, size 0x3d0, virtual false, abstract: false, final false
+  /// @brief Method CheckDebugPackets, addr 0x6882fac, size 0x3d0, virtual false, abstract: false, final false
   inline void CheckDebugPackets();
 
-  /// @brief Method CheckIfConditionIsMet, addr 0x689cdac, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method CheckIfConditionIsMet, addr 0x6884024, size 0x120, virtual false, abstract: false, final false
   inline bool CheckIfConditionIsMet(::Tayx::Graphy::GraphyDebugger_DebugCondition debugCondition);
 
-  /// @brief Method ExecuteOperationsInDebugPacket, addr 0x689cecc, size 0x3dc, virtual false, abstract: false, final false
+  /// @brief Method ExecuteOperationsInDebugPacket, addr 0x6884144, size 0x3dc, virtual false, abstract: false, final false
   inline void ExecuteOperationsInDebugPacket(::Tayx::Graphy::GraphyDebugger_DebugPacket* debugPacket);
 
-  /// @brief Method GetAllDebugPacketsWithId, addr 0x689c83c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method GetAllDebugPacketsWithId, addr 0x6883ab4, size 0xe0, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::Tayx::Graphy::GraphyDebugger_DebugPacket*>* GetAllDebugPacketsWithId(int32_t packetId);
 
-  /// @brief Method GetFirstDebugPacketWithId, addr 0x689c75c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method GetFirstDebugPacketWithId, addr 0x68839d4, size 0xdc, virtual false, abstract: false, final false
   inline ::Tayx::Graphy::GraphyDebugger_DebugPacket* GetFirstDebugPacketWithId(int32_t packetId);
 
-  /// @brief Method GetRequestedValueFromDebugVariable, addr 0x689d2a8, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method GetRequestedValueFromDebugVariable, addr 0x6884520, size 0x220, virtual false, abstract: false, final false
   inline float_t GetRequestedValueFromDebugVariable(::Tayx::Graphy::GraphyDebugger_DebugVariable debugVariable);
 
   static inline ::Tayx::Graphy::GraphyDebugger* New_ctor();
 
-  /// @brief Method RemoveAllDebugPacketsWithId, addr 0x689c9bc, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method RemoveAllDebugPacketsWithId, addr 0x6883c34, size 0xf0, virtual false, abstract: false, final false
   inline void RemoveAllDebugPacketsWithId(int32_t packetId);
 
-  /// @brief Method RemoveFirstDebugPacketWithId, addr 0x689c920, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method RemoveFirstDebugPacketWithId, addr 0x6883b98, size 0x9c, virtual false, abstract: false, final false
   inline void RemoveFirstDebugPacketWithId(int32_t packetId);
 
-  /// @brief Method Start, addr 0x689bc8c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x6882f04, size 0xa4, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x689bd30, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6882fa8, size 0x4, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::Tayx::Graphy::Audio::G_AudioMonitor> const& __cordl_internal_get_m_audioMonitor() const;
@@ -1050,7 +1050,7 @@ public:
 
   constexpr void __cordl_internal_set_m_ramMonitor(::UnityW<::Tayx::Graphy::Ram::G_RamMonitor> value);
 
-  /// @brief Method .ctor, addr 0x689bbd8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6882e50, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1068,7 +1068,7 @@ public:
   GraphyDebugger(GraphyDebugger const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22258 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22174 };
 
   /// [SerializeField]
   /// @brief Field m_debugPackets, offset: 0x20, size: 0x8, def value: None

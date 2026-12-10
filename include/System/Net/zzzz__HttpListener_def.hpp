@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/HttpListener.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/zzzz__AuthenticationSchemes_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(HttpListener)
 namespace Mono::Security::Interface {
@@ -149,60 +149,60 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method AddConnection, addr 0x6897cd4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method AddConnection, addr 0x687ef4c, size 0x24, virtual false, abstract: false, final false
   inline void AddConnection(::System::Net::HttpConnection* cnc);
 
-  /// @brief Method BeginGetContext, addr 0x689a178, size 0x29c, virtual false, abstract: false, final false
+  /// @brief Method BeginGetContext, addr 0x68813f0, size 0x29c, virtual false, abstract: false, final false
   inline ::System::IAsyncResult* BeginGetContext(::System::AsyncCallback* callback, ::System::Object* state);
 
-  /// @brief Method CheckDisposed, addr 0x6899618, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method CheckDisposed, addr 0x6880890, size 0x70, virtual false, abstract: false, final false
   inline void CheckDisposed();
 
-  /// @brief Method Cleanup, addr 0x6899740, size 0xa38, virtual false, abstract: false, final false
+  /// @brief Method Cleanup, addr 0x68809b8, size 0xa38, virtual false, abstract: false, final false
   inline void Cleanup(bool close_existing);
 
-  /// @brief Method Close, addr 0x6899690, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Close, addr 0x6880908, size 0x38, virtual false, abstract: false, final false
   inline void Close();
 
-  /// @brief Method Close, addr 0x68996c8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Close, addr 0x6880940, size 0x78, virtual false, abstract: false, final false
   inline void Close(bool force);
 
-  /// @brief Method CreateSslStream, addr 0x689681c, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method CreateSslStream, addr 0x687da94, size 0x190, virtual false, abstract: false, final false
   inline ::System::Net::Security::SslStream* CreateSslStream(::System::IO::Stream* innerStream, bool ownsStream, ::System::Net::Security::RemoteCertificateValidationCallback* callback);
 
-  /// @brief Method EndGetContext, addr 0x689a4dc, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method EndGetContext, addr 0x6881754, size 0x2b8, virtual false, abstract: false, final false
   inline ::System::Net::HttpListenerContext* EndGetContext(::System::IAsyncResult* asyncResult);
 
-  /// @brief Method GetContext, addr 0x689a8fc, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method GetContext, addr 0x6881b74, size 0xfc, virtual false, abstract: false, final false
   inline ::System::Net::HttpListenerContext* GetContext();
 
-  /// @brief Method GetContextFromQueue, addr 0x689a414, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetContextFromQueue, addr 0x688168c, size 0xc8, virtual false, abstract: false, final false
   inline ::System::Net::HttpListenerContext* GetContextFromQueue();
 
-  /// @brief Method LoadCertificateAndKey, addr 0x68925b8, size 0x43c, virtual false, abstract: false, final false
+  /// @brief Method LoadCertificateAndKey, addr 0x6879830, size 0x43c, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509Certificate* LoadCertificateAndKey(::System::Net::IPAddress* addr, int32_t port);
 
   static inline ::System::Net::HttpListener* New_ctor();
 
-  /// @brief Method RegisterContext, addr 0x6897cf8, size 0x354, virtual false, abstract: false, final false
+  /// @brief Method RegisterContext, addr 0x687ef70, size 0x354, virtual false, abstract: false, final false
   inline void RegisterContext(::System::Net::HttpListenerContext* context);
 
-  /// @brief Method RemoveConnection, addr 0x689804c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method RemoveConnection, addr 0x687f2c4, size 0x20, virtual false, abstract: false, final false
   inline void RemoveConnection(::System::Net::HttpConnection* cnc);
 
-  /// @brief Method SelectAuthenticationScheme, addr 0x689a794, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SelectAuthenticationScheme, addr 0x6881a0c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Net::AuthenticationSchemes SelectAuthenticationScheme(::System::Net::HttpListenerContext* context);
 
-  /// @brief Method Start, addr 0x689aa48, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x6881cc0, size 0x74, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Stop, addr 0x689aabc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Stop, addr 0x6881d34, size 0x20, virtual false, abstract: false, final false
   inline void Stop();
 
-  /// @brief Method System.IDisposable.Dispose, addr 0x689aadc, size 0x34, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x6881d54, size 0x34, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
-  /// @brief Method UnregisterContext, addr 0x689396c, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method UnregisterContext, addr 0x687abe4, size 0x1ac, virtual false, abstract: false, final false
   inline void UnregisterContext(::System::Net::HttpListenerContext* context);
 
   constexpr ::System::Object* const& __cordl_internal_get__internalLock() const;
@@ -307,25 +307,25 @@ public:
 
   constexpr void __cordl_internal_set_wait_queue(::System::Collections::ArrayList* value);
 
-  /// @brief Method .ctor, addr 0x68993f0, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6880668, size 0x188, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AuthenticationSchemeSelectorDelegate, addr 0x6899600, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AuthenticationSchemeSelectorDelegate, addr 0x6880878, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::AuthenticationSchemeSelector* get_AuthenticationSchemeSelectorDelegate();
 
-  /// @brief Method get_AuthenticationSchemes, addr 0x68995f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AuthenticationSchemes, addr 0x6880870, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::AuthenticationSchemes get_AuthenticationSchemes();
 
-  /// @brief Method get_IgnoreWriteExceptions, addr 0x6899608, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IgnoreWriteExceptions, addr 0x6880880, size 0x8, virtual false, abstract: false, final false
   inline bool get_IgnoreWriteExceptions();
 
-  /// @brief Method get_IsListening, addr 0x6899610, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsListening, addr 0x6880888, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsListening();
 
-  /// @brief Method get_Prefixes, addr 0x689560c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Prefixes, addr 0x687c884, size 0x18, virtual false, abstract: false, final false
   inline ::System::Net::HttpListenerPrefixCollection* get_Prefixes();
 
-  /// @brief Method get_Realm, addr 0x6899688, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Realm, addr 0x6880900, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Realm();
 
   /// @brief Convert to "::System::IDisposable"
@@ -346,7 +346,7 @@ public:
   HttpListener(HttpListener const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12536 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12534 };
 
   /// @brief Field tlsProvider, offset: 0x10, size: 0x8, def value: None
   ::Mono::Security::Interface::MonoTlsProvider* ___tlsProvider;

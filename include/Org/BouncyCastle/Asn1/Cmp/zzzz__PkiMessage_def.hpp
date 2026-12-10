@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Cmp/PkiMessage.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(PkiMessage)
 namespace Org::BouncyCastle::Asn1::Cmp {
 class CmpCertificate;
@@ -59,10 +59,10 @@ public:
   /// @brief Field protection, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_protection, put = __cordl_internal_set_protection)) ::Org::BouncyCastle::Asn1::DerBitString* protection;
 
-  /// @brief Method GetExtraCerts, addr 0x35ff9bc, size 0x104, virtual true, abstract: false, final false
+  /// @brief Method GetExtraCerts, addr 0x35ea1d4, size 0x104, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Asn1::Cmp::CmpCertificate*> GetExtraCerts();
 
-  /// @brief Method GetInstance, addr 0x35ff7c0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x35e9fd8, size 0xa0, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Cmp::PkiMessage* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::Cmp::PkiMessage* New_ctor(::Org::BouncyCastle::Asn1::Cmp::PkiHeader* header, ::Org::BouncyCastle::Asn1::Cmp::PkiBody* body);
@@ -75,7 +75,7 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::Cmp::PkiMessage* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method ToAsn1Object, addr 0x35ffac0, size 0x15c, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x35ea2d8, size 0x15c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::Cmp::PkiBody* const& __cordl_internal_get_body() const;
@@ -102,26 +102,26 @@ public:
 
   constexpr void __cordl_internal_set_protection(::Org::BouncyCastle::Asn1::DerBitString* value);
 
-  /// @brief Method .ctor, addr 0x35ff94c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35ea164, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Cmp::PkiHeader* header, ::Org::BouncyCastle::Asn1::Cmp::PkiBody* body);
 
-  /// @brief Method .ctor, addr 0x35ff8e8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35ea100, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Cmp::PkiHeader* header, ::Org::BouncyCastle::Asn1::Cmp::PkiBody* body, ::Org::BouncyCastle::Asn1::DerBitString* protection);
 
-  /// @brief Method .ctor, addr 0x35ff860, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35ea078, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Cmp::PkiHeader* header, ::Org::BouncyCastle::Asn1::Cmp::PkiBody* body, ::Org::BouncyCastle::Asn1::DerBitString* protection,
                     ::ArrayW<::Org::BouncyCastle::Asn1::Cmp::CmpCertificate*> extraCerts);
 
-  /// @brief Method .ctor, addr 0x35ff5fc, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35e9e14, size 0x1c4, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method get_Body, addr 0x35ff9ac, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Body, addr 0x35ea1c4, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Cmp::PkiBody* get_Body();
 
-  /// @brief Method get_Header, addr 0x35ff9a4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Header, addr 0x35ea1bc, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Cmp::PkiHeader* get_Header();
 
-  /// @brief Method get_Protection, addr 0x35ff9b4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Protection, addr 0x35ea1cc, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::DerBitString* get_Protection();
 
 protected:

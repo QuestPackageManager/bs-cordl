@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BloomPrePassBackgroundParticleSystemRenderer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BloomPrePassBackgroundNonLightRendererCore_def.hpp"
@@ -34,7 +34,7 @@ public:
 
   __declspec(property(get = get_renderer)) ::UnityW<::UnityEngine::Renderer> renderer;
 
-  /// @brief Method Awake, addr 0x5cad86c, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method Awake, addr 0x5c9548c, size 0x6c, virtual true, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::BloomPrePassBackgroundParticleSystemRenderer* New_ctor();
@@ -51,10 +51,10 @@ public:
 
   constexpr void __cordl_internal_set__renderer(::UnityW<::UnityEngine::Renderer> value);
 
-  /// @brief Method .ctor, addr 0x5cad8d8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c954f8, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_renderer, addr 0x5cad864, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_renderer, addr 0x5c95484, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Renderer> get_renderer();
 
 protected:
@@ -72,7 +72,7 @@ public:
   BloomPrePassBackgroundParticleSystemRenderer(BloomPrePassBackgroundParticleSystemRenderer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19846 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19844 };
 
   /// [SerializeField]
   /// @brief Field _particleSystem, offset: 0x50, size: 0x8, def value: None

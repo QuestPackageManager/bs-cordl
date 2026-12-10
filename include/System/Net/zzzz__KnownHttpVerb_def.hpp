@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/KnownHttpVerb.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(KnownHttpVerb)
 namespace System::Collections::Specialized {
 class ListDictionary;
@@ -61,7 +61,7 @@ public:
 
   static inline ::System::Net::KnownHttpVerb* New_ctor(::StringW name, bool requireContentBody, bool contentBodyNotAllowed, bool connectRequest, bool expectNoContentResponse);
 
-  /// @brief Method Parse, addr 0x6873f0c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x685b184, size 0xb4, virtual false, abstract: false, final false
   static inline ::System::Net::KnownHttpVerb* Parse(::StringW name);
 
   constexpr bool const& __cordl_internal_get_ConnectRequest() const;
@@ -94,7 +94,7 @@ public:
 
   constexpr void __cordl_internal_set_RequireContentBody(bool value);
 
-  /// @brief Method .ctor, addr 0x6873c14, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x685ae8c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, bool requireContentBody, bool contentBodyNotAllowed, bool connectRequest, bool expectNoContentResponse);
 
   static inline ::System::Net::KnownHttpVerb* getStaticF_Connect();
@@ -140,7 +140,7 @@ public:
   KnownHttpVerb(KnownHttpVerb const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12444 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12442 };
 
   /// @brief Field Name, offset: 0x10, size: 0x8, def value: None
   ::StringW ___Name;

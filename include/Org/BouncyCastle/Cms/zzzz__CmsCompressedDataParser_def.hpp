@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cms/CmsCompressedDataParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Cms/zzzz__CmsContentInfoParser_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CmsCompressedDataParser)
 namespace Org::BouncyCastle::Cms {
@@ -27,17 +27,17 @@ namespace Org::BouncyCastle::Cms {
 class CORDL_TYPE CmsCompressedDataParser : public ::Org::BouncyCastle::Cms::CmsContentInfoParser {
 public:
   // Declarations
-  /// @brief Method GetContent, addr 0x39595b4, size 0x30c, virtual false, abstract: false, final false
+  /// @brief Method GetContent, addr 0x3943dcc, size 0x30c, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Cms::CmsTypedStream* GetContent();
 
   static inline ::Org::BouncyCastle::Cms::CmsCompressedDataParser* New_ctor(::ArrayW<uint8_t> compressedData);
 
   static inline ::Org::BouncyCastle::Cms::CmsCompressedDataParser* New_ctor(::System::IO::Stream* compressedData);
 
-  /// @brief Method .ctor, addr 0x395953c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3943d54, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> compressedData);
 
-  /// @brief Method .ctor, addr 0x39595b0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3943dc8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* compressedData);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Ocsp/RevokedStatus.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Ocsp/zzzz__CertificateStatus_def.hpp"
@@ -45,19 +45,19 @@ public:
 
   constexpr void __cordl_internal_set_info(::Org::BouncyCastle::Asn1::Ocsp::RevokedInfo* value);
 
-  /// @brief Method .ctor, addr 0x382aee0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38156f8, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Ocsp::RevokedInfo* info);
 
-  /// @brief Method .ctor, addr 0x382af44, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x381575c, size 0xfc, virtual false, abstract: false, final false
   inline void _ctor(::System::DateTime revocationDate, int32_t reason);
 
-  /// @brief Method get_HasRevocationReason, addr 0x3824ea4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_HasRevocationReason, addr 0x380f6bc, size 0x20, virtual false, abstract: false, final false
   inline bool get_HasRevocationReason();
 
-  /// @brief Method get_RevocationReason, addr 0x3824ec4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_RevocationReason, addr 0x380f6dc, size 0x6c, virtual false, abstract: false, final false
   inline int32_t get_RevocationReason();
 
-  /// @brief Method get_RevocationTime, addr 0x3824f30, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_RevocationTime, addr 0x380f748, size 0x24, virtual false, abstract: false, final false
   inline ::System::DateTime get_RevocationTime();
 
 protected:

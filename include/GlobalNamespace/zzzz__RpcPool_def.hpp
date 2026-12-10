@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RpcPool.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__IRemoteProcedureCall_def.hpp"
@@ -33,7 +33,7 @@ public:
     requires(::cordl_internals::type_constraint<T, ::GlobalNamespace::IRemoteProcedureCall*> && ::cordl_internals::default_constructor_constraint<T>)
   static inline T Obtain();
 
-  /// @brief Method Release, addr 0x35f07c8, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method Release, addr 0x35dafe0, size 0x114, virtual false, abstract: false, final false
   static inline void Release(::GlobalNamespace::IRemoteProcedureCall* t);
 
 protected:
@@ -51,7 +51,7 @@ public:
   RpcPool(RpcPool const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18855 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18853 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

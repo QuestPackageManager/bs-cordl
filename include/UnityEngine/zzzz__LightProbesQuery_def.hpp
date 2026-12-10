@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/LightProbesQuery.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -66,7 +66,7 @@ namespace UnityEngine {
 struct CORDL_TYPE LightProbesQuery_LightProbesQueryDispose {
 public:
   // Declarations
-  /// @brief Method Dispose, addr 0x6f15ea4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6efd11c, size 0x70, virtual false, abstract: false, final false
   inline void Dispose();
 
   // Ctor Parameters []
@@ -77,7 +77,7 @@ public:
   constexpr LightProbesQuery_LightProbesQueryDispose(::System::IntPtr m_LightProbeContextWrapper) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9709 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9707 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -104,7 +104,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJob"
   constexpr operator ::Unity::Jobs::IJob*();
 
-  /// @brief Method Execute, addr 0x6f15f14, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x6efd18c, size 0x4, virtual true, abstract: false, final true
   inline void Execute();
 
   /// @brief Convert to "::Unity::Jobs::IJob"
@@ -118,7 +118,7 @@ public:
   constexpr LightProbesQuery_LightProbesQueryDisposeJob(::UnityEngine::LightProbesQuery_LightProbesQueryDispose Data) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9710 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9708 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -152,29 +152,29 @@ public:
   constexpr operator ::System::IDisposable*();
 
   /// [ThreadSafe]
-  /// @brief Method CalculateInterpolatedLightAndOcclusionProbes, addr 0x6f15e30, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method CalculateInterpolatedLightAndOcclusionProbes, addr 0x6efd0a8, size 0x74, virtual false, abstract: false, final false
   static inline void CalculateInterpolatedLightAndOcclusionProbes(::System::IntPtr lightProbeContextWrapper, ::System::IntPtr positions, ::System::IntPtr tetrahedronIndices,
                                                                   ::System::IntPtr lightProbes, ::System::IntPtr occlusionProbes, int32_t count);
 
-  /// @brief Method CalculateInterpolatedLightAndOcclusionProbes, addr 0x6f15c68, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method CalculateInterpolatedLightAndOcclusionProbes, addr 0x6efcee0, size 0x1c8, virtual false, abstract: false, final false
   inline void CalculateInterpolatedLightAndOcclusionProbes(::Unity::Collections::NativeArray_1<::UnityEngine::Vector3> positions, ::Unity::Collections::NativeArray_1<int32_t> tetrahedronIndices,
                                                            ::Unity::Collections::NativeArray_1<::UnityEngine::Rendering::SphericalHarmonicsL2> lightProbes,
                                                            ::Unity::Collections::NativeArray_1<::UnityEngine::Vector4> occlusionProbes);
 
-  /// @brief Method Create, addr 0x6f159fc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6efcc74, size 0x28, virtual false, abstract: false, final false
   static inline ::System::IntPtr Create();
 
   /// [ThreadSafe]
-  /// @brief Method Destroy, addr 0x6f15b30, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Destroy, addr 0x6efcda8, size 0x3c, virtual false, abstract: false, final false
   static inline void Destroy(::System::IntPtr lightProbeContextWrapper);
 
-  /// @brief Method Dispose, addr 0x6f15b6c, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6efcde4, size 0xfc, virtual false, abstract: false, final false
   inline ::Unity::Jobs::JobHandle Dispose(::Unity::Jobs::JobHandle inputDeps);
 
-  /// @brief Method Dispose, addr 0x6f15a24, size 0x10c, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6efcc9c, size 0x10c, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method .ctor, addr 0x6f1597c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6efcbf4, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Collections::Allocator allocator);
 
   /// @brief Convert to "::System::IDisposable"
@@ -189,7 +189,7 @@ public:
   constexpr LightProbesQuery(::System::IntPtr m_LightProbeContextWrapper, ::Unity::Collections::Allocator m_AllocatorLabel) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9711 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9709 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

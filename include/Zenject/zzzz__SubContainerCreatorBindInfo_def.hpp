@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/SubContainerCreatorBindInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SubContainerCreatorBindInfo)
 namespace System {
 class Type;
@@ -59,31 +59,31 @@ public:
 
   constexpr void __cordl_internal_set__KernelType_k__BackingField(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x7365360, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x734c5e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CreateKernel, addr 0x7365340, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CreateKernel, addr 0x734c5c8, size 0x8, virtual false, abstract: false, final false
   inline bool get_CreateKernel();
 
   /// [CompilerGenerated]
-  /// @brief Method get_DefaultParentName, addr 0x7365330, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultParentName, addr 0x734c5b8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_DefaultParentName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_KernelType, addr 0x7365350, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_KernelType, addr 0x734c5d8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_KernelType();
 
   /// [CompilerGenerated]
-  /// @brief Method set_CreateKernel, addr 0x7365348, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CreateKernel, addr 0x734c5d0, size 0x8, virtual false, abstract: false, final false
   inline void set_CreateKernel(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_DefaultParentName, addr 0x7365338, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_DefaultParentName, addr 0x734c5c0, size 0x8, virtual false, abstract: false, final false
   inline void set_DefaultParentName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_KernelType, addr 0x7365358, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_KernelType, addr 0x734c5e0, size 0x8, virtual false, abstract: false, final false
   inline void set_KernelType(::System::Type* value);
 
 protected:
@@ -101,7 +101,7 @@ public:
   SubContainerCreatorBindInfo(SubContainerCreatorBindInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15619 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15617 };
 
   /// [CompilerGenerated]
   /// @brief Field <DefaultParentName>k__BackingField, offset: 0x10, size: 0x8, def value: None

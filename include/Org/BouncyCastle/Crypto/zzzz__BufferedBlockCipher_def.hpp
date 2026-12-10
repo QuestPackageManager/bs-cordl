@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/BufferedBlockCipher.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Crypto/zzzz__BufferedCipherBase_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BufferedBlockCipher)
 namespace Org::BouncyCastle::Crypto {
@@ -42,44 +42,44 @@ public:
   /// @brief Field forEncryption, offset 0x1c, size 0x1
   __declspec(property(get = __cordl_internal_get_forEncryption, put = __cordl_internal_set_forEncryption)) bool forEncryption;
 
-  /// @brief Method DoFinal, addr 0x36a8e6c, size 0x12c, virtual true, abstract: false, final false
+  /// @brief Method DoFinal, addr 0x3693684, size 0x12c, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> DoFinal();
 
-  /// @brief Method DoFinal, addr 0x36a8f98, size 0x1d4, virtual true, abstract: false, final false
+  /// @brief Method DoFinal, addr 0x36937b0, size 0x1d4, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> DoFinal(::ArrayW<uint8_t> input, int32_t inOff, int32_t inLen);
 
-  /// @brief Method DoFinal, addr 0x36a916c, size 0x26c, virtual true, abstract: false, final false
+  /// @brief Method DoFinal, addr 0x3693984, size 0x26c, virtual true, abstract: false, final false
   inline int32_t DoFinal(::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method GetBlockSize, addr 0x36a864c, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetBlockSize, addr 0x3692e64, size 0xa8, virtual true, abstract: false, final false
   inline int32_t GetBlockSize();
 
-  /// @brief Method GetOutputSize, addr 0x36a871c, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method GetOutputSize, addr 0x3692f34, size 0xc, virtual true, abstract: false, final false
   inline int32_t GetOutputSize(int32_t length);
 
-  /// @brief Method GetUpdateOutputSize, addr 0x36a86f4, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method GetUpdateOutputSize, addr 0x3692f0c, size 0x28, virtual true, abstract: false, final false
   inline int32_t GetUpdateOutputSize(int32_t length);
 
-  /// @brief Method Init, addr 0x36a851c, size 0x130, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x3692d34, size 0x130, virtual true, abstract: false, final false
   inline void Init(bool forEncryption, ::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::BufferedBlockCipher* New_ctor();
 
   static inline ::Org::BouncyCastle::Crypto::BufferedBlockCipher* New_ctor(::Org::BouncyCastle::Crypto::IBlockCipher* cipher);
 
-  /// @brief Method ProcessByte, addr 0x36a88b8, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method ProcessByte, addr 0x36930d0, size 0xf4, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> ProcessByte(uint8_t input);
 
-  /// @brief Method ProcessByte, addr 0x36a8728, size 0x190, virtual true, abstract: false, final false
+  /// @brief Method ProcessByte, addr 0x3692f40, size 0x190, virtual true, abstract: false, final false
   inline int32_t ProcessByte(uint8_t input, ::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method ProcessBytes, addr 0x36a89ac, size 0x168, virtual true, abstract: false, final false
+  /// @brief Method ProcessBytes, addr 0x36931c4, size 0x168, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> ProcessBytes(::ArrayW<uint8_t> input, int32_t inOff, int32_t length);
 
-  /// @brief Method ProcessBytes, addr 0x36a8b14, size 0x358, virtual true, abstract: false, final false
+  /// @brief Method ProcessBytes, addr 0x369332c, size 0x358, virtual true, abstract: false, final false
   inline int32_t ProcessBytes(::ArrayW<uint8_t> input, int32_t inOff, int32_t length, ::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method Reset, addr 0x36a93d8, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x3693bf0, size 0xc4, virtual true, abstract: false, final false
   inline void Reset();
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get_buf() const;
@@ -106,13 +106,13 @@ public:
 
   constexpr void __cordl_internal_set_forEncryption(bool value);
 
-  /// @brief Method .ctor, addr 0x36a82cc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3692ae4, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x36a8324, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3692b3c, size 0x154, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IBlockCipher* cipher);
 
-  /// @brief Method get_AlgorithmName, addr 0x36a8478, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x3692c90, size 0xa4, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
 protected:

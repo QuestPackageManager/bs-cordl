@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "HMUI/TextSegmentedControl.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__SegmentedControl_def.hpp"
 #include "TMPro/zzzz__TextOverflowModes_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextSegmentedControl)
@@ -83,15 +83,15 @@ public:
   /// @brief Convert operator to "::HMUI::SegmentedControl_IDataSource"
   constexpr operator ::HMUI::SegmentedControl_IDataSource*() noexcept;
 
-  /// @brief Method CellForCellNumber, addr 0x63b0424, size 0x3c4, virtual true, abstract: false, final true
+  /// @brief Method CellForCellNumber, addr 0x639769c, size 0x3c4, virtual true, abstract: false, final true
   inline ::UnityW<::HMUI::SegmentedControlCell> CellForCellNumber(int32_t cellNumber);
 
   static inline ::HMUI::TextSegmentedControl* New_ctor();
 
-  /// @brief Method NumberOfCells, addr 0x63b0374, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method NumberOfCells, addr 0x63975ec, size 0xb0, virtual true, abstract: false, final true
   inline int32_t NumberOfCells();
 
-  /// @brief Method SetTexts, addr 0x63b035c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetTexts, addr 0x63975d4, size 0x18, virtual false, abstract: false, final false
   inline void SetTexts(::System::Collections::Generic::IReadOnlyList_1<::StringW>* texts, ::System::Collections::Generic::HashSet_1<int32_t>* disabledIndexes);
 
   constexpr ::System::Collections::Generic::HashSet_1<int32_t>* const& __cordl_internal_get__disabledIndexes() const;
@@ -178,7 +178,7 @@ public:
 
   constexpr void __cordl_internal_set__texts(::System::Collections::Generic::IReadOnlyList_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x63b091c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6397b94, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::HMUI::SegmentedControl_IDataSource"
@@ -199,7 +199,7 @@ public:
   TextSegmentedControl(TextSegmentedControl const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23961 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23877 };
 
   /// [SerializeField]
   /// @brief Field _fontSize, offset: 0x80, size: 0x4, def value: None

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/FileWebStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__FileStream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FileWebStream)
 namespace System::IO {
@@ -55,22 +55,22 @@ public:
   /// @brief Convert operator to "::System::Net::ICloseEx"
   constexpr operator ::System::Net::ICloseEx*() noexcept;
 
-  /// @brief Method BeginRead, addr 0x6889894, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method BeginRead, addr 0x6870b0c, size 0xdc, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginRead(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size, ::System::AsyncCallback* callback, ::System::Object* state);
 
-  /// @brief Method BeginWrite, addr 0x6889a0c, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method BeginWrite, addr 0x6870c84, size 0xdc, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginWrite(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size, ::System::AsyncCallback* callback, ::System::Object* state);
 
-  /// @brief Method CheckError, addr 0x6889750, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method CheckError, addr 0x68709c8, size 0x80, virtual false, abstract: false, final false
   inline void CheckError();
 
-  /// @brief Method Dispose, addr 0x688959c, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6870814, size 0xac, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method EndRead, addr 0x6889970, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method EndRead, addr 0x6870be8, size 0x9c, virtual true, abstract: false, final false
   inline int32_t EndRead(::System::IAsyncResult* ar);
 
-  /// @brief Method EndWrite, addr 0x6889ae8, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method EndWrite, addr 0x6870d60, size 0x9c, virtual true, abstract: false, final false
   inline void EndWrite(::System::IAsyncResult* ar);
 
   static inline ::System::Net::FileWebStream* New_ctor(::System::Net::FileWebRequest* request, ::StringW path, ::System::IO::FileMode mode, ::System::IO::FileAccess access,
@@ -79,13 +79,13 @@ public:
   static inline ::System::Net::FileWebStream* New_ctor(::System::Net::FileWebRequest* request, ::StringW path, ::System::IO::FileMode mode, ::System::IO::FileAccess access,
                                                        ::System::IO::FileShare sharing, int32_t length, bool async);
 
-  /// @brief Method Read, addr 0x688968c, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x6870904, size 0xc4, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size);
 
-  /// @brief Method System.Net.ICloseEx.CloseEx, addr 0x6889648, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method System.Net.ICloseEx.CloseEx, addr 0x68708c0, size 0x44, virtual true, abstract: false, final true
   inline void System_Net_ICloseEx_CloseEx(::System::Net::CloseExState closeState);
 
-  /// @brief Method Write, addr 0x68897d0, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x6870a48, size 0xc4, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size);
 
   constexpr ::System::Net::FileWebRequest* const& __cordl_internal_get_m_request() const;
@@ -94,10 +94,10 @@ public:
 
   constexpr void __cordl_internal_set_m_request(::System::Net::FileWebRequest* value);
 
-  /// @brief Method .ctor, addr 0x6888854, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x686facc, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::FileWebRequest* request, ::StringW path, ::System::IO::FileMode mode, ::System::IO::FileAccess access, ::System::IO::FileShare sharing);
 
-  /// @brief Method .ctor, addr 0x68894d4, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x687074c, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::FileWebRequest* request, ::StringW path, ::System::IO::FileMode mode, ::System::IO::FileAccess access, ::System::IO::FileShare sharing, int32_t length, bool async);
 
   /// @brief Convert to "::System::Net::ICloseEx"
@@ -118,7 +118,7 @@ public:
   FileWebStream(FileWebStream const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12501 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12499 };
 
   /// @brief Field m_request, offset: 0x70, size: 0x8, def value: None
   ::System::Net::FileWebRequest* ___m_request;

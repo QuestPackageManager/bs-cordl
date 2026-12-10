@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/AssertionConditionAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "JetBrains/Annotations/zzzz__AssertionConditionType_def.hpp"
@@ -38,15 +38,15 @@ public:
 
   constexpr void __cordl_internal_set__ConditionType_k__BackingField(::JetBrains::Annotations::AssertionConditionType value);
 
-  /// @brief Method .ctor, addr 0x7319060, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x73002e8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::JetBrains::Annotations::AssertionConditionType conditionType);
 
   /// [CompilerGenerated]
-  /// @brief Method get_ConditionType, addr 0x7319068, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ConditionType, addr 0x73002f0, size 0x8, virtual false, abstract: false, final false
   inline ::JetBrains::Annotations::AssertionConditionType get_ConditionType();
 
   /// [CompilerGenerated]
-  /// @brief Method set_ConditionType, addr 0x7319070, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ConditionType, addr 0x73002f8, size 0x8, virtual false, abstract: false, final false
   inline void set_ConditionType(::JetBrains::Annotations::AssertionConditionType value);
 
 protected:
@@ -64,7 +64,7 @@ public:
   AssertionConditionAttribute(AssertionConditionAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23534 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23450 };
 
   /// [CompilerGenerated]
   /// @brief Field <ConditionType>k__BackingField, offset: 0x10, size: 0x4, def value: None

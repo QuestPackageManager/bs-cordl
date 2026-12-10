@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/GameSettings/ControllerProfilesModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ControllerProfilesModel)
@@ -135,14 +135,14 @@ public:
   static inline ::BeatSaber::GameSettings::ControllerProfilesModel___c* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <GetControllerProfilesSaveData>b__33_0, addr 0x353caa8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <GetControllerProfilesSaveData>b__33_0, addr 0x35302b0, size 0x14, virtual false, abstract: false, final false
   inline bool _GetControllerProfilesSaveData_b__33_0(::BeatSaber::GameSettings::ControllerProfile* profile);
 
   /// [NullableContext(0)]
-  /// @brief Method <GetControllerProfilesSaveData>b__33_1, addr 0x353cabc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <GetControllerProfilesSaveData>b__33_1, addr 0x35302c4, size 0x14, virtual false, abstract: false, final false
   inline ::BeatSaber::GameSettings::ControllerProfileSaveData* _GetControllerProfilesSaveData_b__33_1(::BeatSaber::GameSettings::ControllerProfile* profile);
 
-  /// @brief Method .ctor, addr 0x353caa4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35302ac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::BeatSaber::GameSettings::ControllerProfilesModel___c* getStaticF___9();
@@ -172,7 +172,7 @@ public:
   ControllerProfilesModel___c(ControllerProfilesModel___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22872 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22788 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -217,34 +217,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x353cb70, size 0x88, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x3530378, size 0x88, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::BeatSaber::GameSettings::ControllerProfilesModel__GetBuiltInProfiles_d__31* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<BeatSaber.GameSettings.ControllerProfile>.GetEnumerator, addr 0x353cc40, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<BeatSaber.GameSettings.ControllerProfile>.GetEnumerator, addr 0x3530448, size 0x8c, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::BeatSaber::GameSettings::ControllerProfile*>* System_Collections_Generic_IEnumerable_BeatSaber_GameSettings_ControllerProfile__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<BeatSaber.GameSettings.ControllerProfile>.get_Current, addr 0x353cbf8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<BeatSaber.GameSettings.ControllerProfile>.get_Current, addr 0x3530400, size 0x8, virtual true, abstract: false, final true
   inline ::BeatSaber::GameSettings::ControllerProfile* System_Collections_Generic_IEnumerator_BeatSaber_GameSettings_ControllerProfile__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x353cccc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x35304d4, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x353cc00, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x3530408, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x353cc38, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x3530440, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x353cb6c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x3530374, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -266,7 +266,7 @@ public:
   constexpr void __cordl_internal_set___l__initialThreadId(int32_t value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x353c770, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x352ff78, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::BeatSaber::GameSettings::ControllerProfile*>"
@@ -301,7 +301,7 @@ public:
   ControllerProfilesModel__GetBuiltInProfiles_d__31(ControllerProfilesModel__GetBuiltInProfiles_d__31 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22873 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22789 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -335,11 +335,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x353ccd0, size 0x31c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35304d8, size 0x31c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x353cfec, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x35307f4, size 0x8, virtual true, abstract: false, final true
   inline void SetStateMachine(/* [Nullable(0)] */ ::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -357,7 +357,7 @@ public:
                                                       ::BeatSaber::GameSettings::ControllerProfilesModel* __4__this, ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22874 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22790 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -400,11 +400,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x353cff4, size 0x644, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35307fc, size 0x644, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x353d76c, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x3530f74, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(/* [Nullable(0)] */ ::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -425,7 +425,7 @@ public:
                                                             ::System::Runtime::CompilerServices::TaskAwaiter_1<::BeatSaber::GameSettings::ControllerProfilesSaveData*> __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22875 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22791 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -523,51 +523,51 @@ public:
   /// @brief Convert operator to "::Zenject::IInitializable"
   constexpr operator ::Zenject::IInitializable*() noexcept;
 
-  /// @brief Method ApplyCustomProfile, addr 0x353c5fc, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method ApplyCustomProfile, addr 0x352fe04, size 0xd0, virtual false, abstract: false, final false
   inline void ApplyCustomProfile(int32_t slotIndex, ::BeatSaber::GameSettings::ControllerProfileSaveData* saveData);
 
   /// [IteratorStateMachine(typeof(BeatSaber.GameSettings.ControllerProfilesModel::<GetBuiltInProfiles>d__31))]
-  /// @brief Method GetBuiltInProfiles, addr 0x353be74, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method GetBuiltInProfiles, addr 0x352f67c, size 0x68, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::BeatSaber::GameSettings::ControllerProfile*>* GetBuiltInProfiles();
 
-  /// @brief Method GetControllerProfilesSaveData, addr 0x353c354, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method GetControllerProfilesSaveData, addr 0x352fb5c, size 0x1c8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::BeatSaber::GameSettings::ControllerProfileSaveData*>* GetControllerProfilesSaveData();
 
-  /// @brief Method GetDefaultController, addr 0x353c9e8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultController, addr 0x35301f0, size 0x68, virtual false, abstract: false, final false
   static inline ::BeatSaber::GameSettings::Controller GetDefaultController();
 
-  /// @brief Method GetDefaultControllersProfile, addr 0x353c8f4, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultControllersProfile, addr 0x35300fc, size 0xf4, virtual false, abstract: false, final false
   static inline ::BeatSaber::GameSettings::ControllerProfile* GetDefaultControllersProfile(::StringW localizationKey, int32_t index, bool modifiable);
 
-  /// @brief Method GetDefaultCustomControllerProfile, addr 0x353c790, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultCustomControllerProfile, addr 0x352ff98, size 0x130, virtual false, abstract: false, final false
   inline ::BeatSaber::GameSettings::ControllerProfile* GetDefaultCustomControllerProfile(int32_t profileIndex);
 
-  /// @brief Method GetSelectedProfileIndexFromSettings, addr 0x353c724, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetSelectedProfileIndexFromSettings, addr 0x352ff2c, size 0x4c, virtual false, abstract: false, final false
   inline int32_t GetSelectedProfileIndexFromSettings(int32_t builtInProfilesCount);
 
   /// [AsyncStateMachine(typeof(BeatSaber.GameSettings.ControllerProfilesModel::<Initialize>d__23))]
-  /// @brief Method Initialize, addr 0x353bedc, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method Initialize, addr 0x352f6e4, size 0xa4, virtual true, abstract: false, final true
   inline void Initialize();
 
-  /// @brief Method LoadAsync, addr 0x353bf80, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method LoadAsync, addr 0x352f788, size 0x1c, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* LoadAsync();
 
   /// [AsyncStateMachine(typeof(BeatSaber.GameSettings.ControllerProfilesModel::<LoadChainedAsync>d__25))]
-  /// @brief Method LoadChainedAsync, addr 0x353bf9c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method LoadChainedAsync, addr 0x352f7a4, size 0xc0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* LoadChainedAsync(::System::Threading::Tasks::Task* previousLoad);
 
   static inline ::BeatSaber::GameSettings::ControllerProfilesModel* New_ctor();
 
-  /// @brief Method OnControllerProfilesUI, addr 0x353c704, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method OnControllerProfilesUI, addr 0x352ff0c, size 0x20, virtual false, abstract: false, final false
   inline void OnControllerProfilesUI(bool opened);
 
-  /// @brief Method RefreshControllersReference, addr 0x353c230, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method RefreshControllersReference, addr 0x352fa38, size 0xa8, virtual false, abstract: false, final false
   inline void RefreshControllersReference();
 
-  /// @brief Method SaveAsync, addr 0x353c2d8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method SaveAsync, addr 0x352fae0, size 0x7c, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* SaveAsync();
 
-  /// @brief Method UpdateSelectedProfile, addr 0x353c05c, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method UpdateSelectedProfile, addr 0x352f864, size 0x1cc, virtual false, abstract: false, final false
   inline void UpdateSelectedProfile(int32_t newSelectedProfileIndex, bool forceUpdate);
 
   constexpr ::BeatSaber::GameSettings::ControllerProfileFileModel* const& __cordl_internal_get__fileModel() const;
@@ -618,25 +618,25 @@ public:
 
   constexpr void __cordl_internal_set_onControllerProfilesUIEvent(::System::Action_1<bool>* value);
 
-  /// @brief Method .ctor, addr 0x353bcb4, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x352f4bc, size 0x1c0, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [NullableContext(2)]
   /// [CompilerGenerated]
-  /// @brief Method add_onControllerProfilesUIEvent, addr 0x353bb34, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_onControllerProfilesUIEvent, addr 0x352f33c, size 0xc0, virtual false, abstract: false, final false
   inline void add_onControllerProfilesUIEvent(::System::Action_1<bool>* value);
 
-  /// @brief Method get_initialLoadCompleted, addr 0x353bae4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_initialLoadCompleted, addr 0x352f2ec, size 0x50, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* get_initialLoadCompleted();
 
-  /// @brief Method get_profiles, addr 0x353ba74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_profiles, addr 0x352f27c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::BeatSaber::GameSettings::ControllerProfile*>* get_profiles();
 
-  /// @brief Method get_selectedProfile, addr 0x353ba8c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_selectedProfile, addr 0x352f294, size 0x58, virtual false, abstract: false, final false
   inline ::BeatSaber::GameSettings::ControllerProfile* get_selectedProfile();
 
   /// [CompilerGenerated]
-  /// @brief Method get_selectedProfileIndex, addr 0x353ba7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectedProfileIndex, addr 0x352f284, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_selectedProfileIndex();
 
   /// @brief Convert to "::Zenject::IInitializable"
@@ -644,11 +644,11 @@ public:
 
   /// [NullableContext(2)]
   /// [CompilerGenerated]
-  /// @brief Method remove_onControllerProfilesUIEvent, addr 0x353bbf4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_onControllerProfilesUIEvent, addr 0x352f3fc, size 0xc0, virtual false, abstract: false, final false
   inline void remove_onControllerProfilesUIEvent(::System::Action_1<bool>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_selectedProfileIndex, addr 0x353ba84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_selectedProfileIndex, addr 0x352f28c, size 0x8, virtual false, abstract: false, final false
   inline void set_selectedProfileIndex(int32_t value);
 
 protected:
@@ -666,7 +666,7 @@ public:
   ControllerProfilesModel(ControllerProfilesModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22876 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22792 };
 
   /// @brief Field kCustomLocalizationKey offset 0xffffffff size 0x8
   static constexpr ::ConstString kCustomLocalizationKey{ u"CONTROLLER_PROFILES_LABEL_CUSTOM" };

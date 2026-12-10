@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Bindings/StringMarshaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(StringMarshaller)
 namespace UnityEngine::Bindings {
 struct ManagedSpanWrapper;
@@ -24,7 +24,7 @@ namespace UnityEngine::Bindings {
 class CORDL_TYPE StringMarshaller : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method TryMarshalEmptyOrNullString, addr 0x6f980c4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method TryMarshalEmptyOrNullString, addr 0x6f7f348, size 0x2c, virtual false, abstract: false, final false
   static inline bool TryMarshalEmptyOrNullString(::StringW s, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> managedSpanWrapper);
 
 protected:
@@ -42,7 +42,7 @@ public:
   StringMarshaller(StringMarshaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10073 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10071 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

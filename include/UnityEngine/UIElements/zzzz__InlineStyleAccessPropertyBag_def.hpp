@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/InlineStyleAccessPropertyBag.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__PropertyBag_1_def.hpp"
@@ -47,8 +47,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__FontStyle_def.hpp"
 #include "UnityEngine/zzzz__TextAnchor_def.hpp"
 #include "UnityEngine/zzzz__TextGeneratorType_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InlineStyleAccessPropertyBag)
 namespace System::Collections::Generic {
 template <typename TKey, typename TValue> class Dictionary_2;
@@ -1218,24 +1218,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70fdae4, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e4d68, size 0xa4, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Align> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_AlignContentProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70fdb88, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e4e0c, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Align> value);
 
-  /// @brief Method .ctor, addr 0x70fc170, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e33f4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70fdadc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e4d60, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70fda54, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e4cd8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70fda98, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e4d1c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -1274,24 +1274,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70fdcd0, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e4f54, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Align> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_AlignItemsProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70fdd78, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e4ffc, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Align> value);
 
-  /// @brief Method .ctor, addr 0x70fc1ac, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3430, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70fdcc8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e4f4c, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70fdc40, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e4ec4, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70fdc84, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e4f08, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -1330,24 +1330,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70fdec0, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e5144, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Align> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_AlignSelfProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70fdf68, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e51ec, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Align> value);
 
-  /// @brief Method .ctor, addr 0x70fc1e8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e346c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70fdeb8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e513c, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70fde30, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e50b4, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70fde74, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e50f8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -1382,7 +1382,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleRatioProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x70fe210, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e5494, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1421,24 +1421,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70fe0b0, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e5334, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleRatio GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_AspectRatioProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70fe158, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e53dc, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleRatio value);
 
-  /// @brief Method .ctor, addr 0x70fc224, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e34a8, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70fe0a8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e532c, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70fe020, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e52a4, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70fe064, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e52e8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -1473,7 +1473,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleColorProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x70fe498, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e571c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1512,24 +1512,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70fe2dc, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e5560, size 0xd4, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleColor GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BackgroundColorProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70fe3b0, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e5634, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleColor value);
 
-  /// @brief Method .ctor, addr 0x70fc260, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e34e4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70fe2d4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e5558, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70fe24c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e54d0, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70fe290, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e5514, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -1565,7 +1565,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleBackgroundProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x70fe720, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e59a4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1604,24 +1604,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70fe564, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e57e8, size 0xd4, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleBackground GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BackgroundImageProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70fe638, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e58bc, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleBackground value);
 
-  /// @brief Method .ctor, addr 0x70fc29c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3520, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70fe55c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e57e0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70fe4d4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e5758, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70fe518, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e579c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -1657,7 +1657,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleBackgroundPositionProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x70fe954, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e5bd8, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1696,24 +1696,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70fe7ec, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e5a70, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleBackgroundPosition GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BackgroundPositionXProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70fe894, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e5b18, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleBackgroundPosition value);
 
-  /// @brief Method .ctor, addr 0x70fc2d8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e355c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70fe7e4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e5a68, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70fe75c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e59e0, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70fe7a0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e5a24, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -1752,24 +1752,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70fea20, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e5ca4, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleBackgroundPosition GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BackgroundPositionYProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70feac8, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e5d4c, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleBackgroundPosition value);
 
-  /// @brief Method .ctor, addr 0x70fc314, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3598, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70fea18, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e5c9c, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70fe990, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e5c14, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70fe9d4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e5c58, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -1805,7 +1805,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleBackgroundRepeatProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x70fed88, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e600c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1844,24 +1844,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70fec18, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e5e9c, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleBackgroundRepeat GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BackgroundRepeatProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70fecc8, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e5f4c, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleBackgroundRepeat value);
 
-  /// @brief Method .ctor, addr 0x70fc350, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e35d4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70fec10, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e5e94, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70feb88, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e5e0c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70febcc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e5e50, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -1897,7 +1897,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleBackgroundSizeProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x70ff00c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e6290, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1936,24 +1936,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70fee54, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e60d8, size 0xd0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleBackgroundSize GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BackgroundSizeProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70fef24, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e61a8, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleBackgroundSize value);
 
-  /// @brief Method .ctor, addr 0x70fc38c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3610, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70fee4c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e60d0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70fedc4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e6048, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70fee08, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e608c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -1992,24 +1992,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70ff0d8, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e635c, size 0xd4, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleColor GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderBottomColorProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70ff1ac, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e6430, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleColor value);
 
-  /// @brief Method .ctor, addr 0x70fc3c8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e364c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70ff0d0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e6354, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70ff048, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e62cc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70ff08c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e6310, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2044,7 +2044,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleLengthProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x70ff494, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e6718, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -2083,24 +2083,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70ff324, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e65a8, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderBottomLeftRadiusProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70ff3d4, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e6658, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fc404, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3688, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70ff31c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e65a0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70ff294, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e6518, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70ff2d8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e655c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2139,24 +2139,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70ff560, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e67e4, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderBottomRightRadiusProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70ff610, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e6894, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fc440, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e36c4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70ff558, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e67dc, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70ff4d0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e6754, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70ff514, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e6798, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2191,7 +2191,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleFloatProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x70ff8c0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e6b44, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -2230,24 +2230,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70ff760, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e69e4, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleFloat GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderBottomWidthProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70ff808, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e6a8c, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleFloat value);
 
-  /// @brief Method .ctor, addr 0x70fc47c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3700, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70ff758, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e69dc, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70ff6d0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e6954, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70ff714, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e6998, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2286,24 +2286,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70ff98c, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e6c10, size 0xd4, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleColor GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderLeftColorProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70ffa60, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e6ce4, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleColor value);
 
-  /// @brief Method .ctor, addr 0x70fc4b8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e373c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70ff984, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e6c08, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70ff8fc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e6b80, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70ff940, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e6bc4, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2342,24 +2342,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70ffbd8, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e6e5c, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleFloat GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderLeftWidthProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70ffc80, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e6f04, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleFloat value);
 
-  /// @brief Method .ctor, addr 0x70fc4f4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3778, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70ffbd0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e6e54, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70ffb48, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e6dcc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70ffb8c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e6e10, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2398,24 +2398,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x70ffdc8, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e704c, size 0xd4, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleColor GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderRightColorProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70ffe9c, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e7120, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleColor value);
 
-  /// @brief Method .ctor, addr 0x70fc530, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e37b4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70ffdc0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e7044, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70ffd38, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e6fbc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70ffd7c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e7000, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2454,24 +2454,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7100014, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e7298, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleFloat GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderRightWidthProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71000bc, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e7340, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleFloat value);
 
-  /// @brief Method .ctor, addr 0x70fc56c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e37f0, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710000c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e7290, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70fff84, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e7208, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x70fffc8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e724c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2510,24 +2510,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7100204, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e7488, size 0xd4, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleColor GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderTopColorProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71002d8, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e755c, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleColor value);
 
-  /// @brief Method .ctor, addr 0x70fc5a8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e382c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x71001fc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e7480, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7100174, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e73f8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x71001b8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e743c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2566,24 +2566,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7100450, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e76d4, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderTopLeftRadiusProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7100500, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e7784, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fc5e4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3868, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7100448, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e76cc, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71003c0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e7644, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7100404, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e7688, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2622,24 +2622,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7100650, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e78d4, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderTopRightRadiusProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7100700, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e7984, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fc620, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e38a4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7100648, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e78cc, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71005c0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e7844, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7100604, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e7888, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2678,24 +2678,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7100850, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e7ad4, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleFloat GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BorderTopWidthProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71008f8, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e7b7c, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleFloat value);
 
-  /// @brief Method .ctor, addr 0x70fc65c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e38e0, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7100848, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e7acc, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71007c0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e7a44, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7100804, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e7a88, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2734,24 +2734,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7100a40, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e7cc4, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_BottomProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7100af0, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e7d74, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fc698, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e391c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7100a38, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e7cbc, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71009b0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e7c34, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x71009f4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e7c78, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2790,24 +2790,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7100c40, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e7ec4, size 0xd4, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleColor GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_ColorProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7100d14, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e7f98, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleColor value);
 
-  /// @brief Method .ctor, addr 0x70fc6d4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3958, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7100c38, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e7ebc, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7100bb0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e7e34, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7100bf4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e7e78, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2842,7 +2842,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleCursorProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7101030, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e82b4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -2881,24 +2881,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7100e8c, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e8110, size 0xcc, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleCursor GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_CursorProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7100f58, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e81dc, size 0xd8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleCursor value);
 
-  /// @brief Method .ctor, addr 0x70fc710, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3994, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7100e84, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e8108, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7100dfc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e8080, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7100e40, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e80c4, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -2937,24 +2937,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x71010fc, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e8380, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::DisplayStyle> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_DisplayProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71011a4, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e8428, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::DisplayStyle> value);
 
-  /// @brief Method .ctor, addr 0x70fc74c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e39d0, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x71010f4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e8378, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x710106c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e82f0, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x71010b0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e8334, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3029,24 +3029,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x71012ec, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e8570, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::FilterFunction> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FilterProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7101394, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e8618, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::FilterFunction> value);
 
-  /// @brief Method .ctor, addr 0x70fc788, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3a0c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x71012e4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e8568, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x710125c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e84e0, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x71012a0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e8524, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3085,24 +3085,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x71014e4, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e8768, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FlexBasisProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7101594, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e8818, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fc7c4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3a48, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x71014dc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e8760, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7101454, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e86d8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7101498, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e871c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3142,24 +3142,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x71016e4, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e8968, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::FlexDirection> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FlexDirectionProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x710178c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e8a10, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::FlexDirection> value);
 
-  /// @brief Method .ctor, addr 0x70fc800, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3a84, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x71016dc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e8960, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7101654, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e88d8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7101698, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e891c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3198,24 +3198,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x71018d4, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e8b58, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleFloat GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FlexGrowProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x710197c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e8c00, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleFloat value);
 
-  /// @brief Method .ctor, addr 0x70fc83c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3ac0, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x71018cc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e8b50, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7101844, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e8ac8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7101888, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e8b0c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3254,24 +3254,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7101ac4, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e8d48, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleFloat GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FlexShrinkProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7101b6c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e8df0, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleFloat value);
 
-  /// @brief Method .ctor, addr 0x70fc878, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3afc, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7101abc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e8d40, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7101a34, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e8cb8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7101a78, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e8cfc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3310,24 +3310,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7101cb4, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e8f38, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Wrap> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FlexWrapProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7101d5c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e8fe0, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Wrap> value);
 
-  /// @brief Method .ctor, addr 0x70fc8b4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3b38, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7101cac, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e8f30, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7101c24, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e8ea8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7101c68, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e8eec, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3366,24 +3366,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7101ea4, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e9128, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_FontSizeProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7101f54, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e91d8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fc8f0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3b74, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7101e9c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e9120, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7101e14, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e9098, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7101e58, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e90dc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3422,24 +3422,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x71020a4, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e9328, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_HeightProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7102154, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e93d8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fc92c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3bb0, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710209c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e9320, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7102014, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e9298, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7102058, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e92dc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3478,24 +3478,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x71022a4, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e9528, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Justify> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_JustifyContentProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x710234c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e95d0, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Justify> value);
 
-  /// @brief Method .ctor, addr 0x70fc968, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3bec, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710229c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e9520, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7102214, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e9498, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7102258, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e94dc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3534,24 +3534,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7102494, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e9718, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_LeftProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7102544, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e97c8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fc9a4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3c28, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710248c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e9710, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7102404, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e9688, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7102448, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e96cc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3590,24 +3590,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7102694, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e9918, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_LetterSpacingProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7102744, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e99c8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fc9e0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3c64, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710268c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e9910, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7102604, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e9888, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7102648, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e98cc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3646,24 +3646,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7102894, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e9b18, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MarginBottomProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7102944, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e9bc8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fca1c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3ca0, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710288c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e9b10, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7102804, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e9a88, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7102848, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e9acc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3702,24 +3702,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7102a94, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e9d18, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MarginLeftProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7102b44, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e9dc8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fca58, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3cdc, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7102a8c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e9d10, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7102a04, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e9c88, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7102a48, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e9ccc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3758,24 +3758,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7102c94, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70e9f18, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MarginRightProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7102d44, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70e9fc8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fca94, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3d18, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7102c8c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70e9f10, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7102c04, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70e9e88, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7102c48, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70e9ecc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3814,24 +3814,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7102e94, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ea118, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MarginTopProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7102f44, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ea1c8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fcad0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3d54, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7102e8c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ea110, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7102e04, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ea088, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7102e48, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ea0cc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3870,24 +3870,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7103094, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ea318, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MaxHeightProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7103144, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ea3c8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fcb0c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3d90, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710308c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ea310, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7103004, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ea288, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7103048, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ea2cc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3926,24 +3926,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7103294, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ea518, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MaxWidthProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7103344, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ea5c8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fcb48, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3dcc, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710328c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ea510, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7103204, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ea488, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7103248, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ea4cc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -3982,24 +3982,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7103494, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ea718, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MinHeightProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7103544, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ea7c8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fcb84, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3e08, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710348c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ea710, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7103404, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ea688, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7103448, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ea6cc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4038,24 +4038,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7103694, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ea918, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_MinWidthProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7103744, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ea9c8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fcbc0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3e44, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710368c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ea910, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7103604, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ea888, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7103648, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ea8cc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4094,24 +4094,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7103894, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70eab18, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleFloat GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_OpacityProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x710393c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70eabc0, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleFloat value);
 
-  /// @brief Method .ctor, addr 0x70fcbfc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3e80, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710388c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70eab10, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7103804, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eaa88, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7103848, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70eaacc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4150,24 +4150,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7103a84, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ead08, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Overflow> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_OverflowProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7103b2c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70eadb0, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Overflow> value);
 
-  /// @brief Method .ctor, addr 0x70fcc38, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3ebc, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7103a7c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ead00, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71039f4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eac78, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7103a38, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70eacbc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4206,24 +4206,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7103c74, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70eaef8, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_PaddingBottomProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7103d24, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70eafa8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fcc74, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3ef8, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7103c6c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70eaef0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7103be4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eae68, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7103c28, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70eaeac, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4262,24 +4262,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7103e74, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70eb0f8, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_PaddingLeftProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7103f24, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70eb1a8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fccb0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3f34, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7103e6c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70eb0f0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7103de4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eb068, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7103e28, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70eb0ac, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4318,24 +4318,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7104074, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70eb2f8, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_PaddingRightProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7104124, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70eb3a8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fccec, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3f70, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710406c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70eb2f0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7103fe4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eb268, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7104028, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70eb2ac, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4374,24 +4374,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7104274, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70eb4f8, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_PaddingTopProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7104324, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70eb5a8, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fcd28, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3fac, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710426c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70eb4f0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71041e4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eb468, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7104228, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70eb4ac, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4430,24 +4430,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7104474, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70eb6f8, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Position> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_PositionProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x710451c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70eb7a0, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Position> value);
 
-  /// @brief Method .ctor, addr 0x70fcd64, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e3fe8, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710446c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70eb6f0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71043e4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eb668, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7104428, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70eb6ac, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4486,24 +4486,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7104664, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70eb8e8, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_RightProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7104714, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70eb998, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fcda0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4024, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710465c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70eb8e0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71045d4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eb858, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7104618, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70eb89c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4538,7 +4538,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleRotateProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7104a20, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70ebca4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -4577,24 +4577,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7104864, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ebae8, size 0xd4, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleRotate GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_RotateProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7104938, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ebbbc, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleRotate value);
 
-  /// @brief Method .ctor, addr 0x70fcddc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4060, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710485c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ebae0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71047d4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eba58, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7104818, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70eba9c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4629,7 +4629,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleScaleProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7104ca8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70ebf2c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -4668,24 +4668,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7104aec, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ebd70, size 0xd4, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleScale GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_ScaleProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7104bc0, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ebe44, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleScale value);
 
-  /// @brief Method .ctor, addr 0x70fce18, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e409c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7104ae4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ebd68, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7104a5c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ebce0, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7104aa0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ebd24, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4724,24 +4724,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7104d74, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ebff8, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::TextOverflow> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TextOverflowProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7104e1c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ec0a0, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::TextOverflow> value);
 
-  /// @brief Method .ctor, addr 0x70fce54, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e40d8, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7104d6c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ebff0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7104ce4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ebf68, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7104d28, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ebfac, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4777,7 +4777,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleTextShadowProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7105108, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70ec38c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -4816,24 +4816,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7104f64, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ec1e8, size 0xcc, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleTextShadow GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TextShadowProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7105030, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ec2b4, size 0xd8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleTextShadow value);
 
-  /// @brief Method .ctor, addr 0x70fce90, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4114, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7104f5c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ec1e0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7104ed4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ec158, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7104f18, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ec19c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4872,24 +4872,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x71051d4, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ec458, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TopProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7105284, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ec508, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fcecc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4150, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x71051cc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ec450, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7105144, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ec3c8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7105188, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ec40c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -4925,7 +4925,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleTransformOriginProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x710558c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70ec810, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -4964,24 +4964,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x71053d4, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ec658, size 0xd0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleTransformOrigin GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TransformOriginProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71054a4, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ec728, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleTransformOrigin value);
 
-  /// @brief Method .ctor, addr 0x70fcf08, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e418c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x71053cc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ec650, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7105344, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ec5c8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7105388, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ec60c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5020,24 +5020,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7105658, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ec8dc, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::TimeValue> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TransitionDelayProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7105700, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ec984, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::TimeValue> value);
 
-  /// @brief Method .ctor, addr 0x70fcf44, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e41c8, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7105650, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ec8d4, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71055c8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ec84c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x710560c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ec890, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5077,24 +5077,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7105850, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ecad4, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::TimeValue> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TransitionDurationProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71058f8, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ecb7c, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::TimeValue> value);
 
-  /// @brief Method .ctor, addr 0x70fcf80, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4204, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7105848, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ecacc, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71057c0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eca44, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7105804, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70eca88, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5134,24 +5134,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7105a48, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ecccc, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::StylePropertyName> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TransitionPropertyProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7105af0, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ecd74, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::StylePropertyName> value);
 
-  /// @brief Method .ctor, addr 0x70fcfbc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4240, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7105a40, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70eccc4, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71059b8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ecc3c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x71059fc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ecc80, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5191,24 +5191,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7105c40, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ecec4, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::EasingFunction> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TransitionTimingFunctionProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7105ce8, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ecf6c, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::EasingFunction> value);
 
-  /// @brief Method .ctor, addr 0x70fcff8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e427c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7105c38, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ecebc, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7105bb0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ece34, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7105bf4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ece78, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5244,7 +5244,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleTranslateProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7105ff4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70ed278, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -5283,24 +5283,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7105e38, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ed0bc, size 0xd4, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleTranslate GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_TranslateProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7105f0c, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ed190, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleTranslate value);
 
-  /// @brief Method .ctor, addr 0x70fd034, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e42b8, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7105e30, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ed0b4, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7105da8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ed02c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7105dec, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ed070, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5339,24 +5339,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x71060c0, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ed344, size 0xd4, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleColor GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityBackgroundImageTintColorProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7106194, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ed418, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleColor value);
 
-  /// @brief Method .ctor, addr 0x70fd070, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e42f4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x71060b8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ed33c, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7106030, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ed2b4, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7106074, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ed2f8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5396,24 +5396,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x710630c, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ed590, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::EditorTextRenderingMode> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityEditorTextRenderingModeProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71063b4, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ed638, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::EditorTextRenderingMode> value);
 
-  /// @brief Method .ctor, addr 0x70fd0ac, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4330, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7106304, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ed588, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x710627c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ed500, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x71062c0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ed544, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5448,7 +5448,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleFontProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7106664, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70ed8e8, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -5487,24 +5487,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x71064fc, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ed780, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleFont GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityFontProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71065a4, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ed828, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleFont value);
 
-  /// @brief Method .ctor, addr 0x70fd0e8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e436c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x71064f4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ed778, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x710646c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ed6f0, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x71064b0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ed734, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5540,7 +5540,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleFontDefinitionProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71068e8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70edb6c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -5579,24 +5579,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7106730, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ed9b4, size 0xd0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleFontDefinition GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityFontDefinitionProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7106800, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70eda84, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleFontDefinition value);
 
-  /// @brief Method .ctor, addr 0x70fd124, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e43a8, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7106728, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ed9ac, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71066a0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ed924, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x71066e4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ed968, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5635,24 +5635,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x71069b4, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70edc38, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::FontStyle> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityFontStyleAndWeightProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7106a5c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70edce0, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::FontStyle> value);
 
-  /// @brief Method .ctor, addr 0x70fd160, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e43e4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x71069ac, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70edc30, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7106924, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70edba8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7106968, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70edbec, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5688,7 +5688,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleMaterialDefinitionProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7106d5c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70edfe0, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -5727,24 +5727,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7106ba4, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ede28, size 0xd0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleMaterialDefinition GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityMaterialProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7106c74, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70edef8, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleMaterialDefinition value);
 
-  /// @brief Method .ctor, addr 0x70fd19c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4420, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7106b9c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ede20, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7106b14, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70edd98, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7106b58, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70edddc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5784,24 +5784,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7106e28, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ee0ac, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::OverflowClipBox> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityOverflowClipBoxProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7106ed0, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ee154, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::OverflowClipBox> value);
 
-  /// @brief Method .ctor, addr 0x70fd1d8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e445c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7106e20, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ee0a4, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7106d98, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ee01c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7106ddc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ee060, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5840,24 +5840,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7107018, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ee29c, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityParagraphSpacingProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71070c8, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ee34c, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fd214, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4498, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7107010, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ee294, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7106f88, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ee20c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7106fcc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ee250, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5892,7 +5892,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleIntProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7107378, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70ee5fc, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -5931,24 +5931,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7107218, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ee49c, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleInt GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnitySliceBottomProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71072c0, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ee544, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleInt value);
 
-  /// @brief Method .ctor, addr 0x70fd250, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e44d4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7107210, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ee494, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7107188, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ee40c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x71071cc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ee450, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -5987,24 +5987,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7107444, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ee6c8, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleInt GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnitySliceLeftProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71074ec, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ee770, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleInt value);
 
-  /// @brief Method .ctor, addr 0x70fd28c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4510, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710743c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ee6c0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71073b4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ee638, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x71073f8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ee67c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6043,24 +6043,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7107634, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ee8b8, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleInt GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnitySliceRightProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71076dc, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ee960, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleInt value);
 
-  /// @brief Method .ctor, addr 0x70fd2c8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e454c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710762c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ee8b0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71075a4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ee828, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x71075e8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ee86c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6099,24 +6099,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7107824, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70eeaa8, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleFloat GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnitySliceScaleProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71078cc, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70eeb50, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleFloat value);
 
-  /// @brief Method .ctor, addr 0x70fd304, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4588, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710781c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70eeaa0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7107794, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eea18, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x71077d8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70eea5c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6155,24 +6155,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7107a14, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70eec98, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleInt GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnitySliceTopProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7107abc, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70eed40, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleInt value);
 
-  /// @brief Method .ctor, addr 0x70fd340, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e45c4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7107a0c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70eec90, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7107984, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eec08, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x71079c8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70eec4c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6211,24 +6211,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7107c04, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70eee88, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::SliceType> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnitySliceTypeProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7107cac, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70eef30, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::SliceType> value);
 
-  /// @brief Method .ctor, addr 0x70fd37c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4600, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7107bfc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70eee80, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7107b74, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eedf8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7107bb8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70eee3c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6267,24 +6267,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7107df4, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ef078, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::TextAnchor> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityTextAlignProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7107e9c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ef120, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::TextAnchor> value);
 
-  /// @brief Method .ctor, addr 0x70fd3b8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e463c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7107dec, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ef070, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7107d64, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70eefe8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7107da8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ef02c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6320,7 +6320,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleTextAutoSizeProperty* New_ctor();
 
-  /// @brief Method .ctor, addr 0x710819c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70ef420, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -6359,24 +6359,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7107fe4, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ef268, size 0xd0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleTextAutoSize GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityTextAutoSizeProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71080b4, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ef338, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleTextAutoSize value);
 
-  /// @brief Method .ctor, addr 0x70fd3f4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4678, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7107fdc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ef260, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7107f54, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ef1d8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7107f98, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ef21c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6415,24 +6415,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7108268, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ef4ec, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::TextGeneratorType> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityTextGeneratorProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7108310, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ef594, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::TextGeneratorType> value);
 
-  /// @brief Method .ctor, addr 0x70fd430, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e46b4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7108260, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ef4e4, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71081d8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ef45c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x710821c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ef4a0, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6471,24 +6471,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7108458, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ef6dc, size 0xd4, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleColor GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityTextOutlineColorProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x710852c, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ef7b0, size 0xe8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleColor value);
 
-  /// @brief Method .ctor, addr 0x70fd46c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e46f0, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7108450, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ef6d4, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71083c8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ef64c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x710840c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ef690, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6527,24 +6527,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x71086a4, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70ef928, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleFloat GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityTextOutlineWidthProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x710874c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70ef9d0, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleFloat value);
 
-  /// @brief Method .ctor, addr 0x70fd4a8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e472c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710869c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70ef920, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7108614, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70ef898, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7108658, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70ef8dc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6584,24 +6584,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7108894, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70efb18, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::TextOverflowPosition> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_UnityTextOverflowPositionProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x710893c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70efbc0, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::TextOverflowPosition> value);
 
-  /// @brief Method .ctor, addr 0x70fd4e4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4768, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710888c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70efb10, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7108804, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70efa88, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7108848, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70efacc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6640,24 +6640,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7108a84, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70efd08, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Visibility> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_VisibilityProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7108b2c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70efdb0, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Visibility> value);
 
-  /// @brief Method .ctor, addr 0x70fd520, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e47a4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7108a7c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70efd00, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x71089f4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70efc78, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7108a38, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70efcbc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6696,24 +6696,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7108c74, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70efef8, size 0xa8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::WhiteSpace> GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_WhiteSpaceProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7108d1c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70effa0, size 0xb8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::WhiteSpace> value);
 
-  /// @brief Method .ctor, addr 0x70fd55c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e47e0, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7108c6c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70efef0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7108be4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70efe68, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7108c28, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70efeac, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6752,24 +6752,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7108e64, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70f00e8, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_WidthProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7108f14, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70f0198, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fd598, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e481c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7108e5c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70f00e0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7108dd4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70f0058, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7108e18, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70f009c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -6808,24 +6808,24 @@ public:
 
   __declspec(property(get = get_ussName)) ::StringW ussName;
 
-  /// @brief Method GetValue, addr 0x7109064, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70f02e8, size 0xb0, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleLength GetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag_WordSpacingProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7109114, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70f0398, size 0xc0, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::UnityEngine::UIElements::StyleLength value);
 
-  /// @brief Method .ctor, addr 0x70fd5d4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e4858, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x710905c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70f02e0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7108fd4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70f0258, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ussName, addr 0x7109018, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ussName, addr 0x70f029c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ussName();
 
 protected:
@@ -7133,18 +7133,18 @@ public:
   /// @brief Convert operator to "::Unity::Properties::INamedProperties_1<::UnityEngine::UIElements::InlineStyleAccess*>"
   constexpr operator ::Unity::Properties::INamedProperties_1<::UnityEngine::UIElements::InlineStyleAccess*>*() noexcept;
 
-  /// @brief Method AddPropertyRange, addr 0x70fd610, size 0x310, virtual false, abstract: false, final false
+  /// @brief Method AddPropertyRange, addr 0x70e4894, size 0x310, virtual false, abstract: false, final false
   inline void AddPropertyRange(/* [ParamArray] */ ::ArrayW<::UnityEngine::UIElements::InlineStyleAccessPropertyBag_IStyleProperty*> properties);
 
-  /// @brief Method GetProperties, addr 0x70fd920, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method GetProperties, addr 0x70e4ba4, size 0x64, virtual true, abstract: false, final false
   inline ::Unity::Properties::PropertyCollection_1<::UnityEngine::UIElements::InlineStyleAccess*> GetProperties();
 
-  /// @brief Method GetProperties, addr 0x70fd984, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method GetProperties, addr 0x70e4c08, size 0x64, virtual true, abstract: false, final false
   inline ::Unity::Properties::PropertyCollection_1<::UnityEngine::UIElements::InlineStyleAccess*> GetProperties(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container);
 
   static inline ::UnityEngine::UIElements::InlineStyleAccessPropertyBag* New_ctor();
 
-  /// @brief Method TryGetProperty, addr 0x70fd9e8, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method TryGetProperty, addr 0x70e4c6c, size 0x6c, virtual true, abstract: false, final true
   inline bool TryGetProperty(::by_ref<::UnityEngine::UIElements::InlineStyleAccess*> container, ::StringW name,
                              ::by_ref<::Unity::Properties::IProperty_1<::UnityEngine::UIElements::InlineStyleAccess*>*> property);
 
@@ -7162,7 +7162,7 @@ public:
 
   constexpr void __cordl_internal_set_m_PropertiesList(::System::Collections::Generic::List_1<::Unity::Properties::IProperty_1<::UnityEngine::UIElements::InlineStyleAccess*>*>* value);
 
-  /// @brief Method .ctor, addr 0x70f98d0, size 0x28a0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70e0b54, size 0x28a0, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::Unity::Properties::INamedProperties_1<::UnityEngine::UIElements::InlineStyleAccess*>"

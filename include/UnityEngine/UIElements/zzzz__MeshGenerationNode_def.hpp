@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/MeshGenerationNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__UnsafeMeshGenerationNode_def.hpp"
@@ -27,10 +27,10 @@ namespace UnityEngine::UIElements {
 struct CORDL_TYPE MeshGenerationNode {
 public:
   // Declarations
-  /// @brief Method Create, addr 0x72b29a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x7299c2c, size 0x8, virtual false, abstract: false, final false
   static inline void Create(::System::Runtime::InteropServices::GCHandle handle, ::by_ref<::UnityEngine::UIElements::MeshGenerationNode> node);
 
-  /// @brief Method GetParentEntry, addr 0x72b29b0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetParentEntry, addr 0x7299c34, size 0x20, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::Entry* GetParentEntry();
 
   // Ctor Parameters []

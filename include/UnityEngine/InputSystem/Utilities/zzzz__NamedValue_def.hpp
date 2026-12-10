@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Utilities/NamedValue.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/Utilities/zzzz__PrimitiveValue_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(NamedValue)
@@ -47,16 +47,16 @@ public:
   /// @brief Method ApplyAllToObject, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename TParameterList> static inline void ApplyAllToObject(::System::Object* instance, TParameterList parameters);
 
-  /// @brief Method ApplyToObject, addr 0x696d414, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method ApplyToObject, addr 0x695468c, size 0x214, virtual false, abstract: false, final false
   inline void ApplyToObject(::System::Object* instance);
 
-  /// @brief Method ConvertTo, addr 0x696c8a8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ConvertTo, addr 0x6953b20, size 0x3c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::NamedValue ConvertTo(::System::TypeCode type);
 
-  /// @brief Method Equals, addr 0x696cbac, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6953e24, size 0x94, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x696caec, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6953d64, size 0x4c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::InputSystem::Utilities::NamedValue other);
 
   /// @brief Method From, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -64,49 +64,49 @@ public:
     requires(::cordl_internals::value_type_constraint<TValue> && ::cordl_internals::default_constructor_constraint<TValue>)
   static inline ::UnityEngine::InputSystem::Utilities::NamedValue From(::StringW name, TValue value);
 
-  /// @brief Method GetHashCode, addr 0x696cc40, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6953eb8, size 0x74, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method Parse, addr 0x696d098, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x6954310, size 0x38, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Utilities::NamedValue Parse(::StringW str);
 
-  /// @brief Method ParseMultiple, addr 0x696c5d0, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method ParseMultiple, addr 0x6953848, size 0x190, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::InputSystem::Utilities::NamedValue> ParseMultiple(::StringW parameterString);
 
-  /// @brief Method ParseParameter, addr 0x696cd48, size 0x350, virtual false, abstract: false, final false
+  /// @brief Method ParseParameter, addr 0x6953fc0, size 0x350, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Utilities::NamedValue ParseParameter(::StringW parameterString, ::by_ref<int32_t> index);
 
-  /// @brief Method ToString, addr 0x696c7c0, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6953a38, size 0xb4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_name, addr 0x696c87c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x6953af4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
-  /// @brief Method get_type, addr 0x696c8a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6953b18, size 0x8, virtual false, abstract: false, final false
   inline ::System::TypeCode get_type();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_value, addr 0x696c88c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x6953b04, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::PrimitiveValue get_value();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::InputSystem::Utilities::NamedValue>"
   constexpr ::System::IEquatable_1<::UnityEngine::InputSystem::Utilities::NamedValue>* i___System__IEquatable_1___UnityEngine__InputSystem__Utilities__NamedValue_();
 
-  /// @brief Method op_Equality, addr 0x696cce4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6953f5c, size 0x30, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::InputSystem::Utilities::NamedValue left, ::UnityEngine::InputSystem::Utilities::NamedValue right);
 
-  /// @brief Method op_Inequality, addr 0x696cd14, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6953f8c, size 0x34, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::InputSystem::Utilities::NamedValue left, ::UnityEngine::InputSystem::Utilities::NamedValue right);
 
   /// [CompilerGenerated]
-  /// @brief Method set_name, addr 0x696c884, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_name, addr 0x6953afc, size 0x8, virtual false, abstract: false, final false
   inline void set_name(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_value, addr 0x696c898, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_value, addr 0x6953b10, size 0x8, virtual false, abstract: false, final false
   inline void set_value(::UnityEngine::InputSystem::Utilities::PrimitiveValue value);
 
   // Ctor Parameters []
@@ -121,7 +121,7 @@ public:
   static constexpr ::ConstString Separator{ u"," };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11149 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11147 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

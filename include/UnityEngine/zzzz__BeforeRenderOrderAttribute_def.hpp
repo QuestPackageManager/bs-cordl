@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/BeforeRenderOrderAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -34,15 +34,15 @@ public:
 
   constexpr void __cordl_internal_set__order_k__BackingField(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6f14618, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6efb890, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t order);
 
   /// [CompilerGenerated]
-  /// @brief Method get_order, addr 0x6f14608, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_order, addr 0x6efb880, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_order();
 
   /// [CompilerGenerated]
-  /// @brief Method set_order, addr 0x6f14610, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_order, addr 0x6efb888, size 0x8, virtual false, abstract: false, final false
   inline void set_order(int32_t value);
 
 protected:
@@ -60,7 +60,7 @@ public:
   BeforeRenderOrderAttribute(BeforeRenderOrderAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9703 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9701 };
 
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]
   /// [CompilerGenerated]

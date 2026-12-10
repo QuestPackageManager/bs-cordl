@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "HMUI/PercentSlider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__RangeValuesTextSlider_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(PercentSlider)
 // Forward declare root types
@@ -23,10 +23,10 @@ public:
   // Declarations
   static inline ::HMUI::PercentSlider* New_ctor();
 
-  /// @brief Method TextForValue, addr 0x5cccab8, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method TextForValue, addr 0x5cb46d8, size 0xa8, virtual true, abstract: false, final false
   inline ::StringW TextForValue(float_t value);
 
-  /// @brief Method .ctor, addr 0x5cccb60, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cb4780, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -44,7 +44,7 @@ public:
   PercentSlider(PercentSlider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19657 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19655 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

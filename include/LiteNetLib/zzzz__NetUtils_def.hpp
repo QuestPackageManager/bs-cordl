@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "LiteNetLib/NetUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NetUtils)
 namespace LiteNetLib {
@@ -43,31 +43,31 @@ public:
   /// @brief Field IpList, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_IpList, put = setStaticF_IpList)) ::System::Collections::Generic::List_1<::StringW>* IpList;
 
-  /// @brief Method GetLocalIp, addr 0x5cebeb4, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method GetLocalIp, addr 0x5cd3ad4, size 0x21c, virtual false, abstract: false, final false
   static inline ::StringW GetLocalIp(::LiteNetLib::LocalAddrType addrType);
 
-  /// @brief Method GetLocalIpList, addr 0x5cf67a8, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GetLocalIpList, addr 0x5cde3c8, size 0xa8, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::StringW>* GetLocalIpList(::LiteNetLib::LocalAddrType addrType);
 
-  /// @brief Method GetLocalIpList, addr 0x5cf6850, size 0x7c4, virtual false, abstract: false, final false
+  /// @brief Method GetLocalIpList, addr 0x5cde470, size 0x7c4, virtual false, abstract: false, final false
   static inline void GetLocalIpList(::System::Collections::Generic::IList_1<::StringW>* targetList, ::LiteNetLib::LocalAddrType addrType);
 
-  /// @brief Method MakeEndPoint, addr 0x5cebcec, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method MakeEndPoint, addr 0x5cd390c, size 0xa8, virtual false, abstract: false, final false
   static inline ::System::Net::IPEndPoint* MakeEndPoint(::StringW hostStr, int32_t port);
 
-  /// @brief Method PrintInterfaceInfos, addr 0x5cf7014, size 0x3d8, virtual false, abstract: false, final false
+  /// @brief Method PrintInterfaceInfos, addr 0x5cdec34, size 0x3d8, virtual false, abstract: false, final false
   static inline void PrintInterfaceInfos();
 
-  /// @brief Method RelativeSequenceNumber, addr 0x5cf5314, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method RelativeSequenceNumber, addr 0x5cdcf34, size 0x20, virtual false, abstract: false, final false
   static inline int32_t RelativeSequenceNumber(int32_t number, int32_t expected);
 
-  /// @brief Method ResolveAddress, addr 0x5cf1c8c, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method ResolveAddress, addr 0x5cd98ac, size 0x1b4, virtual false, abstract: false, final false
   static inline ::System::Net::IPAddress* ResolveAddress(::StringW hostStr);
 
-  /// @brief Method ResolveAddress, addr 0x5cf66c4, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method ResolveAddress, addr 0x5cde2e4, size 0xc4, virtual false, abstract: false, final false
   static inline ::System::Net::IPAddress* ResolveAddress(::StringW hostStr, ::System::Net::Sockets::AddressFamily addressFamily);
 
-  /// @brief Method ResolveAddresses, addr 0x5cf6788, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ResolveAddresses, addr 0x5cde3a8, size 0x20, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Net::IPAddress*> ResolveAddresses(::StringW hostStr);
 
   static inline ::System::Collections::Generic::List_1<::StringW>* getStaticF_IpList();
@@ -89,7 +89,7 @@ public:
   NetUtils(NetUtils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20631 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20629 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

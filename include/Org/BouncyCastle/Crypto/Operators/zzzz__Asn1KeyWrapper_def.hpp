@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Operators/Asn1KeyWrapper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Asn1KeyWrapper)
 namespace Org::BouncyCastle::Crypto {
@@ -47,7 +47,7 @@ public:
 
   static inline ::Org::BouncyCastle::Crypto::Operators::Asn1KeyWrapper* New_ctor(::StringW algorithm, ::Org::BouncyCastle::X509::X509Certificate* cert);
 
-  /// @brief Method Wrap, addr 0x36b6188, size 0xb8, virtual true, abstract: false, final true
+  /// @brief Method Wrap, addr 0x36a09a0, size 0xb8, virtual true, abstract: false, final true
   inline ::Org::BouncyCastle::Crypto::IBlockResult* Wrap(::ArrayW<uint8_t> keyData);
 
   constexpr ::StringW const& __cordl_internal_get_algorithm() const;
@@ -62,10 +62,10 @@ public:
 
   constexpr void __cordl_internal_set_wrapper(::Org::BouncyCastle::Crypto::IKeyWrapper* value);
 
-  /// @brief Method .ctor, addr 0x36b5e08, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36a0620, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor(::StringW algorithm, ::Org::BouncyCastle::X509::X509Certificate* cert);
 
-  /// @brief Method get_AlgorithmDetails, addr 0x36b60e4, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method get_AlgorithmDetails, addr 0x36a08fc, size 0xa4, virtual true, abstract: false, final true
   inline ::System::Object* get_AlgorithmDetails();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IKeyWrapper"

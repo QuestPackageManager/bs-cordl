@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Messaging/CallContextRemotingData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CallContextRemotingData)
 namespace System {
 class ICloneable;
@@ -36,7 +36,7 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method Clone, addr 0x5f9437c, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x5f7b5e8, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
   static inline ::System::Runtime::Remoting::Messaging::CallContextRemotingData* New_ctor();
@@ -47,19 +47,19 @@ public:
 
   constexpr void __cordl_internal_set__logicalCallID(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f94534, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f7b7a0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_HasInfo, addr 0x5f94434, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_HasInfo, addr 0x5f7b6a0, size 0x10, virtual false, abstract: false, final false
   inline bool get_HasInfo();
 
-  /// @brief Method get_LogicalCallID, addr 0x5f94524, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LogicalCallID, addr 0x5f7b790, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_LogicalCallID();
 
   /// @brief Convert to "::System::ICloneable"
   constexpr ::System::ICloneable* i___System__ICloneable() noexcept;
 
-  /// @brief Method set_LogicalCallID, addr 0x5f9452c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_LogicalCallID, addr 0x5f7b798, size 0x8, virtual false, abstract: false, final false
   inline void set_LogicalCallID(::StringW value);
 
 protected:

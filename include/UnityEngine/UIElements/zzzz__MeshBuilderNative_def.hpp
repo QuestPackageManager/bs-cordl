@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/MeshBuilderNative.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -11,7 +11,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ScaleMode_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -457,47 +457,47 @@ public:
   using NativeRectParams = ::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams;
 
   /// [ThreadSafe]
-  /// @brief Method MakeBorder, addr 0x72a7e9c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method MakeBorder, addr 0x728f120, size 0x68, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::MeshWriteDataInterface MakeBorder(::by_ref<::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams> borderParams);
 
-  /// @brief Method MakeBorder_Injected, addr 0x72a7f04, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method MakeBorder_Injected, addr 0x728f188, size 0x44, virtual false, abstract: false, final false
   static inline void MakeBorder_Injected(::by_ref<::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams> borderParams, ::by_ref<::UnityEngine::UIElements::MeshWriteDataInterface> ret);
 
   /// [ThreadSafe]
-  /// @brief Method MakeSolidRect, addr 0x72a7f48, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method MakeSolidRect, addr 0x728f1cc, size 0x68, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::MeshWriteDataInterface MakeSolidRect(::by_ref<::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams> rectParams);
 
-  /// @brief Method MakeSolidRect_Injected, addr 0x72a7fb0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method MakeSolidRect_Injected, addr 0x728f234, size 0x44, virtual false, abstract: false, final false
   static inline void MakeSolidRect_Injected(::by_ref<::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams> rectParams, ::by_ref<::UnityEngine::UIElements::MeshWriteDataInterface> ret);
 
   /// [ThreadSafe]
-  /// @brief Method MakeTexturedRect, addr 0x72a7ff4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method MakeTexturedRect, addr 0x728f278, size 0x68, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::MeshWriteDataInterface MakeTexturedRect(::by_ref<::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams> rectParams);
 
-  /// @brief Method MakeTexturedRect_Injected, addr 0x72a805c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method MakeTexturedRect_Injected, addr 0x728f2e0, size 0x44, virtual false, abstract: false, final false
   static inline void MakeTexturedRect_Injected(::by_ref<::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams> rectParams, ::by_ref<::UnityEngine::UIElements::MeshWriteDataInterface> ret);
 
   /// [ThreadSafe]
-  /// @brief Method MakeVectorGraphics9SliceBackground, addr 0x72a82e8, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method MakeVectorGraphics9SliceBackground, addr 0x728f56c, size 0x198, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::MeshWriteDataInterface MakeVectorGraphics9SliceBackground(::ArrayW<::UnityEngine::UIElements::Vertex> svgVertices, ::ArrayW<uint16_t> svgIndices,
                                                                                                      float_t svgWidth, float_t svgHeight, ::UnityEngine::Rect targetRect,
                                                                                                      ::UnityEngine::Vector4 sliceLTRB, ::UnityEngine::Color tint,
                                                                                                      ::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage colorPage);
 
-  /// @brief Method MakeVectorGraphics9SliceBackground_Injected, addr 0x72a8480, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method MakeVectorGraphics9SliceBackground_Injected, addr 0x728f704, size 0x9c, virtual false, abstract: false, final false
   static inline void MakeVectorGraphics9SliceBackground_Injected(::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> svgVertices, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> svgIndices,
                                                                  float_t svgWidth, float_t svgHeight, ::by_ref<::UnityEngine::Rect const> targetRect, ::by_ref<::UnityEngine::Vector4 const> sliceLTRB,
                                                                  ::by_ref<::UnityEngine::Color const> tint, ::by_ref<::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage const> colorPage,
                                                                  ::by_ref<::UnityEngine::UIElements::MeshWriteDataInterface> ret);
 
   /// [ThreadSafe]
-  /// @brief Method MakeVectorGraphicsStretchBackground, addr 0x72a80a0, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method MakeVectorGraphicsStretchBackground, addr 0x728f324, size 0x1a4, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::MeshWriteDataInterface MakeVectorGraphicsStretchBackground(::ArrayW<::UnityEngine::UIElements::Vertex> svgVertices, ::ArrayW<uint16_t> svgIndices,
                                                                                                       float_t svgWidth, float_t svgHeight, ::UnityEngine::Rect targetRect, ::UnityEngine::Rect sourceUV,
                                                                                                       ::UnityEngine::ScaleMode scaleMode, ::UnityEngine::Color tint,
                                                                                                       ::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage colorPage);
 
-  /// @brief Method MakeVectorGraphicsStretchBackground_Injected, addr 0x72a8244, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method MakeVectorGraphicsStretchBackground_Injected, addr 0x728f4c8, size 0xa4, virtual false, abstract: false, final false
   static inline void MakeVectorGraphicsStretchBackground_Injected(::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> svgVertices, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> svgIndices,
                                                                   float_t svgWidth, float_t svgHeight, ::by_ref<::UnityEngine::Rect const> targetRect, ::by_ref<::UnityEngine::Rect const> sourceUV,
                                                                   ::UnityEngine::ScaleMode scaleMode, ::by_ref<::UnityEngine::Color const> tint,

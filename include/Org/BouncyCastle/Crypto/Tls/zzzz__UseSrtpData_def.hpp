@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/UseSrtpData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(UseSrtpData)
 // Forward declare root types
@@ -45,13 +45,13 @@ public:
 
   constexpr void __cordl_internal_set_mProtectionProfiles(::ArrayW<int32_t> value);
 
-  /// @brief Method .ctor, addr 0x3742a28, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x372d240, size 0x128, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<int32_t> protectionProfiles, ::ArrayW<uint8_t> mki);
 
-  /// @brief Method get_Mki, addr 0x3749880, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Mki, addr 0x3734098, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Mki();
 
-  /// @brief Method get_ProtectionProfiles, addr 0x3749878, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ProtectionProfiles, addr 0x3734090, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<int32_t> get_ProtectionProfiles();
 
 protected:

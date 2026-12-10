@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Block3.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__BlockExpression_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Block3)
 namespace System::Collections::ObjectModel {
@@ -47,16 +47,16 @@ public:
   /// @brief Field _arg2, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__arg2, put = __cordl_internal_set__arg2)) ::System::Linq::Expressions::Expression* _arg2;
 
-  /// @brief Method GetExpression, addr 0x63d22e8, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method GetExpression, addr 0x63b9560, size 0xb4, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* GetExpression(int32_t index);
 
-  /// @brief Method GetOrMakeExpressions, addr 0x63d23a4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetOrMakeExpressions, addr 0x63b961c, size 0x8, virtual true, abstract: false, final false
   inline ::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::Expression*>* GetOrMakeExpressions();
 
   static inline ::System::Linq::Expressions::Block3* New_ctor(::System::Linq::Expressions::Expression* arg0, ::System::Linq::Expressions::Expression* arg1,
                                                               ::System::Linq::Expressions::Expression* arg2);
 
-  /// @brief Method Rewrite, addr 0x63d23ac, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method Rewrite, addr 0x63b9624, size 0x9c, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::BlockExpression* Rewrite(::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::ParameterExpression*>* variables,
                                                                ::ArrayW<::System::Linq::Expressions::Expression*> args);
 
@@ -78,10 +78,10 @@ public:
 
   constexpr void __cordl_internal_set__arg2(::System::Linq::Expressions::Expression* value);
 
-  /// @brief Method .ctor, addr 0x63d22b0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63b9528, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::System::Linq::Expressions::Expression* arg0, ::System::Linq::Expressions::Expression* arg1, ::System::Linq::Expressions::Expression* arg2);
 
-  /// @brief Method get_ExpressionCount, addr 0x63d239c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ExpressionCount, addr 0x63b9614, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_ExpressionCount();
 
 protected:
@@ -99,7 +99,7 @@ public:
   Block3(Block3 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16703 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16701 };
 
   /// @brief Field _arg0, offset: 0x10, size: 0x8, def value: None
   ::System::Object* ____arg0;

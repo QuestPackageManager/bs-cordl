@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ShaderKeyword.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ShaderKeyword)
@@ -30,30 +30,30 @@ public:
   __declspec(property(get = get_name)) ::StringW name;
 
   /// [FreeFunction("ShaderScripting::CreateGlobalKeyword")]
-  /// @brief Method CreateGlobalKeyword, addr 0x6fc9758, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method CreateGlobalKeyword, addr 0x6fb09dc, size 0x124, virtual false, abstract: false, final false
   static inline void CreateGlobalKeyword(::StringW keyword);
 
-  /// @brief Method CreateGlobalKeyword_Injected, addr 0x6fc987c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method CreateGlobalKeyword_Injected, addr 0x6fb0b00, size 0x3c, virtual false, abstract: false, final false
   static inline void CreateGlobalKeyword_Injected(::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> keyword);
 
   /// [FreeFunction("ShaderScripting::GetGlobalKeywordCount")]
-  /// @brief Method GetGlobalKeywordCount, addr 0x6fc95c8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetGlobalKeywordCount, addr 0x6fb084c, size 0x28, virtual false, abstract: false, final false
   static inline uint32_t GetGlobalKeywordCount();
 
   /// [FreeFunction("ShaderScripting::GetGlobalKeywordIndex")]
-  /// @brief Method GetGlobalKeywordIndex, addr 0x6fc95f0, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method GetGlobalKeywordIndex, addr 0x6fb0874, size 0x12c, virtual false, abstract: false, final false
   static inline uint32_t GetGlobalKeywordIndex(::StringW keyword);
 
-  /// @brief Method GetGlobalKeywordIndex_Injected, addr 0x6fc971c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetGlobalKeywordIndex_Injected, addr 0x6fb09a0, size 0x3c, virtual false, abstract: false, final false
   static inline uint32_t GetGlobalKeywordIndex_Injected(::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> keyword);
 
-  /// @brief Method ToString, addr 0x6fc9944, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6fb0bc8, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6fc98c0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fb0b44, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::StringW keywordName);
 
-  /// @brief Method get_name, addr 0x6fc98b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x6fb0b3c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
   // Ctor Parameters []
@@ -66,7 +66,7 @@ public:
   constexpr ShaderKeyword(::StringW m_Name, uint32_t m_Index, bool m_IsLocal, bool m_IsCompute, bool m_IsValid) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10509 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10507 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/VrsShaders.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(VrsShaders)
 // Forward declare root types
@@ -85,7 +85,7 @@ public:
   VrsShaders(VrsShaders const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9274 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9272 };
 
   /// @brief Field k_DisableTexture2dXArray offset 0xffffffff size 0x8
   static constexpr ::ConstString k_DisableTexture2dXArray{ u"DISABLE_TEXTURE2D_X_ARRAY" };

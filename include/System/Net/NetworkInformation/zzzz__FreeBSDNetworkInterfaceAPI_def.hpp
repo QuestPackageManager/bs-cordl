@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/NetworkInformation/FreeBSDNetworkInterfaceAPI.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/NetworkInformation/zzzz__MacOsNetworkInterfaceAPI_def.hpp"
@@ -21,7 +21,7 @@ public:
   // Declarations
   static inline ::System::Net::NetworkInformation::FreeBSDNetworkInterfaceAPI* New_ctor();
 
-  /// @brief Method .ctor, addr 0x67b9734, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67a09ac, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -39,7 +39,7 @@ public:
   FreeBSDNetworkInterfaceAPI(FreeBSDNetworkInterfaceAPI const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12630 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12628 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

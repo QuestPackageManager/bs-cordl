@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Data/ConstraintConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__ExpandableObjectConverter_def.hpp"
@@ -31,16 +31,16 @@ namespace System::Data {
 class CORDL_TYPE ConstraintConverter : public ::System::ComponentModel::ExpandableObjectConverter {
 public:
   // Declarations
-  /// @brief Method CanConvertTo, addr 0x6478898, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method CanConvertTo, addr 0x645fb10, size 0xa4, virtual true, abstract: false, final false
   inline bool CanConvertTo(::System::ComponentModel::ITypeDescriptorContext* context, ::System::Type* destinationType);
 
-  /// @brief Method ConvertTo, addr 0x647893c, size 0x964, virtual true, abstract: false, final false
+  /// @brief Method ConvertTo, addr 0x645fbb4, size 0x964, virtual true, abstract: false, final false
   inline ::System::Object* ConvertTo(::System::ComponentModel::ITypeDescriptorContext* context, ::System::Globalization::CultureInfo* culture, ::System::Object* value,
                                      ::System::Type* destinationType);
 
   static inline ::System::Data::ConstraintConverter* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6478894, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x645fb0c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -58,7 +58,7 @@ public:
   ConstraintConverter(ConstraintConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14006 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14004 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/HttpBadRequestException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(HttpBadRequestException)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -22,7 +22,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::HttpBadRequestException* New_ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x35e2894, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35cd0ac, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
 protected:
@@ -40,7 +40,7 @@ public:
   HttpBadRequestException(HttpBadRequestException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18728 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18726 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

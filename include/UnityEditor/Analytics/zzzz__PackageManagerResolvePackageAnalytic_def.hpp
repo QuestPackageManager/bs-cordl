@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEditor/Analytics/PackageManagerResolvePackageAnalytic.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEditor/Analytics/zzzz__PackageManagerBaseAnalytic_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PackageManagerResolvePackageAnalytic)
 // Forward declare root types
 namespace UnityEditor::Analytics {
@@ -48,7 +48,7 @@ public:
   __declspec(property(get = __cordl_internal_get_packages, put = __cordl_internal_set_packages)) ::ArrayW<::StringW> packages;
 
   /// [RequiredByNativeCode]
-  /// @brief Method CreatePackageManagerResolvePackageAnalytic, addr 0x72fe96c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method CreatePackageManagerResolvePackageAnalytic, addr 0x72e5bf0, size 0x54, virtual false, abstract: false, final false
   static inline ::UnityEditor::Analytics::PackageManagerResolvePackageAnalytic* CreatePackageManagerResolvePackageAnalytic();
 
   static inline ::UnityEditor::Analytics::PackageManagerResolvePackageAnalytic* New_ctor();
@@ -101,7 +101,7 @@ public:
 
   constexpr void __cordl_internal_set_packages(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x72fe8d8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72e5b5c, size 0x94, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -119,7 +119,7 @@ public:
   PackageManagerResolvePackageAnalytic(PackageManagerResolvePackageAnalytic const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23439 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23355 };
 
   /// @brief Field packages, offset: 0x60, size: 0x8, def value: None
   ::ArrayW<::StringW> ___packages;

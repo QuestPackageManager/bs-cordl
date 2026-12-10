@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/Profiling/ProfilerFrameData_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__Dictionary_2_def.hpp"
 #include "System/Collections/Generic/zzzz__KeyValuePair_2_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ProfilerFrameData_2)
 namespace System::Collections::Generic {
@@ -193,7 +193,7 @@ public:
   ProfilerFrameData_2__Enumerate_d__17(ProfilerFrameData_2__Enumerate_d__17 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19271 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19269 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -321,7 +321,7 @@ public:
   ProfilerFrameData_2(ProfilerFrameData_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19272 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19270 };
 
   /// @brief Field m_Data, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::Dictionary_2<T1, T2>* ___m_Data;

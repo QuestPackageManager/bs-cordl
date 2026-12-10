@@ -12,7 +12,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Reflection::CustomAttributeNamedArgument::*)(
     ::System::Type*, ::StringW, bool, ::System::Reflection::CustomAttributeTypedArgument)>(&::System::Reflection::CustomAttributeNamedArgument::_ctor)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x5fd9054;
+  constexpr static std::size_t addrs = 0x5fc02c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -29,7 +29,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Reflection::CustomAttributeNamedArgument::*)(::System::Reflection::MemberInfo*, ::System::Object*)>(
     &::System::Reflection::CustomAttributeNamedArgument::_ctor)> {
   constexpr static std::size_t size = 0x23c;
-  constexpr static std::size_t addrs = 0x5fd906c;
+  constexpr static std::size_t addrs = 0x5fc02d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Reflection::CustomAttributeNamedArgument::*)(
     ::System::Reflection::MemberInfo*, ::System::Reflection::CustomAttributeTypedArgument)>(&::System::Reflection::CustomAttributeNamedArgument::_ctor)> {
   constexpr static std::size_t size = 0x12c;
-  constexpr static std::size_t addrs = 0x5fd92a8;
+  constexpr static std::size_t addrs = 0x5fc0514;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -59,7 +59,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Reflection::CustomAttributeTypedArgument (::System::Reflection::CustomAttributeNamedArgument::*)()>(
     &::System::Reflection::CustomAttributeNamedArgument::get_TypedValue)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x5fd93d4;
+  constexpr static std::size_t addrs = 0x5fc0640;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Reflection::CustomAttributeNamedArgument>(), { "get_TypedValue", {}, {} })));
@@ -71,7 +71,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Reflection::CustomAttributeNamedArgument::*)()>(&::System::Reflection::CustomAttributeNamedArgument::get_IsField)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5fd93e0;
+  constexpr static std::size_t addrs = 0x5fc064c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Reflection::CustomAttributeNamedArgument>(), { "get_IsField", {}, {} })));
@@ -83,7 +83,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::Reflection::CustomAttributeNamedArgument::*)()>(&::System::Reflection::CustomAttributeNamedArgument::get_MemberName)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5fd93e8;
+  constexpr static std::size_t addrs = 0x5fc0654;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Reflection::CustomAttributeNamedArgument>(), { "get_MemberName", {}, {} })));
@@ -96,7 +96,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Reflection::MemberInfo* (::System::Reflection::CustomAttributeNamedArgument::*)()>(
     &::System::Reflection::CustomAttributeNamedArgument::get_MemberInfo)> {
   constexpr static std::size_t size = 0xe0;
-  constexpr static std::size_t addrs = 0x5fd93f0;
+  constexpr static std::size_t addrs = 0x5fc065c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Reflection::CustomAttributeNamedArgument>(), { "get_MemberInfo", {}, {} })));
@@ -108,7 +108,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Reflection::CustomAttributeNamedArgument::*)(::System::Object*)>(&::System::Reflection::CustomAttributeNamedArgument::Equals)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x5fd94d0;
+  constexpr static std::size_t addrs = 0x5fc073c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -121,7 +121,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Reflection::CustomAttributeNamedArgument::*)()>(&::System::Reflection::CustomAttributeNamedArgument::GetHashCode)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x5fd954c;
+  constexpr static std::size_t addrs = 0x5fc07b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -135,7 +135,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::System::Reflection::CustomAttributeNamedArgument, ::System::Reflection::CustomAttributeNamedArgument)>(
     &::System::Reflection::CustomAttributeNamedArgument::op_Equality)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x5fd95b8;
+  constexpr static std::size_t addrs = 0x5fc0824;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -151,7 +151,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::System::Reflection::CustomAttributeNamedArgument, ::System::Reflection::CustomAttributeNamedArgument)>(
     &::System::Reflection::CustomAttributeNamedArgument::op_Inequality)> {
   constexpr static std::size_t size = 0x88;
-  constexpr static std::size_t addrs = 0x5fd9634;
+  constexpr static std::size_t addrs = 0x5fc08a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -166,7 +166,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::Reflection::CustomAttributeNamedArgument::*)()>(&::System::Reflection::CustomAttributeNamedArgument::ToString)> {
   constexpr static std::size_t size = 0x330;
-  constexpr static std::size_t addrs = 0x5fd96bc;
+  constexpr static std::size_t addrs = 0x5fc0928;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

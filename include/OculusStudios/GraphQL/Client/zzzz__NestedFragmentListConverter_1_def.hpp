@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/GraphQL/Client/NestedFragmentListConverter_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/zzzz__JsonConverter_def.hpp"
@@ -65,7 +65,7 @@ public:
   NestedFragmentListConverter_1(NestedFragmentListConverter_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21120 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21118 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

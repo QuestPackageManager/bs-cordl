@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/IInspector.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 CORDL_MODULE_EXPORT(IInspector)
@@ -38,7 +38,7 @@ public:
   IInspector(IInspector const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18944 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18942 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

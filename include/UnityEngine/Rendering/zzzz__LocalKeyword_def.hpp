@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/LocalKeyword.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__LocalKeywordSpace_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(LocalKeyword)
@@ -51,63 +51,63 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::Rendering::LocalKeyword>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::Rendering::LocalKeyword>*();
 
-  /// @brief Method Equals, addr 0x6fc91a8, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6fb042c, size 0x8c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* o);
 
-  /// @brief Method Equals, addr 0x6fc9234, size 0x2c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6fb04b8, size 0x2c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::Rendering::LocalKeyword rhs);
 
   /// [FreeFunction("ShaderScripting::GetKeywordCount")]
-  /// @brief Method GetComputeShaderKeywordCount, addr 0x6fc8b84, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetComputeShaderKeywordCount, addr 0x6fafe08, size 0x80, virtual false, abstract: false, final false
   static inline uint32_t GetComputeShaderKeywordCount(::UnityEngine::ComputeShader* shader);
 
-  /// @brief Method GetComputeShaderKeywordCount_Injected, addr 0x6fc8c04, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetComputeShaderKeywordCount_Injected, addr 0x6fafe88, size 0x3c, virtual false, abstract: false, final false
   static inline uint32_t GetComputeShaderKeywordCount_Injected(::System::IntPtr shader);
 
   /// [FreeFunction("ShaderScripting::GetKeywordIndex")]
-  /// @brief Method GetComputeShaderKeywordIndex, addr 0x6fc8c40, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method GetComputeShaderKeywordIndex, addr 0x6fafec4, size 0x174, virtual false, abstract: false, final false
   static inline uint32_t GetComputeShaderKeywordIndex(::UnityEngine::ComputeShader* shader, ::StringW keyword);
 
-  /// @brief Method GetComputeShaderKeywordIndex_Injected, addr 0x6fc8db4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetComputeShaderKeywordIndex_Injected, addr 0x6fb0038, size 0x44, virtual false, abstract: false, final false
   static inline uint32_t GetComputeShaderKeywordIndex_Injected(::System::IntPtr shader, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> keyword);
 
-  /// @brief Method GetHashCode, addr 0x6fc926c, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6fb04f0, size 0x10, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// [FreeFunction("ShaderScripting::GetKeywordCount")]
-  /// @brief Method GetShaderKeywordCount, addr 0x6fc8910, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetShaderKeywordCount, addr 0x6fafb94, size 0x80, virtual false, abstract: false, final false
   static inline uint32_t GetShaderKeywordCount(::UnityEngine::Shader* shader);
 
-  /// @brief Method GetShaderKeywordCount_Injected, addr 0x6fc8990, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetShaderKeywordCount_Injected, addr 0x6fafc14, size 0x3c, virtual false, abstract: false, final false
   static inline uint32_t GetShaderKeywordCount_Injected(::System::IntPtr shader);
 
   /// [FreeFunction("ShaderScripting::GetKeywordIndex")]
-  /// @brief Method GetShaderKeywordIndex, addr 0x6fc89cc, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method GetShaderKeywordIndex, addr 0x6fafc50, size 0x174, virtual false, abstract: false, final false
   static inline uint32_t GetShaderKeywordIndex(::UnityEngine::Shader* shader, ::StringW keyword);
 
-  /// @brief Method GetShaderKeywordIndex_Injected, addr 0x6fc8b40, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetShaderKeywordIndex_Injected, addr 0x6fafdc4, size 0x44, virtual false, abstract: false, final false
   static inline uint32_t GetShaderKeywordIndex_Injected(::System::IntPtr shader, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> keyword);
 
   /// [FreeFunction("keywords::IsKeywordOverridable")]
-  /// @brief Method IsOverridable, addr 0x6fc8898, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method IsOverridable, addr 0x6fafb1c, size 0x3c, virtual false, abstract: false, final false
   static inline bool IsOverridable(::UnityEngine::Rendering::LocalKeyword kw);
 
-  /// @brief Method IsOverridable_Injected, addr 0x6fc88d4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method IsOverridable_Injected, addr 0x6fafb58, size 0x3c, virtual false, abstract: false, final false
   static inline bool IsOverridable_Injected(::by_ref<::UnityEngine::Rendering::LocalKeyword const> kw);
 
-  /// @brief Method ToString, addr 0x6fc91a0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6fb0424, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6fc8ff8, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fb027c, size 0x1a8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ComputeShader* shader, ::StringW name);
 
-  /// @brief Method .ctor, addr 0x6fc8e50, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fb00d4, size 0x1a8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Shader* shader, ::StringW name);
 
-  /// @brief Method get_isOverridable, addr 0x6fc8e00, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_isOverridable, addr 0x6fb0084, size 0x50, virtual false, abstract: false, final false
   inline bool get_isOverridable();
 
-  /// @brief Method get_name, addr 0x6fc8df8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x6fb007c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::Rendering::LocalKeyword>"
@@ -122,7 +122,7 @@ public:
   constexpr LocalKeyword(::UnityEngine::Rendering::LocalKeywordSpace m_SpaceInfo, ::StringW m_Name, uint32_t m_Index) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10505 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10503 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

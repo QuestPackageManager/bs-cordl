@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/SyntaxTreeNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(SyntaxTreeNode)
 namespace System::Xml::Schema {
 class BitSet;
@@ -44,13 +44,13 @@ public:
 
   static inline ::System::Xml::Schema::SyntaxTreeNode* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6783b9c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x676ae14, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_IsNullable, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline bool get_IsNullable();
 
-  /// @brief Method get_IsRangeNode, addr 0x6783b94, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsRangeNode, addr 0x676ae0c, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsRangeNode();
 
 protected:
@@ -68,7 +68,7 @@ public:
   SyntaxTreeNode(SyntaxTreeNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11561 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11559 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

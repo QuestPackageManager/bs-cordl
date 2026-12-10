@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLeaderboardPanelItem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MultiplayerLeaderboardPanelItem)
 namespace TMPro {
@@ -72,7 +72,7 @@ public:
 
   static inline ::GlobalNamespace::MultiplayerLeaderboardPanelItem* New_ctor();
 
-  /// @brief Method SetData, addr 0x5e038e8, size 0x2c8, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x5deaa58, size 0x2c8, virtual false, abstract: false, final false
   inline void SetData(int32_t position, ::StringW playerName, int32_t score, bool failed, int32_t numberOfPlayers);
 
   constexpr ::UnityW<::UnityEngine::UI::Image> const& __cordl_internal_get__backgroundImage() const;
@@ -153,10 +153,10 @@ public:
 
   constexpr void __cordl_internal_set__scoreText(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5e03bb4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dead24, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method set_hide, addr 0x5e03684, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_hide, addr 0x5dea7f4, size 0x2c, virtual false, abstract: false, final false
   inline void set_hide(bool value);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/X9/X9FieldElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
@@ -45,7 +45,7 @@ public:
   /// @brief [Obsolete("Will be removed")]
   static inline ::Org::BouncyCastle::Asn1::X9::X9FieldElement* New_ctor(::Org::BouncyCastle::Math::BigInteger* p, ::Org::BouncyCastle::Asn1::Asn1OctetString* s);
 
-  /// @brief Method ToAsn1Object, addr 0x392facc, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x391a2e4, size 0xb0, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Math::EC::ECFieldElement* const& __cordl_internal_get_f() const;
@@ -54,18 +54,18 @@ public:
 
   constexpr void __cordl_internal_set_f(::Org::BouncyCastle::Math::EC::ECFieldElement* value);
 
-  /// @brief Method .ctor, addr 0x392e5b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3918dcc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Math::EC::ECFieldElement* f);
 
   /// [Obsolete("Will be removed")]
-  /// @brief Method .ctor, addr 0x392f9d4, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x391a1ec, size 0xf0, virtual false, abstract: false, final false
   inline void _ctor(int32_t m, int32_t k1, int32_t k2, int32_t k3, ::Org::BouncyCastle::Asn1::Asn1OctetString* s);
 
   /// [Obsolete("Will be removed")]
-  /// @brief Method .ctor, addr 0x392f900, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x391a118, size 0xd4, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Math::BigInteger* p, ::Org::BouncyCastle::Asn1::Asn1OctetString* s);
 
-  /// @brief Method get_Value, addr 0x392fac4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x391a2dc, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECFieldElement* get_Value();
 
 protected:

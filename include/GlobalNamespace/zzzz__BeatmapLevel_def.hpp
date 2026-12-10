@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapLevel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapCharacteristic_def.hpp"
@@ -8,8 +8,8 @@ CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__GameplayType_def.hpp"
 #include "GlobalNamespace/zzzz__PlayerSensitivityFlag_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BeatmapLevel)
@@ -126,42 +126,42 @@ public:
   static inline ::GlobalNamespace::BeatmapLevel___c* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <CollectCharacteristics>b__34_1, addr 0x39d45a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <CollectCharacteristics>b__34_1, addr 0x39bedc0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapCharacteristic _CollectCharacteristics_b__34_1(/* [TupleElementNames(new[] { "gameplayType", "characteristic", "difficulty" })] */ ::System::ValueTuple_3<
                                                                                   ::GlobalNamespace::GameplayType, ::GlobalNamespace::BeatmapCharacteristic, ::GlobalNamespace::BeatmapDifficulty>
                                                                                       entry);
 
-  /// @brief Method <CollectCharacteristics>b__34_2, addr 0x39d45b0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <CollectCharacteristics>b__34_2, addr 0x39bedc8, size 0x58, virtual false, abstract: false, final false
   inline int32_t _CollectCharacteristics_b__34_2(::GlobalNamespace::BeatmapCharacteristic entry);
 
   /// [NullableContext(0)]
-  /// @brief Method <GetBeatmapKeys>b__23_0, addr 0x39d4530, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetBeatmapKeys>b__23_0, addr 0x39bed48, size 0x8, virtual false, abstract: false, final false
   inline int32_t _GetBeatmapKeys_b__23_0(/* [TupleElementNames(new[] { "gameplayType", "characteristic", "difficulty" })] */ ::System::ValueTuple_3<
                                          ::GlobalNamespace::GameplayType, ::GlobalNamespace::BeatmapCharacteristic, ::GlobalNamespace::BeatmapDifficulty>
                                              entry);
 
   /// [NullableContext(0)]
-  /// @brief Method <GetBeatmapKeys>b__23_1, addr 0x39d4538, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <GetBeatmapKeys>b__23_1, addr 0x39bed50, size 0x58, virtual false, abstract: false, final false
   inline int32_t _GetBeatmapKeys_b__23_1(/* [TupleElementNames(new[] { "gameplayType", "characteristic", "difficulty" })] */ ::System::ValueTuple_3<
                                          ::GlobalNamespace::GameplayType, ::GlobalNamespace::BeatmapCharacteristic, ::GlobalNamespace::BeatmapDifficulty>
                                              entry);
 
   /// [NullableContext(0)]
-  /// @brief Method <GetBeatmapKeys>b__23_2, addr 0x39d4590, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetBeatmapKeys>b__23_2, addr 0x39beda8, size 0x8, virtual false, abstract: false, final false
   inline int32_t _GetBeatmapKeys_b__23_2(/* [TupleElementNames(new[] { "gameplayType", "characteristic", "difficulty" })] */ ::System::ValueTuple_3<
                                          ::GlobalNamespace::GameplayType, ::GlobalNamespace::BeatmapCharacteristic, ::GlobalNamespace::BeatmapDifficulty>
                                              entry);
 
   /// [NullableContext(0)]
-  /// @brief Method <GetDifficulties>b__29_1, addr 0x39d4598, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetDifficulties>b__29_1, addr 0x39bedb0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapDifficulty _GetDifficulties_b__29_1(/* [TupleElementNames(new[] { "gameplayType", "characteristic", "difficulty" })] */ ::System::ValueTuple_3<
                                                                        ::GlobalNamespace::GameplayType, ::GlobalNamespace::BeatmapCharacteristic, ::GlobalNamespace::BeatmapDifficulty>
                                                                            entry);
 
-  /// @brief Method <GetDifficulties>b__29_2, addr 0x39d45a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetDifficulties>b__29_2, addr 0x39bedb8, size 0x8, virtual false, abstract: false, final false
   inline int32_t _GetDifficulties_b__29_2(::GlobalNamespace::BeatmapDifficulty difficulty);
 
-  /// @brief Method .ctor, addr 0x39d452c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39bed44, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::BeatmapLevel___c* getStaticF___9();
@@ -223,7 +223,7 @@ public:
   BeatmapLevel___c(BeatmapLevel___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14417 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14415 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -248,7 +248,7 @@ public:
   static inline ::GlobalNamespace::BeatmapLevel___c__DisplayClass29_0* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <GetDifficulties>b__0, addr 0x39d4608, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method <GetDifficulties>b__0, addr 0x39bee20, size 0x28, virtual false, abstract: false, final false
   inline bool _GetDifficulties_b__0(/* [TupleElementNames(new[] { "gameplayType", "characteristic", "difficulty" })] */ ::System::ValueTuple_3<
                                     ::GlobalNamespace::GameplayType, ::GlobalNamespace::BeatmapCharacteristic, ::GlobalNamespace::BeatmapDifficulty>
                                         entry);
@@ -265,7 +265,7 @@ public:
 
   constexpr void __cordl_internal_set_gameplayType(::GlobalNamespace::GameplayType value);
 
-  /// @brief Method .ctor, addr 0x39d4200, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39bea18, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -283,7 +283,7 @@ public:
   BeatmapLevel___c__DisplayClass29_0(BeatmapLevel___c__DisplayClass29_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14418 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14416 };
 
   /// @brief Field gameplayType, offset: 0x10, size: 0x4, def value: None
   ::GlobalNamespace::GameplayType ___gameplayType;
@@ -315,7 +315,7 @@ public:
   static inline ::GlobalNamespace::BeatmapLevel___c__DisplayClass34_0* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <CollectCharacteristics>b__0, addr 0x39d4630, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <CollectCharacteristics>b__0, addr 0x39bee48, size 0x10, virtual false, abstract: false, final false
   inline bool _CollectCharacteristics_b__0(/* [TupleElementNames(new[] { "gameplayType", "characteristic", "difficulty" })] */ ::System::ValueTuple_3<
                                            ::GlobalNamespace::GameplayType, ::GlobalNamespace::BeatmapCharacteristic, ::GlobalNamespace::BeatmapDifficulty>
                                                entry);
@@ -326,7 +326,7 @@ public:
 
   constexpr void __cordl_internal_set_gameplayType(::GlobalNamespace::GameplayType value);
 
-  /// @brief Method .ctor, addr 0x39d44bc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39becd4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -344,7 +344,7 @@ public:
   BeatmapLevel___c__DisplayClass34_0(BeatmapLevel___c__DisplayClass34_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14419 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14417 };
 
   /// @brief Field gameplayType, offset: 0x10, size: 0x4, def value: None
   ::GlobalNamespace::GameplayType ___gameplayType;
@@ -438,47 +438,47 @@ public:
   /// @brief Field version, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_version, put = __cordl_internal_set_version)) int32_t version;
 
-  /// @brief Method AddBeatmapBasicData, addr 0x39d4328, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method AddBeatmapBasicData, addr 0x39beb40, size 0xb0, virtual false, abstract: false, final false
   inline void AddBeatmapBasicData(::GlobalNamespace::GameplayType gameplayType, ::GlobalNamespace::BeatmapCharacteristic characteristic, ::GlobalNamespace::BeatmapDifficulty difficulty,
                                   ::GlobalNamespace::BeatmapBasicData* beatmapBasicData);
 
-  /// @brief Method CollectCharacteristics, addr 0x39d3bfc, size 0x320, virtual false, abstract: false, final false
+  /// @brief Method CollectCharacteristics, addr 0x39be414, size 0x320, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::BeatmapCharacteristic> CollectCharacteristics(::GlobalNamespace::GameplayType gameplayType);
 
-  /// @brief Method GetBeatmapKeys, addr 0x39d365c, size 0x36c, virtual false, abstract: false, final false
+  /// @brief Method GetBeatmapKeys, addr 0x39bde74, size 0x36c, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::BeatmapKey>* GetBeatmapKeys();
 
-  /// @brief Method GetCharacteristics, addr 0x39d3b9c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetCharacteristics, addr 0x39be3b4, size 0x60, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::BeatmapCharacteristic> GetCharacteristics(::GlobalNamespace::GameplayType gameplayType);
 
   /// [NullableContext(2)]
-  /// @brief Method GetColorScheme, addr 0x39d3a40, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetColorScheme, addr 0x39be258, size 0x18, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ColorScheme* GetColorScheme(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey);
 
-  /// @brief Method GetDifficulties, addr 0x39d3f1c, size 0x2e4, virtual false, abstract: false, final false
+  /// @brief Method GetDifficulties, addr 0x39be734, size 0x2e4, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::BeatmapDifficulty>* GetDifficulties(::GlobalNamespace::GameplayType gameplayType,
                                                                                                               ::GlobalNamespace::BeatmapCharacteristic characteristic);
 
   /// [NullableContext(2)]
-  /// @brief Method GetDifficultyBeatmapData, addr 0x39d39c8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetDifficultyBeatmapData, addr 0x39be1e0, size 0x78, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapBasicData* GetDifficultyBeatmapData(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey);
 
   /// [NullableContext(2)]
-  /// @brief Method GetDifficultyBeatmapData, addr 0x39d4204, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method GetDifficultyBeatmapData, addr 0x39bea1c, size 0x88, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapBasicData* GetDifficultyBeatmapData(::GlobalNamespace::GameplayType gameplayType, ::GlobalNamespace::BeatmapCharacteristic characteristic,
                                                                        ::GlobalNamespace::BeatmapDifficulty difficulty);
 
-  /// @brief Method GetEnvironmentName, addr 0x39c4d5c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetEnvironmentName, addr 0x39af574, size 0x84, virtual false, abstract: false, final false
   inline ::GlobalNamespace::EnvironmentName GetEnvironmentName(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey);
 
-  /// @brief Method GetEnvironmentName, addr 0x39d428c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method GetEnvironmentName, addr 0x39beaa4, size 0x9c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::EnvironmentName GetEnvironmentName(::GlobalNamespace::GameplayType gameplayType, ::GlobalNamespace::BeatmapCharacteristic characteristic,
                                                                ::GlobalNamespace::BeatmapDifficulty difficulty);
 
-  /// @brief Method HasGameplayType, addr 0x39d3a58, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method HasGameplayType, addr 0x39be270, size 0x144, virtual false, abstract: false, final false
   inline bool HasGameplayType(::GlobalNamespace::GameplayType gameplayType);
 
-  /// @brief Method InvalidateCaches, addr 0x39d43d8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method InvalidateCaches, addr 0x39bebf0, size 0x4c, virtual false, abstract: false, final false
   inline void InvalidateCaches();
 
   static inline ::GlobalNamespace::BeatmapLevel*
@@ -488,12 +488,12 @@ public:
            ::System::Collections::Generic::Dictionary_2<::System::ValueTuple_3<::GlobalNamespace::GameplayType, ::GlobalNamespace::BeatmapCharacteristic, ::GlobalNamespace::BeatmapDifficulty>,
                                                         ::GlobalNamespace::BeatmapBasicData*>* beatmapBasicData);
 
-  /// @brief Method RemoveBeatmapBasicData, addr 0x39d4424, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method RemoveBeatmapBasicData, addr 0x39bec3c, size 0x98, virtual false, abstract: false, final false
   inline void RemoveBeatmapBasicData(::GlobalNamespace::GameplayType gameplayType, ::GlobalNamespace::BeatmapCharacteristic characteristic, ::GlobalNamespace::BeatmapDifficulty difficulty);
 
   /// [NullableContext(0)]
   /// [CompilerGenerated]
-  /// @brief Method <GetBeatmapKeys>b__23_3, addr 0x39d44c0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <GetBeatmapKeys>b__23_3, addr 0x39becd8, size 0x18, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapKey _GetBeatmapKeys_b__23_3(/* [TupleElementNames(new[] { "gameplayType", "characteristic", "difficulty" })] */ ::System::ValueTuple_3<
                                                                ::GlobalNamespace::GameplayType, ::GlobalNamespace::BeatmapCharacteristic, ::GlobalNamespace::BeatmapDifficulty>
                                                                    entry);
@@ -618,7 +618,7 @@ public:
 
   constexpr void __cordl_internal_set_version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x39d34ac, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39bdcc4, size 0x1b0, virtual false, abstract: false, final false
   inline void
   _ctor(int32_t version, bool hasPrecalculatedData, ::StringW levelID, ::StringW songName, ::StringW songSubName, ::StringW songAuthorName, ::ArrayW<::StringW> allMappers,
         ::ArrayW<::StringW> allLighters, float_t beatsPerMinute, float_t integratedLufs, float_t songTimeOffset, float_t previewStartTime, float_t previewDuration, float_t songDuration,
@@ -626,7 +626,7 @@ public:
         ::System::Collections::Generic::Dictionary_2<::System::ValueTuple_3<::GlobalNamespace::GameplayType, ::GlobalNamespace::BeatmapCharacteristic, ::GlobalNamespace::BeatmapDifficulty>,
                                                      ::GlobalNamespace::BeatmapBasicData*>* beatmapBasicData);
 
-  /// @brief Method get_gameplayTypeBeatmapBasicData, addr 0x39d34a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_gameplayTypeBeatmapBasicData, addr 0x39bdcbc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyDictionary_2<::System::ValueTuple_3<::GlobalNamespace::GameplayType, ::GlobalNamespace::BeatmapCharacteristic, ::GlobalNamespace::BeatmapDifficulty>,
                                                                ::GlobalNamespace::BeatmapBasicData*>*
   get_gameplayTypeBeatmapBasicData();
@@ -646,7 +646,7 @@ public:
   BeatmapLevel(BeatmapLevel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14420 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14418 };
 
   /// @brief Field kInvalidVersion offset 0xffffffff size 0x4
   static constexpr int32_t kInvalidVersion{ static_cast<int32_t>(0xffffffff) };

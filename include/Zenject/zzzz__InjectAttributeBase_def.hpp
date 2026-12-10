@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/InjectAttributeBase.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/Internal/zzzz__PreserveAttribute_def.hpp"
@@ -61,31 +61,31 @@ public:
 
   constexpr void __cordl_internal_set__Source_k__BackingField(::Zenject::InjectSources value);
 
-  /// @brief Method .ctor, addr 0x7318604, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72ff88c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Id, addr 0x73185e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Id, addr 0x72ff86c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Id();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Optional, addr 0x73185d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Optional, addr 0x72ff85c, size 0x8, virtual false, abstract: false, final false
   inline bool get_Optional();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Source, addr 0x73185f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Source, addr 0x72ff87c, size 0x8, virtual false, abstract: false, final false
   inline ::Zenject::InjectSources get_Source();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Id, addr 0x73185ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Id, addr 0x72ff874, size 0x8, virtual false, abstract: false, final false
   inline void set_Id(::System::Object* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Optional, addr 0x73185dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Optional, addr 0x72ff864, size 0x8, virtual false, abstract: false, final false
   inline void set_Optional(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Source, addr 0x73185fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Source, addr 0x72ff884, size 0x8, virtual false, abstract: false, final false
   inline void set_Source(::Zenject::InjectSources value);
 
 protected:
@@ -103,7 +103,7 @@ public:
   InjectAttributeBase(InjectAttributeBase const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23456 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23372 };
 
   /// [CompilerGenerated]
   /// @brief Field <Optional>k__BackingField, offset: 0x10, size: 0x1, def value: None

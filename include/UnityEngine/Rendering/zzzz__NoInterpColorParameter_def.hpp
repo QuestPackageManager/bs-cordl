@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/NoInterpColorParameter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__VolumeParameter_1_def.hpp"
@@ -55,10 +55,10 @@ public:
 
   constexpr void __cordl_internal_set_showEyeDropper(bool value);
 
-  /// @brief Method .ctor, addr 0x6c290b8, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c10330, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Color value, bool hdr, bool showAlpha, bool showEyeDropper, bool overrideState);
 
-  /// @brief Method .ctor, addr 0x6c2902c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c102a4, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Color value, bool overrideState);
 
 protected:
@@ -76,7 +76,7 @@ public:
   NoInterpColorParameter(NoInterpColorParameter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9244 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9242 };
 
   /// @brief Field hdr, offset: 0x24, size: 0x1, def value: None
   bool ___hdr;

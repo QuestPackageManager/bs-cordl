@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/HtmlAttributeValueAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(HtmlAttributeValueAttribute)
 // Forward declare root types
 namespace JetBrains::Annotations {
@@ -35,15 +35,15 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7319028, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x73002b0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(/* [NotNull] */ ::StringW name);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x7319030, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x73002b8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Name, addr 0x7319038, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x73002c0, size 0x8, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
 protected:
@@ -61,7 +61,7 @@ public:
   HtmlAttributeValueAttribute(HtmlAttributeValueAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23529 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23445 };
 
   /// [CompilerGenerated]
   /// @brief Field <Name>k__BackingField, offset: 0x10, size: 0x8, def value: None

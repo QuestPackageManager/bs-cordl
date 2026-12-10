@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/JointMotor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -27,22 +27,22 @@ public:
 
   __declspec(property(get = get_targetVelocity, put = set_targetVelocity)) float_t targetVelocity;
 
-  /// @brief Method get_force, addr 0x701bdd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_force, addr 0x7003054, size 0x8, virtual false, abstract: false, final false
   inline float_t get_force();
 
-  /// @brief Method get_freeSpin, addr 0x701bde0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_freeSpin, addr 0x7003064, size 0x10, virtual false, abstract: false, final false
   inline bool get_freeSpin();
 
-  /// @brief Method get_targetVelocity, addr 0x701bdc0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_targetVelocity, addr 0x7003044, size 0x8, virtual false, abstract: false, final false
   inline float_t get_targetVelocity();
 
-  /// @brief Method set_force, addr 0x701bdd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_force, addr 0x700305c, size 0x8, virtual false, abstract: false, final false
   inline void set_force(float_t value);
 
-  /// @brief Method set_freeSpin, addr 0x701bdf0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_freeSpin, addr 0x7003074, size 0xc, virtual false, abstract: false, final false
   inline void set_freeSpin(bool value);
 
-  /// @brief Method set_targetVelocity, addr 0x701bdc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_targetVelocity, addr 0x700304c, size 0x8, virtual false, abstract: false, final false
   inline void set_targetVelocity(float_t value);
 
   // Ctor Parameters []
@@ -54,7 +54,7 @@ public:
   constexpr JointMotor(float_t m_TargetVelocity, float_t m_Force, int32_t m_FreeSpin) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19070 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19068 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };

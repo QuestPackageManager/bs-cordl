@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/IntegrationInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__IntegrationLimits_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(IntegrationInfo)
@@ -118,7 +118,7 @@ public:
   static ::UnityEngine::IntegrationInfo_SupportedUnityFeatures const VehicleSupport;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19114 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19112 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -152,7 +152,7 @@ public:
   constexpr IntegrationInfo__m_Desc_e__FixedBuffer(uint8_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19115 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19113 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xdc };
@@ -190,7 +190,7 @@ public:
   constexpr IntegrationInfo__m_IntegrationVersion_e__FixedBuffer(uint16_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19116 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19114 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x6 };
@@ -228,7 +228,7 @@ public:
   constexpr IntegrationInfo__m_Name_e__FixedBuffer(uint8_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19117 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19115 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -266,7 +266,7 @@ public:
   constexpr IntegrationInfo__m_SdkVersion_e__FixedBuffer(uint16_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19118 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19116 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x6 };
@@ -392,41 +392,41 @@ public:
 
   constexpr void __cordl_internal_set_m_SdkVersion(::UnityEngine::IntegrationInfo__m_SdkVersion_e__FixedBuffer value);
 
-  /// @brief Method get_description, addr 0x703c798, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_description, addr 0x7023a1c, size 0x58, virtual false, abstract: false, final false
   inline ::StringW get_description();
 
   /// [IsReadOnly]
-  /// @brief Method get_id, addr 0x703c738, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_id, addr 0x70239bc, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_id();
 
-  /// @brief Method get_isExperimental, addr 0x703c838, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_isExperimental, addr 0x7023abc, size 0x10, virtual false, abstract: false, final false
   inline bool get_isExperimental();
 
-  /// @brief Method get_isFallback, addr 0x703c820, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_isFallback, addr 0x7023aa4, size 0x18, virtual false, abstract: false, final false
   inline bool get_isFallback();
 
-  /// @brief Method get_limit, addr 0x703c848, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_limit, addr 0x7023acc, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::IntegrationLimits get_limit();
 
-  /// @brief Method get_majorVersion, addr 0x703c808, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_majorVersion, addr 0x7023a8c, size 0x8, virtual false, abstract: false, final false
   inline uint16_t get_majorVersion();
 
-  /// @brief Method get_minorVersion, addr 0x703c810, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_minorVersion, addr 0x7023a94, size 0x8, virtual false, abstract: false, final false
   inline uint16_t get_minorVersion();
 
-  /// @brief Method get_name, addr 0x703c740, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x70239c4, size 0x58, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
-  /// @brief Method get_patchVersion, addr 0x703c818, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_patchVersion, addr 0x7023a9c, size 0x8, virtual false, abstract: false, final false
   inline uint16_t get_patchVersion();
 
-  /// @brief Method get_sDKMajorVersion, addr 0x703c7f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sDKMajorVersion, addr 0x7023a74, size 0x8, virtual false, abstract: false, final false
   inline uint16_t get_sDKMajorVersion();
 
-  /// @brief Method get_sDKMinorVersion, addr 0x703c7f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sDKMinorVersion, addr 0x7023a7c, size 0x8, virtual false, abstract: false, final false
   inline uint16_t get_sDKMinorVersion();
 
-  /// @brief Method get_sDKPatchVersion, addr 0x703c800, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sDKPatchVersion, addr 0x7023a84, size 0x8, virtual false, abstract: false, final false
   inline uint16_t get_sDKPatchVersion();
 
   // Ctor Parameters []
@@ -557,7 +557,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19119 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19117 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x138 };

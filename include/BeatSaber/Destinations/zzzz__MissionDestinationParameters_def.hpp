@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Destinations/MissionDestinationParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/Destinations/zzzz__SimpleMissionObjective_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(MissionDestinationParameters)
 namespace BeatSaber::Destinations {
 class SimpleMissionObjective;
@@ -37,7 +37,7 @@ public:
 
   constexpr void __cordl_internal_set_objectives(::ArrayW<::BeatSaber::Destinations::SimpleMissionObjective*> value);
 
-  /// @brief Method .ctor, addr 0x352ac8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351e494, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::BeatSaber::Destinations::SimpleMissionObjective*> objectives);
 
 protected:
@@ -55,7 +55,7 @@ public:
   MissionDestinationParameters(MissionDestinationParameters const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23925 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23841 };
 
   /// @brief Field objectives, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::BeatSaber::Destinations::SimpleMissionObjective*> ___objectives;

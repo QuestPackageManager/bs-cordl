@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapSelectionView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -36,7 +36,7 @@ public:
 
   static inline ::GlobalNamespace::BeatmapSelectionView* New_ctor();
 
-  /// @brief Method SetBeatmap, addr 0x5dc10a8, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method SetBeatmap, addr 0x5da8218, size 0xfc, virtual true, abstract: false, final false
   inline void SetBeatmap(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey);
 
   constexpr ::UnityW<::GlobalNamespace::LevelBar> const& __cordl_internal_get__levelBar() const;
@@ -51,7 +51,7 @@ public:
 
   constexpr void __cordl_internal_set__noLevelText(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5dc11a4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5da8314, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -69,7 +69,7 @@ public:
   BeatmapSelectionView(BeatmapSelectionView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7127 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7125 };
 
   /// [SerializeField]
   /// @brief Field _levelBar, offset: 0x20, size: 0x8, def value: None

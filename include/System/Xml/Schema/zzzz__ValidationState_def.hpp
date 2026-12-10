@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/ValidationState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__BitSet_def.hpp"
@@ -9,8 +9,8 @@ CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaContentProcessing_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlSchemaValidity_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ValidationState)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -204,7 +204,7 @@ public:
 
   constexpr void __cordl_internal_set_Validity(::System::Xml::Schema::XmlSchemaValidity value);
 
-  /// @brief Method .ctor, addr 0x6683fe8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x666b260, size 0x54, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -222,7 +222,7 @@ public:
   ValidationState(ValidationState const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11695 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11693 };
 
   /// @brief Field IsNill, offset: 0x10, size: 0x1, def value: None
   bool ___IsNill;

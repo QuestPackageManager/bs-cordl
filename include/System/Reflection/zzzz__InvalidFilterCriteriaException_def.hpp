@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/InvalidFilterCriteriaException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__ApplicationException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InvalidFilterCriteriaException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -37,16 +37,16 @@ public:
 
   static inline ::System::Reflection::InvalidFilterCriteriaException* New_ctor(::StringW message, ::System::Exception* inner);
 
-  /// @brief Method .ctor, addr 0x5fd3890, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbaafc, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fd3940, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbabac, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x5fd38f4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbab60, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x5fd391c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbab88, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* inner);
 
 protected:

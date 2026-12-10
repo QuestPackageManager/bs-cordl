@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/ExceptionServices/ExceptionDispatchInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,17 +35,17 @@ public:
   /// @brief Field m_stackTrace, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_m_stackTrace, put = __cordl_internal_set_m_stackTrace)) ::System::Object* m_stackTrace;
 
-  /// @brief Method Capture, addr 0x5fc4240, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method Capture, addr 0x5fab4ac, size 0xbc, virtual false, abstract: false, final false
   static inline ::System::Runtime::ExceptionServices::ExceptionDispatchInfo* Capture(::System::Exception* source);
 
   static inline ::System::Runtime::ExceptionServices::ExceptionDispatchInfo* New_ctor(::System::Exception* exception);
 
   /// [StackTraceHidden]
-  /// @brief Method Throw, addr 0x5fc4304, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Throw, addr 0x5fab570, size 0x44, virtual false, abstract: false, final false
   inline void Throw();
 
   /// [StackTraceHidden]
-  /// @brief Method Throw, addr 0x5fc4348, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Throw, addr 0x5fab5b4, size 0x14, virtual false, abstract: false, final false
   static inline void Throw(::System::Exception* source);
 
   constexpr ::System::Exception* const& __cordl_internal_get_m_Exception() const;
@@ -60,13 +60,13 @@ public:
 
   constexpr void __cordl_internal_set_m_stackTrace(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x5fc411c, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fab388, size 0x11c, virtual false, abstract: false, final false
   inline void _ctor(::System::Exception* exception);
 
-  /// @brief Method get_BinaryStackTraceArray, addr 0x5fc4238, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BinaryStackTraceArray, addr 0x5fab4a4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_BinaryStackTraceArray();
 
-  /// @brief Method get_SourceException, addr 0x5fc42fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SourceException, addr 0x5fab568, size 0x8, virtual false, abstract: false, final false
   inline ::System::Exception* get_SourceException();
 
 protected:

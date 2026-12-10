@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "HMUI/TextSlider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UI/zzzz__Selectable_def.hpp"
 #include "UnityEngine/zzzz__DrivenRectTransformTracker_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextSlider)
@@ -131,63 +131,63 @@ public:
   /// @brief Convert operator to "::UnityEngine::UI::ICanvasElement"
   constexpr operator ::UnityEngine::UI::ICanvasElement*() noexcept;
 
-  /// @brief Method GraphicUpdateComplete, addr 0x5cce2ec, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method GraphicUpdateComplete, addr 0x5cb5f0c, size 0x4, virtual true, abstract: false, final false
   inline void GraphicUpdateComplete();
 
-  /// @brief Method LayoutComplete, addr 0x5cce2e8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method LayoutComplete, addr 0x5cb5f08, size 0x4, virtual true, abstract: false, final false
   inline void LayoutComplete();
 
-  /// @brief Method MayDrag, addr 0x5cce5f4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method MayDrag, addr 0x5cb6214, size 0x64, virtual false, abstract: false, final false
   inline bool MayDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
   static inline ::HMUI::TextSlider* New_ctor();
 
-  /// @brief Method OnBeginDrag, addr 0x5cce658, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method OnBeginDrag, addr 0x5cb6278, size 0x98, virtual true, abstract: false, final false
   inline void OnBeginDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnDisable, addr 0x5cce340, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5cb5f60, size 0x8, virtual true, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnDrag, addr 0x5cce6f0, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method OnDrag, addr 0x5cb6310, size 0xa8, virtual true, abstract: false, final false
   inline void OnDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnEnable, addr 0x5cce300, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5cb5f20, size 0x40, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnInitializePotentialDrag, addr 0x5cce848, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method OnInitializePotentialDrag, addr 0x5cb6468, size 0x14, virtual true, abstract: false, final false
   inline void OnInitializePotentialDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnPointerDown, addr 0x5cce798, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method OnPointerDown, addr 0x5cb63b8, size 0xb0, virtual true, abstract: false, final false
   inline void OnPointerDown(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnRectTransformDimensionsChange, addr 0x5cce348, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method OnRectTransformDimensionsChange, addr 0x5cb5f68, size 0x38, virtual true, abstract: false, final false
   inline void OnRectTransformDimensionsChange();
 
-  /// @brief Method Rebuild, addr 0x5cce2e4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Rebuild, addr 0x5cb5f04, size 0x4, virtual true, abstract: false, final false
   inline void Rebuild(::UnityEngine::UI::CanvasUpdate executing);
 
-  /// @brief Method Refresh, addr 0x5cce2f0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Refresh, addr 0x5cb5f10, size 0x10, virtual false, abstract: false, final false
   inline void Refresh();
 
-  /// @brief Method SetNormalizedValue, addr 0x5ccd2dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetNormalizedValue, addr 0x5cb4efc, size 0x8, virtual false, abstract: false, final false
   inline void SetNormalizedValue(float_t input);
 
-  /// @brief Method SetNormalizedValue, addr 0x5cce24c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method SetNormalizedValue, addr 0x5cb5e6c, size 0x98, virtual false, abstract: false, final false
   inline void SetNormalizedValue(float_t input, bool sendCallback);
 
-  /// @brief Method TextForNormalizedValue, addr 0x5cce85c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method TextForNormalizedValue, addr 0x5cb647c, size 0x1c, virtual true, abstract: false, final false
   inline ::StringW TextForNormalizedValue(float_t normalizedValue);
 
-  /// @brief Method UnityEngine.UI.ICanvasElement.get_transform, addr 0x5cce878, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UI.ICanvasElement.get_transform, addr 0x5cb6498, size 0x8, virtual true, abstract: false, final true
   inline ::UnityW<::UnityEngine::Transform> UnityEngine_UI_ICanvasElement_get_transform();
 
-  /// @brief Method UpdateCachedReferences, addr 0x5ccdf58, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method UpdateCachedReferences, addr 0x5cb5b78, size 0x148, virtual false, abstract: false, final false
   inline void UpdateCachedReferences();
 
-  /// @brief Method UpdateDrag, addr 0x5cce380, size 0x274, virtual false, abstract: false, final false
+  /// @brief Method UpdateDrag, addr 0x5cb5fa0, size 0x274, virtual false, abstract: false, final false
   inline void UpdateDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method UpdateVisuals, addr 0x5ccc200, size 0x33c, virtual true, abstract: false, final false
+  /// @brief Method UpdateVisuals, addr 0x5cb3e20, size 0x33c, virtual true, abstract: false, final false
   inline void UpdateVisuals();
 
   constexpr ::UnityW<::UnityEngine::RectTransform> const& __cordl_internal_get__containerRect() const;
@@ -262,29 +262,29 @@ public:
 
   constexpr void __cordl_internal_set_normalizedValueDidChangeEvent(::System::Action_2<::UnityW<::HMUI::TextSlider>, float_t>* value);
 
-  /// @brief Method .ctor, addr 0x5ccc950, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cb4570, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_normalizedValueDidChangeEvent, addr 0x5ccbe34, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_normalizedValueDidChangeEvent, addr 0x5cb3a54, size 0xc0, virtual false, abstract: false, final false
   inline void add_normalizedValueDidChangeEvent(::System::Action_2<::UnityW<::HMUI::TextSlider>, float_t>* value);
 
-  /// @brief Method get_handleRect, addr 0x5ccdeb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_handleRect, addr 0x5cb5ad4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::RectTransform> get_handleRect();
 
-  /// @brief Method get_handleSize, addr 0x5cce0a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_handleSize, addr 0x5cb5cc0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_handleSize();
 
-  /// @brief Method get_normalizedValue, addr 0x5ccc53c, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_normalizedValue, addr 0x5cb415c, size 0xa8, virtual false, abstract: false, final false
   inline float_t get_normalizedValue();
 
-  /// @brief Method get_numberOfSteps, addr 0x5cce244, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numberOfSteps, addr 0x5cb5e64, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_numberOfSteps();
 
-  /// @brief Method get_separatorSize, addr 0x5cce1b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_separatorSize, addr 0x5cb5dd8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_separatorSize();
 
-  /// @brief Method get_valueSize, addr 0x5cce12c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_valueSize, addr 0x5cb5d4c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_valueSize();
 
   /// @brief Convert to "::UnityEngine::EventSystems::IBeginDragHandler"
@@ -303,31 +303,31 @@ public:
   constexpr ::UnityEngine::UI::ICanvasElement* i___UnityEngine__UI__ICanvasElement() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_normalizedValueDidChangeEvent, addr 0x5ccbf74, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_normalizedValueDidChangeEvent, addr 0x5cb3b94, size 0xc0, virtual false, abstract: false, final false
   inline void remove_normalizedValueDidChangeEvent(::System::Action_2<::UnityW<::HMUI::TextSlider>, float_t>* value);
 
-  /// @brief Method set_handleColor, addr 0x5ccc5e4, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method set_handleColor, addr 0x5cb4204, size 0xc8, virtual false, abstract: false, final false
   inline void set_handleColor(::UnityEngine::Color value);
 
-  /// @brief Method set_handleRect, addr 0x5ccdebc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method set_handleRect, addr 0x5cb5adc, size 0x9c, virtual false, abstract: false, final false
   inline void set_handleRect(::UnityEngine::RectTransform* value);
 
-  /// @brief Method set_handleSize, addr 0x5cce0a8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method set_handleSize, addr 0x5cb5cc8, size 0x84, virtual false, abstract: false, final false
   inline void set_handleSize(float_t value);
 
-  /// @brief Method set_normalizedValue, addr 0x5cccd64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_normalizedValue, addr 0x5cb4984, size 0x8, virtual false, abstract: false, final false
   inline void set_normalizedValue(float_t value);
 
-  /// @brief Method set_numberOfSteps, addr 0x5ccbda0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method set_numberOfSteps, addr 0x5cb39c0, size 0x94, virtual false, abstract: false, final false
   inline void set_numberOfSteps(int32_t value);
 
-  /// @brief Method set_separatorSize, addr 0x5cce1c0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method set_separatorSize, addr 0x5cb5de0, size 0x84, virtual false, abstract: false, final false
   inline void set_separatorSize(float_t value);
 
-  /// @brief Method set_valueSize, addr 0x5cce134, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method set_valueSize, addr 0x5cb5d54, size 0x84, virtual false, abstract: false, final false
   inline void set_valueSize(float_t value);
 
-  /// @brief Method set_valueTextColor, addr 0x5ccc6ac, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_valueTextColor, addr 0x5cb42cc, size 0x20, virtual false, abstract: false, final false
   inline void set_valueTextColor(::UnityEngine::Color value);
 
 protected:
@@ -345,7 +345,7 @@ public:
   TextSlider(TextSlider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19660 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19658 };
 
   /// [SerializeField]
   /// @brief Field _valueText, offset: 0x100, size: 0x8, def value: None

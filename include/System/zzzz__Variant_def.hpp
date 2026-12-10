@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Variant.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__BRECORD_def.hpp"
@@ -83,7 +83,7 @@ public:
   /// @brief Field wReserved3, offset 0x6, size 0x2
   __declspec(property(get = __cordl_internal_get_wReserved3, put = __cordl_internal_set_wReserved3)) uint16_t wReserved3;
 
-  /// @brief Method Clear, addr 0x60f7480, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x60de6ec, size 0x70, virtual false, abstract: false, final false
   inline void Clear();
 
   constexpr ::System::BRECORD const& __cordl_internal_get_bRecord() const;

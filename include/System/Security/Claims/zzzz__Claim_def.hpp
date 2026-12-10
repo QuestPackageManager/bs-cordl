@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Claims/Claim.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Claim)
 namespace System::Collections::Generic {
@@ -72,7 +72,7 @@ public:
   /// @brief Field m_valueType, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_m_valueType, put = __cordl_internal_set_m_valueType)) ::StringW m_valueType;
 
-  /// @brief Method Clone, addr 0x5f6cdf8, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method Clone, addr 0x5f54064, size 0x6c, virtual true, abstract: false, final false
   inline ::System::Security::Claims::Claim* Clone(::System::Security::Claims::ClaimsIdentity* identity);
 
   static inline ::System::Security::Claims::Claim* New_ctor(::System::Security::Claims::Claim* other, ::System::Security::Claims::ClaimsIdentity* subject);
@@ -84,10 +84,10 @@ public:
                                                             ::System::Security::Claims::ClaimsIdentity* subject, ::StringW propertyKey, ::StringW propertyValue);
 
   /// [OnDeserialized]
-  /// @brief Method OnDeserializedMethod, addr 0x5f6cd88, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method OnDeserializedMethod, addr 0x5f53ff4, size 0x50, virtual false, abstract: false, final false
   inline void OnDeserializedMethod(::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method ToString, addr 0x5f6ce64, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5f540d0, size 0xb4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::StringW const& __cordl_internal_get_m_issuer() const;
@@ -144,29 +144,29 @@ public:
 
   constexpr void __cordl_internal_set_m_valueType(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f6ca78, size 0x310, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f53ce4, size 0x310, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Claims::Claim* other, ::System::Security::Claims::ClaimsIdentity* subject);
 
-  /// @brief Method .ctor, addr 0x5f67e88, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f4f0f4, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW type, ::StringW value, ::StringW valueType, ::StringW issuer, ::StringW originalIssuer, ::System::Security::Claims::ClaimsIdentity* subject);
 
-  /// @brief Method .ctor, addr 0x5f6c70c, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f53978, size 0x220, virtual false, abstract: false, final false
   inline void _ctor(::StringW type, ::StringW value, ::StringW valueType, ::StringW issuer, ::StringW originalIssuer, ::System::Security::Claims::ClaimsIdentity* subject, ::StringW propertyKey,
                     ::StringW propertyValue);
 
-  /// @brief Method get_Properties, addr 0x5f6c92c, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method get_Properties, addr 0x5f53b98, size 0x14c, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IDictionary_2<::StringW, ::StringW>* get_Properties();
 
-  /// @brief Method get_Subject, addr 0x5f6cdd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Subject, addr 0x5f54044, size 0x8, virtual false, abstract: false, final false
   inline ::System::Security::Claims::ClaimsIdentity* get_Subject();
 
-  /// @brief Method get_Type, addr 0x5f6cde8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Type, addr 0x5f54054, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Type();
 
-  /// @brief Method get_Value, addr 0x5f6cdf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x5f5405c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Value();
 
-  /// @brief Method set_Subject, addr 0x5f6cde0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Subject, addr 0x5f5404c, size 0x8, virtual false, abstract: false, final false
   inline void set_Subject(::System::Security::Claims::ClaimsIdentity* value);
 
 protected:

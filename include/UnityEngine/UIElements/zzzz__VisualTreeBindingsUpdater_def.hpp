@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/VisualTreeBindingsUpdater.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Profiling/zzzz__ProfilerMarker_def.hpp"
 #include "UnityEngine/UIElements/zzzz__BaseVisualTreeHierarchyTrackerUpdater_def.hpp"
 #include "UnityEngine/zzzz__PropertyName_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(VisualTreeBindingsUpdater)
 namespace System::Collections::Generic {
@@ -107,48 +107,48 @@ public:
   __declspec(property(get = __cordl_internal_get_updatedBindings,
                       put = __cordl_internal_set_updatedBindings)) ::System::Collections::Generic::List_1<::UnityEngine::UIElements::IBinding*>* updatedBindings;
 
-  /// @brief Method CurrentTime, addr 0x70ccec0, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method CurrentTime, addr 0x70b4144, size 0x40, virtual false, abstract: false, final false
   inline int64_t CurrentTime();
 
-  /// @brief Method Dispose, addr 0x70cdbd4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x70b4e58, size 0x4, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method GetAdditionalBinding, addr 0x70cc994, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetAdditionalBinding, addr 0x70b3c18, size 0x90, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::IBinding* GetAdditionalBinding(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method GetBindingObjectFromElement, addr 0x70cc854, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method GetBindingObjectFromElement, addr 0x70b3ad8, size 0x140, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::IBinding* GetBindingObjectFromElement(::UnityEngine::UIElements::VisualElement* ve);
 
   static inline ::UnityEngine::UIElements::VisualTreeBindingsUpdater* New_ctor();
 
-  /// @brief Method OnHierarchyChange, addr 0x70ccea8, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method OnHierarchyChange, addr 0x70b412c, size 0x18, virtual true, abstract: false, final false
   inline void OnHierarchyChange(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::HierarchyChangeType type);
 
-  /// @brief Method OnVersionChanged, addr 0x70ccd9c, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method OnVersionChanged, addr 0x70b4020, size 0x10c, virtual true, abstract: false, final false
   inline void OnVersionChanged(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::VersionChangeType versionChangeType);
 
-  /// @brief Method PerformTrackingOperations, addr 0x70ccfc4, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method PerformTrackingOperations, addr 0x70b4248, size 0x204, virtual false, abstract: false, final false
   inline void PerformTrackingOperations();
 
-  /// @brief Method ShouldProcessBindings, addr 0x70ccf00, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method ShouldProcessBindings, addr 0x70b4184, size 0xc4, virtual false, abstract: false, final false
   inline bool ShouldProcessBindings(int64_t startTime);
 
-  /// @brief Method StartTracking, addr 0x70cca24, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method StartTracking, addr 0x70b3ca8, size 0x9c, virtual false, abstract: false, final false
   inline void StartTracking(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method StartTrackingRecursive, addr 0x70ccb64, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method StartTrackingRecursive, addr 0x70b3de8, size 0x128, virtual false, abstract: false, final false
   inline void StartTrackingRecursive(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method StopTracking, addr 0x70ccac0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method StopTracking, addr 0x70b3d44, size 0x9c, virtual false, abstract: false, final false
   inline void StopTracking(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method StopTrackingRecursive, addr 0x70ccc8c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method StopTrackingRecursive, addr 0x70b3f10, size 0x110, virtual false, abstract: false, final false
   inline void StopTrackingRecursive(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method Update, addr 0x70cd1c8, size 0x5b0, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x70b444c, size 0x5b0, virtual true, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateBindings, addr 0x70cd778, size 0x45c, virtual false, abstract: false, final false
+  /// @brief Method UpdateBindings, addr 0x70b49fc, size 0x45c, virtual false, abstract: false, final false
   inline void UpdateBindings();
 
   constexpr ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* const& __cordl_internal_get__temporaryObjectCache_k__BackingField() const;
@@ -193,7 +193,7 @@ public:
 
   constexpr void __cordl_internal_set_updatedBindings(::System::Collections::Generic::List_1<::UnityEngine::UIElements::IBinding*>* value);
 
-  /// @brief Method .ctor, addr 0x70cdbd8, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70b4e5c, size 0x17c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline bool getStaticF__disableBindingsThrottling_k__BackingField();
@@ -213,14 +213,14 @@ public:
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_s_ProfilerMarker();
 
   /// [CompilerGenerated]
-  /// @brief Method get_disableBindingsThrottling, addr 0x70cc7f8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_disableBindingsThrottling, addr 0x70b3a7c, size 0x5c, virtual false, abstract: false, final false
   static inline bool get_disableBindingsThrottling();
 
-  /// @brief Method get_profilerMarker, addr 0x70cc79c, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method get_profilerMarker, addr 0x70b3a20, size 0x5c, virtual true, abstract: false, final false
   inline ::Unity::Profiling::ProfilerMarker get_profilerMarker();
 
   /// [CompilerGenerated]
-  /// @brief Method get_temporaryObjectCache, addr 0x70ccb5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_temporaryObjectCache, addr 0x70b3de0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* get_temporaryObjectCache();
 
   static inline void setStaticF__disableBindingsThrottling_k__BackingField(bool value);

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/ArrayUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IComparable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ArrayUtility)
@@ -66,16 +66,16 @@ namespace UnityEngine::ProBuilder {
 struct CORDL_TYPE ArrayUtility_SearchRange {
 public:
   // Declarations
-  /// @brief Method Center, addr 0x6afb9f4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Center, addr 0x6ae2c6c, size 0x18, virtual false, abstract: false, final false
   inline int32_t Center();
 
-  /// @brief Method ToString, addr 0x6afba0c, size 0x158, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6ae2c84, size 0x158, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method Valid, addr 0x6afb9e0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Valid, addr 0x6ae2c58, size 0x14, virtual false, abstract: false, final false
   inline bool Valid();
 
-  /// @brief Method .ctor, addr 0x6afb9d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ae2c50, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t begin, int32_t end);
 
   // Ctor Parameters []
@@ -86,7 +86,7 @@ public:
   constexpr ArrayUtility_SearchRange(int32_t begin, int32_t end) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17266 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17264 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -154,7 +154,7 @@ public:
   ArrayUtility___c__23_1(ArrayUtility___c__23_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17267 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17265 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -211,7 +211,7 @@ public:
   ArrayUtility___c__DisplayClass21_0_2(ArrayUtility___c__DisplayClass21_0_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17268 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17266 };
 
   /// @brief Field knownKeys, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::HashSet_1<TKey>* ___knownKeys;
@@ -345,7 +345,7 @@ public:
   ArrayUtility(ArrayUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17269 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17267 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UIToolkitUtilities/GenericDropdownMenu.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GenericDropdownMenu)
 namespace System {
 template <typename T> class Action_1;
@@ -41,24 +41,24 @@ public:
   /// @brief Field _dropdownMenu, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__dropdownMenu, put = __cordl_internal_set__dropdownMenu)) ::UnityEngine::UIElements::GenericDropdownMenu* _dropdownMenu;
 
-  /// @brief Method AddDisabledItem, addr 0x70a9dc4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method AddDisabledItem, addr 0x7091048, size 0x20, virtual false, abstract: false, final false
   inline void AddDisabledItem(::StringW itemName, bool isChecked);
 
-  /// @brief Method AddItem, addr 0x70a9d84, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method AddItem, addr 0x7091008, size 0x20, virtual false, abstract: false, final false
   inline void AddItem(::StringW itemName, bool isChecked, ::System::Action* action);
 
-  /// @brief Method AddItem, addr 0x70a9da4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method AddItem, addr 0x7091028, size 0x20, virtual false, abstract: false, final false
   inline void AddItem(::StringW itemName, bool isChecked, ::System::Action_1<::System::Object*>* action, ::System::Object* data);
 
-  /// @brief Method AddSeparator, addr 0x70a9de4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method AddSeparator, addr 0x7091068, size 0x1c, virtual false, abstract: false, final false
   inline void AddSeparator(::StringW path);
 
-  /// @brief Method DropDown, addr 0x70a9e00, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method DropDown, addr 0x7091084, size 0x28, virtual false, abstract: false, final false
   inline void DropDown(::UnityEngine::Rect position, ::UnityEngine::UIElements::VisualElement* targetElement, bool anchored);
 
   static inline ::BGLib::UIToolkitUtilities::GenericDropdownMenu* New_ctor();
 
-  /// @brief Method UpdateItem, addr 0x70a9e28, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method UpdateItem, addr 0x70910ac, size 0x1c, virtual false, abstract: false, final false
   inline void UpdateItem(::StringW itemName, bool isChecked);
 
   constexpr ::UnityEngine::UIElements::GenericDropdownMenu* const& __cordl_internal_get__dropdownMenu() const;
@@ -67,7 +67,7 @@ public:
 
   constexpr void __cordl_internal_set__dropdownMenu(::UnityEngine::UIElements::GenericDropdownMenu* value);
 
-  /// @brief Method .ctor, addr 0x70a9d28, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7090fac, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -85,7 +85,7 @@ public:
   GenericDropdownMenu(GenericDropdownMenu const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17933 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17931 };
 
   /// @brief Field _dropdownMenu, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::UIElements::GenericDropdownMenu* ____dropdownMenu;

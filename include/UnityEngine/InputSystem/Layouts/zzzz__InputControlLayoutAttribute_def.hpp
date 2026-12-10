@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Layouts/InputControlLayoutAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
 #include "System/zzzz__Nullable_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InputControlLayoutAttribute)
 namespace System {
 class Type;
@@ -150,91 +150,91 @@ public:
 
   constexpr void __cordl_internal_set_updateBeforeRenderInternal(::System::Nullable_1<bool> value);
 
-  /// @brief Method .ctor, addr 0x6a32218, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a19490, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_canRunInBackground, addr 0x6a32078, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_canRunInBackground, addr 0x6a192f0, size 0x54, virtual false, abstract: false, final false
   inline bool get_canRunInBackground();
 
   /// [CompilerGenerated]
-  /// @brief Method get_commonUsages, addr 0x6a32048, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_commonUsages, addr 0x6a192c0, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> get_commonUsages();
 
   /// [CompilerGenerated]
-  /// @brief Method get_description, addr 0x6a321f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_description, addr 0x6a19470, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_description();
 
   /// [CompilerGenerated]
-  /// @brief Method get_displayName, addr 0x6a321e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_displayName, addr 0x6a19460, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_displayName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_hideInUI, addr 0x6a32208, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hideInUI, addr 0x6a19480, size 0x8, virtual false, abstract: false, final false
   inline bool get_hideInUI();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isGenericTypeOfDevice, addr 0x6a321d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isGenericTypeOfDevice, addr 0x6a19450, size 0x8, virtual false, abstract: false, final false
   inline bool get_isGenericTypeOfDevice();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isNoisy, addr 0x6a32068, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isNoisy, addr 0x6a192e0, size 0x8, virtual false, abstract: false, final false
   inline bool get_isNoisy();
 
   /// [CompilerGenerated]
-  /// @brief Method get_stateFormat, addr 0x6a32038, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_stateFormat, addr 0x6a192b0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_stateFormat();
 
   /// [CompilerGenerated]
-  /// @brief Method get_stateType, addr 0x6a32028, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_stateType, addr 0x6a192a0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_stateType();
 
-  /// @brief Method get_updateBeforeRender, addr 0x6a32128, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_updateBeforeRender, addr 0x6a193a0, size 0x54, virtual false, abstract: false, final false
   inline bool get_updateBeforeRender();
 
   /// [CompilerGenerated]
-  /// @brief Method get_variants, addr 0x6a32058, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_variants, addr 0x6a192d0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_variants();
 
-  /// @brief Method set_canRunInBackground, addr 0x6a320cc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_canRunInBackground, addr 0x6a19344, size 0x5c, virtual false, abstract: false, final false
   inline void set_canRunInBackground(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_commonUsages, addr 0x6a32050, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_commonUsages, addr 0x6a192c8, size 0x8, virtual false, abstract: false, final false
   inline void set_commonUsages(::ArrayW<::StringW> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_description, addr 0x6a32200, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_description, addr 0x6a19478, size 0x8, virtual false, abstract: false, final false
   inline void set_description(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_displayName, addr 0x6a321f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_displayName, addr 0x6a19468, size 0x8, virtual false, abstract: false, final false
   inline void set_displayName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_hideInUI, addr 0x6a32210, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_hideInUI, addr 0x6a19488, size 0x8, virtual false, abstract: false, final false
   inline void set_hideInUI(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isGenericTypeOfDevice, addr 0x6a321e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isGenericTypeOfDevice, addr 0x6a19458, size 0x8, virtual false, abstract: false, final false
   inline void set_isGenericTypeOfDevice(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isNoisy, addr 0x6a32070, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isNoisy, addr 0x6a192e8, size 0x8, virtual false, abstract: false, final false
   inline void set_isNoisy(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_stateFormat, addr 0x6a32040, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_stateFormat, addr 0x6a192b8, size 0x8, virtual false, abstract: false, final false
   inline void set_stateFormat(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_stateType, addr 0x6a32030, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_stateType, addr 0x6a192a8, size 0x8, virtual false, abstract: false, final false
   inline void set_stateType(::System::Type* value);
 
-  /// @brief Method set_updateBeforeRender, addr 0x6a3217c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_updateBeforeRender, addr 0x6a193f4, size 0x5c, virtual false, abstract: false, final false
   inline void set_updateBeforeRender(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_variants, addr 0x6a32060, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_variants, addr 0x6a192d8, size 0x8, virtual false, abstract: false, final false
   inline void set_variants(::StringW value);
 
 protected:
@@ -252,7 +252,7 @@ public:
   InputControlLayoutAttribute(InputControlLayoutAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11082 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11080 };
 
   /// [CompilerGenerated]
   /// @brief Field <stateType>k__BackingField, offset: 0x10, size: 0x8, def value: None

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ObstacleController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ObstacleControllerBase_def.hpp"
@@ -12,7 +12,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
 #include "Zenject/zzzz__MonoMemoryPool_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ObstacleController)
@@ -157,7 +157,7 @@ public:
 
   static inline ::GlobalNamespace::ObstacleController_Pool* New_ctor();
 
-  /// @brief Method OnCreated, addr 0x5dcbc74, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method OnCreated, addr 0x5db2de4, size 0x98, virtual true, abstract: false, final false
   inline void OnCreated(::GlobalNamespace::ObstacleController* item);
 
   constexpr ::GlobalNamespace::SettingsManager* const& __cordl_internal_get__settingsManager() const;
@@ -166,7 +166,7 @@ public:
 
   constexpr void __cordl_internal_set__settingsManager(::GlobalNamespace::SettingsManager* value);
 
-  /// @brief Method .ctor, addr 0x5dcbd0c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5db2e7c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -231,26 +231,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x5dcbd54, size 0xe0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5db2ec4, size 0xe0, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::ObstacleController__DissolveCoroutine_d__66* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5dcbe50, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5db2fc0, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5dcbe58, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5db2fc8, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5dcbe90, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5db3000, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x5dcbd50, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x5db2ec0, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -278,7 +278,7 @@ public:
   constexpr void __cordl_internal_set_duration(float_t value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x5dcbd48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5db2eb8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -465,37 +465,37 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IBeatmapObjectController"
   constexpr operator ::GlobalNamespace::IBeatmapObjectController*() noexcept;
 
-  /// @brief Method Dissolve, addr 0x5d2a72c, size 0x34, virtual true, abstract: false, final true
+  /// @brief Method Dissolve, addr 0x5d1234c, size 0x34, virtual true, abstract: false, final true
   inline void Dissolve(float_t duration);
 
   /// [IteratorStateMachine(typeof(ObstacleController::<DissolveCoroutine>d__66))]
-  /// @brief Method DissolveCoroutine, addr 0x5d2a6c8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method DissolveCoroutine, addr 0x5d122e8, size 0x64, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* DissolveCoroutine(float_t duration);
 
-  /// @brief Method GetObstacleLength, addr 0x5d2a58c, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method GetObstacleLength, addr 0x5d121ac, size 0x13c, virtual false, abstract: false, final false
   inline float_t GetObstacleLength();
 
-  /// @brief Method GetPosForTime, addr 0x5d2a2f8, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method GetPosForTime, addr 0x5d11f18, size 0x294, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 GetPosForTime(float_t time);
 
-  /// @brief Method Hide, addr 0x5d17b34, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method Hide, addr 0x5cff754, size 0x64, virtual true, abstract: false, final true
   inline void Hide(bool hide);
 
-  /// @brief Method Init, addr 0x5d29d44, size 0x4a0, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x5d11964, size 0x4a0, virtual true, abstract: false, final false
   inline void Init(::GlobalNamespace::ObstacleData* obstacleData, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::ObstacleSpawnData const> obstacleSpawnData);
 
-  /// @brief Method InitGraphics, addr 0x5d2a1e4, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method InitGraphics, addr 0x5d11e04, size 0x110, virtual false, abstract: false, final false
   inline void InitGraphics(::BeatSaber::Settings::Settings settings);
 
-  /// @brief Method ManualUpdate, addr 0x5d1731c, size 0x818, virtual false, abstract: false, final false
+  /// @brief Method ManualUpdate, addr 0x5cfef3c, size 0x818, virtual false, abstract: false, final false
   inline void ManualUpdate();
 
   static inline ::GlobalNamespace::ObstacleController* New_ctor();
 
-  /// @brief Method Pause, addr 0x5d2a760, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Pause, addr 0x5d12380, size 0x10, virtual true, abstract: false, final true
   inline void Pause(bool pause);
 
-  /// @brief Method Update, addr 0x5d2a2f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d11f14, size 0x4, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::GlobalNamespace::IAudioTimeSource* const& __cordl_internal_get__audioTimeSyncController() const;
@@ -684,74 +684,74 @@ public:
 
   constexpr void __cordl_internal_set_passedThreeQuartersOfJumpDurationEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
-  /// @brief Method .ctor, addr 0x5d2a770, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d12390, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didDissolveEvent, addr 0x5d189d8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didDissolveEvent, addr 0x5d005f8, size 0xc0, virtual false, abstract: false, final false
   inline void add_didDissolveEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didUpdateProgress, addr 0x5d29b7c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didUpdateProgress, addr 0x5d1179c, size 0xc0, virtual false, abstract: false, final false
   inline void add_didUpdateProgress(::System::Action_2<::UnityW<::GlobalNamespace::ObstacleController>, float_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_finishedMovementEvent, addr 0x5d18798, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_finishedMovementEvent, addr 0x5d003b8, size 0xc0, virtual false, abstract: false, final false
   inline void add_finishedMovementEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_passedAvoidedMarkEvent, addr 0x5d18918, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_passedAvoidedMarkEvent, addr 0x5d00538, size 0xc0, virtual false, abstract: false, final false
   inline void add_passedAvoidedMarkEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_passedThreeQuartersOfJumpDurationEvent, addr 0x5d18858, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_passedThreeQuartersOfJumpDurationEvent, addr 0x5d00478, size 0xc0, virtual false, abstract: false, final false
   inline void add_passedThreeQuartersOfJumpDurationEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
-  /// @brief Method get_bounds, addr 0x5d29cfc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_bounds, addr 0x5d1191c, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::Bounds get_bounds();
 
-  /// @brief Method get_color, addr 0x5d29d38, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_color, addr 0x5d11958, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_color();
 
-  /// @brief Method get_hasPassedAvoidedMark, addr 0x5d29d18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hasPassedAvoidedMark, addr 0x5d11938, size 0x8, virtual false, abstract: false, final false
   inline bool get_hasPassedAvoidedMark();
 
-  /// @brief Method get_height, addr 0x5d29d28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_height, addr 0x5d11948, size 0x8, virtual false, abstract: false, final false
   inline float_t get_height();
 
-  /// @brief Method get_length, addr 0x5d29d30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_length, addr 0x5d11950, size 0x8, virtual false, abstract: false, final false
   inline float_t get_length();
 
-  /// @brief Method get_manualUvOffset, addr 0x5d29a78, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_manualUvOffset, addr 0x5d11698, size 0xa4, virtual false, abstract: false, final false
   inline float_t get_manualUvOffset();
 
-  /// @brief Method get_obstacleData, addr 0x5d29d10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_obstacleData, addr 0x5d11930, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ObstacleData* get_obstacleData();
 
-  /// @brief Method get_width, addr 0x5d29d20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_width, addr 0x5d11940, size 0x8, virtual false, abstract: false, final false
   inline float_t get_width();
 
   /// @brief Convert to "::GlobalNamespace::IBeatmapObjectController"
   constexpr ::GlobalNamespace::IBeatmapObjectController* i___GlobalNamespace__IBeatmapObjectController() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didDissolveEvent, addr 0x5d18e2c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didDissolveEvent, addr 0x5d00a4c, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didDissolveEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didUpdateProgress, addr 0x5d29c3c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didUpdateProgress, addr 0x5d1185c, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didUpdateProgress(::System::Action_2<::UnityW<::GlobalNamespace::ObstacleController>, float_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_finishedMovementEvent, addr 0x5d18bec, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_finishedMovementEvent, addr 0x5d0080c, size 0xc0, virtual false, abstract: false, final false
   inline void remove_finishedMovementEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_passedAvoidedMarkEvent, addr 0x5d18d6c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_passedAvoidedMarkEvent, addr 0x5d0098c, size 0xc0, virtual false, abstract: false, final false
   inline void remove_passedAvoidedMarkEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_passedThreeQuartersOfJumpDurationEvent, addr 0x5d18cac, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_passedThreeQuartersOfJumpDurationEvent, addr 0x5d008cc, size 0xc0, virtual false, abstract: false, final false
   inline void remove_passedThreeQuartersOfJumpDurationEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
 protected:

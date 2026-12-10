@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CrashInfoViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -33,7 +33,7 @@ public:
 
   static inline ::GlobalNamespace::CrashInfoViewController* New_ctor();
 
-  /// @brief Method Start, addr 0x5e71aa4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e58d10, size 0x7c, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::GlobalNamespace::CrashManagerSO> const& __cordl_internal_get__crashManager() const;
@@ -48,7 +48,7 @@ public:
 
   constexpr void __cordl_internal_set__text(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5e71b20, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e58d8c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

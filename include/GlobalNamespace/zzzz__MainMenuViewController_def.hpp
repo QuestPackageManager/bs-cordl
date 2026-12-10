@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MainMenuViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
@@ -110,7 +110,7 @@ public:
   static ::GlobalNamespace::MainMenuViewController_MenuButton const SoloFreePlay;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7082 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7080 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -180,56 +180,56 @@ public:
   __declspec(property(get = __cordl_internal_get_promoButtonWasPressedEvent,
                       put = __cordl_internal_set_promoButtonWasPressedEvent)) ::System::Action_1<::GlobalNamespace::DlcPromoPanelModel_PromoInfo*>* promoButtonWasPressedEvent;
 
-  /// @brief Method DidActivate, addr 0x5db2a38, size 0x7b8, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5d99bb4, size 0x7b8, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method DidDeactivate, addr 0x5db32c4, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method DidDeactivate, addr 0x5d9a440, size 0xe4, virtual true, abstract: false, final false
   inline void DidDeactivate(bool removedFromHierarchy, bool screenSystemDisabling);
 
-  /// @brief Method HandleMainMenuPromoChanged, addr 0x5db31f0, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method HandleMainMenuPromoChanged, addr 0x5d9a36c, size 0xd4, virtual false, abstract: false, final false
   inline void HandleMainMenuPromoChanged();
 
-  /// @brief Method HandleMenuButton, addr 0x5db3418, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method HandleMenuButton, addr 0x5d9a594, size 0x1f8, virtual false, abstract: false, final false
   inline void HandleMenuButton(::GlobalNamespace::MainMenuViewController_MenuButton menuButton);
 
   static inline ::GlobalNamespace::MainMenuViewController* New_ctor();
 
-  /// @brief Method PackPromoButtonWasPressed, addr 0x5db33c0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method PackPromoButtonWasPressed, addr 0x5d9a53c, size 0x58, virtual false, abstract: false, final false
   inline void PackPromoButtonWasPressed();
 
-  /// @brief Method Update, addr 0x5db33a8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d9a524, size 0x18, virtual false, abstract: false, final false
   inline void Update();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__19_0, addr 0x5db3614, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__19_0, addr 0x5d9a790, size 0x8, virtual false, abstract: false, final false
   inline void _DidActivate_b__19_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__19_1, addr 0x5db361c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__19_1, addr 0x5d9a798, size 0x8, virtual false, abstract: false, final false
   inline void _DidActivate_b__19_1();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__19_2, addr 0x5db3624, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__19_2, addr 0x5d9a7a0, size 0x8, virtual false, abstract: false, final false
   inline void _DidActivate_b__19_2();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__19_3, addr 0x5db362c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__19_3, addr 0x5d9a7a8, size 0x8, virtual false, abstract: false, final false
   inline void _DidActivate_b__19_3();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__19_4, addr 0x5db3634, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__19_4, addr 0x5d9a7b0, size 0x8, virtual false, abstract: false, final false
   inline void _DidActivate_b__19_4();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__19_5, addr 0x5db363c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__19_5, addr 0x5d9a7b8, size 0x8, virtual false, abstract: false, final false
   inline void _DidActivate_b__19_5();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__19_6, addr 0x5db3644, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__19_6, addr 0x5d9a7c0, size 0x8, virtual false, abstract: false, final false
   inline void _DidActivate_b__19_6();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__19_7, addr 0x5db364c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__19_7, addr 0x5d9a7c8, size 0x8, virtual false, abstract: false, final false
   inline void _DidActivate_b__19_7();
 
   constexpr ::GlobalNamespace::IAnalyticsModel* const& __cordl_internal_get__analyticsModel() const;
@@ -316,23 +316,23 @@ public:
 
   constexpr void __cordl_internal_set_promoButtonWasPressedEvent(::System::Action_1<::GlobalNamespace::DlcPromoPanelModel_PromoInfo*>* value);
 
-  /// @brief Method .ctor, addr 0x5db3610, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d9a78c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didFinishEvent, addr 0x5db2738, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didFinishEvent, addr 0x5d998b4, size 0xc0, virtual false, abstract: false, final false
   inline void add_didFinishEvent(::System::Action_2<::UnityW<::GlobalNamespace::MainMenuViewController>, ::GlobalNamespace::MainMenuViewController_MenuButton>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_promoButtonWasPressedEvent, addr 0x5db28b8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_promoButtonWasPressedEvent, addr 0x5d99a34, size 0xc0, virtual false, abstract: false, final false
   inline void add_promoButtonWasPressedEvent(::System::Action_1<::GlobalNamespace::DlcPromoPanelModel_PromoInfo*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didFinishEvent, addr 0x5db27f8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didFinishEvent, addr 0x5d99974, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didFinishEvent(::System::Action_2<::UnityW<::GlobalNamespace::MainMenuViewController>, ::GlobalNamespace::MainMenuViewController_MenuButton>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_promoButtonWasPressedEvent, addr 0x5db2978, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_promoButtonWasPressedEvent, addr 0x5d99af4, size 0xc0, virtual false, abstract: false, final false
   inline void remove_promoButtonWasPressedEvent(::System::Action_1<::GlobalNamespace::DlcPromoPanelModel_PromoInfo*>* value);
 
 protected:
@@ -350,7 +350,7 @@ public:
   MainMenuViewController(MainMenuViewController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7083 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7081 };
 
   /// [SerializeField]
   /// @brief Field _soloButton, offset: 0x78, size: 0x8, def value: None

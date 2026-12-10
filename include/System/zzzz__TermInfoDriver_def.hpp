@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/TermInfoDriver.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__ConsoleColor_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TermInfoDriver)
 namespace System::Collections {
@@ -191,93 +191,93 @@ public:
   /// @brief Convert operator to "::System::IConsoleDriver"
   constexpr operator ::System::IConsoleDriver*() noexcept;
 
-  /// @brief Method AddStringMapping, addr 0x60f3790, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method AddStringMapping, addr 0x60da9fc, size 0x4c, virtual false, abstract: false, final false
   inline void AddStringMapping(::System::TermInfoStrings s);
 
-  /// @brief Method AddToBuffer, addr 0x60f0c74, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method AddToBuffer, addr 0x60d7ee0, size 0xf0, virtual false, abstract: false, final false
   inline void AddToBuffer(int32_t b);
 
-  /// @brief Method AdjustBuffer, addr 0x60f0e88, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method AdjustBuffer, addr 0x60d80f4, size 0x14, virtual false, abstract: false, final false
   inline void AdjustBuffer();
 
-  /// @brief Method CheckWindowDimensions, addr 0x60f0d64, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method CheckWindowDimensions, addr 0x60d7fd0, size 0x124, virtual false, abstract: false, final false
   inline void CheckWindowDimensions();
 
-  /// @brief Method CreateKeyInfoFromInt, addr 0x60f0a34, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method CreateKeyInfoFromInt, addr 0x60d7ca0, size 0x188, virtual false, abstract: false, final false
   inline ::System::ConsoleKeyInfo CreateKeyInfoFromInt(int32_t n, bool alt);
 
-  /// @brief Method CreateKeyMap, addr 0x60f21c0, size 0x1554, virtual false, abstract: false, final false
+  /// @brief Method CreateKeyMap, addr 0x60d942c, size 0x1554, virtual false, abstract: false, final false
   inline void CreateKeyMap();
 
-  /// @brief Method Echo, addr 0x60f1a50, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Echo, addr 0x60d8cbc, size 0x54, virtual false, abstract: false, final false
   inline void Echo(::System::ConsoleKeyInfo key);
 
-  /// @brief Method EchoFlush, addr 0x60f1aa4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method EchoFlush, addr 0x60d8d10, size 0x34, virtual false, abstract: false, final false
   inline void EchoFlush();
 
-  /// @brief Method GetCursorPosition, addr 0x60f03dc, size 0x298, virtual false, abstract: false, final false
+  /// @brief Method GetCursorPosition, addr 0x60d7648, size 0x298, virtual false, abstract: false, final false
   inline void GetCursorPosition();
 
-  /// @brief Method GetKeyFromBuffer, addr 0x60f0e9c, size 0x29c, virtual false, abstract: false, final false
+  /// @brief Method GetKeyFromBuffer, addr 0x60d8108, size 0x29c, virtual false, abstract: false, final false
   inline ::System::Object* GetKeyFromBuffer(bool cooked);
 
-  /// @brief Method IncrementX, addr 0x60f0674, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method IncrementX, addr 0x60d78e0, size 0x6c, virtual false, abstract: false, final false
   inline void IncrementX();
 
-  /// @brief Method Init, addr 0x60efb0c, size 0x7fc, virtual true, abstract: false, final true
+  /// @brief Method Init, addr 0x60d6d78, size 0x7fc, virtual true, abstract: false, final true
   inline void Init();
 
-  /// @brief Method InitKeys, addr 0x60f17b4, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method InitKeys, addr 0x60d8a20, size 0x178, virtual false, abstract: false, final false
   inline void InitKeys();
 
-  /// @brief Method InputPending, addr 0x60f192c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method InputPending, addr 0x60d8b98, size 0x34, virtual false, abstract: false, final false
   inline bool InputPending();
 
-  /// @brief Method IsSpecialKey, addr 0x60f0c48, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method IsSpecialKey, addr 0x60d7eb4, size 0x2c, virtual false, abstract: false, final false
   inline bool IsSpecialKey(char16_t c);
 
-  /// @brief Method IsSpecialKey, addr 0x60f0bbc, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method IsSpecialKey, addr 0x60d7e28, size 0x8c, virtual false, abstract: false, final false
   inline bool IsSpecialKey(::System::ConsoleKeyInfo key);
 
   static inline ::System::TermInfoDriver* New_ctor(::StringW term);
 
-  /// @brief Method QueueEcho, addr 0x60f1960, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method QueueEcho, addr 0x60d8bcc, size 0xf0, virtual false, abstract: false, final false
   inline void QueueEcho(char16_t c);
 
-  /// @brief Method Read, addr 0x60f1ad8, size 0x2ec, virtual false, abstract: false, final false
+  /// @brief Method Read, addr 0x60d8d44, size 0x2ec, virtual false, abstract: false, final false
   inline int32_t Read(::ArrayW<char16_t> dest, int32_t index, int32_t count);
 
-  /// @brief Method ReadKey, addr 0x60f1dc4, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method ReadKey, addr 0x60d9030, size 0x64, virtual true, abstract: false, final true
   inline ::System::ConsoleKeyInfo ReadKey(bool intercept);
 
-  /// @brief Method ReadKeyInternal, addr 0x60f15f8, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method ReadKeyInternal, addr 0x60d8864, size 0x1bc, virtual false, abstract: false, final false
   inline ::System::ConsoleKeyInfo ReadKeyInternal(::by_ref<bool> fresh);
 
-  /// @brief Method ReadLine, addr 0x60f1e28, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method ReadLine, addr 0x60d9094, size 0x8, virtual true, abstract: false, final true
   inline ::StringW ReadLine();
 
-  /// @brief Method ReadToEnd, addr 0x60f2004, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ReadToEnd, addr 0x60d9270, size 0x8, virtual false, abstract: false, final false
   inline ::StringW ReadToEnd();
 
-  /// @brief Method ReadUntilConditionInternal, addr 0x60f1e30, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method ReadUntilConditionInternal, addr 0x60d909c, size 0x1d4, virtual false, abstract: false, final false
   inline ::StringW ReadUntilConditionInternal(bool haltOnNewLine);
 
-  /// @brief Method SearchTerminfo, addr 0x60ef678, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method SearchTerminfo, addr 0x60d68e4, size 0x158, virtual false, abstract: false, final false
   static inline ::StringW SearchTerminfo(::StringW term);
 
-  /// @brief Method SetCursorPosition, addr 0x60f0860, size 0x1a8, virtual true, abstract: false, final true
+  /// @brief Method SetCursorPosition, addr 0x60d7acc, size 0x1a8, virtual true, abstract: false, final true
   inline void SetCursorPosition(int32_t left, int32_t top);
 
-  /// @brief Method TryTermInfoDir, addr 0x60ef530, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method TryTermInfoDir, addr 0x60d679c, size 0x148, virtual false, abstract: false, final false
   static inline ::StringW TryTermInfoDir(::StringW dir, ::StringW term);
 
-  /// @brief Method WriteConsole, addr 0x60ef7d0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method WriteConsole, addr 0x60d6a3c, size 0x20, virtual false, abstract: false, final false
   inline void WriteConsole(::StringW str);
 
-  /// @brief Method WriteSpecialKey, addr 0x60f0a08, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method WriteSpecialKey, addr 0x60d7c74, size 0x2c, virtual false, abstract: false, final false
   inline void WriteSpecialKey(char16_t c);
 
-  /// @brief Method WriteSpecialKey, addr 0x60f0738, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method WriteSpecialKey, addr 0x60d79a4, size 0x128, virtual false, abstract: false, final false
   inline void WriteSpecialKey(::System::ConsoleKeyInfo key);
 
   constexpr ::StringW const& __cordl_internal_get_bell() const;
@@ -520,7 +520,7 @@ public:
 
   constexpr void __cordl_internal_set_writepos(int32_t value);
 
-  /// @brief Method .ctor, addr 0x60e6b94, size 0x368, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60cde00, size 0x368, virtual false, abstract: false, final false
   inline void _ctor(::StringW term);
 
   static inline ::ArrayW<int32_t> getStaticF__consoleColorToAnsiCode();
@@ -531,13 +531,13 @@ public:
 
   static inline int32_t getStaticF_terminal_size();
 
-  /// @brief Method get_Initialized, addr 0x60efb04, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_Initialized, addr 0x60d6d70, size 0x8, virtual true, abstract: false, final true
   inline bool get_Initialized();
 
-  /// @brief Method get_WindowHeight, addr 0x60f070c, size 0x2c, virtual true, abstract: false, final true
+  /// @brief Method get_WindowHeight, addr 0x60d7978, size 0x2c, virtual true, abstract: false, final true
   inline int32_t get_WindowHeight();
 
-  /// @brief Method get_WindowWidth, addr 0x60f06e0, size 0x2c, virtual true, abstract: false, final true
+  /// @brief Method get_WindowWidth, addr 0x60d794c, size 0x2c, virtual true, abstract: false, final true
   inline int32_t get_WindowWidth();
 
   /// @brief Convert to "::System::IConsoleDriver"

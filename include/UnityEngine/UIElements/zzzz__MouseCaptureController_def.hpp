@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/MouseCaptureController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -24,11 +24,11 @@ class CORDL_TYPE MouseCaptureController : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method CaptureMouse, addr 0x72a7a8c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method CaptureMouse, addr 0x728ed10, size 0xcc, virtual false, abstract: false, final false
   static inline void CaptureMouse(::UnityEngine::UIElements::IEventHandler* handler);
 
   /// [Extension]
-  /// @brief Method HasMouseCapture, addr 0x72a79a0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method HasMouseCapture, addr 0x728ec24, size 0xb4, virtual false, abstract: false, final false
   static inline bool HasMouseCapture(::UnityEngine::UIElements::IEventHandler* handler);
 
 protected:

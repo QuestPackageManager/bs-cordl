@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/SecurityDocument.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SecurityDocument)
 namespace System::Security {
@@ -28,31 +28,31 @@ public:
   /// @brief Field m_data, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_m_data, put = __cordl_internal_set_m_data)) ::ArrayW<uint8_t> m_data;
 
-  /// @brief Method AddString, addr 0x5f42db0, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method AddString, addr 0x5f2a01c, size 0x144, virtual false, abstract: false, final false
   inline void AddString(::StringW str, ::by_ref<int32_t> position);
 
-  /// @brief Method AddToken, addr 0x5f4349c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method AddToken, addr 0x5f2a708, size 0x5c, virtual false, abstract: false, final false
   inline void AddToken(uint8_t b, ::by_ref<int32_t> position);
 
-  /// @brief Method AppendString, addr 0x5f42ef4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method AppendString, addr 0x5f2a160, size 0x8c, virtual false, abstract: false, final false
   inline void AppendString(::StringW str, ::by_ref<int32_t> position);
 
-  /// @brief Method EncodedStringSize, addr 0x5f42f80, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method EncodedStringSize, addr 0x5f2a1ec, size 0x1c, virtual false, abstract: false, final false
   static inline int32_t EncodedStringSize(::StringW str);
 
-  /// @brief Method GetElement, addr 0x5f43514, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetElement, addr 0x5f2a780, size 0x18, virtual false, abstract: false, final false
   inline ::System::Security::SecurityElement* GetElement(int32_t position, bool bCreate);
 
-  /// @brief Method GetRootElement, addr 0x5f434f8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetRootElement, addr 0x5f2a764, size 0x1c, virtual false, abstract: false, final false
   inline ::System::Security::SecurityElement* GetRootElement();
 
-  /// @brief Method GetString, addr 0x5f42f9c, size 0x2ec, virtual false, abstract: false, final false
+  /// @brief Method GetString, addr 0x5f2a208, size 0x2ec, virtual false, abstract: false, final false
   inline ::StringW GetString(::by_ref<int32_t> position, bool bCreate);
 
-  /// @brief Method GuaranteeSize, addr 0x5f42d00, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GuaranteeSize, addr 0x5f29f6c, size 0xb0, virtual false, abstract: false, final false
   inline void GuaranteeSize(int32_t size);
 
-  /// @brief Method InternalGetElement, addr 0x5f4352c, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method InternalGetElement, addr 0x5f2a798, size 0x1f4, virtual false, abstract: false, final false
   inline ::System::Security::SecurityElement* InternalGetElement(::by_ref<int32_t> position, bool bCreate);
 
   static inline ::System::Security::SecurityDocument* New_ctor(int32_t numData);
@@ -63,7 +63,7 @@ public:
 
   constexpr void __cordl_internal_set_m_data(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x5f42ca0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f29f0c, size 0x60, virtual false, abstract: false, final false
   inline void _ctor(int32_t numData);
 
 protected:

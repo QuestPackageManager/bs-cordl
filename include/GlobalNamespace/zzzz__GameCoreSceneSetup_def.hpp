@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameCoreSceneSetup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__MonoInstaller_def.hpp"
@@ -38,12 +38,12 @@ public:
   /// @brief Field _settingsManager, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get__settingsManager, put = __cordl_internal_set__settingsManager)) ::GlobalNamespace::SettingsManager* _settingsManager;
 
-  /// @brief Method InstallBindings, addr 0x5d5f834, size 0x4a0, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x5d470f4, size 0x4a0, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::GameCoreSceneSetup* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d5fcd4, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5d47594, size 0x4c, virtual true, abstract: false, final false
   inline void OnDestroy();
 
   constexpr ::UnityW<::GlobalNamespace::BloomFogSO> const& __cordl_internal_get__bloomFog() const;
@@ -64,7 +64,7 @@ public:
 
   constexpr void __cordl_internal_set__settingsManager(::GlobalNamespace::SettingsManager* value);
 
-  /// @brief Method .ctor, addr 0x5d5fd20, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d475e0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

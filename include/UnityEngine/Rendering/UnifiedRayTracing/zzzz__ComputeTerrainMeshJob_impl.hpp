@@ -13,7 +13,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::ComputeTerrainMeshJob::*)()>(
     &::UnityEngine::Rendering::UnifiedRayTracing::ComputeTerrainMeshJob::DisposeArrays)> {
   constexpr static std::size_t size = 0xe8;
-  constexpr static std::size_t addrs = 0x6e45580;
+  constexpr static std::size_t addrs = 0x6e2c7f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -27,7 +27,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::ComputeTerrainMeshJob::*)(int32_t)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::ComputeTerrainMeshJob::Execute)> {
   constexpr static std::size_t size = 0x138;
-  constexpr static std::size_t addrs = 0x6e45668;
+  constexpr static std::size_t addrs = 0x6e2c8e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -42,7 +42,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::Unity::Mathematics::float3 (*)(::Unity::Collections::NativeArray_1<float_t>, int32_t, int32_t, int32_t, int32_t, ::Unity::Mathematics::float3)>(
         &::UnityEngine::Rendering::UnifiedRayTracing::ComputeTerrainMeshJob::CalculateTerrainNormal)> {
   constexpr static std::size_t size = 0x254;
-  constexpr static std::size_t addrs = 0x6e457a0;
+  constexpr static std::size_t addrs = 0x6e2ca18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -60,7 +60,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)(int32_t, int32_t, int32_t, int32_t, ::Unity::Collections::NativeArray_1<float_t>, float_t)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::ComputeTerrainMeshJob::SampleHeight)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x6e459f4;
+  constexpr static std::size_t addrs = 0x6e2cc6c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

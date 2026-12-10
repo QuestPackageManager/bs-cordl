@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Http/Headers/AuthenticationHeaderValue.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AuthenticationHeaderValue)
 namespace System::Collections::Generic {
@@ -49,29 +49,29 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method Equals, addr 0x653ba98, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6522d10, size 0xb4, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x653bb4c, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6522dc4, size 0x6c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::Net::Http::Headers::AuthenticationHeaderValue* New_ctor();
 
   static inline ::System::Net::Http::Headers::AuthenticationHeaderValue* New_ctor(::StringW scheme, ::StringW parameter);
 
-  /// @brief Method System.ICloneable.Clone, addr 0x653ba94, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.ICloneable.Clone, addr 0x6522d0c, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* System_ICloneable_Clone();
 
-  /// @brief Method ToString, addr 0x653c2f8, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6523570, size 0x60, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method TryParse, addr 0x653bdf4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method TryParse, addr 0x652306c, size 0xb4, virtual false, abstract: false, final false
   static inline bool TryParse(::StringW input, int32_t minimalCount, ::by_ref<::System::Collections::Generic::List_1<::System::Net::Http::Headers::AuthenticationHeaderValue*>*> result);
 
-  /// @brief Method TryParse, addr 0x653bbb8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method TryParse, addr 0x6522e30, size 0xc0, virtual false, abstract: false, final false
   static inline bool TryParse(::StringW input, ::by_ref<::System::Net::Http::Headers::AuthenticationHeaderValue*> parsedValue);
 
-  /// @brief Method TryParseElement, addr 0x653bc80, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method TryParseElement, addr 0x6522ef8, size 0x174, virtual false, abstract: false, final false
   static inline bool TryParseElement(::System::Net::Http::Headers::Lexer* lexer, ::by_ref<::System::Net::Http::Headers::AuthenticationHeaderValue*> parsedValue,
                                      ::by_ref<::System::Net::Http::Headers::Token> t);
 
@@ -87,29 +87,29 @@ public:
 
   constexpr void __cordl_internal_set__Scheme_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x653ba70, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6522ce8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x653ba44, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6522cbc, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::StringW scheme, ::StringW parameter);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Parameter, addr 0x653ba74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Parameter, addr 0x6522cec, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Parameter();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Scheme, addr 0x653ba84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Scheme, addr 0x6522cfc, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Scheme();
 
   /// @brief Convert to "::System::ICloneable"
   constexpr ::System::ICloneable* i___System__ICloneable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_Parameter, addr 0x653ba7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Parameter, addr 0x6522cf4, size 0x8, virtual false, abstract: false, final false
   inline void set_Parameter(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Scheme, addr 0x653ba8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Scheme, addr 0x6522d04, size 0x8, virtual false, abstract: false, final false
   inline void set_Scheme(::StringW value);
 
 protected:
@@ -127,7 +127,7 @@ public:
   AuthenticationHeaderValue(AuthenticationHeaderValue const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21010 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21008 };
 
   /// [CompilerGenerated]
   /// @brief Field <Parameter>k__BackingField, offset: 0x10, size: 0x8, def value: None

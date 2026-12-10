@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UxmlUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UxmlUtility)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -24,7 +24,7 @@ namespace UnityEngine::UIElements {
 class CORDL_TYPE UxmlUtility : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ParseStringListAttribute, addr 0x7186e84, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method ParseStringListAttribute, addr 0x716e108, size 0x17c, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::StringW>* ParseStringListAttribute(::StringW itemList);
 
 protected:

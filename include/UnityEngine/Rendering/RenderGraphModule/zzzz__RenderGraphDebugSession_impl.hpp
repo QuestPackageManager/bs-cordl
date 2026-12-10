@@ -16,7 +16,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::*)(::StringW)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::AddGraph)> {
   constexpr static std::size_t size = 0x12c;
-  constexpr static std::size_t addrs = 0x6c3ed28;
+  constexpr static std::size_t addrs = 0x6c25fa0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer*>(),
@@ -30,7 +30,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::*)(::StringW)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::RemoveGraph)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x6c3eef8;
+  constexpr static std::size_t addrs = 0x6c26170;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer*>(),
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::*)(
     ::StringW, ::UnityEngine::EntityId, ::StringW)>(&::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::AddExecution)> {
   constexpr static std::size_t size = 0x140;
-  constexpr static std::size_t addrs = 0x6c3f01c;
+  constexpr static std::size_t addrs = 0x6c26294;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -60,7 +60,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Collections::Generic::List_1<::StringW>* (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::*)()>(
         &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::GetRenderGraphs)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6c3fbcc;
+  constexpr static std::size_t addrs = 0x6c26e44;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -75,7 +75,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::Ge
     ::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::*)(::StringW)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::GetExecutions)> {
   constexpr static std::size_t size = 0x32c;
-  constexpr static std::size_t addrs = 0x6c3fd54;
+  constexpr static std::size_t addrs = 0x6c26fcc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer*>(),
@@ -90,7 +90,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering:
     ::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::*)(::StringW, ::UnityEngine::EntityId)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::GetDebugData)> {
   constexpr static std::size_t size = 0xdc;
-  constexpr static std::size_t addrs = 0x6c40080;
+  constexpr static std::size_t addrs = 0x6c272f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer*>(),
@@ -105,7 +105,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rend
     ::StringW, ::UnityEngine::EntityId, ::UnityEngine::Rendering::RenderGraphModule::RenderGraph_DebugData*)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::SetDebugData)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x6c4015c;
+  constexpr static std::size_t addrs = 0x6c273d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -123,7 +123,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::*)(
     ::StringW, ::System::Collections::Generic::List_1<::UnityEngine::EntityId>*)>(&::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::DeleteExecutionIds)> {
   constexpr static std::size_t size = 0x16c;
-  constexpr static std::size_t addrs = 0x6c40230;
+  constexpr static std::size_t addrs = 0x6c274a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -138,7 +138,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::*)()>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::Clear)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6c3f294;
+  constexpr static std::size_t addrs = 0x6c2650c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -152,7 +152,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::*)()>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::Invalidate)> {
   constexpr static std::size_t size = 0x31c;
-  constexpr static std::size_t addrs = 0x6c3f2fc;
+  constexpr static std::size_t addrs = 0x6c26574;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -166,7 +166,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::*)()>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer::_ctor)> {
   constexpr static std::size_t size = 0x98;
-  constexpr static std::size_t addrs = 0x6c3ebec;
+  constexpr static std::size_t addrs = 0x6c25e64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -282,7 +282,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer* (
     ::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::*)()>(&::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::get_debugDataContainer)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6c3ea90;
+  constexpr static std::size_t addrs = 0x6c25d08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -296,7 +296,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::*)()>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::_ctor)> {
   constexpr static std::size_t size = 0x154;
-  constexpr static std::size_t addrs = 0x6c3ea98;
+  constexpr static std::size_t addrs = 0x6c25d10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -310,7 +310,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::*)(::StringW)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::RegisterGraph)> {
   constexpr static std::size_t size = 0xa4;
-  constexpr static std::size_t addrs = 0x6c3ec84;
+  constexpr static std::size_t addrs = 0x6c25efc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -324,7 +324,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::*)(::StringW)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::UnregisterGraph)> {
   constexpr static std::size_t size = 0xa4;
-  constexpr static std::size_t addrs = 0x6c3ee54;
+  constexpr static std::size_t addrs = 0x6c260cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -338,7 +338,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::*)(::StringW, ::UnityEngine::EntityId, ::StringW)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::RegisterExecution)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x6c3ef5c;
+  constexpr static std::size_t addrs = 0x6c261d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -353,7 +353,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::*)()>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::Dispose)> {
   constexpr static std::size_t size = 0x138;
-  constexpr static std::size_t addrs = 0x6c3f15c;
+  constexpr static std::size_t addrs = 0x6c263d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession*>(),
@@ -367,7 +367,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::*)()>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::InvalidateData)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6c3f2e8;
+  constexpr static std::size_t addrs = 0x6c26560;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -380,7 +380,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::System::Action*)>(&::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::add_onRegisteredGraphsChanged)> {
   constexpr static std::size_t size = 0xec;
-  constexpr static std::size_t addrs = 0x6c3f618;
+  constexpr static std::size_t addrs = 0x6c26890;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession*>(),
@@ -393,7 +393,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::System::Action*)>(&::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::remove_onRegisteredGraphsChanged)> {
   constexpr static std::size_t size = 0xec;
-  constexpr static std::size_t addrs = 0x6c3f704;
+  constexpr static std::size_t addrs = 0x6c2697c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession*>(),
@@ -407,7 +407,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::System::Action_2<::StringW, ::UnityEngine::EntityId>*)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::add_onDebugDataUpdated)> {
   constexpr static std::size_t size = 0x108;
-  constexpr static std::size_t addrs = 0x6c3f7f0;
+  constexpr static std::size_t addrs = 0x6c26a68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -422,7 +422,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::System::Action_2<::StringW, ::UnityEngine::EntityId>*)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::remove_onDebugDataUpdated)> {
   constexpr static std::size_t size = 0x108;
-  constexpr static std::size_t addrs = 0x6c3f8f8;
+  constexpr static std::size_t addrs = 0x6c26b70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -436,7 +436,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)()>(&::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::get_hasActiveDebugSession)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x6c31570;
+  constexpr static std::size_t addrs = 0x6c187e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -450,7 +450,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession* (*)()>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::get_currentDebugSession)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6c3fa00;
+  constexpr static std::size_t addrs = 0x6c26c78;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -463,7 +463,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::EndSession)> {
   constexpr static std::size_t size = 0x9c;
-  constexpr static std::size_t addrs = 0x6c3fa5c;
+  constexpr static std::size_t addrs = 0x6c26cd4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -477,7 +477,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::Generic::List_1<::StringW>* (*)()>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::GetRegisteredGraphs)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x6c3faf8;
+  constexpr static std::size_t addrs = 0x6c26d70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -491,7 +491,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::Generic::List_1<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_DebugExecutionItem*>* (*)(::StringW)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::GetExecutions)> {
   constexpr static std::size_t size = 0xdc;
-  constexpr static std::size_t addrs = 0x6c3fc78;
+  constexpr static std::size_t addrs = 0x6c26ef0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -505,7 +505,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_DebugData* (*)(::StringW, ::UnityEngine::EntityId)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::GetDebugData)> {
   constexpr static std::size_t size = 0x84;
-  constexpr static std::size_t addrs = 0x6c3bb34;
+  constexpr static std::size_t addrs = 0x6c22dac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession*>(),
@@ -519,7 +519,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::StringW, ::UnityEngine::EntityId, ::UnityEngine::Rendering::RenderGraphModule::RenderGraph_DebugData*)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::SetDebugData)> {
   constexpr static std::size_t size = 0xc4;
-  constexpr static std::size_t addrs = 0x6c3cc9c;
+  constexpr static std::size_t addrs = 0x6c23f14;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -537,7 +537,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::StringW, ::System::Collections::Generic::List_1<::UnityEngine::EntityId>*)>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::DeleteExecutionIds)> {
   constexpr static std::size_t size = 0xb4;
-  constexpr static std::size_t addrs = 0x6c3ba80;
+  constexpr static std::size_t addrs = 0x6c22cf8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -552,7 +552,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::*)()>(
     &::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession::RegisterAllLocallyKnownGraphsAndExecutions)> {
   constexpr static std::size_t size = 0x368;
-  constexpr static std::size_t addrs = 0x6c4039c;
+  constexpr static std::size_t addrs = 0x6c27614;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

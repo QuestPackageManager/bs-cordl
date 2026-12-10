@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Globalization/EncodingTable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Globalization/zzzz__InternalCodePageDataItem_def.hpp"
 #include "System/Globalization/zzzz__InternalEncodingDataItem_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EncodingTable)
 namespace System::Collections::Generic {
@@ -52,19 +52,19 @@ public:
   /// @brief Field lastEncodingItem, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_lastEncodingItem, put = setStaticF_lastEncodingItem)) int32_t lastEncodingItem;
 
-  /// @brief Method ENC, addr 0x60280a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ENC, addr 0x600f30c, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Globalization::InternalEncodingDataItem ENC(::StringW name, uint16_t cp);
 
-  /// @brief Method GetCodePageDataItem, addr 0x602e064, size 0x2d4, virtual false, abstract: false, final false
+  /// @brief Method GetCodePageDataItem, addr 0x60152d0, size 0x2d4, virtual false, abstract: false, final false
   static inline ::System::Globalization::CodePageDataItem* GetCodePageDataItem(int32_t codepage);
 
-  /// @brief Method GetCodePageFromName, addr 0x602ddc0, size 0x2a4, virtual false, abstract: false, final false
+  /// @brief Method GetCodePageFromName, addr 0x601502c, size 0x2a4, virtual false, abstract: false, final false
   static inline int32_t GetCodePageFromName(::StringW name);
 
-  /// @brief Method GetNumEncodingItems, addr 0x6028038, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method GetNumEncodingItems, addr 0x600f2a4, size 0x68, virtual false, abstract: false, final false
   static inline int32_t GetNumEncodingItems();
 
-  /// @brief Method MapCodePageDataItem, addr 0x60280a8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method MapCodePageDataItem, addr 0x600f314, size 0x1c, virtual false, abstract: false, final false
   static inline ::System::Globalization::InternalCodePageDataItem MapCodePageDataItem(uint16_t cp, uint16_t fcp, ::StringW names, uint32_t flags);
 
   static inline ::ArrayW<::System::Globalization::InternalCodePageDataItem> getStaticF_codePageDataPtr();
@@ -77,7 +77,7 @@ public:
 
   static inline int32_t getStaticF_lastEncodingItem();
 
-  /// @brief Method internalGetCodePageFromName, addr 0x602db68, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method internalGetCodePageFromName, addr 0x6014dd4, size 0x238, virtual false, abstract: false, final false
   static inline int32_t internalGetCodePageFromName(::StringW name);
 
   static inline void setStaticF_codePageDataPtr(::ArrayW<::System::Globalization::InternalCodePageDataItem> value);

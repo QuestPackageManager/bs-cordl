@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/RayTracingAccelerationStructureResource.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__RayTracingAccelerationStructureDesc_def.hpp"
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__RenderGraphResource_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RayTracingAccelerationStructureResource)
 namespace UnityEngine::Rendering {
 class RayTracingAccelerationStructure;
@@ -27,12 +27,12 @@ class CORDL_TYPE RayTracingAccelerationStructureResource
                                                                                 ::UnityEngine::Rendering::RayTracingAccelerationStructure*> {
 public:
   // Declarations
-  /// @brief Method GetName, addr 0x6c4ab14, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetName, addr 0x6c31d8c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW GetName();
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::RayTracingAccelerationStructureResource* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6c4ab1c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c31d94, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -50,7 +50,7 @@ public:
   RayTracingAccelerationStructureResource(RayTracingAccelerationStructureResource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9358 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9356 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

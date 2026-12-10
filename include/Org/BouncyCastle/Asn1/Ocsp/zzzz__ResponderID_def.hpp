@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Ocsp/ResponderID.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ResponderID)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -50,20 +50,20 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Asn1::IAsn1Choice"
   constexpr operator ::Org::BouncyCastle::Asn1::IAsn1Choice*() noexcept;
 
-  /// @brief Method GetInstance, addr 0x370cce4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x36f74fc, size 0x28, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Ocsp::ResponderID* GetInstance(::Org::BouncyCastle::Asn1::Asn1TaggedObject* obj, bool isExplicit);
 
-  /// @brief Method GetInstance, addr 0x370ca4c, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x36f7264, size 0x1e8, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Ocsp::ResponderID* GetInstance(::System::Object* obj);
 
-  /// @brief Method GetKeyHash, addr 0x370cd0c, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method GetKeyHash, addr 0x36f7524, size 0x8c, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetKeyHash();
 
   static inline ::Org::BouncyCastle::Asn1::Ocsp::ResponderID* New_ctor(::Org::BouncyCastle::Asn1::Asn1OctetString* id);
 
   static inline ::Org::BouncyCastle::Asn1::Ocsp::ResponderID* New_ctor(::Org::BouncyCastle::Asn1::X509::X509Name* id);
 
-  /// @brief Method ToAsn1Object, addr 0x370ce50, size 0x104, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x36f7668, size 0x104, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::Asn1Encodable* const& __cordl_internal_get_id() const;
@@ -72,13 +72,13 @@ public:
 
   constexpr void __cordl_internal_set_id(::Org::BouncyCastle::Asn1::Asn1Encodable* value);
 
-  /// @brief Method .ctor, addr 0x370cc34, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36f744c, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1OctetString* id);
 
-  /// @brief Method .ctor, addr 0x370cc8c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36f74a4, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::X509::X509Name* id);
 
-  /// @brief Method get_Name, addr 0x370cd98, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x36f75b0, size 0xb8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Name* get_Name();
 
   /// @brief Convert to "::Org::BouncyCastle::Asn1::IAsn1Choice"

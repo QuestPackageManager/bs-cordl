@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/ChoiceNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__InteriorNode_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ChoiceNode)
 namespace System::Xml::Schema {
 class BitSet;
@@ -37,22 +37,22 @@ public:
   // Declarations
   __declspec(property(get = get_IsNullable)) bool IsNullable;
 
-  /// @brief Method ConstructChildPos, addr 0x6784820, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method ConstructChildPos, addr 0x676ba98, size 0xd8, virtual false, abstract: false, final false
   static inline void ConstructChildPos(::System::Xml::Schema::SyntaxTreeNode* child, ::System::Xml::Schema::BitSet* firstpos, ::System::Xml::Schema::BitSet* lastpos,
                                        ::ArrayW<::System::Xml::Schema::BitSet*> followpos);
 
-  /// @brief Method ConstructPos, addr 0x67848f8, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method ConstructPos, addr 0x676bb70, size 0x118, virtual true, abstract: false, final false
   inline void ConstructPos(::System::Xml::Schema::BitSet* firstpos, ::System::Xml::Schema::BitSet* lastpos, ::ArrayW<::System::Xml::Schema::BitSet*> followpos);
 
-  /// @brief Method ExpandTree, addr 0x6784aa4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ExpandTree, addr 0x676bd1c, size 0x4, virtual true, abstract: false, final false
   inline void ExpandTree(::System::Xml::Schema::InteriorNode* parent, ::System::Xml::Schema::SymbolsDictionary* symbols, ::System::Xml::Schema::Positions* positions);
 
   static inline ::System::Xml::Schema::ChoiceNode* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6784048, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x676b2c0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsNullable, addr 0x6784a10, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method get_IsNullable, addr 0x676bc88, size 0x94, virtual true, abstract: false, final false
   inline bool get_IsNullable();
 
 protected:
@@ -70,7 +70,7 @@ public:
   ChoiceNode(ChoiceNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11567 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11565 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Diagnostics/DictionaryTraceRecord.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Diagnostics/zzzz__TraceRecord_def.hpp"
@@ -30,7 +30,7 @@ public:
 
   static inline ::System::Runtime::Diagnostics::DictionaryTraceRecord* New_ctor(::System::Collections::IDictionary* dictionary);
 
-  /// @brief Method WriteTo, addr 0x65f1b04, size 0x420, virtual true, abstract: false, final false
+  /// @brief Method WriteTo, addr 0x65d8d7c, size 0x420, virtual true, abstract: false, final false
   inline void WriteTo(::System::Xml::XmlWriter* xml);
 
   constexpr ::System::Collections::IDictionary* const& __cordl_internal_get_dictionary() const;
@@ -39,7 +39,7 @@ public:
 
   constexpr void __cordl_internal_set_dictionary(::System::Collections::IDictionary* value);
 
-  /// @brief Method .ctor, addr 0x65f1af8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65d8d70, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IDictionary* dictionary);
 
 protected:
@@ -57,7 +57,7 @@ public:
   DictionaryTraceRecord(DictionaryTraceRecord const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22103 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22019 };
 
   /// @brief Field dictionary, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::IDictionary* ___dictionary;

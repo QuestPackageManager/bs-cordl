@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/NativeRenderPassCompiler/ResourceUnversionedData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Experimental/Rendering/zzzz__GraphicsFormat_def.hpp"
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__TextureUVOriginSelection_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ResourceUnversionedData)
@@ -45,20 +45,20 @@ namespace UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler {
 struct CORDL_TYPE ResourceUnversionedData {
 public:
   // Declarations
-  /// @brief Method GetName, addr 0x6c69444, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetName, addr 0x6c506bc, size 0x1c, virtual false, abstract: false, final false
   inline ::StringW GetName(Il2CppObject* ctx, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::ResourceHandle const> h);
 
-  /// @brief Method InitializeNullResource, addr 0x6c69564, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method InitializeNullResource, addr 0x6c507dc, size 0x1c, virtual false, abstract: false, final false
   inline void InitializeNullResource();
 
-  /// @brief Method .ctor, addr 0x6c694c4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c5073c, size 0x50, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RenderGraphModule::IRenderGraphResource* rll, ::by_ref<::UnityEngine::Rendering::RenderGraphModule::BufferDesc> _, bool isResourceShared);
 
-  /// @brief Method .ctor, addr 0x6c69514, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c5078c, size 0x50, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RenderGraphModule::IRenderGraphResource* rll, ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RayTracingAccelerationStructureDesc> _,
                     bool isResourceShared);
 
-  /// @brief Method .ctor, addr 0x6c69460, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c506d8, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RenderGraphModule::TextureResource* rll, ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderTargetInfo> info,
                     ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureDesc> desc, bool isResourceShared);
 
@@ -80,7 +80,7 @@ public:
                                     bool discard, bool bindMS, ::UnityEngine::Rendering::RenderGraphModule::TextureUVOriginSelection textureUVOrigin) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9425 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9423 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };

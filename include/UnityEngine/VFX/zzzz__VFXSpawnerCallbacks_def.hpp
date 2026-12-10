@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/VFXSpawnerCallbacks.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
@@ -40,7 +40,7 @@ public:
   /// @brief Method OnUpdate, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void OnUpdate(::UnityEngine::VFX::VFXSpawnerState* state, ::UnityEngine::VFX::VFXExpressionValues* vfxValues, ::UnityEngine::VFX::VisualEffect* vfxComponent);
 
-  /// @brief Method .ctor, addr 0x7306d70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72edff4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -58,7 +58,7 @@ public:
   VFXSpawnerCallbacks(VFXSpawnerCallbacks const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23081 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22997 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

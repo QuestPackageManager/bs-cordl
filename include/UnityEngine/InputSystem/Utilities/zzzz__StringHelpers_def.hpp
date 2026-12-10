@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Utilities/StringHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/InputSystem/Utilities/zzzz__Substring_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(StringHelpers)
 namespace System::Collections::Generic {
@@ -116,34 +116,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6970ce8, size 0x140, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6957f60, size 0x140, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::InputSystem::Utilities::StringHelpers__Split_d__9* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<System.String>.GetEnumerator, addr 0x6970e70, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<System.String>.GetEnumerator, addr 0x69580e8, size 0xa0, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::StringW>* System_Collections_Generic_IEnumerable_System_String__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.String>.get_Current, addr 0x6970e28, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.String>.get_Current, addr 0x69580a0, size 0x8, virtual true, abstract: false, final true
   inline ::StringW System_Collections_Generic_IEnumerator_System_String__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6970f10, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6958188, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6970e30, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x69580a8, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6970e68, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x69580e0, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x6970ce4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x6957f5c, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -201,7 +201,7 @@ public:
   constexpr void __cordl_internal_set_str(::StringW value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x69703a4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x695761c, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::StringW>"
@@ -234,7 +234,7 @@ public:
   StringHelpers__Split_d__9(StringHelpers__Split_d__9 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11173 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11171 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -336,35 +336,35 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6970f18, size 0x1fc, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6958190, size 0x1fc, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::InputSystem::Utilities::StringHelpers__Tokenize_d__8* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.Utilities.Substring>.GetEnumerator, addr 0x69711c4, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.Utilities.Substring>.GetEnumerator, addr 0x695843c, size 0x98, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::UnityEngine::InputSystem::Utilities::Substring>*
   System_Collections_Generic_IEnumerable_UnityEngine_InputSystem_Utilities_Substring__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.Utilities.Substring>.get_Current, addr 0x6971120, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.Utilities.Substring>.get_Current, addr 0x6958398, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::InputSystem::Utilities::Substring System_Collections_Generic_IEnumerator_UnityEngine_InputSystem_Utilities_Substring__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x697125c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x69584d4, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x697112c, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x69583a4, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6971164, size 0x60, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x69583dc, size 0x60, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x6970f14, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x695818c, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -410,7 +410,7 @@ public:
   constexpr void __cordl_internal_set_str(::StringW value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x6970308, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6957580, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::UnityEngine::InputSystem::Utilities::Substring>"
@@ -445,7 +445,7 @@ public:
   StringHelpers__Tokenize_d__8(StringHelpers__Tokenize_d__8 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11174 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11172 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -500,41 +500,41 @@ public:
 
   using _Tokenize_d__8 = ::UnityEngine::InputSystem::Utilities::StringHelpers__Tokenize_d__8;
 
-  /// @brief Method CharacterSeparatedListsHaveAtLeastOneCommonElement, addr 0x69703c4, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method CharacterSeparatedListsHaveAtLeastOneCommonElement, addr 0x695763c, size 0x294, virtual false, abstract: false, final false
   static inline bool CharacterSeparatedListsHaveAtLeastOneCommonElement(::StringW firstList, ::StringW secondList, char16_t separator);
 
   /// [Extension]
-  /// @brief Method Contains, addr 0x696fcd4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x6956f4c, size 0x28, virtual false, abstract: false, final false
   static inline bool Contains(::StringW str, char16_t ch);
 
   /// [Extension]
-  /// @brief Method Contains, addr 0x696fcfc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x6956f74, size 0x28, virtual false, abstract: false, final false
   static inline bool Contains(::StringW str, ::StringW text, ::System::StringComparison comparison);
 
   /// [Extension]
-  /// @brief Method CountOccurrences, addr 0x6970224, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method CountOccurrences, addr 0x695749c, size 0x74, virtual false, abstract: false, final false
   static inline int32_t CountOccurrences(::StringW str, char16_t ch);
 
   /// [Extension]
-  /// @brief Method Escape, addr 0x696f9a8, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method Escape, addr 0x6956c20, size 0x1a0, virtual false, abstract: false, final false
   static inline ::StringW Escape(::StringW str, ::StringW chars, ::StringW replacements);
 
-  /// @brief Method ExpandTemplateString, addr 0x6970af8, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method ExpandTemplateString, addr 0x6957d70, size 0x1ec, virtual false, abstract: false, final false
   static inline ::StringW ExpandTemplateString(::StringW _cordl_template, ::System::Func_2<::StringW, ::StringW>* mapFunc);
 
-  /// @brief Method FromNicifiedMemorySize, addr 0x697008c, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method FromNicifiedMemorySize, addr 0x6957304, size 0x198, virtual false, abstract: false, final false
   static inline bool FromNicifiedMemorySize(::StringW text, ::by_ref<int64_t> result, int64_t defaultMultiplier);
 
   /// [Extension]
-  /// @brief Method GetPlural, addr 0x696fd24, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method GetPlural, addr 0x6956f9c, size 0x1c4, virtual false, abstract: false, final false
   static inline ::StringW GetPlural(::StringW str);
 
   /// [Extension]
-  /// @brief Method InvariantEqualsIgnoreCase, addr 0x6970ac4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method InvariantEqualsIgnoreCase, addr 0x6957d3c, size 0x34, virtual false, abstract: false, final false
   static inline bool InvariantEqualsIgnoreCase(::StringW left, ::StringW right);
 
   /// [Extension]
-  /// @brief Method IsPrintable, addr 0x6970978, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method IsPrintable, addr 0x6957bf0, size 0x6c, virtual false, abstract: false, final false
   static inline bool IsPrintable(char16_t ch);
 
   /// @brief Method Join, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -547,40 +547,40 @@ public:
   template <typename TExisting>
   static inline ::StringW MakeUniqueName(::StringW baseName, ::System::Collections::Generic::IEnumerable_1<TExisting>* existingSet, ::System::Func_2<TExisting, ::StringW>* getNameFunc);
 
-  /// @brief Method NicifyMemorySize, addr 0x696fee8, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method NicifyMemorySize, addr 0x6957160, size 0x1a4, virtual false, abstract: false, final false
   static inline ::StringW NicifyMemorySize(int64_t numBytes);
 
-  /// @brief Method ParseInt, addr 0x6970658, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method ParseInt, addr 0x69578d0, size 0x7c, virtual false, abstract: false, final false
   static inline int32_t ParseInt(::StringW str, int32_t pos);
 
-  /// @brief Method ReadStringFromBuffer, addr 0x6970864, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method ReadStringFromBuffer, addr 0x6957adc, size 0x18, virtual false, abstract: false, final false
   static inline ::StringW ReadStringFromBuffer(::System::IntPtr buffer, int32_t bufferSize);
 
-  /// @brief Method ReadStringFromBuffer, addr 0x697087c, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method ReadStringFromBuffer, addr 0x6957af4, size 0xfc, virtual false, abstract: false, final false
   static inline ::StringW ReadStringFromBuffer(::System::IntPtr buffer, int32_t bufferSize, ::by_ref<uint32_t> offset);
 
   /// [IteratorStateMachine(typeof(UnityEngine.InputSystem.Utilities.StringHelpers::<Split>d__9))]
   /// [Extension]
-  /// @brief Method Split, addr 0x6970328, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Split, addr 0x69575a0, size 0x7c, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::StringW>* Split(::StringW str, ::System::Func_2<char16_t, bool>* predicate);
 
   /// [IteratorStateMachine(typeof(UnityEngine.InputSystem.Utilities.StringHelpers::<Tokenize>d__8))]
   /// [Extension]
-  /// @brief Method Tokenize, addr 0x6970298, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Tokenize, addr 0x6957510, size 0x70, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::UnityEngine::InputSystem::Utilities::Substring>* Tokenize(::StringW str);
 
   /// [Extension]
-  /// @brief Method Unescape, addr 0x696fb48, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method Unescape, addr 0x6956dc0, size 0x18c, virtual false, abstract: false, final false
   static inline ::StringW Unescape(::StringW str, ::StringW chars, ::StringW replacements);
 
   /// [Extension]
-  /// @brief Method WithAllWhitespaceStripped, addr 0x69709e4, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method WithAllWhitespaceStripped, addr 0x6957c5c, size 0xe0, virtual false, abstract: false, final false
   static inline ::StringW WithAllWhitespaceStripped(::StringW str);
 
-  /// @brief Method WriteStringToBuffer, addr 0x69706d4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method WriteStringToBuffer, addr 0x695794c, size 0x1c, virtual false, abstract: false, final false
   static inline bool WriteStringToBuffer(::StringW text, ::System::IntPtr buffer, int32_t bufferSizeInCharacters);
 
-  /// @brief Method WriteStringToBuffer, addr 0x69706f0, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method WriteStringToBuffer, addr 0x6957968, size 0x174, virtual false, abstract: false, final false
   static inline bool WriteStringToBuffer(::StringW text, ::System::IntPtr buffer, int32_t bufferSizeInCharacters, ::by_ref<uint32_t> offset);
 
 protected:
@@ -598,7 +598,7 @@ public:
   StringHelpers(StringHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11175 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11173 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

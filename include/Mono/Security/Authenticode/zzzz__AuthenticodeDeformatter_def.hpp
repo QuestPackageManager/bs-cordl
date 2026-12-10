@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Authenticode/AuthenticodeDeformatter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Mono/Security/Authenticode/zzzz__AuthenticodeBase_def.hpp"
 #include "System/zzzz__DateTime_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AuthenticodeDeformatter)
 namespace Mono::Security::X509 {
@@ -87,23 +87,23 @@ public:
   /// @brief Field trustedTimestampRoot, offset 0x7d, size 0x1
   __declspec(property(get = __cordl_internal_get_trustedTimestampRoot, put = __cordl_internal_set_trustedTimestampRoot)) bool trustedTimestampRoot;
 
-  /// @brief Method CheckSignature, addr 0x5efafec, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method CheckSignature, addr 0x5ee2258, size 0x2fc, virtual false, abstract: false, final false
   inline bool CheckSignature();
 
-  /// @brief Method CompareIssuerSerial, addr 0x5efbca4, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method CompareIssuerSerial, addr 0x5ee2f10, size 0x104, virtual false, abstract: false, final false
   inline bool CompareIssuerSerial(::StringW issuer, ::ArrayW<uint8_t> serial, ::Mono::Security::X509::X509Certificate* x509);
 
   static inline ::Mono::Security::Authenticode::AuthenticodeDeformatter* New_ctor();
 
   static inline ::Mono::Security::Authenticode::AuthenticodeDeformatter* New_ctor(::ArrayW<uint8_t> rawData);
 
-  /// @brief Method Reset, addr 0x5efaf44, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x5ee21b0, size 0xa8, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method VerifyCounterSignature, addr 0x5efbda8, size 0x97c, virtual false, abstract: false, final false
+  /// @brief Method VerifyCounterSignature, addr 0x5ee3014, size 0x97c, virtual false, abstract: false, final false
   inline bool VerifyCounterSignature(::Mono::Security::PKCS7_SignerInfo* cs, ::ArrayW<uint8_t> signature);
 
-  /// @brief Method VerifySignature, addr 0x5efb2f0, size 0x9b4, virtual false, abstract: false, final false
+  /// @brief Method VerifySignature, addr 0x5ee255c, size 0x9b4, virtual false, abstract: false, final false
   inline bool VerifySignature(::Mono::Security::PKCS7_SignedData* sd, ::ArrayW<uint8_t> calculatedMessageDigest, ::System::Security::Cryptography::HashAlgorithm* ha);
 
   constexpr ::Mono::Security::X509::X509CertificateCollection* const& __cordl_internal_get_coll() const;
@@ -184,16 +184,16 @@ public:
 
   constexpr void __cordl_internal_set_trustedTimestampRoot(bool value);
 
-  /// @brief Method .ctor, addr 0x5efadc8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ee2034, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5efae4c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ee20b8, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> rawData);
 
-  /// @brief Method get_SigningCertificate, addr 0x5efb2e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SigningCertificate, addr 0x5ee2554, size 0x8, virtual false, abstract: false, final false
   inline ::Mono::Security::X509::X509Certificate* get_SigningCertificate();
 
-  /// @brief Method set_RawData, addr 0x5efae74, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method set_RawData, addr 0x5ee20e0, size 0xd0, virtual false, abstract: false, final false
   inline void set_RawData(::ArrayW<uint8_t> value);
 
 protected:
@@ -211,7 +211,7 @@ public:
   AuthenticodeDeformatter(AuthenticodeDeformatter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20069 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20067 };
 
   /// @brief Field filename, offset: 0x40, size: 0x8, def value: None
   ::StringW ___filename;

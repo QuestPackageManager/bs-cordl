@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/LowLevelPhysics2D/PhysicsFixedJointDefinition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/LowLevelPhysics2D/zzzz__PhysicsBody_def.hpp"
@@ -22,13 +22,13 @@ namespace UnityEngine::LowLevelPhysics2D {
 struct CORDL_TYPE PhysicsFixedJointDefinition {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x70119b8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ff8c3c, size 0x30, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x700f9cc, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ff6c50, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(bool useSettings);
 
-  /// @brief Method get_defaultDefinition, addr 0x70119e8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_defaultDefinition, addr 0x6ff8c6c, size 0x84, virtual false, abstract: false, final false
   static inline ::UnityEngine::LowLevelPhysics2D::PhysicsFixedJointDefinition get_defaultDefinition();
 
   // Ctor Parameters []
@@ -50,7 +50,7 @@ public:
                                         float_t m_TuningDamping, float_t m_DrawScale, bool m_CollideConnected) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21571 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21485 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x58 };

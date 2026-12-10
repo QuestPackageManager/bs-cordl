@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/DlcPromoPanelModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__DlcPromoPanelDataSO_def.hpp"
@@ -13,8 +13,8 @@ CORDL_MODULE_INIT
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/ResourceManagement/AsyncOperations/zzzz__AsyncOperationHandle_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -235,10 +235,10 @@ namespace GlobalNamespace {
 struct CORDL_TYPE PromoInfo_DlcPromoPanelModel_BannerData {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x3a07230, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f1a48, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Sprite* image, ::StringW promoText, float_t promoTextPosition);
 
-  /// @brief Method .ctor, addr 0x3a0723c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f1a54, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::PromoBannerInfoSO* promoBannerInfo);
 
   // Ctor Parameters []
@@ -250,7 +250,7 @@ public:
   constexpr PromoInfo_DlcPromoPanelModel_BannerData(::UnityW<::UnityEngine::Sprite> image, ::StringW promoText, float_t promoTextPosition) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14667 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14665 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -320,7 +320,7 @@ public:
   static ::GlobalNamespace::PromoInfo_DlcPromoPanelModel_PromoType const Store;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14668 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14666 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -424,7 +424,7 @@ public:
 
   constexpr void __cordl_internal_set_target(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3a08170, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f2988, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::PromoInfo_DlcPromoPanelModel_PromoType promoType, ::StringW promoId, ::StringW target, ::GlobalNamespace::PromoInfo_DlcPromoPanelModel_BannerData banner,
                     ::GlobalNamespace::PlayerSensitivityFlag contentRating, int32_t maxDisplayCount, int32_t priority, bool skipWhenOwned);
 
@@ -443,7 +443,7 @@ public:
   DlcPromoPanelModel_PromoInfo(DlcPromoPanelModel_PromoInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14669 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14667 };
 
   /// @brief Field promoType, offset: 0x10, size: 0x4, def value: None
   ::GlobalNamespace::PromoInfo_DlcPromoPanelModel_PromoType ___promoType;
@@ -511,13 +511,13 @@ public:
   static inline ::GlobalNamespace::DlcPromoPanelModel___c* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <UpdatePromoInfosAsync>b__30_0, addr 0x3a081f4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method <UpdatePromoInfosAsync>b__30_0, addr 0x39f2a0c, size 0x28, virtual false, abstract: false, final false
   inline bool _UpdatePromoInfosAsync_b__30_0(::GlobalNamespace::PackDefinitionSO* packDefinition);
 
-  /// @brief Method <UpdatePromoInfosAsync>b__30_1, addr 0x3a0821c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method <UpdatePromoInfosAsync>b__30_1, addr 0x39f2a34, size 0x2c, virtual false, abstract: false, final false
   inline int32_t _UpdatePromoInfosAsync_b__30_1(::GlobalNamespace::DlcPromoPanelModel_PromoInfo* a, ::GlobalNamespace::DlcPromoPanelModel_PromoInfo* b);
 
-  /// @brief Method .ctor, addr 0x3a081f0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f2a08, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::DlcPromoPanelModel___c* getStaticF___9();
@@ -547,7 +547,7 @@ public:
   DlcPromoPanelModel___c(DlcPromoPanelModel___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14670 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14668 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -568,7 +568,7 @@ public:
 
   static inline ::GlobalNamespace::DlcPromoPanelModel___c__DisplayClass30_0* New_ctor();
 
-  /// @brief Method <UpdatePromoInfosAsync>b__2, addr 0x3a0824c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <UpdatePromoInfosAsync>b__2, addr 0x39f2a64, size 0x24, virtual false, abstract: false, final false
   inline bool _UpdatePromoInfosAsync_b__2(::GlobalNamespace::DlcPromoPanelModel_PromoInfo* promoInfo);
 
   constexpr ::UnityW<::GlobalNamespace::DlcPromoPanelDataSO> const& __cordl_internal_get_dlcPromoPanel() const;
@@ -577,7 +577,7 @@ public:
 
   constexpr void __cordl_internal_set_dlcPromoPanel(::UnityW<::GlobalNamespace::DlcPromoPanelDataSO> value);
 
-  /// @brief Method .ctor, addr 0x3a08248, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f2a60, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -595,7 +595,7 @@ public:
   DlcPromoPanelModel___c__DisplayClass30_0(DlcPromoPanelModel___c__DisplayClass30_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14671 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14669 };
 
   /// [Nullable(0)]
   /// @brief Field dlcPromoPanel, offset: 0x10, size: 0x8, def value: None
@@ -623,11 +623,11 @@ public:
   static inline ::GlobalNamespace::DlcPromoPanelModel___c__DisplayClass33_0* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <GetPackDataForMainMenuPromoBannerInternal>b__0, addr 0x3a08270, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <GetPackDataForMainMenuPromoBannerInternal>b__0, addr 0x39f2a88, size 0x20, virtual false, abstract: false, final false
   inline bool _GetPackDataForMainMenuPromoBannerInternal_b__0(::GlobalNamespace::DlcPromoPanelModel_PromoInfo* x);
 
   /// [NullableContext(0)]
-  /// @brief Method <GetPackDataForMainMenuPromoBannerInternal>b__1, addr 0x3a08290, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <GetPackDataForMainMenuPromoBannerInternal>b__1, addr 0x39f2aa8, size 0x20, virtual false, abstract: false, final false
   inline bool _GetPackDataForMainMenuPromoBannerInternal_b__1(::GlobalNamespace::DlcPromoPanelModel_PromoInfo* x);
 
   constexpr ::GlobalNamespace::PlayerSensitivityFlag const& __cordl_internal_get_sensitivityFlag() const;
@@ -636,7 +636,7 @@ public:
 
   constexpr void __cordl_internal_set_sensitivityFlag(::GlobalNamespace::PlayerSensitivityFlag value);
 
-  /// @brief Method .ctor, addr 0x3a0725c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f1a74, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -654,7 +654,7 @@ public:
   DlcPromoPanelModel___c__DisplayClass33_0(DlcPromoPanelModel___c__DisplayClass33_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14672 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14670 };
 
   /// @brief Field sensitivityFlag, offset: 0x10, size: 0x4, def value: None
   ::GlobalNamespace::PlayerSensitivityFlag ___sensitivityFlag;
@@ -681,7 +681,7 @@ public:
   static inline ::GlobalNamespace::DlcPromoPanelModel___c__DisplayClass33_1* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <GetPackDataForMainMenuPromoBannerInternal>b__2, addr 0x3a082b0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <GetPackDataForMainMenuPromoBannerInternal>b__2, addr 0x39f2ac8, size 0x24, virtual false, abstract: false, final false
   inline bool _GetPackDataForMainMenuPromoBannerInternal_b__2(::GlobalNamespace::DlcPromoPanelModel_PromoInfo* pi);
 
   constexpr ::GlobalNamespace::DlcPromoPanelModel_PromoInfo* const& __cordl_internal_get_priorityPromoInfo() const;
@@ -690,7 +690,7 @@ public:
 
   constexpr void __cordl_internal_set_priorityPromoInfo(::GlobalNamespace::DlcPromoPanelModel_PromoInfo* value);
 
-  /// @brief Method .ctor, addr 0x3a07260, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f1a78, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -708,7 +708,7 @@ public:
   DlcPromoPanelModel___c__DisplayClass33_1(DlcPromoPanelModel___c__DisplayClass33_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14673 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14671 };
 
   /// [Nullable(0)]
   /// @brief Field priorityPromoInfo, offset: 0x10, size: 0x8, def value: None
@@ -733,11 +733,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x3a082d4, size 0x278, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x39f2aec, size 0x278, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x3a0854c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x39f2d64, size 0x8, virtual true, abstract: false, final true
   inline void SetStateMachine(/* [Nullable(0)] */ ::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -754,7 +754,7 @@ public:
                                                                                     ::GlobalNamespace::DlcPromoPanelModel* __4__this, ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14674 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14672 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -797,11 +797,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x3a08554, size 0x44c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x39f2d6c, size 0x44c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x3a089a0, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x39f31b8, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(/* [Nullable(0)] */ ::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -822,7 +822,7 @@ public:
                                                              ::System::Runtime::CompilerServices::TaskAwaiter_1<::UnityW<::GlobalNamespace::PackPromoInfoSO>> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14675 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14673 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -874,11 +874,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x3a08a20, size 0x78c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x39f3238, size 0x78c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x3a091ac, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x39f39c4, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(/* [Nullable(0)] */ ::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -899,7 +899,7 @@ public:
       ::System::Runtime::CompilerServices::TaskAwaiter_1<::System::Collections::Generic::IList_1<::UnityW<::GlobalNamespace::DlcPromoPanelDataSO>>*> __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14676 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14674 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -953,11 +953,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x3a09218, size 0x668, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x39f3a30, size 0x668, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x3a09880, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x39f4098, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(/* [Nullable(0)] */ ::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -977,7 +977,7 @@ public:
                                                            ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14677 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14675 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -1031,11 +1031,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x3a098ec, size 0x7bc, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x39f4104, size 0x7bc, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x3a0a0a8, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x39f48c0, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(/* [Nullable(0)] */ ::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -1058,7 +1058,7 @@ public:
                                                             ::System::Runtime::CompilerServices::TaskAwaiter_1<::ArrayW<::GlobalNamespace::EntitlementStatus>> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14678 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14676 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -1119,11 +1119,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x3a0a114, size 0x1284, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x39f492c, size 0x1284, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x3a0b398, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x39f5bb0, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(/* [Nullable(0)] */ ::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -1144,7 +1144,7 @@ public:
                                                             ::System::Runtime::CompilerServices::TaskAwaiter_1<::ArrayW<::UnityW<::GlobalNamespace::PackPromoInfoSO>>> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14679 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14677 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -1286,54 +1286,54 @@ public:
   /// @brief Convert operator to "::Zenject::IInitializable"
   constexpr operator ::Zenject::IInitializable*() noexcept;
 
-  /// @brief Method BuyLevelButtonWasPressed, addr 0x3a0781c, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method BuyLevelButtonWasPressed, addr 0x39f2034, size 0x17c, virtual false, abstract: false, final false
   inline void BuyLevelButtonWasPressed(::GlobalNamespace::BeatmapLevelPack* pack, ::GlobalNamespace::BeatmapLevel* level, ::StringW page, ::StringW customText);
 
-  /// @brief Method BuyLevelButtonWasShown, addr 0x3a07ae4, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method BuyLevelButtonWasShown, addr 0x39f22fc, size 0x100, virtual false, abstract: false, final false
   inline void BuyLevelButtonWasShown(::GlobalNamespace::BeatmapLevel* level, ::StringW page, ::StringW customText);
 
-  /// @brief Method BuyPackButtonWasPressed, addr 0x3a07be4, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method BuyPackButtonWasPressed, addr 0x39f23fc, size 0x148, virtual false, abstract: false, final false
   inline void BuyPackButtonWasPressed(::GlobalNamespace::BeatmapLevelPack* pack, ::StringW page, ::StringW customText);
 
-  /// @brief Method BuyPackButtonWasShown, addr 0x3a07d2c, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method BuyPackButtonWasShown, addr 0x39f2544, size 0x100, virtual false, abstract: false, final false
   inline void BuyPackButtonWasShown(::GlobalNamespace::BeatmapLevelPack* pack, ::StringW page, ::StringW customText);
 
-  /// @brief Method CreateBannerData, addr 0x3a07180, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method CreateBannerData, addr 0x39f1998, size 0xb0, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::PromoInfo_DlcPromoPanelModel_BannerData CreateBannerData(::GlobalNamespace::PromoBannerInfoSO* promoBannerInfo);
 
-  /// @brief Method GetExperimentEventData, addr 0x3a074bc, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method GetExperimentEventData, addr 0x39f1cd4, size 0x180, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::Dictionary_2<::StringW, ::StringW>* GetExperimentEventData(::StringW itemId, ::StringW page, ::StringW customText);
 
-  /// @brief Method GetPackDataForMainMenuPromoBannerInternal, addr 0x3a06844, size 0x4f4, virtual false, abstract: false, final false
+  /// @brief Method GetPackDataForMainMenuPromoBannerInternal, addr 0x39f105c, size 0x4f4, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::System::ValueTuple_2<::GlobalNamespace::DlcPromoPanelModel_PromoInfo*, bool>> GetPackDataForMainMenuPromoBannerInternal();
 
   /// [AsyncStateMachine(typeof(DlcPromoPanelModel::<HandleAdditionalContentModelDidInvalidateData>d__27))]
-  /// @brief Method HandleAdditionalContentModelDidInvalidateData, addr 0x3a06e68, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method HandleAdditionalContentModelDidInvalidateData, addr 0x39f1680, size 0xa4, virtual false, abstract: false, final false
   inline void HandleAdditionalContentModelDidInvalidateData();
 
-  /// @brief Method HandleColdplayBuyClicked, addr 0x3a07998, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method HandleColdplayBuyClicked, addr 0x39f21b0, size 0x14c, virtual false, abstract: false, final false
   inline void HandleColdplayBuyClicked(::StringW itemId);
 
-  /// @brief Method HandleColdplayPurchased, addr 0x3a07eac, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method HandleColdplayPurchased, addr 0x39f26c4, size 0x14c, virtual false, abstract: false, final false
   inline void HandleColdplayPurchased(::StringW itemId);
 
-  /// @brief Method HandleDidCatalogLoadOrUpdate, addr 0x3a06f0c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleDidCatalogLoadOrUpdate, addr 0x39f1724, size 0x4, virtual false, abstract: false, final false
   inline void HandleDidCatalogLoadOrUpdate();
 
-  /// @brief Method LevelPackWasPurchased, addr 0x3a07e2c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method LevelPackWasPurchased, addr 0x39f2644, size 0x80, virtual false, abstract: false, final false
   inline void LevelPackWasPurchased(::GlobalNamespace::BeatmapLevelPack* pack);
 
-  /// @brief Method LevelWasPurchased, addr 0x3a07ff8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method LevelWasPurchased, addr 0x39f2810, size 0xb4, virtual false, abstract: false, final false
   inline void LevelWasPurchased(::GlobalNamespace::BeatmapLevelPack* pack, ::GlobalNamespace::BeatmapLevel* level);
 
   /// [AsyncStateMachine(typeof(DlcPromoPanelModel::<LoadPackPromoInfoAsync>d__31))]
-  /// @brief Method LoadPackPromoInfoAsync, addr 0x3a07090, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method LoadPackPromoInfoAsync, addr 0x39f18a8, size 0xf0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::UnityW<::GlobalNamespace::PackPromoInfoSO>>* LoadPackPromoInfoAsync(::GlobalNamespace::PackDefinitionSO* pack);
 
-  /// @brief Method MainMenuDlcPromoBannerWasPressed, addr 0x3a0763c, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method MainMenuDlcPromoBannerWasPressed, addr 0x39f1e54, size 0x1e0, virtual false, abstract: false, final false
   inline void MainMenuDlcPromoBannerWasPressed(::GlobalNamespace::DlcPromoPanelModel_PromoInfo* promoInfo, ::StringW customText);
 
-  /// @brief Method MainMenuDlcPromoBannerWasShown, addr 0x3a072dc, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method MainMenuDlcPromoBannerWasShown, addr 0x39f1af4, size 0x1e0, virtual false, abstract: false, final false
   inline void MainMenuDlcPromoBannerWasShown(::GlobalNamespace::DlcPromoPanelModel_PromoInfo* promoInfo, ::StringW customText);
 
   static inline ::GlobalNamespace::DlcPromoPanelModel* New_ctor(::GlobalNamespace::IAdditionalContentModel* additionalContentModel, ::GlobalNamespace::BeatmapLevelsModel* beatmapLevelsModel,
@@ -1342,35 +1342,35 @@ public:
                                                                 ::GlobalNamespace::PlayerDataModel* playerDataModel, ::Analytics::Model::TelemetryModel* telemetryModel,
                                                                 ::BGLib::MetaRemoteAssets::MetaRemoteAssetsManager* metaRemoteAssetsManager);
 
-  /// @brief Method RequestNextPromo, addr 0x3a06d38, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method RequestNextPromo, addr 0x39f1550, size 0x6c, virtual false, abstract: false, final false
   inline void RequestNextPromo();
 
-  /// @brief Method RunModelDataUpdate, addr 0x3a0669c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method RunModelDataUpdate, addr 0x39f0eb4, size 0xf0, virtual false, abstract: false, final false
   inline void RunModelDataUpdate();
 
-  /// @brief Method Tick, addr 0x3a0678c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Tick, addr 0x39f0fa4, size 0xb8, virtual false, abstract: false, final false
   inline void Tick();
 
-  /// @brief Method TryGetPromoGroupId, addr 0x3a07264, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method TryGetPromoGroupId, addr 0x39f1a7c, size 0x78, virtual false, abstract: false, final false
   static inline bool TryGetPromoGroupId(::StringW promoId, ::by_ref<::StringW> promoGroupId);
 
   /// [AsyncStateMachine(typeof(DlcPromoPanelModel::<UpdateDlcPromoPanelDataAsync>d__29))]
-  /// @brief Method UpdateDlcPromoPanelDataAsync, addr 0x3a06f10, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method UpdateDlcPromoPanelDataAsync, addr 0x39f1728, size 0xc0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* UpdateDlcPromoPanelDataAsync(::System::Threading::CancellationToken cancellationToken);
 
   /// [AsyncStateMachine(typeof(DlcPromoPanelModel::<UpdateModelDataAsync>d__26))]
-  /// @brief Method UpdateModelDataAsync, addr 0x3a06da4, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method UpdateModelDataAsync, addr 0x39f15bc, size 0xc4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* UpdateModelDataAsync(/* [Nullable(2)] */ ::System::Threading::Tasks::Task* previousTask, ::System::Threading::CancellationToken cancellationToken);
 
   /// [AsyncStateMachine(typeof(DlcPromoPanelModel::<UpdateOwnedPacksAsync>d__46))]
-  /// @brief Method UpdateOwnedPacksAsync, addr 0x3a080ac, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method UpdateOwnedPacksAsync, addr 0x39f28c4, size 0xc4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* UpdateOwnedPacksAsync(::System::Threading::CancellationToken cancellationToken);
 
   /// [AsyncStateMachine(typeof(DlcPromoPanelModel::<UpdatePromoInfosAsync>d__30))]
-  /// @brief Method UpdatePromoInfosAsync, addr 0x3a06fd0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method UpdatePromoInfosAsync, addr 0x39f17e8, size 0xc0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* UpdatePromoInfosAsync(::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method Zenject.IInitializable.Initialize, addr 0x3a0668c, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Zenject.IInitializable.Initialize, addr 0x39f0ea4, size 0x10, virtual true, abstract: false, final true
   inline void Zenject_IInitializable_Initialize();
 
   constexpr ::GlobalNamespace::IAdditionalContentModel* const& __cordl_internal_get__additionalContentModel() const;
@@ -1489,7 +1489,7 @@ public:
   constexpr void
   __cordl_internal_set_mainMenuPromo(::GlobalNamespace::ObservableVariable_1<::System::Nullable_1<::System::ValueTuple_2<::GlobalNamespace::DlcPromoPanelModel_PromoInfo*, bool>>>* value);
 
-  /// @brief Method .ctor, addr 0x3a063c0, size 0x2cc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f0bd8, size 0x2cc, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::IAdditionalContentModel* additionalContentModel, ::GlobalNamespace::BeatmapLevelsModel* beatmapLevelsModel, ::GlobalNamespace::IAnalyticsModel* analyticsModel,
                     ::System::Collections::Generic::IEnumerable_1<::UnityW<::GlobalNamespace::DlcPromoPanelDataSO>>* defaultDlcPromoPanels, ::GlobalNamespace::PlayerDataModel* playerDataModel,
                     ::Analytics::Model::TelemetryModel* telemetryModel, ::BGLib::MetaRemoteAssets::MetaRemoteAssetsManager* metaRemoteAssetsManager);
@@ -1512,7 +1512,7 @@ public:
   DlcPromoPanelModel(DlcPromoPanelModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14680 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14678 };
 
   /// @brief Field kDefaultMaxDisplayCount offset 0xffffffff size 0x4
   static constexpr int32_t kDefaultMaxDisplayCount{ static_cast<int32_t>(0x3) };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Normals.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Normals)
@@ -35,16 +35,16 @@ public:
   /// @brief Field s_SmoothAvgCount, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_SmoothAvgCount, put = setStaticF_s_SmoothAvgCount)) ::ArrayW<float_t> s_SmoothAvgCount;
 
-  /// @brief Method CalculateHardNormals, addr 0x6b21dfc, size 0x470, virtual false, abstract: false, final false
+  /// @brief Method CalculateHardNormals, addr 0x6b09074, size 0x470, virtual false, abstract: false, final false
   static inline void CalculateHardNormals(::UnityEngine::ProBuilder::ProBuilderMesh* mesh);
 
-  /// @brief Method CalculateNormals, addr 0x6b2226c, size 0x58c, virtual false, abstract: false, final false
+  /// @brief Method CalculateNormals, addr 0x6b094e4, size 0x58c, virtual false, abstract: false, final false
   static inline void CalculateNormals(::UnityEngine::ProBuilder::ProBuilderMesh* mesh);
 
-  /// @brief Method CalculateTangents, addr 0x6b218c4, size 0x538, virtual false, abstract: false, final false
+  /// @brief Method CalculateTangents, addr 0x6b08b3c, size 0x538, virtual false, abstract: false, final false
   static inline void CalculateTangents(::UnityEngine::ProBuilder::ProBuilderMesh* mesh);
 
-  /// @brief Method ClearIntArray, addr 0x6b217c0, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method ClearIntArray, addr 0x6b08a38, size 0x104, virtual false, abstract: false, final false
   static inline void ClearIntArray(int32_t count);
 
   static inline ::ArrayW<int32_t> getStaticF_s_CachedIntArray();
@@ -74,7 +74,7 @@ public:
   Normals(Normals const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17318 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17316 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/Features/Interactions/EyeGazeInteraction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/Features/zzzz__OpenXRInteractionFeature_def.hpp"
 #include "UnityEngine/XR/OpenXR/Input/zzzz__OpenXRDevice_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EyeGazeInteraction)
 namespace UnityEngine::XR::OpenXR::Features::Interactions {
@@ -45,7 +45,7 @@ public:
   /// @brief [InputControl(offset = 0, usages = new[] { "Device", "gaze" })]
   __declspec(property(get = get_pose, put = set_pose)) ::UnityEngine::XR::OpenXR::Input::PoseControl* pose;
 
-  /// @brief Method FinishSetup, addr 0x6e8dd9c, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x6e75014, size 0x70, virtual true, abstract: false, final false
   inline void FinishSetup();
 
   static inline ::UnityEngine::XR::OpenXR::Features::Interactions::EyeGazeInteraction_EyeGazeDevice* New_ctor();
@@ -56,15 +56,15 @@ public:
 
   constexpr void __cordl_internal_set__pose_k__BackingField(::UnityEngine::XR::OpenXR::Input::PoseControl* value);
 
-  /// @brief Method .ctor, addr 0x6e8de0c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e75084, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pose, addr 0x6e8dd8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pose, addr 0x6e75004, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::Input::PoseControl* get_pose();
 
   /// [CompilerGenerated]
-  /// @brief Method set_pose, addr 0x6e8dd94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pose, addr 0x6e7500c, size 0x8, virtual false, abstract: false, final false
   inline void set_pose(::UnityEngine::XR::OpenXR::Input::PoseControl* value);
 
 protected:
@@ -82,7 +82,7 @@ public:
   EyeGazeInteraction_EyeGazeDevice(EyeGazeInteraction_EyeGazeDevice const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17669 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17667 };
 
   /// [CompilerGenerated]
   /// @brief Field <pose>k__BackingField, offset: 0x188, size: 0x8, def value: None
@@ -105,27 +105,27 @@ public:
   // Declarations
   using EyeGazeDevice = ::UnityEngine::XR::OpenXR::Features::Interactions::EyeGazeInteraction_EyeGazeDevice;
 
-  /// @brief Method GetDeviceLayoutName, addr 0x6e8d7a4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method GetDeviceLayoutName, addr 0x6e74a1c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW GetDeviceLayoutName();
 
-  /// @brief Method GetInteractionProfileType, addr 0x6e8d6f0, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method GetInteractionProfileType, addr 0x6e74968, size 0xb4, virtual true, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_InteractionProfileType GetInteractionProfileType();
 
   static inline ::UnityEngine::XR::OpenXR::Features::Interactions::EyeGazeInteraction* New_ctor();
 
-  /// @brief Method OnInstanceCreate, addr 0x6e8d4b4, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method OnInstanceCreate, addr 0x6e7472c, size 0x6c, virtual true, abstract: false, final false
   inline bool OnInstanceCreate(uint64_t instance);
 
-  /// @brief Method RegisterActionMapsWithRuntime, addr 0x6e8d7e8, size 0x548, virtual true, abstract: false, final false
+  /// @brief Method RegisterActionMapsWithRuntime, addr 0x6e74a60, size 0x548, virtual true, abstract: false, final false
   inline void RegisterActionMapsWithRuntime();
 
-  /// @brief Method RegisterDeviceLayout, addr 0x6e8d520, size 0x160, virtual true, abstract: false, final false
+  /// @brief Method RegisterDeviceLayout, addr 0x6e74798, size 0x160, virtual true, abstract: false, final false
   inline void RegisterDeviceLayout();
 
-  /// @brief Method UnregisterDeviceLayout, addr 0x6e8d680, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method UnregisterDeviceLayout, addr 0x6e748f8, size 0x70, virtual true, abstract: false, final false
   inline void UnregisterDeviceLayout();
 
-  /// @brief Method .ctor, addr 0x6e8dd30, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e74fa8, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -143,7 +143,7 @@ public:
   EyeGazeInteraction(EyeGazeInteraction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17670 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17668 };
 
   /// @brief Field extensionString offset 0xffffffff size 0x8
   static constexpr ::ConstString extensionString{ u"XR_EXT_eye_gaze_interaction" };

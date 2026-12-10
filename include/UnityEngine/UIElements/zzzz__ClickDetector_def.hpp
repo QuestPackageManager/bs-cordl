@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ClickDetector.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -59,7 +59,7 @@ public:
 
   static inline ::UnityEngine::UIElements::ClickDetector_ButtonClickStatus* New_ctor();
 
-  /// @brief Method Reset, addr 0x70d0bbc, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x70b7e40, size 0x68, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr int32_t const& __cordl_internal_get_m_ClickCount() const;
@@ -86,7 +86,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Target(::UnityEngine::UIElements::VisualElement* value);
 
-  /// @brief Method .ctor, addr 0x70d0990, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70b7c14, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -148,13 +148,13 @@ public:
   __declspec(property(get = __cordl_internal_get_m_ClickStatus,
                       put = __cordl_internal_set_m_ClickStatus)) ::System::Collections::Generic::List_1<::UnityEngine::UIElements::ClickDetector_ButtonClickStatus*>* m_ClickStatus;
 
-  /// @brief Method CancelClickTracking, addr 0x70d1120, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method CancelClickTracking, addr 0x70b83a4, size 0x104, virtual false, abstract: false, final false
   inline void CancelClickTracking(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method Cleanup, addr 0x70d1224, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method Cleanup, addr 0x70b84a8, size 0x154, virtual false, abstract: false, final false
   inline void Cleanup(::System::Collections::Generic::List_1<::UnityEngine::UIElements::VisualElement*>* elements);
 
-  /// @brief Method ContainsPointer, addr 0x70d0ecc, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method ContainsPointer, addr 0x70b8150, size 0x254, virtual false, abstract: false, final false
   static inline bool ContainsPointer(::UnityEngine::UIElements::VisualElement* element, ::UnityEngine::UIElements::IPointerEvent* pe);
 
   static inline ::UnityEngine::UIElements::ClickDetector* New_ctor();
@@ -164,10 +164,10 @@ public:
     requires(::cordl_internals::type_constraint<TEvent, ::UnityEngine::UIElements::PointerEventBase_1<TEvent>*> && ::cordl_internals::default_constructor_constraint<TEvent>)
   inline void ProcessEvent(::UnityEngine::UIElements::PointerEventBase_1<TEvent>* evt);
 
-  /// @brief Method SendClickEvent, addr 0x70d0c24, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method SendClickEvent, addr 0x70b7ea8, size 0x2a8, virtual false, abstract: false, final false
   inline void SendClickEvent(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method StartClickTracking, addr 0x70d0994, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method StartClickTracking, addr 0x70b7c18, size 0x228, virtual false, abstract: false, final false
   inline void StartClickTracking(::UnityEngine::UIElements::EventBase* evt);
 
   constexpr ::System::Collections::Generic::List_1<::UnityEngine::UIElements::ClickDetector_ButtonClickStatus*>* const& __cordl_internal_get_m_ClickStatus() const;
@@ -176,19 +176,19 @@ public:
 
   constexpr void __cordl_internal_set_m_ClickStatus(::System::Collections::Generic::List_1<::UnityEngine::UIElements::ClickDetector_ButtonClickStatus*>* value);
 
-  /// @brief Method .ctor, addr 0x70d071c, size 0x274, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70b79a0, size 0x274, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__s_DoubleClickTime_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_s_DoubleClickTime, addr 0x70d0660, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_s_DoubleClickTime, addr 0x70b78e4, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_s_DoubleClickTime();
 
   static inline void setStaticF__s_DoubleClickTime_k__BackingField(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_s_DoubleClickTime, addr 0x70d06bc, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_s_DoubleClickTime, addr 0x70b7940, size 0x60, virtual false, abstract: false, final false
   static inline void set_s_DoubleClickTime(int32_t value);
 
 protected:

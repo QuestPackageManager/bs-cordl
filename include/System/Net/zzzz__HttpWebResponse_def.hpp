@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/HttpWebResponse.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/zzzz__HttpStatusCode_def.hpp"
 #include "System/Net/zzzz__WebResponse_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(HttpWebResponse)
 namespace System::IO {
@@ -108,22 +108,22 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method CheckDisposed, addr 0x679d0d4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method CheckDisposed, addr 0x678434c, size 0x74, virtual false, abstract: false, final false
   inline void CheckDisposed();
 
-  /// @brief Method Close, addr 0x679d3e4, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x678465c, size 0x34, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method Dispose, addr 0x679d428, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x67846a0, size 0x14, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method FillCookies, addr 0x679cad0, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method FillCookies, addr 0x6783d48, size 0x224, virtual false, abstract: false, final false
   inline void FillCookies();
 
-  /// @brief Method GetObjectData, addr 0x679d21c, size 0x1c8, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x6784494, size 0x1c8, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method GetResponseStream, addr 0x679d168, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetResponseStream, addr 0x67843e0, size 0xa8, virtual true, abstract: false, final false
   inline ::System::IO::Stream* GetResponseStream();
 
   static inline ::System::Net::HttpWebResponse* New_ctor();
@@ -135,10 +135,10 @@ public:
 
   static inline ::System::Net::HttpWebResponse* New_ctor(::System::Uri* uri, ::StringW method, ::System::Net::WebResponseStream* stream, ::System::Net::CookieContainer* container);
 
-  /// @brief Method System.IDisposable.Dispose, addr 0x679d418, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x6784690, size 0x10, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
-  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x679d210, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x6784488, size 0xc, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_ISerializable_GetObjectData(::System::Runtime::Serialization::SerializationInfo* serializationInfo,
                                                                        ::System::Runtime::Serialization::StreamingContext streamingContext);
 
@@ -214,29 +214,29 @@ public:
 
   constexpr void __cordl_internal_set_webHeaders(::System::Net::WebHeaderCollection* value);
 
-  /// @brief Method .ctor, addr 0x679ca20, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6783c98, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [Obsolete("Serialization is obsoleted for this type", false)]
-  /// @brief Method .ctor, addr 0x679ccf4, size 0x3c0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6783f6c, size 0x3c0, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method .ctor, addr 0x679ca24, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6783c9c, size 0xac, virtual false, abstract: false, final false
   inline void _ctor(::System::Uri* uri, ::StringW method, ::System::Net::HttpStatusCode status, ::System::Net::WebHeaderCollection* headers);
 
-  /// @brief Method .ctor, addr 0x679c1e0, size 0x2f0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6783458, size 0x2f0, virtual false, abstract: false, final false
   inline void _ctor(::System::Uri* uri, ::StringW method, ::System::Net::WebResponseStream* stream, ::System::Net::CookieContainer* container);
 
-  /// @brief Method get_Headers, addr 0x679d0b4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Headers, addr 0x678432c, size 0x8, virtual true, abstract: false, final false
   inline ::System::Net::WebHeaderCollection* get_Headers();
 
-  /// @brief Method get_ResponseUri, addr 0x679d0bc, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_ResponseUri, addr 0x6784334, size 0x18, virtual true, abstract: false, final false
   inline ::System::Uri* get_ResponseUri();
 
-  /// @brief Method get_StatusCode, addr 0x679d148, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_StatusCode, addr 0x67843c0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Net::HttpStatusCode get_StatusCode();
 
-  /// @brief Method get_StatusDescription, addr 0x679d150, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_StatusDescription, addr 0x67843c8, size 0x18, virtual true, abstract: false, final false
   inline ::StringW get_StatusDescription();
 
   /// @brief Convert to "::System::IDisposable"
@@ -260,7 +260,7 @@ public:
   HttpWebResponse(HttpWebResponse const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12552 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12550 };
 
   /// @brief Field uri, offset: 0x20, size: 0x8, def value: None
   ::System::Uri* ___uri;

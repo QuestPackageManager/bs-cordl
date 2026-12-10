@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/BuildingBlocks/VariantCheckpoint.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(VariantCheckpoint)
 // Forward declare root types
 namespace Meta::XR::BuildingBlocks {
@@ -44,13 +44,13 @@ public:
 
   constexpr void __cordl_internal_set__value(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5e9070c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e77978, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::StringW memberName, ::StringW value);
 
-  /// @brief Method get_MemberName, addr 0x5e906fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MemberName, addr 0x5e77968, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_MemberName();
 
-  /// @brief Method get_Value, addr 0x5e90704, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x5e77970, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Value();
 
 protected:
@@ -68,7 +68,7 @@ public:
   VariantCheckpoint(VariantCheckpoint const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22163 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22079 };
 
   /// [SerializeField]
   /// @brief Field _memberName, offset: 0x10, size: 0x8, def value: None

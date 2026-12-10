@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BloomPrePassGraphicsSettingsPresetsSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__NamedPreset_def.hpp"
 #include "GlobalNamespace/zzzz__NamedPresetsSO_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(BloomPrePassGraphicsSettingsPresetsSO)
 namespace GlobalNamespace {
 class BloomPrePassEffectSO;
@@ -46,7 +46,7 @@ public:
 
   constexpr void __cordl_internal_set_bloomPrePassEffect(::UnityW<::GlobalNamespace::BloomPrePassEffectSO> value);
 
-  /// @brief Method .ctor, addr 0x39e629c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39d0ab4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -64,7 +64,7 @@ public:
   BloomPrePassGraphicsSettingsPresetsSO_Preset(BloomPrePassGraphicsSettingsPresetsSO_Preset const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14519 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14517 };
 
   /// @brief Field bloomPrePassEffect, offset: 0x18, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::BloomPrePassEffectSO> ___bloomPrePassEffect;
@@ -101,13 +101,13 @@ public:
 
   constexpr void __cordl_internal_set__presets(::ArrayW<::GlobalNamespace::BloomPrePassGraphicsSettingsPresetsSO_Preset*> value);
 
-  /// @brief Method .ctor, addr 0x39e628c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39d0aa4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_namedPresets, addr 0x39e6284, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_namedPresets, addr 0x39d0a9c, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::NamedPreset*> get_namedPresets();
 
-  /// @brief Method get_presets, addr 0x39e627c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_presets, addr 0x39d0a94, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::BloomPrePassGraphicsSettingsPresetsSO_Preset*> get_presets();
 
 protected:
@@ -125,7 +125,7 @@ public:
   BloomPrePassGraphicsSettingsPresetsSO(BloomPrePassGraphicsSettingsPresetsSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14520 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14518 };
 
   /// [SerializeField]
   /// @brief Field _presets, offset: 0x18, size: 0x8, def value: None

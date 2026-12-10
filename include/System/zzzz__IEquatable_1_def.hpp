@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/IEquatable_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 CORDL_MODULE_EXPORT(IEquatable_1)

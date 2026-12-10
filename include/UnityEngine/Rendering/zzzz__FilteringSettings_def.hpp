@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/FilteringSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__RenderQueueRange_def.hpp"
@@ -45,35 +45,35 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::Rendering::FilteringSettings>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::Rendering::FilteringSettings>*();
 
-  /// @brief Method Equals, addr 0x6fbdca4, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6fa4f28, size 0x8c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6fbdba4, size 0xd8, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6fa4e28, size 0xd8, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::Rendering::FilteringSettings other);
 
-  /// @brief Method GetHashCode, addr 0x6fbdd30, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6fa4fb4, size 0x98, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method .ctor, addr 0x6fbda7c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fa4d00, size 0xf0, virtual false, abstract: false, final false
   inline void _ctor(/* [DefaultValue("RenderQueueRange.all")] */ ::System::Nullable_1<::UnityEngine::Rendering::RenderQueueRange> renderQueueRange, int32_t layerMask, uint32_t renderingLayerMask,
                     int32_t excludeMotionVectorObjects);
 
-  /// @brief Method get_renderQueueRange, addr 0x6fbdb7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_renderQueueRange, addr 0x6fa4e00, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderQueueRange get_renderQueueRange();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::Rendering::FilteringSettings>"
   constexpr ::System::IEquatable_1<::UnityEngine::Rendering::FilteringSettings>* i___System__IEquatable_1___UnityEngine__Rendering__FilteringSettings_();
 
-  /// @brief Method op_Equality, addr 0x6fbdddc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6fa5060, size 0x28, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::Rendering::FilteringSettings left, ::UnityEngine::Rendering::FilteringSettings right);
 
-  /// @brief Method set_batchLayerMask, addr 0x6fbdb84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_batchLayerMask, addr 0x6fa4e08, size 0x8, virtual false, abstract: false, final false
   inline void set_batchLayerMask(uint32_t value);
 
-  /// @brief Method set_excludeMotionVectorObjects, addr 0x6fbdb8c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_excludeMotionVectorObjects, addr 0x6fa4e10, size 0xc, virtual false, abstract: false, final false
   inline void set_excludeMotionVectorObjects(bool value);
 
-  /// @brief Method set_forceAllMotionVectorObjects, addr 0x6fbdb98, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_forceAllMotionVectorObjects, addr 0x6fa4e1c, size 0xc, virtual false, abstract: false, final false
   inline void set_forceAllMotionVectorObjects(bool value);
 
   // Ctor Parameters []
@@ -89,7 +89,7 @@ public:
                               int32_t m_ExcludeMotionVectorObjects, int32_t m_ForceAllMotionVectorObjects, ::UnityEngine::Rendering::SortingLayerRange m_SortingLayerRange) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10421 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10419 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

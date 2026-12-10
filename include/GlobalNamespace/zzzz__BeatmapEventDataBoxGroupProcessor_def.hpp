@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapEventDataBoxGroupProcessor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -46,15 +46,15 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::ISortedListItemProcessor_1<::GlobalNamespace::BeatmapEventDataBoxGroup*>"
   constexpr operator ::GlobalNamespace::ISortedListItemProcessor_1<::GlobalNamespace::BeatmapEventDataBoxGroup*>*() noexcept;
 
-  /// @brief Method ClearDirtyData, addr 0x39c9ed0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method ClearDirtyData, addr 0x39b46e8, size 0x54, virtual false, abstract: false, final false
   inline void ClearDirtyData();
 
   static inline ::GlobalNamespace::BeatmapEventDataBoxGroupProcessor* New_ctor();
 
-  /// @brief Method ProcessBeforeDeleteData, addr 0x39cacd8, size 0x368, virtual true, abstract: false, final true
+  /// @brief Method ProcessBeforeDeleteData, addr 0x39b54f0, size 0x368, virtual true, abstract: false, final true
   inline void ProcessBeforeDeleteData(::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapEventDataBoxGroup*>* nodeToDelete);
 
-  /// @brief Method ProcessInsertedData, addr 0x39ca710, size 0x5c8, virtual true, abstract: false, final true
+  /// @brief Method ProcessInsertedData, addr 0x39b4f28, size 0x5c8, virtual true, abstract: false, final true
   inline void ProcessInsertedData(::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapEventDataBoxGroup*>* insertedNode);
 
   constexpr ::System::Collections::Generic::HashSet_1<::GlobalNamespace::BeatmapEventDataBoxGroup_ElementData*>* const& __cordl_internal_get__dirtyElements() const;
@@ -63,10 +63,10 @@ public:
 
   constexpr void __cordl_internal_set__dirtyElements(::System::Collections::Generic::HashSet_1<::GlobalNamespace::BeatmapEventDataBoxGroup_ElementData*>* value);
 
-  /// @brief Method .ctor, addr 0x39c9ad0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39b42e8, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_dirtyElements, addr 0x39ca708, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dirtyElements, addr 0x39b4f20, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyCollection_1<::GlobalNamespace::BeatmapEventDataBoxGroup_ElementData*>* get_dirtyElements();
 
   /// @brief Convert to "::GlobalNamespace::ISortedListItemProcessor_1<::GlobalNamespace::BeatmapEventDataBoxGroup*>"
@@ -88,7 +88,7 @@ public:
   BeatmapEventDataBoxGroupProcessor(BeatmapEventDataBoxGroupProcessor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14376 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14374 };
 
   /// @brief Field _dirtyElements, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::HashSet_1<::GlobalNamespace::BeatmapEventDataBoxGroup_ElementData*>* ____dirtyElements;

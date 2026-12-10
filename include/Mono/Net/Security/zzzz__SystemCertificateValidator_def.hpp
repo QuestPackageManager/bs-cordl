@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Mono/Net/Security/SystemCertificateValidator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/X509Certificates/zzzz__X509KeyUsageFlags_def.hpp"
@@ -29,7 +29,7 @@ public:
   /// @brief Field s_flags, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_s_flags, put = setStaticF_s_flags)) ::System::Security::Cryptography::X509Certificates::X509KeyUsageFlags s_flags;
 
-  /// @brief Method NeedsChain, addr 0x64328d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method NeedsChain, addr 0x6419b48, size 0x8, virtual false, abstract: false, final false
   static inline bool NeedsChain(::Mono::Security::Interface::MonoTlsSettings* settings);
 
   static inline bool getStaticF_is_macosx();
@@ -55,7 +55,7 @@ public:
   SystemCertificateValidator(SystemCertificateValidator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11978 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11976 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/Exceptions/ResourceManagerException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ResourceManagerException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -38,19 +38,19 @@ public:
   static inline ::UnityEngine::ResourceManagement::Exceptions::ResourceManagerException* New_ctor(::System::Runtime::Serialization::SerializationInfo* message,
                                                                                                   ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method ToString, addr 0x6d772d0, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6d5e548, size 0xb8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6d77114, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d5e38c, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6d7716c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d5e3e4, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x6d771d8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d5e450, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* innerException);
 
-  /// @brief Method .ctor, addr 0x6d7724c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d5e4c4, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* message, ::System::Runtime::Serialization::StreamingContext context);
 
 protected:
@@ -68,7 +68,7 @@ public:
   ResourceManagerException(ResourceManagerException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19172 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19170 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

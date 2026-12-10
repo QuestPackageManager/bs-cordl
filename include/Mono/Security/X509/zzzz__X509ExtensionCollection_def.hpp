@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/X509/X509ExtensionCollection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/zzzz__CollectionBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509ExtensionCollection)
 namespace Mono::Security::X509 {
@@ -42,14 +42,14 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerable"
   constexpr operator ::System::Collections::IEnumerable*() noexcept;
 
-  /// @brief Method IndexOf, addr 0x5eed450, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x5ed46bc, size 0x138, virtual false, abstract: false, final false
   inline int32_t IndexOf(::StringW oid);
 
   static inline ::Mono::Security::X509::X509ExtensionCollection* New_ctor();
 
   static inline ::Mono::Security::X509::X509ExtensionCollection* New_ctor(::Mono::Security::ASN1* asn1);
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x5eed588, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x5ed47f4, size 0x20, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   constexpr bool const& __cordl_internal_get_readOnly() const;
@@ -58,13 +58,13 @@ public:
 
   constexpr void __cordl_internal_set_readOnly(bool value);
 
-  /// @brief Method .ctor, addr 0x5eed448, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ed46b4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5ee9208, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ed0474, size 0x138, virtual false, abstract: false, final false
   inline void _ctor(::Mono::Security::ASN1* asn1);
 
-  /// @brief Method get_Item, addr 0x5eecaec, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x5ed3d58, size 0xbc, virtual false, abstract: false, final false
   inline ::Mono::Security::X509::X509Extension* get_Item(::StringW oid);
 
   /// @brief Convert to "::System::Collections::IEnumerable"
@@ -85,7 +85,7 @@ public:
   X509ExtensionCollection(X509ExtensionCollection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20024 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20022 };
 
   /// @brief Field readOnly, offset: 0x18, size: 0x1, def value: None
   bool ___readOnly;

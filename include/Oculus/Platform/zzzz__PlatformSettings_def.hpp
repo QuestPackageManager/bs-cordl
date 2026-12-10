@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/PlatformSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PlatformSettings)
 // Forward declare root types
 namespace Oculus::Platform {
@@ -61,41 +61,41 @@ public:
 
   constexpr void __cordl_internal_set_ovrUseStandalonePlatform(bool value);
 
-  /// @brief Method .ctor, addr 0x6242518, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6229784, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityW<::Oculus::Platform::PlatformSettings> getStaticF_instance();
 
-  /// @brief Method get_AppID, addr 0x6235a20, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_AppID, addr 0x621cc8c, size 0x1c, virtual false, abstract: false, final false
   static inline ::StringW get_AppID();
 
-  /// @brief Method get_Instance, addr 0x6242308, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method get_Instance, addr 0x6229574, size 0x138, virtual false, abstract: false, final false
   static inline ::UnityW<::Oculus::Platform::PlatformSettings> get_Instance();
 
-  /// @brief Method get_MobileAppID, addr 0x62359e8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_MobileAppID, addr 0x621cc54, size 0x1c, virtual false, abstract: false, final false
   static inline ::StringW get_MobileAppID();
 
-  /// @brief Method get_UseMobileAppIDInEditor, addr 0x6235a04, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_UseMobileAppIDInEditor, addr 0x621cc70, size 0x1c, virtual false, abstract: false, final false
   static inline bool get_UseMobileAppIDInEditor();
 
-  /// @brief Method get_UseStandalonePlatform, addr 0x6234efc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_UseStandalonePlatform, addr 0x621c168, size 0x1c, virtual false, abstract: false, final false
   static inline bool get_UseStandalonePlatform();
 
   static inline void setStaticF_instance(::UnityW<::Oculus::Platform::PlatformSettings> value);
 
-  /// @brief Method set_AppID, addr 0x6242440, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_AppID, addr 0x62296ac, size 0x20, virtual false, abstract: false, final false
   static inline void set_AppID(::StringW value);
 
-  /// @brief Method set_Instance, addr 0x62424c8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_Instance, addr 0x6229734, size 0x50, virtual false, abstract: false, final false
   static inline void set_Instance(::Oculus::Platform::PlatformSettings* value);
 
-  /// @brief Method set_MobileAppID, addr 0x6242460, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_MobileAppID, addr 0x62296cc, size 0x20, virtual false, abstract: false, final false
   static inline void set_MobileAppID(::StringW value);
 
-  /// @brief Method set_UseMobileAppIDInEditor, addr 0x62424a4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method set_UseMobileAppIDInEditor, addr 0x6229710, size 0x24, virtual false, abstract: false, final false
   static inline void set_UseMobileAppIDInEditor(bool value);
 
-  /// @brief Method set_UseStandalonePlatform, addr 0x6242480, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method set_UseStandalonePlatform, addr 0x62296ec, size 0x24, virtual false, abstract: false, final false
   static inline void set_UseStandalonePlatform(bool value);
 
 protected:
@@ -113,7 +113,7 @@ public:
   PlatformSettings(PlatformSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18550 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18548 };
 
   /// [SerializeField]
   /// @brief Field ovrAppID, offset: 0x18, size: 0x8, def value: None

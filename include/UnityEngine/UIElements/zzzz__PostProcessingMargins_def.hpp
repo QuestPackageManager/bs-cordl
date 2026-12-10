@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/PostProcessingMargins.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -32,28 +32,28 @@ public:
   /// @brief [CreateProperty]
   __declspec(property(get = get_top, put = set_top)) float_t top;
 
-  /// @brief Method get_bottom, addr 0x72742b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bottom, addr 0x725b53c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_bottom();
 
-  /// @brief Method get_left, addr 0x7274288, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_left, addr 0x725b50c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_left();
 
-  /// @brief Method get_right, addr 0x72742a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_right, addr 0x725b52c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_right();
 
-  /// @brief Method get_top, addr 0x7274298, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_top, addr 0x725b51c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_top();
 
-  /// @brief Method set_bottom, addr 0x72742c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_bottom, addr 0x725b544, size 0x8, virtual false, abstract: false, final false
   inline void set_bottom(float_t value);
 
-  /// @brief Method set_left, addr 0x7274290, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_left, addr 0x725b514, size 0x8, virtual false, abstract: false, final false
   inline void set_left(float_t value);
 
-  /// @brief Method set_right, addr 0x72742b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_right, addr 0x725b534, size 0x8, virtual false, abstract: false, final false
   inline void set_right(float_t value);
 
-  /// @brief Method set_top, addr 0x72742a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_top, addr 0x725b524, size 0x8, virtual false, abstract: false, final false
   inline void set_top(float_t value);
 
   // Ctor Parameters []

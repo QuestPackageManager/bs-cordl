@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NetworkPlayersViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NetworkPlayersViewController)
 namespace GlobalNamespace {
 class INetworkPlayerModel;
@@ -51,33 +51,33 @@ public:
 
   __declspec(property(get = get_otherPlayersTitle)) ::StringW otherPlayersTitle;
 
-  /// @brief Method DidActivate, addr 0x5e7494c, size 0x2f8, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5e5bbb8, size 0x2f8, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method DidDeactivate, addr 0x5e74dd8, size 0x2c0, virtual true, abstract: false, final false
+  /// @brief Method DidDeactivate, addr 0x5e5c044, size 0x2c0, virtual true, abstract: false, final false
   inline void DidDeactivate(bool removedFromHierarchy, bool screenSystemDisabling);
 
-  /// @brief Method HandleInviteRequest, addr 0x5e750d8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleInviteRequest, addr 0x5e5c344, size 0x1c, virtual false, abstract: false, final false
   inline void HandleInviteRequest(::GlobalNamespace::INetworkPlayer* player);
 
-  /// @brief Method HandleJoinRequest, addr 0x5e750bc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleJoinRequest, addr 0x5e5c328, size 0x1c, virtual false, abstract: false, final false
   inline void HandleJoinRequest(::GlobalNamespace::INetworkPlayer* player);
 
-  /// @brief Method HandlePartyChanged, addr 0x5e750a4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method HandlePartyChanged, addr 0x5e5c310, size 0x18, virtual false, abstract: false, final false
   inline void HandlePartyChanged(::GlobalNamespace::INetworkPlayerModel* playerModel);
 
-  /// @brief Method NetworkPlayersViewControllerDidActivate, addr 0x5e74dd4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method NetworkPlayersViewControllerDidActivate, addr 0x5e5c040, size 0x4, virtual true, abstract: false, final false
   inline void NetworkPlayersViewControllerDidActivate(bool firstActivation, bool addedToHierarchy);
 
-  /// @brief Method NetworkPlayersViewControllerDidDeactivate, addr 0x5e75098, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method NetworkPlayersViewControllerDidDeactivate, addr 0x5e5c304, size 0x4, virtual true, abstract: false, final false
   inline void NetworkPlayersViewControllerDidDeactivate(bool removedFromHierarchy);
 
   static inline ::GlobalNamespace::NetworkPlayersViewController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e7509c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e5c308, size 0x8, virtual true, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Refresh, addr 0x5e74c44, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method Refresh, addr 0x5e5beb0, size 0x190, virtual false, abstract: false, final false
   inline void Refresh();
 
   constexpr ::UnityW<::GlobalNamespace::NetworkPlayersTableView> const& __cordl_internal_get__networkPlayersTableView() const;
@@ -104,15 +104,15 @@ public:
 
   constexpr void __cordl_internal_set_onJoinRequestEvent(::System::Action_1<::GlobalNamespace::INetworkPlayer*>* value);
 
-  /// @brief Method .ctor, addr 0x5e750f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e5c360, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_onInviteRequestEvent, addr 0x5e747cc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_onInviteRequestEvent, addr 0x5e5ba38, size 0xc0, virtual false, abstract: false, final false
   inline void add_onInviteRequestEvent(::System::Action_1<::GlobalNamespace::INetworkPlayer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onJoinRequestEvent, addr 0x5e7464c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_onJoinRequestEvent, addr 0x5e5b8b8, size 0xc0, virtual false, abstract: false, final false
   inline void add_onJoinRequestEvent(::System::Action_1<::GlobalNamespace::INetworkPlayer*>* value);
 
   /// @brief Method get_myPartyTitle, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -125,11 +125,11 @@ public:
   inline ::StringW get_otherPlayersTitle();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onInviteRequestEvent, addr 0x5e7488c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_onInviteRequestEvent, addr 0x5e5baf8, size 0xc0, virtual false, abstract: false, final false
   inline void remove_onInviteRequestEvent(::System::Action_1<::GlobalNamespace::INetworkPlayer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onJoinRequestEvent, addr 0x5e7470c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_onJoinRequestEvent, addr 0x5e5b978, size 0xc0, virtual false, abstract: false, final false
   inline void remove_onJoinRequestEvent(::System::Action_1<::GlobalNamespace::INetworkPlayer*>* value);
 
 protected:

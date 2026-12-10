@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Version.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Version)
 namespace System::Text {
@@ -88,22 +88,22 @@ public:
   /// @brief Convert operator to "::System::ISpanFormattable"
   constexpr operator ::System::ISpanFormattable*() noexcept;
 
-  /// @brief Method Clone, addr 0x60bde74, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x60a50e0, size 0x64, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method CompareTo, addr 0x60bdfd4, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x60a5240, size 0x68, virtual true, abstract: false, final true
   inline int32_t CompareTo(::System::Version* value);
 
-  /// @brief Method CompareTo, addr 0x60bdef8, size 0xc8, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x60a5164, size 0xc8, virtual true, abstract: false, final true
   inline int32_t CompareTo(::System::Object* version);
 
-  /// @brief Method Equals, addr 0x60be03c, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x60a52a8, size 0x70, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x60be0ac, size 0x60, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x60a5318, size 0x60, virtual true, abstract: false, final true
   inline bool Equals(::System::Version* obj);
 
-  /// @brief Method GetHashCode, addr 0x60be10c, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x60a5378, size 0x40, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::Version* New_ctor();
@@ -118,34 +118,34 @@ public:
 
   static inline ::System::Version* New_ctor(::System::Version* version);
 
-  /// @brief Method Parse, addr 0x60bddac, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x60a5018, size 0x98, virtual false, abstract: false, final false
   static inline ::System::Version* Parse(::StringW input);
 
-  /// @brief Method ParseVersion, addr 0x60be584, size 0x484, virtual false, abstract: false, final false
+  /// @brief Method ParseVersion, addr 0x60a57f0, size 0x484, virtual false, abstract: false, final false
   static inline ::System::Version* ParseVersion(::System::ReadOnlySpan_1<char16_t> input, bool throwOnFailure);
 
-  /// @brief Method System.ISpanFormattable.TryFormat, addr 0x60be558, size 0x2c, virtual true, abstract: false, final true
+  /// @brief Method System.ISpanFormattable.TryFormat, addr 0x60a57c4, size 0x2c, virtual true, abstract: false, final true
   inline bool System_ISpanFormattable_TryFormat(::System::Span_1<char16_t> destination, ::by_ref<int32_t> charsWritten, ::System::ReadOnlySpan_1<char16_t> format, ::System::IFormatProvider* provider);
 
-  /// @brief Method ToCachedStringBuilder, addr 0x60be1dc, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method ToCachedStringBuilder, addr 0x60a5448, size 0x238, virtual false, abstract: false, final false
   inline ::System::Text::StringBuilder* ToCachedStringBuilder(int32_t fieldCount);
 
-  /// @brief Method ToString, addr 0x60be14c, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x60a53b8, size 0x28, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ToString, addr 0x60be19c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x60a5408, size 0x40, virtual false, abstract: false, final false
   inline ::StringW ToString(int32_t fieldCount);
 
-  /// @brief Method TryFormat, addr 0x60be414, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method TryFormat, addr 0x60a5680, size 0x2c, virtual false, abstract: false, final false
   inline bool TryFormat(::System::Span_1<char16_t> destination, ::by_ref<int32_t> charsWritten);
 
-  /// @brief Method TryFormat, addr 0x60be440, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method TryFormat, addr 0x60a56ac, size 0x118, virtual false, abstract: false, final false
   inline bool TryFormat(::System::Span_1<char16_t> destination, int32_t fieldCount, ::by_ref<int32_t> charsWritten);
 
-  /// @brief Method TryParse, addr 0x60bea08, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method TryParse, addr 0x60a5c74, size 0x74, virtual false, abstract: false, final false
   static inline bool TryParse(::StringW input, ::by_ref<::System::Version*> result);
 
-  /// @brief Method TryParseComponent, addr 0x60beaa4, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method TryParseComponent, addr 0x60a5d10, size 0x138, virtual false, abstract: false, final false
   static inline bool TryParseComponent(::System::ReadOnlySpan_1<char16_t> component, ::StringW componentName, bool throwOnFailure, ::by_ref<int32_t> parsedComponent);
 
   constexpr int32_t const& __cordl_internal_get__Build() const;
@@ -172,37 +172,37 @@ public:
 
   constexpr void __cordl_internal_set__Revision(int32_t value);
 
-  /// @brief Method .ctor, addr 0x60bde44, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a50b0, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60bdcd8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a4f44, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor(int32_t major, int32_t minor);
 
-  /// @brief Method .ctor, addr 0x60bdc0c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a4e78, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor(int32_t major, int32_t minor, int32_t build);
 
-  /// @brief Method .ctor, addr 0x60bdb1c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a4d88, size 0xf0, virtual false, abstract: false, final false
   inline void _ctor(int32_t major, int32_t minor, int32_t build, int32_t revision);
 
-  /// @brief Method .ctor, addr 0x60bdd7c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a4fe8, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::StringW version);
 
-  /// @brief Method .ctor, addr 0x60bde54, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a50c0, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::System::Version* version);
 
-  /// @brief Method get_Build, addr 0x60bdee8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Build, addr 0x60a5154, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Build();
 
-  /// @brief Method get_DefaultFormatFieldCount, addr 0x60be174, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultFormatFieldCount, addr 0x60a53e0, size 0x28, virtual false, abstract: false, final false
   inline int32_t get_DefaultFormatFieldCount();
 
-  /// @brief Method get_Major, addr 0x60bded8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Major, addr 0x60a5144, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Major();
 
-  /// @brief Method get_Minor, addr 0x60bdee0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Minor, addr 0x60a514c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Minor();
 
-  /// @brief Method get_Revision, addr 0x60bdef0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Revision, addr 0x60a515c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Revision();
 
   /// @brief Convert to "::System::ICloneable"
@@ -220,22 +220,22 @@ public:
   /// @brief Convert to "::System::ISpanFormattable"
   constexpr ::System::ISpanFormattable* i___System__ISpanFormattable() noexcept;
 
-  /// @brief Method op_Equality, addr 0x60bdfc0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x60a522c, size 0x14, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Version* v1, ::System::Version* v2);
 
-  /// @brief Method op_GreaterThan, addr 0x60beca0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThan, addr 0x60a5f0c, size 0x10, virtual false, abstract: false, final false
   static inline bool op_GreaterThan(::System::Version* v1, ::System::Version* v2);
 
-  /// @brief Method op_GreaterThanOrEqual, addr 0x60becb0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThanOrEqual, addr 0x60a5f1c, size 0x10, virtual false, abstract: false, final false
   static inline bool op_GreaterThanOrEqual(::System::Version* v1, ::System::Version* v2);
 
-  /// @brief Method op_Inequality, addr 0x60bea7c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x60a5ce8, size 0x28, virtual false, abstract: false, final false
   static inline bool op_Inequality(::System::Version* v1, ::System::Version* v2);
 
-  /// @brief Method op_LessThan, addr 0x60bebdc, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_LessThan, addr 0x60a5e48, size 0x60, virtual false, abstract: false, final false
   static inline bool op_LessThan(::System::Version* v1, ::System::Version* v2);
 
-  /// @brief Method op_LessThanOrEqual, addr 0x60bec3c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method op_LessThanOrEqual, addr 0x60a5ea8, size 0x64, virtual false, abstract: false, final false
   static inline bool op_LessThanOrEqual(::System::Version* v1, ::System::Version* v2);
 
 protected:

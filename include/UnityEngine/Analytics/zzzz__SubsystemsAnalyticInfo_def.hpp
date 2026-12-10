@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Analytics/SubsystemsAnalyticInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Analytics/zzzz__SubsystemsAnalyticBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SubsystemsAnalyticInfo)
 // Forward declare root types
 namespace UnityEngine::Analytics {
@@ -35,7 +35,7 @@ public:
   __declspec(property(get = __cordl_internal_get_version, put = __cordl_internal_set_version)) ::StringW version;
 
   /// [RequiredByNativeCode]
-  /// @brief Method CreateSubsystemsAnalyticInfo, addr 0x72fdc60, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method CreateSubsystemsAnalyticInfo, addr 0x72e4ee4, size 0x54, virtual false, abstract: false, final false
   static inline ::UnityEngine::Analytics::SubsystemsAnalyticInfo* CreateSubsystemsAnalyticInfo();
 
   static inline ::UnityEngine::Analytics::SubsystemsAnalyticInfo* New_ctor();
@@ -64,7 +64,7 @@ public:
 
   constexpr void __cordl_internal_set_version(::StringW value);
 
-  /// @brief Method .ctor, addr 0x72fdbcc, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72e4e50, size 0x94, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -82,7 +82,7 @@ public:
   SubsystemsAnalyticInfo(SubsystemsAnalyticInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23420 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23336 };
 
   /// @brief Field id, offset: 0x38, size: 0x8, def value: None
   ::StringW ___id;

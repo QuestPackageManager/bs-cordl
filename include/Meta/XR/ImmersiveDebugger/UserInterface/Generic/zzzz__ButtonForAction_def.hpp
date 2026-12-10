@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/ButtonForAction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/zzzz__ButtonWithLabel_def.hpp"
@@ -35,13 +35,13 @@ public:
 
   constexpr void __cordl_internal_set__hook(::Meta::XR::ImmersiveDebugger::Manager::ActionHook* value);
 
-  /// @brief Method .ctor, addr 0x5eac340, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e935ac, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Action, addr 0x5eac338, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Action, addr 0x5e935a4, size 0x8, virtual false, abstract: false, final false
   inline ::Meta::XR::ImmersiveDebugger::Manager::ActionHook* get_Action();
 
-  /// @brief Method set_Action, addr 0x5ea8f14, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_Action, addr 0x5e90180, size 0x1c, virtual false, abstract: false, final false
   inline void set_Action(::Meta::XR::ImmersiveDebugger::Manager::ActionHook* value);
 
 protected:
@@ -59,7 +59,7 @@ public:
   ButtonForAction(ButtonForAction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18963 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18961 };
 
   /// @brief Field _hook, offset: 0xa0, size: 0x8, def value: None
   ::Meta::XR::ImmersiveDebugger::Manager::ActionHook* ____hook;

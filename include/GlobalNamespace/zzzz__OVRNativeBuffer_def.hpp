@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRNativeBuffer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -39,30 +39,30 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x6274d44, size 0x74, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x625bfb0, size 0x74, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x6274d14, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x625bf80, size 0x28, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method Finalize, addr 0x6274cbc, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x625bf28, size 0x58, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method GetCapacity, addr 0x6274d3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetCapacity, addr 0x625bfa8, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetCapacity();
 
-  /// @brief Method GetPointer, addr 0x626f654, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method GetPointer, addr 0x62568c0, size 0x2c, virtual false, abstract: false, final false
   inline ::System::IntPtr GetPointer(int32_t byteOffset);
 
   static inline ::GlobalNamespace::OVRNativeBuffer* New_ctor(int32_t numBytes);
 
-  /// @brief Method Reallocate, addr 0x6274c2c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Reallocate, addr 0x625be98, size 0x90, virtual false, abstract: false, final false
   inline void Reallocate(int32_t numBytes);
 
-  /// @brief Method Release, addr 0x6274db8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Release, addr 0x625c024, size 0x6c, virtual false, abstract: false, final false
   inline void Release();
 
-  /// @brief Method Reset, addr 0x626f650, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x62568bc, size 0x4, virtual false, abstract: false, final false
   inline void Reset(int32_t numBytes);
 
   constexpr bool const& __cordl_internal_get_disposed() const;
@@ -83,7 +83,7 @@ public:
 
   constexpr void __cordl_internal_set_m_ptr(::System::IntPtr value);
 
-  /// @brief Method .ctor, addr 0x626fa48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6256cb4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t numBytes);
 
   /// @brief Convert to "::System::IDisposable"
@@ -104,7 +104,7 @@ public:
   OVRNativeBuffer(OVRNativeBuffer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7261 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7259 };
 
   /// @brief Field disposed, offset: 0x10, size: 0x1, def value: None
   bool ___disposed;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PerformanceConfigurationChecks.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/Settings/zzzz__Settings_def.hpp"
@@ -13,7 +13,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/XR/zzzz__XRSettings_def.hpp"
 #include "UnityEngine/zzzz__SystemLanguage_def.hpp"
 #include "UnityEngine/zzzz__ThreadPriority_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -466,22 +466,22 @@ public:
   /// @brief Field xrConfig, offset 0x20, size 0x30
   __declspec(property(get = __cordl_internal_get_xrConfig, put = __cordl_internal_set_xrConfig)) ::GlobalNamespace::PerformanceConfigurationChecks_XRConfig xrConfig;
 
-  /// @brief Method CreateErrorLog, addr 0x5d442dc, size 0x244, virtual false, abstract: false, final false
+  /// @brief Method CreateErrorLog, addr 0x5d2bb9c, size 0x244, virtual false, abstract: false, final false
   inline ::StringW CreateErrorLog();
 
-  /// @brief Method IsValid, addr 0x5d44280, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method IsValid, addr 0x5d2bb40, size 0x5c, virtual false, abstract: false, final false
   inline bool IsValid();
 
   static inline ::GlobalNamespace::PerformanceConfigurationChecks* New_ctor();
 
-  /// @brief Method SetExpected, addr 0x5d44520, size 0x378, virtual false, abstract: false, final false
+  /// @brief Method SetExpected, addr 0x5d2bde0, size 0x378, virtual false, abstract: false, final false
   inline bool SetExpected(/* [IsReadOnly] */ ::by_ref<::BeatSaber::Settings::Settings const> settings, ::GlobalNamespace::PlayerSpecificSettings* playerSettings,
                           ::GlobalNamespace::GameplayModifierMask modifiers, ::BeatSaber::Automation::RecPlayBehaviourState* recPlayState);
 
   /// @brief Method VerifyEntry, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline void VerifyEntry(::StringW name, T expected, T actual);
 
-  /// @brief Method VerifyExpected, addr 0x5d44898, size 0x1530, virtual false, abstract: false, final false
+  /// @brief Method VerifyExpected, addr 0x5d2c158, size 0x1530, virtual false, abstract: false, final false
   inline bool VerifyExpected(/* [IsReadOnly] */ ::by_ref<::BeatSaber::Settings::Settings const> settings, ::GlobalNamespace::PlayerSpecificSettings* playerSettings,
                              ::GlobalNamespace::GameplayModifierMask modifiers, ::BeatSaber::Automation::RecPlayBehaviourState* recPlayState);
 
@@ -521,7 +521,7 @@ public:
 
   constexpr void __cordl_internal_set_xrConfig(::GlobalNamespace::PerformanceConfigurationChecks_XRConfig value);
 
-  /// @brief Method .ctor, addr 0x5d45dc8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d2d688, size 0x98, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

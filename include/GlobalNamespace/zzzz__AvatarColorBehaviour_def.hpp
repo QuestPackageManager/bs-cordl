@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AvatarColorBehaviour.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__EaseType_def.hpp"
@@ -52,13 +52,13 @@ public:
 
   static inline ::GlobalNamespace::AvatarColorBehaviour* New_ctor();
 
-  /// @brief Method OnGraphStart, addr 0x5d5b138, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method OnGraphStart, addr 0x5d429f8, size 0x78, virtual true, abstract: false, final false
   inline void OnGraphStart(::UnityEngine::Playables::Playable playable);
 
-  /// @brief Method OnPlayableDestroy, addr 0x5d5b3b4, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method OnPlayableDestroy, addr 0x5d42c74, size 0x90, virtual true, abstract: false, final false
   inline void OnPlayableDestroy(::UnityEngine::Playables::Playable playable);
 
-  /// @brief Method ProcessFrame, addr 0x5d5b1b0, size 0x204, virtual true, abstract: false, final false
+  /// @brief Method ProcessFrame, addr 0x5d42a70, size 0x204, virtual true, abstract: false, final false
   inline void ProcessFrame(::UnityEngine::Playables::Playable playable, ::UnityEngine::Playables::FrameData info, ::System::Object* playerData);
 
   constexpr ::UnityW<::BeatSaber::AvatarCore::AvatarVisualController> const& __cordl_internal_get__avatarVisualController() const;
@@ -91,7 +91,7 @@ public:
 
   constexpr void __cordl_internal_set__startColor(::UnityEngine::Color value);
 
-  /// @brief Method .ctor, addr 0x5d5b444, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d42d04, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -34,7 +34,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter___c::*)()>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter___c::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e3fcb0;
+  constexpr static std::size_t addrs = 0x6e26f28;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -48,7 +48,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter___c::*)(
     ::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter_InstanceIDs)>(&::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter___c::_GetInstanceIDs_b__26_0)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e3fcb4;
+  constexpr static std::size_t addrs = 0x6e26f2c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -97,7 +97,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::UnifiedRayTracing::AccelStructInstances* (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)()>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::get_Instances)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e3d0bc;
+  constexpr static std::size_t addrs = 0x6e24334;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -112,7 +112,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rend
                                                                                                                                  ::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool*)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::_ctor)> {
   constexpr static std::size_t size = 0xdc;
-  constexpr static std::size_t addrs = 0x6e3d0c4;
+  constexpr static std::size_t addrs = 0x6e2433c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter*>(),
@@ -130,7 +130,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rend
                                                                                                                                  ::UnityEngine::Rendering::UnifiedRayTracing::RayTracingResources*)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::_ctor)> {
   constexpr static std::size_t size = 0xa4;
-  constexpr static std::size_t addrs = 0x6e3d294;
+  constexpr static std::size_t addrs = 0x6e2450c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter*>(),
@@ -147,7 +147,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::UnifiedRayTracing::IRayTracingAccelStruct* (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)()>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::GetAccelerationStructure)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e3d704;
+  constexpr static std::size_t addrs = 0x6e2497c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -161,7 +161,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::UnifiedRayTracing::GeometryPool* (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)()>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::get_GeometryPool)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6e3d70c;
+  constexpr static std::size_t addrs = 0x6e24984;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -175,7 +175,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)(
     ::UnityEngine::Rendering::CommandBuffer*, ::StringW, ::UnityEngine::Rendering::UnifiedRayTracing::IRayTracingShader*)>(&::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::Bind)> {
   constexpr static std::size_t size = 0xe0;
-  constexpr static std::size_t addrs = 0x6e3d724;
+  constexpr static std::size_t addrs = 0x6e2499c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter*>(),
@@ -192,7 +192,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)()>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::Dispose)> {
   constexpr static std::size_t size = 0xe0;
-  constexpr static std::size_t addrs = 0x6e3db94;
+  constexpr static std::size_t addrs = 0x6e24e0c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -207,7 +207,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rend
                                                                                                                                  ::System::Span_1<uint32_t>, ::System::Span_1<bool>, uint32_t)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::AddInstance)> {
   constexpr static std::size_t size = 0x1d0;
-  constexpr static std::size_t addrs = 0x6e3ddf4;
+  constexpr static std::size_t addrs = 0x6e2506c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -226,7 +226,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rend
     int32_t, ::UnityEngine::Mesh*, ::UnityEngine::Matrix4x4, ::System::Span_1<uint32_t>, ::System::Span_1<uint32_t>, ::System::Span_1<bool>, uint32_t)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::AddInstance)> {
   constexpr static std::size_t size = 0x310;
-  constexpr static std::size_t addrs = 0x6e3e0fc;
+  constexpr static std::size_t addrs = 0x6e25374;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -245,7 +245,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)(int32_t, ::UnityEngine::Rendering::UnifiedRayTracing::TerrainDesc)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::AddInstance)> {
   constexpr static std::size_t size = 0x138;
-  constexpr static std::size_t addrs = 0x6e3dfc4;
+  constexpr static std::size_t addrs = 0x6e2523c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -261,7 +261,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rend
     ::UnityEngine::Rendering::UnifiedRayTracing::TerrainDesc, ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter_InstanceIDs>*>)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::AddHeightmap)> {
   constexpr static std::size_t size = 0x17c;
-  constexpr static std::size_t addrs = 0x6e3e4b8;
+  constexpr static std::size_t addrs = 0x6e25730;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -281,7 +281,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rend
     ::UnityEngine::Rendering::UnifiedRayTracing::TerrainDesc, ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter_InstanceIDs>*>)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::AddTrees)> {
   constexpr static std::size_t size = 0x4c0;
-  constexpr static std::size_t addrs = 0x6e3e634;
+  constexpr static std::size_t addrs = 0x6e258ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -300,7 +300,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter_InstanceIDs (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)(
     ::UnityEngine::Rendering::UnifiedRayTracing::MeshInstanceDesc, uint32_t, uint32_t)>(&::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::AddInstance)> {
   constexpr static std::size_t size = 0x138;
-  constexpr static std::size_t addrs = 0x6e3eb60;
+  constexpr static std::size_t addrs = 0x6e25dd8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -316,7 +316,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)(int32_t)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::RemoveInstance)> {
   constexpr static std::size_t size = 0x178;
-  constexpr static std::size_t addrs = 0x6e3ec98;
+  constexpr static std::size_t addrs = 0x6e25f10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -330,7 +330,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)(int32_t, ::UnityEngine::Matrix4x4)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::UpdateInstanceTransform)> {
   constexpr static std::size_t size = 0x198;
-  constexpr static std::size_t addrs = 0x6e3ef18;
+  constexpr static std::size_t addrs = 0x6e26190;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -345,7 +345,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)(int32_t, ::System::Span_1<uint32_t>)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::UpdateInstanceMaterialIDs)> {
   constexpr static std::size_t size = 0xe0;
-  constexpr static std::size_t addrs = 0x6e3f2b0;
+  constexpr static std::size_t addrs = 0x6e26528;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -360,7 +360,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)(int32_t, ::System::Span_1<uint32_t>)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::UpdateInstanceMask)> {
   constexpr static std::size_t size = 0x174;
-  constexpr static std::size_t addrs = 0x6e3f494;
+  constexpr static std::size_t addrs = 0x6e2670c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter*>(),
@@ -374,7 +374,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)(int32_t, uint32_t)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::UpdateInstanceMask)> {
   constexpr static std::size_t size = 0x1c8;
-  constexpr static std::size_t addrs = 0x6e3f714;
+  constexpr static std::size_t addrs = 0x6e2698c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter*>(),
@@ -388,7 +388,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)(
     ::UnityEngine::Rendering::CommandBuffer*, ::by_ref<::UnityEngine::GraphicsBuffer*>)>(&::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::Build)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x6e3f8dc;
+  constexpr static std::size_t addrs = 0x6e26b54;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -403,7 +403,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)()>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::NextFrame)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6e3f9b0;
+  constexpr static std::size_t addrs = 0x6e26c28;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -417,7 +417,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::*)(int32_t, ::by_ref<::ArrayW<int32_t>>)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter::GetInstanceIDs)> {
   constexpr static std::size_t size = 0x16c;
-  constexpr static std::size_t addrs = 0x6e3faf0;
+  constexpr static std::size_t addrs = 0x6e26d68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::UnifiedRayTracing::AccelStructAdapter*>(),

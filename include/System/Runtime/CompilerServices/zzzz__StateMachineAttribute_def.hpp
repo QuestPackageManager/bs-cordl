@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/StateMachineAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -36,11 +36,11 @@ public:
 
   constexpr void __cordl_internal_set__StateMachineType_k__BackingField(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x5fc4380, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fab5ec, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* stateMachineType);
 
   /// [CompilerGenerated]
-  /// @brief Method get_StateMachineType, addr 0x5fc52b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_StateMachineType, addr 0x5fac524, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_StateMachineType();
 
 protected:

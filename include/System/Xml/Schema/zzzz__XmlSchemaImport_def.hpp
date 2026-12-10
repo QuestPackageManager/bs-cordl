@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaImport.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaExternal_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSchemaImport)
 namespace System::Xml::Schema {
 class XmlSchemaAnnotation;
@@ -32,7 +32,7 @@ public:
   /// @brief Field ns, offset 0x68, size 0x8
   __declspec(property(get = __cordl_internal_get_ns, put = __cordl_internal_set_ns)) ::StringW ns;
 
-  /// @brief Method AddAnnotation, addr 0x66969b4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method AddAnnotation, addr 0x667dc2c, size 0x8, virtual true, abstract: false, final false
   inline void AddAnnotation(::System::Xml::Schema::XmlSchemaAnnotation* annotation);
 
   static inline ::System::Xml::Schema::XmlSchemaImport* New_ctor();
@@ -49,13 +49,13 @@ public:
 
   constexpr void __cordl_internal_set_ns(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6696998, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667dc10, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Namespace, addr 0x66969a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Namespace, addr 0x667dc1c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Namespace();
 
-  /// @brief Method set_Namespace, addr 0x66969ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Namespace, addr 0x667dc24, size 0x8, virtual false, abstract: false, final false
   inline void set_Namespace(::StringW value);
 
 protected:
@@ -73,7 +73,7 @@ public:
   XmlSchemaImport(XmlSchemaImport const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11764 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11762 };
 
   /// @brief Field ns, offset: 0x68, size: 0x8, def value: None
   ::StringW ___ns;

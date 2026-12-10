@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/ClassDataContract.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/zzzz__DataContract_def.hpp"
 #include "System/Xml/zzzz__XmlDictionaryString_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__Type_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ClassDataContract)
@@ -123,7 +123,7 @@ namespace System::Runtime::Serialization {
 struct CORDL_TYPE ClassDataContractCriticalHelper_ClassDataContract_Member {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x659e26c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65854e4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::DataMember* member, ::StringW ns, int32_t baseTypeIndex);
 
   // Ctor Parameters []
@@ -135,7 +135,7 @@ public:
   constexpr ClassDataContractCriticalHelper_ClassDataContract_Member(::System::Runtime::Serialization::DataMember* member, ::StringW ns, int32_t baseTypeIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16420 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16418 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -175,13 +175,13 @@ public:
   /// @brief Convert operator to "::System::Collections::Generic::IComparer_1<::System::Runtime::Serialization::ClassDataContractCriticalHelper_ClassDataContract_Member>"
   constexpr operator ::System::Collections::Generic::IComparer_1<::System::Runtime::Serialization::ClassDataContractCriticalHelper_ClassDataContract_Member>*() noexcept;
 
-  /// @brief Method Compare, addr 0x659f0dc, size 0x74, virtual true, abstract: false, final true
+  /// @brief Method Compare, addr 0x6586354, size 0x74, virtual true, abstract: false, final true
   inline int32_t Compare(::System::Runtime::Serialization::ClassDataContractCriticalHelper_ClassDataContract_Member x,
                          ::System::Runtime::Serialization::ClassDataContractCriticalHelper_ClassDataContract_Member y);
 
   static inline ::System::Runtime::Serialization::ClassDataContractCriticalHelper_ClassDataContract_DataMemberConflictComparer* New_ctor();
 
-  /// @brief Method .ctor, addr 0x659f150, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65863c8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Runtime::Serialization::ClassDataContractCriticalHelper_ClassDataContract_DataMemberConflictComparer* getStaticF_Singleton();
@@ -207,7 +207,7 @@ public:
   ClassDataContractCriticalHelper_ClassDataContract_DataMemberConflictComparer(ClassDataContractCriticalHelper_ClassDataContract_DataMemberConflictComparer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16421 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16419 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -332,32 +332,32 @@ public:
   __declspec(property(get = __cordl_internal_get_xmlFormatWriterDelegate,
                       put = __cordl_internal_set_xmlFormatWriterDelegate)) ::System::Runtime::Serialization::XmlFormatClassWriterDelegate* xmlFormatWriterDelegate;
 
-  /// @brief Method EnsureIsReferenceImported, addr 0x659d248, size 0x348, virtual false, abstract: false, final false
+  /// @brief Method EnsureIsReferenceImported, addr 0x65844c0, size 0x348, virtual false, abstract: false, final false
   inline void EnsureIsReferenceImported(::System::Type* type);
 
-  /// @brief Method EnsureMethodsImported, addr 0x659bb60, size 0x380, virtual false, abstract: false, final false
+  /// @brief Method EnsureMethodsImported, addr 0x6582dd8, size 0x380, virtual false, abstract: false, final false
   inline void EnsureMethodsImported();
 
-  /// @brief Method GetISerializableConstructor, addr 0x6599ef8, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method GetISerializableConstructor, addr 0x6581170, size 0x130, virtual false, abstract: false, final false
   inline ::System::Reflection::ConstructorInfo* GetISerializableConstructor();
 
-  /// @brief Method GetNonAttributedTypeConstructor, addr 0x659a03c, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method GetNonAttributedTypeConstructor, addr 0x65812b4, size 0x180, virtual false, abstract: false, final false
   inline ::System::Reflection::ConstructorInfo* GetNonAttributedTypeConstructor();
 
-  /// @brief Method GetStableNameAndSetHasDataContract, addr 0x659bb50, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetStableNameAndSetHasDataContract, addr 0x6582dc8, size 0x10, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* GetStableNameAndSetHasDataContract(::System::Type* type);
 
-  /// @brief Method ImportDataMembers, addr 0x659c1dc, size 0x106c, virtual false, abstract: false, final false
+  /// @brief Method ImportDataMembers, addr 0x6583454, size 0x106c, virtual false, abstract: false, final false
   inline void ImportDataMembers();
 
-  /// @brief Method IsMethodOverriding, addr 0x659d71c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method IsMethodOverriding, addr 0x6584994, size 0x50, virtual false, abstract: false, final false
   static inline bool IsMethodOverriding(::System::Reflection::MethodInfo* method);
 
-  /// @brief Method IsValidCallback, addr 0x659e770, size 0x5e4, virtual false, abstract: false, final false
+  /// @brief Method IsValidCallback, addr 0x65859e8, size 0x5e4, virtual false, abstract: false, final false
   static inline bool IsValidCallback(::System::Reflection::MethodInfo* method, ::ArrayW<::System::Reflection::ParameterInfo*> parameters, ::System::Type* attributeType,
                                      ::System::Reflection::MethodInfo* currentCallback, ::by_ref<::System::Type*> prevAttributeType);
 
-  /// @brief Method IsValidExtensionDataSetMethod, addr 0x659e33c, size 0x434, virtual false, abstract: false, final false
+  /// @brief Method IsValidExtensionDataSetMethod, addr 0x65855b4, size 0x434, virtual false, abstract: false, final false
   inline bool IsValidExtensionDataSetMethod(::System::Reflection::MethodInfo* method, ::ArrayW<::System::Reflection::ParameterInfo*> parameters);
 
   static inline ::System::Runtime::Serialization::ClassDataContract_ClassDataContractCriticalHelper* New_ctor(::System::Type* type);
@@ -365,13 +365,13 @@ public:
   static inline ::System::Runtime::Serialization::ClassDataContract_ClassDataContractCriticalHelper* New_ctor(::System::Type* type, ::System::Xml::XmlDictionaryString* ns,
                                                                                                               ::ArrayW<::StringW> memberNames);
 
-  /// @brief Method SetIfGetOnlyCollection, addr 0x659d76c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method SetIfGetOnlyCollection, addr 0x65849e4, size 0x8c, virtual false, abstract: false, final false
   inline bool SetIfGetOnlyCollection(::System::Runtime::Serialization::DataMember* memberContract, bool skipIfReadOnlyContract);
 
-  /// @brief Method SetIfMembersHaveConflict, addr 0x659dc7c, size 0x5d0, virtual false, abstract: false, final false
+  /// @brief Method SetIfMembersHaveConflict, addr 0x6584ef4, size 0x5d0, virtual false, abstract: false, final false
   inline void SetIfMembersHaveConflict(::System::Collections::Generic::List_1<::System::Runtime::Serialization::DataMember*>* members);
 
-  /// @brief Method SetIsNonAttributedType, addr 0x659bee0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method SetIsNonAttributedType, addr 0x6583158, size 0x60, virtual false, abstract: false, final false
   inline void SetIsNonAttributedType(::System::Type* type);
 
   constexpr ::ArrayW<::System::Xml::XmlDictionaryString*> const& __cordl_internal_get_ContractNamespaces() const;
@@ -500,80 +500,80 @@ public:
 
   constexpr void __cordl_internal_set_xmlFormatWriterDelegate(::System::Runtime::Serialization::XmlFormatClassWriterDelegate* value);
 
-  /// @brief Method .ctor, addr 0x6598abc, size 0x9e0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x657fd34, size 0x9e0, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type);
 
-  /// @brief Method .ctor, addr 0x65995e0, size 0x318, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6580858, size 0x318, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type, ::System::Xml::XmlDictionaryString* ns, ::ArrayW<::StringW> memberNames);
 
   static inline ::ArrayW<::System::Type*> getStaticF_serInfoCtorArgs();
 
-  /// @brief Method get_BaseContract, addr 0x659ed54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BaseContract, addr 0x6585fcc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::ClassDataContract* get_BaseContract();
 
-  /// @brief Method get_ChildElementNamespaces, addr 0x659f0cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ChildElementNamespaces, addr 0x6586344, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Xml::XmlDictionaryString*> get_ChildElementNamespaces();
 
-  /// @brief Method get_DeserializationExceptionMessage, addr 0x6599df0, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method get_DeserializationExceptionMessage, addr 0x6581068, size 0xd0, virtual false, abstract: false, final false
   inline ::StringW get_DeserializationExceptionMessage();
 
-  /// @brief Method get_ExtensionDataSetMethod, addr 0x6599d44, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_ExtensionDataSetMethod, addr 0x6580fbc, size 0x18, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_ExtensionDataSetMethod();
 
-  /// @brief Method get_HasDataContract, addr 0x659ef34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HasDataContract, addr 0x65861ac, size 0x8, virtual false, abstract: false, final false
   inline bool get_HasDataContract();
 
-  /// @brief Method get_HasExtensionData, addr 0x659ef3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HasExtensionData, addr 0x65861b4, size 0x8, virtual false, abstract: false, final false
   inline bool get_HasExtensionData();
 
-  /// @brief Method get_IsISerializable, addr 0x659ef2c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsISerializable, addr 0x65861a4, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsISerializable();
 
-  /// @brief Method get_IsNonAttributedType, addr 0x659ef44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsNonAttributedType, addr 0x65861bc, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsNonAttributedType();
 
-  /// @brief Method get_KnownDataContracts, addr 0x659ed64, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method get_KnownDataContracts, addr 0x6585fdc, size 0x10c, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::System::Xml::XmlQualifiedName*, ::System::Runtime::Serialization::DataContract*>* get_KnownDataContracts();
 
-  /// @brief Method get_Members, addr 0x659ed5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Members, addr 0x6585fd4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::System::Runtime::Serialization::DataMember*>* get_Members();
 
-  /// @brief Method get_OnDeserialized, addr 0x6599d08, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_OnDeserialized, addr 0x6580f80, size 0x18, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_OnDeserialized();
 
-  /// @brief Method get_OnDeserializing, addr 0x6599ccc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_OnDeserializing, addr 0x6580f44, size 0x18, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_OnDeserializing();
 
-  /// @brief Method get_OnSerialized, addr 0x6599c90, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_OnSerialized, addr 0x6580f08, size 0x18, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_OnSerialized();
 
-  /// @brief Method get_OnSerializing, addr 0x6599c54, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_OnSerializing, addr 0x6580ecc, size 0x18, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_OnSerializing();
 
-  /// @brief Method get_SerInfoCtorArgs, addr 0x659ef4c, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method get_SerInfoCtorArgs, addr 0x65861c4, size 0x160, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Type*> get_SerInfoCtorArgs();
 
-  /// @brief Method get_SerializationExceptionMessage, addr 0x659ef24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SerializationExceptionMessage, addr 0x658619c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_SerializationExceptionMessage();
 
-  /// @brief Method get_XmlFormatReaderDelegate, addr 0x659f0bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlFormatReaderDelegate, addr 0x6586334, size 0x8, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::XmlFormatClassReaderDelegate* get_XmlFormatReaderDelegate();
 
-  /// @brief Method get_XmlFormatWriterDelegate, addr 0x659f0ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlFormatWriterDelegate, addr 0x6586324, size 0x8, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::XmlFormatClassWriterDelegate* get_XmlFormatWriterDelegate();
 
   static inline void setStaticF_serInfoCtorArgs(::ArrayW<::System::Type*> value);
 
-  /// @brief Method set_BaseContract, addr 0x659bf8c, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method set_BaseContract, addr 0x6583204, size 0x1a8, virtual false, abstract: false, final false
   inline void set_BaseContract(::System::Runtime::Serialization::ClassDataContract* value);
 
-  /// @brief Method set_ChildElementNamespaces, addr 0x659f0d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ChildElementNamespaces, addr 0x658634c, size 0x8, virtual false, abstract: false, final false
   inline void set_ChildElementNamespaces(::ArrayW<::System::Xml::XmlDictionaryString*> value);
 
-  /// @brief Method set_XmlFormatReaderDelegate, addr 0x659f0c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_XmlFormatReaderDelegate, addr 0x658633c, size 0x8, virtual false, abstract: false, final false
   inline void set_XmlFormatReaderDelegate(::System::Runtime::Serialization::XmlFormatClassReaderDelegate* value);
 
-  /// @brief Method set_XmlFormatWriterDelegate, addr 0x659f0b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_XmlFormatWriterDelegate, addr 0x658632c, size 0x8, virtual false, abstract: false, final false
   inline void set_XmlFormatWriterDelegate(::System::Runtime::Serialization::XmlFormatClassWriterDelegate* value);
 
 protected:
@@ -591,7 +591,7 @@ public:
   ClassDataContract_ClassDataContractCriticalHelper(ClassDataContract_ClassDataContractCriticalHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16422 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16420 };
 
   /// @brief Field baseContract, offset: 0x48, size: 0x8, def value: None
   ::System::Runtime::Serialization::ClassDataContract* ___baseContract;
@@ -717,12 +717,12 @@ public:
   /// @brief Convert operator to "::System::Collections::Generic::IComparer_1<::System::Runtime::Serialization::DataMember*>"
   constexpr operator ::System::Collections::Generic::IComparer_1<::System::Runtime::Serialization::DataMember*>*() noexcept;
 
-  /// @brief Method Compare, addr 0x659f1a8, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method Compare, addr 0x6586420, size 0x4c, virtual true, abstract: false, final true
   inline int32_t Compare(::System::Runtime::Serialization::DataMember* x, ::System::Runtime::Serialization::DataMember* y);
 
   static inline ::System::Runtime::Serialization::ClassDataContract_DataMemberComparer* New_ctor();
 
-  /// @brief Method .ctor, addr 0x659f1f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x658646c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Runtime::Serialization::ClassDataContract_DataMemberComparer* getStaticF_Singleton();
@@ -748,7 +748,7 @@ public:
   ClassDataContract_DataMemberComparer(ClassDataContract_DataMemberComparer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16423 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16421 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -817,49 +817,49 @@ public:
   /// @brief Field helper, offset 0x48, size 0x8
   __declspec(property(get = __cordl_internal_get_helper, put = __cordl_internal_set_helper)) ::System::Runtime::Serialization::ClassDataContract_ClassDataContractCriticalHelper* helper;
 
-  /// @brief Method CheckAndAddMember, addr 0x659a58c, size 0x31c, virtual false, abstract: false, final false
+  /// @brief Method CheckAndAddMember, addr 0x6581804, size 0x31c, virtual false, abstract: false, final false
   static inline void CheckAndAddMember(::System::Collections::Generic::List_1<::System::Runtime::Serialization::DataMember*>* members, ::System::Runtime::Serialization::DataMember* memberContract,
                                        ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Runtime::Serialization::DataMember*>* memberNamesTable);
 
-  /// @brief Method CreateChildElementNamespaces, addr 0x6599a34, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method CreateChildElementNamespaces, addr 0x6580cac, size 0x1fc, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Xml::XmlDictionaryString*> CreateChildElementNamespaces();
 
-  /// @brief Method CreateClassDataContractForKeyValue, addr 0x659a518, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method CreateClassDataContractForKeyValue, addr 0x6581790, size 0x74, virtual false, abstract: false, final false
   static inline ::System::Runtime::Serialization::ClassDataContract* CreateClassDataContractForKeyValue(::System::Type* type, ::System::Xml::XmlDictionaryString* ns, ::ArrayW<::StringW> memberNames);
 
-  /// @brief Method Equals, addr 0x659b158, size 0x4b4, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x65823d0, size 0x4b4, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other, ::System::Collections::Generic::Dictionary_2<::System::Runtime::Serialization::DataContractPairKey*, ::System::Object*>* checkedContracts);
 
-  /// @brief Method GetChildNamespaceToDeclare, addr 0x659a9e0, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method GetChildNamespaceToDeclare, addr 0x6581c58, size 0x174, virtual false, abstract: false, final false
   static inline ::System::Xml::XmlDictionaryString* GetChildNamespaceToDeclare(::System::Runtime::Serialization::DataContract* dataContract, ::System::Type* childType,
                                                                                ::System::Xml::XmlDictionary* dictionary);
 
-  /// @brief Method GetHashCode, addr 0x659bae0, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6582d58, size 0x14, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetISerializableConstructor, addr 0x6599ee4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetISerializableConstructor, addr 0x658115c, size 0x14, virtual false, abstract: false, final false
   inline ::System::Reflection::ConstructorInfo* GetISerializableConstructor();
 
-  /// @brief Method GetNonAttributedTypeConstructor, addr 0x659a028, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetNonAttributedTypeConstructor, addr 0x65812a0, size 0x14, virtual false, abstract: false, final false
   inline ::System::Reflection::ConstructorInfo* GetNonAttributedTypeConstructor();
 
-  /// @brief Method InitClassDataContract, addr 0x65994b8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method InitClassDataContract, addr 0x6580730, size 0x94, virtual false, abstract: false, final false
   inline void InitClassDataContract();
 
-  /// @brief Method IsEveryDataMemberOptional, addr 0x659b814, size 0x2cc, virtual false, abstract: false, final false
+  /// @brief Method IsEveryDataMemberOptional, addr 0x6582a8c, size 0x2cc, virtual false, abstract: false, final false
   inline bool IsEveryDataMemberOptional(::System::Collections::Generic::IEnumerable_1<::System::Runtime::Serialization::DataMember*>* dataMembers);
 
-  /// @brief Method IsNonAttributedTypeValidForSerialization, addr 0x659acb4, size 0x2f4, virtual false, abstract: false, final false
+  /// @brief Method IsNonAttributedTypeValidForSerialization, addr 0x6581f2c, size 0x2f4, virtual false, abstract: false, final false
   static inline bool IsNonAttributedTypeValidForSerialization(::System::Type* type);
 
   static inline ::System::Runtime::Serialization::ClassDataContract* New_ctor(::System::Type* type);
 
   static inline ::System::Runtime::Serialization::ClassDataContract* New_ctor(::System::Type* type, ::System::Xml::XmlDictionaryString* ns, ::ArrayW<::StringW> memberNames);
 
-  /// @brief Method ReadXmlValue, addr 0x659b0e4, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method ReadXmlValue, addr 0x658235c, size 0x74, virtual true, abstract: false, final false
   inline ::System::Object* ReadXmlValue(::System::Runtime::Serialization::XmlReaderDelegator* xmlReader, ::System::Runtime::Serialization::XmlObjectSerializerReadContext* context);
 
-  /// @brief Method WriteXmlValue, addr 0x659b08c, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method WriteXmlValue, addr 0x6582304, size 0x58, virtual true, abstract: false, final false
   inline void WriteXmlValue(::System::Runtime::Serialization::XmlWriterDelegator* xmlWriter, ::System::Object* obj, ::System::Runtime::Serialization::XmlObjectSerializerWriteContext* context);
 
   constexpr ::ArrayW<::System::Xml::XmlDictionaryString*> const& __cordl_internal_get_ContractNamespaces() const;
@@ -892,61 +892,61 @@ public:
 
   constexpr void __cordl_internal_set_helper(::System::Runtime::Serialization::ClassDataContract_ClassDataContractCriticalHelper* value);
 
-  /// @brief Method .ctor, addr 0x6598a40, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x657fcb8, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type);
 
-  /// @brief Method .ctor, addr 0x659954c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65807c4, size 0x94, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type, ::System::Xml::XmlDictionaryString* ns, ::ArrayW<::StringW> memberNames);
 
-  /// @brief Method get_BaseContract, addr 0x65998f8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_BaseContract, addr 0x6580b70, size 0x18, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::ClassDataContract* get_BaseContract();
 
-  /// @brief Method get_ChildElementNamespaces, addr 0x6599928, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method get_ChildElementNamespaces, addr 0x6580ba0, size 0x10c, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Xml::XmlDictionaryString*> get_ChildElementNamespaces();
 
-  /// @brief Method get_DeserializationExceptionMessage, addr 0x6599ddc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_DeserializationExceptionMessage, addr 0x6581054, size 0x14, virtual false, abstract: false, final false
   inline ::StringW get_DeserializationExceptionMessage();
 
-  /// @brief Method get_ExtensionDataSetMethod, addr 0x6599d20, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_ExtensionDataSetMethod, addr 0x6580f98, size 0x24, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_ExtensionDataSetMethod();
 
-  /// @brief Method get_HasExtensionData, addr 0x6599dac, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_HasExtensionData, addr 0x6581024, size 0x18, virtual false, abstract: false, final false
   inline bool get_HasExtensionData();
 
-  /// @brief Method get_IsISerializable, addr 0x6599d78, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_IsISerializable, addr 0x6580ff0, size 0x1c, virtual true, abstract: false, final false
   inline bool get_IsISerializable();
 
-  /// @brief Method get_IsNonAttributedType, addr 0x6599d94, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_IsNonAttributedType, addr 0x658100c, size 0x18, virtual false, abstract: false, final false
   inline bool get_IsNonAttributedType();
 
-  /// @brief Method get_IsReadOnlyContract, addr 0x6599ec0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_IsReadOnlyContract, addr 0x6581138, size 0x24, virtual false, abstract: false, final false
   inline bool get_IsReadOnlyContract();
 
-  /// @brief Method get_KnownDataContracts, addr 0x6599d5c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_KnownDataContracts, addr 0x6580fd4, size 0x1c, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::System::Xml::XmlQualifiedName*, ::System::Runtime::Serialization::DataContract*>* get_KnownDataContracts();
 
-  /// @brief Method get_Members, addr 0x6599910, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Members, addr 0x6580b88, size 0x18, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::System::Runtime::Serialization::DataMember*>* get_Members();
 
-  /// @brief Method get_OnDeserialized, addr 0x6599ce4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_OnDeserialized, addr 0x6580f5c, size 0x24, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_OnDeserialized();
 
-  /// @brief Method get_OnDeserializing, addr 0x6599ca8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_OnDeserializing, addr 0x6580f20, size 0x24, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_OnDeserializing();
 
-  /// @brief Method get_OnSerialized, addr 0x6599c6c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_OnSerialized, addr 0x6580ee4, size 0x24, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_OnSerialized();
 
-  /// @brief Method get_OnSerializing, addr 0x6599c30, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_OnSerializing, addr 0x6580ea8, size 0x24, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_OnSerializing();
 
-  /// @brief Method get_SerializationExceptionMessage, addr 0x6599dc4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_SerializationExceptionMessage, addr 0x658103c, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_SerializationExceptionMessage();
 
-  /// @brief Method get_XmlFormatReaderDelegate, addr 0x659a324, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method get_XmlFormatReaderDelegate, addr 0x658159c, size 0x198, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::XmlFormatClassReaderDelegate* get_XmlFormatReaderDelegate();
 
-  /// @brief Method get_XmlFormatWriterDelegate, addr 0x659a1bc, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method get_XmlFormatWriterDelegate, addr 0x6581434, size 0x168, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::XmlFormatClassWriterDelegate* get_XmlFormatWriterDelegate();
 
 protected:
@@ -964,7 +964,7 @@ public:
   ClassDataContract(ClassDataContract const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16424 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16422 };
 
   /// @brief Field ContractNamespaces, offset: 0x28, size: 0x8, def value: None
   ::ArrayW<::System::Xml::XmlDictionaryString*> ___ContractNamespaces;

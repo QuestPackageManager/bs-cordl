@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Mono/Globalization/Unicode/Contraction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Contraction)
 // Forward declare root types
@@ -60,7 +60,7 @@ public:
 
   constexpr void __cordl_internal_set_Source(::ArrayW<char16_t> value);
 
-  /// @brief Method .ctor, addr 0x5f0518c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5eec3f8, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(int32_t index, ::ArrayW<char16_t> source, ::StringW replacement, ::ArrayW<uint8_t> sortkey);
 
 protected:

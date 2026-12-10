@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/PoolableMemoryPoolProviderBase_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Guid_def.hpp"
@@ -137,7 +137,7 @@ public:
   PoolableMemoryPoolProviderBase_1(PoolableMemoryPoolProviderBase_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15596 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15594 };
 
   /// [CompilerGenerated]
   /// @brief Field <PoolId>k__BackingField, offset: 0x10, size: 0x10, def value: None

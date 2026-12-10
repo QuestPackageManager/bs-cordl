@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/Zlib/ZInflaterInputStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__Stream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ZInflaterInputStream)
 namespace Org::BouncyCastle::Utilities::Zlib {
@@ -59,32 +59,32 @@ public:
   /// @brief Field z, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_z, put = __cordl_internal_set_z)) ::Org::BouncyCastle::Utilities::Zlib::ZStream* z;
 
-  /// @brief Method Close, addr 0x38ea1fc, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x38d4a14, size 0x7c, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method Flush, addr 0x38ea1d8, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x38d49f0, size 0x20, virtual true, abstract: false, final false
   inline void Flush();
 
   static inline ::Org::BouncyCastle::Utilities::Zlib::ZInflaterInputStream* New_ctor(::System::IO::Stream* inp);
 
   static inline ::Org::BouncyCastle::Utilities::Zlib::ZInflaterInputStream* New_ctor(::System::IO::Stream* inp, bool nowrap);
 
-  /// @brief Method Read, addr 0x38ea054, size 0x168, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x38d486c, size 0x168, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> b, int32_t off, int32_t len);
 
-  /// @brief Method ReadByte, addr 0x38ea294, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method ReadByte, addr 0x38d4aac, size 0x58, virtual true, abstract: false, final false
   inline int32_t ReadByte();
 
-  /// @brief Method Seek, addr 0x38ea048, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Seek, addr 0x38d4860, size 0x8, virtual true, abstract: false, final false
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin origin);
 
-  /// @brief Method SetLength, addr 0x38ea050, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetLength, addr 0x38d4868, size 0x4, virtual true, abstract: false, final false
   inline void SetLength(int64_t value);
 
-  /// @brief Method Write, addr 0x38ea044, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x38d485c, size 0x4, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> b, int32_t off, int32_t len);
 
-  /// @brief Method WriteByte, addr 0x38ea1f8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x38d4a10, size 0x4, virtual true, abstract: false, final false
   inline void WriteByte(uint8_t b);
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get_buf() const;
@@ -123,28 +123,28 @@ public:
 
   constexpr void __cordl_internal_set_z(::Org::BouncyCastle::Utilities::Zlib::ZStream* value);
 
-  /// @brief Method .ctor, addr 0x38e9f00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38d4718, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* inp);
 
-  /// @brief Method .ctor, addr 0x38e9f08, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38d4720, size 0x104, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* inp, bool nowrap);
 
-  /// @brief Method get_CanRead, addr 0x38ea018, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x38d4830, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x38ea020, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x38d4838, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanWrite, addr 0x38ea028, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x38d4840, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_Length, addr 0x38ea030, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Length, addr 0x38d4848, size 0x8, virtual true, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_Position, addr 0x38ea038, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x38d4850, size 0x8, virtual true, abstract: false, final false
   inline int64_t get_Position();
 
-  /// @brief Method set_Position, addr 0x38ea040, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_Position, addr 0x38d4858, size 0x4, virtual true, abstract: false, final false
   inline void set_Position(int64_t value);
 
 protected:

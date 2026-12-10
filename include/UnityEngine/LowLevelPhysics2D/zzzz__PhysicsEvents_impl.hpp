@@ -24,7 +24,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsTransform (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent::get_transform)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x701515c;
+  constexpr static std::size_t addrs = 0x6ffc3e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -38,7 +38,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsBody (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent::get_body)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7015168;
+  constexpr static std::size_t addrs = 0x6ffc3ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -52,7 +52,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent::get_fellAsleep)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7015170;
+  constexpr static std::size_t addrs = 0x6ffc3f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -66,7 +66,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent::ToString)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x7015178;
+  constexpr static std::size_t addrs = 0x6ffc3fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent>(),
@@ -111,7 +111,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent::get_triggerShape)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7015278;
+  constexpr static std::size_t addrs = 0x6ffc4fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -125,7 +125,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent::get_visitorShape)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7015280;
+  constexpr static std::size_t addrs = 0x6ffc504;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -139,7 +139,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent::ToString)> {
   constexpr static std::size_t size = 0xc8;
-  constexpr static std::size_t addrs = 0x7015288;
+  constexpr static std::size_t addrs = 0x6ffc50c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent>(),
@@ -177,7 +177,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent::get_triggerShape)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7015350;
+  constexpr static std::size_t addrs = 0x6ffc5d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -191,7 +191,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent::get_visitorShape)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7015358;
+  constexpr static std::size_t addrs = 0x6ffc5dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -205,7 +205,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent::ToString)> {
   constexpr static std::size_t size = 0xc8;
-  constexpr static std::size_t addrs = 0x7015360;
+  constexpr static std::size_t addrs = 0x6ffc5e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent>(),
@@ -243,7 +243,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent::get_shapeA)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7015428;
+  constexpr static std::size_t addrs = 0x6ffc6ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -257,7 +257,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent::get_shapeB)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7015430;
+  constexpr static std::size_t addrs = 0x6ffc6b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -271,7 +271,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape_ContactId (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent::get_contactId)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7015438;
+  constexpr static std::size_t addrs = 0x6ffc6bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -285,7 +285,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent::ToString)> {
   constexpr static std::size_t size = 0x104;
-  constexpr static std::size_t addrs = 0x7015448;
+  constexpr static std::size_t addrs = 0x6ffc6cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent>(),
@@ -331,7 +331,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent::get_shapeA)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x701554c;
+  constexpr static std::size_t addrs = 0x6ffc7d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -345,7 +345,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent::get_shapeB)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7015554;
+  constexpr static std::size_t addrs = 0x6ffc7d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -359,7 +359,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape_ContactId (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent::get_contactId)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x701555c;
+  constexpr static std::size_t addrs = 0x6ffc7e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -373,7 +373,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent::ToString)> {
   constexpr static std::size_t size = 0x104;
-  constexpr static std::size_t addrs = 0x701556c;
+  constexpr static std::size_t addrs = 0x6ffc7f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent>(),
@@ -419,7 +419,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsWorld (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactFilterEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactFilterEvent::get_physicsWorld)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7015670;
+  constexpr static std::size_t addrs = 0x6ffc8f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -433,7 +433,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactFilterEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactFilterEvent::get_shapeA)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7015678;
+  constexpr static std::size_t addrs = 0x6ffc8fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -447,7 +447,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactFilterEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactFilterEvent::get_shapeB)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7015680;
+  constexpr static std::size_t addrs = 0x6ffc904;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -461,7 +461,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactFilterEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactFilterEvent::ToString)> {
   constexpr static std::size_t size = 0x104;
-  constexpr static std::size_t addrs = 0x7015688;
+  constexpr static std::size_t addrs = 0x6ffc90c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactFilterEvent>(),
@@ -507,7 +507,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsWorld (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent::get_physicsWorld)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x701578c;
+  constexpr static std::size_t addrs = 0x6ffca10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -521,7 +521,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent::get_shapeA)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7015794;
+  constexpr static std::size_t addrs = 0x6ffca18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -535,7 +535,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsShape (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent::get_shapeB)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x701579c;
+  constexpr static std::size_t addrs = 0x6ffca20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -549,7 +549,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Vector2 (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent::get_point)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x70157a4;
+  constexpr static std::size_t addrs = 0x6ffca28;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent>(), { "get_point", {}, {} })));
@@ -562,7 +562,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Vector2 (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent::get_normal)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x70157ac;
+  constexpr static std::size_t addrs = 0x6ffca30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -576,7 +576,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent::ToString)> {
   constexpr static std::size_t size = 0x224;
-  constexpr static std::size_t addrs = 0x70157b4;
+  constexpr static std::size_t addrs = 0x6ffca38;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent>(),
@@ -632,7 +632,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsJoint (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent::get_joint)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x70159d8;
+  constexpr static std::size_t addrs = 0x6ffcc5c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -646,7 +646,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent::ToString)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x70159e0;
+  constexpr static std::size_t addrs = 0x6ffcc64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent>(),
@@ -679,7 +679,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSimulateEventHandler::*)(::System::Object*, ::System::IntPtr)>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSimulateEventHandler::_ctor)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x7015a8c;
+  constexpr static std::size_t addrs = 0x6ffcd10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSimulateEventHandler*>(),
@@ -693,7 +693,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSimulateEventHandler::*)(::UnityEngine::LowLevelPhysics2D::PhysicsWorld, float_t)>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSimulateEventHandler::Invoke)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x7015af8;
+  constexpr static std::size_t addrs = 0x6ffcd7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSimulateEventHandler*>(),
@@ -722,7 +722,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::LowLevelPhysics2D::PhysicsWorld, float_t)>(&::UnityEngine::LowLevelPhysics2D::PhysicsEvents::InvokePreSimulate)> {
   constexpr static std::size_t size = 0x168;
-  constexpr static std::size_t addrs = 0x7014118;
+  constexpr static std::size_t addrs = 0x6ffb39c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -736,7 +736,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::LowLevelPhysics2D::PhysicsWorld, float_t)>(&::UnityEngine::LowLevelPhysics2D::PhysicsEvents::InvokePostSimulate)> {
   constexpr static std::size_t size = 0x168;
-  constexpr static std::size_t addrs = 0x7014280;
+  constexpr static std::size_t addrs = 0x6ffb504;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -751,7 +751,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::System::Object*, ::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactFilterEvent)>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents::SendContactFilterCallback)> {
   constexpr static std::size_t size = 0xf8;
-  constexpr static std::size_t addrs = 0x70143e8;
+  constexpr static std::size_t addrs = 0x6ffb66c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -767,7 +767,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::System::Object*, ::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent)>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsEvents::SendPreSolveCallback)> {
   constexpr static std::size_t size = 0xf8;
-  constexpr static std::size_t addrs = 0x70144e0;
+  constexpr static std::size_t addrs = 0x6ffb764;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -782,7 +782,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::LowLevelPhysics2D::PhysicsWorld)>(&::UnityEngine::LowLevelPhysics2D::PhysicsEvents::SendBodyUpdateCallbacks)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x70145d8;
+  constexpr static std::size_t addrs = 0x6ffb85c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents>(),
@@ -795,7 +795,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::LowLevelPhysics2D::PhysicsWorld)>(&::UnityEngine::LowLevelPhysics2D::PhysicsEvents::SendContactCallbacks)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x70147e4;
+  constexpr static std::size_t addrs = 0x6ffba68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents>(),
@@ -808,7 +808,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::LowLevelPhysics2D::PhysicsWorld)>(&::UnityEngine::LowLevelPhysics2D::PhysicsEvents::SendTriggerCallbacks)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x7014bd8;
+  constexpr static std::size_t addrs = 0x6ffbe5c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsEvents>(),
@@ -821,7 +821,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::LowLevelPhysics2D::PhysicsWorld)>(&::UnityEngine::LowLevelPhysics2D::PhysicsEvents::SendJointThresholdCallbacks)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x7014f74;
+  constexpr static std::size_t addrs = 0x6ffc1f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

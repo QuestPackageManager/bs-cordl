@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/IGameplayRpcManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(IGameplayRpcManager)
@@ -244,7 +244,7 @@ public:
   IGameplayRpcManager(IGameplayRpcManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19494 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19492 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/TernaryTreeReadOnly.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TernaryTreeReadOnly)
 // Forward declare root types
@@ -25,7 +25,7 @@ public:
   /// @brief Field nodeBuffer, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_nodeBuffer, put = __cordl_internal_set_nodeBuffer)) ::ArrayW<uint8_t> nodeBuffer;
 
-  /// @brief Method FindCaseInsensitiveString, addr 0x66127c8, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method FindCaseInsensitiveString, addr 0x65f9a40, size 0x104, virtual false, abstract: false, final false
   inline uint8_t FindCaseInsensitiveString(::StringW stringToFind);
 
   static inline ::System::Xml::TernaryTreeReadOnly* New_ctor(::ArrayW<uint8_t> nodeBuffer);
@@ -36,7 +36,7 @@ public:
 
   constexpr void __cordl_internal_set_nodeBuffer(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x6613eac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65fb124, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> nodeBuffer);
 
 protected:
@@ -54,7 +54,7 @@ public:
   TernaryTreeReadOnly(TernaryTreeReadOnly const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11265 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11263 };
 
   /// @brief Field nodeBuffer, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<uint8_t> ___nodeBuffer;

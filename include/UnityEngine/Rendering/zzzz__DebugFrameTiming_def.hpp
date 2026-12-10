@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/DebugFrameTiming.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Rendering/zzzz__FrameTimeSample_def.hpp"
 #include "UnityEngine/zzzz__FrameTiming_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(DebugFrameTiming)
@@ -65,101 +65,101 @@ public:
 
   static inline ::UnityEngine::Rendering::DebugFrameTiming* New_ctor();
 
-  /// @brief Method RegisterDebugUI, addr 0x6bb65e0, size 0x14e4, virtual false, abstract: false, final false
+  /// @brief Method RegisterDebugUI, addr 0x6b9d858, size 0x14e4, virtual false, abstract: false, final false
   inline void RegisterDebugUI(::System::Collections::Generic::List_1<::UnityEngine::Rendering::DebugUI_Widget*>* list);
 
-  /// @brief Method Reset, addr 0x6bb7bb8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x6b9ee30, size 0x28, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method UpdateFrameTiming, addr 0x6bb5d68, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method UpdateFrameTiming, addr 0x6b9cfe0, size 0x1e4, virtual false, abstract: false, final false
   inline void UpdateFrameTiming();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_0, addr 0x6bb7c94, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_0, addr 0x6b9ef0c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_1, addr 0x6bb7cc4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_1, addr 0x6b9ef3c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_1();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_10, addr 0x6bb7e74, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_10, addr 0x6b9f0ec, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_10();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_11, addr 0x6bb7ea4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_11, addr 0x6b9f11c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_11();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_12, addr 0x6bb7ed4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_12, addr 0x6b9f14c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_12();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_13, addr 0x6bb7f04, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_13, addr 0x6b9f17c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_13();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_14, addr 0x6bb7f34, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_14, addr 0x6b9f1ac, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_14();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_15, addr 0x6bb7f64, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_15, addr 0x6b9f1dc, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_15();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_16, addr 0x6bb7f94, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_16, addr 0x6b9f20c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_16();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_17, addr 0x6bb7fc4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_17, addr 0x6b9f23c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_17();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_18, addr 0x6bb7ff4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_18, addr 0x6b9f26c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_18();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_19, addr 0x6bb8024, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_19, addr 0x6b9f29c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_19();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_2, addr 0x6bb7cf4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_2, addr 0x6b9ef6c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_2();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_20, addr 0x6bb8054, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_20, addr 0x6b9f2cc, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_20();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_21, addr 0x6bb8084, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_21, addr 0x6b9f2fc, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_21();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_3, addr 0x6bb7d24, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_3, addr 0x6b9ef9c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_3();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_4, addr 0x6bb7d54, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_4, addr 0x6b9efcc, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_4();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_5, addr 0x6bb7d84, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_5, addr 0x6b9effc, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_5();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_6, addr 0x6bb7db4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_6, addr 0x6b9f02c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_6();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_7, addr 0x6bb7de4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_7, addr 0x6b9f05c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_7();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_8, addr 0x6bb7e14, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_8, addr 0x6b9f08c, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_8();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__17_9, addr 0x6bb7e44, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__17_9, addr 0x6b9f0bc, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _RegisterDebugUI_b__17_9();
 
   constexpr int32_t const& __cordl_internal_get__bottleneckHistorySize_k__BackingField() const;
@@ -198,23 +198,23 @@ public:
 
   constexpr void __cordl_internal_set_m_Timing(::ArrayW<::UnityEngine::FrameTiming> value);
 
-  /// @brief Method .ctor, addr 0x6bb5b44, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b9cdbc, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_bottleneckHistorySize, addr 0x6bb5b24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bottleneckHistorySize, addr 0x6b9cd9c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_bottleneckHistorySize();
 
   /// [CompilerGenerated]
-  /// @brief Method get_sampleHistorySize, addr 0x6bb5b34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sampleHistorySize, addr 0x6b9cdac, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_sampleHistorySize();
 
   /// [CompilerGenerated]
-  /// @brief Method set_bottleneckHistorySize, addr 0x6bb5b2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_bottleneckHistorySize, addr 0x6b9cda4, size 0x8, virtual false, abstract: false, final false
   inline void set_bottleneckHistorySize(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_sampleHistorySize, addr 0x6bb5b3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_sampleHistorySize, addr 0x6b9cdb4, size 0x8, virtual false, abstract: false, final false
   inline void set_sampleHistorySize(int32_t value);
 
 protected:
@@ -232,7 +232,7 @@ public:
   DebugFrameTiming(DebugFrameTiming const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8849 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8847 };
 
   /// @brief Field k_FpsFormatString offset 0xffffffff size 0x8
   static constexpr ::ConstString k_FpsFormatString{ u"{0:F1}" };

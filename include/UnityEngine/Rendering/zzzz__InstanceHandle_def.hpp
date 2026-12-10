@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/InstanceHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -46,35 +46,35 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::Rendering::InstanceHandle>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::Rendering::InstanceHandle>*();
 
-  /// @brief Method CompareTo, addr 0x6c94e6c, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x6c7c0e4, size 0x70, virtual true, abstract: false, final true
   inline int32_t CompareTo(::UnityEngine::Rendering::InstanceHandle other);
 
-  /// @brief Method Create, addr 0x6c9283c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6c79ab4, size 0x64, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::InstanceHandle Create(int32_t instanceIndex, ::UnityEngine::Rendering::InstanceType instanceType);
 
-  /// @brief Method Equals, addr 0x6c94e00, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6c7c078, size 0x6c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::Rendering::InstanceHandle other);
 
-  /// @brief Method FromInt, addr 0x6c8d0b0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method FromInt, addr 0x6c74328, size 0x58, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::InstanceHandle FromInt(int32_t value);
 
-  /// @brief Method GetHashCode, addr 0x6c94edc, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6c7c154, size 0x58, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::UnityEngine::Rendering::InstanceHandle getStaticF_Invalid();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_index, addr 0x6c94df0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_index, addr 0x6c7c068, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_index();
 
-  /// @brief Method get_instanceIndex, addr 0x6c92610, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_instanceIndex, addr 0x6c79888, size 0x5c, virtual false, abstract: false, final false
   inline int32_t get_instanceIndex();
 
-  /// @brief Method get_type, addr 0x6c925b4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6c7982c, size 0x5c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::InstanceType get_type();
 
-  /// @brief Method get_valid, addr 0x6c92554, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_valid, addr 0x6c797cc, size 0x60, virtual false, abstract: false, final false
   inline bool get_valid();
 
   /// @brief Convert to "::System::IComparable_1<::UnityEngine::Rendering::InstanceHandle>"
@@ -86,7 +86,7 @@ public:
   static inline void setStaticF_Invalid(::UnityEngine::Rendering::InstanceHandle value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_index, addr 0x6c94df8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_index, addr 0x6c7c070, size 0x8, virtual false, abstract: false, final false
   inline void set_index(int32_t value);
 
   // Ctor Parameters []
@@ -97,7 +97,7 @@ public:
   constexpr InstanceHandle(int32_t _index_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18254 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18252 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };

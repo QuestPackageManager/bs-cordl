@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Image.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BindingId_def.hpp"
@@ -10,7 +10,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__Rect_def.hpp"
 #include "UnityEngine/zzzz__ScaleMode_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(Image)
 namespace UnityEngine::UIElements {
@@ -85,7 +85,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::Image_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71fbac4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71e2d48, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -121,7 +121,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::Image_UxmlTraits* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71fbb2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71e2db0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -248,46 +248,46 @@ public:
   /// @brief Field vectorImageProperty, offset 0xffffffff, size 0x98
   __declspec(property(get = getStaticF_vectorImageProperty, put = setStaticF_vectorImageProperty)) ::UnityEngine::UIElements::BindingId vectorImageProperty;
 
-  /// @brief Method CalculateUV, addr 0x71f9cec, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method CalculateUV, addr 0x71e0f70, size 0x22c, virtual false, abstract: false, final false
   inline void CalculateUV(::UnityEngine::Rect srcRect);
 
-  /// @brief Method ClearProperty, addr 0x71fb3cc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ClearProperty, addr 0x71e2650, size 0x14, virtual false, abstract: false, final false
   inline void ClearProperty();
 
-  /// @brief Method DoMeasure, addr 0x71fa4d8, size 0x304, virtual true, abstract: false, final false
+  /// @brief Method DoMeasure, addr 0x71e175c, size 0x304, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector2 DoMeasure(float_t desiredWidth, ::UnityEngine::UIElements::VisualElement_MeasureMode widthMode, float_t desiredHeight,
                                           ::UnityEngine::UIElements::VisualElement_MeasureMode heightMode);
 
-  /// @brief Method GetSourceRect, addr 0x71f9860, size 0x274, virtual false, abstract: false, final false
+  /// @brief Method GetSourceRect, addr 0x71e0ae4, size 0x274, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect GetSourceRect();
 
-  /// @brief Method GetTextureDisplaySize, addr 0x71fa39c, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method GetTextureDisplaySize, addr 0x71e1620, size 0x13c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 GetTextureDisplaySize(::UnityEngine::Sprite* sprite);
 
-  /// @brief Method GetTextureDisplaySize, addr 0x71fa2b8, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method GetTextureDisplaySize, addr 0x71e153c, size 0xe4, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 GetTextureDisplaySize(::UnityEngine::Texture* texture);
 
   static inline ::UnityEngine::UIElements::Image* New_ctor();
 
-  /// @brief Method OnCustomStyleResolved, addr 0x71fadfc, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method OnCustomStyleResolved, addr 0x71e2080, size 0x38, virtual false, abstract: false, final false
   inline void OnCustomStyleResolved(::UnityEngine::UIElements::CustomStyleResolvedEvent* e);
 
-  /// @brief Method OnGenerateVisualContent, addr 0x71fa7dc, size 0x620, virtual false, abstract: false, final false
+  /// @brief Method OnGenerateVisualContent, addr 0x71e1a60, size 0x620, virtual false, abstract: false, final false
   inline void OnGenerateVisualContent(Il2CppObject* mgc);
 
-  /// @brief Method ReadCustomProperties, addr 0x71fae34, size 0x484, virtual false, abstract: false, final false
+  /// @brief Method ReadCustomProperties, addr 0x71e20b8, size 0x484, virtual false, abstract: false, final false
   inline void ReadCustomProperties(::UnityEngine::UIElements::ICustomStyle* customStyleProvider);
 
-  /// @brief Method SetCustomProperty, addr 0x71fb2b8, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method SetCustomProperty, addr 0x71e253c, size 0x114, virtual false, abstract: false, final false
   inline void SetCustomProperty(::UnityEngine::Object* value, ::UnityEngine::UIElements::BindingId binding);
 
   /// @brief Method SetInlineProperty, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline void SetInlineProperty(::UnityEngine::Object* value, ::UnityEngine::UIElements::BindingId binding);
 
-  /// @brief Method SetScaleMode, addr 0x71fa074, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method SetScaleMode, addr 0x71e12f8, size 0xb4, virtual false, abstract: false, final false
   inline void SetScaleMode(::UnityEngine::ScaleMode mode);
 
-  /// @brief Method SetTintColor, addr 0x71fa1a0, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method SetTintColor, addr 0x71e1424, size 0x118, virtual false, abstract: false, final false
   inline void SetTintColor(::UnityEngine::Color color);
 
   constexpr ::UnityW<::UnityEngine::Object> const& __cordl_internal_get_m_Image() const;
@@ -332,7 +332,7 @@ public:
 
   constexpr void __cordl_internal_set_m_UV(::UnityEngine::Rect value);
 
-  /// @brief Method .ctor, addr 0x71e9ca8, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d0f2c, size 0x1d4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_imageProperty();
@@ -363,28 +363,28 @@ public:
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_vectorImageProperty();
 
-  /// @brief Method get_image, addr 0x71f9714, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_image, addr 0x71e0998, size 0x80, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Texture> get_image();
 
-  /// @brief Method get_scaleMode, addr 0x71fa048, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_scaleMode, addr 0x71e12cc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::ScaleMode get_scaleMode();
 
-  /// @brief Method get_source, addr 0x71f957c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_source, addr 0x71e0800, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Object> get_source();
 
-  /// @brief Method get_sourceRect, addr 0x71f985c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_sourceRect, addr 0x71e0ae0, size 0x4, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect get_sourceRect();
 
-  /// @brief Method get_sprite, addr 0x71f9794, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_sprite, addr 0x71e0a18, size 0x64, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Sprite> get_sprite();
 
-  /// @brief Method get_tintColor, addr 0x71fa128, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_tintColor, addr 0x71e13ac, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_tintColor();
 
-  /// @brief Method get_uv, addr 0x71f9f18, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_uv, addr 0x71e119c, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect get_uv();
 
-  /// @brief Method get_vectorImage, addr 0x71f97f8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_vectorImage, addr 0x71e0a7c, size 0x64, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UIElements::VectorImage> get_vectorImage();
 
   static inline void setStaticF_imageProperty(::UnityEngine::UIElements::BindingId value);
@@ -415,28 +415,28 @@ public:
 
   static inline void setStaticF_vectorImageProperty(::UnityEngine::UIElements::BindingId value);
 
-  /// @brief Method set_image, addr 0x71e9618, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method set_image, addr 0x71d089c, size 0xac, virtual false, abstract: false, final false
   inline void set_image(::UnityEngine::Texture* value);
 
-  /// @brief Method set_scaleMode, addr 0x71fa050, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method set_scaleMode, addr 0x71e12d4, size 0x24, virtual false, abstract: false, final false
   inline void set_scaleMode(::UnityEngine::ScaleMode value);
 
-  /// @brief Method set_source, addr 0x71f9584, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method set_source, addr 0x71e0808, size 0x190, virtual false, abstract: false, final false
   inline void set_source(::UnityEngine::Object* value);
 
-  /// @brief Method set_sourceRect, addr 0x71f9ad4, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method set_sourceRect, addr 0x71e0d58, size 0x218, virtual false, abstract: false, final false
   inline void set_sourceRect(::UnityEngine::Rect value);
 
-  /// @brief Method set_sprite, addr 0x71e96c4, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method set_sprite, addr 0x71d0948, size 0xac, virtual false, abstract: false, final false
   inline void set_sprite(::UnityEngine::Sprite* value);
 
-  /// @brief Method set_tintColor, addr 0x71fa13c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_tintColor, addr 0x71e13c0, size 0x64, virtual false, abstract: false, final false
   inline void set_tintColor(::UnityEngine::Color value);
 
-  /// @brief Method set_uv, addr 0x71f9f2c, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method set_uv, addr 0x71e11b0, size 0x11c, virtual false, abstract: false, final false
   inline void set_uv(::UnityEngine::Rect value);
 
-  /// @brief Method set_vectorImage, addr 0x71e9770, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method set_vectorImage, addr 0x71d09f4, size 0xac, virtual false, abstract: false, final false
   inline void set_vectorImage(::UnityEngine::UIElements::VectorImage* value);
 
 protected:

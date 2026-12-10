@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/ContainerPropertyBag_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__PropertyBag_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ContainerPropertyBag_1)
 namespace System::Collections::Generic {
@@ -106,7 +106,7 @@ public:
   ContainerPropertyBag_1(ContainerPropertyBag_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20784 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20782 };
 
   /// @brief Field m_PropertiesList, offset: 0x18, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::Unity::Properties::IProperty_1<TContainer>*>* ___m_PropertiesList;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/SetPropertyUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IEquatable_1_def.hpp"
@@ -28,7 +28,7 @@ public:
     requires(::cordl_internals::reference_type_constraint<T>)
   static inline bool SetClass(::by_ref<T> currentValue, T newValue);
 
-  /// @brief Method SetColor, addr 0x6dd98e4, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetColor, addr 0x6dc0b5c, size 0x4c, virtual false, abstract: false, final false
   static inline bool SetColor(::by_ref<::UnityEngine::Color> currentValue, ::UnityEngine::Color newValue);
 
   /// @brief Method SetEquatableStruct, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -56,7 +56,7 @@ public:
   SetPropertyUtility(SetPropertyUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16209 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16207 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

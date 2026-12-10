@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/StepFloatMaterialPropertyEffectTarget.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FloatFxGroupEffectTarget_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StepFloatMaterialPropertyEffectTarget)
@@ -42,18 +42,18 @@ public:
   /// @brief Field _stepSize, offset 0x34, size 0x4
   __declspec(property(get = __cordl_internal_get__stepSize, put = __cordl_internal_set__stepSize)) float_t _stepSize;
 
-  /// @brief Method Awake, addr 0x5df0334, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5dd74a4, size 0x20, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::StepFloatMaterialPropertyEffectTarget* New_ctor();
 
-  /// @brief Method SetFloat, addr 0x5df0358, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method SetFloat, addr 0x5dd74c8, size 0x58, virtual false, abstract: false, final false
   inline void SetFloat(float_t value);
 
-  /// @brief Method SetValue, addr 0x5df0354, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x5dd74c4, size 0x4, virtual true, abstract: false, final false
   inline void SetValue(int32_t groupId, int32_t elementId, float_t value);
 
-  /// @brief Method TriggerValue, addr 0x5df03b0, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method TriggerValue, addr 0x5dd7520, size 0x4, virtual true, abstract: false, final false
   inline void TriggerValue(int32_t groupId, int32_t elementId, float_t value);
 
   constexpr ::UnityW<::GlobalNamespace::MaterialPropertyBlockController> const& __cordl_internal_get__materialPropertyBlockController() const;
@@ -86,7 +86,7 @@ public:
 
   constexpr void __cordl_internal_set__stepSize(float_t value);
 
-  /// @brief Method .ctor, addr 0x5df03b4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd7524, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

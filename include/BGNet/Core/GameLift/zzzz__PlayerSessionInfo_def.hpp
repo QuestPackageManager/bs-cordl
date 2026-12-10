@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "BGNet/Core/GameLift/PlayerSessionInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapLevelSelectionMask_def.hpp"
 #include "GlobalNamespace/zzzz__GameplayServerConfiguration_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PlayerSessionInfo)
 // Forward declare root types
@@ -109,7 +109,7 @@ public:
 
   constexpr void __cordl_internal_set_privateGameSecret(::StringW value);
 
-  /// @brief Method .ctor, addr 0x356e814, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x355902c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -127,7 +127,7 @@ public:
   PlayerSessionInfo(PlayerSessionInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19595 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19593 };
 
   /// [JsonProperty("player_session_id")]
   /// @brief Field playerSessionId, offset: 0x10, size: 0x8, def value: None

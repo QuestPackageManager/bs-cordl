@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BloomPrePassLightTypeSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
@@ -47,13 +47,13 @@ public:
 
   constexpr void __cordl_internal_set__renderingPriority(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5cae6e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c96308, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_material, addr 0x5cae6e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_material, addr 0x5c96300, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_material();
 
-  /// @brief Method get_renderingPriority, addr 0x5cae6d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_renderingPriority, addr 0x5c962f8, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_renderingPriority();
 
 protected:
@@ -71,7 +71,7 @@ public:
   BloomPrePassLightTypeSO(BloomPrePassLightTypeSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19853 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19851 };
 
   /// [SerializeField]
   /// @brief Field _renderingPriority, offset: 0x18, size: 0x4, def value: None

@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(void*)>(&::Unity::Burst::CompilerServices::Constant::IsConstantExpression)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x690dab8;
+  constexpr static std::size_t addrs = 0x68f4d30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

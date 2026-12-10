@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ArrayExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ArrayExtensions)
 namespace Unity::Collections {
@@ -44,7 +44,7 @@ public:
   static inline void ResizeArray(::by_ref<::Unity::Collections::NativeArray_1<T>> array, int32_t capacity);
 
   /// [Extension]
-  /// @brief Method ResizeArray, addr 0x6c0e8d0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method ResizeArray, addr 0x6bf5b48, size 0xb4, virtual false, abstract: false, final false
   static inline void ResizeArray(::by_ref<::UnityEngine::Jobs::TransformAccessArray> array, int32_t capacity);
 
 protected:
@@ -62,7 +62,7 @@ public:
   ArrayExtensions(ArrayExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9139 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9137 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

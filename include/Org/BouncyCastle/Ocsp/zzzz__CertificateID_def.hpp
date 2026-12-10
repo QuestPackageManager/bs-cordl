@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Ocsp/CertificateID.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CertificateID)
 namespace Org::BouncyCastle::Asn1::Ocsp {
@@ -47,26 +47,26 @@ public:
   /// @brief Field id, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_id, put = __cordl_internal_set_id)) ::Org::BouncyCastle::Asn1::Ocsp::CertID* id;
 
-  /// @brief Method CreateCertID, addr 0x38250c4, size 0x288, virtual false, abstract: false, final false
+  /// @brief Method CreateCertID, addr 0x380f8dc, size 0x288, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Ocsp::CertID* CreateCertID(::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* hashAlg, ::Org::BouncyCastle::X509::X509Certificate* issuerCert,
                                                                       ::Org::BouncyCastle::Asn1::DerInteger* serialNumber);
 
-  /// @brief Method DeriveCertificateID, addr 0x3825544, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method DeriveCertificateID, addr 0x380fd5c, size 0xec, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Ocsp::CertificateID* DeriveCertificateID(::Org::BouncyCastle::Ocsp::CertificateID* original, ::Org::BouncyCastle::Math::BigInteger* newSerialNumber);
 
-  /// @brief Method Equals, addr 0x3825430, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x380fc48, size 0xe8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x3825518, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x380fd30, size 0x2c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetIssuerKeyHash, addr 0x38253a8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetIssuerKeyHash, addr 0x380fbc0, size 0x28, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetIssuerKeyHash();
 
-  /// @brief Method GetIssuerNameHash, addr 0x3825380, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetIssuerNameHash, addr 0x380fb98, size 0x28, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetIssuerNameHash();
 
-  /// @brief Method MatchesIssuer, addr 0x38253f4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method MatchesIssuer, addr 0x380fc0c, size 0x34, virtual false, abstract: false, final false
   inline bool MatchesIssuer(::Org::BouncyCastle::X509::X509Certificate* issuerCert);
 
   static inline ::Org::BouncyCastle::Ocsp::CertificateID* New_ctor(::StringW hashAlgorithm, ::Org::BouncyCastle::X509::X509Certificate* issuerCert,
@@ -74,7 +74,7 @@ public:
 
   static inline ::Org::BouncyCastle::Ocsp::CertificateID* New_ctor(::Org::BouncyCastle::Asn1::Ocsp::CertID* id);
 
-  /// @brief Method ToAsn1Object, addr 0x3825428, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x380fc40, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Ocsp::CertID* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::Ocsp::CertID* const& __cordl_internal_get_id() const;
@@ -83,16 +83,16 @@ public:
 
   constexpr void __cordl_internal_set_id(::Org::BouncyCastle::Asn1::Ocsp::CertID* value);
 
-  /// @brief Method .ctor, addr 0x3824fac, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x380f7c4, size 0x118, virtual false, abstract: false, final false
   inline void _ctor(::StringW hashAlgorithm, ::Org::BouncyCastle::X509::X509Certificate* issuerCert, ::Org::BouncyCastle::Math::BigInteger* serialNumber);
 
-  /// @brief Method .ctor, addr 0x3824f54, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x380f76c, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Ocsp::CertID* id);
 
-  /// @brief Method get_HashAlgOid, addr 0x382534c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method get_HashAlgOid, addr 0x380fb64, size 0x34, virtual false, abstract: false, final false
   inline ::StringW get_HashAlgOid();
 
-  /// @brief Method get_SerialNumber, addr 0x38253d0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_SerialNumber, addr 0x380fbe8, size 0x24, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_SerialNumber();
 
 protected:

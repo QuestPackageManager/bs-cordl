@@ -12,7 +12,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::SHCoefficients::*)(::UnityEngine::Rendering::SphericalHarmonicsL2)>(
     &::UnityEngine::Rendering::SHCoefficients::_ctor)> {
   constexpr static std::size_t size = 0x158;
-  constexpr static std::size_t addrs = 0x6c0e984;
+  constexpr static std::size_t addrs = 0x6bf5bfc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -26,7 +26,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::SHCoefficients::*)(::UnityEngine::Rendering::SphericalHarmonicsL2, ::UnityEngine::Vector4)>(
     &::UnityEngine::Rendering::SHCoefficients::_ctor)> {
   constexpr static std::size_t size = 0x58;
-  constexpr static std::size_t addrs = 0x6c0ec2c;
+  constexpr static std::size_t addrs = 0x6bf5ea4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -40,7 +40,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Vector4 (*)(::UnityEngine::Rendering::SphericalHarmonicsL2, int32_t)>(&::UnityEngine::Rendering::SHCoefficients::GetSHA)> {
   constexpr static std::size_t size = 0xa8;
-  constexpr static std::size_t addrs = 0x6c0eadc;
+  constexpr static std::size_t addrs = 0x6bf5d54;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -54,7 +54,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Vector4 (*)(::UnityEngine::Rendering::SphericalHarmonicsL2, int32_t)>(&::UnityEngine::Rendering::SHCoefficients::GetSHB)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x6c0eb84;
+  constexpr static std::size_t addrs = 0x6bf5dfc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -68,7 +68,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Vector4 (*)(::UnityEngine::Rendering::SphericalHarmonicsL2)>(&::UnityEngine::Rendering::SHCoefficients::GetSHC)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6c0ec18;
+  constexpr static std::size_t addrs = 0x6bf5e90;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -82,7 +82,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::SHCoefficients::*)(::UnityEngine::Rendering::SHCoefficients)>(
     &::UnityEngine::Rendering::SHCoefficients::Equals)> {
   constexpr static std::size_t size = 0x20c;
-  constexpr static std::size_t addrs = 0x6c0ec84;
+  constexpr static std::size_t addrs = 0x6bf5efc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -95,7 +95,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::SHCoefficients::*)(::System::Object*)>(&::UnityEngine::Rendering::SHCoefficients::Equals)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x6c0ee90;
+  constexpr static std::size_t addrs = 0x6bf6108;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -108,7 +108,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::SHCoefficients::*)()>(&::UnityEngine::Rendering::SHCoefficients::GetHashCode)> {
   constexpr static std::size_t size = 0x17c;
-  constexpr static std::size_t addrs = 0x6c0ef24;
+  constexpr static std::size_t addrs = 0x6bf619c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -122,7 +122,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::Rendering::SHCoefficients, ::UnityEngine::Rendering::SHCoefficients)>(
     &::UnityEngine::Rendering::SHCoefficients::op_Equality)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x6c0f0a0;
+  constexpr static std::size_t addrs = 0x6bf6318;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -137,7 +137,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::Rendering::SHCoefficients, ::UnityEngine::Rendering::SHCoefficients)>(
     &::UnityEngine::Rendering::SHCoefficients::op_Inequality)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x6c0f0d4;
+  constexpr static std::size_t addrs = 0x6bf634c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

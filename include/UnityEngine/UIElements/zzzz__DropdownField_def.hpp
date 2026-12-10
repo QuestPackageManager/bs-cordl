@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/DropdownField.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BaseField_1_def.hpp"
 #include "UnityEngine/UIElements/zzzz__PopupField_1_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DropdownField)
 namespace UnityEngine::UIElements {
 struct CreationContext;
@@ -56,7 +56,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::DropdownField_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71efd44, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d6fc8, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -96,7 +96,7 @@ public:
   /// @brief Field m_Index, offset 0x98, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Index, put = __cordl_internal_set_m_Index)) ::UnityEngine::UIElements::UxmlIntAttributeDescription* m_Index;
 
-  /// @brief Method Init, addr 0x71efdac, size 0x198, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x71d7030, size 0x198, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::DropdownField_UxmlTraits* New_ctor();
@@ -113,7 +113,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Index(::UnityEngine::UIElements::UxmlIntAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x71eff44, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d71c8, size 0xf8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -164,10 +164,10 @@ public:
 
   static inline ::UnityEngine::UIElements::DropdownField* New_ctor(::StringW label);
 
-  /// @brief Method .ctor, addr 0x71efcb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d6f3c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x71efcc0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d6f44, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::StringW label);
 
 protected:

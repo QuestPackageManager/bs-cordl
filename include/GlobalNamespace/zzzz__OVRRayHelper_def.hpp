@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRRayHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -62,10 +62,10 @@ public:
 
   static inline ::GlobalNamespace::OVRRayHelper* New_ctor();
 
-  /// @brief Method Start, addr 0x63611a8, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x6348414, size 0xe0, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method UpdatePointerRay, addr 0x6361288, size 0x304, virtual false, abstract: false, final false
+  /// @brief Method UpdatePointerRay, addr 0x63484f4, size 0x304, virtual false, abstract: false, final false
   inline void UpdatePointerRay(::GlobalNamespace::OVRInputRayData rayData);
 
   constexpr ::UnityW<::UnityEngine::GameObject> const& __cordl_internal_get_Cursor() const;
@@ -116,7 +116,7 @@ public:
 
   constexpr void __cordl_internal_set__initialScale(::UnityEngine::Vector3 value);
 
-  /// @brief Method .ctor, addr 0x636158c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63487f8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -134,7 +134,7 @@ public:
   OVRRayHelper(OVRRayHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8093 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8091 };
 
   /// @brief Field _cursorSelectedScaleFactor offset 0xffffffff size 0x4
   static constexpr float_t _cursorSelectedScaleFactor{ static_cast<float_t>(0.5f) };

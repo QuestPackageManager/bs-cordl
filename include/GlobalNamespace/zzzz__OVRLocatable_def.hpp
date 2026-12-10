@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRLocatable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRPlugin_def.hpp"
@@ -9,7 +9,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Matrix4x4_def.hpp"
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -158,35 +158,35 @@ public:
 
   /// [Obsolete("Using this method after \'await locatable.SetEnabledAsync(true);\' is error-prone. OVRTask finishes the execution before OVRCameraRig.Update(), so camera will still use a pose from
   /// the previous frame. This results in descrepancy when localizing anchors against the stale camera pose.\nUse an overload with the \'trackingSpaceToWorldSpaceTransform\' parameter instead.")]
-  /// @brief Method ComputeWorldPosition, addr 0x6266cf0, size 0x300, virtual false, abstract: false, final false
+  /// @brief Method ComputeWorldPosition, addr 0x624df5c, size 0x300, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::UnityEngine::Vector3> ComputeWorldPosition(::UnityEngine::Camera* camera);
 
-  /// @brief Method ComputeWorldPosition, addr 0x62678d0, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method ComputeWorldPosition, addr 0x624eb3c, size 0x14c, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::UnityEngine::Vector3> ComputeWorldPosition(::UnityEngine::Transform* trackingSpaceToWorldSpaceTransform);
 
   /// [Obsolete("Using this method after \'await locatable.SetEnabledAsync(true);\' is error-prone. OVRTask finishes the execution before OVRCameraRig.Update(), so camera will still use a pose from
   /// the previous frame. This results in descrepancy when localizing anchors against the stale camera pose.\nUse an overload with the \'trackingSpaceToWorldSpaceTransform\' parameter instead.")]
-  /// @brief Method ComputeWorldRotation, addr 0x6267600, size 0x2d0, virtual false, abstract: false, final false
+  /// @brief Method ComputeWorldRotation, addr 0x624e86c, size 0x2d0, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::UnityEngine::Quaternion> ComputeWorldRotation(::UnityEngine::Camera* camera);
 
-  /// @brief Method ComputeWorldRotation, addr 0x6267a1c, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method ComputeWorldRotation, addr 0x624ec88, size 0x1e4, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::UnityEngine::Quaternion> ComputeWorldRotation(::UnityEngine::Transform* trackingSpaceToWorldSpaceTransform);
 
-  /// @brief Method .ctor, addr 0x62658cc, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x624cb38, size 0x170, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 position, ::UnityEngine::Quaternion rotation, ::GlobalNamespace::OVRPlugin_SpaceLocationFlags flags);
 
-  /// @brief Method get_IsPositionTracked, addr 0x6266c38, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_IsPositionTracked, addr 0x624dea4, size 0x5c, virtual false, abstract: false, final false
   inline bool get_IsPositionTracked();
 
-  /// @brief Method get_IsRotationTracked, addr 0x6266c94, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_IsRotationTracked, addr 0x624df00, size 0x5c, virtual false, abstract: false, final false
   inline bool get_IsRotationTracked();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Position, addr 0x6266c18, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Position, addr 0x624de84, size 0xc, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::UnityEngine::Vector3> get_Position();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Rotation, addr 0x6266c24, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_Rotation, addr 0x624de90, size 0x14, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::UnityEngine::Quaternion> get_Rotation();
 
   // Ctor Parameters []
@@ -200,7 +200,7 @@ public:
                                            ::GlobalNamespace::OVRPlugin_SpaceLocationFlags Flags) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7225 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7223 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -277,71 +277,71 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::GlobalNamespace::OVRLocatable>"
   constexpr operator ::System::IEquatable_1<::GlobalNamespace::OVRLocatable>*();
 
-  /// @brief Method Equals, addr 0x62655e0, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x624c84c, size 0x90, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6265490, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x624c6fc, size 0x6c, virtual true, abstract: false, final true
   inline bool Equals(::GlobalNamespace::OVRLocatable other);
 
-  /// @brief Method GetHashCode, addr 0x6265670, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x624c8dc, size 0x68, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method IOVRAnchorComponent<OVRLocatable>.FromAnchor, addr 0x6264f9c, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method IOVRAnchorComponent<OVRLocatable>.FromAnchor, addr 0x624c208, size 0x30, virtual true, abstract: false, final true
   inline ::GlobalNamespace::OVRLocatable IOVRAnchorComponent_OVRLocatable__FromAnchor(::GlobalNamespace::OVRAnchor anchor);
 
-  /// @brief Method IOVRAnchorComponent<OVRLocatable>.get_Handle, addr 0x6264f44, size 0x58, virtual true, abstract: false, final true
+  /// @brief Method IOVRAnchorComponent<OVRLocatable>.get_Handle, addr 0x624c1b0, size 0x58, virtual true, abstract: false, final true
   inline uint64_t IOVRAnchorComponent_OVRLocatable__get_Handle();
 
-  /// @brief Method IOVRAnchorComponent<OVRLocatable>.get_Type, addr 0x6264ee8, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method IOVRAnchorComponent<OVRLocatable>.get_Type, addr 0x624c154, size 0x54, virtual true, abstract: false, final true
   inline ::GlobalNamespace::OVRPlugin_SpaceComponentType IOVRAnchorComponent_OVRLocatable__get_Type();
 
-  /// @brief Method ScheduleUpdateTransforms, addr 0x6265b6c, size 0x5e0, virtual false, abstract: false, final false
+  /// @brief Method ScheduleUpdateTransforms, addr 0x624cdd8, size 0x5e0, virtual false, abstract: false, final false
   static inline ::Unity::Jobs::JobHandle ScheduleUpdateTransforms(::Unity::Collections::NativeArray_1<::GlobalNamespace::OVRLocatable> locatables, ::UnityEngine::Jobs::TransformAccessArray transforms,
                                                                   ::UnityEngine::Transform* trackingSpaceToWorldSpaceTransform,
                                                                   ::Unity::Collections::NativeArray_1<::GlobalNamespace::OVRLocatable_TrackingSpacePose> posesOut, ::Unity::Jobs::JobHandle inputDeps);
 
-  /// @brief Method SetEnabledAsync, addr 0x626517c, size 0x29c, virtual true, abstract: false, final true
+  /// @brief Method SetEnabledAsync, addr 0x624c3e8, size 0x29c, virtual true, abstract: false, final true
   inline ::GlobalNamespace::OVRTask_1<bool> SetEnabledAsync(bool enabled, double_t timeout);
 
   /// [Obsolete("Use SetEnabledAsync instead.")]
-  /// @brief Method SetEnabledSafeAsync, addr 0x6265418, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SetEnabledSafeAsync, addr 0x624c684, size 0x78, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRTask_1<bool> SetEnabledSafeAsync(bool enabled, double_t timeout);
 
-  /// @brief Method ToString, addr 0x62656d8, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x624c944, size 0xc0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method TryGetSceneAnchorPose, addr 0x62657a0, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method TryGetSceneAnchorPose, addr 0x624ca0c, size 0x124, virtual false, abstract: false, final false
   inline bool TryGetSceneAnchorPose(::by_ref<::GlobalNamespace::OVRLocatable_TrackingSpacePose> pose);
 
-  /// @brief Method TryGetSpatialAnchorPose, addr 0x6265a3c, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method TryGetSpatialAnchorPose, addr 0x624cca8, size 0x124, virtual false, abstract: false, final false
   inline bool TryGetSpatialAnchorPose(::by_ref<::GlobalNamespace::OVRLocatable_TrackingSpacePose> pose);
 
-  /// @brief Method UpdateSceneAnchorTransforms, addr 0x626614c, size 0xa34, virtual false, abstract: false, final false
+  /// @brief Method UpdateSceneAnchorTransforms, addr 0x624d3b8, size 0xa34, virtual false, abstract: false, final false
   static inline void
   UpdateSceneAnchorTransforms(::System::Collections::Generic::IEnumerable_1<::System::Collections::Generic::KeyValuePair_2<::GlobalNamespace::OVRAnchor, ::UnityW<::UnityEngine::Transform>>>* anchors,
                               ::UnityEngine::Transform* trackingSpaceToWorldSpaceTransform,
                               ::System::Collections::Generic::List_1<::GlobalNamespace::OVRLocatable_TrackingSpacePose>* trackingSpacePoses);
 
   /// [CompilerGenerated]
-  /// @brief Method <UpdateSceneAnchorTransforms>g__GetLocatableOrDefault|34_0, addr 0x6266b80, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method <UpdateSceneAnchorTransforms>g__GetLocatableOrDefault|34_0, addr 0x624ddec, size 0x94, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRLocatable _UpdateSceneAnchorTransforms_g__GetLocatableOrDefault_34_0(::GlobalNamespace::OVRAnchor anchor);
 
-  /// @brief Method .ctor, addr 0x6264fcc, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x624c238, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRAnchor anchor);
 
   static inline ::GlobalNamespace::OVRLocatable getStaticF_Null();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Handle, addr 0x6265798, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Handle, addr 0x624ca04, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_Handle();
 
-  /// @brief Method get_IsEnabled, addr 0x6265094, size 0xe8, virtual true, abstract: false, final true
+  /// @brief Method get_IsEnabled, addr 0x624c300, size 0xe8, virtual true, abstract: false, final true
   inline bool get_IsEnabled();
 
-  /// @brief Method get_IsNull, addr 0x6265034, size 0x60, virtual true, abstract: false, final true
+  /// @brief Method get_IsNull, addr 0x624c2a0, size 0x60, virtual true, abstract: false, final true
   inline bool get_IsNull();
 
-  /// @brief Method get_Type, addr 0x6264f3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Type, addr 0x624c1a8, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPlugin_SpaceComponentType get_Type();
 
   /// @brief Convert to "::GlobalNamespace::IOVRAnchorComponent_1<::GlobalNamespace::OVRLocatable>"
@@ -350,10 +350,10 @@ public:
   /// @brief Convert to "::System::IEquatable_1<::GlobalNamespace::OVRLocatable>"
   constexpr ::System::IEquatable_1<::GlobalNamespace::OVRLocatable>* i___System__IEquatable_1___GlobalNamespace__OVRLocatable_();
 
-  /// @brief Method op_Equality, addr 0x62654fc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x624c768, size 0x70, virtual false, abstract: false, final false
   static inline bool op_Equality(::GlobalNamespace::OVRLocatable lhs, ::GlobalNamespace::OVRLocatable rhs);
 
-  /// @brief Method op_Inequality, addr 0x626556c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x624c7d8, size 0x74, virtual false, abstract: false, final false
   static inline bool op_Inequality(::GlobalNamespace::OVRLocatable lhs, ::GlobalNamespace::OVRLocatable rhs);
 
   static inline void setStaticF_Null(::GlobalNamespace::OVRLocatable value);
@@ -366,7 +366,7 @@ public:
   constexpr OVRLocatable(uint64_t _Handle_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7232 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7230 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -393,7 +393,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobFor"
   constexpr operator ::Unity::Jobs::IJobFor*();
 
-  /// @brief Method Unity.Jobs.IJobFor.Execute, addr 0x6267c00, size 0xf0, virtual true, abstract: false, final true
+  /// @brief Method Unity.Jobs.IJobFor.Execute, addr 0x624ee6c, size 0xf0, virtual true, abstract: false, final true
   inline void Unity_Jobs_IJobFor_Execute(int32_t index);
 
   /// @brief Convert to "::Unity::Jobs::IJobFor"
@@ -409,7 +409,7 @@ public:
                                                 ::Unity::Collections::NativeArray_1<::GlobalNamespace::OVRLocatable_TrackingSpacePose> Poses) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7226 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7224 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -442,7 +442,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobFor"
   constexpr operator ::Unity::Jobs::IJobFor*();
 
-  /// @brief Method Unity.Jobs.IJobFor.Execute, addr 0x6267cf0, size 0xf0, virtual true, abstract: false, final true
+  /// @brief Method Unity.Jobs.IJobFor.Execute, addr 0x624ef5c, size 0xf0, virtual true, abstract: false, final true
   inline void Unity_Jobs_IJobFor_Execute(int32_t index);
 
   /// @brief Convert to "::Unity::Jobs::IJobFor"
@@ -458,7 +458,7 @@ public:
                                                   ::Unity::Collections::NativeArray_1<::GlobalNamespace::OVRLocatable_TrackingSpacePose> Poses) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7227 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7225 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -491,7 +491,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobFor"
   constexpr operator ::Unity::Jobs::IJobFor*();
 
-  /// @brief Method Unity.Jobs.IJobFor.Execute, addr 0x6267de0, size 0x2e0, virtual true, abstract: false, final true
+  /// @brief Method Unity.Jobs.IJobFor.Execute, addr 0x624f04c, size 0x2e0, virtual true, abstract: false, final true
   inline void Unity_Jobs_IJobFor_Execute(int32_t index);
 
   /// @brief Convert to "::Unity::Jobs::IJobFor"
@@ -508,7 +508,7 @@ public:
                                            ::UnityEngine::Quaternion Rotation) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7228 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7226 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };
@@ -544,7 +544,7 @@ public:
   /// @brief Convert operator to "::UnityEngine::Jobs::IJobParallelForTransform"
   constexpr operator ::UnityEngine::Jobs::IJobParallelForTransform*();
 
-  /// @brief Method UnityEngine.Jobs.IJobParallelForTransform.Execute, addr 0x62680c0, size 0x148, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Jobs.IJobParallelForTransform.Execute, addr 0x624f32c, size 0x148, virtual true, abstract: false, final true
   inline void UnityEngine_Jobs_IJobParallelForTransform_Execute(int32_t index, ::UnityEngine::Jobs::TransformAccess transform);
 
   /// @brief Convert to "::UnityEngine::Jobs::IJobParallelForTransform"
@@ -558,7 +558,7 @@ public:
   constexpr OVRLocatable_SetWorldSpaceTransformsJob(::Unity::Collections::NativeArray_1<::GlobalNamespace::OVRLocatable_TrackingSpacePose> Poses) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7229 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7227 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -585,7 +585,7 @@ public:
   /// @brief Convert operator to "::UnityEngine::Jobs::IJobParallelForTransform"
   constexpr operator ::UnityEngine::Jobs::IJobParallelForTransform*();
 
-  /// @brief Method Execute, addr 0x6268208, size 0x148, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x624f474, size 0x148, virtual true, abstract: false, final true
   inline void Execute(int32_t index, ::UnityEngine::Jobs::TransformAccess transform);
 
   /// @brief Convert to "::UnityEngine::Jobs::IJobParallelForTransform"
@@ -599,7 +599,7 @@ public:
   constexpr OVRLocatable_SetLocalSpaceTransformsJob(::Unity::Collections::NativeArray_1<::GlobalNamespace::OVRLocatable_TrackingSpacePose> Poses) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7230 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7228 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -626,7 +626,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobFor"
   constexpr operator ::Unity::Jobs::IJobFor*();
 
-  /// @brief Method Execute, addr 0x6268350, size 0x2c, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x624f5bc, size 0x2c, virtual true, abstract: false, final true
   inline void Execute(int32_t index);
 
   /// @brief Convert to "::Unity::Jobs::IJobFor"
@@ -642,7 +642,7 @@ public:
                                       ::Unity::Collections::NativeArray_1<::GlobalNamespace::OVRLocatable_TrackingSpacePose> PosesOut) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7231 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7229 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

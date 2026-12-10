@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "System/Text/RegularExpressions/RegexPrefix.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(RegexPrefix)
 // Forward declare root types
@@ -28,21 +28,21 @@ public:
   /// @brief Field <Empty>k__BackingField, offset 0xffffffff, size 0x10
   __declspec(property(get = getStaticF__Empty_k__BackingField, put = setStaticF__Empty_k__BackingField)) ::System::Text::RegularExpressions::RegexPrefix _Empty_k__BackingField;
 
-  /// @brief Method .ctor, addr 0x67ef7b4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67d6a2c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW prefix, bool ci);
 
   static inline ::System::Text::RegularExpressions::RegexPrefix getStaticF__Empty_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CaseInsensitive, addr 0x67f996c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CaseInsensitive, addr 0x67e0be4, size 0x8, virtual false, abstract: false, final false
   inline bool get_CaseInsensitive();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Empty, addr 0x67f9974, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Empty, addr 0x67e0bec, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Text::RegularExpressions::RegexPrefix get_Empty();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Prefix, addr 0x67f99d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Prefix, addr 0x67e0c48, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Prefix();
 
   static inline void setStaticF__Empty_k__BackingField(::System::Text::RegularExpressions::RegexPrefix value);
@@ -56,7 +56,7 @@ public:
   constexpr RegexPrefix(bool _CaseInsensitive_k__BackingField, ::StringW _Prefix_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12062 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12060 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

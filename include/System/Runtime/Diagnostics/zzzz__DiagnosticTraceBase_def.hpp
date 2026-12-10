@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Diagnostics/DiagnosticTraceBase.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Diagnostics/zzzz__SourceLevels_def.hpp"
 #include "System/zzzz__DateTime_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DiagnosticTraceBase)
 namespace System::Diagnostics {
@@ -97,30 +97,30 @@ public:
   /// @brief Field tracingEnabled, offset 0x18, size 0x1
   __declspec(property(get = __cordl_internal_get_tracingEnabled, put = __cordl_internal_set_tracingEnabled)) bool tracingEnabled;
 
-  /// @brief Method AddDomainEventHandlersForCleanup, addr 0x65f0910, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method AddDomainEventHandlersForCleanup, addr 0x65d7b88, size 0x1b8, virtual false, abstract: false, final false
   inline void AddDomainEventHandlersForCleanup();
 
-  /// @brief Method CreateDefaultSourceString, addr 0x65f0d30, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method CreateDefaultSourceString, addr 0x65d7fa8, size 0x150, virtual false, abstract: false, final false
   static inline ::StringW CreateDefaultSourceString(::System::Object* source);
 
-  /// @brief Method CreateSourceString, addr 0x65f0c4c, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method CreateSourceString, addr 0x65d7ec4, size 0xe4, virtual false, abstract: false, final false
   static inline ::StringW CreateSourceString(::System::Object* source);
 
-  /// @brief Method ExitOrUnloadEventHandler, addr 0x65f0ac8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ExitOrUnloadEventHandler, addr 0x65d7d40, size 0x4, virtual false, abstract: false, final false
   inline void ExitOrUnloadEventHandler(::System::Object* sender, ::System::EventArgs* e);
 
-  /// @brief Method FixLevel, addr 0x65f0308, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method FixLevel, addr 0x65d7580, size 0x40, virtual false, abstract: false, final false
   inline ::System::Diagnostics::SourceLevels FixLevel(::System::Diagnostics::SourceLevels level);
 
   /// @brief Method IsEnabled, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline bool IsEnabled();
 
-  /// @brief Method LogTraceFailure, addr 0x65f1104, size 0x348, virtual false, abstract: false, final false
+  /// @brief Method LogTraceFailure, addr 0x65d837c, size 0x348, virtual false, abstract: false, final false
   inline void LogTraceFailure(::StringW traceString, ::System::Exception* exception);
 
   static inline ::System::Runtime::Diagnostics::DiagnosticTraceBase* New_ctor(::StringW traceSourceName);
 
-  /// @brief Method OnSetLevel, addr 0x65f0348, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnSetLevel, addr 0x65d75c0, size 0x4, virtual true, abstract: false, final false
   inline void OnSetLevel(::System::Diagnostics::SourceLevels level);
 
   /// @brief Method OnShutdownTracing, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -129,37 +129,37 @@ public:
   /// @brief Method OnUnhandledException, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void OnUnhandledException(::System::Exception* exception);
 
-  /// @brief Method SetLevel, addr 0x65f034c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method SetLevel, addr 0x65d75c4, size 0xf4, virtual false, abstract: false, final false
   inline void SetLevel(::System::Diagnostics::SourceLevels level);
 
-  /// @brief Method SetTraceSource, addr 0x65f0254, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method SetTraceSource, addr 0x65d74cc, size 0xac, virtual false, abstract: false, final false
   inline void SetTraceSource(::System::Diagnostics::TraceSource* traceSource);
 
-  /// @brief Method ShouldTrace, addr 0x65f0748, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ShouldTrace, addr 0x65d79c0, size 0x4, virtual true, abstract: false, final false
   inline bool ShouldTrace(::System::Runtime::TraceEventLevel level);
 
-  /// @brief Method ShouldTrace, addr 0x65f074c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ShouldTrace, addr 0x65d79c4, size 0x3c, virtual false, abstract: false, final false
   inline bool ShouldTrace(::System::Diagnostics::TraceEventType type);
 
-  /// @brief Method ShouldTraceToTraceSource, addr 0x65ed09c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method ShouldTraceToTraceSource, addr 0x65d4314, size 0x70, virtual false, abstract: false, final false
   inline bool ShouldTraceToTraceSource(::System::Runtime::TraceEventLevel level);
 
-  /// @brief Method ShutdownTracing, addr 0x65f0acc, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method ShutdownTracing, addr 0x65d7d44, size 0xd4, virtual false, abstract: false, final false
   inline void ShutdownTracing();
 
-  /// @brief Method StackTraceString, addr 0x65f0e80, size 0x284, virtual false, abstract: false, final false
+  /// @brief Method StackTraceString, addr 0x65d80f8, size 0x284, virtual false, abstract: false, final false
   static inline ::StringW StackTraceString(::System::Exception* exception);
 
   /// @brief Method TraceEventLogEvent, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void TraceEventLogEvent(::System::Diagnostics::TraceEventType type, ::System::Runtime::Diagnostics::TraceRecord* traceRecord);
 
-  /// @brief Method UnhandledExceptionHandler, addr 0x65f0ba0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method UnhandledExceptionHandler, addr 0x65d7e18, size 0xac, virtual false, abstract: false, final false
   inline void UnhandledExceptionHandler(::System::Object* sender, ::System::UnhandledExceptionEventArgs* args);
 
-  /// @brief Method UnsafeRemoveDefaultTraceListener, addr 0x65f01e4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method UnsafeRemoveDefaultTraceListener, addr 0x65d745c, size 0x68, virtual false, abstract: false, final false
   static inline void UnsafeRemoveDefaultTraceListener(::System::Diagnostics::TraceSource* traceSource);
 
-  /// @brief Method XmlEncode, addr 0x65f0788, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method XmlEncode, addr 0x65d7a00, size 0x188, virtual false, abstract: false, final false
   static inline ::StringW XmlEncode(::StringW text);
 
   constexpr ::StringW const& __cordl_internal_get_TraceSourceName() const;
@@ -216,46 +216,46 @@ public:
 
   constexpr void __cordl_internal_set_tracingEnabled(bool value);
 
-  /// @brief Method .ctor, addr 0x65f0130, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65d73a8, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor(::StringW traceSourceName);
 
   static inline ::StringW getStaticF_AppDomainFriendlyName();
 
-  /// @brief Method get_CalledShutdown, addr 0x65f1a10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CalledShutdown, addr 0x65d8c88, size 0x8, virtual false, abstract: false, final false
   inline bool get_CalledShutdown();
 
-  /// @brief Method get_EventSourceName, addr 0x65f04b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_EventSourceName, addr 0x65d772c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_EventSourceName();
 
-  /// @brief Method get_HaveListeners, addr 0x65f0300, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HaveListeners, addr 0x65d7578, size 0x8, virtual false, abstract: false, final false
   inline bool get_HaveListeners();
 
   /// [CompilerGenerated]
-  /// @brief Method get_LastFailure, addr 0x65f01d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LastFailure, addr 0x65d744c, size 0x8, virtual false, abstract: false, final false
   inline ::System::DateTime get_LastFailure();
 
-  /// @brief Method get_Level, addr 0x65f0440, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_Level, addr 0x65d76b8, size 0x74, virtual false, abstract: false, final false
   inline ::System::Diagnostics::SourceLevels get_Level();
 
-  /// @brief Method get_ProcessId, addr 0x65f0614, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method get_ProcessId, addr 0x65d788c, size 0x134, virtual false, abstract: false, final false
   static inline int32_t get_ProcessId();
 
-  /// @brief Method get_ProcessName, addr 0x65f04e4, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method get_ProcessName, addr 0x65d775c, size 0x130, virtual false, abstract: false, final false
   static inline ::StringW get_ProcessName();
 
-  /// @brief Method get_TraceSource, addr 0x65f024c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TraceSource, addr 0x65d74c4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Diagnostics::TraceSource* get_TraceSource();
 
-  /// @brief Method get_TracingEnabled, addr 0x65f04c4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_TracingEnabled, addr 0x65d773c, size 0x20, virtual false, abstract: false, final false
   inline bool get_TracingEnabled();
 
   static inline void setStaticF_AppDomainFriendlyName(::StringW value);
 
-  /// @brief Method set_EventSourceName, addr 0x65f04bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_EventSourceName, addr 0x65d7734, size 0x8, virtual false, abstract: false, final false
   inline void set_EventSourceName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_LastFailure, addr 0x65f01dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_LastFailure, addr 0x65d7454, size 0x8, virtual false, abstract: false, final false
   inline void set_LastFailure(::System::DateTime value);
 
 protected:
@@ -273,7 +273,7 @@ public:
   DiagnosticTraceBase(DiagnosticTraceBase const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22101 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22017 };
 
   /// @brief Field thisLock, offset: 0x10, size: 0x8, def value: None
   ::System::Object* ___thisLock;

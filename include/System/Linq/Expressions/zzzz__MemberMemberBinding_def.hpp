@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/MemberMemberBinding.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__MemberBinding_def.hpp"
@@ -39,7 +39,7 @@ public:
   constexpr void __cordl_internal_set__Bindings_k__BackingField(::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::MemberBinding*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Bindings, addr 0x63e0000, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Bindings, addr 0x63c7278, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::MemberBinding*>* get_Bindings();
 
 protected:
@@ -57,7 +57,7 @@ public:
   MemberMemberBinding(MemberMemberBinding const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16763 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16761 };
 
   /// [CompilerGenerated]
   /// @brief Field <Bindings>k__BackingField, offset: 0x20, size: 0x8, def value: None

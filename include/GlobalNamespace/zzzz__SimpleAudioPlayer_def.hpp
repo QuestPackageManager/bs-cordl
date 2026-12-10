@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SimpleAudioPlayer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__AudioPlayerBase_def.hpp"
@@ -46,24 +46,24 @@ public:
 
   __declspec(property(get = get_activeAudioClip)) ::UnityW<::UnityEngine::AudioClip> activeAudioClip;
 
-  /// @brief Method FadeIn, addr 0x5d09c58, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method FadeIn, addr 0x5cf1878, size 0x3c, virtual false, abstract: false, final false
   inline void FadeIn(float_t duration);
 
-  /// @brief Method FadeOut, addr 0x5d09dcc, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method FadeOut, addr 0x5cf19ec, size 0x38, virtual true, abstract: false, final false
   inline void FadeOut(float_t duration);
 
   static inline ::GlobalNamespace::SimpleAudioPlayer* New_ctor();
 
-  /// @brief Method PauseCurrentChannel, addr 0x5d09e04, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method PauseCurrentChannel, addr 0x5cf1a24, size 0x18, virtual true, abstract: false, final false
   inline void PauseCurrentChannel();
 
-  /// @brief Method Start, addr 0x5d09bdc, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5cf17fc, size 0x7c, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method UnPauseCurrentChannel, addr 0x5d09e1c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method UnPauseCurrentChannel, addr 0x5cf1a3c, size 0x18, virtual true, abstract: false, final false
   inline void UnPauseCurrentChannel();
 
-  /// @brief Method Update, addr 0x5d09c94, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5cf18b4, size 0x138, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::UnityEngine::AudioClip> const& __cordl_internal_get__audioClip() const;
@@ -102,10 +102,10 @@ public:
 
   constexpr void __cordl_internal_set__targetVolume(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d09e34, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cf1a54, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_activeAudioClip, addr 0x5d09bd4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_activeAudioClip, addr 0x5cf17f4, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::AudioClip> get_activeAudioClip();
 
 protected:

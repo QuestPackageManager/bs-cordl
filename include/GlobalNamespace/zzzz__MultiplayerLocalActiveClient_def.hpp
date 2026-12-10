@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLocalActiveClient.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -96,39 +96,39 @@ public:
   /// @brief Field _scoreSyncStateManager, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__scoreSyncStateManager, put = __cordl_internal_set__scoreSyncStateManager)) ::GlobalNamespace::IScoreSyncStateManager* _scoreSyncStateManager;
 
-  /// @brief Method HandleComboDidChange, addr 0x5e1dce4, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method HandleComboDidChange, addr 0x5e04e54, size 0xdc, virtual false, abstract: false, final false
   inline void HandleComboDidChange(int32_t combo);
 
-  /// @brief Method HandleMultiplierDidChange, addr 0x5e1ddc0, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method HandleMultiplierDidChange, addr 0x5e04f30, size 0xdc, virtual false, abstract: false, final false
   inline void HandleMultiplierDidChange(int32_t multiplier, float_t multiplierProgress);
 
-  /// @brief Method HandleNoteWasAdded, addr 0x5e1d5c8, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteWasAdded, addr 0x5e04738, size 0x160, virtual false, abstract: false, final false
   inline void HandleNoteWasAdded(::GlobalNamespace::NoteData* noteData, ::GlobalNamespace::NoteSpawnData noteSpawnData);
 
-  /// @brief Method HandleNoteWasCut, addr 0x5e1db20, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteWasCut, addr 0x5e04c90, size 0x1c4, virtual false, abstract: false, final false
   inline void HandleNoteWasCut(::GlobalNamespace::NoteController* noteController, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::NoteCutInfo const> noteCutInfo);
 
-  /// @brief Method HandleNoteWasMissed, addr 0x5e1da10, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteWasMissed, addr 0x5e04b80, size 0x110, virtual false, abstract: false, final false
   inline void HandleNoteWasMissed(::GlobalNamespace::NoteController* noteController);
 
-  /// @brief Method HandleObstacleWasAdded, addr 0x5e1d728, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method HandleObstacleWasAdded, addr 0x5e04898, size 0x15c, virtual false, abstract: false, final false
   inline void HandleObstacleWasAdded(::GlobalNamespace::ObstacleData* obstacleData, ::GlobalNamespace::ObstacleSpawnData obstacleSpawnData, float_t rotation);
 
-  /// @brief Method HandleScoreDidChange, addr 0x5e1de9c, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method HandleScoreDidChange, addr 0x5e0500c, size 0x25c, virtual false, abstract: false, final false
   inline void HandleScoreDidChange(int32_t multipliedScore, int32_t modifiedScore);
 
-  /// @brief Method HandleSliderWasAdded, addr 0x5e1d884, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method HandleSliderWasAdded, addr 0x5e049f4, size 0x18c, virtual false, abstract: false, final false
   inline void HandleSliderWasAdded(::GlobalNamespace::SliderData* sliderData, ::GlobalNamespace::SliderSpawnData sliderSpawnData);
 
-  /// @brief Method LateUpdate, addr 0x5e1d2b8, size 0x310, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x5e04428, size 0x310, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::GlobalNamespace::MultiplayerLocalActiveClient* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e1cde8, size 0x4d0, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e03f58, size 0x4d0, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5e1c6a4, size 0x744, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e03814, size 0x744, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::GlobalNamespace::AudioTimeSyncController> const& __cordl_internal_get__audioTimeSyncController() const;
@@ -179,7 +179,7 @@ public:
 
   constexpr void __cordl_internal_set__scoreSyncStateManager(::GlobalNamespace::IScoreSyncStateManager* value);
 
-  /// @brief Method .ctor, addr 0x5e1e0f8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e05268, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

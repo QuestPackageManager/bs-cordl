@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/AsymmetricAlgorithm.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__KeySizes_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AsymmetricAlgorithm)
 namespace System {
@@ -38,21 +38,21 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Clear, addr 0x5f4da68, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x5f34cd4, size 0x70, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Dispose, addr 0x5f4da64, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x5f34cd0, size 0x4, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x5f4dad8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x5f34d44, size 0x4, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method FromXmlString, addr 0x5f4dbe4, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method FromXmlString, addr 0x5f34e50, size 0x38, virtual true, abstract: false, final false
   inline void FromXmlString(::StringW xmlString);
 
   static inline ::System::Security::Cryptography::AsymmetricAlgorithm* New_ctor();
 
-  /// @brief Method ToXmlString, addr 0x5f4dc1c, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method ToXmlString, addr 0x5f34e88, size 0x38, virtual true, abstract: false, final false
   inline ::StringW ToXmlString(bool includePrivateParameters);
 
   constexpr int32_t const& __cordl_internal_get_KeySizeValue() const;
@@ -67,16 +67,16 @@ public:
 
   constexpr void __cordl_internal_set_LegalKeySizesValue(::ArrayW<::System::Security::Cryptography::KeySizes*> value);
 
-  /// @brief Method .ctor, addr 0x5f4da60, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f34ccc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_KeySize, addr 0x5f4dadc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_KeySize, addr 0x5f34d48, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_KeySize();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
-  /// @brief Method set_KeySize, addr 0x5f4dae4, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method set_KeySize, addr 0x5f34d50, size 0xdc, virtual true, abstract: false, final false
   inline void set_KeySize(int32_t value);
 
 protected:

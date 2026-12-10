@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Data/Common/TimeSpanStorage.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/Common/zzzz__DataStorage_def.hpp"
 #include "System/zzzz__TimeSpan_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TimeSpanStorage)
 namespace System::Collections {
@@ -44,48 +44,48 @@ public:
   /// @brief Field s_defaultValue, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_defaultValue, put = setStaticF_s_defaultValue)) ::System::TimeSpan s_defaultValue;
 
-  /// @brief Method Aggregate, addr 0x6526e64, size 0xb30, virtual true, abstract: false, final false
+  /// @brief Method Aggregate, addr 0x650e0dc, size 0xb30, virtual true, abstract: false, final false
   inline ::System::Object* Aggregate(::ArrayW<int32_t> records, ::System::Data::AggregateType kind);
 
-  /// @brief Method Compare, addr 0x6527994, size 0x154, virtual true, abstract: false, final false
+  /// @brief Method Compare, addr 0x650ec0c, size 0x154, virtual true, abstract: false, final false
   inline int32_t Compare(int32_t recordNo1, int32_t recordNo2);
 
-  /// @brief Method CompareValueTo, addr 0x6527ae8, size 0x164, virtual true, abstract: false, final false
+  /// @brief Method CompareValueTo, addr 0x650ed60, size 0x164, virtual true, abstract: false, final false
   inline int32_t CompareValueTo(int32_t recordNo, ::System::Object* value);
 
-  /// @brief Method ConvertObjectToXml, addr 0x6528210, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method ConvertObjectToXml, addr 0x650f488, size 0xc4, virtual true, abstract: false, final false
   inline ::StringW ConvertObjectToXml(::System::Object* value);
 
-  /// @brief Method ConvertToTimeSpan, addr 0x6527c4c, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method ConvertToTimeSpan, addr 0x650eec4, size 0x180, virtual false, abstract: false, final false
   static inline ::System::TimeSpan ConvertToTimeSpan(::System::Object* value);
 
-  /// @brief Method ConvertValue, addr 0x6527dcc, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method ConvertValue, addr 0x650f044, size 0xb4, virtual true, abstract: false, final false
   inline ::System::Object* ConvertValue(::System::Object* value);
 
-  /// @brief Method ConvertXmlToObject, addr 0x652817c, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method ConvertXmlToObject, addr 0x650f3f4, size 0x94, virtual true, abstract: false, final false
   inline ::System::Object* ConvertXmlToObject(::StringW s);
 
-  /// @brief Method Copy, addr 0x6527e80, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method Copy, addr 0x650f0f8, size 0x58, virtual true, abstract: false, final false
   inline void Copy(int32_t recordNo1, int32_t recordNo2);
 
-  /// @brief Method CopyValue, addr 0x6528320, size 0x104, virtual true, abstract: false, final false
+  /// @brief Method CopyValue, addr 0x650f598, size 0x104, virtual true, abstract: false, final false
   inline void CopyValue(int32_t record, ::System::Object* store, ::System::Collections::BitArray* nullbits, int32_t storeIndex);
 
-  /// @brief Method Get, addr 0x6527ed8, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method Get, addr 0x650f150, size 0xfc, virtual true, abstract: false, final false
   inline ::System::Object* Get(int32_t record);
 
-  /// @brief Method GetEmptyStorage, addr 0x65282d4, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method GetEmptyStorage, addr 0x650f54c, size 0x4c, virtual true, abstract: false, final false
   inline ::System::Object* GetEmptyStorage(int32_t recordCount);
 
   static inline ::System::Data::Common::TimeSpanStorage* New_ctor(::System::Data::DataColumn* column);
 
-  /// @brief Method Set, addr 0x6527fd4, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method Set, addr 0x650f24c, size 0xe4, virtual true, abstract: false, final false
   inline void Set(int32_t record, ::System::Object* value);
 
-  /// @brief Method SetCapacity, addr 0x65280b8, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method SetCapacity, addr 0x650f330, size 0xc4, virtual true, abstract: false, final false
   inline void SetCapacity(int32_t capacity);
 
-  /// @brief Method SetStorage, addr 0x6528424, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method SetStorage, addr 0x650f69c, size 0x98, virtual true, abstract: false, final false
   inline void SetStorage(::System::Object* store, ::System::Collections::BitArray* nullbits);
 
   constexpr ::ArrayW<::System::TimeSpan> const& __cordl_internal_get__values() const;
@@ -94,7 +94,7 @@ public:
 
   constexpr void __cordl_internal_set__values(::ArrayW<::System::TimeSpan> value);
 
-  /// @brief Method .ctor, addr 0x6526d44, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x650dfbc, size 0x120, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataColumn* column);
 
   static inline ::System::TimeSpan getStaticF_s_defaultValue();
@@ -116,7 +116,7 @@ public:
   TimeSpanStorage(TimeSpanStorage const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14194 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14192 };
 
   /// @brief Field _values, offset: 0x50, size: 0x8, def value: None
   ::ArrayW<::System::TimeSpan> ____values;

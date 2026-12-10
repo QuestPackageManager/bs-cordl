@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/GenerateTestsForBurstCompatibilityAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
 #include "System/zzzz__Type_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(GenerateTestsForBurstCompatibilityAttribute)
@@ -72,7 +72,7 @@ public:
   static ::Unity::Collections::GenerateTestsForBurstCompatibilityAttribute_BurstCompatibleCompileTarget const PlayerAndEditor;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15905 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15903 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -131,15 +131,15 @@ public:
 
   constexpr void __cordl_internal_set__GenericTypeArguments_k__BackingField(::ArrayW<::System::Type*> value);
 
-  /// @brief Method .ctor, addr 0x6928ee8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6910160, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_GenericTypeArguments, addr 0x6928ed8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_GenericTypeArguments, addr 0x6910150, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Type*> get_GenericTypeArguments();
 
   /// [CompilerGenerated]
-  /// @brief Method set_GenericTypeArguments, addr 0x6928ee0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_GenericTypeArguments, addr 0x6910158, size 0x8, virtual false, abstract: false, final false
   inline void set_GenericTypeArguments(::ArrayW<::System::Type*> value);
 
 protected:
@@ -157,7 +157,7 @@ public:
   GenerateTestsForBurstCompatibilityAttribute(GenerateTestsForBurstCompatibilityAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15906 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15904 };
 
   /// [CompilerGenerated]
   /// @brief Field <GenericTypeArguments>k__BackingField, offset: 0x10, size: 0x8, def value: None

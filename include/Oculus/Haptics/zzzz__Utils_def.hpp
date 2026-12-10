@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Haptics/Utils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,10 +27,10 @@ namespace Oculus::Haptics {
 class CORDL_TYPE Utils : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ControllerToFfiController, addr 0x62089e8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ControllerToFfiController, addr 0x61efc54, size 0x84, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Controller ControllerToFfiController(::Oculus::Haptics::Controller controller);
 
-  /// @brief Method Map, addr 0x6209354, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Map, addr 0x61f05c0, size 0x28, virtual false, abstract: false, final false
   static inline float_t Map(int32_t input, int32_t inMin, int32_t inMax, int32_t outMin, int32_t outMax);
 
 protected:
@@ -48,7 +48,7 @@ public:
   Utils(Utils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23738 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23654 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

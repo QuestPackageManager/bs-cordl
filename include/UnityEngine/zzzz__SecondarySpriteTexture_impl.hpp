@@ -9,7 +9,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::SecondarySpriteTexture::*)(::UnityEngine::SecondarySpriteTexture)>(&::UnityEngine::SecondarySpriteTexture::Equals)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x6ef22ac;
+  constexpr static std::size_t addrs = 0x6ed9524;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -22,7 +22,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::SecondarySpriteTexture::*)(::System::Object*)>(&::UnityEngine::SecondarySpriteTexture::Equals)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x6ef2314;
+  constexpr static std::size_t addrs = 0x6ed958c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -35,7 +35,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::SecondarySpriteTexture::*)()>(&::UnityEngine::SecondarySpriteTexture::GetHashCode)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x6ef2394;
+  constexpr static std::size_t addrs = 0x6ed960c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -48,7 +48,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::SecondarySpriteTexture, ::UnityEngine::SecondarySpriteTexture)>(&::UnityEngine::SecondarySpriteTexture::op_Equality)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x6ef2410;
+  constexpr static std::size_t addrs = 0x6ed9688;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -62,7 +62,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::SecondarySpriteTexture, ::UnityEngine::SecondarySpriteTexture)>(&::UnityEngine::SecondarySpriteTexture::op_Inequality)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x6ef243c;
+  constexpr static std::size_t addrs = 0x6ed96b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

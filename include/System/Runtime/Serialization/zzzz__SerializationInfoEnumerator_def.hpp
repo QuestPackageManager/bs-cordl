@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/SerializationInfoEnumerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__Type_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SerializationInfoEnumerator)
 namespace System::Collections {
@@ -66,16 +66,16 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerator"
   constexpr operator ::System::Collections::IEnumerator*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x5f9d214, size 0x34, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5f84480, size 0x34, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   static inline ::System::Runtime::Serialization::SerializationInfoEnumerator* New_ctor(::ArrayW<::StringW> members, ::ArrayW<::System::Object*> info, ::ArrayW<::System::Type*> types,
                                                                                         int32_t numItems);
 
-  /// @brief Method Reset, addr 0x5fa0840, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x5f87aac, size 0x10, virtual true, abstract: false, final true
   inline void Reset();
 
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5fa07dc, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5f87a48, size 0x64, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   constexpr int32_t const& __cordl_internal_get__currItem() const;
@@ -114,19 +114,19 @@ public:
 
   constexpr void __cordl_internal_set__types(::ArrayW<::System::Type*> value);
 
-  /// @brief Method .ctor, addr 0x5fa07c0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f87a2c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::StringW> members, ::ArrayW<::System::Object*> info, ::ArrayW<::System::Type*> types, int32_t numItems);
 
-  /// @brief Method get_Current, addr 0x5f9cc68, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method get_Current, addr 0x5f83ed4, size 0xc4, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::SerializationEntry get_Current();
 
-  /// @brief Method get_Name, addr 0x5fa0850, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x5f87abc, size 0x84, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ObjectType, addr 0x5fa0958, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_ObjectType, addr 0x5f87bc4, size 0x84, virtual false, abstract: false, final false
   inline ::System::Type* get_ObjectType();
 
-  /// @brief Method get_Value, addr 0x5fa08d4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x5f87b40, size 0x84, virtual false, abstract: false, final false
   inline ::System::Object* get_Value();
 
   /// @brief Convert to "::System::Collections::IEnumerator"

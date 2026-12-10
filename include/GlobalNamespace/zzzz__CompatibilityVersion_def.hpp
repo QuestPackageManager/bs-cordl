@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CompatibilityVersion.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CompatibilityVersion)
 // Forward declare root types
@@ -21,15 +21,15 @@ namespace GlobalNamespace {
 class CORDL_TYPE CompatibilityVersion : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Get, addr 0x3553fc8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x353e7e0, size 0x44, virtual false, abstract: false, final false
   static inline ::StringW Get();
 
-  /// @brief Method Length, addr 0x355400c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Length, addr 0x353e824, size 0x8, virtual false, abstract: false, final false
   static inline int32_t Length();
 
   static inline ::GlobalNamespace::CompatibilityVersion* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3554014, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x353e82c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -47,7 +47,7 @@ public:
   CompatibilityVersion(CompatibilityVersion const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19445 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19443 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

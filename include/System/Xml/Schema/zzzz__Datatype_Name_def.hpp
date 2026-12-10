@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/Datatype_Name.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__Datatype_token_def.hpp"
@@ -26,10 +26,10 @@ public:
 
   static inline ::System::Xml::Schema::Datatype_Name* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6624fe0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x660c258, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_TypeCode, addr 0x662ca28, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_TypeCode, addr 0x6613ca0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlTypeCode get_TypeCode();
 
 protected:
@@ -47,7 +47,7 @@ public:
   Datatype_Name(Datatype_Name const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11622 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11620 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

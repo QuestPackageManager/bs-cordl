@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/CompilationRelaxationsAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -40,13 +40,13 @@ public:
 
   constexpr void __cordl_internal_set_m_relaxations(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5fc78fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5faeb68, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::CompilerServices::CompilationRelaxations relaxations);
 
-  /// @brief Method .ctor, addr 0x5fc78f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5faeb60, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t relaxations);
 
-  /// @brief Method get_CompilationRelaxations, addr 0x5fc7904, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CompilationRelaxations, addr 0x5faeb70, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_CompilationRelaxations();
 
 protected:

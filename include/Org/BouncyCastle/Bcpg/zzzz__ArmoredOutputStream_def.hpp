@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/ArmoredOutputStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Utilities/IO/zzzz__BaseOutputStream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ArmoredOutputStream)
 namespace Org::BouncyCastle::Bcpg {
@@ -91,41 +91,41 @@ public:
   /// @brief Field type, offset 0x60, size 0x8
   __declspec(property(get = __cordl_internal_get_type, put = __cordl_internal_set_type)) ::StringW type;
 
-  /// @brief Method AddHeader, addr 0x39480d8, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method AddHeader, addr 0x39328f0, size 0x224, virtual false, abstract: false, final false
   inline void AddHeader(::StringW name, ::StringW val);
 
-  /// @brief Method BeginClearText, addr 0x3948530, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method BeginClearText, addr 0x3932d48, size 0x210, virtual false, abstract: false, final false
   inline void BeginClearText(::Org::BouncyCastle::Bcpg::HashAlgorithmTag hashAlgorithm);
 
-  /// @brief Method Close, addr 0x3949284, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x3933a9c, size 0x38, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method DoClose, addr 0x39492bc, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method DoClose, addr 0x3933ad4, size 0x19c, virtual false, abstract: false, final false
   inline void DoClose();
 
-  /// @brief Method DoWrite, addr 0x3948740, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method DoWrite, addr 0x3932f58, size 0x44, virtual false, abstract: false, final false
   inline void DoWrite(::StringW s);
 
-  /// @brief Method Encode, addr 0x39474c8, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x3931ce0, size 0x2f8, virtual false, abstract: false, final false
   static inline void Encode(::System::IO::Stream* outStream, ::ArrayW<int32_t> data, int32_t len);
 
-  /// @brief Method EndClearText, addr 0x3948784, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method EndClearText, addr 0x3932f9c, size 0x8, virtual false, abstract: false, final false
   inline void EndClearText();
 
   static inline ::Org::BouncyCastle::Bcpg::ArmoredOutputStream* New_ctor(::System::IO::Stream* outStream);
 
   static inline ::Org::BouncyCastle::Bcpg::ArmoredOutputStream* New_ctor(::System::IO::Stream* outStream, ::System::Collections::IDictionary* headers);
 
-  /// @brief Method ResetHeaders, addr 0x39482fc, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method ResetHeaders, addr 0x3932b14, size 0x234, virtual false, abstract: false, final false
   inline void ResetHeaders();
 
-  /// @brief Method SetHeader, addr 0x39478ec, size 0x2d4, virtual false, abstract: false, final false
+  /// @brief Method SetHeader, addr 0x3932104, size 0x2d4, virtual false, abstract: false, final false
   inline void SetHeader(::StringW name, ::StringW val);
 
-  /// @brief Method WriteByte, addr 0x394878c, size 0xa54, virtual true, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x3932fa4, size 0xa54, virtual true, abstract: false, final false
   inline void WriteByte(uint8_t b);
 
-  /// @brief Method WriteHeaderEntry, addr 0x39491e0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method WriteHeaderEntry, addr 0x39339f8, size 0xa4, virtual false, abstract: false, final false
   inline void WriteHeaderEntry(::StringW name, ::StringW v);
 
   constexpr ::ArrayW<int32_t> const& __cordl_internal_get_buf() const;
@@ -194,10 +194,10 @@ public:
 
   constexpr void __cordl_internal_set_type(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39477c0, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3931fd8, size 0x12c, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* outStream);
 
-  /// @brief Method .ctor, addr 0x3947bc0, size 0x518, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39323d8, size 0x518, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* outStream, ::System::Collections::IDictionary* headers);
 
   static inline ::StringW getStaticF_HeaderVersion();

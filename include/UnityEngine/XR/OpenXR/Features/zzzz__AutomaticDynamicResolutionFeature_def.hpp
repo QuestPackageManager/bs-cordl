@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/Features/AutomaticDynamicResolutionFeature.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/Features/zzzz__OpenXRFeature_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(AutomaticDynamicResolutionFeature)
@@ -36,24 +36,24 @@ public:
 
   __declspec(property(get = get_minResolutionScalar, put = set_minResolutionScalar)) float_t minResolutionScalar;
 
-  /// @brief Method Internal_IsAutomaticDynamicResolutionScalingSupported, addr 0x6e87ebc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Internal_IsAutomaticDynamicResolutionScalingSupported, addr 0x6e6f134, size 0x6c, virtual false, abstract: false, final false
   static inline bool Internal_IsAutomaticDynamicResolutionScalingSupported();
 
-  /// @brief Method Internal_SetMinMaxScalerResolution, addr 0x6e87fa4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetMinMaxScalerResolution, addr 0x6e6f21c, size 0x80, virtual false, abstract: false, final false
   static inline void Internal_SetMinMaxScalerResolution(float_t min, float_t max);
 
-  /// @brief Method Internal_SetUsingSuggestedResolutionScale, addr 0x6e87f28, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetUsingSuggestedResolutionScale, addr 0x6e6f1a0, size 0x7c, virtual false, abstract: false, final false
   static inline void Internal_SetUsingSuggestedResolutionScale(bool usingSuggestedScale);
 
-  /// @brief Method IsAutomaticDynamicResolutionScalingSupported, addr 0x6e88024, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method IsAutomaticDynamicResolutionScalingSupported, addr 0x6e6f29c, size 0x50, virtual false, abstract: false, final false
   static inline bool IsAutomaticDynamicResolutionScalingSupported();
 
   static inline ::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature* New_ctor();
 
-  /// @brief Method OnInstanceCreate, addr 0x6e87bc4, size 0x1f4, virtual true, abstract: false, final false
+  /// @brief Method OnInstanceCreate, addr 0x6e6ee3c, size 0x1f4, virtual true, abstract: false, final false
   inline bool OnInstanceCreate(uint64_t instance);
 
-  /// @brief Method SetUsingSuggestedResolutionScale, addr 0x6e88074, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method SetUsingSuggestedResolutionScale, addr 0x6e6f2ec, size 0xa4, virtual false, abstract: false, final false
   static inline void SetUsingSuggestedResolutionScale(bool usingSuggestedScale);
 
   constexpr float_t const& __cordl_internal_get_m_MaxResolutionScalar() const;
@@ -68,31 +68,31 @@ public:
 
   constexpr void __cordl_internal_set_m_MinResolutionScalar(float_t value);
 
-  /// @brief Method .ctor, addr 0x6e88118, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e6f390, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline bool getStaticF__usingSuggestedResolutionScale_k__BackingField();
 
-  /// @brief Method get_maxResolutionScalar, addr 0x6e87a00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_maxResolutionScalar, addr 0x6e6ec78, size 0x8, virtual false, abstract: false, final false
   inline float_t get_maxResolutionScalar();
 
-  /// @brief Method get_minResolutionScalar, addr 0x6e878fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_minResolutionScalar, addr 0x6e6eb74, size 0x8, virtual false, abstract: false, final false
   inline float_t get_minResolutionScalar();
 
   /// [CompilerGenerated]
-  /// @brief Method get_usingSuggestedResolutionScale, addr 0x6e87b04, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_usingSuggestedResolutionScale, addr 0x6e6ed7c, size 0x5c, virtual false, abstract: false, final false
   static inline bool get_usingSuggestedResolutionScale();
 
   static inline void setStaticF__usingSuggestedResolutionScale_k__BackingField(bool value);
 
-  /// @brief Method set_maxResolutionScalar, addr 0x6e87a08, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method set_maxResolutionScalar, addr 0x6e6ec80, size 0xfc, virtual false, abstract: false, final false
   inline void set_maxResolutionScalar(float_t value);
 
-  /// @brief Method set_minResolutionScalar, addr 0x6e87904, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method set_minResolutionScalar, addr 0x6e6eb7c, size 0xfc, virtual false, abstract: false, final false
   inline void set_minResolutionScalar(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_usingSuggestedResolutionScale, addr 0x6e87b60, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_usingSuggestedResolutionScale, addr 0x6e6edd8, size 0x64, virtual false, abstract: false, final false
   static inline void set_usingSuggestedResolutionScale(bool value);
 
 protected:
@@ -110,7 +110,7 @@ public:
   AutomaticDynamicResolutionFeature(AutomaticDynamicResolutionFeature const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17644 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17642 };
 
   /// @brief Field k_DynamicResolutionFeatureId offset 0xffffffff size 0x8
   static constexpr ::ConstString k_DynamicResolutionFeatureId{ u"com.unity.openxr.feature.ViewportDynamicResolution" };

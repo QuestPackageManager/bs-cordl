@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/Exceptions/OperationException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OperationException)
 namespace System {
 class Exception;
@@ -25,10 +25,10 @@ public:
   // Declarations
   static inline ::UnityEngine::ResourceManagement::Exceptions::OperationException* New_ctor(::StringW message, ::System::Exception* innerException);
 
-  /// @brief Method ToString, addr 0x6d775b4, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6d5e82c, size 0xb8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6d77540, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d5e7b8, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* innerException);
 
 protected:
@@ -46,7 +46,7 @@ public:
   OperationException(OperationException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19174 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19172 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

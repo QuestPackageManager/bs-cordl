@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Android/LowLevel/AndroidDeviceCapabilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/InputSystem/Android/LowLevel/zzzz__AndroidAxis_def.hpp"
 #include "UnityEngine/InputSystem/Android/LowLevel/zzzz__AndroidInputSource_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(AndroidDeviceCapabilities)
@@ -48,10 +48,10 @@ public:
 
   static inline ::UnityEngine::InputSystem::Android::LowLevel::AndroidDeviceCapabilities___c* New_ctor();
 
-  /// @brief Method <ToString>b__8_0, addr 0x6a16a70, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method <ToString>b__8_0, addr 0x69fdce8, size 0x68, virtual false, abstract: false, final false
   inline ::StringW _ToString_b__8_0(::UnityEngine::InputSystem::Android::LowLevel::AndroidAxis i);
 
-  /// @brief Method .ctor, addr 0x6a16a6c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69fdce4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputSystem::Android::LowLevel::AndroidDeviceCapabilities___c* getStaticF___9();
@@ -77,7 +77,7 @@ public:
   AndroidDeviceCapabilities___c(AndroidDeviceCapabilities___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10916 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10914 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -94,13 +94,13 @@ public:
   // Declarations
   using __c = ::UnityEngine::InputSystem::Android::LowLevel::AndroidDeviceCapabilities___c;
 
-  /// @brief Method FromJson, addr 0x6a16460, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method FromJson, addr 0x69fd6d8, size 0xc4, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Android::LowLevel::AndroidDeviceCapabilities FromJson(::StringW json);
 
-  /// @brief Method ToJson, addr 0x6a1663c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method ToJson, addr 0x69fd8b4, size 0x6c, virtual false, abstract: false, final false
   inline ::StringW ToJson();
 
-  /// @brief Method ToString, addr 0x6a166a8, size 0x370, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x69fd920, size 0x370, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   // Ctor Parameters []
@@ -115,7 +115,7 @@ public:
                                       ::UnityEngine::InputSystem::Android::LowLevel::AndroidInputSource inputSources) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10917 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10915 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };

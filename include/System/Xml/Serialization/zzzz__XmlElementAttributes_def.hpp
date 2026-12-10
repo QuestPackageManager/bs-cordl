@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlElementAttributes.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/zzzz__CollectionBase_def.hpp"
@@ -31,21 +31,21 @@ public:
 
   __declspec(property(get = get_Order)) int32_t Order;
 
-  /// @brief Method Add, addr 0x675b17c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x67423f4, size 0xb4, virtual false, abstract: false, final false
   inline int32_t Add(::System::Xml::Serialization::XmlElementAttribute* attribute);
 
-  /// @brief Method AddKeyHash, addr 0x675b230, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method AddKeyHash, addr 0x67424a8, size 0xe8, virtual false, abstract: false, final false
   inline void AddKeyHash(::System::Text::StringBuilder* sb);
 
   static inline ::System::Xml::Serialization::XmlElementAttributes* New_ctor();
 
-  /// @brief Method .ctor, addr 0x675b5d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6742848, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Item, addr 0x675b07c, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x67422f4, size 0x100, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlElementAttribute* get_Item(int32_t index);
 
-  /// @brief Method get_Order, addr 0x675b318, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method get_Order, addr 0x6742590, size 0x2b8, virtual false, abstract: false, final false
   inline int32_t get_Order();
 
 protected:
@@ -63,7 +63,7 @@ public:
   XmlElementAttributes(XmlElementAttributes const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11480 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11478 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

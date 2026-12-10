@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleBackgroundSize.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BackgroundSize_def.hpp"
 #include "UnityEngine/UIElements/zzzz__StyleKeyword_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StyleBackgroundSize)
@@ -48,31 +48,31 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::BackgroundSize>"
   constexpr operator ::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::BackgroundSize>*();
 
-  /// @brief Method Equals, addr 0x7146628, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x712d8ac, size 0xd8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x71465ac, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x712d830, size 0x7c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::StyleBackgroundSize other);
 
-  /// @brief Method GetHashCode, addr 0x7146700, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x712d984, size 0x28, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x7146728, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x712d9ac, size 0x84, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x7146504, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712d788, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::StyleKeyword keyword);
 
-  /// @brief Method .ctor, addr 0x71464cc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712d750, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::BackgroundSize v);
 
-  /// @brief Method .ctor, addr 0x71464ec, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712d770, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::BackgroundSize v, ::UnityEngine::UIElements::StyleKeyword keyword);
 
-  /// @brief Method get_keyword, addr 0x71464bc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_keyword, addr 0x712d740, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::StyleKeyword get_keyword();
 
-  /// @brief Method get_value, addr 0x7146468, size 0x40, virtual true, abstract: false, final true
+  /// @brief Method get_value, addr 0x712d6ec, size 0x40, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::BackgroundSize get_value();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::StyleBackgroundSize>"
@@ -81,19 +81,19 @@ public:
   /// @brief Convert to "::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::BackgroundSize>"
   constexpr ::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::BackgroundSize>* i___UnityEngine__UIElements__IStyleValue_1___UnityEngine__UIElements__BackgroundSize_();
 
-  /// @brief Method op_Equality, addr 0x7146510, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x712d794, size 0x7c, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::UIElements::StyleBackgroundSize lhs, ::UnityEngine::UIElements::StyleBackgroundSize rhs);
 
-  /// @brief Method op_Implicit, addr 0x714658c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x712d810, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::StyleBackgroundSize op_Implicit___UnityEngine__UIElements__StyleBackgroundSize(::UnityEngine::UIElements::StyleKeyword keyword);
 
-  /// @brief Method op_Implicit, addr 0x7146598, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x712d81c, size 0x14, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::StyleBackgroundSize op_Implicit___UnityEngine__UIElements__StyleBackgroundSize(::UnityEngine::UIElements::BackgroundSize v);
 
-  /// @brief Method set_keyword, addr 0x71464c4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_keyword, addr 0x712d748, size 0x8, virtual true, abstract: false, final true
   inline void set_keyword(::UnityEngine::UIElements::StyleKeyword value);
 
-  /// @brief Method set_value, addr 0x71464a8, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method set_value, addr 0x712d72c, size 0x14, virtual true, abstract: false, final true
   inline void set_value(::UnityEngine::UIElements::BackgroundSize value);
 
   // Ctor Parameters []

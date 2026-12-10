@@ -8,7 +8,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Collections::Concurrent::CDSCollectionETWBCLProvider::*)()>(
     &::System::Collections::Concurrent::CDSCollectionETWBCLProvider::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x685934c;
+  constexpr static std::size_t addrs = 0x68405c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Collections::Concurrent::CDSCollectionETWBCLProvider*>(), { ".ctor", {}, {} })));
@@ -21,7 +21,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Collections::Concurrent::CDSCollectionETWBCLProvider::*)()>(
     &::System::Collections::Concurrent::CDSCollectionETWBCLProvider::ConcurrentBag_TryTakeSteals)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6859354;
+  constexpr static std::size_t addrs = 0x68405cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -35,7 +35,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Collections::Concurrent::CDSCollectionETWBCLProvider::*)()>(
     &::System::Collections::Concurrent::CDSCollectionETWBCLProvider::ConcurrentBag_TryPeekSteals)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6859358;
+  constexpr static std::size_t addrs = 0x68405d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

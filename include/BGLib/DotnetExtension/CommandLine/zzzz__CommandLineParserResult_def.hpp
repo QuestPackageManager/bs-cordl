@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/DotnetExtension/CommandLine/CommandLineParserResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(CommandLineParserResult)
 namespace BGLib::DotnetExtension::CommandLine {
@@ -59,7 +59,7 @@ public:
   static inline ::BGLib::DotnetExtension::CommandLine::CommandLineParserResult___c__DisplayClass10_0* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <Contains>b__0, addr 0x35c34a4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method <Contains>b__0, addr 0x35adcbc, size 0x70, virtual false, abstract: false, final false
   inline bool _Contains_b__0(::System::Collections::Generic::KeyValuePair_2<::BGLib::DotnetExtension::CommandLine::ArgumentOption, ::StringW> keyValuePair);
 
   constexpr ::StringW const& __cordl_internal_get_identifier() const;
@@ -68,7 +68,7 @@ public:
 
   constexpr void __cordl_internal_set_identifier(::StringW value);
 
-  /// @brief Method .ctor, addr 0x35c2dcc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35ad5e4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -86,7 +86,7 @@ public:
   CommandLineParserResult___c__DisplayClass10_0(CommandLineParserResult___c__DisplayClass10_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21340 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21338 };
 
   /// [Nullable(0)]
   /// @brief Field identifier, offset: 0x10, size: 0x8, def value: None
@@ -128,11 +128,11 @@ public:
 
   constexpr void __cordl_internal_set_identifier(::StringW value);
 
-  /// @brief Method .ctor, addr 0x35c2bc0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35ad3d8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <get_Item>b__0, addr 0x35c3514, size 0x2bc, virtual false, abstract: false, final false
+  /// @brief Method <get_Item>b__0, addr 0x35add2c, size 0x2bc, virtual false, abstract: false, final false
   inline bool _get_Item_b__0(::StringW optionIdentifier);
 
 protected:
@@ -150,7 +150,7 @@ public:
   CommandLineParserResult___c__DisplayClass7_0(CommandLineParserResult___c__DisplayClass7_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21341 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21339 };
 
   /// [Nullable(0)]
   /// @brief Field identifier, offset: 0x10, size: 0x8, def value: None
@@ -189,26 +189,26 @@ public:
 
   __declspec(property(get = get_Item)) ::StringW Item[];
 
-  /// @brief Method Contains, addr 0x35c2ca0, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x35ad4b8, size 0x12c, virtual false, abstract: false, final false
   inline bool Contains(::StringW identifier);
 
-  /// @brief Method Contains, addr 0x35c2bc4, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x35ad3dc, size 0xdc, virtual false, abstract: false, final false
   inline bool Contains(::BGLib::DotnetExtension::CommandLine::ArgumentOption option);
 
-  /// @brief Method GetValueOrDefault, addr 0x35bfe10, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetValueOrDefault, addr 0x35aa628, size 0x70, virtual false, abstract: false, final false
   inline ::StringW GetValueOrDefault(::BGLib::DotnetExtension::CommandLine::ArgumentOption option);
 
-  /// @brief Method ToString, addr 0x35c2dd0, size 0x6d4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x35ad5e8, size 0x6d4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x35c1f30, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35ac748, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(/* [Nullable(2)] */ ::StringW applicationPath, ::System::Collections::Generic::IReadOnlyDictionary_2<::BGLib::DotnetExtension::CommandLine::ArgumentOption, ::StringW>* parsed,
                     ::System::Collections::Generic::IReadOnlyList_1<::StringW>* unexpectedArguments);
 
-  /// @brief Method get_Item, addr 0x35c27a4, size 0x41c, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x35acfbc, size 0x41c, virtual false, abstract: false, final false
   inline ::StringW get_Item(::StringW identifier);
 
-  /// @brief Method get_Item, addr 0x35c26cc, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x35acee4, size 0xd8, virtual false, abstract: false, final false
   inline ::StringW get_Item(::BGLib::DotnetExtension::CommandLine::ArgumentOption option);
 
   // Ctor Parameters []
@@ -222,7 +222,7 @@ public:
                                     ::System::Collections::Generic::IReadOnlyList_1<::StringW>* unexpectedArguments) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21342 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21340 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

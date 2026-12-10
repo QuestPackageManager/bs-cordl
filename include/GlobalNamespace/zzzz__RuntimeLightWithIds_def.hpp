@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RuntimeLightWithIds.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ColorMixAndWeightingApproach_def.hpp"
 #include "GlobalNamespace/zzzz__LightWithIds_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RuntimeLightWithIds)
@@ -58,16 +58,16 @@ public:
 
   constexpr void __cordl_internal_set__intensity(float_t value);
 
-  /// @brief Method .ctor, addr 0x5cbd950, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca5570, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t lightId, int32_t groupId, int32_t elementId, float_t lightIntensity);
 
-  /// @brief Method .ctor, addr 0x5cbd93c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca555c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(int32_t lightId, float_t lightIntensity);
 
-  /// @brief Method get_intensity, addr 0x5cbd92c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_intensity, addr 0x5ca554c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_intensity();
 
-  /// @brief Method set_intensity, addr 0x5cbd934, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_intensity, addr 0x5ca5554, size 0x8, virtual false, abstract: false, final false
   inline void set_intensity(float_t value);
 
 protected:
@@ -85,7 +85,7 @@ public:
   RuntimeLightWithIds_LightIntensitiesWithId(RuntimeLightWithIds_LightIntensitiesWithId const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19949 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19947 };
 
   /// [SerializeField]
   /// @brief Field _intensity, offset: 0x40, size: 0x4, def value: None
@@ -129,15 +129,15 @@ public:
   /// @brief Method ColorWasSet, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void ColorWasSet(::UnityEngine::Color color);
 
-  /// @brief Method GetLightWithIds, addr 0x5cbd924, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetLightWithIds, addr 0x5ca5544, size 0x8, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::LightWithIds_LightWithId*>* GetLightWithIds();
 
   static inline ::GlobalNamespace::RuntimeLightWithIds* New_ctor();
 
-  /// @brief Method ProcessColor, addr 0x5cbd8e4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method ProcessColor, addr 0x5ca5504, size 0x40, virtual false, abstract: false, final false
   inline ::UnityEngine::Color ProcessColor(::UnityEngine::Color color, float_t intensity);
 
-  /// @brief Method ProcessNewColorData, addr 0x5cbd794, size 0x150, virtual true, abstract: false, final false
+  /// @brief Method ProcessNewColorData, addr 0x5ca53b4, size 0x150, virtual true, abstract: false, final false
   inline void ProcessNewColorData();
 
   constexpr float_t const& __cordl_internal_get__intensity() const;
@@ -170,10 +170,10 @@ public:
 
   constexpr void __cordl_internal_set__multiplyColorByAlpha(bool value);
 
-  /// @brief Method .ctor, addr 0x5cbd18c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca4dac, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_mixType, addr 0x5cbd78c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mixType, addr 0x5ca53ac, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ColorMixAndWeightingApproach get_mixType();
 
 protected:
@@ -191,7 +191,7 @@ public:
   RuntimeLightWithIds(RuntimeLightWithIds const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19950 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19948 };
 
   /// [SerializeField]
   /// @brief Field _lightIntensityData, offset: 0x38, size: 0x8, def value: None

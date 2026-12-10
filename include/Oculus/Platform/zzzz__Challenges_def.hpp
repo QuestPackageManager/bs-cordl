@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/Challenges.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Challenges)
 namespace Oculus::Platform::Models {
@@ -46,51 +46,51 @@ namespace Oculus::Platform {
 class CORDL_TYPE Challenges : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Create, addr 0x62370c4, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x621e330, size 0x178, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::Challenge*>* Create(::StringW leaderboardName, ::Oculus::Platform::ChallengeOptions* challengeOptions);
 
-  /// @brief Method DeclineInvite, addr 0x623723c, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method DeclineInvite, addr 0x621e4a8, size 0x168, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::Challenge*>* DeclineInvite(uint64_t challengeID);
 
-  /// @brief Method Delete, addr 0x62373a4, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method Delete, addr 0x621e610, size 0x154, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request* Delete(uint64_t challengeID);
 
-  /// @brief Method Get, addr 0x6237500, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x621e76c, size 0x168, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::Challenge*>* Get(uint64_t challengeID);
 
-  /// @brief Method GetEntries, addr 0x6237668, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method GetEntries, addr 0x621e8d4, size 0x188, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::ChallengeEntryList*>* GetEntries(uint64_t challengeID, int32_t limit, ::Oculus::Platform::LeaderboardFilterType filter,
                                                                                                            ::Oculus::Platform::LeaderboardStartAt startAt);
 
-  /// @brief Method GetEntriesAfterRank, addr 0x62377f0, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method GetEntriesAfterRank, addr 0x621ea5c, size 0x180, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::ChallengeEntryList*>* GetEntriesAfterRank(uint64_t challengeID, int32_t limit, uint64_t afterRank);
 
-  /// @brief Method GetEntriesByIds, addr 0x6237970, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method GetEntriesByIds, addr 0x621ebdc, size 0x19c, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::ChallengeEntryList*>* GetEntriesByIds(uint64_t challengeID, int32_t limit, ::Oculus::Platform::LeaderboardStartAt startAt,
                                                                                                                 ::ArrayW<uint64_t> userIDs);
 
-  /// @brief Method GetList, addr 0x6237b0c, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method GetList, addr 0x621ed78, size 0x178, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::ChallengeList*>* GetList(::Oculus::Platform::ChallengeOptions* challengeOptions, int32_t limit);
 
-  /// @brief Method GetNextChallenges, addr 0x6236da4, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method GetNextChallenges, addr 0x621e010, size 0x190, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::ChallengeList*>* GetNextChallenges(::Oculus::Platform::Models::ChallengeList* list);
 
-  /// @brief Method GetNextEntries, addr 0x6236a84, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method GetNextEntries, addr 0x621dcf0, size 0x190, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::ChallengeEntryList*>* GetNextEntries(::Oculus::Platform::Models::ChallengeEntryList* list);
 
-  /// @brief Method GetPreviousChallenges, addr 0x6236f34, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method GetPreviousChallenges, addr 0x621e1a0, size 0x190, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::ChallengeList*>* GetPreviousChallenges(::Oculus::Platform::Models::ChallengeList* list);
 
-  /// @brief Method GetPreviousEntries, addr 0x6236c14, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method GetPreviousEntries, addr 0x621de80, size 0x190, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::ChallengeEntryList*>* GetPreviousEntries(::Oculus::Platform::Models::ChallengeEntryList* list);
 
-  /// @brief Method Join, addr 0x6237c84, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method Join, addr 0x621eef0, size 0x168, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::Challenge*>* Join(uint64_t challengeID);
 
-  /// @brief Method Leave, addr 0x6237dec, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method Leave, addr 0x621f058, size 0x168, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::Challenge*>* Leave(uint64_t challengeID);
 
-  /// @brief Method UpdateInfo, addr 0x6237f54, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method UpdateInfo, addr 0x621f1c0, size 0x178, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::Challenge*>* UpdateInfo(uint64_t challengeID, ::Oculus::Platform::ChallengeOptions* challengeOptions);
 
 protected:
@@ -108,7 +108,7 @@ public:
   Challenges(Challenges const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18522 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18520 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

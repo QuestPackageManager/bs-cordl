@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/CollectionHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IEquatable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Collections/zzzz__AllocatorManager_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -126,7 +126,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15839 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15837 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -149,7 +149,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJob"
   constexpr operator ::Unity::Jobs::IJob*();
 
-  /// @brief Method Execute, addr 0x6912d80, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x68f9ff8, size 0x4, virtual true, abstract: false, final true
   inline void Execute();
 
   /// @brief Convert to "::Unity::Jobs::IJob"
@@ -160,7 +160,7 @@ public:
   constexpr CollectionHelper_DummyJob();
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15840 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15838 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };
@@ -187,34 +187,34 @@ public:
 
   using LongDoubleUnion = ::Unity::Collections::CollectionHelper_LongDoubleUnion;
 
-  /// @brief Method Align, addr 0x69126fc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Align, addr 0x68f9974, size 0x1c, virtual false, abstract: false, final false
   static inline int32_t Align(int32_t size, int32_t alignmentPowerOfTwo);
 
-  /// @brief Method Align, addr 0x6912718, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Align, addr 0x68f9990, size 0x20, virtual false, abstract: false, final false
   static inline int64_t Align(int64_t size, int32_t alignmentPowerOfTwo);
 
-  /// @brief Method Align, addr 0x6912738, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Align, addr 0x68f99b0, size 0x1c, virtual false, abstract: false, final false
   static inline uint64_t Align(uint64_t size, uint64_t alignmentPowerOfTwo);
 
-  /// @brief Method AlignPointer, addr 0x6912754, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method AlignPointer, addr 0x68f99cc, size 0x20, virtual false, abstract: false, final false
   static inline void* AlignPointer(void* ptr, int32_t alignmentPowerOfTwo);
 
-  /// @brief Method AssumePositive, addr 0x6912a48, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method AssumePositive, addr 0x68f9cc0, size 0x4, virtual false, abstract: false, final false
   static inline int32_t AssumePositive(int32_t value);
 
   /// [Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
   /// [Conditional("UNITY_DOTS_DEBUG")]
-  /// @brief Method CheckAllocator, addr 0x69125fc, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method CheckAllocator, addr 0x68f9874, size 0x84, virtual false, abstract: false, final false
   static inline void CheckAllocator(::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
   /// [Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
   /// [Conditional("UNITY_DOTS_DEBUG")]
-  /// @brief Method CheckCapacityInRange, addr 0x6912d7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method CheckCapacityInRange, addr 0x68f9ff4, size 0x4, virtual false, abstract: false, final false
   static inline void CheckCapacityInRange(int32_t capacity, int32_t length);
 
   /// [Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
   /// [Conditional("UNITY_DOTS_DEBUG")]
-  /// @brief Method CheckCapacityInRange, addr 0x6912c10, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method CheckCapacityInRange, addr 0x68f9e88, size 0x16c, virtual false, abstract: false, final false
   static inline void CheckCapacityInRange(int32_t capacity, int32_t maxCapacity, int32_t length);
 
   /// [Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
@@ -226,12 +226,12 @@ public:
 
   /// [Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
   /// [Conditional("UNITY_DOTS_DEBUG")]
-  /// @brief Method CheckIndexInRange, addr 0x6912b6c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method CheckIndexInRange, addr 0x68f9de4, size 0xa4, virtual false, abstract: false, final false
   static inline void CheckIndexInRange(int32_t index, int32_t length);
 
   /// [Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
   /// [Conditional("UNITY_DOTS_DEBUG")]
-  /// @brief Method CheckIntPositivePowerOfTwo, addr 0x6912a4c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method CheckIntPositivePowerOfTwo, addr 0x68f9cc4, size 0x94, virtual false, abstract: false, final false
   static inline void CheckIntPositivePowerOfTwo(int32_t value);
 
   /// [Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
@@ -254,7 +254,7 @@ public:
 
   /// [Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
   /// [Conditional("UNITY_DOTS_DEBUG")]
-  /// @brief Method CheckUlongPositivePowerOfTwo, addr 0x6912ae0, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method CheckUlongPositivePowerOfTwo, addr 0x68f9d58, size 0x8c, virtual false, abstract: false, final false
   static inline void CheckUlongPositivePowerOfTwo(uint64_t value);
 
   /// [GenerateTestsForBurstCompatibility(GenericTypeArguments = new[] { typeof(System.Int32) })]
@@ -327,29 +327,29 @@ public:
     requires(::cordl_internals::value_type_constraint<T> && ::cordl_internals::default_constructor_constraint<T>)
   static inline void DisposeNativeArray(::Unity::Collections::NativeArray_1<T> nativeArray, ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
-  /// @brief Method Hash, addr 0x69127ac, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method Hash, addr 0x68f9a24, size 0x40, virtual false, abstract: false, final false
   static inline uint32_t Hash(void* ptr, int32_t bytes);
 
-  /// @brief Method IsAligned, addr 0x6912788, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method IsAligned, addr 0x68f9a00, size 0x14, virtual false, abstract: false, final false
   static inline bool IsAligned(uint64_t offset, int32_t alignmentPowerOfTwo);
 
-  /// @brief Method IsAligned, addr 0x6912774, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method IsAligned, addr 0x68f99ec, size 0x14, virtual false, abstract: false, final false
   static inline bool IsAligned(void* p, int32_t alignmentPowerOfTwo);
 
-  /// @brief Method IsPowerOfTwo, addr 0x691279c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsPowerOfTwo, addr 0x68f9a14, size 0x10, virtual false, abstract: false, final false
   static inline bool IsPowerOfTwo(int32_t value);
 
-  /// @brief Method Log2Ceil, addr 0x69126c4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Log2Ceil, addr 0x68f993c, size 0x38, virtual false, abstract: false, final false
   static inline int32_t Log2Ceil(int32_t value);
 
-  /// @brief Method Log2Floor, addr 0x691268c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Log2Floor, addr 0x68f9904, size 0x38, virtual false, abstract: false, final false
   static inline int32_t Log2Floor(int32_t value);
 
-  /// @brief Method ShouldDeallocate, addr 0x6912680, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ShouldDeallocate, addr 0x68f98f8, size 0xc, virtual false, abstract: false, final false
   static inline bool ShouldDeallocate(::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
   /// [ExcludeFromBurstCompatTesting("Used only for debugging, and uses managed strings")]
-  /// @brief Method WriteLayout, addr 0x69127ec, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method WriteLayout, addr 0x68f9a64, size 0x25c, virtual false, abstract: false, final false
   static inline void WriteLayout(::System::Type* type);
 
 protected:
@@ -370,7 +370,7 @@ public:
   static constexpr int32_t CacheLineSize{ static_cast<int32_t>(0x40) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15841 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15839 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

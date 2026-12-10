@@ -12,7 +12,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Linq::Expressions::AnalyzeTypeIsResult (*)(::System::Linq::Expressions::TypeBinaryExpression*)>(
     &::System::Linq::Expressions::ConstantCheck::AnalyzeTypeIs)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x63d375c;
+  constexpr static std::size_t addrs = 0x63ba9d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::ConstantCheck*>(),
@@ -26,7 +26,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Linq::Expressions::AnalyzeTypeIsResult (*)(::System::Linq::Expressions::Expression*, ::System::Type*)>(
     &::System::Linq::Expressions::ConstantCheck::AnalyzeTypeIs)> {
   constexpr static std::size_t size = 0x1a8;
-  constexpr static std::size_t addrs = 0x63d3774;
+  constexpr static std::size_t addrs = 0x63ba9ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

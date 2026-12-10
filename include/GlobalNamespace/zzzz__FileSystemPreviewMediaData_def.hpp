@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FileSystemPreviewMediaData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FileSystemPreviewMediaData)
 namespace GlobalNamespace {
 class AudioClipAsyncLoader;
@@ -53,19 +53,19 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IPreviewMediaData"
   constexpr operator ::GlobalNamespace::IPreviewMediaData*() noexcept;
 
-  /// @brief Method GetCoverSpriteAsync, addr 0x39df6c0, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method GetCoverSpriteAsync, addr 0x39c9ed8, size 0xa0, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::UnityW<::UnityEngine::Sprite>>* GetCoverSpriteAsync();
 
-  /// @brief Method GetPreviewAudioClip, addr 0x39df760, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method GetPreviewAudioClip, addr 0x39c9f78, size 0xa0, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::UnityW<::UnityEngine::AudioClip>>* GetPreviewAudioClip();
 
   static inline ::GlobalNamespace::FileSystemPreviewMediaData* New_ctor(::GlobalNamespace::SpriteAsyncLoader* spriteAsyncLoader, ::GlobalNamespace::AudioClipAsyncLoader* audioClipAsyncLoader,
                                                                         ::StringW rootPath, ::StringW coverSpritePath, ::StringW previewAudioClipPath);
 
-  /// @brief Method UnloadCoverSprite, addr 0x39df82c, size 0x2c, virtual true, abstract: false, final true
+  /// @brief Method UnloadCoverSprite, addr 0x39ca044, size 0x2c, virtual true, abstract: false, final true
   inline void UnloadCoverSprite();
 
-  /// @brief Method UnloadPreviewAudioClip, addr 0x39df800, size 0x2c, virtual true, abstract: false, final true
+  /// @brief Method UnloadPreviewAudioClip, addr 0x39ca018, size 0x2c, virtual true, abstract: false, final true
   inline void UnloadPreviewAudioClip();
 
   constexpr ::GlobalNamespace::AudioClipAsyncLoader* const& __cordl_internal_get__audioClipAsyncLoader() const;
@@ -92,7 +92,7 @@ public:
 
   constexpr void __cordl_internal_set__spriteAsyncLoader(::GlobalNamespace::SpriteAsyncLoader* value);
 
-  /// @brief Method .ctor, addr 0x39df53c, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39c9d54, size 0x184, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::SpriteAsyncLoader* spriteAsyncLoader, ::GlobalNamespace::AudioClipAsyncLoader* audioClipAsyncLoader, ::StringW rootPath, ::StringW coverSpritePath,
                     ::StringW previewAudioClipPath);
 
@@ -114,7 +114,7 @@ public:
   FileSystemPreviewMediaData(FileSystemPreviewMediaData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14466 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14464 };
 
   /// @brief Field _spriteAsyncLoader, offset: 0x10, size: 0x8, def value: None
   ::GlobalNamespace::SpriteAsyncLoader* ____spriteAsyncLoader;

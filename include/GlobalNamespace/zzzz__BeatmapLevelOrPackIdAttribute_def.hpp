@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapLevelOrPackIdAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapLevelOrPackIdFilter_def.hpp"
@@ -40,16 +40,16 @@ public:
 
   constexpr void __cordl_internal_set_filter(::GlobalNamespace::BeatmapLevelOrPackIdFilter value);
 
-  /// @brief Method .ctor, addr 0x3a05f5c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f0774, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::BeatmapLevelOrPackIdFilter filter);
 
-  /// @brief Method get_allowEmpty, addr 0x3a05f48, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_allowEmpty, addr 0x39f0760, size 0xc, virtual false, abstract: false, final false
   inline bool get_allowEmpty();
 
-  /// @brief Method get_allowLevels, addr 0x3a05f34, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_allowLevels, addr 0x39f074c, size 0xc, virtual false, abstract: false, final false
   inline bool get_allowLevels();
 
-  /// @brief Method get_allowPacks, addr 0x3a05f20, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_allowPacks, addr 0x39f0738, size 0xc, virtual false, abstract: false, final false
   inline bool get_allowPacks();
 
 protected:
@@ -67,7 +67,7 @@ public:
   BeatmapLevelOrPackIdAttribute(BeatmapLevelOrPackIdAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14659 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14657 };
 
   /// @brief Field filter, offset: 0x18, size: 0x4, def value: None
   ::GlobalNamespace::BeatmapLevelOrPackIdFilter ___filter;

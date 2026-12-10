@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/MultiplayerBlocks/Colocation/NetworkAdapter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -33,7 +33,7 @@ public:
   __declspec(property(get = getStaticF__NetworkMessenger_k__BackingField,
                       put = setStaticF__NetworkMessenger_k__BackingField)) ::Meta::XR::MultiplayerBlocks::Colocation::INetworkMessenger* _NetworkMessenger_k__BackingField;
 
-  /// @brief Method SetConfig, addr 0x5ec71c4, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method SetConfig, addr 0x5eae430, size 0x90, virtual false, abstract: false, final false
   static inline void SetConfig(::Meta::XR::MultiplayerBlocks::Colocation::INetworkData* networkData, ::Meta::XR::MultiplayerBlocks::Colocation::INetworkMessenger* networkMessenger);
 
   static inline ::Meta::XR::MultiplayerBlocks::Colocation::INetworkData* getStaticF__NetworkData_k__BackingField();
@@ -41,11 +41,11 @@ public:
   static inline ::Meta::XR::MultiplayerBlocks::Colocation::INetworkMessenger* getStaticF__NetworkMessenger_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_NetworkData, addr 0x5ed1ff8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_NetworkData, addr 0x5eb9264, size 0x4c, virtual false, abstract: false, final false
   static inline ::Meta::XR::MultiplayerBlocks::Colocation::INetworkData* get_NetworkData();
 
   /// [CompilerGenerated]
-  /// @brief Method get_NetworkMessenger, addr 0x5ed2094, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_NetworkMessenger, addr 0x5eb9300, size 0x4c, virtual false, abstract: false, final false
   static inline ::Meta::XR::MultiplayerBlocks::Colocation::INetworkMessenger* get_NetworkMessenger();
 
   static inline void setStaticF__NetworkData_k__BackingField(::Meta::XR::MultiplayerBlocks::Colocation::INetworkData* value);
@@ -53,11 +53,11 @@ public:
   static inline void setStaticF__NetworkMessenger_k__BackingField(::Meta::XR::MultiplayerBlocks::Colocation::INetworkMessenger* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_NetworkData, addr 0x5ed2044, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_NetworkData, addr 0x5eb92b0, size 0x50, virtual false, abstract: false, final false
   static inline void set_NetworkData(::Meta::XR::MultiplayerBlocks::Colocation::INetworkData* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_NetworkMessenger, addr 0x5ed20e0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_NetworkMessenger, addr 0x5eb934c, size 0x50, virtual false, abstract: false, final false
   static inline void set_NetworkMessenger(::Meta::XR::MultiplayerBlocks::Colocation::INetworkMessenger* value);
 
 protected:
@@ -75,7 +75,7 @@ public:
   NetworkAdapter(NetworkAdapter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21721 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21635 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

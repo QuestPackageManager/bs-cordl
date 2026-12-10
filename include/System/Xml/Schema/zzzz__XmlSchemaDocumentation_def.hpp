@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaDocumentation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaObject_def.hpp"
 #include "System/Xml/zzzz__XmlNode_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSchemaDocumentation)
 namespace System::Xml::Schema {
 class XmlSchemaSimpleType;
@@ -70,20 +70,20 @@ public:
 
   constexpr void __cordl_internal_set_source(::StringW value);
 
-  /// @brief Method .ctor, addr 0x66954b8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667c730, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Xml::Schema::XmlSchemaSimpleType* getStaticF_languageType();
 
   static inline void setStaticF_languageType(::System::Xml::Schema::XmlSchemaSimpleType* value);
 
-  /// @brief Method set_Language, addr 0x66953ec, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method set_Language, addr 0x667c664, size 0xc4, virtual false, abstract: false, final false
   inline void set_Language(::StringW value);
 
-  /// @brief Method set_Markup, addr 0x66954b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Markup, addr 0x667c728, size 0x8, virtual false, abstract: false, final false
   inline void set_Markup(::ArrayW<::System::Xml::XmlNode*> value);
 
-  /// @brief Method set_Source, addr 0x66953e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Source, addr 0x667c65c, size 0x8, virtual false, abstract: false, final false
   inline void set_Source(::StringW value);
 
 protected:
@@ -101,7 +101,7 @@ public:
   XmlSchemaDocumentation(XmlSchemaDocumentation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11736 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11734 };
 
   /// @brief Field source, offset: 0x38, size: 0x8, def value: None
   ::StringW ___source;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Converters/XmlDocumentWrapper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Converters/zzzz__XmlNodeWrapper_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlDocumentWrapper)
 namespace Newtonsoft::Json::Converters {
 class IXmlDocument;
@@ -46,41 +46,41 @@ public:
   /// @brief Convert operator to "::Newtonsoft::Json::Converters::IXmlNode"
   constexpr operator ::Newtonsoft::Json::Converters::IXmlNode*() noexcept;
 
-  /// @brief Method CreateAttribute, addr 0x61f5af4, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method CreateAttribute, addr 0x61dcd60, size 0xa0, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Converters::IXmlNode* CreateAttribute(::StringW name, /* [Nullable(2)] */ ::StringW value);
 
-  /// @brief Method CreateAttribute, addr 0x61f5bb0, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method CreateAttribute, addr 0x61dce1c, size 0xb0, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Converters::IXmlNode* CreateAttribute(::StringW qualifiedName, /* [Nullable(2)] */ ::StringW namespaceUri, /* [Nullable(2)] */ ::StringW value);
 
-  /// @brief Method CreateCDataSection, addr 0x61f566c, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method CreateCDataSection, addr 0x61dc8d8, size 0x84, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Converters::IXmlNode* CreateCDataSection(/* [Nullable(2)] */ ::StringW data);
 
-  /// @brief Method CreateComment, addr 0x61f5564, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method CreateComment, addr 0x61dc7d0, size 0x84, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Converters::IXmlNode* CreateComment(/* [Nullable(2)] */ ::StringW data);
 
-  /// @brief Method CreateElement, addr 0x61f59e0, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method CreateElement, addr 0x61dcc4c, size 0x80, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Converters::IXmlElement* CreateElement(::StringW elementName);
 
-  /// @brief Method CreateElement, addr 0x61f5a6c, size 0x88, virtual true, abstract: false, final true
+  /// @brief Method CreateElement, addr 0x61dccd8, size 0x88, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Converters::IXmlElement* CreateElement(::StringW qualifiedName, ::StringW namespaceUri);
 
-  /// @brief Method CreateProcessingInstruction, addr 0x61f5954, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method CreateProcessingInstruction, addr 0x61dcbc0, size 0x8c, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Converters::IXmlNode* CreateProcessingInstruction(::StringW target, ::StringW data);
 
-  /// @brief Method CreateSignificantWhitespace, addr 0x61f5774, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method CreateSignificantWhitespace, addr 0x61dc9e0, size 0x84, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Converters::IXmlNode* CreateSignificantWhitespace(/* [Nullable(2)] */ ::StringW text);
 
-  /// @brief Method CreateTextNode, addr 0x61f55e8, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method CreateTextNode, addr 0x61dc854, size 0x84, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Converters::IXmlNode* CreateTextNode(/* [Nullable(2)] */ ::StringW text);
 
-  /// @brief Method CreateWhitespace, addr 0x61f56f0, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method CreateWhitespace, addr 0x61dc95c, size 0x84, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Converters::IXmlNode* CreateWhitespace(/* [Nullable(2)] */ ::StringW text);
 
-  /// @brief Method CreateXmlDeclaration, addr 0x61f57f8, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method CreateXmlDeclaration, addr 0x61dca64, size 0xa0, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Converters::IXmlNode* CreateXmlDeclaration(::StringW version, /* [Nullable(2)] */ ::StringW encoding, /* [Nullable(2)] */ ::StringW standalone);
 
   /// [NullableContext(2)]
-  /// @brief Method CreateXmlDocumentType, addr 0x61f58a4, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method CreateXmlDocumentType, addr 0x61dcb10, size 0xa4, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Converters::IXmlNode* CreateXmlDocumentType(/* [Nullable(1)] */ ::StringW name, ::StringW publicId, ::StringW systemId, ::StringW internalSubset);
 
   static inline ::Newtonsoft::Json::Converters::XmlDocumentWrapper* New_ctor(::System::Xml::XmlDocument* document);
@@ -91,11 +91,11 @@ public:
 
   constexpr void __cordl_internal_set__document(::System::Xml::XmlDocument* value);
 
-  /// @brief Method .ctor, addr 0x61f5550, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61dc7bc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlDocument* document);
 
   /// [NullableContext(2)]
-  /// @brief Method get_DocumentElement, addr 0x61f5c60, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method get_DocumentElement, addr 0x61dcecc, size 0x84, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Converters::IXmlElement* get_DocumentElement();
 
   /// @brief Convert to "::Newtonsoft::Json::Converters::IXmlDocument"
@@ -119,7 +119,7 @@ public:
   XmlDocumentWrapper(XmlDocumentWrapper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13915 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13913 };
 
   /// @brief Field _document, offset: 0x28, size: 0x8, def value: None
   ::System::Xml::XmlDocument* ____document;

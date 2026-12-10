@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Text/EncoderFallbackException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__ArgumentException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EncoderFallbackException)
 namespace System::Runtime::Serialization {
@@ -72,16 +72,16 @@ public:
 
   constexpr void __cordl_internal_set__index(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5f28c08, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f0fe74, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5f287f4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f0fa60, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, char16_t charUnknown, int32_t index);
 
-  /// @brief Method .ctor, addr 0x5f28a48, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f0fcb4, size 0x1a8, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, char16_t charUnknownHigh, char16_t charUnknownLow, int32_t index);
 
-  /// @brief Method .ctor, addr 0x5f28c68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f0fed4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
 protected:

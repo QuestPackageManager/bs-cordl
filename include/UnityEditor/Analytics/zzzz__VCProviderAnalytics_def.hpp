@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEditor/Analytics/VCProviderAnalytics.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Analytics/zzzz__AnalyticsEventBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(VCProviderAnalytics)
 // Forward declare root types
 namespace UnityEditor::Analytics {
@@ -26,7 +26,7 @@ public:
   __declspec(property(get = __cordl_internal_get_Mode, put = __cordl_internal_set_Mode)) ::StringW Mode;
 
   /// [RequiredByNativeCode]
-  /// @brief Method CreateVCProviderAnalytics, addr 0x72ff2a4, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method CreateVCProviderAnalytics, addr 0x72e6528, size 0x54, virtual false, abstract: false, final false
   static inline ::UnityEditor::Analytics::VCProviderAnalytics* CreateVCProviderAnalytics();
 
   static inline ::UnityEditor::Analytics::VCProviderAnalytics* New_ctor();
@@ -37,7 +37,7 @@ public:
 
   constexpr void __cordl_internal_set_Mode(::StringW value);
 
-  /// @brief Method .ctor, addr 0x72ff22c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72e64b0, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -55,7 +55,7 @@ public:
   VCProviderAnalytics(VCProviderAnalytics const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23450 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23366 };
 
   /// @brief Field Mode, offset: 0x30, size: 0x8, def value: None
   ::StringW ___Mode;

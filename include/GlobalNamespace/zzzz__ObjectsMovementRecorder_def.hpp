@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ObjectsMovementRecorder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PlaybackRenderer_def.hpp"
 #include "GlobalNamespace/zzzz__PoseObject_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ObjectsMovementRecorder)
@@ -309,7 +309,7 @@ public:
 
   constexpr void __cordl_internal_set_screenshotWidth(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5d3b8c0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d23180, size 0x44, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::ObjectsMovementRecorder_Mode mode, ::StringW recordingPath, ::GlobalNamespace::ObjectsMovementRecorder_CameraView cameraView,
                     bool addDateTimeSuffixToRecordingName, bool screenshotRecording, int32_t screenshotWidth, int32_t screenshotHeight, int32_t framerate,
                     ::ArrayW<::GlobalNamespace::PlaybackRenderer_PlaybackScreenshot*> playbackScreenshots, bool saveToOldFormat, ::GlobalNamespace::IBeatSaberLogger* logger,
@@ -462,16 +462,16 @@ public:
   /// @brief Field _recordingPath, offset 0x78, size 0x8
   __declspec(property(get = __cordl_internal_get__recordingPath, put = __cordl_internal_set__recordingPath)) ::StringW _recordingPath;
 
-  /// @brief Method HandleGameStateChanged, addr 0x5d3b744, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method HandleGameStateChanged, addr 0x5d23004, size 0x74, virtual false, abstract: false, final false
   inline void HandleGameStateChanged();
 
   /// [Inject]
-  /// @brief Method Init, addr 0x5d3a6e0, size 0x6b0, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d21fa0, size 0x6b0, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::GlobalNamespace::ObjectsMovementRecorder* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d3b4c4, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5d22d84, size 0x268, virtual false, abstract: false, final false
   inline void OnDestroy();
 
   constexpr ::UnityW<::GlobalNamespace::AudioTimeSyncController> const& __cordl_internal_get__audioTimeSyncController() const;
@@ -570,7 +570,7 @@ public:
 
   constexpr void __cordl_internal_set__recordingPath(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5d3b8b4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d23174, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BloomPrePassLight.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BloomPrePassLight)
 namespace GlobalNamespace {
@@ -66,7 +66,7 @@ public:
 
   constexpr void __cordl_internal_set_lights(::System::Collections::Generic::HashSet_1<::UnityW<::GlobalNamespace::BloomPrePassLight>>* value);
 
-  /// @brief Method .ctor, addr 0x5cae5c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c961e8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::BloomPrePassLightTypeSO* lightType, ::System::Collections::Generic::HashSet_1<::UnityW<::GlobalNamespace::BloomPrePassLight>>* lights);
 
 protected:
@@ -84,7 +84,7 @@ public:
   BloomPrePassLight_LightsDataItem(BloomPrePassLight_LightsDataItem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19851 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19849 };
 
   /// @brief Field lightType, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::BloomPrePassLightTypeSO> ___lightType;
@@ -141,22 +141,22 @@ public:
 
   static inline ::GlobalNamespace::BloomPrePassLight* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5cae5bc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5c961dc, size 0xc, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnDisable, addr 0x5cae4d4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5c960f4, size 0x4, virtual true, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5cae1e4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5c95e04, size 0x4, virtual true, abstract: false, final false
   inline void OnEnable();
 
   /// @brief Method Refresh, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void Refresh();
 
-  /// @brief Method RegisterLight, addr 0x5cae1e8, size 0x2ec, virtual false, abstract: false, final false
+  /// @brief Method RegisterLight, addr 0x5c95e08, size 0x2ec, virtual false, abstract: false, final false
   inline void RegisterLight();
 
-  /// @brief Method UnregisterLight, addr 0x5cae4d8, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method UnregisterLight, addr 0x5c960f8, size 0xe4, virtual false, abstract: false, final false
   inline void UnregisterLight();
 
   constexpr bool const& __cordl_internal_get__isBeingDestroyed() const;
@@ -183,7 +183,7 @@ public:
 
   constexpr void __cordl_internal_set__registeredWithLightType(::UnityW<::GlobalNamespace::BloomPrePassLightTypeSO> value);
 
-  /// @brief Method .ctor, addr 0x5cae5d0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c961f0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Collections::Generic::Dictionary_2<::UnityW<::GlobalNamespace::BloomPrePassLightTypeSO>,
@@ -192,12 +192,12 @@ public:
 
   static inline ::System::Collections::Generic::List_1<::GlobalNamespace::BloomPrePassLight_LightsDataItem*>* getStaticF__lightsDataItems();
 
-  /// @brief Method get_bloomLightsDict, addr 0x5cae12c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_bloomLightsDict, addr 0x5c95d4c, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::Dictionary_2<::UnityW<::GlobalNamespace::BloomPrePassLightTypeSO>,
                                                              ::System::Collections::Generic::HashSet_1<::UnityW<::GlobalNamespace::BloomPrePassLight>>*>*
   get_bloomLightsDict();
 
-  /// @brief Method get_lightsDataItems, addr 0x5cae188, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_lightsDataItems, addr 0x5c95da8, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::GlobalNamespace::BloomPrePassLight_LightsDataItem*>* get_lightsDataItems();
 
   static inline void setStaticF__bloomLightsDict(::System::Collections::Generic::Dictionary_2<::UnityW<::GlobalNamespace::BloomPrePassLightTypeSO>,
@@ -220,7 +220,7 @@ public:
   BloomPrePassLight(BloomPrePassLight const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19852 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19850 };
 
   /// [SerializeField]
   /// @brief Field _lightType, offset: 0x20, size: 0x8, def value: None

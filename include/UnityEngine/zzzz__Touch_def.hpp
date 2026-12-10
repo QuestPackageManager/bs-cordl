@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Touch.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__TouchPhase_def.hpp"
@@ -62,55 +62,55 @@ public:
 
   __declspec(property(get = get_type)) ::UnityEngine::TouchType type;
 
-  /// @brief Method get_altitudeAngle, addr 0x6fff050, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_altitudeAngle, addr 0x6fe62d4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_altitudeAngle();
 
-  /// @brief Method get_azimuthAngle, addr 0x6fff058, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_azimuthAngle, addr 0x6fe62dc, size 0x8, virtual false, abstract: false, final false
   inline float_t get_azimuthAngle();
 
-  /// @brief Method get_deltaPosition, addr 0x6fff010, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_deltaPosition, addr 0x6fe6294, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_deltaPosition();
 
-  /// @brief Method get_deltaTime, addr 0x6fff020, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_deltaTime, addr 0x6fe62a4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_deltaTime();
 
-  /// @brief Method get_fingerId, addr 0x6ffefe8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fingerId, addr 0x6fe626c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_fingerId();
 
-  /// @brief Method get_maximumPossiblePressure, addr 0x6fff040, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_maximumPossiblePressure, addr 0x6fe62c4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_maximumPossiblePressure();
 
-  /// @brief Method get_phase, addr 0x6fff030, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_phase, addr 0x6fe62b4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::TouchPhase get_phase();
 
-  /// @brief Method get_position, addr 0x6ffeff0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_position, addr 0x6fe6274, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_position();
 
-  /// @brief Method get_pressure, addr 0x6fff038, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pressure, addr 0x6fe62bc, size 0x8, virtual false, abstract: false, final false
   inline float_t get_pressure();
 
-  /// @brief Method get_radius, addr 0x6fff060, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_radius, addr 0x6fe62e4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_radius();
 
-  /// @brief Method get_radiusVariance, addr 0x6fff068, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_radiusVariance, addr 0x6fe62ec, size 0x8, virtual false, abstract: false, final false
   inline float_t get_radiusVariance();
 
-  /// @brief Method get_rawPosition, addr 0x6fff000, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rawPosition, addr 0x6fe6284, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_rawPosition();
 
-  /// @brief Method get_tapCount, addr 0x6fff028, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_tapCount, addr 0x6fe62ac, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_tapCount();
 
-  /// @brief Method get_type, addr 0x6fff048, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6fe62cc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::TouchType get_type();
 
-  /// @brief Method set_deltaPosition, addr 0x6fff018, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_deltaPosition, addr 0x6fe629c, size 0x8, virtual false, abstract: false, final false
   inline void set_deltaPosition(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_position, addr 0x6ffeff8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_position, addr 0x6fe627c, size 0x8, virtual false, abstract: false, final false
   inline void set_position(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_rawPosition, addr 0x6fff008, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rawPosition, addr 0x6fe628c, size 0x8, virtual false, abstract: false, final false
   inline void set_rawPosition(::UnityEngine::Vector2 value);
 
   // Ctor Parameters []
@@ -130,7 +130,7 @@ public:
                   float_t m_AltitudeAngle, float_t m_AzimuthAngle) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23341 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23257 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x44 };

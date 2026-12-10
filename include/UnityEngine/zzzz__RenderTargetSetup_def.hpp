@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/RenderTargetSetup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__RenderBufferLoadAction_def.hpp"
 #include "UnityEngine/Rendering/zzzz__RenderBufferStoreAction_def.hpp"
 #include "UnityEngine/zzzz__CubemapFace_def.hpp"
 #include "UnityEngine/zzzz__RenderBuffer_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RenderTargetSetup)
@@ -50,7 +50,7 @@ public:
                               ::UnityEngine::Rendering::RenderBufferLoadAction depthLoad, ::UnityEngine::Rendering::RenderBufferStoreAction depthStore) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9739 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9737 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };

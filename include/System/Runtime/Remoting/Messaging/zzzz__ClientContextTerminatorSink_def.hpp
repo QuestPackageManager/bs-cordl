@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Messaging/ClientContextTerminatorSink.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -37,13 +37,13 @@ public:
   /// @brief Convert operator to "::System::Runtime::Remoting::Messaging::IMessageSink"
   constexpr operator ::System::Runtime::Remoting::Messaging::IMessageSink*() noexcept;
 
-  /// @brief Method AsyncProcessMessage, addr 0x5f97a9c, size 0x21c, virtual true, abstract: false, final true
+  /// @brief Method AsyncProcessMessage, addr 0x5f7ed08, size 0x21c, virtual true, abstract: false, final true
   inline ::System::Runtime::Remoting::Messaging::IMessageCtrl* AsyncProcessMessage(::System::Runtime::Remoting::Messaging::IMessage* msg,
                                                                                    ::System::Runtime::Remoting::Messaging::IMessageSink* replySink);
 
   static inline ::System::Runtime::Remoting::Messaging::ClientContextTerminatorSink* New_ctor(::System::Runtime::Remoting::Contexts::Context* ctx);
 
-  /// @brief Method SyncProcessMessage, addr 0x5f978b8, size 0x1e4, virtual true, abstract: false, final true
+  /// @brief Method SyncProcessMessage, addr 0x5f7eb24, size 0x1e4, virtual true, abstract: false, final true
   inline ::System::Runtime::Remoting::Messaging::IMessage* SyncProcessMessage(::System::Runtime::Remoting::Messaging::IMessage* msg);
 
   constexpr ::System::Runtime::Remoting::Contexts::Context* const& __cordl_internal_get__context() const;
@@ -52,7 +52,7 @@ public:
 
   constexpr void __cordl_internal_set__context(::System::Runtime::Remoting::Contexts::Context* value);
 
-  /// @brief Method .ctor, addr 0x5f8cb60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f73dcc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Remoting::Contexts::Context* ctx);
 
   /// @brief Convert to "::System::Runtime::Remoting::Messaging::IMessageSink"

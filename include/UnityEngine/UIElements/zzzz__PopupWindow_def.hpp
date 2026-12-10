@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/PopupWindow.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__TextElement_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PopupWindow)
 namespace UnityEngine::UIElements {
 class PopupWindow_UxmlFactory;
@@ -43,7 +43,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::PopupWindow_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x72315d8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x721885c, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -79,7 +79,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::PopupWindow_UxmlTraits* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7231640, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72188c4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -135,14 +135,14 @@ public:
 
   constexpr void __cordl_internal_set_m_ContentContainer(::UnityEngine::UIElements::VisualElement* value);
 
-  /// @brief Method .ctor, addr 0x72313f4, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7218678, size 0x138, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::StringW getStaticF_contentUssClassName();
 
   static inline ::StringW getStaticF_ussClassName();
 
-  /// @brief Method get_contentContainer, addr 0x723152c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_contentContainer, addr 0x72187b0, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_contentContainer();
 
   static inline void setStaticF_contentUssClassName(::StringW value);

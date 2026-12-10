@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/BeatAvatarSDK/AvatarSpritePartSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/BeatAvatarSDK/zzzz__AvatarPartSO_1_def.hpp"
@@ -26,10 +26,10 @@ public:
 
   static inline ::BeatSaber::BeatAvatarSDK::AvatarSpritePartSO* New_ctor();
 
-  /// @brief Method .ctor, addr 0x35268bc, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351a0c4, size 0x48, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_sprite, addr 0x3526878, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_sprite, addr 0x351a080, size 0x44, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Sprite> get_sprite();
 
 protected:
@@ -47,7 +47,7 @@ public:
   AvatarSpritePartSO(AvatarSpritePartSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23165 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23081 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

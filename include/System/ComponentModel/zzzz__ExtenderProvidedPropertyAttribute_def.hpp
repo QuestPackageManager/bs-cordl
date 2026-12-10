@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/ExtenderProvidedPropertyAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -50,17 +50,17 @@ public:
   /// @brief Field <ReceiverType>k__BackingField, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__ReceiverType_k__BackingField, put = __cordl_internal_set__ReceiverType_k__BackingField)) ::System::Type* _ReceiverType_k__BackingField;
 
-  /// @brief Method Create, addr 0x6827180, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x680e3f8, size 0x6c, virtual false, abstract: false, final false
   static inline ::System::ComponentModel::ExtenderProvidedPropertyAttribute* Create(::System::ComponentModel::PropertyDescriptor* extenderProperty, ::System::Type* receiverType,
                                                                                     ::System::ComponentModel::IExtenderProvider* provider);
 
-  /// @brief Method Equals, addr 0x6827604, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x680e87c, size 0xdc, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x68276e0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x680e958, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method IsDefaultAttribute, addr 0x68276e8, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method IsDefaultAttribute, addr 0x680e960, size 0x30, virtual true, abstract: false, final false
   inline bool IsDefaultAttribute();
 
   static inline ::System::ComponentModel::ExtenderProvidedPropertyAttribute* New_ctor();
@@ -83,31 +83,31 @@ public:
 
   constexpr void __cordl_internal_set__ReceiverType_k__BackingField(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x68275d0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x680e848, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ExtenderProperty, addr 0x68275d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ExtenderProperty, addr 0x680e84c, size 0x8, virtual false, abstract: false, final false
   inline ::System::ComponentModel::PropertyDescriptor* get_ExtenderProperty();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Provider, addr 0x68275e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Provider, addr 0x680e85c, size 0x8, virtual false, abstract: false, final false
   inline ::System::ComponentModel::IExtenderProvider* get_Provider();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ReceiverType, addr 0x68275f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ReceiverType, addr 0x680e86c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_ReceiverType();
 
   /// [CompilerGenerated]
-  /// @brief Method set_ExtenderProperty, addr 0x68275dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ExtenderProperty, addr 0x680e854, size 0x8, virtual false, abstract: false, final false
   inline void set_ExtenderProperty(::System::ComponentModel::PropertyDescriptor* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Provider, addr 0x68275ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Provider, addr 0x680e864, size 0x8, virtual false, abstract: false, final false
   inline void set_Provider(::System::ComponentModel::IExtenderProvider* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ReceiverType, addr 0x68275fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ReceiverType, addr 0x680e874, size 0x8, virtual false, abstract: false, final false
   inline void set_ReceiverType(::System::Type* value);
 
 protected:
@@ -125,7 +125,7 @@ public:
   ExtenderProvidedPropertyAttribute(ExtenderProvidedPropertyAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12208 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12206 };
 
   /// [CompilerGenerated]
   /// @brief Field <ExtenderProperty>k__BackingField, offset: 0x10, size: 0x8, def value: None

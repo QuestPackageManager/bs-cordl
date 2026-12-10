@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/CurvedCanvasSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UI/zzzz__Graphic_def.hpp"
@@ -44,19 +44,19 @@ public:
 
   static inline ::HMUI::CurvedCanvasSettings* New_ctor();
 
-  /// @brief Method OnPopulateMesh, addr 0x5cc698c, size 0x214, virtual true, abstract: false, final false
+  /// @brief Method OnPopulateMesh, addr 0x5cae5ac, size 0x214, virtual true, abstract: false, final false
   inline void OnPopulateMesh(::UnityEngine::UI::VertexHelper* vh);
 
-  /// @brief Method RebuildAndSetup, addr 0x5cc67f4, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method RebuildAndSetup, addr 0x5cae414, size 0xf8, virtual false, abstract: false, final false
   static inline void RebuildAndSetup(::UnityEngine::Transform* t);
 
-  /// @brief Method SetRadius, addr 0x5cc67dc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetRadius, addr 0x5cae3fc, size 0x18, virtual false, abstract: false, final false
   inline void SetRadius(float_t value);
 
-  /// @brief Method Start, addr 0x5cc68ec, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method Start, addr 0x5cae50c, size 0xa0, virtual true, abstract: false, final false
   inline void Start();
 
-  /// @brief Method TransformPointFromCanvasTo3D, addr 0x5cc6ba0, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method TransformPointFromCanvasTo3D, addr 0x5cae7c0, size 0x40, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 TransformPointFromCanvasTo3D(::UnityEngine::Vector2 point);
 
   constexpr float_t const& __cordl_internal_get__radius() const;
@@ -71,10 +71,10 @@ public:
 
   constexpr void __cordl_internal_set__useFlatInEditMode(bool value);
 
-  /// @brief Method .ctor, addr 0x5cc6be0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cae800, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_radius, addr 0x5cc67d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_radius, addr 0x5cae3f4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_radius();
 
 protected:
@@ -92,7 +92,7 @@ public:
   CurvedCanvasSettings(CurvedCanvasSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19633 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19631 };
 
   /// @brief Field kMaxElementWidth offset 0xffffffff size 0x4
   static constexpr float_t kMaxElementWidth{ static_cast<float_t>(10.0f) };

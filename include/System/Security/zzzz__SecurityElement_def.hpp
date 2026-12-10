@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/SecurityElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SecurityElement)
 namespace System::Collections {
@@ -60,13 +60,13 @@ public:
 
   constexpr void __cordl_internal_set__value(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f45b1c, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f2cd88, size 0x144, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::StringW value);
 
-  /// @brief Method get_Name, addr 0x5f46b94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x5f2de00, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_Value, addr 0x5f46b9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x5f2de08, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Value();
 
 protected:
@@ -147,47 +147,47 @@ public:
   /// @brief Field text, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_text, put = __cordl_internal_set_text)) ::StringW text;
 
-  /// @brief Method AddAttribute, addr 0x5f43728, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method AddAttribute, addr 0x5f2a994, size 0x194, virtual false, abstract: false, final false
   inline void AddAttribute(::StringW name, ::StringW value);
 
-  /// @brief Method AddChild, addr 0x5f438bc, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method AddChild, addr 0x5f2ab28, size 0xd8, virtual false, abstract: false, final false
   inline void AddChild(::System::Security::SecurityElement* child);
 
-  /// @brief Method Escape, addr 0x5f45c60, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method Escape, addr 0x5f2cecc, size 0x238, virtual false, abstract: false, final false
   static inline ::StringW Escape(::StringW str);
 
-  /// @brief Method GetAttribute, addr 0x5f45848, size 0x2d4, virtual false, abstract: false, final false
+  /// @brief Method GetAttribute, addr 0x5f2cab4, size 0x2d4, virtual false, abstract: false, final false
   inline ::System::Security::SecurityElement_SecurityAttribute* GetAttribute(::StringW name);
 
-  /// @brief Method IsValidAttributeName, addr 0x5f45e98, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method IsValidAttributeName, addr 0x5f2d104, size 0x84, virtual false, abstract: false, final false
   static inline bool IsValidAttributeName(::StringW name);
 
-  /// @brief Method IsValidAttributeValue, addr 0x5f45f1c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method IsValidAttributeValue, addr 0x5f2d188, size 0x84, virtual false, abstract: false, final false
   static inline bool IsValidAttributeValue(::StringW value);
 
-  /// @brief Method IsValidTag, addr 0x5f45444, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method IsValidTag, addr 0x5f2c6b0, size 0x84, virtual false, abstract: false, final false
   static inline bool IsValidTag(::StringW tag);
 
-  /// @brief Method IsValidText, addr 0x5f455d0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method IsValidText, addr 0x5f2c83c, size 0x84, virtual false, abstract: false, final false
   static inline bool IsValidText(::StringW text);
 
   static inline ::System::Security::SecurityElement* New_ctor(::StringW tag);
 
   static inline ::System::Security::SecurityElement* New_ctor(::StringW tag, ::StringW text);
 
-  /// @brief Method SearchForChildByTag, addr 0x5f45fa0, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method SearchForChildByTag, addr 0x5f2d20c, size 0x124, virtual false, abstract: false, final false
   inline ::System::Security::SecurityElement* SearchForChildByTag(::StringW tag);
 
-  /// @brief Method SearchForTextOfLocalName, addr 0x5f46784, size 0x280, virtual false, abstract: false, final false
+  /// @brief Method SearchForTextOfLocalName, addr 0x5f2d9f0, size 0x280, virtual false, abstract: false, final false
   inline ::StringW SearchForTextOfLocalName(::StringW strLocalName);
 
-  /// @brief Method ToString, addr 0x5f460c4, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5f2d330, size 0x88, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ToXml, addr 0x5f4614c, size 0x630, virtual false, abstract: false, final false
+  /// @brief Method ToXml, addr 0x5f2d3b8, size 0x630, virtual false, abstract: false, final false
   inline void ToXml(::by_ref<::System::Text::StringBuilder*> s, int32_t level);
 
-  /// @brief Method Unescape, addr 0x5f45654, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method Unescape, addr 0x5f2c8c0, size 0x1f4, virtual false, abstract: false, final false
   static inline ::StringW Unescape(::StringW str);
 
   constexpr ::System::Collections::ArrayList* const& __cordl_internal_get_attributes() const;
@@ -214,10 +214,10 @@ public:
 
   constexpr void __cordl_internal_set_text(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f43720, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f2a98c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW tag);
 
-  /// @brief Method .ctor, addr 0x5f45310, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f2c57c, size 0x134, virtual false, abstract: false, final false
   inline void _ctor(::StringW tag, ::StringW text);
 
   static inline ::ArrayW<char16_t> getStaticF_invalid_attr_name_chars();
@@ -230,10 +230,10 @@ public:
 
   static inline ::ArrayW<char16_t> getStaticF_invalid_text_chars();
 
-  /// @brief Method get_Children, addr 0x5f455c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Children, addr 0x5f2c82c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::ArrayList* get_Children();
 
-  /// @brief Method get_Tag, addr 0x5f455c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Tag, addr 0x5f2c834, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Tag();
 
   static inline void setStaticF_invalid_attr_name_chars(::ArrayW<char16_t> value);
@@ -246,10 +246,10 @@ public:
 
   static inline void setStaticF_invalid_text_chars(::ArrayW<char16_t> value);
 
-  /// @brief Method set_Text, addr 0x5f454c8, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method set_Text, addr 0x5f2c734, size 0xf8, virtual false, abstract: false, final false
   inline void set_Text(::StringW value);
 
-  /// @brief Method set_m_strText, addr 0x5f4677c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_m_strText, addr 0x5f2d9e8, size 0x8, virtual false, abstract: false, final false
   inline void set_m_strText(::StringW value);
 
 protected:

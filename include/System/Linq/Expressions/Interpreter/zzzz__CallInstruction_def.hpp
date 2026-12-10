@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/CallInstruction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__Instruction_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CallInstruction)
 namespace System::Linq::Expressions::Interpreter {
@@ -43,42 +43,42 @@ public:
 
   __declspec(property(get = get_InstructionName)) ::StringW InstructionName;
 
-  /// @brief Method ArrayItemSetter1, addr 0x63e7698, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ArrayItemSetter1, addr 0x63ce910, size 0x20, virtual false, abstract: false, final false
   static inline void ArrayItemSetter1(::System::Array* array, int32_t index0, ::System::Object* value);
 
-  /// @brief Method ArrayItemSetter2, addr 0x63e76b8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ArrayItemSetter2, addr 0x63ce930, size 0x24, virtual false, abstract: false, final false
   static inline void ArrayItemSetter2(::System::Array* array, int32_t index0, int32_t index1, ::System::Object* value);
 
-  /// @brief Method ArrayItemSetter3, addr 0x63e76dc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method ArrayItemSetter3, addr 0x63ce954, size 0x28, virtual false, abstract: false, final false
   static inline void ArrayItemSetter3(::System::Array* array, int32_t index0, int32_t index1, int32_t index2, ::System::Object* value);
 
-  /// @brief Method Create, addr 0x63e704c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x63ce2c4, size 0x68, virtual false, abstract: false, final false
   static inline ::System::Linq::Expressions::Interpreter::CallInstruction* Create(::System::Reflection::MethodInfo* info);
 
-  /// @brief Method Create, addr 0x63e70b4, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x63ce32c, size 0x168, virtual false, abstract: false, final false
   static inline ::System::Linq::Expressions::Interpreter::CallInstruction* Create(::System::Reflection::MethodInfo* info, ::ArrayW<::System::Reflection::ParameterInfo*> parameters);
 
-  /// @brief Method GetArrayAccessor, addr 0x63e721c, size 0x470, virtual false, abstract: false, final false
+  /// @brief Method GetArrayAccessor, addr 0x63ce494, size 0x470, virtual false, abstract: false, final false
   static inline ::System::Linq::Expressions::Interpreter::CallInstruction* GetArrayAccessor(::System::Reflection::MethodInfo* info, int32_t argumentCount);
 
-  /// @brief Method InterpretLambdaInvoke, addr 0x63e7820, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method InterpretLambdaInvoke, addr 0x63cea98, size 0x64, virtual false, abstract: false, final false
   inline ::System::Object* InterpretLambdaInvoke(::System::Linq::Expressions::Interpreter::LightLambda* targetLambda, ::ArrayW<::System::Object*> args);
 
   static inline ::System::Linq::Expressions::Interpreter::CallInstruction* New_ctor();
 
-  /// @brief Method TryGetLightLambdaTarget, addr 0x63e7710, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method TryGetLightLambdaTarget, addr 0x63ce988, size 0x110, virtual false, abstract: false, final false
   static inline bool TryGetLightLambdaTarget(::System::Object* instance, ::by_ref<::System::Linq::Expressions::Interpreter::LightLambda*> lightLambda);
 
-  /// @brief Method .ctor, addr 0x63e7884, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63ceafc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_ArgumentCount, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline int32_t get_ArgumentCount();
 
-  /// @brief Method get_ConsumedStack, addr 0x63e7704, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method get_ConsumedStack, addr 0x63ce97c, size 0xc, virtual true, abstract: false, final false
   inline int32_t get_ConsumedStack();
 
-  /// @brief Method get_InstructionName, addr 0x63e7008, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_InstructionName, addr 0x63ce280, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_InstructionName();
 
 protected:
@@ -96,7 +96,7 @@ public:
   CallInstruction(CallInstruction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16832 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16830 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

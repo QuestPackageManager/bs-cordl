@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/MultiplayerBlocks/Colocation/ShareAndLocalizeParams.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Guid_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ShareAndLocalizeParams)
@@ -25,13 +25,13 @@ namespace Meta::XR::MultiplayerBlocks::Colocation {
 struct CORDL_TYPE ShareAndLocalizeParams {
 public:
   // Declarations
-  /// @brief Method ToString, addr 0x5ed2a98, size 0x2cc, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5eb9d04, size 0x2cc, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x5ed00d4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5eb7340, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(uint64_t requestingPlayerId, uint64_t requestingPlayerOculusId, ::System::Guid anchorUUID);
 
-  /// @brief Method .ctor, addr 0x5ed2a88, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5eb9cf4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(uint64_t requestingPlayerId, uint64_t requestingPlayerOculusId, ::System::Guid anchorUUID, bool anchorFlowSucceeded);
 
   // Ctor Parameters []
@@ -44,7 +44,7 @@ public:
   constexpr ShareAndLocalizeParams(uint64_t requestingPlayerId, uint64_t requestingPlayerOculusId, ::System::Guid anchorUUID, bool anchorFlowSucceeded) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21724 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21638 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/LowLevel/InputEventPtr.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/LowLevel/zzzz__IInputEventTypeInfo_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -62,19 +62,19 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::InputSystem::LowLevel::InputEventPtr>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::InputSystem::LowLevel::InputEventPtr>*();
 
-  /// @brief Method Equals, addr 0x6a1b0f8, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6a02370, size 0x90, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6a1b0e0, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6a02358, size 0x18, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::InputSystem::LowLevel::InputEventPtr other);
 
-  /// @brief Method From, addr 0x6a1b19c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method From, addr 0x6a02414, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::LowLevel::InputEventPtr From(::UnityEngine::InputSystem::LowLevel::InputEvent* eventPtr);
 
-  /// @brief Method FromInputEventPtr, addr 0x6a1b1a0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method FromInputEventPtr, addr 0x6a02418, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::LowLevel::InputEvent* FromInputEventPtr(::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr);
 
-  /// @brief Method GetHashCode, addr 0x6a1b188, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6a02400, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// @brief Method IsA, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -83,82 +83,82 @@ public:
              ::cordl_internals::default_constructor_constraint<TOtherEvent>)
   inline bool IsA();
 
-  /// @brief Method Next, addr 0x6a1b0ac, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Next, addr 0x6a02324, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::LowLevel::InputEventPtr Next();
 
-  /// @brief Method ToPointer, addr 0x6a1b0d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ToPointer, addr 0x6a02350, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::LowLevel::InputEvent* ToPointer();
 
-  /// @brief Method ToString, addr 0x6a1aca8, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6a01f20, size 0x9c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6a1a9a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a01c20, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::InputSystem::LowLevel::InputEvent* eventPtr);
 
-  /// @brief Method get_data, addr 0x6a1ac00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_data, addr 0x6a01e78, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::LowLevel::InputEvent* get_data();
 
-  /// @brief Method get_deviceId, addr 0x6a1aa68, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_deviceId, addr 0x6a01ce0, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_deviceId();
 
-  /// @brief Method get_handled, addr 0x6a1a9b0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_handled, addr 0x6a01c28, size 0x1c, virtual false, abstract: false, final false
   inline bool get_handled();
 
-  /// @brief Method get_id, addr 0x6a1a9cc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_id, addr 0x6a01c44, size 0x1c, virtual false, abstract: false, final false
   inline int32_t get_id();
 
-  /// @brief Method get_internalTime, addr 0x6a1ab8c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_internalTime, addr 0x6a01e04, size 0x18, virtual false, abstract: false, final false
   inline double_t get_internalTime();
 
-  /// @brief Method get_sizeInBytes, addr 0x6a1aa50, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_sizeInBytes, addr 0x6a01cc8, size 0x18, virtual false, abstract: false, final false
   inline uint32_t get_sizeInBytes();
 
-  /// @brief Method get_stateFormat, addr 0x6a1ac08, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_stateFormat, addr 0x6a01e80, size 0x9c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::FourCC get_stateFormat();
 
-  /// @brief Method get_stateOffset, addr 0x6a1afc0, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method get_stateOffset, addr 0x6a02238, size 0xec, virtual false, abstract: false, final false
   inline uint32_t get_stateOffset();
 
-  /// @brief Method get_stateSizeInBytes, addr 0x6a1ad44, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method get_stateSizeInBytes, addr 0x6a01fbc, size 0x140, virtual false, abstract: false, final false
   inline uint32_t get_stateSizeInBytes();
 
-  /// @brief Method get_time, addr 0x6a15194, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_time, addr 0x69fc40c, size 0x64, virtual false, abstract: false, final false
   inline double_t get_time();
 
-  /// @brief Method get_type, addr 0x6a10adc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x69f7d54, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::FourCC get_type();
 
-  /// @brief Method get_valid, addr 0x6a10acc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_valid, addr 0x69f7d44, size 0x10, virtual false, abstract: false, final false
   inline bool get_valid();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::InputSystem::LowLevel::InputEventPtr>"
   constexpr ::System::IEquatable_1<::UnityEngine::InputSystem::LowLevel::InputEventPtr>* i___System__IEquatable_1___UnityEngine__InputSystem__LowLevel__InputEventPtr_();
 
-  /// @brief Method op_Equality, addr 0x6a1b190, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6a02408, size 0xc, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::InputSystem::LowLevel::InputEventPtr left, ::UnityEngine::InputSystem::LowLevel::InputEventPtr right);
 
-  /// @brief Method op_Implicit, addr 0x6a16eec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x69fe164, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::LowLevel::InputEventPtr op_Implicit___UnityEngine__InputSystem__LowLevel__InputEventPtr(::UnityEngine::InputSystem::LowLevel::InputEvent* eventPtr);
 
-  /// @brief Method op_Implicit, addr 0x6a1a4a0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a01718, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::LowLevel::InputEvent* op_Implicit___UnityEngine__InputSystem__LowLevel__InputEvent_(::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr);
 
-  /// @brief Method op_Inequality, addr 0x6a16ef0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x69fe168, size 0xc, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::InputSystem::LowLevel::InputEventPtr left, ::UnityEngine::InputSystem::LowLevel::InputEventPtr right);
 
-  /// @brief Method set_deviceId, addr 0x6a1aa80, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_deviceId, addr 0x6a01cf8, size 0x5c, virtual false, abstract: false, final false
   inline void set_deviceId(int32_t value);
 
-  /// @brief Method set_handled, addr 0x6a14794, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_handled, addr 0x69fba0c, size 0x70, virtual false, abstract: false, final false
   inline void set_handled(bool value);
 
-  /// @brief Method set_id, addr 0x6a1a9e8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method set_id, addr 0x6a01c60, size 0x68, virtual false, abstract: false, final false
   inline void set_id(int32_t value);
 
-  /// @brief Method set_internalTime, addr 0x6a1aba4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_internalTime, addr 0x6a01e1c, size 0x5c, virtual false, abstract: false, final false
   inline void set_internalTime(double_t value);
 
-  /// @brief Method set_time, addr 0x6a1aadc, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method set_time, addr 0x6a01d54, size 0xb0, virtual false, abstract: false, final false
   inline void set_time(double_t value);
 
   // Ctor Parameters []
@@ -169,7 +169,7 @@ public:
   constexpr InputEventPtr(::UnityEngine::InputSystem::LowLevel::InputEvent* m_EventPtr) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11002 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11000 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

@@ -10,7 +10,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SetAnimationPlayAutomatically::*)(::GlobalNamespace::DeterminismConfig*)>(
     &::GlobalNamespace::SetAnimationPlayAutomatically::Init)> {
   constexpr static std::size_t size = 0x18c;
-  constexpr static std::size_t addrs = 0x5de49b8;
+  constexpr static std::size_t addrs = 0x5dcbb28;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -23,7 +23,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SetAnimationPlayAutomatically::*)()>(&::GlobalNamespace::SetAnimationPlayAutomatically::OnDestroy)> {
   constexpr static std::size_t size = 0xd0;
-  constexpr static std::size_t addrs = 0x5de4b44;
+  constexpr static std::size_t addrs = 0x5dcbcb4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SetAnimationPlayAutomatically*>(), { "OnDestroy", {}, {} })));
@@ -35,7 +35,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SetAnimationPlayAutomatically::*)(bool)>(&::GlobalNamespace::SetAnimationPlayAutomatically::OnDeterminismSet)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x5de4c14;
+  constexpr static std::size_t addrs = 0x5dcbd84;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -48,7 +48,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SetAnimationPlayAutomatically::*)()>(&::GlobalNamespace::SetAnimationPlayAutomatically::OnValidate)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x5de4c34;
+  constexpr static std::size_t addrs = 0x5dcbda4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SetAnimationPlayAutomatically*>(), { "OnValidate", {}, {} })));
@@ -60,7 +60,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SetAnimationPlayAutomatically::*)()>(&::GlobalNamespace::SetAnimationPlayAutomatically::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5de4cc8;
+  constexpr static std::size_t addrs = 0x5dcbe38;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SetAnimationPlayAutomatically*>(), { ".ctor", {}, {} })));

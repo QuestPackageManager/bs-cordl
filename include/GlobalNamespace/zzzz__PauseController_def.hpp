@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PauseController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/DotnetExtension/CommandLine/zzzz__CommandLineParserResult_def.hpp"
@@ -169,7 +169,7 @@ public:
 
   constexpr void __cordl_internal_set_startPaused(bool value);
 
-  /// @brief Method .ctor, addr 0x5e0daf0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df4c60, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(bool startPaused, bool fpfcEnabled, bool shouldPauseOnXrStateLoss);
 
 protected:
@@ -229,10 +229,10 @@ public:
 
   constexpr void __cordl_internal_set_value(bool value);
 
-  /// @brief Method .ctor, addr 0x5e0bedc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df304c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method <get_canPause>b__0, addr 0x5e0db00, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <get_canPause>b__0, addr 0x5df4c70, size 0x18, virtual false, abstract: false, final false
   inline void _get_canPause_b__0(bool newValue);
 
 protected:
@@ -338,60 +338,60 @@ public:
 
   __declspec(property(get = get_wantsToPause)) bool wantsToPause;
 
-  /// @brief Method GetCanPauseOnXrStateLoss, addr 0x5e0c8e8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method GetCanPauseOnXrStateLoss, addr 0x5df3a58, size 0x2c, virtual false, abstract: false, final false
   inline bool GetCanPauseOnXrStateLoss();
 
-  /// @brief Method GetDefaultPausedState, addr 0x5e0c7f4, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultPausedState, addr 0x5df3964, size 0xc4, virtual false, abstract: false, final false
   inline bool GetDefaultPausedState();
 
-  /// @brief Method HadFpfcEnabledAtInit, addr 0x5e0da48, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method HadFpfcEnabledAtInit, addr 0x5df4bb8, size 0x9c, virtual false, abstract: false, final false
   inline bool HadFpfcEnabledAtInit();
 
-  /// @brief Method HandleLevelDidStart, addr 0x5e0d680, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleLevelDidStart, addr 0x5df47f0, size 0x4, virtual false, abstract: false, final false
   inline void HandleLevelDidStart();
 
-  /// @brief Method HandleMenuButtonTriggered, addr 0x5e0d684, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method HandleMenuButtonTriggered, addr 0x5df47f4, size 0x64, virtual false, abstract: false, final false
   inline void HandleMenuButtonTriggered();
 
-  /// @brief Method HandlePauseMenuManagerDidFinishResumeAnimation, addr 0x5e0d750, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method HandlePauseMenuManagerDidFinishResumeAnimation, addr 0x5df48c0, size 0x110, virtual false, abstract: false, final false
   inline void HandlePauseMenuManagerDidFinishResumeAnimation();
 
-  /// @brief Method HandlePauseMenuManagerDidPressMenuButton, addr 0x5e0d948, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method HandlePauseMenuManagerDidPressMenuButton, addr 0x5df4ab8, size 0x100, virtual false, abstract: false, final false
   inline void HandlePauseMenuManagerDidPressMenuButton();
 
-  /// @brief Method HandlePauseMenuManagerDidPressRestartButton, addr 0x5e0d860, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method HandlePauseMenuManagerDidPressRestartButton, addr 0x5df49d0, size 0xe8, virtual false, abstract: false, final false
   inline void HandlePauseMenuManagerDidPressRestartButton();
 
-  /// @brief Method HandlePauseMenuManagerDidStartResumeAnimation, addr 0x5e0d6e8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method HandlePauseMenuManagerDidStartResumeAnimation, addr 0x5df4858, size 0x68, virtual false, abstract: false, final false
   inline void HandlePauseMenuManagerDidStartResumeAnimation();
 
-  /// @brief Method HandleSystemStateChange, addr 0x5e0c8b8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method HandleSystemStateChange, addr 0x5df3a28, size 0x30, virtual false, abstract: false, final false
   inline void HandleSystemStateChange(::GlobalNamespace::XRSystemEventType eventType);
 
   static inline ::GlobalNamespace::PauseController* New_ctor();
 
-  /// @brief Method OnApplicationPause, addr 0x5e0d35c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method OnApplicationPause, addr 0x5df44cc, size 0xc, virtual false, abstract: false, final false
   inline void OnApplicationPause(bool pauseStatus);
 
-  /// @brief Method OnDestroy, addr 0x5e0ca48, size 0x5b8, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5df3bb8, size 0x5b8, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Pause, addr 0x5e0c914, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method Pause, addr 0x5df3a84, size 0x134, virtual false, abstract: false, final false
   inline void Pause();
 
-  /// @brief Method PauseGameOnStartupIfItShouldBePaused, addr 0x5e0d634, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method PauseGameOnStartupIfItShouldBePaused, addr 0x5df47a4, size 0x4c, virtual false, abstract: false, final false
   inline void PauseGameOnStartupIfItShouldBePaused();
 
-  /// @brief Method Restart, addr 0x5e0d368, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Restart, addr 0x5df44d8, size 0xa4, virtual false, abstract: false, final false
   inline void Restart();
 
-  /// @brief Method Resume, addr 0x5e0d490, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method Resume, addr 0x5df4600, size 0x128, virtual false, abstract: false, final false
   inline void Resume();
 
-  /// @brief Method Start, addr 0x5e0bf34, size 0x564, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5df30a4, size 0x564, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method TogglePause, addr 0x5e0d618, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method TogglePause, addr 0x5df4788, size 0x1c, virtual false, abstract: false, final false
   inline void TogglePause();
 
   constexpr ::GlobalNamespace::BeatmapObjectManager* const& __cordl_internal_get__beatmapObjectManager() const;
@@ -502,56 +502,56 @@ public:
 
   constexpr void __cordl_internal_set_didStartToResumeEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e0dae4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df4c54, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_canPauseEvent, addr 0x5e0bae0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_canPauseEvent, addr 0x5df2c50, size 0xc0, virtual false, abstract: false, final false
   inline void add_canPauseEvent(::System::Action_1<::System::Action_1<bool>*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didPauseEvent, addr 0x5e0b6d8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didPauseEvent, addr 0x5df2848, size 0xac, virtual false, abstract: false, final false
   inline void add_didPauseEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didResumeEvent, addr 0x5e0b988, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didResumeEvent, addr 0x5df2af8, size 0xac, virtual false, abstract: false, final false
   inline void add_didResumeEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didReturnToMenuEvent, addr 0x5e0bc60, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didReturnToMenuEvent, addr 0x5df2dd0, size 0xac, virtual false, abstract: false, final false
   inline void add_didReturnToMenuEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didStartToResumeEvent, addr 0x5e0b830, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didStartToResumeEvent, addr 0x5df29a0, size 0xac, virtual false, abstract: false, final false
   inline void add_didStartToResumeEvent(::System::Action* value);
 
-  /// @brief Method get_canChangePauseState, addr 0x5e0bee0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_canChangePauseState, addr 0x5df3050, size 0x54, virtual false, abstract: false, final false
   inline bool get_canChangePauseState();
 
-  /// @brief Method get_canPause, addr 0x5e0bdc0, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method get_canPause, addr 0x5df2f30, size 0x11c, virtual false, abstract: false, final false
   inline bool get_canPause();
 
-  /// @brief Method get_wantsToPause, addr 0x5e0bdb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_wantsToPause, addr 0x5df2f28, size 0x8, virtual false, abstract: false, final false
   inline bool get_wantsToPause();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_canPauseEvent, addr 0x5e0bba0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_canPauseEvent, addr 0x5df2d10, size 0xc0, virtual false, abstract: false, final false
   inline void remove_canPauseEvent(::System::Action_1<::System::Action_1<bool>*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didPauseEvent, addr 0x5e0b784, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didPauseEvent, addr 0x5df28f4, size 0xac, virtual false, abstract: false, final false
   inline void remove_didPauseEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didResumeEvent, addr 0x5e0ba34, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didResumeEvent, addr 0x5df2ba4, size 0xac, virtual false, abstract: false, final false
   inline void remove_didResumeEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didReturnToMenuEvent, addr 0x5e0bd0c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didReturnToMenuEvent, addr 0x5df2e7c, size 0xac, virtual false, abstract: false, final false
   inline void remove_didReturnToMenuEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didStartToResumeEvent, addr 0x5e0b8dc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didStartToResumeEvent, addr 0x5df2a4c, size 0xac, virtual false, abstract: false, final false
   inline void remove_didStartToResumeEvent(::System::Action* value);
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ConnectionErrorDialogViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SimpleDialogPromptViewController_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ConnectionErrorDialogViewController)
 namespace GlobalNamespace {
@@ -42,7 +42,7 @@ public:
 
   static inline ::GlobalNamespace::ConnectionErrorDialogViewController___c__DisplayClass1_0* New_ctor();
 
-  /// @brief Method <Init>b__0, addr 0x5e71a88, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <Init>b__0, addr 0x5e58cf4, size 0x1c, virtual false, abstract: false, final false
   inline void _Init_b__0(int32_t btnIdx);
 
   constexpr ::System::Action* const& __cordl_internal_get_buttonAction() const;
@@ -51,7 +51,7 @@ public:
 
   constexpr void __cordl_internal_set_buttonAction(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e71a6c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e58cd8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -91,12 +91,12 @@ public:
   // Declarations
   using __c__DisplayClass1_0 = ::GlobalNamespace::ConnectionErrorDialogViewController___c__DisplayClass1_0;
 
-  /// @brief Method Init, addr 0x5e71898, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5e58b04, size 0x1d4, virtual false, abstract: false, final false
   inline void Init(::GlobalNamespace::DisconnectedReason reason, ::System::Action* buttonAction);
 
   static inline ::GlobalNamespace::ConnectionErrorDialogViewController* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5e71a80, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e58cec, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

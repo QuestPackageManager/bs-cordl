@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/Text/Character.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/TextCore/Text/zzzz__TextElement_def.hpp"
@@ -32,13 +32,13 @@ public:
 
   static inline ::UnityEngine::TextCore::Text::Character* New_ctor(uint32_t unicode, uint32_t glyphIndex);
 
-  /// @brief Method .ctor, addr 0x706b5fc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7052880, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x706b610, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7052894, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(uint32_t unicode, ::UnityEngine::TextCore::Text::FontAsset* fontAsset, ::UnityEngine::TextCore::Glyph* glyph);
 
-  /// @brief Method .ctor, addr 0x706b63c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70528c0, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(uint32_t unicode, uint32_t glyphIndex);
 
 protected:
@@ -56,7 +56,7 @@ public:
   Character(Character const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17838 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17836 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

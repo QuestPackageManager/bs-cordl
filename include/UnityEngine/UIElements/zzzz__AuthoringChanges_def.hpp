@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/AuthoringChanges.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -60,10 +60,10 @@ public:
 
   __declspec(property(get = get_stylingContextChanged)) ::System::Collections::Generic::HashSet_1<::UnityEngine::UIElements::VisualElement*>* stylingContextChanged;
 
-  /// @brief Method Clear, addr 0x70c1714, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x70a8998, size 0x94, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method ContainsChanges, addr 0x70c1664, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method ContainsChanges, addr 0x70a88e8, size 0xb0, virtual false, abstract: false, final false
   inline bool ContainsChanges();
 
   static inline ::UnityEngine::UIElements::AuthoringChanges* New_ctor();
@@ -98,27 +98,27 @@ public:
 
   constexpr void __cordl_internal_set__stylingContextChanged_k__BackingField(::System::Collections::Generic::HashSet_1<::UnityEngine::UIElements::VisualElement*>* value);
 
-  /// @brief Method .ctor, addr 0x70c17a8, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70a8a2c, size 0xdc, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_addedOrMovedElements, addr 0x70c163c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_addedOrMovedElements, addr 0x70a88c0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::HashSet_1<::UnityEngine::UIElements::VisualElement*>* get_addedOrMovedElements();
 
   /// [CompilerGenerated]
-  /// @brief Method get_bindingContextChanged, addr 0x70c165c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bindingContextChanged, addr 0x70a88e0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::HashSet_1<::UnityEngine::UIElements::VisualElement*>* get_bindingContextChanged();
 
   /// [CompilerGenerated]
-  /// @brief Method get_removedFromPanel, addr 0x70c1644, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_removedFromPanel, addr 0x70a88c8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::HashSet_1<::UnityEngine::UIElements::VisualElement*>* get_removedFromPanel();
 
   /// [CompilerGenerated]
-  /// @brief Method get_styleChanged, addr 0x70c164c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_styleChanged, addr 0x70a88d0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::HashSet_1<::UnityEngine::UIElements::VisualElement*>* get_styleChanged();
 
   /// [CompilerGenerated]
-  /// @brief Method get_stylingContextChanged, addr 0x70c1654, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_stylingContextChanged, addr 0x70a88d8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::HashSet_1<::UnityEngine::UIElements::VisualElement*>* get_stylingContextChanged();
 
 protected:

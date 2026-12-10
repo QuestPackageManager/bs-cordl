@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/EventSystems/IUpdateSelectedHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 CORDL_MODULE_EXPORT(IUpdateSelectedHandler)
@@ -38,7 +38,7 @@ public:
   IUpdateSelectedHandler(IUpdateSelectedHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18104 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18102 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/GlyphAnchorPoint.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -24,16 +24,16 @@ public:
 
   __declspec(property(get = get_yCoordinate, put = set_yCoordinate)) float_t yCoordinate;
 
-  /// @brief Method get_xCoordinate, addr 0x6d8d2cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_xCoordinate, addr 0x6d74544, size 0x8, virtual false, abstract: false, final false
   inline float_t get_xCoordinate();
 
-  /// @brief Method get_yCoordinate, addr 0x6d8d2dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_yCoordinate, addr 0x6d74554, size 0x8, virtual false, abstract: false, final false
   inline float_t get_yCoordinate();
 
-  /// @brief Method set_xCoordinate, addr 0x6d8d2d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_xCoordinate, addr 0x6d7454c, size 0x8, virtual false, abstract: false, final false
   inline void set_xCoordinate(float_t value);
 
-  /// @brief Method set_yCoordinate, addr 0x6d8d2e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_yCoordinate, addr 0x6d7455c, size 0x8, virtual false, abstract: false, final false
   inline void set_yCoordinate(float_t value);
 
   // Ctor Parameters []
@@ -45,7 +45,7 @@ public:
   constexpr GlyphAnchorPoint(float_t m_XCoordinate, float_t m_YCoordinate) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16129 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16127 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

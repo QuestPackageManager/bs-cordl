@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Linq/XProcessingInstruction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Linq/zzzz__XNode_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XProcessingInstruction)
 namespace System::Xml::Linq {
 class XNode;
@@ -41,17 +41,17 @@ public:
   /// @brief Field target, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_target, put = __cordl_internal_set_target)) ::StringW target;
 
-  /// @brief Method CloneNode, addr 0x6610af0, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method CloneNode, addr 0x65f7d68, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Xml::Linq::XNode* CloneNode();
 
   static inline ::System::Xml::Linq::XProcessingInstruction* New_ctor(::System::Xml::Linq::XProcessingInstruction* other);
 
   static inline ::System::Xml::Linq::XProcessingInstruction* New_ctor(::StringW target, ::StringW data);
 
-  /// @brief Method ValidateName, addr 0x6610834, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method ValidateName, addr 0x65f7aac, size 0xdc, virtual false, abstract: false, final false
   static inline void ValidateName(::StringW name);
 
-  /// @brief Method WriteTo, addr 0x6610a84, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method WriteTo, addr 0x65f7cfc, size 0x6c, virtual true, abstract: false, final false
   inline void WriteTo(::System::Xml::XmlWriter* writer);
 
   constexpr ::StringW const& __cordl_internal_get_data() const;
@@ -66,22 +66,22 @@ public:
 
   constexpr void __cordl_internal_set_target(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6610910, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f7b88, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Linq::XProcessingInstruction* other);
 
-  /// @brief Method .ctor, addr 0x660c68c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f3904, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::StringW target, ::StringW data);
 
-  /// @brief Method get_Data, addr 0x661096c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Data, addr 0x65f7be4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Data();
 
-  /// @brief Method get_NodeType, addr 0x6610a74, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NodeType, addr 0x65f7cec, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNodeType get_NodeType();
 
-  /// @brief Method get_Target, addr 0x6610a7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Target, addr 0x65f7cf4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Target();
 
-  /// @brief Method set_Data, addr 0x6610974, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method set_Data, addr 0x65f7bec, size 0x100, virtual false, abstract: false, final false
   inline void set_Data(::StringW value);
 
 protected:
@@ -99,7 +99,7 @@ public:
   XProcessingInstruction(XProcessingInstruction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22831 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22747 };
 
   /// @brief Field target, offset: 0x28, size: 0x8, def value: None
   ::StringW ___target;

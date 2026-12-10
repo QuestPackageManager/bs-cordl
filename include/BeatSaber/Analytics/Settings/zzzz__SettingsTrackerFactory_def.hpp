@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Settings/SettingsTrackerFactory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -43,25 +43,25 @@ namespace BeatSaber::Analytics::Settings {
 class CORDL_TYPE SettingsTrackerFactory : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CreateAudio, addr 0x3508568, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method CreateAudio, addr 0x34fbd70, size 0x50, virtual false, abstract: false, final false
   static inline ::BeatSaber::Analytics::Settings::AudioSettingsTracker* CreateAudio(::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender* sender);
 
-  /// @brief Method CreateColors, addr 0x35085c0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method CreateColors, addr 0x34fbdc8, size 0x50, virtual false, abstract: false, final false
   static inline ::BeatSaber::Analytics::Settings::ColorsSettingsTracker* CreateColors(::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender* sender);
 
-  /// @brief Method CreateController, addr 0x3508618, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method CreateController, addr 0x34fbe20, size 0x50, virtual false, abstract: false, final false
   static inline ::BeatSaber::Analytics::Settings::ControllerSettingsTracker* CreateController(::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender* sender);
 
-  /// @brief Method CreateEnvironments, addr 0x3508670, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method CreateEnvironments, addr 0x34fbe78, size 0x50, virtual false, abstract: false, final false
   static inline ::BeatSaber::Analytics::Settings::EnvironmentsSettingsTracker* CreateEnvironments(::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender* sender);
 
-  /// @brief Method CreateGraphics, addr 0x35086c8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method CreateGraphics, addr 0x34fbed0, size 0x50, virtual false, abstract: false, final false
   static inline ::BeatSaber::Analytics::Settings::GraphicsSettingsTracker* CreateGraphics(::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender* sender);
 
-  /// @brief Method CreateMisc, addr 0x3508720, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method CreateMisc, addr 0x34fbf28, size 0x50, virtual false, abstract: false, final false
   static inline ::BeatSaber::Analytics::Settings::MiscSettingsTracker* CreateMisc(::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender* sender);
 
-  /// @brief Method CreatePlayer, addr 0x3508778, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method CreatePlayer, addr 0x34fbf80, size 0x50, virtual false, abstract: false, final false
   static inline ::BeatSaber::Analytics::Settings::PlayerSettingsTracker* CreatePlayer(::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender* sender);
 
 protected:
@@ -79,7 +79,7 @@ public:
   SettingsTrackerFactory(SettingsTrackerFactory const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22777 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22693 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

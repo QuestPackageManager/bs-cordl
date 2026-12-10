@@ -8,7 +8,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEditor::Analytics::PackageManagerStartServerPackageAnalytic::*)()>(
     &::UnityEditor::Analytics::PackageManagerStartServerPackageAnalytic::_ctor)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x72fec78;
+  constexpr static std::size_t addrs = 0x72e5efc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -22,7 +22,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEditor::Analytics::PackageManagerStartServerPackageAnalytic* (*)()>(
     &::UnityEditor::Analytics::PackageManagerStartServerPackageAnalytic::CreatePackageManagerStartServerPackageAnalytic)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x72fed0c;
+  constexpr static std::size_t addrs = 0x72e5f90;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

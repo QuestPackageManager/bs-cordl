@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Unity/Burst/LowLevel/BurstCompilerService.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BurstCompilerService)
@@ -78,7 +78,7 @@ public:
   static ::Unity::Burst::LowLevel::BurstCompilerService_BurstLogType const Warning;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9610 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9608 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -107,48 +107,48 @@ public:
   using BurstLogType = ::Unity::Burst::LowLevel::BurstCompilerService_BurstLogType;
 
   /// [FreeFunction(IsThreadSafe = true)]
-  /// @brief Method CompileAsyncDelegateMethod, addr 0x6ef03c4, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method CompileAsyncDelegateMethod, addr 0x6ed763c, size 0x13c, virtual false, abstract: false, final false
   static inline int32_t CompileAsyncDelegateMethod(::System::Object* delegateMethod, ::StringW compilerOptions);
 
-  /// @brief Method CompileAsyncDelegateMethod_Injected, addr 0x6ef0500, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method CompileAsyncDelegateMethod_Injected, addr 0x6ed7778, size 0x44, virtual false, abstract: false, final false
   static inline int32_t CompileAsyncDelegateMethod_Injected(::System::Object* delegateMethod, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> compilerOptions);
 
   /// [FreeFunction(IsThreadSafe = true)]
-  /// @brief Method GetAsyncCompiledAsyncDelegateMethod, addr 0x6ef0544, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetAsyncCompiledAsyncDelegateMethod, addr 0x6ed77bc, size 0x3c, virtual false, abstract: false, final false
   static inline void* GetAsyncCompiledAsyncDelegateMethod(int32_t userID);
 
   /// [ThreadSafe]
-  /// @brief Method GetCurrentExecutionMode, addr 0x6ef05bc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentExecutionMode, addr 0x6ed7834, size 0x28, virtual false, abstract: false, final false
   static inline uint32_t GetCurrentExecutionMode();
 
   /// [ThreadSafe]
-  /// @brief Method GetDisassembly, addr 0x6ef01b8, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method GetDisassembly, addr 0x6ed7430, size 0x1b8, virtual false, abstract: false, final false
   static inline ::StringW GetDisassembly(::System::Reflection::MethodInfo* m, ::StringW compilerOptions);
 
-  /// @brief Method GetDisassembly_Injected, addr 0x6ef0370, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetDisassembly_Injected, addr 0x6ed75e8, size 0x54, virtual false, abstract: false, final false
   static inline void GetDisassembly_Injected(::System::Reflection::MethodInfo* m, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> compilerOptions,
                                              ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> ret);
 
   /// [ThreadSafe]
-  /// @brief Method GetOrCreateSharedMemory, addr 0x6eef7f4, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetOrCreateSharedMemory, addr 0x6ed6a6c, size 0x54, virtual false, abstract: false, final false
   static inline void* GetOrCreateSharedMemory(::by_ref<::UnityEngine::Hash128> key, uint32_t size_of, uint32_t alignment);
 
-  /// @brief Method LoadBurstLibrary, addr 0x6ef06bc, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method LoadBurstLibrary, addr 0x6ed7934, size 0x130, virtual false, abstract: false, final false
   static inline bool LoadBurstLibrary(::StringW fullPathToLibBurstGenerated);
 
-  /// @brief Method LoadBurstLibrary_Injected, addr 0x6ef07ec, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method LoadBurstLibrary_Injected, addr 0x6ed7a64, size 0x3c, virtual false, abstract: false, final false
   static inline bool LoadBurstLibrary_Injected(::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> fullPathToLibBurstGenerated);
 
   /// [FreeFunction("DefaultBurstLogCallback", true)]
-  /// @brief Method Log, addr 0x6ef05e4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Log, addr 0x6ed785c, size 0x6c, virtual false, abstract: false, final false
   static inline void Log(void* userData, ::Unity::Burst::LowLevel::BurstCompilerService_BurstLogType logType, uint8_t* message, uint8_t* filename, int32_t lineNumber);
 
   /// [FreeFunction("DefaultBurstRuntimeLogCallback", true)]
-  /// @brief Method RuntimeLog, addr 0x6ef0650, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method RuntimeLog, addr 0x6ed78c8, size 0x6c, virtual false, abstract: false, final false
   static inline void RuntimeLog(void* userData, ::Unity::Burst::LowLevel::BurstCompilerService_BurstLogType logType, uint8_t* message, uint8_t* filename, int32_t lineNumber);
 
   /// [ThreadSafe]
-  /// @brief Method SetCurrentExecutionMode, addr 0x6ef0580, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method SetCurrentExecutionMode, addr 0x6ed77f8, size 0x3c, virtual false, abstract: false, final false
   static inline void SetCurrentExecutionMode(uint32_t environment);
 
 protected:
@@ -166,7 +166,7 @@ public:
   BurstCompilerService(BurstCompilerService const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9611 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9609 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

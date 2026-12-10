@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AddressableAssets/AssetReferenceTexture3D.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/AddressableAssets/zzzz__AssetReferenceT_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AssetReferenceTexture3D)
 namespace UnityEngine {
 class Texture3D;
@@ -25,7 +25,7 @@ public:
   // Declarations
   static inline ::UnityEngine::AddressableAssets::AssetReferenceTexture3D* New_ctor(::StringW guid);
 
-  /// @brief Method .ctor, addr 0x68c5978, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68acbf0, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::StringW guid);
 
 protected:
@@ -43,7 +43,7 @@ public:
   AssetReferenceTexture3D(AssetReferenceTexture3D const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20146 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20144 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Agreement/Kdf/DHKdfParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DHKdfParameters)
 namespace Org::BouncyCastle::Asn1 {
@@ -46,10 +46,10 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IDerivationParameters"
   constexpr operator ::Org::BouncyCastle::Crypto::IDerivationParameters*() noexcept;
 
-  /// @brief Method GetExtraInfo, addr 0x3990984, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetExtraInfo, addr 0x397b19c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetExtraInfo();
 
-  /// @brief Method GetZ, addr 0x399097c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetZ, addr 0x397b194, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetZ();
 
   static inline ::Org::BouncyCastle::Crypto::Agreement::Kdf::DHKdfParameters* New_ctor(::Org::BouncyCastle::Asn1::DerObjectIdentifier* algorithm, int32_t keySize, ::ArrayW<uint8_t> z);
@@ -81,16 +81,16 @@ public:
 
   constexpr void __cordl_internal_set_z(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x399094c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x397b164, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::DerObjectIdentifier* algorithm, int32_t keySize, ::ArrayW<uint8_t> z);
 
-  /// @brief Method .ctor, addr 0x399095c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x397b174, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::DerObjectIdentifier* algorithm, int32_t keySize, ::ArrayW<uint8_t> z, ::ArrayW<uint8_t> extraInfo);
 
-  /// @brief Method get_Algorithm, addr 0x399096c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Algorithm, addr 0x397b184, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::DerObjectIdentifier* get_Algorithm();
 
-  /// @brief Method get_KeySize, addr 0x3990974, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_KeySize, addr 0x397b18c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_KeySize();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IDerivationParameters"

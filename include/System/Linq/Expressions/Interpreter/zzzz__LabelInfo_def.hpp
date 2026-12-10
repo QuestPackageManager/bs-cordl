@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/LabelInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -58,10 +58,10 @@ public:
 
   static inline ::System::Linq::Expressions::Interpreter::LabelInfo___c* New_ctor();
 
-  /// @brief Method <ValidateJump>b__9_0, addr 0x63f8904, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <ValidateJump>b__9_0, addr 0x63dfb7c, size 0x14, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::Interpreter::LabelScopeInfo* _ValidateJump_b__9_0(::System::Linq::Expressions::Interpreter::LabelScopeInfo* b);
 
-  /// @brief Method .ctor, addr 0x63f8900, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63dfb78, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Linq::Expressions::Interpreter::LabelInfo___c* getStaticF___9();
@@ -87,7 +87,7 @@ public:
   LabelInfo___c(LabelInfo___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16957 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16955 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -124,7 +124,7 @@ public:
   __declspec(property(get = __cordl_internal_get__references,
                       put = __cordl_internal_set__references)) ::System::Collections::Generic::List_1<::System::Linq::Expressions::Interpreter::LabelScopeInfo*>* _references;
 
-  /// @brief Method AddDefinition, addr 0x63f833c, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method AddDefinition, addr 0x63df5b4, size 0x150, virtual false, abstract: false, final false
   inline void AddDefinition(::System::Linq::Expressions::Interpreter::LabelScopeInfo* scope);
 
   /// @brief Method CommonNode, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -132,30 +132,30 @@ public:
     requires(::cordl_internals::reference_type_constraint<T>)
   static inline T CommonNode(T first, T second, ::System::Func_2<T, T>* parent);
 
-  /// @brief Method Define, addr 0x63f810c, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method Define, addr 0x63df384, size 0x1c0, virtual false, abstract: false, final false
   inline void Define(::System::Linq::Expressions::Interpreter::LabelScopeInfo* block);
 
-  /// @brief Method DefinedIn, addr 0x63f85b4, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method DefinedIn, addr 0x63df82c, size 0xc8, virtual false, abstract: false, final false
   inline bool DefinedIn(::System::Linq::Expressions::Interpreter::LabelScopeInfo* scope);
 
-  /// @brief Method EnsureLabel, addr 0x63f7d88, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method EnsureLabel, addr 0x63df000, size 0x30, virtual false, abstract: false, final false
   inline void EnsureLabel(::System::Linq::Expressions::Interpreter::LightCompiler* compiler);
 
-  /// @brief Method FirstDefinition, addr 0x63f867c, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method FirstDefinition, addr 0x63df8f4, size 0x18c, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::Interpreter::LabelScopeInfo* FirstDefinition();
 
-  /// @brief Method GetLabel, addr 0x63f7d70, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetLabel, addr 0x63defe8, size 0x18, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::Interpreter::BranchLabel* GetLabel(::System::Linq::Expressions::Interpreter::LightCompiler* compiler);
 
   static inline ::System::Linq::Expressions::Interpreter::LabelInfo* New_ctor(::System::Linq::Expressions::LabelTarget* node);
 
-  /// @brief Method Reference, addr 0x63f7db8, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Reference, addr 0x63df030, size 0xcc, virtual false, abstract: false, final false
   inline void Reference(::System::Linq::Expressions::Interpreter::LabelScopeInfo* block);
 
-  /// @brief Method ValidateFinish, addr 0x63f8818, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method ValidateFinish, addr 0x63dfa90, size 0x94, virtual false, abstract: false, final false
   inline void ValidateFinish();
 
-  /// @brief Method ValidateJump, addr 0x63f7e94, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method ValidateJump, addr 0x63df10c, size 0x278, virtual false, abstract: false, final false
   inline void ValidateJump(::System::Linq::Expressions::Interpreter::LabelScopeInfo* reference);
 
   constexpr bool const& __cordl_internal_get__acrossBlockJump() const;
@@ -188,13 +188,13 @@ public:
 
   constexpr void __cordl_internal_set__references(::System::Collections::Generic::List_1<::System::Linq::Expressions::Interpreter::LabelScopeInfo*>* value);
 
-  /// @brief Method .ctor, addr 0x63f7cec, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63def64, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::System::Linq::Expressions::LabelTarget* node);
 
-  /// @brief Method get_HasDefinitions, addr 0x63f7e84, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_HasDefinitions, addr 0x63df0fc, size 0x10, virtual false, abstract: false, final false
   inline bool get_HasDefinitions();
 
-  /// @brief Method get_HasMultipleDefinitions, addr 0x63f8534, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_HasMultipleDefinitions, addr 0x63df7ac, size 0x80, virtual false, abstract: false, final false
   inline bool get_HasMultipleDefinitions();
 
 protected:
@@ -212,7 +212,7 @@ public:
   LabelInfo(LabelInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16958 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16956 };
 
   /// @brief Field _node, offset: 0x10, size: 0x8, def value: None
   ::System::Linq::Expressions::LabelTarget* ____node;

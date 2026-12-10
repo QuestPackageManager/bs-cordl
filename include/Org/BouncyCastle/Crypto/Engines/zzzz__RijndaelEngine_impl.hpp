@@ -9,7 +9,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint8_t (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(int32_t)>(&::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::Mul0x2)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x366d5d4;
+  constexpr static std::size_t addrs = 0x3657dec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -22,7 +22,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint8_t (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(int32_t)>(&::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::Mul0x3)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x366d680;
+  constexpr static std::size_t addrs = 0x3657e98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -35,7 +35,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint8_t (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(int32_t)>(&::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::Mul0x9)> {
   constexpr static std::size_t size = 0x90;
-  constexpr static std::size_t addrs = 0x366d72c;
+  constexpr static std::size_t addrs = 0x3657f44;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -48,7 +48,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint8_t (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(int32_t)>(&::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::Mul0xb)> {
   constexpr static std::size_t size = 0x90;
-  constexpr static std::size_t addrs = 0x366d7bc;
+  constexpr static std::size_t addrs = 0x3657fd4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -61,7 +61,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint8_t (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(int32_t)>(&::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::Mul0xd)> {
   constexpr static std::size_t size = 0x90;
-  constexpr static std::size_t addrs = 0x366d84c;
+  constexpr static std::size_t addrs = 0x3658064;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -74,7 +74,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint8_t (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(int32_t)>(&::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::Mul0xe)> {
   constexpr static std::size_t size = 0x90;
-  constexpr static std::size_t addrs = 0x366d8dc;
+  constexpr static std::size_t addrs = 0x36580f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -88,7 +88,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(::ArrayW<int64_t>)>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::KeyAddition)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x366d96c;
+  constexpr static std::size_t addrs = 0x3658184;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -102,7 +102,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int64_t (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(int64_t, int32_t)>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::Shift)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x366d9e4;
+  constexpr static std::size_t addrs = 0x36581fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -116,7 +116,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(::ArrayW<uint8_t>)>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::ShiftRow)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x366da10;
+  constexpr static std::size_t addrs = 0x3658228;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -130,7 +130,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int64_t (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(int64_t, ::ArrayW<uint8_t>)>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::ApplyS)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x366dad0;
+  constexpr static std::size_t addrs = 0x36582e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Crypto::Engines::RijndaelEngine*>(),
@@ -144,7 +144,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(::ArrayW<uint8_t>)>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::Substitution)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x366db38;
+  constexpr static std::size_t addrs = 0x3658350;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -157,7 +157,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)()>(&::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::MixColumn)> {
   constexpr static std::size_t size = 0x15c;
-  constexpr static std::size_t addrs = 0x366dba4;
+  constexpr static std::size_t addrs = 0x36583bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Crypto::Engines::RijndaelEngine*>(), { "MixColumn", {}, {} })));
@@ -169,7 +169,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)()>(&::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::InvMixColumn)> {
   constexpr static std::size_t size = 0x318;
-  constexpr static std::size_t addrs = 0x366dd00;
+  constexpr static std::size_t addrs = 0x3658518;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Crypto::Engines::RijndaelEngine*>(), { "InvMixColumn", {}, {} })));
@@ -182,7 +182,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::ArrayW<::ArrayW<int64_t>> (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(::ArrayW<uint8_t>)>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::GenerateWorkingKey)> {
   constexpr static std::size_t size = 0x7a4;
-  constexpr static std::size_t addrs = 0x366e018;
+  constexpr static std::size_t addrs = 0x3658830;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -195,7 +195,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)()>(&::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x366e7bc;
+  constexpr static std::size_t addrs = 0x3658fd4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Crypto::Engines::RijndaelEngine*>(), { ".ctor", {}, {} })));
@@ -207,7 +207,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(int32_t)>(&::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::_ctor)> {
   constexpr static std::size_t size = 0x2c0;
-  constexpr static std::size_t addrs = 0x366e7c4;
+  constexpr static std::size_t addrs = 0x3658fdc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -221,7 +221,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(bool, ::Org::BouncyCastle::Crypto::ICipherParameters*)>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::Init)> {
   constexpr static std::size_t size = 0x180;
-  constexpr static std::size_t addrs = 0x366ea84;
+  constexpr static std::size_t addrs = 0x365929c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Crypto::Engines::RijndaelEngine*>(),
@@ -235,7 +235,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)()>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::get_AlgorithmName)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x366ec04;
+  constexpr static std::size_t addrs = 0x365941c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Crypto::Engines::RijndaelEngine*>(),
@@ -249,7 +249,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)()>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::get_IsPartialBlockOkay)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x366ec48;
+  constexpr static std::size_t addrs = 0x3659460;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Crypto::Engines::RijndaelEngine*>(),
@@ -262,7 +262,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)()>(&::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::GetBlockSize)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x366ec50;
+  constexpr static std::size_t addrs = 0x3659468;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Crypto::Engines::RijndaelEngine*>(),
@@ -276,7 +276,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(::ArrayW<uint8_t>, int32_t, ::ArrayW<uint8_t>, int32_t)>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::ProcessBlock)> {
   constexpr static std::size_t size = 0x160;
-  constexpr static std::size_t addrs = 0x366ec64;
+  constexpr static std::size_t addrs = 0x365947c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Crypto::Engines::RijndaelEngine*>(),
@@ -289,7 +289,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)()>(&::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::Reset)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x366f1fc;
+  constexpr static std::size_t addrs = 0x3659a14;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Crypto::Engines::RijndaelEngine*>(),
@@ -303,7 +303,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(::ArrayW<uint8_t>, int32_t)>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::UnPackBlock)> {
   constexpr static std::size_t size = 0x11c;
-  constexpr static std::size_t addrs = 0x366edc4;
+  constexpr static std::size_t addrs = 0x36595dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Crypto::Engines::RijndaelEngine*>(),
@@ -317,7 +317,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(::ArrayW<uint8_t>, int32_t)>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::PackBlock)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x366f13c;
+  constexpr static std::size_t addrs = 0x3659954;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Crypto::Engines::RijndaelEngine*>(),
@@ -331,7 +331,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(::ArrayW<::ArrayW<int64_t>>)>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::EncryptBlock)> {
   constexpr static std::size_t size = 0x134;
-  constexpr static std::size_t addrs = 0x366eee0;
+  constexpr static std::size_t addrs = 0x36596f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -345,7 +345,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::*)(::ArrayW<::ArrayW<int64_t>>)>(
     &::Org::BouncyCastle::Crypto::Engines::RijndaelEngine::DecryptBlock)> {
   constexpr static std::size_t size = 0x128;
-  constexpr static std::size_t addrs = 0x366f014;
+  constexpr static std::size_t addrs = 0x365982c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

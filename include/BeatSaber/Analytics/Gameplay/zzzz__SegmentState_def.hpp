@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Gameplay/SegmentState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -57,7 +57,7 @@ public:
 
   constexpr void __cordl_internal_set_Type(::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentType* value);
 
-  /// @brief Method .ctor, addr 0x350312c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34f6934, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentType* type);
 
 protected:
@@ -75,7 +75,7 @@ public:
   SegmentState(SegmentState const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22894 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22810 };
 
   /// @brief Field Type, offset: 0x10, size: 0x8, def value: None
   ::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentType* ___Type;

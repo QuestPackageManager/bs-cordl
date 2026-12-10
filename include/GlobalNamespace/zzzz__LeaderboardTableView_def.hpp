@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LeaderboardTableView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(LeaderboardTableView)
@@ -92,39 +92,39 @@ public:
 
   constexpr void __cordl_internal_set__score_k__BackingField(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5dc2a7c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5da9bec, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(int32_t score, ::StringW playerName, int32_t rank, bool fullCombo);
 
   /// [CompilerGenerated]
-  /// @brief Method get_fullCombo, addr 0x5dc2a6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fullCombo, addr 0x5da9bdc, size 0x8, virtual false, abstract: false, final false
   inline bool get_fullCombo();
 
   /// [CompilerGenerated]
-  /// @brief Method get_playerName, addr 0x5dc2a4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_playerName, addr 0x5da9bbc, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_playerName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_rank, addr 0x5dc2a5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rank, addr 0x5da9bcc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_rank();
 
   /// [CompilerGenerated]
-  /// @brief Method get_score, addr 0x5dc2a3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_score, addr 0x5da9bac, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_score();
 
   /// [CompilerGenerated]
-  /// @brief Method set_fullCombo, addr 0x5dc2a74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_fullCombo, addr 0x5da9be4, size 0x8, virtual false, abstract: false, final false
   inline void set_fullCombo(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_playerName, addr 0x5dc2a54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_playerName, addr 0x5da9bc4, size 0x8, virtual false, abstract: false, final false
   inline void set_playerName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_rank, addr 0x5dc2a64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rank, addr 0x5da9bd4, size 0x8, virtual false, abstract: false, final false
   inline void set_rank(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_score, addr 0x5dc2a44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_score, addr 0x5da9bb4, size 0x8, virtual false, abstract: false, final false
   inline void set_score(int32_t value);
 
 protected:
@@ -142,7 +142,7 @@ public:
   LeaderboardTableView_ScoreData(LeaderboardTableView_ScoreData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7133 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7131 };
 
   /// [CompilerGenerated]
   /// @brief Field <score>k__BackingField, offset: 0x10, size: 0x4, def value: None
@@ -201,18 +201,18 @@ public:
   /// @brief Convert operator to "::HMUI::TableView_IDataSource"
   constexpr operator ::HMUI::TableView_IDataSource*() noexcept;
 
-  /// @brief Method CellForIdx, addr 0x5dc27dc, size 0x220, virtual true, abstract: false, final true
+  /// @brief Method CellForIdx, addr 0x5da994c, size 0x220, virtual true, abstract: false, final true
   inline ::UnityW<::HMUI::TableCell> CellForIdx(::HMUI::TableView* tableView, int32_t row);
 
-  /// @brief Method CellSize, addr 0x5dc2780, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method CellSize, addr 0x5da98f0, size 0x8, virtual true, abstract: false, final true
   inline float_t CellSize(int32_t idx);
 
   static inline ::GlobalNamespace::LeaderboardTableView* New_ctor();
 
-  /// @brief Method NumberOfCells, addr 0x5dc2788, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method NumberOfCells, addr 0x5da98f8, size 0x54, virtual true, abstract: false, final true
   inline int32_t NumberOfCells();
 
-  /// @brief Method SetScores, addr 0x5dc29fc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method SetScores, addr 0x5da9b6c, size 0x34, virtual false, abstract: false, final false
   inline void SetScores(::System::Collections::Generic::List_1<::GlobalNamespace::LeaderboardTableView_ScoreData*>* scores, int32_t specialScorePos);
 
   constexpr ::UnityW<::GlobalNamespace::LeaderboardTableCell> const& __cordl_internal_get__cellPrefab() const;
@@ -245,7 +245,7 @@ public:
 
   constexpr void __cordl_internal_set__tableView(::UnityW<::HMUI::TableView> value);
 
-  /// @brief Method .ctor, addr 0x5dc2a30, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5da9ba0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::HMUI::TableView_IDataSource"
@@ -266,7 +266,7 @@ public:
   LeaderboardTableView(LeaderboardTableView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7134 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7132 };
 
   /// @brief Field kCellIdentifier offset 0xffffffff size 0x8
   static constexpr ::ConstString kCellIdentifier{ u"Cell" };

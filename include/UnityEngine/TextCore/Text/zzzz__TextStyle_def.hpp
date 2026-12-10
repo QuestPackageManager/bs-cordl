@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/Text/TextStyle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextStyle)
 // Forward declare root types
@@ -61,7 +61,7 @@ public:
 
   static inline ::UnityEngine::TextCore::Text::TextStyle* New_ctor(::StringW styleName, ::StringW styleOpeningDefinition, ::StringW styleClosingDefinition);
 
-  /// @brief Method RefreshStyle, addr 0x70945d0, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method RefreshStyle, addr 0x707b854, size 0x1b4, virtual false, abstract: false, final false
   inline void RefreshStyle();
 
   constexpr ::StringW const& __cordl_internal_get_m_ClosingDefinition() const;
@@ -112,24 +112,24 @@ public:
 
   constexpr void __cordl_internal_set_m_OpeningTagUnicodeArray(::ArrayW<uint32_t> value);
 
-  /// @brief Method .ctor, addr 0x7094594, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x707b818, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(::StringW styleName, ::StringW styleOpeningDefinition, ::StringW styleClosingDefinition);
 
   static inline ::UnityEngine::TextCore::Text::TextStyle* getStaticF_k_NormalStyle();
 
-  /// @brief Method get_hashCode, addr 0x709456c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hashCode, addr 0x707b7f0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_hashCode();
 
-  /// @brief Method get_styleClosingDefinition, addr 0x709457c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_styleClosingDefinition, addr 0x707b800, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_styleClosingDefinition();
 
-  /// @brief Method get_styleClosingTagArray, addr 0x709458c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_styleClosingTagArray, addr 0x707b810, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint32_t> get_styleClosingTagArray();
 
-  /// @brief Method get_styleOpeningDefinition, addr 0x7094574, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_styleOpeningDefinition, addr 0x707b7f8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_styleOpeningDefinition();
 
-  /// @brief Method get_styleOpeningTagArray, addr 0x7094584, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_styleOpeningTagArray, addr 0x707b808, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint32_t> get_styleOpeningTagArray();
 
   static inline void setStaticF_k_NormalStyle(::UnityEngine::TextCore::Text::TextStyle* value);
@@ -149,7 +149,7 @@ public:
   TextStyle(TextStyle const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17876 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17874 };
 
   /// [SerializeField]
   /// @brief Field m_Name, offset: 0x10, size: 0x8, def value: None

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/TupleElementNamesAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TupleElementNamesAttribute)
 // Forward declare root types
 namespace System::Runtime::CompilerServices {
@@ -34,7 +34,7 @@ public:
 
   constexpr void __cordl_internal_set__transformNames(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x5fc52c4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fac530, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::StringW> transformNames);
 
 protected:

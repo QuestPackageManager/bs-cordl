@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TextEventHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -93,54 +93,54 @@ public:
 
   __declspec(property(get = get_textInfo)) ::UnityEngine::TextCore::Text::TextInfo* textInfo;
 
-  /// @brief Method ATagOnPointerMove, addr 0x716d1e8, size 0x2dc, virtual false, abstract: false, final false
+  /// @brief Method ATagOnPointerMove, addr 0x715446c, size 0x2dc, virtual false, abstract: false, final false
   inline void ATagOnPointerMove(::UnityEngine::UIElements::PointerMoveEvent* pme);
 
-  /// @brief Method ATagOnPointerOut, addr 0x716d4c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ATagOnPointerOut, addr 0x7154748, size 0x8, virtual false, abstract: false, final false
   inline void ATagOnPointerOut(::UnityEngine::UIElements::PointerOutEvent* evt);
 
-  /// @brief Method ATagOnPointerOver, addr 0x716d1e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ATagOnPointerOver, addr 0x7154464, size 0x8, virtual false, abstract: false, final false
   inline void ATagOnPointerOver(::UnityEngine::UIElements::PointerOverEvent* _);
 
-  /// @brief Method ATagOnPointerUp, addr 0x716d008, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method ATagOnPointerUp, addr 0x715428c, size 0x1d8, virtual false, abstract: false, final false
   inline void ATagOnPointerUp(::UnityEngine::UIElements::PointerUpEvent* pue);
 
-  /// @brief Method AllocateATagCallbacks, addr 0x716ce94, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method AllocateATagCallbacks, addr 0x7154118, size 0x174, virtual false, abstract: false, final false
   inline void AllocateATagCallbacks();
 
-  /// @brief Method AllocateLinkCallbacks, addr 0x716cd20, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method AllocateLinkCallbacks, addr 0x7153fa4, size 0x174, virtual false, abstract: false, final false
   inline void AllocateLinkCallbacks();
 
-  /// @brief Method HandleATag, addr 0x715e664, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method HandleATag, addr 0x71458e8, size 0xf8, virtual false, abstract: false, final false
   inline void HandleATag();
 
-  /// @brief Method HandleLinkAndATagCallbacks, addr 0x715e854, size 0x3fc, virtual false, abstract: false, final false
+  /// @brief Method HandleLinkAndATagCallbacks, addr 0x7145ad8, size 0x3fc, virtual false, abstract: false, final false
   inline void HandleLinkAndATagCallbacks();
 
-  /// @brief Method HandleLinkTag, addr 0x715e75c, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method HandleLinkTag, addr 0x71459e0, size 0xf8, virtual false, abstract: false, final false
   inline void HandleLinkTag();
 
-  /// @brief Method HasAllocatedATagCallbacks, addr 0x716cd10, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method HasAllocatedATagCallbacks, addr 0x7153f94, size 0x10, virtual false, abstract: false, final false
   inline bool HasAllocatedATagCallbacks();
 
-  /// @brief Method HasAllocatedLinkCallbacks, addr 0x716cd00, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method HasAllocatedLinkCallbacks, addr 0x7153f84, size 0x10, virtual false, abstract: false, final false
   inline bool HasAllocatedLinkCallbacks();
 
-  /// @brief Method LinkTagOnPointerDown, addr 0x716d4cc, size 0x2d0, virtual false, abstract: false, final false
+  /// @brief Method LinkTagOnPointerDown, addr 0x7154750, size 0x2d0, virtual false, abstract: false, final false
   inline void LinkTagOnPointerDown(::UnityEngine::UIElements::PointerDownEvent* pde);
 
-  /// @brief Method LinkTagOnPointerMove, addr 0x716da6c, size 0x568, virtual false, abstract: false, final false
+  /// @brief Method LinkTagOnPointerMove, addr 0x7154cf0, size 0x568, virtual false, abstract: false, final false
   inline void LinkTagOnPointerMove(::UnityEngine::UIElements::PointerMoveEvent* pme);
 
-  /// @brief Method LinkTagOnPointerOut, addr 0x716dfd4, size 0x4cc, virtual false, abstract: false, final false
+  /// @brief Method LinkTagOnPointerOut, addr 0x7155258, size 0x4cc, virtual false, abstract: false, final false
   inline void LinkTagOnPointerOut(::UnityEngine::UIElements::PointerOutEvent* poe);
 
-  /// @brief Method LinkTagOnPointerUp, addr 0x716d79c, size 0x2d0, virtual false, abstract: false, final false
+  /// @brief Method LinkTagOnPointerUp, addr 0x7154a20, size 0x2d0, virtual false, abstract: false, final false
   inline void LinkTagOnPointerUp(::UnityEngine::UIElements::PointerUpEvent* pue);
 
   static inline ::UnityEngine::UIElements::TextEventHandler* New_ctor(::UnityEngine::UIElements::TextElement* textElement);
 
-  /// @brief Method OnDestroy, addr 0x715f858, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x7146adc, size 0x188, virtual false, abstract: false, final false
   inline void OnDestroy();
 
   constexpr int32_t const& __cordl_internal_get_currentLinkIDHash() const;
@@ -221,10 +221,10 @@ public:
 
   constexpr void __cordl_internal_set_m_TextElement(::UnityEngine::UIElements::TextElement* value);
 
-  /// @brief Method .ctor, addr 0x715e1e8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x714546c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::TextElement* textElement);
 
-  /// @brief Method get_textInfo, addr 0x716ccdc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_textInfo, addr 0x7153f60, size 0x24, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::TextInfo* get_textInfo();
 
 protected:

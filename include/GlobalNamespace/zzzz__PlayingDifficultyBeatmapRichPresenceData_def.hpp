@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlayingDifficultyBeatmapRichPresenceData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapKey_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PlayingDifficultyBeatmapRichPresenceData)
 namespace GlobalNamespace {
 struct BeatmapKey;
@@ -49,7 +49,7 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IRichPresenceData"
   constexpr operator ::GlobalNamespace::IRichPresenceData*() noexcept;
 
-  /// @brief Method GetDestinationLocalizedString, addr 0x5d53b9c, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method GetDestinationLocalizedString, addr 0x5d3b45c, size 0x190, virtual false, abstract: false, final false
   static inline ::StringW GetDestinationLocalizedString(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey, ::GlobalNamespace::BeatmapLevel* beatmapLevel);
 
   static inline ::GlobalNamespace::PlayingDifficultyBeatmapRichPresenceData* New_ctor(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey,
@@ -79,14 +79,14 @@ public:
 
   constexpr void __cordl_internal_set__localizedDescription(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5d53d2c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d3b5ec, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey, ::GlobalNamespace::BeatmapLevel* beatmapLevel);
 
   /// [CompilerGenerated]
-  /// @brief Method get_apiName, addr 0x5d53b6c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_apiName, addr 0x5d3b42c, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_apiName();
 
-  /// @brief Method get_localizedDescription, addr 0x5d53b74, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method get_localizedDescription, addr 0x5d3b434, size 0x28, virtual true, abstract: false, final true
   inline ::StringW get_localizedDescription();
 
   /// @brief Convert to "::GlobalNamespace::IRichPresenceData"

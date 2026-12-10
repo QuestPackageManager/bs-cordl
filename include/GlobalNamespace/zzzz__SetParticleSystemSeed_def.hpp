@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SetParticleSystemSeed.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -40,21 +40,21 @@ public:
   /// @brief Field _useRandom, offset 0x30, size 0x1
   __declspec(property(get = __cordl_internal_get__useRandom, put = __cordl_internal_set__useRandom)) bool _useRandom;
 
-  /// @brief Method ApplySeed, addr 0x5de4e58, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ApplySeed, addr 0x5dcbfc8, size 0x20, virtual false, abstract: false, final false
   inline void ApplySeed();
 
-  /// @brief Method GetSeed, addr 0x5de4f48, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method GetSeed, addr 0x5dcc0b8, size 0x50, virtual false, abstract: false, final false
   inline uint32_t GetSeed();
 
-  /// @brief Method HandleDeterminismSync, addr 0x5de4f98, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method HandleDeterminismSync, addr 0x5dcc108, size 0x20, virtual false, abstract: false, final false
   inline void HandleDeterminismSync(bool _);
 
   static inline ::GlobalNamespace::SetParticleSystemSeed* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5de4e78, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5dcbfe8, size 0xd0, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5de4ccc, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5dcbe3c, size 0x18c, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::GlobalNamespace::DeterminismConfig* const& __cordl_internal_get__determinismConfig() const;
@@ -81,7 +81,7 @@ public:
 
   constexpr void __cordl_internal_set__useRandom(bool value);
 
-  /// @brief Method .ctor, addr 0x5de4fb8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dcc128, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

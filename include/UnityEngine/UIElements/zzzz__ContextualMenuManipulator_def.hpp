@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ContextualMenuManipulator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__PointerManipulator_def.hpp"
@@ -40,42 +40,42 @@ public:
   /// @brief Field m_MenuBuilder, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_m_MenuBuilder, put = __cordl_internal_set_m_MenuBuilder)) ::System::Action_1<::UnityEngine::UIElements::ContextualMenuPopulateEvent*>* m_MenuBuilder;
 
-  /// @brief Method DoDisplayMenu, addr 0x70dfa4c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method DoDisplayMenu, addr 0x70c6cd0, size 0x40, virtual false, abstract: false, final false
   inline void DoDisplayMenu(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method IsOSXContextualMenuPlatform, addr 0x70df1ec, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method IsOSXContextualMenuPlatform, addr 0x70c6470, size 0x54, virtual false, abstract: false, final false
   inline bool IsOSXContextualMenuPlatform();
 
   static inline ::UnityEngine::UIElements::ContextualMenuManipulator* New_ctor(::System::Action_1<::UnityEngine::UIElements::ContextualMenuPopulateEvent*>* menuBuilder);
 
-  /// @brief Method OnContextualMenuEvent, addr 0x70dfb04, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method OnContextualMenuEvent, addr 0x70c6d88, size 0x1c, virtual false, abstract: false, final false
   inline void OnContextualMenuEvent(::UnityEngine::UIElements::ContextualMenuPopulateEvent* evt);
 
-  /// @brief Method OnKeyUpEvent, addr 0x70dfa8c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method OnKeyUpEvent, addr 0x70c6d10, size 0x78, virtual false, abstract: false, final false
   inline void OnKeyUpEvent(::UnityEngine::UIElements::KeyUpEvent* evt);
 
-  /// @brief Method OnPointerDownEventOSX, addr 0x70df964, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnPointerDownEventOSX, addr 0x70c6be8, size 0x4, virtual false, abstract: false, final false
   inline void OnPointerDownEventOSX(::UnityEngine::UIElements::IPointerEvent* evt);
 
-  /// @brief Method OnPointerMoveEvent, addr 0x70df998, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method OnPointerMoveEvent, addr 0x70c6c1c, size 0x48, virtual false, abstract: false, final false
   inline void OnPointerMoveEvent(::UnityEngine::UIElements::PointerMoveEvent* evt);
 
-  /// @brief Method OnPointerMoveEventOSX, addr 0x70df9e0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method OnPointerMoveEventOSX, addr 0x70c6c64, size 0x6c, virtual false, abstract: false, final false
   inline void OnPointerMoveEventOSX(::UnityEngine::UIElements::PointerMoveEvent* evt);
 
-  /// @brief Method OnPointerUpEvent, addr 0x70df8b0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnPointerUpEvent, addr 0x70c6b34, size 0x4, virtual false, abstract: false, final false
   inline void OnPointerUpEvent(::UnityEngine::UIElements::IPointerEvent* evt);
 
-  /// @brief Method OnPointerUpEventOSX, addr 0x70df968, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method OnPointerUpEventOSX, addr 0x70c6bec, size 0x30, virtual false, abstract: false, final false
   inline void OnPointerUpEventOSX(::UnityEngine::UIElements::IPointerEvent* evt);
 
-  /// @brief Method ProcessPointerEvent, addr 0x70df8b4, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method ProcessPointerEvent, addr 0x70c6b38, size 0xb0, virtual false, abstract: false, final false
   inline void ProcessPointerEvent(::UnityEngine::UIElements::IPointerEvent* evt);
 
-  /// @brief Method RegisterCallbacksOnTarget, addr 0x70df240, size 0x338, virtual true, abstract: false, final false
+  /// @brief Method RegisterCallbacksOnTarget, addr 0x70c64c4, size 0x338, virtual true, abstract: false, final false
   inline void RegisterCallbacksOnTarget();
 
-  /// @brief Method UnregisterCallbacksFromTarget, addr 0x70df578, size 0x338, virtual true, abstract: false, final false
+  /// @brief Method UnregisterCallbacksFromTarget, addr 0x70c67fc, size 0x338, virtual true, abstract: false, final false
   inline void UnregisterCallbacksFromTarget();
 
   constexpr ::System::Action_1<::UnityEngine::UIElements::ContextualMenuPopulateEvent*>* const& __cordl_internal_get_m_MenuBuilder() const;
@@ -84,7 +84,7 @@ public:
 
   constexpr void __cordl_internal_set_m_MenuBuilder(::System::Action_1<::UnityEngine::UIElements::ContextualMenuPopulateEvent*>* value);
 
-  /// @brief Method .ctor, addr 0x70df0ac, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70c6330, size 0x140, virtual false, abstract: false, final false
   inline void _ctor(::System::Action_1<::UnityEngine::UIElements::ContextualMenuPopulateEvent*>* menuBuilder);
 
 protected:

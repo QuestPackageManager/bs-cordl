@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/SubsystemsImplementation/SubsystemDescriptorStore.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__ISubsystemDescriptor_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SubsystemDescriptorStore)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -59,7 +59,7 @@ public:
   static inline void AddDescriptorSubset(::System::Collections::Generic::List_1<TBaseTypeInList>* copyFrom, ::System::Collections::Generic::List_1<TQueryType>* copyTo);
 
   /// [RequiredByNativeCode]
-  /// @brief Method ClearManagedDescriptors, addr 0x7055a80, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method ClearManagedDescriptors, addr 0x703cd04, size 0x190, virtual false, abstract: false, final false
   static inline void ClearManagedDescriptors();
 
   /// @brief Method GetSubsystemDescriptors, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -68,10 +68,10 @@ public:
   static inline void GetSubsystemDescriptors(::System::Collections::Generic::List_1<T>* descriptors);
 
   /// [RequiredByNativeCode]
-  /// @brief Method InitializeManagedDescriptor, addr 0x7055994, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method InitializeManagedDescriptor, addr 0x703cc18, size 0xec, virtual false, abstract: false, final false
   static inline void InitializeManagedDescriptor(::System::IntPtr ptr, ::UnityEngine::IntegratedSubsystemDescriptor* desc);
 
-  /// @brief Method RegisterDeprecatedDescriptor, addr 0x70550fc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method RegisterDeprecatedDescriptor, addr 0x703c380, size 0x80, virtual false, abstract: false, final false
   static inline void RegisterDeprecatedDescriptor(::UnityEngine::SubsystemDescriptor* descriptor);
 
   /// @brief Method RegisterDescriptor, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -79,10 +79,10 @@ public:
     requires(::cordl_internals::type_constraint<TDescriptor, TBaseTypeInList> && ::cordl_internals::type_constraint<TBaseTypeInList, ::UnityEngine::ISubsystemDescriptor*>)
   static inline void RegisterDescriptor(TDescriptor descriptor, ::System::Collections::Generic::List_1<TBaseTypeInList>* storeInList);
 
-  /// @brief Method ReportSingleSubsystemAnalytics, addr 0x7055c10, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method ReportSingleSubsystemAnalytics, addr 0x703ce94, size 0x14c, virtual false, abstract: false, final false
   static inline void ReportSingleSubsystemAnalytics(::StringW id);
 
-  /// @brief Method ReportSingleSubsystemAnalytics_Injected, addr 0x7055d5c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ReportSingleSubsystemAnalytics_Injected, addr 0x703cfe0, size 0x3c, virtual false, abstract: false, final false
   static inline void ReportSingleSubsystemAnalytics_Injected(::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> id);
 
   static inline ::System::Collections::Generic::List_1<::UnityEngine::SubsystemDescriptor*>* getStaticF_s_DeprecatedDescriptors();
@@ -112,7 +112,7 @@ public:
   SubsystemDescriptorStore(SubsystemDescriptorStore const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23412 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23328 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

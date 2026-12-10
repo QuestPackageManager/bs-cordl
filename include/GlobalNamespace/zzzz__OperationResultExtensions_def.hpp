@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OperationResultExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -24,16 +24,16 @@ class CORDL_TYPE OperationResultExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method IsError, addr 0x633532c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsError, addr 0x631c598, size 0x8, virtual false, abstract: false, final false
   static inline bool IsError(::GlobalNamespace::OVRSpatialAnchor_OperationResult res);
 
   /// [Extension]
-  /// @brief Method IsSuccess, addr 0x6335320, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method IsSuccess, addr 0x631c58c, size 0xc, virtual false, abstract: false, final false
   static inline bool IsSuccess(::GlobalNamespace::OVRSpatialAnchor_OperationResult res);
 
   /// [Extension]
   /// [Obsolete("There are no OperationResults that are considered warnings so this method will always return False.")]
-  /// @brief Method IsWarning, addr 0x6335334, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method IsWarning, addr 0x631c5a0, size 0xc, virtual false, abstract: false, final false
   static inline bool IsWarning(::GlobalNamespace::OVRSpatialAnchor_OperationResult res);
 
 protected:
@@ -51,7 +51,7 @@ public:
   OperationResultExtensions(OperationResultExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7853 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7851 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

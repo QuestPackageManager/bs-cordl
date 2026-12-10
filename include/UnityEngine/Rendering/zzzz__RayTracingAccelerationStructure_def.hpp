@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RayTracingAccelerationStructure.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -134,7 +134,7 @@ public:
   static ::UnityEngine::Rendering::RayTracingAccelerationStructure_RayTracingModeMask const Static;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10379 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10377 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -189,7 +189,7 @@ public:
   static ::UnityEngine::Rendering::RayTracingAccelerationStructure_ManagementMode const Manual;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10380 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10378 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -216,15 +216,15 @@ public:
 
   __declspec(property(put = set_relativeOrigin)) ::UnityEngine::Vector3 relativeOrigin;
 
-  /// @brief Method .ctor, addr 0x6fa57ac, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f8ca30, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method set_buildFlags, addr 0x6fa5798, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_buildFlags, addr 0x6f8ca1c, size 0x8, virtual false, abstract: false, final false
   inline void set_buildFlags(::UnityEngine::Rendering::RayTracingAccelerationStructureBuildFlags value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_relativeOrigin, addr 0x6fa57a0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_relativeOrigin, addr 0x6f8ca24, size 0xc, virtual false, abstract: false, final false
   inline void set_relativeOrigin(::UnityEngine::Vector3 value);
 
   // Ctor Parameters []
@@ -237,7 +237,7 @@ public:
                                                           ::UnityEngine::Vector3 _relativeOrigin_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10381 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10379 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -276,19 +276,19 @@ public:
 
   __declspec(property(put = set_enableCompaction)) bool enableCompaction;
 
-  /// @brief Method .ctor, addr 0x6fa5824, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f8caa8, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method set_buildFlagsDynamicGeometries, addr 0x6fa5814, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_buildFlagsDynamicGeometries, addr 0x6f8ca98, size 0x8, virtual false, abstract: false, final false
   inline void set_buildFlagsDynamicGeometries(::UnityEngine::Rendering::RayTracingAccelerationStructureBuildFlags value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_buildFlagsStaticGeometries, addr 0x6fa580c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_buildFlagsStaticGeometries, addr 0x6f8ca90, size 0x8, virtual false, abstract: false, final false
   inline void set_buildFlagsStaticGeometries(::UnityEngine::Rendering::RayTracingAccelerationStructureBuildFlags value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_enableCompaction, addr 0x6fa581c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_enableCompaction, addr 0x6f8caa0, size 0x8, virtual false, abstract: false, final false
   inline void set_enableCompaction(bool value);
 
   // Ctor Parameters []
@@ -308,7 +308,7 @@ public:
                                                      bool _enableCompaction_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10382 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10380 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -362,7 +362,7 @@ namespace UnityEngine::Rendering {
 class CORDL_TYPE RayTracingAccelerationStructure_BindingsMarshaller : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ConvertToNative, addr 0x6fa5840, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ConvertToNative, addr 0x6f8cac4, size 0x14, virtual false, abstract: false, final false
   static inline ::System::IntPtr ConvertToNative(::UnityEngine::Rendering::RayTracingAccelerationStructure* rayTracingAccelerationStructure);
 
 protected:
@@ -380,7 +380,7 @@ public:
   RayTracingAccelerationStructure_BindingsMarshaller(RayTracingAccelerationStructure_BindingsMarshaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10383 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10381 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -412,88 +412,88 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method AddInstance, addr 0x6fa4fe8, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method AddInstance, addr 0x6f8c26c, size 0x2b8, virtual false, abstract: false, final false
   inline int32_t AddInstance(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RayTracingMeshInstanceConfig const> config, ::UnityEngine::Matrix4x4 matrix,
                              /* [DefaultValue("null")] */ ::System::Nullable_1<::UnityEngine::Matrix4x4> prevMatrix, uint32_t id);
 
   /// [FreeFunction("RayTracingAccelerationStructure_Bindings::AddMeshInstance", HasExplicitThis = true)]
-  /// @brief Method AddMeshInstance, addr 0x6fa52a0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method AddMeshInstance, addr 0x6f8c524, size 0x80, virtual false, abstract: false, final false
   inline int32_t AddMeshInstance(::UnityEngine::Rendering::RayTracingMeshInstanceConfig config, ::UnityEngine::Matrix4x4 matrix, ::UnityEngine::Matrix4x4* prevMatrix, uint32_t id);
 
-  /// @brief Method AddMeshInstance_Injected, addr 0x6fa572c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method AddMeshInstance_Injected, addr 0x6f8c9b0, size 0x6c, virtual false, abstract: false, final false
   static inline int32_t AddMeshInstance_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Rendering::RayTracingMeshInstanceConfig const> config,
                                                  ::by_ref<::UnityEngine::Matrix4x4 const> matrix, ::UnityEngine::Matrix4x4* prevMatrix, uint32_t id);
 
   /// [FreeFunction(Name = "RayTracingAccelerationStructure_Bindings::ClearInstances", HasExplicitThis = true)]
-  /// @brief Method ClearInstances, addr 0x6fa54e8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method ClearInstances, addr 0x6f8c76c, size 0x50, virtual false, abstract: false, final false
   inline void ClearInstances();
 
-  /// @brief Method ClearInstances_Injected, addr 0x6fa5538, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ClearInstances_Injected, addr 0x6f8c7bc, size 0x3c, virtual false, abstract: false, final false
   static inline void ClearInstances_Injected(::System::IntPtr _unity_self);
 
   /// [FreeFunction("RayTracingAccelerationStructure_Bindings::Create")]
-  /// @brief Method Create, addr 0x6fa4fac, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6f8c230, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr Create(::UnityEngine::Rendering::RayTracingAccelerationStructure_Settings desc);
 
-  /// @brief Method Create_Injected, addr 0x6fa5574, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Create_Injected, addr 0x6f8c7f8, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr Create_Injected(::by_ref<::UnityEngine::Rendering::RayTracingAccelerationStructure_Settings const> desc);
 
   /// [FreeFunction("RayTracingAccelerationStructure_Bindings::Destroy")]
-  /// @brief Method Destroy, addr 0x6fa4f08, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method Destroy, addr 0x6f8c18c, size 0x48, virtual false, abstract: false, final false
   static inline void Destroy(::UnityEngine::Rendering::RayTracingAccelerationStructure* accelStruct);
 
-  /// @brief Method Destroy_Injected, addr 0x6fa55b0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Destroy_Injected, addr 0x6f8c834, size 0x3c, virtual false, abstract: false, final false
   static inline void Destroy_Injected(::System::IntPtr accelStruct);
 
-  /// @brief Method Dispose, addr 0x6fa4e70, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6f8c0f4, size 0x98, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x6fa4e18, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6f8c09c, size 0x58, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method Finalize, addr 0x6fa4e10, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x6f8c094, size 0x8, virtual true, abstract: false, final false
   inline void Finalize();
 
   static inline ::UnityEngine::Rendering::RayTracingAccelerationStructure* New_ctor(::UnityEngine::Rendering::RayTracingAccelerationStructure_Settings settings);
 
-  /// @brief Method RemoveInstance, addr 0x6fa5320, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method RemoveInstance, addr 0x6f8c5a4, size 0x4, virtual false, abstract: false, final false
   inline void RemoveInstance(int32_t handle);
 
   /// [FreeFunction(Name = "RayTracingAccelerationStructure_Bindings::RemoveInstance", HasExplicitThis = true)]
-  /// @brief Method RemoveInstance_InstanceID, addr 0x6fa5324, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method RemoveInstance_InstanceID, addr 0x6f8c5a8, size 0x58, virtual false, abstract: false, final false
   inline void RemoveInstance_InstanceID(int32_t instanceID);
 
-  /// @brief Method RemoveInstance_InstanceID_Injected, addr 0x6fa55ec, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method RemoveInstance_InstanceID_Injected, addr 0x6f8c870, size 0x44, virtual false, abstract: false, final false
   static inline void RemoveInstance_InstanceID_Injected(::System::IntPtr _unity_self, int32_t instanceID);
 
-  /// @brief Method UpdateInstanceID, addr 0x6fa5410, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method UpdateInstanceID, addr 0x6f8c694, size 0x4, virtual false, abstract: false, final false
   inline void UpdateInstanceID(int32_t handle, uint32_t instanceID);
 
   /// [FreeFunction(Name = "RayTracingAccelerationStructure_Bindings::UpdateInstanceID", HasExplicitThis = true)]
-  /// @brief Method UpdateInstanceID_Handle, addr 0x6fa5414, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method UpdateInstanceID_Handle, addr 0x6f8c698, size 0x68, virtual false, abstract: false, final false
   inline void UpdateInstanceID_Handle(int32_t handle, uint32_t id);
 
-  /// @brief Method UpdateInstanceID_Handle_Injected, addr 0x6fa56d8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method UpdateInstanceID_Handle_Injected, addr 0x6f8c95c, size 0x54, virtual false, abstract: false, final false
   static inline void UpdateInstanceID_Handle_Injected(::System::IntPtr _unity_self, int32_t handle, uint32_t id);
 
-  /// @brief Method UpdateInstanceMask, addr 0x6fa547c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method UpdateInstanceMask, addr 0x6f8c700, size 0x4, virtual false, abstract: false, final false
   inline void UpdateInstanceMask(int32_t handle, uint32_t mask);
 
   /// [FreeFunction(Name = "RayTracingAccelerationStructure_Bindings::UpdateInstanceMask", HasExplicitThis = true)]
-  /// @brief Method UpdateInstanceMask_Handle, addr 0x6fa5480, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method UpdateInstanceMask_Handle, addr 0x6f8c704, size 0x68, virtual false, abstract: false, final false
   inline void UpdateInstanceMask_Handle(int32_t handle, uint32_t mask);
 
-  /// @brief Method UpdateInstanceMask_Handle_Injected, addr 0x6fa5684, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method UpdateInstanceMask_Handle_Injected, addr 0x6f8c908, size 0x54, virtual false, abstract: false, final false
   static inline void UpdateInstanceMask_Handle_Injected(::System::IntPtr _unity_self, int32_t handle, uint32_t mask);
 
-  /// @brief Method UpdateInstanceTransform, addr 0x6fa537c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method UpdateInstanceTransform, addr 0x6f8c600, size 0x2c, virtual false, abstract: false, final false
   inline void UpdateInstanceTransform(int32_t handle, ::UnityEngine::Matrix4x4 matrix);
 
   /// [FreeFunction(Name = "RayTracingAccelerationStructure_Bindings::UpdateInstanceTransform", HasExplicitThis = true)]
-  /// @brief Method UpdateInstanceTransform_Handle, addr 0x6fa53a8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method UpdateInstanceTransform_Handle, addr 0x6f8c62c, size 0x68, virtual false, abstract: false, final false
   inline void UpdateInstanceTransform_Handle(int32_t handle, ::UnityEngine::Matrix4x4 matrix);
 
-  /// @brief Method UpdateInstanceTransform_Handle_Injected, addr 0x6fa5630, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method UpdateInstanceTransform_Handle_Injected, addr 0x6f8c8b4, size 0x54, virtual false, abstract: false, final false
   static inline void UpdateInstanceTransform_Handle_Injected(::System::IntPtr _unity_self, int32_t handle, ::by_ref<::UnityEngine::Matrix4x4 const> matrix);
 
   constexpr ::System::IntPtr const& __cordl_internal_get_m_Ptr() const;
@@ -502,7 +502,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Ptr(::System::IntPtr value);
 
-  /// @brief Method .ctor, addr 0x6fa4f50, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f8c1d4, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RayTracingAccelerationStructure_Settings settings);
 
   /// @brief Convert to "::System::IDisposable"
@@ -523,7 +523,7 @@ public:
   RayTracingAccelerationStructure(RayTracingAccelerationStructure const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10384 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10382 };
 
   /// @brief Field m_Ptr, offset: 0x10, size: 0x8, def value: None
   ::System::IntPtr ___m_Ptr;

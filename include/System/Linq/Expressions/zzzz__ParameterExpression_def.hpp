@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/ParameterExpression.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__Expression_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ParameterExpression)
 namespace System::Linq::Expressions {
 struct ExpressionType;
@@ -44,13 +44,13 @@ public:
   /// @brief Field <Name>k__BackingField, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__Name_k__BackingField, put = __cordl_internal_set__Name_k__BackingField)) ::StringW _Name_k__BackingField;
 
-  /// @brief Method Accept, addr 0x63e268c, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method Accept, addr 0x63c9904, size 0x28, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* Accept(::System::Linq::Expressions::ExpressionVisitor* visitor);
 
-  /// @brief Method GetIsByRef, addr 0x63e2684, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetIsByRef, addr 0x63c98fc, size 0x8, virtual true, abstract: false, final false
   inline bool GetIsByRef();
 
-  /// @brief Method Make, addr 0x63e2090, size 0x564, virtual false, abstract: false, final false
+  /// @brief Method Make, addr 0x63c9308, size 0x564, virtual false, abstract: false, final false
   static inline ::System::Linq::Expressions::ParameterExpression* Make(::System::Type* type, ::StringW name, bool isByRef);
 
   static inline ::System::Linq::Expressions::ParameterExpression* New_ctor(::StringW name);
@@ -61,20 +61,20 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x63e202c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63c92a4, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
-  /// @brief Method get_IsByRef, addr 0x63db980, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_IsByRef, addr 0x63c2bf8, size 0xc, virtual false, abstract: false, final false
   inline bool get_IsByRef();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x63e267c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x63c98f4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_NodeType, addr 0x63e2674, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_NodeType, addr 0x63c98ec, size 0x8, virtual true, abstract: false, final true
   inline ::System::Linq::Expressions::ExpressionType get_NodeType();
 
-  /// @brief Method get_Type, addr 0x63e2644, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method get_Type, addr 0x63c98bc, size 0x30, virtual true, abstract: false, final false
   inline ::System::Type* get_Type();
 
 protected:
@@ -92,7 +92,7 @@ public:
   ParameterExpression(ParameterExpression const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16782 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16780 };
 
   /// [CompilerGenerated]
   /// @brief Field <Name>k__BackingField, offset: 0x10, size: 0x8, def value: None

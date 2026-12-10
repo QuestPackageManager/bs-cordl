@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/NativeRenderPassCompiler/CompilerContextData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -38,16 +38,16 @@ public:
   /// @brief [IsReadOnly]
   __declspec(property(get = get_Current)) ::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::PassData Current;
 
-  /// @brief Method GetEnumerator, addr 0x6c58314, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x6c3f58c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::CompilerContextData_PassIterator GetEnumerator();
 
-  /// @brief Method MoveNext, addr 0x6c583a0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method MoveNext, addr 0x6c3f618, size 0x84, virtual false, abstract: false, final false
   inline bool MoveNext();
 
-  /// @brief Method .ctor, addr 0x6c581b0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c3f428, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(Il2CppObject* ctx);
 
-  /// @brief Method get_Current, addr 0x6c58320, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_Current, addr 0x6c3f598, size 0x80, virtual false, abstract: false, final false
   inline ::by_ref<::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::PassData> get_Current();
 
   // Ctor Parameters []
@@ -59,7 +59,7 @@ public:
   constexpr CompilerContextData_PassIterator(Il2CppObject* m_Ctx, int32_t m_Index) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9403 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9401 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -92,16 +92,16 @@ public:
   /// @brief [IsReadOnly]
   __declspec(property(get = get_Current)) ::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::NativePassData Current;
 
-  /// @brief Method GetEnumerator, addr 0x6c58590, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x6c3f808, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::CompilerContextData_NativePassIterator GetEnumerator();
 
-  /// @brief Method MoveNext, addr 0x6c5861c, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method MoveNext, addr 0x6c3f894, size 0x100, virtual false, abstract: false, final false
   inline bool MoveNext();
 
-  /// @brief Method .ctor, addr 0x6c5842c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c3f6a4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(Il2CppObject* ctx);
 
-  /// @brief Method get_Current, addr 0x6c5859c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_Current, addr 0x6c3f814, size 0x80, virtual false, abstract: false, final false
   inline ::by_ref<::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::NativePassData> get_Current();
 
   // Ctor Parameters []
@@ -113,7 +113,7 @@ public:
   constexpr CompilerContextData_NativePassIterator(Il2CppObject* m_Ctx, int32_t m_Index) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9404 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9402 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

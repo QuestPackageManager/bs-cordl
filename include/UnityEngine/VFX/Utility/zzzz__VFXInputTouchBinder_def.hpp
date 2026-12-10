@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/Utility/VFXInputTouchBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/VFX/Utility/zzzz__VFXBinderBase_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(VFXInputTouchBinder)
@@ -59,10 +59,10 @@ public:
 
   static inline ::UnityEngine::VFX::Utility::VFXInputTouchBinder___c* New_ctor();
 
-  /// @brief Method <GetTouchCount>b__20_0, addr 0x6e606c8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <GetTouchCount>b__20_0, addr 0x6e47940, size 0x10, virtual false, abstract: false, final false
   inline bool _GetTouchCount_b__20_0(::UnityEngine::InputSystem::Controls::TouchControl* t);
 
-  /// @brief Method .ctor, addr 0x6e606c4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e4793c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::VFX::Utility::VFXInputTouchBinder___c* getStaticF___9();
@@ -88,7 +88,7 @@ public:
   VFXInputTouchBinder___c(VFXInputTouchBinder___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20322 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20320 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -140,21 +140,21 @@ public:
   /// @brief Field m_VelocityParameter, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get_m_VelocityParameter, put = __cordl_internal_set_m_VelocityParameter)) ::UnityEngine::VFX::Utility::ExposedProperty* m_VelocityParameter;
 
-  /// @brief Method GetTouchCount, addr 0x6e5ffe4, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method GetTouchCount, addr 0x6e4725c, size 0x218, virtual false, abstract: false, final false
   inline int32_t GetTouchCount();
 
-  /// @brief Method GetTouchPosition, addr 0x6e601fc, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method GetTouchPosition, addr 0x6e47474, size 0x22c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 GetTouchPosition(int32_t touchIndex);
 
-  /// @brief Method IsValid, addr 0x6e5fcb8, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method IsValid, addr 0x6e46f30, size 0xf0, virtual true, abstract: false, final false
   inline bool IsValid(::UnityEngine::VFX::VisualEffect* component);
 
   static inline ::UnityEngine::VFX::Utility::VFXInputTouchBinder* New_ctor();
 
-  /// @brief Method ToString, addr 0x6e60428, size 0x128, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6e476a0, size 0x128, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method UpdateBinding, addr 0x6e5fda8, size 0x23c, virtual true, abstract: false, final false
+  /// @brief Method UpdateBinding, addr 0x6e47020, size 0x23c, virtual true, abstract: false, final false
   inline void UpdateBinding(::UnityEngine::VFX::VisualEffect* component);
 
   constexpr float_t const& __cordl_internal_get_Distance() const;
@@ -211,25 +211,25 @@ public:
 
   constexpr void __cordl_internal_set_m_VelocityParameter(::UnityEngine::VFX::Utility::ExposedProperty* value);
 
-  /// @brief Method .ctor, addr 0x6e60550, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e477c8, size 0x120, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Parameter, addr 0x6e5fc50, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Parameter, addr 0x6e46ec8, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_Parameter();
 
-  /// @brief Method get_TouchEnabledProperty, addr 0x6e5fc1c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_TouchEnabledProperty, addr 0x6e46e94, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_TouchEnabledProperty();
 
-  /// @brief Method get_VelocityParameter, addr 0x6e5fc84, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_VelocityParameter, addr 0x6e46efc, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_VelocityParameter();
 
-  /// @brief Method set_Parameter, addr 0x6e5fc68, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_Parameter, addr 0x6e46ee0, size 0x1c, virtual false, abstract: false, final false
   inline void set_Parameter(::StringW value);
 
-  /// @brief Method set_TouchEnabledProperty, addr 0x6e5fc34, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_TouchEnabledProperty, addr 0x6e46eac, size 0x1c, virtual false, abstract: false, final false
   inline void set_TouchEnabledProperty(::StringW value);
 
-  /// @brief Method set_VelocityParameter, addr 0x6e5fc9c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_VelocityParameter, addr 0x6e46f14, size 0x1c, virtual false, abstract: false, final false
   inline void set_VelocityParameter(::StringW value);
 
 protected:
@@ -247,7 +247,7 @@ public:
   VFXInputTouchBinder(VFXInputTouchBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20323 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20321 };
 
   /// [VFXPropertyBinding(new[] { "System.Boolean" })]
   /// [SerializeField]

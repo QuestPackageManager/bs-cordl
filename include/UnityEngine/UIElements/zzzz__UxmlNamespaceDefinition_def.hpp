@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UxmlNamespaceDefinition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(UxmlNamespaceDefinition)
@@ -34,25 +34,25 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::UIElements::UxmlNamespaceDefinition>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::UIElements::UxmlNamespaceDefinition>*();
 
-  /// @brief Method Equals, addr 0x7184c04, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x716be88, size 0x94, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7184b8c, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x716be10, size 0x78, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::UxmlNamespaceDefinition other);
 
-  /// @brief Method GetHashCode, addr 0x7184c98, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x716bf1c, size 0x7c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::UnityEngine::UIElements::UxmlNamespaceDefinition getStaticF__Empty_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Empty, addr 0x7184aa4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Empty, addr 0x716bd28, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::UxmlNamespaceDefinition get_Empty();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::UxmlNamespaceDefinition>"
   constexpr ::System::IEquatable_1<::UnityEngine::UIElements::UxmlNamespaceDefinition>* i___System__IEquatable_1___UnityEngine__UIElements__UxmlNamespaceDefinition_();
 
-  /// @brief Method op_Equality, addr 0x7184b00, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x716bd84, size 0x8c, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::UIElements::UxmlNamespaceDefinition lhs, ::UnityEngine::UIElements::UxmlNamespaceDefinition rhs);
 
   static inline void setStaticF__Empty_k__BackingField(::UnityEngine::UIElements::UxmlNamespaceDefinition value);

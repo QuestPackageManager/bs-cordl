@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::Rendering::PipelineHelpURLAttribute::*)()>(&::UnityEngine::Rendering::PipelineHelpURLAttribute::get_pipelineName)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6be05d4;
+  constexpr static std::size_t addrs = 0x6bc784c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::PipelineHelpURLAttribute*>(), { "get_pipelineName", {}, {} })));
@@ -19,7 +19,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::Rendering::PipelineHelpURLAttribute::*)()>(&::UnityEngine::Rendering::PipelineHelpURLAttribute::get_pageName)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6be05dc;
+  constexpr static std::size_t addrs = 0x6bc7854;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::PipelineHelpURLAttribute*>(), { "get_pageName", {}, {} })));
@@ -31,7 +31,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::Rendering::PipelineHelpURLAttribute::*)()>(&::UnityEngine::Rendering::PipelineHelpURLAttribute::get_pageHash)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6be05e4;
+  constexpr static std::size_t addrs = 0x6bc785c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::PipelineHelpURLAttribute*>(), { "get_pageHash", {}, {} })));
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::PipelineHelpURLAttribute::*)(::StringW, ::StringW, ::StringW)>(
     &::UnityEngine::Rendering::PipelineHelpURLAttribute::_ctor)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x6be05ec;
+  constexpr static std::size_t addrs = 0x6bc7864;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -58,7 +58,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::Rendering::PipelineHelpURLAttribute::*)()>(&::UnityEngine::Rendering::PipelineHelpURLAttribute::get_URL)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6be0660;
+  constexpr static std::size_t addrs = 0x6bc78d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

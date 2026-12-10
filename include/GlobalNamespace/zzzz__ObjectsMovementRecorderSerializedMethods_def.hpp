@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ObjectsMovementRecorderSerializedMethods.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ObjectsMovementRecorderSerializedMethods)
 namespace GlobalNamespace {
 struct ObjectsMovementRecorder_CameraView;
@@ -31,27 +31,27 @@ class CORDL_TYPE ObjectsMovementRecorderSerializedMethods : public ::System::Obj
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method CameraViewFromSerializedName, addr 0x5d3badc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method CameraViewFromSerializedName, addr 0x5d2339c, size 0x9c, virtual false, abstract: false, final false
   static inline bool CameraViewFromSerializedName(::StringW name, ::by_ref<::GlobalNamespace::ObjectsMovementRecorder_CameraView> cameraView);
 
   /// [Extension]
-  /// @brief Method ModeFromSerializedName, addr 0x5d3b998, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method ModeFromSerializedName, addr 0x5d23258, size 0xcc, virtual false, abstract: false, final false
   static inline bool ModeFromSerializedName(::StringW name, ::by_ref<::GlobalNamespace::ObjectsMovementRecorder_Mode> mode);
 
   /// [Extension]
-  /// @brief Method PlaybackScreenshotTypeFromSerializedName, addr 0x5d3bbf0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method PlaybackScreenshotTypeFromSerializedName, addr 0x5d234b0, size 0xa4, virtual false, abstract: false, final false
   static inline bool PlaybackScreenshotTypeFromSerializedName(::StringW name, ::by_ref<::GlobalNamespace::PlaybackScreenshot_PlaybackRenderer_Type> type);
 
   /// [Extension]
-  /// @brief Method SerializedName, addr 0x5d3ba64, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SerializedName, addr 0x5d23324, size 0x78, virtual false, abstract: false, final false
   static inline ::StringW SerializedName(::GlobalNamespace::ObjectsMovementRecorder_CameraView cameraView);
 
   /// [Extension]
-  /// @brief Method SerializedName, addr 0x5d3b90c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method SerializedName, addr 0x5d231cc, size 0x8c, virtual false, abstract: false, final false
   static inline ::StringW SerializedName(::GlobalNamespace::ObjectsMovementRecorder_Mode mode);
 
   /// [Extension]
-  /// @brief Method SerializedName, addr 0x5d3bb78, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SerializedName, addr 0x5d23438, size 0x78, virtual false, abstract: false, final false
   static inline ::StringW SerializedName(::GlobalNamespace::PlaybackScreenshot_PlaybackRenderer_Type type);
 
 protected:

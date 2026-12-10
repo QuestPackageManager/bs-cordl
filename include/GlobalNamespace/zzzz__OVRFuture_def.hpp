@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRFuture.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRPlugin_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__YieldAwaitable_def.hpp"
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(OVRFuture)
@@ -50,11 +50,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x6348124, size 0x274, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x632f390, size 0x274, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x6348398, size 0x3c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x632f604, size 0x3c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -72,7 +72,7 @@ public:
                                  ::System::Threading::CancellationToken cancellationToken, ::System::Runtime::CompilerServices::YieldAwaitable_YieldAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7950 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7948 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -118,15 +118,15 @@ public:
   using _When_d__0 = ::GlobalNamespace::OVRFuture__When_d__0;
 
   /// [AsyncStateMachine(typeof(OVRFuture::<When>d__0))]
-  /// @brief Method When, addr 0x6347d88, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method When, addr 0x632eff4, size 0xc4, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRTask_1<::GlobalNamespace::OVRPlugin_Result> When(uint64_t future, ::System::Threading::CancellationToken cancellationToken);
 
   /// [CompilerGenerated]
-  /// @brief Method <When>g__CheckCancellationAndThrow|0_1, addr 0x6347f58, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method <When>g__CheckCancellationAndThrow|0_1, addr 0x632f1c4, size 0x1cc, virtual false, abstract: false, final false
   static inline void _When_g__CheckCancellationAndThrow_0_1(uint64_t futureToCancel, ::System::Threading::CancellationToken token);
 
   /// [CompilerGenerated]
-  /// @brief Method <When>g__LogIfNotSuccess|0_0, addr 0x6347e4c, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method <When>g__LogIfNotSuccess|0_0, addr 0x632f0b8, size 0x10c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRPlugin_Result _When_g__LogIfNotSuccess_0_0(::GlobalNamespace::OVRPlugin_Result value, ::StringW msg);
 
 protected:
@@ -144,7 +144,7 @@ public:
   OVRFuture(OVRFuture const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7951 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7949 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

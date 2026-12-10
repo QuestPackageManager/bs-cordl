@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_DefaultControls.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__Component_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -63,7 +63,7 @@ public:
                                           ::UnityW<::UnityEngine::Sprite> mask) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16159 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16157 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -138,37 +138,37 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::Component*>)
   static inline T AddComponent(::UnityEngine::GameObject* go);
 
-  /// @brief Method CreateButton, addr 0x6d8fbc0, size 0x328, virtual false, abstract: false, final false
+  /// @brief Method CreateButton, addr 0x6d76e38, size 0x328, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::GameObject> CreateButton(::TMPro::TMP_DefaultControls_Resources resources);
 
-  /// @brief Method CreateDropdown, addr 0x6d90764, size 0xe84, virtual false, abstract: false, final false
+  /// @brief Method CreateDropdown, addr 0x6d779dc, size 0xe84, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::GameObject> CreateDropdown(::TMPro::TMP_DefaultControls_Resources resources);
 
-  /// @brief Method CreateInputField, addr 0x6d8ff8c, size 0x7d8, virtual false, abstract: false, final false
+  /// @brief Method CreateInputField, addr 0x6d77204, size 0x7d8, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::GameObject> CreateInputField(::TMPro::TMP_DefaultControls_Resources resources);
 
-  /// @brief Method CreateScrollbar, addr 0x6d8f8d0, size 0x2f0, virtual false, abstract: false, final false
+  /// @brief Method CreateScrollbar, addr 0x6d76b48, size 0x2f0, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::GameObject> CreateScrollbar(::TMPro::TMP_DefaultControls_Resources resources);
 
-  /// @brief Method CreateText, addr 0x6d8fee8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method CreateText, addr 0x6d77160, size 0xa4, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::GameObject> CreateText(::TMPro::TMP_DefaultControls_Resources resources);
 
-  /// @brief Method CreateUIElementRoot, addr 0x6d8f474, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method CreateUIElementRoot, addr 0x6d766ec, size 0xb0, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::GameObject> CreateUIElementRoot(::StringW name, ::UnityEngine::Vector2 size);
 
-  /// @brief Method CreateUIObject, addr 0x6d8f524, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method CreateUIObject, addr 0x6d7679c, size 0xcc, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::GameObject> CreateUIObject(::StringW name, ::UnityEngine::GameObject* parent);
 
-  /// @brief Method SetDefaultColorTransitionValues, addr 0x6d8f784, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method SetDefaultColorTransitionValues, addr 0x6d769fc, size 0x64, virtual false, abstract: false, final false
   static inline void SetDefaultColorTransitionValues(::UnityEngine::UI::Selectable* slider);
 
-  /// @brief Method SetDefaultTextValues, addr 0x6d8f6f8, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method SetDefaultTextValues, addr 0x6d76970, size 0x8c, virtual false, abstract: false, final false
   static inline void SetDefaultTextValues(::TMPro::TMP_Text* lbl);
 
-  /// @brief Method SetLayerRecursively, addr 0x6d8f7e8, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method SetLayerRecursively, addr 0x6d76a60, size 0xe8, virtual false, abstract: false, final false
   static inline void SetLayerRecursively(::UnityEngine::GameObject* go, int32_t layer);
 
-  /// @brief Method SetParentAndAlign, addr 0x6d8f5f0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method SetParentAndAlign, addr 0x6d76868, size 0x108, virtual false, abstract: false, final false
   static inline void SetParentAndAlign(::UnityEngine::GameObject* child, ::UnityEngine::GameObject* parent);
 
   static inline ::UnityEngine::Color getStaticF_s_DefaultSelectableColor();
@@ -206,7 +206,7 @@ public:
   TMP_DefaultControls(TMP_DefaultControls const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16160 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16158 };
 
   /// @brief Field kThickHeight offset 0xffffffff size 0x4
   static constexpr float_t kThickHeight{ static_cast<float_t>(30.0f) };

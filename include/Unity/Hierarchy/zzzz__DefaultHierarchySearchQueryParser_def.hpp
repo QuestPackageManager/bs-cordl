@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Hierarchy/DefaultHierarchySearchQueryParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -33,7 +33,7 @@ public:
 
   static inline ::Unity::Hierarchy::DefaultHierarchySearchQueryParser* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6fd3c7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fbaf00, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Text::RegularExpressions::Regex* getStaticF_s_Filter();
@@ -58,7 +58,7 @@ public:
   DefaultHierarchySearchQueryParser(DefaultHierarchySearchQueryParser const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22689 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22605 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

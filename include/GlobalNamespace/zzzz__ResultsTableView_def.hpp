@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ResultsTableView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ResultsTableView)
@@ -56,18 +56,18 @@ public:
   /// @brief Convert operator to "::HMUI::TableView_IDataSource"
   constexpr operator ::HMUI::TableView_IDataSource*() noexcept;
 
-  /// @brief Method CellForIdx, addr 0x5dc50d0, size 0x1e4, virtual true, abstract: false, final true
+  /// @brief Method CellForIdx, addr 0x5dac240, size 0x1e4, virtual true, abstract: false, final true
   inline ::UnityW<::HMUI::TableCell> CellForIdx(::HMUI::TableView* tableView, int32_t idx);
 
-  /// @brief Method CellSize, addr 0x5dc5024, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method CellSize, addr 0x5dac194, size 0x8, virtual true, abstract: false, final true
   inline float_t CellSize(int32_t idx);
 
   static inline ::GlobalNamespace::ResultsTableView* New_ctor();
 
-  /// @brief Method NumberOfCells, addr 0x5dc502c, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method NumberOfCells, addr 0x5dac19c, size 0xa4, virtual true, abstract: false, final true
   inline int32_t NumberOfCells();
 
-  /// @brief Method SetData, addr 0x5db9468, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x5da05d4, size 0x30, virtual false, abstract: false, final false
   inline void SetData(::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::MultiplayerPlayerResultsData*>* dataList);
 
   constexpr ::UnityW<::GlobalNamespace::ResultsTableCell> const& __cordl_internal_get__cellPrefab() const;
@@ -94,7 +94,7 @@ public:
 
   constexpr void __cordl_internal_set__tableView(::UnityW<::HMUI::TableView> value);
 
-  /// @brief Method .ctor, addr 0x5dc52b4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dac424, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::HMUI::TableView_IDataSource"
@@ -115,7 +115,7 @@ public:
   ResultsTableView(ResultsTableView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7145 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7143 };
 
   /// @brief Field kCellIdentifier offset 0xffffffff size 0x8
   static constexpr ::ConstString kCellIdentifier{ u"Cell" };

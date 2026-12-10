@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/VisualEffectControlTrackController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -167,7 +167,7 @@ public:
   static ::UnityEngine::VFX::Event_VisualEffectControlTrackController_ClipType const None;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20288 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20286 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -203,7 +203,7 @@ public:
                                                      ::UnityEngine::VFX::Event_VisualEffectControlTrackController_ClipType clipType) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20289 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20287 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -254,7 +254,7 @@ public:
   constexpr VisualEffectControlTrackController_Clip(int32_t enter, int32_t exit) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20290 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20288 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -299,7 +299,7 @@ public:
                                                      ::ArrayW<::UnityEngine::VFX::VisualEffectControlTrackController_Clip> clips) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20291 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20289 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -380,12 +380,12 @@ public:
   /// @brief Convert operator to "::System::Collections::Generic::IComparer_1<::UnityEngine::VFX::VisualEffectControlPlayableBehaviour*>"
   constexpr operator ::System::Collections::Generic::IComparer_1<::UnityEngine::VFX::VisualEffectControlPlayableBehaviour*>*() noexcept;
 
-  /// @brief Method Compare, addr 0x6e5244c, size 0x74, virtual true, abstract: false, final true
+  /// @brief Method Compare, addr 0x6e396c4, size 0x74, virtual true, abstract: false, final true
   inline int32_t Compare(::UnityEngine::VFX::VisualEffectControlPlayableBehaviour* x, ::UnityEngine::VFX::VisualEffectControlPlayableBehaviour* y);
 
   static inline ::UnityEngine::VFX::VisualEffectControlTrackController_VisualEffectControlPlayableBehaviourComparer* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6e522c4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e3953c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::Collections::Generic::IComparer_1<::UnityEngine::VFX::VisualEffectControlPlayableBehaviour*>"
@@ -407,7 +407,7 @@ public:
   VisualEffectControlTrackController_VisualEffectControlPlayableBehaviourComparer(VisualEffectControlTrackController_VisualEffectControlPlayableBehaviourComparer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20292 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20290 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -435,14 +435,14 @@ public:
 
   static inline ::UnityEngine::VFX::VisualEffectControlTrackController___c* New_ctor();
 
-  /// @brief Method <Init>b__24_0, addr 0x6e5257c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <Init>b__24_0, addr 0x6e397f4, size 0x64, virtual false, abstract: false, final false
   inline int32_t _Init_b__24_0(::UnityEngine::VFX::VisualEffectControlTrackController_Event x, ::UnityEngine::VFX::VisualEffectControlTrackController_Event y);
 
-  /// @brief Method <Init>b__24_1, addr 0x6e52518, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <Init>b__24_1, addr 0x6e39790, size 0x64, virtual false, abstract: false, final false
   inline int32_t _Init_b__24_1(/* [TupleElementNames(new[] { "evt", "sourceIndex" })] */ ::System::ValueTuple_2<::UnityEngine::VFX::VisualEffectControlTrackController_Event, int32_t> x,
                                /* [TupleElementNames(new[] { "evt", "sourceIndex" })] */ ::System::ValueTuple_2<::UnityEngine::VFX::VisualEffectControlTrackController_Event, int32_t> y);
 
-  /// @brief Method .ctor, addr 0x6e52514, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e3978c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::VFX::VisualEffectControlTrackController___c* getStaticF___9();
@@ -472,7 +472,7 @@ public:
   VisualEffectControlTrackController___c(VisualEffectControlTrackController___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20293 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20291 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -533,35 +533,35 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6e525fc, size 0x388, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6e39874, size 0x388, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::VFX::VisualEffectControlTrackController__ComputeRuntimeEvent_d__21* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<UnityEngine.VFX.VisualEffectControlTrackController.Event>.GetEnumerator, addr 0x6e52ae4, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<UnityEngine.VFX.VisualEffectControlTrackController.Event>.GetEnumerator, addr 0x6e39d5c, size 0xa0, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::UnityEngine::VFX::VisualEffectControlTrackController_Event>*
   System_Collections_Generic_IEnumerable_UnityEngine_VFX_VisualEffectControlTrackController_Event__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<UnityEngine.VFX.VisualEffectControlTrackController.Event>.get_Current, addr 0x6e52a38, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<UnityEngine.VFX.VisualEffectControlTrackController.Event>.get_Current, addr 0x6e39cb0, size 0x10, virtual true, abstract: false, final true
   inline ::UnityEngine::VFX::VisualEffectControlTrackController_Event System_Collections_Generic_IEnumerator_UnityEngine_VFX_VisualEffectControlTrackController_Event__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6e52b84, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6e39dfc, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6e52a48, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6e39cc0, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6e52a80, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6e39cf8, size 0x64, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x6e525e0, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x6e39858, size 0x1c, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -612,11 +612,11 @@ public:
 
   constexpr void __cordl_internal_set_vfx(::UnityW<::UnityEngine::VFX::VisualEffect> value);
 
-  /// @brief Method <>m__Finally1, addr 0x6e52984, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally1, addr 0x6e39bfc, size 0xb4, virtual false, abstract: false, final false
   inline void __m__Finally1();
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x6e5100c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e38284, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::UnityEngine::VFX::VisualEffectControlTrackController_Event>"
@@ -651,7 +651,7 @@ public:
   VisualEffectControlTrackController__ComputeRuntimeEvent_d__21(VisualEffectControlTrackController__ComputeRuntimeEvent_d__21 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20294 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20292 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -745,45 +745,45 @@ public:
   /// @brief Field m_Target, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Target, put = __cordl_internal_set_m_Target)) ::UnityW<::UnityEngine::VFX::VisualEffect> m_Target;
 
-  /// @brief Method ComputeAttribute, addr 0x6e50ef0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method ComputeAttribute, addr 0x6e38168, size 0xa0, virtual false, abstract: false, final false
   static inline ::UnityEngine::VFX::VFXEventAttribute* ComputeAttribute(::UnityEngine::VFX::VisualEffect* vfx, ::UnityEngine::VFX::EventAttributes attributes);
 
   /// [IteratorStateMachine(typeof(UnityEngine.VFX.VisualEffectControlTrackController::<ComputeRuntimeEvent>d__21))]
-  /// @brief Method ComputeRuntimeEvent, addr 0x6e50f90, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method ComputeRuntimeEvent, addr 0x6e38208, size 0x7c, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::UnityEngine::VFX::VisualEffectControlTrackController_Event>*
   ComputeRuntimeEvent(::UnityEngine::VFX::VisualEffectControlPlayableBehaviour* behavior, ::UnityEngine::VFX::VisualEffect* vfx);
 
-  /// @brief Method GetEventsIndex, addr 0x6e50d38, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method GetEventsIndex, addr 0x6e37fb0, size 0x13c, virtual false, abstract: false, final false
   static inline void GetEventsIndex(::UnityEngine::VFX::VisualEffectControlTrackController_Chunk chunk, double_t minTime, double_t maxTime, int32_t lastIndex,
                                     ::System::Collections::Generic::List_1<int32_t>* eventListIndex);
 
-  /// @brief Method Init, addr 0x6e5102c, size 0x1298, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6e382a4, size 0x1298, virtual false, abstract: false, final false
   inline void Init(::UnityEngine::Playables::Playable playable, ::UnityEngine::VFX::VisualEffect* vfx, ::UnityEngine::VFX::VisualEffectControlTrack* parentTrack);
 
-  /// @brief Method IsTimeInChunk, addr 0x6e50478, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method IsTimeInChunk, addr 0x6e376f0, size 0x44, virtual false, abstract: false, final false
   inline bool IsTimeInChunk(double_t time, int32_t index);
 
   static inline ::UnityEngine::VFX::VisualEffectControlTrackController* New_ctor();
 
-  /// @brief Method OnEnterChunk, addr 0x6e4ff38, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method OnEnterChunk, addr 0x6e371b0, size 0xe0, virtual false, abstract: false, final false
   inline void OnEnterChunk(int32_t currentChunk);
 
-  /// @brief Method OnLeaveChunk, addr 0x6e50018, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method OnLeaveChunk, addr 0x6e37290, size 0xcc, virtual false, abstract: false, final false
   inline void OnLeaveChunk(int32_t previousChunkIndex, bool leavingGoingBeforeClip);
 
-  /// @brief Method ProcessEvent, addr 0x6e50e74, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method ProcessEvent, addr 0x6e380ec, size 0x7c, virtual false, abstract: false, final false
   inline void ProcessEvent(int32_t eventIndex, ::UnityEngine::VFX::VisualEffectControlTrackController_Chunk currentChunk);
 
-  /// @brief Method ProcessNoScrubbingEvents, addr 0x6e500e4, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method ProcessNoScrubbingEvents, addr 0x6e3735c, size 0x2c4, virtual false, abstract: false, final false
   inline void ProcessNoScrubbingEvents(::UnityEngine::VFX::VisualEffectControlTrackController_Chunk chunk, double_t oldTime, double_t newTime);
 
-  /// @brief Method Release, addr 0x6e52360, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Release, addr 0x6e395d8, size 0xc, virtual false, abstract: false, final false
   inline void Release();
 
-  /// @brief Method RestoreVFXState, addr 0x6e503a8, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method RestoreVFXState, addr 0x6e37620, size 0xd0, virtual false, abstract: false, final false
   inline void RestoreVFXState(bool restorePause, bool restoreSeedState);
 
-  /// @brief Method Update, addr 0x6e504bc, size 0x87c, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6e37734, size 0x87c, virtual false, abstract: false, final false
   inline void Update(double_t playableTime, float_t deltaTime);
 
   constexpr bool const& __cordl_internal_get_m_BackupReseedOnPlay() const;
@@ -834,7 +834,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Target(::UnityW<::UnityEngine::VFX::VisualEffect> value);
 
-  /// @brief Method .ctor, addr 0x6e5236c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e395e4, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline double_t getStaticF_kEpsilonEvent();
@@ -856,7 +856,7 @@ public:
   VisualEffectControlTrackController(VisualEffectControlTrackController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20295 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20293 };
 
   /// @brief Field kErrorIndex offset 0xffffffff size 0x4
   static constexpr int32_t kErrorIndex{ static_cast<int32_t>(0x80000000) };

@@ -11,7 +11,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::GlobalNamespace::PlayerSpecificSettings*, float_t, ::by_ref<::GlobalNamespace::BeatmapObjectSpawnMovementData_NoteJumpValueType>,
                                                                 ::by_ref<float_t>)>(&::GlobalNamespace::BeatmapObjectSpawnControllerHelpers::GetNoteJumpValues)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x5d1afd8;
+  constexpr static std::size_t addrs = 0x5d02bf8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -29,7 +29,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)(::GlobalNamespace::IReadonlyBeatmapData*)>(
     &::GlobalNamespace::BeatmapObjectSpawnControllerHelpers::GetMinRelativeNoteJumpSpeedUntilLastBeatmapObject)> {
   constexpr static std::size_t size = 0x4d8;
-  constexpr static std::size_t addrs = 0x5d1a354;
+  constexpr static std::size_t addrs = 0x5d01f74;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LevelBar.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapCharacteristic_def.hpp"
@@ -96,11 +96,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5d2a7d0, size 0x1c8, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5d123f0, size 0x1c8, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5d2a998, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5d125b8, size 0x8, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -165,11 +165,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5d2a9a0, size 0x190, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5d125c0, size 0x190, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5d2ab30, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5d12750, size 0x8, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -248,11 +248,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5d2ab38, size 0x794, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5d12758, size 0x794, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5d2b2cc, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5d12eec, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -399,19 +399,19 @@ public:
 
   static inline ::GlobalNamespace::LevelBar* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e7c7e4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e63a50, size 0x2c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
   /// [AsyncStateMachine(typeof(LevelBar::<Setup>d__20))]
-  /// @brief Method Setup, addr 0x5e757c8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x5e5ca34, size 0xc0, virtual false, abstract: false, final false
   inline void Setup(::GlobalNamespace::BeatmapKey beatmapKey);
 
   /// [AsyncStateMachine(typeof(LevelBar::<Setup>d__21))]
-  /// @brief Method Setup, addr 0x5e7c648, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x5e638b4, size 0xc4, virtual false, abstract: false, final false
   inline void Setup(::GlobalNamespace::BeatmapLevel* beatmapLevel, ::GlobalNamespace::BeatmapDifficulty beatmapDifficulty, ::GlobalNamespace::BeatmapCharacteristic beatmapCharacteristic);
 
   /// [AsyncStateMachine(typeof(LevelBar::<SetupData>d__22))]
-  /// @brief Method SetupData, addr 0x5e7c70c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method SetupData, addr 0x5e63978, size 0xd8, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* SetupData(::GlobalNamespace::BeatmapLevel* beatmapLevel, ::GlobalNamespace::BeatmapDifficulty beatmapDifficulty,
                                                      ::GlobalNamespace::BeatmapCharacteristic beatmapCharacteristic);
 
@@ -523,10 +523,10 @@ public:
 
   constexpr void __cordl_internal_set__useArtworkBackground(bool value);
 
-  /// @brief Method .ctor, addr 0x5e7c810, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e63a7c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method set_hide, addr 0x5e7c61c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_hide, addr 0x5e63888, size 0x2c, virtual false, abstract: false, final false
   inline void set_hide(bool value);
 
 protected:

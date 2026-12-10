@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/HealthWarningViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__CompletableViewController_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(HealthWarningViewController)
@@ -81,26 +81,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x5e73b54, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e5adc0, size 0xac, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::HealthWarningViewController__DismissHealthAndSafety_d__11* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5e73c00, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5e5ae6c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5e73c08, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5e5ae74, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5e73c40, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5e5aeac, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x5e73b50, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x5e5adbc, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -122,7 +122,7 @@ public:
   constexpr void __cordl_internal_set___4__this(::UnityW<::GlobalNamespace::HealthWarningViewController> value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x5e73b44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e5adb0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -205,17 +205,17 @@ public:
   /// @brief Field _safeAreaRectChecker, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get__safeAreaRectChecker, put = __cordl_internal_set__safeAreaRectChecker)) ::UnityW<::GlobalNamespace::SafeAreaRectChecker> _safeAreaRectChecker;
 
-  /// @brief Method DidActivate, addr 0x5e73834, size 0x1e0, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5e5aaa0, size 0x1e0, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method DidDeactivate, addr 0x5e73a68, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method DidDeactivate, addr 0x5e5acd4, size 0xd4, virtual true, abstract: false, final false
   inline void DidDeactivate(bool removedFromHierarchy, bool screenSystemDisabling);
 
   /// [IteratorStateMachine(typeof(HealthWarningViewController::<DismissHealthAndSafety>d__11))]
-  /// @brief Method DismissHealthAndSafety, addr 0x5e73a14, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method DismissHealthAndSafety, addr 0x5e5ac80, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* DismissHealthAndSafety();
 
-  /// @brief Method Init, addr 0x5e73b3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5e5ada8, size 0x8, virtual false, abstract: false, final false
   inline void Init(bool requiresInteraction);
 
   static inline ::GlobalNamespace::HealthWarningViewController* New_ctor();
@@ -268,7 +268,7 @@ public:
 
   constexpr void __cordl_internal_set__safeAreaRectChecker(::UnityW<::GlobalNamespace::SafeAreaRectChecker> value);
 
-  /// @brief Method .ctor, addr 0x5e73b4c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e5adb8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

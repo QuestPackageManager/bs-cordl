@@ -14,7 +14,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::*)()>(
     &::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::get_SegmentName)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x350656c;
+  constexpr static std::size_t addrs = 0x34f9d74;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -28,7 +28,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::*)(
     ::OSCE::Analytics::AnalyticsManager*, ::BeatSaber::Analytics::Gameplay::EventsBuilderFactory*)>(&::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x3503d6c;
+  constexpr static std::size_t addrs = 0x34f7574;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::*)(
     ::System::Collections::Generic::List_1<::System::ValueTuple_2<::StringW, float_t>>*)>(&::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::SendSnapshot)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x350657c;
+  constexpr static std::size_t addrs = 0x34f9d84;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -59,7 +59,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::*)(
     ::System::Collections::Generic::List_1<::System::ValueTuple_2<::StringW, float_t>>*)>(&::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::SendChange)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x350681c;
+  constexpr static std::size_t addrs = 0x34fa024;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -74,7 +74,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::*)(::StringW)>(
     &::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::SendColorsOverride)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x3506820;
+  constexpr static std::size_t addrs = 0x34fa028;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -89,7 +89,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::*)(::StringW)>(
     &::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::SendEnvironmentOverride)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x3506a0c;
+  constexpr static std::size_t addrs = 0x34fa214;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -104,7 +104,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::*)(
     ::System::Collections::Generic::List_1<::System::ValueTuple_2<::StringW, float_t>>*)>(&::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::SendMetrics)> {
   constexpr static std::size_t size = 0x29c;
-  constexpr static std::size_t addrs = 0x3506580;
+  constexpr static std::size_t addrs = 0x34f9d88;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -119,7 +119,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::*)(
     ::StringW, ::BeatSaber::Analytics::Gameplay::Events::SpaceshipEventType*)>(&::BeatSaber::Analytics::Gameplay::EventSenders::SettingsEventSender::SendCustomEvent)> {
   constexpr static std::size_t size = 0x178;
-  constexpr static std::size_t addrs = 0x3506894;
+  constexpr static std::size_t addrs = 0x34fa09c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/DataContractPairKey.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -29,10 +29,10 @@ public:
   /// @brief Field object2, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_object2, put = __cordl_internal_set_object2)) ::System::Object* object2;
 
-  /// @brief Method Equals, addr 0x65ae568, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x65957e0, size 0xcc, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
-  /// @brief Method GetHashCode, addr 0x65ae634, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x65958ac, size 0x48, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::Runtime::Serialization::DataContractPairKey* New_ctor(::System::Object* object1, ::System::Object* object2);
@@ -49,7 +49,7 @@ public:
 
   constexpr void __cordl_internal_set_object2(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x65ab44c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65926c4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object1, ::System::Object* object2);
 
 protected:
@@ -67,7 +67,7 @@ public:
   DataContractPairKey(DataContractPairKey const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16437 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16435 };
 
   /// @brief Field object1, offset: 0x10, size: 0x8, def value: None
   ::System::Object* ___object1;

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/MemoryLabel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "Unity/Collections/zzzz__Allocator_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MemoryLabel)
@@ -30,19 +30,19 @@ public:
   // Declarations
   __declspec(property(get = get_IsCreated)) bool IsCreated;
 
-  /// @brief Method IsNullOrEmpty, addr 0x6eef628, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsNullOrEmpty, addr 0x6ed68a0, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsNullOrEmpty(::StringW str);
 
-  /// @brief Method IsNullOrEmpty__Unmanaged, addr 0x6eef654, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsNullOrEmpty__Unmanaged, addr 0x6ed68cc, size 0x10, virtual false, abstract: false, final false
   static inline bool IsNullOrEmpty__Unmanaged(uint8_t* name, int32_t nameLen);
 
-  /// @brief Method SupportsAllocator, addr 0x6eef644, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SupportsAllocator, addr 0x6ed68bc, size 0x10, virtual false, abstract: false, final false
   static inline bool SupportsAllocator(::Unity::Collections::Allocator allocator);
 
-  /// @brief Method .ctor, addr 0x6eef544, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ed67bc, size 0xe4, virtual false, abstract: false, final false
   inline void _ctor(::StringW areaName, ::StringW objectName, ::Unity::Collections::Allocator allocator);
 
-  /// @brief Method get_IsCreated, addr 0x6eef664, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsCreated, addr 0x6ed68dc, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsCreated();
 
   // Ctor Parameters []
@@ -54,7 +54,7 @@ public:
   constexpr MemoryLabel(::System::IntPtr pointer, ::Unity::Collections::Allocator allocator) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9564 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9562 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

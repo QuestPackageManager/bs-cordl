@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AddComponentMenu.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AddComponentMenu)
 // Forward declare root types
@@ -43,10 +43,10 @@ public:
 
   constexpr void __cordl_internal_set_m_Ordering(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6f72e90, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f5a108, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW menuName);
 
-  /// @brief Method .ctor, addr 0x6f72e9c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f5a114, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW menuName, int32_t order);
 
 protected:
@@ -64,7 +64,7 @@ public:
   AddComponentMenu(AddComponentMenu const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9897 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9895 };
 
   /// @brief Field m_AddComponentMenu, offset: 0x10, size: 0x8, def value: None
   ::StringW ___m_AddComponentMenu;

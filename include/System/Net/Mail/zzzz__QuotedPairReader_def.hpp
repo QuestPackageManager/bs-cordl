@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Mail/QuotedPairReader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(QuotedPairReader)
 // Forward declare root types
@@ -21,10 +21,10 @@ namespace System::Net::Mail {
 class CORDL_TYPE QuotedPairReader : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CountBackslashes, addr 0x67d4f90, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method CountBackslashes, addr 0x67bc208, size 0xcc, virtual false, abstract: false, final false
   static inline int32_t CountBackslashes(::StringW data, int32_t index);
 
-  /// @brief Method CountQuotedChars, addr 0x67d3abc, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method CountQuotedChars, addr 0x67bad34, size 0x18c, virtual false, abstract: false, final false
   static inline int32_t CountQuotedChars(::StringW data, int32_t index, bool permitUnicodeEscaping);
 
 protected:
@@ -42,7 +42,7 @@ public:
   QuotedPairReader(QuotedPairReader const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12734 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12732 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Configuration/ConfigurationElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -25,16 +25,16 @@ public:
   // Declarations
   __declspec(property(get = get_Properties)) ::System::Configuration::ConfigurationPropertyCollection* Properties;
 
-  /// @brief Method IsModified, addr 0x63b09e0, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method IsModified, addr 0x6397c58, size 0x3c, virtual true, abstract: false, final false
   inline bool IsModified();
 
-  /// @brief Method Reset, addr 0x63b0a1c, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x6397c94, size 0x3c, virtual true, abstract: false, final false
   inline void Reset(::System::Configuration::ConfigurationElement* parentElement);
 
-  /// @brief Method ResetModified, addr 0x63b0a58, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method ResetModified, addr 0x6397cd0, size 0x3c, virtual true, abstract: false, final false
   inline void ResetModified();
 
-  /// @brief Method get_Properties, addr 0x63b09a4, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method get_Properties, addr 0x6397c1c, size 0x3c, virtual true, abstract: false, final false
   inline ::System::Configuration::ConfigurationPropertyCollection* get_Properties();
 
 protected:
@@ -52,7 +52,7 @@ public:
   ConfigurationElement(ConfigurationElement const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24599 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24515 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

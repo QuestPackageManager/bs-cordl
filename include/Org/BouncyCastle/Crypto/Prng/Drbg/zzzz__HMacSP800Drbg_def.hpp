@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Prng/Drbg/HMacSP800Drbg.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(HMacSP800Drbg)
 namespace Org::BouncyCastle::Crypto::Prng::Drbg {
@@ -59,17 +59,17 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::Prng::Drbg::ISP80090Drbg"
   constexpr operator ::Org::BouncyCastle::Crypto::Prng::Drbg::ISP80090Drbg*() noexcept;
 
-  /// @brief Method Generate, addr 0x36cd340, size 0x528, virtual true, abstract: false, final true
+  /// @brief Method Generate, addr 0x36b7b58, size 0x528, virtual true, abstract: false, final true
   inline int32_t Generate(::ArrayW<uint8_t> output, ::ArrayW<uint8_t> additionalInput, bool predictionResistant);
 
-  /// @brief Method GetEntropy, addr 0x36ccd98, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method GetEntropy, addr 0x36b75b0, size 0x118, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEntropy();
 
   static inline ::Org::BouncyCastle::Crypto::Prng::Drbg::HMacSP800Drbg* New_ctor(::Org::BouncyCastle::Crypto::IMac* hMac, int32_t securityStrength,
                                                                                  ::Org::BouncyCastle::Crypto::IEntropySource* entropySource, ::ArrayW<uint8_t> personalizationString,
                                                                                  ::ArrayW<uint8_t> nonce);
 
-  /// @brief Method Reseed, addr 0x36cd868, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method Reseed, addr 0x36b8080, size 0x94, virtual true, abstract: false, final true
   inline void Reseed(::ArrayW<uint8_t> additionalInput);
 
   constexpr ::Org::BouncyCastle::Crypto::IEntropySource* const& __cordl_internal_get_mEntropySource() const;
@@ -108,7 +108,7 @@ public:
 
   constexpr void __cordl_internal_set_mV(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x36cca9c, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36b72b4, size 0x2fc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IMac* hMac, int32_t securityStrength, ::Org::BouncyCastle::Crypto::IEntropySource* entropySource, ::ArrayW<uint8_t> personalizationString,
                     ::ArrayW<uint8_t> nonce);
 
@@ -116,13 +116,13 @@ public:
 
   static inline int64_t getStaticF_RESEED_MAX();
 
-  /// @brief Method get_BlockSize, addr 0x36cd324, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method get_BlockSize, addr 0x36b7b3c, size 0x1c, virtual true, abstract: false, final true
   inline int32_t get_BlockSize();
 
-  /// @brief Method hmac_DRBG_Update, addr 0x36cceb0, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method hmac_DRBG_Update, addr 0x36b76c8, size 0x40, virtual false, abstract: false, final false
   inline void hmac_DRBG_Update(::ArrayW<uint8_t> seedMaterial);
 
-  /// @brief Method hmac_DRBG_Update_Func, addr 0x36ccef0, size 0x434, virtual false, abstract: false, final false
+  /// @brief Method hmac_DRBG_Update_Func, addr 0x36b7708, size 0x434, virtual false, abstract: false, final false
   inline void hmac_DRBG_Update_Func(::ArrayW<uint8_t> seedMaterial, uint8_t vValue);
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::Prng::Drbg::ISP80090Drbg"

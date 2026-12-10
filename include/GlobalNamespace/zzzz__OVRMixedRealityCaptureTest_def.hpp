@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRMixedRealityCaptureTest.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRPlugin_def.hpp"
@@ -69,7 +69,7 @@ public:
   static ::GlobalNamespace::OVRMixedRealityCaptureTest_CameraMode const ThirdPerson;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8067 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8065 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -106,18 +106,18 @@ public:
   /// @brief Field inited, offset 0x20, size 0x1
   __declspec(property(get = __cordl_internal_get_inited, put = __cordl_internal_set_inited)) bool inited;
 
-  /// @brief Method Initialize, addr 0x635aef8, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x6342164, size 0x21c, virtual false, abstract: false, final false
   inline void Initialize();
 
   static inline ::GlobalNamespace::OVRMixedRealityCaptureTest* New_ctor();
 
-  /// @brief Method Start, addr 0x635ae3c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x63420a8, size 0xbc, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x635b578, size 0x6e8, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x63427e4, size 0x6e8, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateDefaultExternalCamera, addr 0x635b114, size 0x464, virtual false, abstract: false, final false
+  /// @brief Method UpdateDefaultExternalCamera, addr 0x6342380, size 0x464, virtual false, abstract: false, final false
   inline void UpdateDefaultExternalCamera();
 
   constexpr ::GlobalNamespace::OVRMixedRealityCaptureTest_CameraMode const& __cordl_internal_get_currentMode() const;
@@ -144,7 +144,7 @@ public:
 
   constexpr void __cordl_internal_set_inited(bool value);
 
-  /// @brief Method .ctor, addr 0x635bc60, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6342ecc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -162,7 +162,7 @@ public:
   OVRMixedRealityCaptureTest(OVRMixedRealityCaptureTest const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8068 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8066 };
 
   /// @brief Field inited, offset: 0x20, size: 0x1, def value: None
   bool ___inited;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/ModalViewBase.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -30,7 +30,7 @@ public:
   /// @brief Method Show, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void Show(bool animated, bool moveToCenter, ::System::Action* finishedCallback);
 
-  /// @brief Method .ctor, addr 0x5cd6234, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cbde54, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
@@ -56,7 +56,7 @@ public:
   ModalViewBase(ModalViewBase const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19690 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19688 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

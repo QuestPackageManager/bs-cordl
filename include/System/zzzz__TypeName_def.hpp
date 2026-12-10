@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "System/TypeName.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TypeName)
 namespace System {
 template <typename T> class IEquatable_1;

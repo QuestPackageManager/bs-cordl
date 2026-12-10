@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/TailStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__Stream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TailStream)
 namespace System::IO {
@@ -48,27 +48,27 @@ public:
   /// @brief Field _BufferSize, offset 0x30, size 0x4
   __declspec(property(get = __cordl_internal_get__BufferSize, put = __cordl_internal_set__BufferSize)) int32_t _BufferSize;
 
-  /// @brief Method Clear, addr 0x5f512ac, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x5f38518, size 0x10, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Dispose, addr 0x5f512bc, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x5f38528, size 0x64, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method Flush, addr 0x5f51430, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x5f3869c, size 0x4, virtual true, abstract: false, final false
   inline void Flush();
 
   static inline ::System::Security::Cryptography::TailStream* New_ctor(int32_t bufferSize);
 
-  /// @brief Method Read, addr 0x5f514d4, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x5f38740, size 0x50, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method Seek, addr 0x5f51434, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method Seek, addr 0x5f386a0, size 0x50, virtual true, abstract: false, final false
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin origin);
 
-  /// @brief Method SetLength, addr 0x5f51484, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method SetLength, addr 0x5f386f0, size 0x50, virtual true, abstract: false, final false
   inline void SetLength(int64_t value);
 
-  /// @brief Method Write, addr 0x5f51524, size 0x15c, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x5f38790, size 0x15c, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get__Buffer() const;
@@ -95,28 +95,28 @@ public:
 
   constexpr void __cordl_internal_set__BufferSize(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5f50f44, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f381b0, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(int32_t bufferSize);
 
-  /// @brief Method get_Buffer, addr 0x5f5111c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_Buffer, addr 0x5f38388, size 0x78, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Buffer();
 
-  /// @brief Method get_CanRead, addr 0x5f51320, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x5f3858c, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x5f51328, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x5f38594, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanWrite, addr 0x5f51330, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x5f3859c, size 0x10, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_Length, addr 0x5f51340, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method get_Length, addr 0x5f385ac, size 0x50, virtual true, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_Position, addr 0x5f51390, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x5f385fc, size 0x50, virtual true, abstract: false, final false
   inline int64_t get_Position();
 
-  /// @brief Method set_Position, addr 0x5f513e0, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method set_Position, addr 0x5f3864c, size 0x50, virtual true, abstract: false, final false
   inline void set_Position(int64_t value);
 
 protected:

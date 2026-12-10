@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/Entry.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -89,7 +89,7 @@ public:
 
   static inline ::UnityEngine::UIElements::UIR::Entry* New_ctor();
 
-  /// @brief Method Reset, addr 0x71a66ec, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x718d970, size 0x20, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr ::UnityEngine::UIElements::UIR::Entry* const& __cordl_internal_get_firstChild() const;
@@ -182,7 +182,7 @@ public:
 
   constexpr void __cordl_internal_set_vertices(::Unity::Collections::NativeSlice_1<::UnityEngine::UIElements::Vertex> value);
 
-  /// @brief Method .ctor, addr 0x71a66bc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x718d940, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

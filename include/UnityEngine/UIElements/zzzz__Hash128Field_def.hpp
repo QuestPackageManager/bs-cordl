@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Hash128Field.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__TextInputBaseField_1_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TextValueFieldTraits_2_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
 #include "UnityEngine/zzzz__Hash128_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Hash128Field)
 namespace UnityEngine::UIElements {
@@ -60,7 +60,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::Hash128Field_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71f8924, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71dfba8, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -96,7 +96,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::Hash128Field_UxmlTraits* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71f898c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71dfc10, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -131,21 +131,21 @@ public:
   // Declarations
   __declspec(property(get = get_allowedCharacters)) ::StringW allowedCharacters;
 
-  /// @brief Method AcceptCharacter, addr 0x71f8a1c, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method AcceptCharacter, addr 0x71dfca0, size 0xc8, virtual true, abstract: false, final false
   inline bool AcceptCharacter(char16_t c);
 
   static inline ::UnityEngine::UIElements::Hash128Field_Hash128Input* New_ctor();
 
-  /// @brief Method Parse, addr 0x71f862c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x71df8b0, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Hash128 Parse(::StringW str);
 
-  /// @brief Method StringToValue, addr 0x71f8ae4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method StringToValue, addr 0x71dfd68, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::Hash128 StringToValue(::StringW str);
 
-  /// @brief Method .ctor, addr 0x71f8154, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71df3d8, size 0x184, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_allowedCharacters, addr 0x71f89d8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_allowedCharacters, addr 0x71dfc5c, size 0x44, virtual false, abstract: false, final false
   inline ::StringW get_allowedCharacters();
 
 protected:
@@ -197,32 +197,32 @@ public:
   __declspec(property(get = get_value, put = set_value)) ::UnityEngine::Hash128 value;
 
   /// [EventInterest(new[] { typeof(UnityEngine.UIElements.FocusOutEvent) })]
-  /// @brief Method HandleEventBubbleUp, addr 0x71f8688, size 0x1c0, virtual true, abstract: false, final false
+  /// @brief Method HandleEventBubbleUp, addr 0x71df90c, size 0x1c0, virtual true, abstract: false, final false
   inline void HandleEventBubbleUp(::UnityEngine::UIElements::EventBase* evt);
 
   static inline ::UnityEngine::UIElements::Hash128Field* New_ctor();
 
   static inline ::UnityEngine::UIElements::Hash128Field* New_ctor(::StringW label, int32_t maxLength);
 
-  /// @brief Method SetValueWithoutNotify, addr 0x71f8554, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method SetValueWithoutNotify, addr 0x71df7d8, size 0xc4, virtual true, abstract: false, final false
   inline void SetValueWithoutNotify(::UnityEngine::Hash128 newValue);
 
-  /// @brief Method StringToValue, addr 0x71f8624, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method StringToValue, addr 0x71df8a8, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::Hash128 StringToValue(::StringW str);
 
-  /// @brief Method UpdateTextFromValue, addr 0x71f84d4, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method UpdateTextFromValue, addr 0x71df758, size 0x80, virtual true, abstract: false, final false
   inline void UpdateTextFromValue();
 
-  /// @brief Method UpdateValueFromText, addr 0x71f83e4, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method UpdateValueFromText, addr 0x71df668, size 0xf0, virtual true, abstract: false, final false
   inline void UpdateValueFromText();
 
-  /// @brief Method ValueToString, addr 0x71f8618, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method ValueToString, addr 0x71df89c, size 0xc, virtual true, abstract: false, final false
   inline ::StringW ValueToString(::UnityEngine::Hash128 value);
 
-  /// @brief Method .ctor, addr 0x71f7fcc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71df250, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x71f7fd8, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71df25c, size 0x17c, virtual false, abstract: false, final false
   inline void _ctor(::StringW label, int32_t maxLength);
 
   static inline ::StringW getStaticF_inputUssClassName();
@@ -231,7 +231,7 @@ public:
 
   static inline ::StringW getStaticF_ussClassName();
 
-  /// @brief Method get_value, addr 0x71f82d8, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method get_value, addr 0x71df55c, size 0x48, virtual true, abstract: false, final false
   inline ::UnityEngine::Hash128 get_value();
 
   static inline void setStaticF_inputUssClassName(::StringW value);
@@ -240,7 +240,7 @@ public:
 
   static inline void setStaticF_ussClassName(::StringW value);
 
-  /// @brief Method set_value, addr 0x71f8320, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method set_value, addr 0x71df5a4, size 0xc4, virtual true, abstract: false, final false
   inline void set_value(::UnityEngine::Hash128 value);
 
 protected:

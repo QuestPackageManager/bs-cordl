@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Data/XmlDataTreeWriter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/zzzz__DataTable_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlDataTreeWriter)
 namespace System::Collections {
 class ArrayList;
@@ -70,32 +70,32 @@ public:
   /// @brief Field _xmlw, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__xmlw, put = __cordl_internal_set__xmlw)) ::System::Xml::XmlWriter* _xmlw;
 
-  /// @brief Method CreateTablesHierarchy, addr 0x64d991c, size 0x358, virtual false, abstract: false, final false
+  /// @brief Method CreateTablesHierarchy, addr 0x64c0b94, size 0x358, virtual false, abstract: false, final false
   inline void CreateTablesHierarchy(::System::Data::DataTable* dt);
 
-  /// @brief Method CreateToplevelTables, addr 0x64d9c74, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method CreateToplevelTables, addr 0x64c0eec, size 0x2f8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Data::DataTable*> CreateToplevelTables();
 
-  /// @brief Method GetNestedChildRelations, addr 0x64dc228, size 0x324, virtual false, abstract: false, final false
+  /// @brief Method GetNestedChildRelations, addr 0x64c34a0, size 0x324, virtual false, abstract: false, final false
   inline ::System::Collections::ArrayList* GetNestedChildRelations(::System::Data::DataRow* row);
 
   static inline ::System::Data::XmlDataTreeWriter* New_ctor(::System::Data::DataSet* ds);
 
   static inline ::System::Data::XmlDataTreeWriter* New_ctor(::System::Data::DataTable* dt, bool writeHierarchy);
 
-  /// @brief Method PreserveSpace, addr 0x64d988c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method PreserveSpace, addr 0x64c0b04, size 0x90, virtual false, abstract: false, final false
   static inline bool PreserveSpace(::System::Object* value);
 
-  /// @brief Method RowHasErrors, addr 0x64d8de8, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method RowHasErrors, addr 0x64c0060, size 0xb8, virtual false, abstract: false, final false
   static inline bool RowHasErrors(::System::Data::DataRow* row);
 
-  /// @brief Method Save, addr 0x64db954, size 0x8d4, virtual false, abstract: false, final false
+  /// @brief Method Save, addr 0x64c2bcc, size 0x8d4, virtual false, abstract: false, final false
   inline void Save(::System::Xml::XmlWriter* xw, bool writeSchema);
 
-  /// @brief Method SaveDiffgramData, addr 0x64d7730, size 0x690, virtual false, abstract: false, final false
+  /// @brief Method SaveDiffgramData, addr 0x64be9a8, size 0x690, virtual false, abstract: false, final false
   inline void SaveDiffgramData(::System::Xml::XmlWriter* xw, ::System::Collections::Hashtable* rowsOrder);
 
-  /// @brief Method XmlDataRowWriter, addr 0x64d9f6c, size 0x19e8, virtual false, abstract: false, final false
+  /// @brief Method XmlDataRowWriter, addr 0x64c11e4, size 0x19e8, virtual false, abstract: false, final false
   inline void XmlDataRowWriter(::System::Data::DataRow* row, ::StringW encodedTableName);
 
   constexpr ::System::Collections::ArrayList* const& __cordl_internal_get__dTables() const;
@@ -152,10 +152,10 @@ public:
 
   constexpr void __cordl_internal_set__xmlw(::System::Xml::XmlWriter* value);
 
-  /// @brief Method .ctor, addr 0x64d7dc0, size 0x318, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64bf038, size 0x318, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataSet* ds);
 
-  /// @brief Method .ctor, addr 0x64d75e8, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64be860, size 0x148, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataTable* dt, bool writeHierarchy);
 
 protected:
@@ -173,7 +173,7 @@ public:
   XmlDataTreeWriter(XmlDataTreeWriter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14127 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14125 };
 
   /// @brief Field _xmlw, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::XmlWriter* ____xmlw;

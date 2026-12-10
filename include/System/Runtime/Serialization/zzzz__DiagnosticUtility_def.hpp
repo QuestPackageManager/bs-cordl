@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/DiagnosticUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DiagnosticUtility)
 namespace System::Diagnostics {
 struct TraceEventType;
@@ -46,7 +46,7 @@ namespace System::Runtime::Serialization {
 class CORDL_TYPE DiagnosticUtility_DiagnosticTrace : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method TraceEvent, addr 0x65e0cc8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method TraceEvent, addr 0x65c7f40, size 0x4, virtual false, abstract: false, final false
   static inline void TraceEvent(/* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
 protected:
@@ -64,7 +64,7 @@ public:
   DiagnosticUtility_DiagnosticTrace(DiagnosticUtility_DiagnosticTrace const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16570 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16568 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -79,19 +79,19 @@ namespace System::Runtime::Serialization {
 class CORDL_TYPE DiagnosticUtility_ExceptionUtility : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ThrowHelper, addr 0x65e0ccc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ThrowHelper, addr 0x65c7f44, size 0x4, virtual false, abstract: false, final false
   static inline ::System::Exception* ThrowHelper(::System::Exception* e, ::System::Diagnostics::TraceEventType type);
 
-  /// @brief Method ThrowHelperArgumentNull, addr 0x65de268, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method ThrowHelperArgumentNull, addr 0x65c54e0, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Exception* ThrowHelperArgumentNull(::StringW arg);
 
-  /// @brief Method ThrowHelperCallback, addr 0x65e0cd0, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method ThrowHelperCallback, addr 0x65c7f48, size 0x7c, virtual false, abstract: false, final false
   static inline ::System::Exception* ThrowHelperCallback(::System::Exception* e);
 
-  /// @brief Method ThrowHelperError, addr 0x65d08ac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ThrowHelperError, addr 0x65b7b24, size 0x4, virtual false, abstract: false, final false
   static inline ::System::Exception* ThrowHelperError(::System::Exception* e);
 
-  /// @brief Method ThrowHelperFatal, addr 0x65e0d4c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method ThrowHelperFatal, addr 0x65c7fc4, size 0x70, virtual false, abstract: false, final false
   static inline ::System::Exception* ThrowHelperFatal(::StringW msg, ::System::Exception* e);
 
 protected:
@@ -109,7 +109,7 @@ public:
   DiagnosticUtility_ExceptionUtility(DiagnosticUtility_ExceptionUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16571 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16569 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -171,7 +171,7 @@ public:
   DiagnosticUtility(DiagnosticUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16572 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16570 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

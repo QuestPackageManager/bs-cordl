@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/StencilState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -57,106 +57,106 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::Rendering::StencilState>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::Rendering::StencilState>*();
 
-  /// @brief Method Equals, addr 0x6fc424c, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6fab4d0, size 0x84, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6fc06a4, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6fa7928, size 0xb0, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::Rendering::StencilState other);
 
-  /// @brief Method GetHashCode, addr 0x6fc08d8, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6fa7b5c, size 0x84, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method SetCompareFunction, addr 0x6fc419c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetCompareFunction, addr 0x6fab420, size 0xc, virtual false, abstract: false, final false
   inline void SetCompareFunction(::UnityEngine::Rendering::CompareFunction value);
 
-  /// @brief Method SetFailOperation, addr 0x6fc41d4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetFailOperation, addr 0x6fab458, size 0xc, virtual false, abstract: false, final false
   inline void SetFailOperation(::UnityEngine::Rendering::StencilOp value);
 
-  /// @brief Method SetPassOperation, addr 0x6fc41b8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetPassOperation, addr 0x6fab43c, size 0xc, virtual false, abstract: false, final false
   inline void SetPassOperation(::UnityEngine::Rendering::StencilOp value);
 
-  /// @brief Method SetZFailOperation, addr 0x6fc41f0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetZFailOperation, addr 0x6fab474, size 0xc, virtual false, abstract: false, final false
   inline void SetZFailOperation(::UnityEngine::Rendering::StencilOp value);
 
-  /// @brief Method .ctor, addr 0x6fc3f8c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fab210, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(bool enabled, uint8_t readMask, uint8_t writeMask, ::UnityEngine::Rendering::CompareFunction compareFunction, ::UnityEngine::Rendering::StencilOp passOperation,
                     ::UnityEngine::Rendering::StencilOp failOperation, ::UnityEngine::Rendering::StencilOp zFailOperation);
 
-  /// @brief Method .ctor, addr 0x6fc3fb4, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fab238, size 0x100, virtual false, abstract: false, final false
   inline void _ctor(bool enabled, uint8_t readMask, uint8_t writeMask, ::UnityEngine::Rendering::CompareFunction compareFunctionFront, ::UnityEngine::Rendering::StencilOp passOperationFront,
                     ::UnityEngine::Rendering::StencilOp failOperationFront, ::UnityEngine::Rendering::StencilOp zFailOperationFront, ::UnityEngine::Rendering::CompareFunction compareFunctionBack,
                     ::UnityEngine::Rendering::StencilOp passOperationBack, ::UnityEngine::Rendering::StencilOp failOperationBack, ::UnityEngine::Rendering::StencilOp zFailOperationBack);
 
-  /// @brief Method get_compareFunctionBack, addr 0x6fc422c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_compareFunctionBack, addr 0x6fab4b0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::CompareFunction get_compareFunctionBack();
 
-  /// @brief Method get_compareFunctionFront, addr 0x6fc420c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_compareFunctionFront, addr 0x6fab490, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::CompareFunction get_compareFunctionFront();
 
-  /// @brief Method get_defaultValue, addr 0x6fc04ec, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_defaultValue, addr 0x6fa7770, size 0x60, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::StencilState get_defaultValue();
 
-  /// @brief Method get_enabled, addr 0x6fc40b4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_enabled, addr 0x6fab338, size 0x60, virtual false, abstract: false, final false
   inline bool get_enabled();
 
-  /// @brief Method get_failOperationBack, addr 0x6fc423c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_failOperationBack, addr 0x6fab4c0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::StencilOp get_failOperationBack();
 
-  /// @brief Method get_failOperationFront, addr 0x6fc421c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_failOperationFront, addr 0x6fab4a0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::StencilOp get_failOperationFront();
 
-  /// @brief Method get_passOperationBack, addr 0x6fc4234, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_passOperationBack, addr 0x6fab4b8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::StencilOp get_passOperationBack();
 
-  /// @brief Method get_passOperationFront, addr 0x6fc4214, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_passOperationFront, addr 0x6fab498, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::StencilOp get_passOperationFront();
 
-  /// @brief Method get_readMask, addr 0x6fc417c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_readMask, addr 0x6fab400, size 0x8, virtual false, abstract: false, final false
   inline uint8_t get_readMask();
 
-  /// @brief Method get_writeMask, addr 0x6fc418c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_writeMask, addr 0x6fab410, size 0x8, virtual false, abstract: false, final false
   inline uint8_t get_writeMask();
 
-  /// @brief Method get_zFailOperationBack, addr 0x6fc4244, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_zFailOperationBack, addr 0x6fab4c8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::StencilOp get_zFailOperationBack();
 
-  /// @brief Method get_zFailOperationFront, addr 0x6fc4224, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_zFailOperationFront, addr 0x6fab4a8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::StencilOp get_zFailOperationFront();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::Rendering::StencilState>"
   constexpr ::System::IEquatable_1<::UnityEngine::Rendering::StencilState>* i___System__IEquatable_1___UnityEngine__Rendering__StencilState_();
 
-  /// @brief Method set_compareFunctionBack, addr 0x6fc41b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_compareFunctionBack, addr 0x6fab434, size 0x8, virtual false, abstract: false, final false
   inline void set_compareFunctionBack(::UnityEngine::Rendering::CompareFunction value);
 
-  /// @brief Method set_compareFunctionFront, addr 0x6fc41a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_compareFunctionFront, addr 0x6fab42c, size 0x8, virtual false, abstract: false, final false
   inline void set_compareFunctionFront(::UnityEngine::Rendering::CompareFunction value);
 
-  /// @brief Method set_enabled, addr 0x6fc4114, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method set_enabled, addr 0x6fab398, size 0x68, virtual false, abstract: false, final false
   inline void set_enabled(bool value);
 
-  /// @brief Method set_failOperationBack, addr 0x6fc41e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_failOperationBack, addr 0x6fab46c, size 0x8, virtual false, abstract: false, final false
   inline void set_failOperationBack(::UnityEngine::Rendering::StencilOp value);
 
-  /// @brief Method set_failOperationFront, addr 0x6fc41e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_failOperationFront, addr 0x6fab464, size 0x8, virtual false, abstract: false, final false
   inline void set_failOperationFront(::UnityEngine::Rendering::StencilOp value);
 
-  /// @brief Method set_passOperationBack, addr 0x6fc41cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_passOperationBack, addr 0x6fab450, size 0x8, virtual false, abstract: false, final false
   inline void set_passOperationBack(::UnityEngine::Rendering::StencilOp value);
 
-  /// @brief Method set_passOperationFront, addr 0x6fc41c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_passOperationFront, addr 0x6fab448, size 0x8, virtual false, abstract: false, final false
   inline void set_passOperationFront(::UnityEngine::Rendering::StencilOp value);
 
-  /// @brief Method set_readMask, addr 0x6fc4184, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_readMask, addr 0x6fab408, size 0x8, virtual false, abstract: false, final false
   inline void set_readMask(uint8_t value);
 
-  /// @brief Method set_writeMask, addr 0x6fc4194, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_writeMask, addr 0x6fab418, size 0x8, virtual false, abstract: false, final false
   inline void set_writeMask(uint8_t value);
 
-  /// @brief Method set_zFailOperationBack, addr 0x6fc4204, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_zFailOperationBack, addr 0x6fab488, size 0x8, virtual false, abstract: false, final false
   inline void set_zFailOperationBack(::UnityEngine::Rendering::StencilOp value);
 
-  /// @brief Method set_zFailOperationFront, addr 0x6fc41fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_zFailOperationFront, addr 0x6fab480, size 0x8, virtual false, abstract: false, final false
   inline void set_zFailOperationFront(::UnityEngine::Rendering::StencilOp value);
 
   // Ctor Parameters []
@@ -174,7 +174,7 @@ public:
                          uint8_t m_ZFailOperationFront, uint8_t m_CompareFunctionBack, uint8_t m_PassOperationBack, uint8_t m_FailOperationBack, uint8_t m_ZFailOperationBack) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10452 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10450 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };

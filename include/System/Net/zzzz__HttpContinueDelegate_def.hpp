@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/HttpContinueDelegate.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -29,12 +29,12 @@ namespace System::Net {
 class CORDL_TYPE HttpContinueDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x6873c00, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x685ae78, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(int32_t StatusCode, ::System::Net::WebHeaderCollection* httpHeaders);
 
   static inline ::System::Net::HttpContinueDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6873b94, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x685ae0c, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -52,7 +52,7 @@ public:
   HttpContinueDelegate(HttpContinueDelegate const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12443 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12441 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/Platform/Core/ProductDefinition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OculusStudios/Platform/Core/zzzz__OwnershipRequirement_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ProductDefinition)
 namespace AYellowpaper::SerializedCollections {
 template <typename TKey, typename TValue> class SerializedDictionary_2;
@@ -92,20 +92,20 @@ public:
 
   constexpr void __cordl_internal_set__ownershipRequirement(::OculusStudios::Platform::Core::OwnershipRequirement value);
 
-  /// @brief Method .ctor, addr 0x6386990, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636dbfc, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::StringW id, ::AYellowpaper::SerializedCollections::SerializedDictionary_2<::OculusStudios::Platform::Core::Vendor, ::StringW>* idForVendor,
                     ::System::Collections::Generic::List_1<::OculusStudios::Platform::Core::ProductDefinition*>* children, ::OculusStudios::Platform::Core::OwnershipRequirement ownershipRequirement);
 
-  /// @brief Method get_children, addr 0x63869b0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_children, addr 0x636dc1c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerable_1<::OculusStudios::Platform::Core::IProductDefinition*>* get_children();
 
-  /// @brief Method get_id, addr 0x63869a0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_id, addr 0x636dc0c, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_id();
 
-  /// @brief Method get_idForVendor, addr 0x63869a8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_idForVendor, addr 0x636dc14, size 0x8, virtual true, abstract: false, final true
   inline ::AYellowpaper::SerializedCollections::SerializedDictionary_2<::OculusStudios::Platform::Core::Vendor, ::StringW>* get_idForVendor();
 
-  /// @brief Method get_ownershipRequirement, addr 0x63869b8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_ownershipRequirement, addr 0x636dc24, size 0x8, virtual true, abstract: false, final true
   inline ::OculusStudios::Platform::Core::OwnershipRequirement get_ownershipRequirement();
 
   /// @brief Convert to "::OculusStudios::Platform::Core::IProductDefinition"
@@ -126,7 +126,7 @@ public:
   ProductDefinition(ProductDefinition const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23301 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23217 };
 
   /// @brief Field _children, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::OculusStudios::Platform::Core::ProductDefinition*>* ____children;

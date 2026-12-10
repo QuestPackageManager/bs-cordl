@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/YieldAwaitable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -61,26 +61,26 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::INotifyCompletion"
   constexpr operator ::System::Runtime::CompilerServices::INotifyCompletion*();
 
-  /// @brief Method GetResult, addr 0x5fc7804, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetResult, addr 0x5faea70, size 0x4, virtual false, abstract: false, final false
   inline void GetResult();
 
-  /// @brief Method OnCompleted, addr 0x5fc7418, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method OnCompleted, addr 0x5fae684, size 0x5c, virtual true, abstract: false, final true
   inline void OnCompleted(::System::Action* continuation);
 
-  /// @brief Method QueueContinuation, addr 0x5fc7474, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method QueueContinuation, addr 0x5fae6e0, size 0x2c4, virtual false, abstract: false, final false
   static inline void QueueContinuation(::System::Action* continuation, bool flowContext);
 
-  /// @brief Method RunAction, addr 0x5fc7794, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method RunAction, addr 0x5faea00, size 0x70, virtual false, abstract: false, final false
   static inline void RunAction(::System::Object* state);
 
-  /// @brief Method UnsafeOnCompleted, addr 0x5fc7738, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method UnsafeOnCompleted, addr 0x5fae9a4, size 0x5c, virtual true, abstract: false, final true
   inline void UnsafeOnCompleted(::System::Action* continuation);
 
   static inline ::System::Threading::SendOrPostCallback* getStaticF_s_sendOrPostCallbackRunAction();
 
   static inline ::System::Threading::WaitCallback* getStaticF_s_waitCallbackRunAction();
 
-  /// @brief Method get_IsCompleted, addr 0x5fc7410, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsCompleted, addr 0x5fae67c, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsCompleted();
 
   /// @brief Convert to "::System::Runtime::CompilerServices::ICriticalNotifyCompletion"
@@ -121,7 +121,7 @@ public:
   // Declarations
   using YieldAwaiter = ::System::Runtime::CompilerServices::YieldAwaitable_YieldAwaiter;
 
-  /// @brief Method GetAwaiter, addr 0x5fc7408, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetAwaiter, addr 0x5fae674, size 0x8, virtual false, abstract: false, final false
   inline ::System::Runtime::CompilerServices::YieldAwaitable_YieldAwaiter GetAwaiter();
 
   // Ctor Parameters []

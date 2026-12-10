@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/IsisMtt/X509/Restriction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Restriction)
 namespace Org::BouncyCastle::Asn1::X500 {
 class DirectoryString;
@@ -34,14 +34,14 @@ public:
   /// @brief Field restriction, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_restriction, put = __cordl_internal_set_restriction)) ::Org::BouncyCastle::Asn1::X500::DirectoryString* restriction;
 
-  /// @brief Method GetInstance, addr 0x370579c, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x36effb4, size 0x14c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::IsisMtt::X509::Restriction* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::IsisMtt::X509::Restriction* New_ctor(::Org::BouncyCastle::Asn1::X500::DirectoryString* restriction);
 
   static inline ::Org::BouncyCastle::Asn1::IsisMtt::X509::Restriction* New_ctor(::StringW restriction);
 
-  /// @brief Method ToAsn1Object, addr 0x3705964, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x36f017c, size 0x1c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::X500::DirectoryString* const& __cordl_internal_get_restriction() const;
@@ -50,13 +50,13 @@ public:
 
   constexpr void __cordl_internal_set_restriction(::Org::BouncyCastle::Asn1::X500::DirectoryString* value);
 
-  /// @brief Method .ctor, addr 0x37058e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36f0100, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::X500::DirectoryString* restriction);
 
-  /// @brief Method .ctor, addr 0x37058f0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36f0108, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::StringW restriction);
 
-  /// @brief Method get_RestrictionString, addr 0x370595c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_RestrictionString, addr 0x36f0174, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X500::DirectoryString* get_RestrictionString();
 
 protected:

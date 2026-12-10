@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Pkix/TrustAnchor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TrustAnchor)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -69,7 +69,7 @@ public:
 
   static inline ::Org::BouncyCastle::Pkix::TrustAnchor* New_ctor(::Org::BouncyCastle::X509::X509Certificate* trustedCert, ::ArrayW<uint8_t> nameConstraints);
 
-  /// @brief Method ToString, addr 0x389f4ec, size 0x218, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x3889d04, size 0x218, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::StringW const& __cordl_internal_get_caName() const;
@@ -108,31 +108,31 @@ public:
 
   constexpr void __cordl_internal_set_trustedCert(::Org::BouncyCastle::X509::X509Certificate* value);
 
-  /// @brief Method .ctor, addr 0x389f338, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3889b50, size 0x134, virtual false, abstract: false, final false
   inline void _ctor(::StringW caName, ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* pubKey, ::ArrayW<uint8_t> nameConstraints);
 
-  /// @brief Method .ctor, addr 0x389f280, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3889a98, size 0xb8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::X509::X509Name* caPrincipal, ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* pubKey, ::ArrayW<uint8_t> nameConstraints);
 
-  /// @brief Method .ctor, addr 0x389f164, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x388997c, size 0x60, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::X509::X509Certificate* trustedCert, ::ArrayW<uint8_t> nameConstraints);
 
-  /// @brief Method get_CA, addr 0x389f474, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CA, addr 0x3889c8c, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Name* get_CA();
 
-  /// @brief Method get_CAName, addr 0x389f47c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CAName, addr 0x3889c94, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_CAName();
 
-  /// @brief Method get_CAPublicKey, addr 0x389f484, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CAPublicKey, addr 0x3889c9c, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* get_CAPublicKey();
 
-  /// @brief Method get_GetNameConstraints, addr 0x389f48c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_GetNameConstraints, addr 0x3889ca4, size 0x60, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_GetNameConstraints();
 
-  /// @brief Method get_TrustedCert, addr 0x389f46c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TrustedCert, addr 0x3889c84, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Certificate* get_TrustedCert();
 
-  /// @brief Method setNameConstraints, addr 0x389f1c4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method setNameConstraints, addr 0x38899dc, size 0xbc, virtual false, abstract: false, final false
   inline void setNameConstraints(::ArrayW<uint8_t> bytes);
 
 protected:

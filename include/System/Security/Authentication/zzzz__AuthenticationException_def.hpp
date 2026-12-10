@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Authentication/AuthenticationException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AuthenticationException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -36,13 +36,13 @@ public:
   static inline ::System::Security::Authentication::AuthenticationException* New_ctor(::System::Runtime::Serialization::SerializationInfo* serializationInfo,
                                                                                       ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method .ctor, addr 0x6805d64, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ecfdc, size 0x50, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6805db4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ed02c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* innerException);
 
-  /// @brief Method .ctor, addr 0x6805dbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ed034, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
 protected:
@@ -60,7 +60,7 @@ public:
   AuthenticationException(AuthenticationException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12102 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12100 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

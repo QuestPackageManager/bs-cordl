@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/RenderTreeAtlas.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -40,7 +40,7 @@ namespace UnityEngine::UIElements::UIR {
 struct CORDL_TYPE RenderTreeAtlas_AtlasBlock {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x71bac50, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71a1ed4, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(int32_t w, int32_t h, ::UnityEngine::RectInt r, ::UnityEngine::Rect uv);
 
   // Ctor Parameters []
@@ -98,10 +98,10 @@ public:
   // Declarations
   using AtlasBlock = ::UnityEngine::UIElements::UIR::RenderTreeAtlas_AtlasBlock;
 
-  /// @brief Method CreateTextureForAtlasBlock, addr 0x71bac68, size 0x310, virtual false, abstract: false, final false
+  /// @brief Method CreateTextureForAtlasBlock, addr 0x71a1eec, size 0x310, virtual false, abstract: false, final false
   static inline bool CreateTextureForAtlasBlock(::by_ref<::UnityEngine::UIElements::UIR::RenderTreeAtlas_AtlasBlock> block, bool forceGammaRendering, ::by_ref<bool> allocatedNewTexture);
 
-  /// @brief Method ReserveSize, addr 0x71bab68, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method ReserveSize, addr 0x71a1dec, size 0xe8, virtual false, abstract: false, final false
   static inline bool ReserveSize(int32_t width, int32_t height, ::by_ref<::UnityEngine::UIElements::UIR::RenderTreeAtlas_AtlasBlock> block);
 
 protected:

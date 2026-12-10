@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/RIPEMD160Managed.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__RIPEMD160_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RIPEMD160Managed)
 // Forward declare root types
@@ -34,42 +34,42 @@ public:
   /// @brief Field _stateMD160, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get__stateMD160, put = __cordl_internal_set__stateMD160)) ::ArrayW<uint32_t> _stateMD160;
 
-  /// @brief Method F, addr 0x5f56bc4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method F, addr 0x5f3de30, size 0xc, virtual false, abstract: false, final false
   static inline uint32_t F(uint32_t x, uint32_t y, uint32_t z);
 
-  /// @brief Method G, addr 0x5f56bd0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method G, addr 0x5f3de3c, size 0x10, virtual false, abstract: false, final false
   static inline uint32_t G(uint32_t x, uint32_t y, uint32_t z);
 
-  /// @brief Method H, addr 0x5f56be0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method H, addr 0x5f3de4c, size 0xc, virtual false, abstract: false, final false
   static inline uint32_t H(uint32_t x, uint32_t y, uint32_t z);
 
-  /// @brief Method HashCore, addr 0x5f55240, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method HashCore, addr 0x5f3c4ac, size 0x4, virtual true, abstract: false, final false
   inline void HashCore(::ArrayW<uint8_t> rgb, int32_t ibStart, int32_t cbSize);
 
-  /// @brief Method HashFinal, addr 0x5f553b8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method HashFinal, addr 0x5f3c624, size 0x4, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> HashFinal();
 
-  /// @brief Method I, addr 0x5f56bec, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method I, addr 0x5f3de58, size 0x10, virtual false, abstract: false, final false
   static inline uint32_t I(uint32_t x, uint32_t y, uint32_t z);
 
-  /// @brief Method Initialize, addr 0x5f551fc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method Initialize, addr 0x5f3c468, size 0x44, virtual true, abstract: false, final false
   inline void Initialize();
 
-  /// @brief Method InitializeState, addr 0x5f55178, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method InitializeState, addr 0x5f3c3e4, size 0x84, virtual false, abstract: false, final false
   inline void InitializeState();
 
-  /// @brief Method J, addr 0x5f56bfc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method J, addr 0x5f3de68, size 0xc, virtual false, abstract: false, final false
   static inline uint32_t J(uint32_t x, uint32_t y, uint32_t z);
 
-  /// @brief Method MDTransform, addr 0x5f55544, size 0x1680, virtual false, abstract: false, final false
+  /// @brief Method MDTransform, addr 0x5f3c7b0, size 0x1680, virtual false, abstract: false, final false
   static inline void MDTransform(uint32_t* blockDWords, uint32_t* state, uint8_t* block);
 
   static inline ::System::Security::Cryptography::RIPEMD160Managed* New_ctor();
 
-  /// @brief Method _EndHash, addr 0x5f553bc, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method _EndHash, addr 0x5f3c628, size 0x188, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> _EndHash();
 
-  /// @brief Method _HashData, addr 0x5f55244, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method _HashData, addr 0x5f3c4b0, size 0x174, virtual false, abstract: false, final false
   inline void _HashData(::ArrayW<uint8_t> partIn, int32_t ibStart, int32_t cbSize);
 
   constexpr ::ArrayW<uint32_t> const& __cordl_internal_get__blockDWords() const;
@@ -96,7 +96,7 @@ public:
 
   constexpr void __cordl_internal_set__stateMD160(::ArrayW<uint32_t> value);
 
-  /// @brief Method .ctor, addr 0x5f506c4, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f37930, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Metadata/SoapParameterAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Remoting/Metadata/zzzz__SoapAttribute_def.hpp"
@@ -23,7 +23,7 @@ public:
   // Declarations
   static inline ::System::Runtime::Remoting::Metadata::SoapParameterAttribute* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5f92f6c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f7a1d8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

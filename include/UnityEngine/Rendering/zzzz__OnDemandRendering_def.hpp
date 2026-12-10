@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/OnDemandRendering.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -25,12 +25,12 @@ public:
   __declspec(property(get = getStaticF_m_RenderFrameInterval, put = setStaticF_m_RenderFrameInterval)) int32_t m_RenderFrameInterval;
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetRenderFrameInterval, addr 0x6fa4b68, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetRenderFrameInterval, addr 0x6f8bdec, size 0x5c, virtual false, abstract: false, final false
   static inline void GetRenderFrameInterval(::by_ref<int32_t> frameInterval);
 
   static inline int32_t getStaticF_m_RenderFrameInterval();
 
-  /// @brief Method get_renderFrameInterval, addr 0x6fa4b0c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_renderFrameInterval, addr 0x6f8bd90, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_renderFrameInterval();
 
   static inline void setStaticF_m_RenderFrameInterval(int32_t value);
@@ -50,7 +50,7 @@ public:
   OnDemandRendering(OnDemandRendering const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10376 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10374 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

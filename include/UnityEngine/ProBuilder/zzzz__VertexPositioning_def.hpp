@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/VertexPositioning.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(VertexPositioning)
@@ -48,40 +48,40 @@ public:
   __declspec(property(get = getStaticF_s_CoincidentVertices, put = setStaticF_s_CoincidentVertices)) ::System::Collections::Generic::List_1<int32_t>* s_CoincidentVertices;
 
   /// [Extension]
-  /// @brief Method SetSharedVertexPosition, addr 0x6b52864, size 0x36c, virtual false, abstract: false, final false
+  /// @brief Method SetSharedVertexPosition, addr 0x6b39adc, size 0x36c, virtual false, abstract: false, final false
   static inline void SetSharedVertexPosition(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, int32_t sharedVertexHandle, ::UnityEngine::Vector3 position);
 
   /// [Extension]
-  /// @brief Method SetSharedVertexValues, addr 0x6b52bd0, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method SetSharedVertexValues, addr 0x6b39e48, size 0x2b8, virtual false, abstract: false, final false
   static inline void SetSharedVertexValues(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, int32_t sharedVertexHandle, ::UnityEngine::ProBuilder::Vertex* vertex);
 
   /// [Extension]
-  /// @brief Method TranslateVertices, addr 0x6b525fc, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method TranslateVertices, addr 0x6b39874, size 0x134, virtual false, abstract: false, final false
   static inline void TranslateVertices(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::ProBuilder::Edge>* edges,
                                        ::UnityEngine::Vector3 offset);
 
   /// [Extension]
-  /// @brief Method TranslateVertices, addr 0x6b52730, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method TranslateVertices, addr 0x6b399a8, size 0x134, virtual false, abstract: false, final false
   static inline void TranslateVertices(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::ProBuilder::Face*>* faces,
                                        ::UnityEngine::Vector3 offset);
 
   /// [Extension]
-  /// @brief Method TranslateVertices, addr 0x6b52354, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method TranslateVertices, addr 0x6b395cc, size 0x134, virtual false, abstract: false, final false
   static inline void TranslateVertices(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::System::Collections::Generic::IEnumerable_1<int32_t>* indexes, ::UnityEngine::Vector3 offset);
 
   /// [Extension]
-  /// @brief Method TranslateVerticesInWorldSpace, addr 0x6b51cac, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method TranslateVerticesInWorldSpace, addr 0x6b38f24, size 0x11c, virtual false, abstract: false, final false
   static inline void TranslateVerticesInWorldSpace(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::ArrayW<int32_t> indexes, ::UnityEngine::Vector3 offset);
 
   /// [Extension]
-  /// @brief Method TranslateVerticesInWorldSpace, addr 0x6b51dc8, size 0x58c, virtual false, abstract: false, final false
+  /// @brief Method TranslateVerticesInWorldSpace, addr 0x6b39040, size 0x58c, virtual false, abstract: false, final false
   static inline void TranslateVerticesInWorldSpace(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::ArrayW<int32_t> indexes, ::UnityEngine::Vector3 offset, float_t snapValue, bool snapAxisOnly);
 
-  /// @brief Method TranslateVerticesInternal, addr 0x6b52488, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method TranslateVerticesInternal, addr 0x6b39700, size 0x174, virtual false, abstract: false, final false
   static inline void TranslateVerticesInternal(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::System::Collections::Generic::IEnumerable_1<int32_t>* indices, ::UnityEngine::Vector3 offset);
 
   /// [Extension]
-  /// @brief Method VerticesInWorldSpace, addr 0x6b51b2c, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method VerticesInWorldSpace, addr 0x6b38da4, size 0x180, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::Vector3> VerticesInWorldSpace(::UnityEngine::ProBuilder::ProBuilderMesh* mesh);
 
   static inline ::System::Collections::Generic::List_1<int32_t>* getStaticF_s_CoincidentVertices();
@@ -103,7 +103,7 @@ public:
   VertexPositioning(VertexPositioning const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17395 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17393 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

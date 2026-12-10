@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TextElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -9,7 +9,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__TouchScreenKeyboardType_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -177,13 +177,13 @@ namespace UnityEngine::UIElements {
 struct CORDL_TYPE TextElement_GlyphsEnumerable {
 public:
   // Declarations
-  /// @brief Method ComputeCount, addr 0x716c4f0, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method ComputeCount, addr 0x7153774, size 0xd0, virtual false, abstract: false, final false
   static inline int32_t ComputeCount(::System::Collections::Generic::List_1<::Unity::Collections::NativeSlice_1<::UnityEngine::UIElements::Vertex>>* verts);
 
-  /// @brief Method .ctor, addr 0x716c4d0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7153754, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::TextElement* te, ::System::Collections::Generic::List_1<::Unity::Collections::NativeSlice_1<::UnityEngine::UIElements::Vertex>>* vertices);
 
-  /// @brief Method .ctor, addr 0x716162c, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71488b0, size 0x1a4, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::TextElement* te, ::System::Collections::Generic::List_1<::Unity::Collections::NativeSlice_1<::UnityEngine::UIElements::Vertex>>* vertices,
                     ::System::Span_1<::UnityEngine::TextCore::Text::ATGMeshInfo> meshInfos);
 
@@ -234,7 +234,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::TextElement_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x716c5c0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7153844, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -297,7 +297,7 @@ public:
   /// @brief Field m_Text, offset 0x90, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Text, put = __cordl_internal_set_m_Text)) ::UnityEngine::UIElements::UxmlStringAttributeDescription* m_Text;
 
-  /// @brief Method Init, addr 0x716c628, size 0x384, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x71538ac, size 0x384, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::TextElement_UxmlTraits* New_ctor();
@@ -350,7 +350,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Text(::UnityEngine::UIElements::UxmlStringAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x716c9ac, size 0x270, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7153c30, size 0x270, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -444,7 +444,7 @@ public:
 
   constexpr void __cordl_internal_set_evt(::UnityEngine::UIElements::EventBase* value);
 
-  /// @brief Method .ctor, addr 0x7168a78, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x714fcfc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -496,7 +496,7 @@ public:
 
   static inline ::UnityEngine::UIElements::TextElement___c__DisplayClass135_1* New_ctor();
 
-  /// @brief Method <EditionHandleEvent>b__0, addr 0x716cc1c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method <EditionHandleEvent>b__0, addr 0x7153ea0, size 0xc0, virtual false, abstract: false, final false
   inline void _EditionHandleEvent_b__0(::UnityEngine::UIElements::FocusEvent* _);
 
   constexpr ::UnityEngine::UIElements::TextElement___c__DisplayClass135_0* const& __cordl_internal_get_CS$__8__locals1() const;
@@ -511,7 +511,7 @@ public:
 
   constexpr void __cordl_internal_set_evtTimestamp(int64_t value);
 
-  /// @brief Method .ctor, addr 0x7168a7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x714fd00, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -989,47 +989,47 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::ITextSelection"
   constexpr operator ::UnityEngine::UIElements::ITextSelection*() noexcept;
 
-  /// @brief Method AnySizeAutoOrNone, addr 0x71602a0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method AnySizeAutoOrNone, addr 0x7147524, size 0x74, virtual false, abstract: false, final false
   static inline bool AnySizeAutoOrNone(::UnityEngine::UIElements::ComputedStyle computedStyle);
 
-  /// @brief Method BuildContextualMenu, addr 0x7168428, size 0x3a0, virtual false, abstract: false, final false
+  /// @brief Method BuildContextualMenu, addr 0x714f6ac, size 0x3a0, virtual false, abstract: false, final false
   inline void BuildContextualMenu(::UnityEngine::UIElements::ContextualMenuPopulateEvent* evt);
 
-  /// @brief Method Copy, addr 0x7168390, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Copy, addr 0x714f614, size 0x4c, virtual false, abstract: false, final false
   inline void Copy(::UnityEngine::UIElements::DropdownMenuAction* a);
 
-  /// @brief Method CopyActionStatus, addr 0x71688fc, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method CopyActionStatus, addr 0x714fb80, size 0x134, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::DropdownMenuAction_Status CopyActionStatus(::UnityEngine::UIElements::DropdownMenuAction* a);
 
-  /// @brief Method Cut, addr 0x7168344, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Cut, addr 0x714f5c8, size 0x4c, virtual false, abstract: false, final false
   inline void Cut(::UnityEngine::UIElements::DropdownMenuAction* a);
 
-  /// @brief Method CutActionStatus, addr 0x71687c8, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method CutActionStatus, addr 0x714fa4c, size 0x134, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::DropdownMenuAction_Status CutActionStatus(::UnityEngine::UIElements::DropdownMenuAction* a);
 
-  /// @brief Method DoMeasure, addr 0x7167140, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method DoMeasure, addr 0x714e3c4, size 0xb8, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector2 DoMeasure(float_t desiredWidth, ::UnityEngine::UIElements::VisualElement_MeasureMode widthMode, float_t desiredHeight,
                                           ::UnityEngine::UIElements::VisualElement_MeasureMode heightMode);
 
-  /// @brief Method DrawCaret, addr 0x7166420, size 0x360, virtual false, abstract: false, final false
+  /// @brief Method DrawCaret, addr 0x714d6a4, size 0x360, virtual false, abstract: false, final false
   inline void DrawCaret(Il2CppObject* mgc);
 
-  /// @brief Method DrawHighlighting, addr 0x7165a78, size 0x9a8, virtual false, abstract: false, final false
+  /// @brief Method DrawHighlighting, addr 0x714ccfc, size 0x9a8, virtual false, abstract: false, final false
   inline void DrawHighlighting(Il2CppObject* mgc);
 
-  /// @brief Method DrawNativeHighlighting, addr 0x716682c, size 0x450, virtual false, abstract: false, final false
+  /// @brief Method DrawNativeHighlighting, addr 0x714dab0, size 0x450, virtual false, abstract: false, final false
   inline void DrawNativeHighlighting(Il2CppObject* mgc);
 
-  /// @brief Method EditionHandleEvent, addr 0x7164dd8, size 0x504, virtual false, abstract: false, final false
+  /// @brief Method EditionHandleEvent, addr 0x714c05c, size 0x504, virtual false, abstract: false, final false
   inline void EditionHandleEvent(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method ElideText, addr 0x7166c7c, size 0x47c, virtual false, abstract: false, final false
+  /// @brief Method ElideText, addr 0x714df00, size 0x47c, virtual false, abstract: false, final false
   inline ::StringW ElideText(::StringW drawText, ::StringW ellipsisText, float_t width, ::UnityEngine::UIElements::TextOverflowPosition textOverflowPosition);
 
-  /// @brief Method GetDefaultValueType, addr 0x71647e4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultValueType, addr 0x714ba68, size 0x14, virtual false, abstract: false, final false
   inline ::StringW GetDefaultValueType();
 
-  /// @brief Method GetLastCharacterAt, addr 0x716b360, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method GetLastCharacterAt, addr 0x71525e4, size 0x140, virtual false, abstract: false, final false
   inline int32_t GetLastCharacterAt(int32_t lineIndex);
 
   /// [EventInterest(new[] { typeof(UnityEngine.UIElements.ContextualMenuPopulateEvent), typeof(UnityEngine.UIElements.KeyDownEvent), typeof(UnityEngine.UIElements.KeyUpEvent),
@@ -1038,255 +1038,255 @@ public:
   /// typeof(UnityEngine.UIElements.PointerMoveEvent), typeof(UnityEngine.UIElements.NavigationMoveEvent), typeof(UnityEngine.UIElements.NavigationSubmitEvent),
   /// typeof(UnityEngine.UIElements.NavigationCancelEvent), typeof(UnityEngine.UIElements.IMEEvent), typeof(UnityEngine.UIElements.GeometryChangedEvent),
   /// typeof(UnityEngine.UIElements.AttachToPanelEvent), typeof(UnityEngine.UIElements.DetachFromPanelEvent) })]
-  /// @brief Method HandleEventBubbleUp, addr 0x7164810, size 0x1dc, virtual true, abstract: false, final false
+  /// @brief Method HandleEventBubbleUp, addr 0x714ba94, size 0x1dc, virtual true, abstract: false, final false
   inline void HandleEventBubbleUp(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method MeasureTextSize, addr 0x71670f8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method MeasureTextSize, addr 0x714e37c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 MeasureTextSize(::StringW textToMeasure, float_t width, ::UnityEngine::UIElements::VisualElement_MeasureMode widthMode, float_t height,
                                                 ::UnityEngine::UIElements::VisualElement_MeasureMode heightMode);
 
   static inline ::UnityEngine::UIElements::TextElement* New_ctor();
 
-  /// @brief Method OnAttachToPanel, addr 0x7164b30, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method OnAttachToPanel, addr 0x714bdb4, size 0x138, virtual false, abstract: false, final false
   inline void OnAttachToPanel(::UnityEngine::UIElements::AttachToPanelEvent* attachEvent);
 
-  /// @brief Method OnDetachFromPanel, addr 0x7164c68, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method OnDetachFromPanel, addr 0x714beec, size 0x16c, virtual false, abstract: false, final false
   inline void OnDetachFromPanel(::UnityEngine::UIElements::DetachFromPanelEvent* detachEvent);
 
-  /// @brief Method OnGenerateTextOver, addr 0x7165864, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method OnGenerateTextOver, addr 0x714cae8, size 0x214, virtual false, abstract: false, final false
   inline void OnGenerateTextOver(Il2CppObject* mgc);
 
-  /// @brief Method OnGenerateTextOverNative, addr 0x71617d0, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method OnGenerateTextOverNative, addr 0x7148a54, size 0x214, virtual false, abstract: false, final false
   inline void OnGenerateTextOverNative(Il2CppObject* mgc);
 
-  /// @brief Method OnGenerateVisualContent, addr 0x7165724, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method OnGenerateVisualContent, addr 0x714c9a8, size 0x140, virtual false, abstract: false, final false
   static inline void OnGenerateVisualContent(Il2CppObject* mgc);
 
-  /// @brief Method Paste, addr 0x71683dc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Paste, addr 0x714f660, size 0x4c, virtual false, abstract: false, final false
   inline void Paste(::UnityEngine::UIElements::DropdownMenuAction* a);
 
-  /// @brief Method PasteActionStatus, addr 0x7168a30, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method PasteActionStatus, addr 0x714fcb4, size 0x48, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::DropdownMenuAction_Status PasteActionStatus(::UnityEngine::UIElements::DropdownMenuAction* a);
 
-  /// @brief Method ProcessMenuCommand, addr 0x71681d0, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method ProcessMenuCommand, addr 0x714f454, size 0x174, virtual false, abstract: false, final false
   inline void ProcessMenuCommand(::StringW command);
 
-  /// @brief Method SetRenderedText, addr 0x71677fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetRenderedText, addr 0x714ea80, size 0x8, virtual false, abstract: false, final false
   inline void SetRenderedText(::StringW value);
 
-  /// @brief Method ShouldElide, addr 0x7166780, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method ShouldElide, addr 0x714da04, size 0x40, virtual false, abstract: false, final false
   inline bool ShouldElide();
 
-  /// @brief Method UnityEngine.UIElements.INotifyValueChanged<System.String>.SetValueWithoutNotify, addr 0x7167668, size 0x194, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.INotifyValueChanged<System.String>.SetValueWithoutNotify, addr 0x714e8ec, size 0x194, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_INotifyValueChanged_System_String__SetValueWithoutNotify(::StringW newValue);
 
-  /// @brief Method UnityEngine.UIElements.INotifyValueChanged<System.String>.get_value, addr 0x71671f8, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.INotifyValueChanged<System.String>.get_value, addr 0x714e47c, size 0x20, virtual true, abstract: false, final true
   inline ::StringW UnityEngine_UIElements_INotifyValueChanged_System_String__get_value();
 
-  /// @brief Method UnityEngine.UIElements.INotifyValueChanged<System.String>.set_value, addr 0x7167218, size 0x30c, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.INotifyValueChanged<System.String>.set_value, addr 0x714e49c, size 0x30c, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_INotifyValueChanged_System_String__set_value(::StringW value);
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.CullString, addr 0x71691ec, size 0xec, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.CullString, addr 0x7150470, size 0xec, virtual true, abstract: false, final true
   inline ::StringW UnityEngine_UIElements_ITextEdition_CullString(::StringW s);
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.RestoreValueAndText, addr 0x7168efc, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.RestoreValueAndText, addr 0x7150180, size 0x14, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_RestoreValueAndText();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.SaveValueAndText, addr 0x7168ed8, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.SaveValueAndText, addr 0x715015c, size 0x24, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_SaveValueAndText();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.UpdateText, addr 0x7168f80, size 0x26c, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.UpdateText, addr 0x7150204, size 0x26c, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_UpdateText(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_AcceptCharacter, addr 0x7168f10, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_AcceptCharacter, addr 0x7150194, size 0x8, virtual true, abstract: false, final true
   inline ::System::Func_2<char16_t, bool>* UnityEngine_UIElements_ITextEdition_get_AcceptCharacter();
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_GetDefaultValueType, addr 0x7168f70, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_GetDefaultValueType, addr 0x71501f4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Func_1<::StringW>* UnityEngine_UIElements_ITextEdition_get_GetDefaultValueType();
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_MoveFocusToCompositeRoot, addr 0x7168f50, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_MoveFocusToCompositeRoot, addr 0x71501d4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Action* UnityEngine_UIElements_ITextEdition_get_MoveFocusToCompositeRoot();
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_UpdateScrollOffset, addr 0x7168f20, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_UpdateScrollOffset, addr 0x71501a4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Action_1<bool>* UnityEngine_UIElements_ITextEdition_get_UpdateScrollOffset();
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_UpdateTextFromValue, addr 0x7168f40, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_UpdateTextFromValue, addr 0x71501c4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Action* UnityEngine_UIElements_ITextEdition_get_UpdateTextFromValue();
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_UpdateValueFromText, addr 0x7168f30, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_UpdateValueFromText, addr 0x71501b4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Action* UnityEngine_UIElements_ITextEdition_get_UpdateValueFromText();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_autoCorrection, addr 0x7169914, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_autoCorrection, addr 0x7150b98, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextEdition_get_autoCorrection();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_hideMobileInput, addr 0x7167ce4, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_hideMobileInput, addr 0x714ef68, size 0x68, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextEdition_get_hideMobileInput();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_hidePlaceholderOnFocus, addr 0x7169830, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_hidePlaceholderOnFocus, addr 0x7150ab4, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextEdition_get_hidePlaceholderOnFocus();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_hideSoftKeyboard, addr 0x7167af0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_hideSoftKeyboard, addr 0x714ed74, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextEdition_get_hideSoftKeyboard();
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_isDelayed, addr 0x7168ec8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_isDelayed, addr 0x715014c, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextEdition_get_isDelayed();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_isPassword, addr 0x716961c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_isPassword, addr 0x71508a0, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextEdition_get_isPassword();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_isReadOnly, addr 0x7167f60, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_isReadOnly, addr 0x714f1e4, size 0x1c, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextEdition_get_isReadOnly();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_keyboardType, addr 0x71678fc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_keyboardType, addr 0x714eb80, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::TouchScreenKeyboardType UnityEngine_UIElements_ITextEdition_get_keyboardType();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_maskChar, addr 0x71692d8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_maskChar, addr 0x715055c, size 0x8, virtual true, abstract: false, final true
   inline char16_t UnityEngine_UIElements_ITextEdition_get_maskChar();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_maxLength, addr 0x7168a80, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_maxLength, addr 0x714fd04, size 0x8, virtual true, abstract: false, final true
   inline int32_t UnityEngine_UIElements_ITextEdition_get_maxLength();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_multiline, addr 0x7167814, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_multiline, addr 0x714ea98, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextEdition_get_multiline();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_placeholder, addr 0x7168d1c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_placeholder, addr 0x714ffa0, size 0x8, virtual true, abstract: false, final true
   inline ::StringW UnityEngine_UIElements_ITextEdition_get_placeholder();
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.get_touchScreenKeyboard, addr 0x71678f4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.get_touchScreenKeyboard, addr 0x714eb78, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::TouchScreenKeyboard* UnityEngine_UIElements_ITextEdition_get_touchScreenKeyboard();
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_AcceptCharacter, addr 0x7168f18, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_AcceptCharacter, addr 0x715019c, size 0x8, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_AcceptCharacter(::System::Func_2<char16_t, bool>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_GetDefaultValueType, addr 0x7168f78, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_GetDefaultValueType, addr 0x71501fc, size 0x8, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_GetDefaultValueType(::System::Func_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_MoveFocusToCompositeRoot, addr 0x7168f58, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_MoveFocusToCompositeRoot, addr 0x71501dc, size 0x8, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_MoveFocusToCompositeRoot(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_UpdateScrollOffset, addr 0x7168f28, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_UpdateScrollOffset, addr 0x71501ac, size 0x8, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_UpdateScrollOffset(::System::Action_1<bool>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_UpdateTextFromValue, addr 0x7168f48, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_UpdateTextFromValue, addr 0x71501cc, size 0x8, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_UpdateTextFromValue(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_UpdateValueFromText, addr 0x7168f38, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_UpdateValueFromText, addr 0x71501bc, size 0x8, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_UpdateValueFromText(::System::Action* value);
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_autoCorrection, addr 0x716991c, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_autoCorrection, addr 0x7150ba0, size 0x94, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_autoCorrection(bool value);
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_hideMobileInput, addr 0x7167d4c, size 0xbc, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_hideMobileInput, addr 0x714efd0, size 0xbc, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_hideMobileInput(bool value);
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_hidePlaceholderOnFocus, addr 0x7169838, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_hidePlaceholderOnFocus, addr 0x7150abc, size 0x8, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_hidePlaceholderOnFocus(bool value);
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_hideSoftKeyboard, addr 0x7167af8, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_hideSoftKeyboard, addr 0x714ed7c, size 0x94, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_hideSoftKeyboard(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_isDelayed, addr 0x7168ed0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_isDelayed, addr 0x7150154, size 0x8, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_isDelayed(bool value);
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_isPassword, addr 0x7169624, size 0xb4, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_isPassword, addr 0x71508a8, size 0xb4, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_isPassword(bool value);
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_isReadOnly, addr 0x7167f7c, size 0xfc, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_isReadOnly, addr 0x714f200, size 0xfc, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_isReadOnly(bool value);
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_keyboardType, addr 0x7167904, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_keyboardType, addr 0x714eb88, size 0x94, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_keyboardType(::UnityEngine::TouchScreenKeyboardType value);
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_maskChar, addr 0x71692e0, size 0x12c, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_maskChar, addr 0x7150564, size 0x12c, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_maskChar(char16_t value);
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_maxLength, addr 0x7168a88, size 0x13c, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_maxLength, addr 0x714fd0c, size 0x13c, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_maxLength(int32_t value);
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_multiline, addr 0x716781c, size 0xd8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_multiline, addr 0x714eaa0, size 0xd8, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_multiline(bool value);
 
-  /// @brief Method UnityEngine.UIElements.ITextEdition.set_placeholder, addr 0x7168d24, size 0x1a4, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextEdition.set_placeholder, addr 0x714ffa8, size 0x1a4, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextEdition_set_placeholder(::StringW value);
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.HasSelection, addr 0x716a6f4, size 0xc8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.HasSelection, addr 0x7151978, size 0xc8, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextSelection_HasSelection();
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.SelectAll, addr 0x716a55c, size 0xcc, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.SelectAll, addr 0x71517e0, size 0xcc, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextSelection_SelectAll();
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.SelectNone, addr 0x716a628, size 0xcc, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.SelectNone, addr 0x71518ac, size 0xcc, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextSelection_SelectNone();
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.get_cursorIndex, addr 0x7169d54, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.get_cursorIndex, addr 0x7150fd8, size 0xd0, virtual true, abstract: false, final true
   inline int32_t UnityEngine_UIElements_ITextSelection_get_cursorIndex();
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.get_cursorPosition, addr 0x716af8c, size 0x134, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.get_cursorPosition, addr 0x7152210, size 0x134, virtual true, abstract: false, final true
   inline ::UnityEngine::Vector2 UnityEngine_UIElements_ITextSelection_get_cursorPosition();
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.get_cursorWidth, addr 0x716b358, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.get_cursorWidth, addr 0x71525dc, size 0x8, virtual true, abstract: false, final true
   inline float_t UnityEngine_UIElements_ITextSelection_get_cursorWidth();
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.get_doubleClickSelectsWord, addr 0x716a7bc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.get_doubleClickSelectsWord, addr 0x7151a40, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextSelection_get_doubleClickSelectsWord();
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.get_isSelectable, addr 0x7169bb0, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.get_isSelectable, addr 0x7150e34, size 0x20, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextSelection_get_isSelectable();
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.get_lineHeightAtCursorPosition, addr 0x716b164, size 0xcc, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.get_lineHeightAtCursorPosition, addr 0x71523e8, size 0xcc, virtual true, abstract: false, final true
   inline float_t UnityEngine_UIElements_ITextSelection_get_lineHeightAtCursorPosition();
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.get_selectAllOnFocus, addr 0x716aba4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.get_selectAllOnFocus, addr 0x7151e28, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextSelection_get_selectAllOnFocus();
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.get_selectAllOnMouseUp, addr 0x716ad98, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.get_selectAllOnMouseUp, addr 0x715201c, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextSelection_get_selectAllOnMouseUp();
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.get_selectIndex, addr 0x716a158, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.get_selectIndex, addr 0x71513dc, size 0xd0, virtual true, abstract: false, final true
   inline int32_t UnityEngine_UIElements_ITextSelection_get_selectIndex();
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.get_tripleClickSelectsLine, addr 0x716a9b0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.get_tripleClickSelectsLine, addr 0x7151c34, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_UIElements_ITextSelection_get_tripleClickSelectsLine();
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.set_cursorIndex, addr 0x7169e24, size 0x1dc, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.set_cursorIndex, addr 0x71510a8, size 0x1dc, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextSelection_set_cursorIndex(int32_t value);
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.set_doubleClickSelectsWord, addr 0x716a7c4, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.set_doubleClickSelectsWord, addr 0x7151a48, size 0x94, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextSelection_set_doubleClickSelectsWord(bool value);
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.set_isSelectable, addr 0x7169bd0, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.set_isSelectable, addr 0x7150e54, size 0xd0, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextSelection_set_isSelectable(bool value);
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.set_selectAllOnFocus, addr 0x716abac, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.set_selectAllOnFocus, addr 0x7151e30, size 0x94, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextSelection_set_selectAllOnFocus(bool value);
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.set_selectAllOnMouseUp, addr 0x716ada0, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.set_selectAllOnMouseUp, addr 0x7152024, size 0x94, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextSelection_set_selectAllOnMouseUp(bool value);
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.set_selectIndex, addr 0x716a228, size 0x1dc, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.set_selectIndex, addr 0x71514ac, size 0x1dc, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextSelection_set_selectIndex(int32_t value);
 
-  /// @brief Method UnityEngine.UIElements.ITextSelection.set_tripleClickSelectsLine, addr 0x716a9b8, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UIElements.ITextSelection.set_tripleClickSelectsLine, addr 0x7151c3c, size 0x94, virtual true, abstract: false, final true
   inline void UnityEngine_UIElements_ITextSelection_set_tripleClickSelectsLine(bool value);
 
-  /// @brief Method UpdateTooltip, addr 0x71667c0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method UpdateTooltip, addr 0x714da44, size 0x6c, virtual false, abstract: false, final false
   inline void UpdateTooltip();
 
-  /// @brief Method UpdateVisibleText, addr 0x71649ec, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method UpdateVisibleText, addr 0x714bc70, size 0x144, virtual false, abstract: false, final false
   inline void UpdateVisibleText();
 
   constexpr ::System::Action* const& __cordl_internal_get__OnPlaceholderChanged_k__BackingField() const;
@@ -1553,7 +1553,7 @@ public:
 
   constexpr void __cordl_internal_set_onIsReadOnlyChanged(::System::Action_1<bool>* value);
 
-  /// @brief Method .ctor, addr 0x7164508, size 0x2dc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x714b78c, size 0x2dc, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_autoCorrectionProperty();
@@ -1611,126 +1611,126 @@ public:
   static inline ::UnityEngine::UIElements::BindingId getStaticF_valueProperty();
 
   /// [CompilerGenerated]
-  /// @brief Method get_OnPlaceholderChanged, addr 0x7168f60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_OnPlaceholderChanged, addr 0x71501e4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Action* get_OnPlaceholderChanged();
 
   /// [CompilerGenerated]
-  /// @brief Method get_PostProcessTextVertices, addr 0x71647f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PostProcessTextVertices, addr 0x714ba7c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Action_1<::UnityEngine::UIElements::TextElement_GlyphsEnumerable>* get_PostProcessTextVertices();
 
-  /// @brief Method get_autoCorrection, addr 0x71699b0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_autoCorrection, addr 0x7150c34, size 0xa4, virtual false, abstract: false, final false
   inline bool get_autoCorrection();
 
-  /// @brief Method get_cursorColor, addr 0x716b2c4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_cursorColor, addr 0x7152548, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_cursorColor();
 
-  /// @brief Method get_cursorIndex, addr 0x716a000, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_cursorIndex, addr 0x7151284, size 0xa4, virtual false, abstract: false, final false
   inline int32_t get_cursorIndex();
 
-  /// @brief Method get_cursorPosition, addr 0x716b0c0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_cursorPosition, addr 0x7152344, size 0xa4, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_cursorPosition();
 
-  /// @brief Method get_displayTooltipWhenElided, addr 0x7165654, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_displayTooltipWhenElided, addr 0x714c8d8, size 0x8, virtual false, abstract: false, final false
   inline bool get_displayTooltipWhenElided();
 
-  /// @brief Method get_doubleClickSelectsWord, addr 0x716a858, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_doubleClickSelectsWord, addr 0x7151adc, size 0xa4, virtual false, abstract: false, final false
   inline bool get_doubleClickSelectsWord();
 
   /// [CompilerGenerated]
-  /// @brief Method get_editingManipulator, addr 0x7167804, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_editingManipulator, addr 0x714ea88, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::TextEditingManipulator* get_editingManipulator();
 
-  /// @brief Method get_edition, addr 0x715f848, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_edition, addr 0x7146acc, size 0x4, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::ITextEdition* get_edition();
 
-  /// @brief Method get_effectiveMaskChar, addr 0x7169564, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method get_effectiveMaskChar, addr 0x71507e8, size 0xb8, virtual false, abstract: false, final false
   inline char16_t get_effectiveMaskChar();
 
-  /// @brief Method get_emojiFallbackSupport, addr 0x71654dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_emojiFallbackSupport, addr 0x714c760, size 0x8, virtual false, abstract: false, final false
   inline bool get_emojiFallbackSupport();
 
-  /// @brief Method get_enableRichText, addr 0x7165420, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_enableRichText, addr 0x714c6a4, size 0x8, virtual false, abstract: false, final false
   inline bool get_enableRichText();
 
-  /// @brief Method get_hasFocus, addr 0x7167104, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_hasFocus, addr 0x714e388, size 0x3c, virtual false, abstract: false, final false
   inline bool get_hasFocus();
 
-  /// @brief Method get_hideMobileInput, addr 0x7167e08, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_hideMobileInput, addr 0x714f08c, size 0xa4, virtual false, abstract: false, final false
   inline bool get_hideMobileInput();
 
-  /// @brief Method get_hideSoftKeyboard, addr 0x7167b8c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_hideSoftKeyboard, addr 0x714ee10, size 0xa4, virtual false, abstract: false, final false
   inline bool get_hideSoftKeyboard();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isElided, addr 0x7165714, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isElided, addr 0x714c998, size 0x8, virtual false, abstract: false, final false
   inline bool get_isElided();
 
-  /// @brief Method get_isPassword, addr 0x71696d8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_isPassword, addr 0x715095c, size 0xa4, virtual false, abstract: false, final false
   inline bool get_isPassword();
 
-  /// @brief Method get_isReadOnly, addr 0x7168078, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_isReadOnly, addr 0x714f2fc, size 0xa4, virtual false, abstract: false, final false
   inline bool get_isReadOnly();
 
-  /// @brief Method get_isSelectable, addr 0x7169b08, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method get_isSelectable, addr 0x7150d8c, size 0xa0, virtual false, abstract: false, final false
   inline bool get_isSelectable();
 
-  /// @brief Method get_keyboardType, addr 0x7167998, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_keyboardType, addr 0x714ec1c, size 0xa4, virtual false, abstract: false, final false
   inline ::UnityEngine::TouchScreenKeyboardType get_keyboardType();
 
-  /// @brief Method get_maskChar, addr 0x716940c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_maskChar, addr 0x7150690, size 0xa4, virtual false, abstract: false, final false
   inline char16_t get_maskChar();
 
-  /// @brief Method get_maxLength, addr 0x7168bc4, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_maxLength, addr 0x714fe48, size 0xa4, virtual false, abstract: false, final false
   inline int32_t get_maxLength();
 
-  /// @brief Method get_needsPlaceholderIfTextIsEmpty, addr 0x7169840, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method get_needsPlaceholderIfTextIsEmpty, addr 0x7150ac4, size 0xd4, virtual false, abstract: false, final false
   inline bool get_needsPlaceholderIfTextIsEmpty();
 
-  /// @brief Method get_originalText, addr 0x7169ba8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_originalText, addr 0x7150e2c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_originalText();
 
-  /// @brief Method get_parseEscapeSequences, addr 0x7165598, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_parseEscapeSequences, addr 0x714c81c, size 0x8, virtual false, abstract: false, final false
   inline bool get_parseEscapeSequences();
 
-  /// @brief Method get_renderedText, addr 0x715f658, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method get_renderedText, addr 0x71468dc, size 0x1ac, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::RenderedText get_renderedText();
 
-  /// @brief Method get_renderedTextString, addr 0x715db0c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method get_renderedTextString, addr 0x7144d90, size 0xb0, virtual false, abstract: false, final false
   inline ::StringW get_renderedTextString();
 
-  /// @brief Method get_selectAllOnFocus, addr 0x716ac40, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_selectAllOnFocus, addr 0x7151ec4, size 0xa4, virtual false, abstract: false, final false
   inline bool get_selectAllOnFocus();
 
-  /// @brief Method get_selectAllOnMouseUp, addr 0x716ae34, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_selectAllOnMouseUp, addr 0x71520b8, size 0xa4, virtual false, abstract: false, final false
   inline bool get_selectAllOnMouseUp();
 
-  /// @brief Method get_selectIndex, addr 0x716a404, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_selectIndex, addr 0x7151688, size 0xa4, virtual false, abstract: false, final false
   inline int32_t get_selectIndex();
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method get_selectingManipulator, addr 0x7163acc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_selectingManipulator, addr 0x714ad50, size 0x6c, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::TextSelectingManipulator* get_selectingManipulator();
 
-  /// @brief Method get_selection, addr 0x7164dd4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_selection, addr 0x714c058, size 0x4, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::ITextSelection* get_selection();
 
-  /// @brief Method get_selectionColor, addr 0x716b230, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_selectionColor, addr 0x71524b4, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_selectionColor();
 
-  /// @brief Method get_showPlaceholderText, addr 0x715f804, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_showPlaceholderText, addr 0x7146a88, size 0x44, virtual false, abstract: false, final false
   inline bool get_showPlaceholderText();
 
-  /// @brief Method get_text, addr 0x71652dc, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method get_text, addr 0x714c560, size 0x98, virtual true, abstract: false, final false
   inline ::StringW get_text();
 
-  /// @brief Method get_tripleClickSelectsLine, addr 0x716aa4c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_tripleClickSelectsLine, addr 0x7151cd0, size 0xa4, virtual false, abstract: false, final false
   inline bool get_tripleClickSelectsLine();
 
   /// [CompilerGenerated]
-  /// @brief Method get_uitkTextHandle, addr 0x7164800, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_uitkTextHandle, addr 0x714ba84, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UITKTextHandle* get_uitkTextHandle();
 
-  /// @brief Method get_value, addr 0x7167524, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x714e7a8, size 0x98, virtual false, abstract: false, final false
   inline ::StringW get_value();
 
   /// @brief Convert to "::UnityEngine::UIElements::IExperimentalFeatures"
@@ -1800,88 +1800,88 @@ public:
   static inline void setStaticF_valueProperty(::UnityEngine::UIElements::BindingId value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_OnPlaceholderChanged, addr 0x7168f68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_OnPlaceholderChanged, addr 0x71501ec, size 0x8, virtual false, abstract: false, final false
   inline void set_OnPlaceholderChanged(::System::Action* value);
 
-  /// @brief Method set_autoCorrection, addr 0x7169a54, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_autoCorrection, addr 0x7150cd8, size 0xb4, virtual false, abstract: false, final false
   inline void set_autoCorrection(bool value);
 
-  /// @brief Method set_cursorColor, addr 0x716b2d8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method set_cursorColor, addr 0x715255c, size 0x80, virtual false, abstract: false, final false
   inline void set_cursorColor(::UnityEngine::Color value);
 
-  /// @brief Method set_cursorIndex, addr 0x716a0a4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_cursorIndex, addr 0x7151328, size 0xb4, virtual false, abstract: false, final false
   inline void set_cursorIndex(int32_t value);
 
-  /// @brief Method set_displayTooltipWhenElided, addr 0x716565c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method set_displayTooltipWhenElided, addr 0x714c8e0, size 0xb8, virtual false, abstract: false, final false
   inline void set_displayTooltipWhenElided(bool value);
 
-  /// @brief Method set_doubleClickSelectsWord, addr 0x716a8fc, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_doubleClickSelectsWord, addr 0x7151b80, size 0xb4, virtual false, abstract: false, final false
   inline void set_doubleClickSelectsWord(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_editingManipulator, addr 0x716780c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_editingManipulator, addr 0x714ea90, size 0x8, virtual false, abstract: false, final false
   inline void set_editingManipulator(::UnityEngine::UIElements::TextEditingManipulator* value);
 
-  /// @brief Method set_emojiFallbackSupport, addr 0x71654e4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_emojiFallbackSupport, addr 0x714c768, size 0xb4, virtual false, abstract: false, final false
   inline void set_emojiFallbackSupport(bool value);
 
-  /// @brief Method set_enableRichText, addr 0x7165428, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_enableRichText, addr 0x714c6ac, size 0xb4, virtual false, abstract: false, final false
   inline void set_enableRichText(bool value);
 
-  /// @brief Method set_hideMobileInput, addr 0x7167eac, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_hideMobileInput, addr 0x714f130, size 0xb4, virtual false, abstract: false, final false
   inline void set_hideMobileInput(bool value);
 
-  /// @brief Method set_hideSoftKeyboard, addr 0x7167c30, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_hideSoftKeyboard, addr 0x714eeb4, size 0xb4, virtual false, abstract: false, final false
   inline void set_hideSoftKeyboard(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isElided, addr 0x716571c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isElided, addr 0x714c9a0, size 0x8, virtual false, abstract: false, final false
   inline void set_isElided(bool value);
 
-  /// @brief Method set_isPassword, addr 0x716977c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_isPassword, addr 0x7150a00, size 0xb4, virtual false, abstract: false, final false
   inline void set_isPassword(bool value);
 
-  /// @brief Method set_isReadOnly, addr 0x716811c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_isReadOnly, addr 0x714f3a0, size 0xb4, virtual false, abstract: false, final false
   inline void set_isReadOnly(bool value);
 
-  /// @brief Method set_isSelectable, addr 0x7169ca0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_isSelectable, addr 0x7150f24, size 0xb4, virtual false, abstract: false, final false
   inline void set_isSelectable(bool value);
 
-  /// @brief Method set_keyboardType, addr 0x7167a3c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_keyboardType, addr 0x714ecc0, size 0xb4, virtual false, abstract: false, final false
   inline void set_keyboardType(::UnityEngine::TouchScreenKeyboardType value);
 
-  /// @brief Method set_maskChar, addr 0x71694b0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_maskChar, addr 0x7150734, size 0xb4, virtual false, abstract: false, final false
   inline void set_maskChar(char16_t value);
 
-  /// @brief Method set_maxLength, addr 0x7168c68, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_maxLength, addr 0x714feec, size 0xb4, virtual false, abstract: false, final false
   inline void set_maxLength(int32_t value);
 
-  /// @brief Method set_parseEscapeSequences, addr 0x71655a0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_parseEscapeSequences, addr 0x714c824, size 0xb4, virtual false, abstract: false, final false
   inline void set_parseEscapeSequences(bool value);
 
-  /// @brief Method set_selectAllOnFocus, addr 0x716ace4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_selectAllOnFocus, addr 0x7151f68, size 0xb4, virtual false, abstract: false, final false
   inline void set_selectAllOnFocus(bool value);
 
-  /// @brief Method set_selectAllOnMouseUp, addr 0x716aed8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_selectAllOnMouseUp, addr 0x715215c, size 0xb4, virtual false, abstract: false, final false
   inline void set_selectAllOnMouseUp(bool value);
 
-  /// @brief Method set_selectIndex, addr 0x716a4a8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_selectIndex, addr 0x715172c, size 0xb4, virtual false, abstract: false, final false
   inline void set_selectIndex(int32_t value);
 
-  /// @brief Method set_selectionColor, addr 0x716b244, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method set_selectionColor, addr 0x71524c8, size 0x80, virtual false, abstract: false, final false
   inline void set_selectionColor(::UnityEngine::Color value);
 
-  /// @brief Method set_text, addr 0x7165374, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method set_text, addr 0x714c5f8, size 0xac, virtual true, abstract: false, final false
   inline void set_text(::StringW value);
 
-  /// @brief Method set_tripleClickSelectsLine, addr 0x716aaf0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_tripleClickSelectsLine, addr 0x7151d74, size 0xb4, virtual false, abstract: false, final false
   inline void set_tripleClickSelectsLine(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_uitkTextHandle, addr 0x7164808, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_uitkTextHandle, addr 0x714ba8c, size 0x8, virtual false, abstract: false, final false
   inline void set_uitkTextHandle(::UnityEngine::UIElements::UITKTextHandle* value);
 
-  /// @brief Method set_value, addr 0x71675bc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method set_value, addr 0x714e840, size 0xac, virtual false, abstract: false, final false
   inline void set_value(::StringW value);
 
 protected:

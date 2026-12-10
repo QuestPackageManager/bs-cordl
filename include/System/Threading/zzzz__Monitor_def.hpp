@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/Monitor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -23,62 +23,62 @@ namespace System::Threading {
 class CORDL_TYPE Monitor : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Enter, addr 0x6104174, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Enter, addr 0x60eb3e0, size 0x4, virtual false, abstract: false, final false
   static inline void Enter(::System::Object* obj);
 
-  /// @brief Method Enter, addr 0x6100ef4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Enter, addr 0x60e8160, size 0x1c, virtual false, abstract: false, final false
   static inline void Enter(::System::Object* obj, ::by_ref<bool> lockTaken);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method Exit, addr 0x6104178, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Exit, addr 0x60eb3e4, size 0x4, virtual false, abstract: false, final false
   static inline void Exit(::System::Object* obj);
 
-  /// @brief Method Monitor_pulse, addr 0x6108724, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Monitor_pulse, addr 0x60ef990, size 0x4, virtual false, abstract: false, final false
   static inline void Monitor_pulse(::System::Object* obj);
 
-  /// @brief Method Monitor_pulse_all, addr 0x6108728, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Monitor_pulse_all, addr 0x60ef994, size 0x4, virtual false, abstract: false, final false
   static inline void Monitor_pulse_all(::System::Object* obj);
 
-  /// @brief Method Monitor_test_synchronised, addr 0x6108720, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Monitor_test_synchronised, addr 0x60ef98c, size 0x4, virtual false, abstract: false, final false
   static inline bool Monitor_test_synchronised(::System::Object* obj);
 
-  /// @brief Method Monitor_wait, addr 0x610872c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Monitor_wait, addr 0x60ef998, size 0x4, virtual false, abstract: false, final false
   static inline bool Monitor_wait(::System::Object* obj, int32_t ms);
 
-  /// @brief Method ObjPulse, addr 0x6108660, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method ObjPulse, addr 0x60ef8cc, size 0x60, virtual false, abstract: false, final false
   static inline void ObjPulse(::System::Object* obj);
 
-  /// @brief Method ObjPulseAll, addr 0x61086c0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method ObjPulseAll, addr 0x60ef92c, size 0x60, virtual false, abstract: false, final false
   static inline void ObjPulseAll(::System::Object* obj);
 
-  /// @brief Method ObjWait, addr 0x61085b0, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method ObjWait, addr 0x60ef81c, size 0xb0, virtual false, abstract: false, final false
   static inline bool ObjWait(bool exitContext, int32_t millisecondsTimeout, ::System::Object* obj);
 
-  /// @brief Method Pulse, addr 0x6105220, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Pulse, addr 0x60ec48c, size 0x54, virtual false, abstract: false, final false
   static inline void Pulse(::System::Object* obj);
 
-  /// @brief Method PulseAll, addr 0x6101114, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method PulseAll, addr 0x60e8380, size 0x54, virtual false, abstract: false, final false
   static inline void PulseAll(::System::Object* obj);
 
-  /// @brief Method ReliableEnter, addr 0x6108498, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ReliableEnter, addr 0x60ef704, size 0xc, virtual false, abstract: false, final false
   static inline void ReliableEnter(::System::Object* obj, ::by_ref<bool> lockTaken);
 
-  /// @brief Method ReliableEnterTimeout, addr 0x61084c0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method ReliableEnterTimeout, addr 0x60ef72c, size 0x94, virtual false, abstract: false, final false
   static inline void ReliableEnterTimeout(::System::Object* obj, int32_t timeout, ::by_ref<bool> lockTaken);
 
-  /// @brief Method ThrowLockTakenException, addr 0x6108434, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ThrowLockTakenException, addr 0x60ef6a0, size 0x64, virtual false, abstract: false, final false
   static inline void ThrowLockTakenException();
 
-  /// @brief Method TryEnter, addr 0x61084a4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method TryEnter, addr 0x60ef710, size 0x1c, virtual false, abstract: false, final false
   static inline void TryEnter(::System::Object* obj, ::by_ref<bool> lockTaken);
 
-  /// @brief Method Wait, addr 0x6101828, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Wait, addr 0x60e8a94, size 0x8, virtual false, abstract: false, final false
   static inline bool Wait(::System::Object* obj, int32_t millisecondsTimeout);
 
-  /// @brief Method Wait, addr 0x6108554, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Wait, addr 0x60ef7c0, size 0x5c, virtual false, abstract: false, final false
   static inline bool Wait(::System::Object* obj, int32_t millisecondsTimeout, bool exitContext);
 
-  /// @brief Method try_enter_with_atomic_var, addr 0x6108730, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method try_enter_with_atomic_var, addr 0x60ef99c, size 0x4, virtual false, abstract: false, final false
   static inline void try_enter_with_atomic_var(::System::Object* obj, int32_t millisecondsTimeout, ::by_ref<bool> lockTaken);
 
 protected:

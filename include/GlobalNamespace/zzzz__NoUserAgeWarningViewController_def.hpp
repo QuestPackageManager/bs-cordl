@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NoUserAgeWarningViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__CompletableViewController_def.hpp"
@@ -25,10 +25,10 @@ public:
   /// @brief Field _confirmButton, offset 0x80, size 0x8
   __declspec(property(get = __cordl_internal_get__confirmButton, put = __cordl_internal_set__confirmButton)) ::UnityW<::UnityEngine::UI::Button> _confirmButton;
 
-  /// @brief Method DidActivate, addr 0x5e750f8, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5e5c364, size 0xec, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method DidDeactivate, addr 0x5e751e4, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method DidDeactivate, addr 0x5e5c450, size 0x34, virtual true, abstract: false, final false
   inline void DidDeactivate(bool removedFromHierarchy, bool screenSystemDisabling);
 
   static inline ::GlobalNamespace::NoUserAgeWarningViewController* New_ctor();
@@ -39,7 +39,7 @@ public:
 
   constexpr void __cordl_internal_set__confirmButton(::UnityW<::UnityEngine::UI::Button> value);
 
-  /// @brief Method .ctor, addr 0x5e75218, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e5c484, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

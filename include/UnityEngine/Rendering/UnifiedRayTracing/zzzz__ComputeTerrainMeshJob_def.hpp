@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UnifiedRayTracing/ComputeTerrainMeshJob.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Collections/zzzz__NativeArray_1_def.hpp"
@@ -37,17 +37,17 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobParallelFor"
   constexpr operator ::Unity::Jobs::IJobParallelFor*();
 
-  /// @brief Method CalculateTerrainNormal, addr 0x6e457a0, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method CalculateTerrainNormal, addr 0x6e2ca18, size 0x254, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 CalculateTerrainNormal(::Unity::Collections::NativeArray_1<float_t> heightmap, int32_t x, int32_t y, int32_t width, int32_t height,
                                                                     ::Unity::Mathematics::float3 scale);
 
-  /// @brief Method DisposeArrays, addr 0x6e45580, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method DisposeArrays, addr 0x6e2c7f8, size 0xe8, virtual false, abstract: false, final false
   inline void DisposeArrays();
 
-  /// @brief Method Execute, addr 0x6e45668, size 0x138, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x6e2c8e0, size 0x138, virtual true, abstract: false, final true
   inline void Execute(int32_t index);
 
-  /// @brief Method SampleHeight, addr 0x6e459f4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SampleHeight, addr 0x6e2cc6c, size 0x30, virtual false, abstract: false, final false
   static inline float_t SampleHeight(int32_t x, int32_t y, int32_t width, int32_t height, ::Unity::Collections::NativeArray_1<float_t> heightmap, float_t scale);
 
   /// @brief Convert to "::Unity::Jobs::IJobParallelFor"
@@ -70,7 +70,7 @@ public:
                                   ::Unity::Collections::NativeArray_1<int32_t> indices) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20534 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20532 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x78 };

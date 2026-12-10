@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/EventDescriptor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__MemberDescriptor_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(EventDescriptor)
 namespace System {
 class Attribute;
@@ -26,7 +26,7 @@ public:
   // Declarations
   static inline ::System::ComponentModel::EventDescriptor* New_ctor(::StringW name, ::ArrayW<::System::Attribute*> attrs);
 
-  /// @brief Method .ctor, addr 0x6825d68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x680cfe0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::ArrayW<::System::Attribute*> attrs);
 
 protected:
@@ -44,7 +44,7 @@ public:
   EventDescriptor(EventDescriptor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12203 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12201 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
