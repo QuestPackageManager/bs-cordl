@@ -1,0 +1,97 @@
+{
+  "$schema": "https://raw.githubusercontent.com/QuestPackageManager/QPM.Package/refs/heads/main/qpm.shared.schema.json",
+  "config": {
+    "configVersion": "2.0.0",
+    "id": "bs-cordl",
+    "version": "0.1.0",
+    "additionalData": {
+      "description": "",
+      "author": "",
+      "license": "",
+      "url": "https://github.com/QuestPackageManager/bs-cordl"
+    },
+    "workspace": {
+      "scripts": {
+        "build": [
+          "cmake -G Ninja -DCMAKE_BUILD_TYPE=RelWithDebInfo -B ./build -S .",
+          "cmake --build ./build"
+        ]
+      },
+      "ndk": "^30.0.16248370",
+      "toolchainOut": "toolchain.json",
+      "cmake": true
+    },
+    "dependencies": {
+      "libil2cpp": {
+        "versionRange": "^39.0.1",
+        "qmod": "none"
+      },
+      "beatsaber-hook": {
+        "versionRange": "^9.5.1",
+        "qmod": "required"
+      }
+    },
+    "devDependencies": {},
+    "dependenciesDirectory": "extern",
+    "sharedDirectory": "include",
+    "compileOptions": {
+      "includePaths": [
+        ""
+      ],
+      "cppFlags": [
+        "-fdeclspec",
+        "-DUNITY_6",
+        "-DUNITY_6_3",
+        "-DHAS_CODEGEN",
+        "-Wno-invalid-offsetof"
+      ]
+    }
+  },
+  "restoredDependencies": {
+    "libil2cpp": {
+      "restoredVersion": "39.0.1",
+      "qpkgChecksum": "d842433f7b4674588bbb10cd269914390b2c2baa4d99e99d0cb2133e997305df",
+      "restoredBinaries": [],
+      "restoredEnv": {}
+    },
+    "fmt": {
+      "restoredVersion": "12.2.1",
+      "qpkgChecksum": "918012cba1ed2c388ffab91a7bf66e101d0afea8581f0aad9d971097f4217e7d",
+      "restoredBinaries": [],
+      "restoredEnv": {}
+    },
+    "flamingo": {
+      "restoredVersion": "1.3.3",
+      "qpkgChecksum": "0e0e706fd3130af5930d04a264289c05ad3dde14d8a75d63de8b7d3e31f02eac",
+      "restoredBinaries": [
+        "build/libflamingo.so"
+      ],
+      "restoredEnv": {}
+    },
+    "scotland2": {
+      "restoredVersion": "0.1.10",
+      "qpkgChecksum": "3588cd163e5cf7c6dd00e2a09d314fe0fd91f1224c47c27d79a5a7ba636804dd",
+      "restoredBinaries": [
+        "build/libsl2.so"
+      ],
+      "restoredEnv": {}
+    },
+    "beatsaber-hook": {
+      "restoredVersion": "9.5.1",
+      "qpkgChecksum": "be1ed0df96b82d0e9a3dd406a2db71ffc4e948dccfc5336845f784b465efd0b1",
+      "restoredBinaries": [
+        "build/libbeatsaber-hook.so"
+      ],
+      "restoredEnv": {}
+    },
+    "paper2_scotland2": {
+      "restoredVersion": "4.8.1",
+      "qpkgChecksum": "da6439e3f0f09384cdcf95ee5329ad990ae8d0f96b0e661b093231a955b21f75",
+      "restoredBinaries": [
+        "build/arm64-v8a/libpaper2_scotland2.so"
+      ],
+      "restoredEnv": {}
+    }
+  },
+  "env": {}
+}
