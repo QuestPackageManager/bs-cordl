@@ -17,18 +17,22 @@
           "cmake --build ./build"
         ]
       },
+      "env": {
+        "QMOD_GAME_ID": "com.beatgames.beatsaber",
+        "QMOD_GAME_VERSION": "1.47.0_38915"
+      },
       "ndk": "^30.0.16248370",
       "toolchainOut": "toolchain.json",
       "cmake": true
     },
     "dependencies": {
-      "libil2cpp": {
-        "versionRange": "^39.0.1",
-        "qmod": "none"
-      },
       "beatsaber-hook": {
         "versionRange": "^9.5.1",
         "qmod": "required"
+      },
+      "libil2cpp": {
+        "versionRange": "^39.0.1",
+        "qmod": "none"
       }
     },
     "devDependencies": {},
@@ -48,6 +52,22 @@
     }
   },
   "restoredDependencies": {
+    "beatsaber-hook": {
+      "restoredVersion": "9.5.1",
+      "qpkgChecksum": "be1ed0df96b82d0e9a3dd406a2db71ffc4e948dccfc5336845f784b465efd0b1",
+      "restoredBinaries": [
+        "build/libbeatsaber-hook.so"
+      ],
+      "restoredEnv": {}
+    },
+    "flamingo": {
+      "restoredVersion": "1.3.3",
+      "qpkgChecksum": "0e0e706fd3130af5930d04a264289c05ad3dde14d8a75d63de8b7d3e31f02eac",
+      "restoredBinaries": [
+        "build/libflamingo.so"
+      ],
+      "restoredEnv": {}
+    },
     "libil2cpp": {
       "restoredVersion": "39.0.1",
       "qpkgChecksum": "d842433f7b4674588bbb10cd269914390b2c2baa4d99e99d0cb2133e997305df",
@@ -60,11 +80,11 @@
       "restoredBinaries": [],
       "restoredEnv": {}
     },
-    "flamingo": {
-      "restoredVersion": "1.3.3",
-      "qpkgChecksum": "0e0e706fd3130af5930d04a264289c05ad3dde14d8a75d63de8b7d3e31f02eac",
+    "paper2_scotland2": {
+      "restoredVersion": "4.8.1",
+      "qpkgChecksum": "da6439e3f0f09384cdcf95ee5329ad990ae8d0f96b0e661b093231a955b21f75",
       "restoredBinaries": [
-        "build/libflamingo.so"
+        "build/arm64-v8a/libpaper2_scotland2.so"
       ],
       "restoredEnv": {}
     },
@@ -75,23 +95,10 @@
         "build/libsl2.so"
       ],
       "restoredEnv": {}
-    },
-    "beatsaber-hook": {
-      "restoredVersion": "9.5.1",
-      "qpkgChecksum": "be1ed0df96b82d0e9a3dd406a2db71ffc4e948dccfc5336845f784b465efd0b1",
-      "restoredBinaries": [
-        "build/libbeatsaber-hook.so"
-      ],
-      "restoredEnv": {}
-    },
-    "paper2_scotland2": {
-      "restoredVersion": "4.8.1",
-      "qpkgChecksum": "da6439e3f0f09384cdcf95ee5329ad990ae8d0f96b0e661b093231a955b21f75",
-      "restoredBinaries": [
-        "build/arm64-v8a/libpaper2_scotland2.so"
-      ],
-      "restoredEnv": {}
     }
   },
-  "env": {}
+  "env": {
+    "QMOD_GAME_ID": "com.beatgames.beatsaber",
+    "QMOD_GAME_VERSION": "1.47.0_38915"
+  }
 }
