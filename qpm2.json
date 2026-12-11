@@ -14,6 +14,10 @@
         "cmake --build ./build"
       ]
     },
+    "env": {
+      "QMOD_GAME_ID": "com.beatgames.beatsaber",
+      "QMOD_GAME_VERSION": "1.47.0_38915"
+    },
     "ndk": "^30.0.16248370",
     "toolchainOut": "toolchain.json",
     "cmake": true

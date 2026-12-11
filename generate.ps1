@@ -46,11 +46,16 @@ if (Test-Path "$PSScriptRoot/types.json.zip" -ErrorAction SilentlyContinue) {
 Compress-Archive -Path "$PSScriptRoot/types.json" -DestinationPath "$PSScriptRoot/types.json.zip"
 Remove-Item "$PSScriptRoot/types.json" -Force
 
-# Create version.txt
+# Create version.txt and update QMOD_GAME_VERSION in qpm2.json
 $content = Get-Content "$PSScriptRoot/apk/apktool.yml"
-$versionline = ($content -match 'versionName:\s*[\.\d]+' | Select-Object -First 1)
+$versionline = ($content -match 'versionName:\s*[\.\d_]+' | Select-Object -First 1)
 $version = $versionline.Trim().Split(" ")[1]
 [System.IO.File]::WriteAllText("$PSScriptRoot/include/version.txt", $version)
+
+$qpmJsonPath = "$PSScriptRoot/qpm2.json"
+$qpmText = [System.IO.File]::ReadAllText($qpmJsonPath)
+$qpmText = [regex]::Replace($qpmText, '("QMOD_GAME_VERSION"\s*:\s*")[^"]*(")', "`${1}$version`${2}")
+[System.IO.File]::WriteAllText($qpmJsonPath, $qpmText)
 
 Remove-Item -Recurse -Force "$PSScriptRoot/apk"
 Remove-Item -Force "$PSScriptRoot/libil2cpp.so"
