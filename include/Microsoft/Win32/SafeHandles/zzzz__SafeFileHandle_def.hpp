@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Microsoft/Win32/SafeHandles/SafeFileHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Microsoft/Win32/SafeHandles/zzzz__SafeHandleZeroOrMinusOneIsInvalid_def.hpp"
@@ -24,10 +24,10 @@ public:
   // Declarations
   static inline ::Microsoft::Win32::SafeHandles::SafeFileHandle* New_ctor(::System::IntPtr preexistingHandle, bool ownsHandle);
 
-  /// @brief Method ReleaseHandle, addr 0x5f1be98, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method ReleaseHandle, addr 0x5f03104, size 0x7c, virtual true, abstract: false, final false
   inline bool ReleaseHandle();
 
-  /// @brief Method .ctor, addr 0x5f1be5c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f030c8, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr preexistingHandle, bool ownsHandle);
 
 protected:

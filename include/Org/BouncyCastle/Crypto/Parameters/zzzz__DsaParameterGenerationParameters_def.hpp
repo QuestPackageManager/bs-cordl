@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Parameters/DsaParameterGenerationParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -83,25 +83,25 @@ public:
 
   constexpr void __cordl_internal_set_usageIndex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x36bef90, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36a97a8, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(int32_t L, int32_t N, int32_t certainty, ::Org::BouncyCastle::Security::SecureRandom* random);
 
-  /// @brief Method .ctor, addr 0x36befa8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36a97c0, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(int32_t L, int32_t N, int32_t certainty, ::Org::BouncyCastle::Security::SecureRandom* random, int32_t usageIndex);
 
-  /// @brief Method get_Certainty, addr 0x36befd4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Certainty, addr 0x36a97ec, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Certainty();
 
-  /// @brief Method get_L, addr 0x36befbc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_L, addr 0x36a97d4, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_L();
 
-  /// @brief Method get_N, addr 0x36befc4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_N, addr 0x36a97dc, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_N();
 
-  /// @brief Method get_Random, addr 0x36befdc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Random, addr 0x36a97f4, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Security::SecureRandom* get_Random();
 
-  /// @brief Method get_UsageIndex, addr 0x36befcc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_UsageIndex, addr 0x36a97e4, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_UsageIndex();
 
 protected:

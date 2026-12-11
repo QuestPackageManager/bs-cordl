@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ConsoleMessage.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__LogType_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(ConsoleMessage)
 namespace UnityEngine {
@@ -25,10 +25,10 @@ namespace GlobalNamespace {
 struct CORDL_TYPE ConsoleMessage {
 public:
   // Declarations
-  /// @brief Method ToString, addr 0x3596688, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x3580ea0, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x359667c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3580e94, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::UnityEngine::LogType type);
 
   // Ctor Parameters []
@@ -40,7 +40,7 @@ public:
   constexpr ConsoleMessage(::StringW message, ::UnityEngine::LogType type) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19812 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19810 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

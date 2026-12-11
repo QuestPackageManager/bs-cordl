@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Burst/Intrinsics/v128.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Burst/Intrinsics/zzzz__v64_def.hpp"
@@ -638,67 +638,67 @@ public:
 
   constexpr void __cordl_internal_set_UShort7(uint16_t value);
 
-  /// @brief Method .ctor, addr 0x68fb1b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e242c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(double_t a, double_t b);
 
-  /// @brief Method .ctor, addr 0x68fb1a0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e2418, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t a, float_t b, float_t c, float_t d);
 
-  /// @brief Method .ctor, addr 0x68fb108, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e2380, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(int16_t a, int16_t b, int16_t c, int16_t d, int16_t e, int16_t f, int16_t g, int16_t h);
 
-  /// @brief Method .ctor, addr 0x68fb170, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e23e8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t a, int32_t b, int32_t c, int32_t d);
 
-  /// @brief Method .ctor, addr 0x68fb1c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e243c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int64_t a, int64_t b);
 
-  /// @brief Method .ctor, addr 0x68fb094, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e230c, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(int8_t a, int8_t b, int8_t c, int8_t d, int8_t e, int8_t f, int8_t g, int8_t h, int8_t i, int8_t j, int8_t k, int8_t l, int8_t m, int8_t n, int8_t o, int8_t p);
 
-  /// @brief Method .ctor, addr 0x68fb13c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e23b4, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(uint16_t a, uint16_t b, uint16_t c, uint16_t d, uint16_t e, uint16_t f, uint16_t g, uint16_t h);
 
-  /// @brief Method .ctor, addr 0x68fb188, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e2400, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(uint32_t a, uint32_t b, uint32_t c, uint32_t d);
 
-  /// @brief Method .ctor, addr 0x68fb1d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e244c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(uint64_t a, uint64_t b);
 
-  /// @brief Method .ctor, addr 0x68fb018, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e2290, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(uint8_t a, uint8_t b, uint8_t c, uint8_t d, uint8_t e, uint8_t f, uint8_t g, uint8_t h, uint8_t i, uint8_t j, uint8_t k, uint8_t l, uint8_t m, uint8_t n, uint8_t o, uint8_t p);
 
-  /// @brief Method .ctor, addr 0x68fb080, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e22f8, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(int8_t b);
 
-  /// @brief Method .ctor, addr 0x68fb004, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e227c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(uint8_t b);
 
-  /// @brief Method .ctor, addr 0x68fb1ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e2424, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(double_t f);
 
-  /// @brief Method .ctor, addr 0x68fb194, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e240c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t f);
 
-  /// @brief Method .ctor, addr 0x68fb1bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e2434, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int64_t f);
 
-  /// @brief Method .ctor, addr 0x68fb1cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e2444, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(uint64_t f);
 
-  /// @brief Method .ctor, addr 0x68fb1dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e2454, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Burst::Intrinsics::v64 lo, ::Unity::Burst::Intrinsics::v64 hi);
 
-  /// @brief Method .ctor, addr 0x68fb0fc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e2374, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int16_t v);
 
-  /// @brief Method .ctor, addr 0x68fb164, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e23dc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t v);
 
-  /// @brief Method .ctor, addr 0x68fb130, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e23a8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(uint16_t v);
 
-  /// @brief Method .ctor, addr 0x68fb17c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e23f4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(uint32_t v);
 
   // Ctor Parameters []
@@ -1705,7 +1705,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17769 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17767 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/OpenPgp/PgpUserAttributeSubpacketVector.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__UserAttributeSubpacket_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PgpUserAttributeSubpacketVector)
 namespace Org::BouncyCastle::Bcpg::Attr {
@@ -37,21 +37,21 @@ public:
   /// @brief Field packets, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_packets, put = __cordl_internal_set_packets)) ::ArrayW<::Org::BouncyCastle::Bcpg::UserAttributeSubpacket*> packets;
 
-  /// @brief Method Equals, addr 0x3852e70, size 0x124, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x383d688, size 0x124, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x3852f94, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x383d7ac, size 0x74, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetImageAttribute, addr 0x3852de4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetImageAttribute, addr 0x383d5fc, size 0x84, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::Attr::ImageAttrib* GetImageAttribute();
 
-  /// @brief Method GetSubpacket, addr 0x3852d44, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetSubpacket, addr 0x383d55c, size 0xa0, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::UserAttributeSubpacket* GetSubpacket(::Org::BouncyCastle::Bcpg::UserAttributeSubpacketTag type);
 
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpUserAttributeSubpacketVector* New_ctor(::ArrayW<::Org::BouncyCastle::Bcpg::UserAttributeSubpacket*> packets);
 
-  /// @brief Method ToSubpacketArray, addr 0x3852e68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ToSubpacketArray, addr 0x383d680, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Bcpg::UserAttributeSubpacket*> ToSubpacketArray();
 
   constexpr ::ArrayW<::Org::BouncyCastle::Bcpg::UserAttributeSubpacket*> const& __cordl_internal_get_packets() const;
@@ -60,7 +60,7 @@ public:
 
   constexpr void __cordl_internal_set_packets(::ArrayW<::Org::BouncyCastle::Bcpg::UserAttributeSubpacket*> value);
 
-  /// @brief Method .ctor, addr 0x3852d3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x383d554, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::Org::BouncyCastle::Bcpg::UserAttributeSubpacket*> packets);
 
 protected:

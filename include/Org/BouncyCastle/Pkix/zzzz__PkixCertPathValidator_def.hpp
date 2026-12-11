@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Pkix/PkixCertPathValidator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -31,15 +31,15 @@ namespace Org::BouncyCastle::Pkix {
 class CORDL_TYPE PkixCertPathValidator : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CheckCertificate, addr 0x387a5a0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method CheckCertificate, addr 0x3864db8, size 0x108, virtual false, abstract: false, final false
   static inline void CheckCertificate(::Org::BouncyCastle::X509::X509Certificate* cert);
 
   static inline ::Org::BouncyCastle::Pkix::PkixCertPathValidator* New_ctor();
 
-  /// @brief Method Validate, addr 0x3878044, size 0x1e04, virtual true, abstract: false, final false
+  /// @brief Method Validate, addr 0x386285c, size 0x1e04, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Pkix::PkixCertPathValidatorResult* Validate(::Org::BouncyCastle::Pkix::PkixCertPath* certPath, ::Org::BouncyCastle::Pkix::PkixParameters* paramsPkix);
 
-  /// @brief Method .ctor, addr 0x3877a84, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x386229c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

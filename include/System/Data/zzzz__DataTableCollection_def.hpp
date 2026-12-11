@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Data/DataTableCollection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/zzzz__DataTable_def.hpp"
 #include "System/Data/zzzz__InternalDataCollectionBase_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DataTableCollection)
 namespace System::Collections::Generic {
@@ -80,81 +80,81 @@ public:
   /// @brief Field s_objectTypeCount, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_s_objectTypeCount, put = setStaticF_s_objectTypeCount)) int32_t s_objectTypeCount;
 
-  /// @brief Method Add, addr 0x6488aa8, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x646fd20, size 0x278, virtual false, abstract: false, final false
   inline void Add(::System::Data::DataTable* table);
 
-  /// @brief Method ArrayAdd, addr 0x6488f1c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ArrayAdd, addr 0x6470194, size 0x20, virtual false, abstract: false, final false
   inline void ArrayAdd(::System::Data::DataTable* table);
 
-  /// @brief Method AssignName, addr 0x6489024, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method AssignName, addr 0x647029c, size 0x48, virtual false, abstract: false, final false
   inline ::StringW AssignName();
 
-  /// @brief Method BaseAdd, addr 0x6488e08, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method BaseAdd, addr 0x6470080, size 0x114, virtual false, abstract: false, final false
   inline void BaseAdd(::System::Data::DataTable* table);
 
-  /// @brief Method BaseGroupSwitch, addr 0x64893bc, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method BaseGroupSwitch, addr 0x6470634, size 0x17c, virtual false, abstract: false, final false
   inline void BaseGroupSwitch(::ArrayW<::System::Data::DataTable*> oldArray, int32_t oldLength, ::ArrayW<::System::Data::DataTable*> newArray, int32_t newLength);
 
-  /// @brief Method BaseRemove, addr 0x6489538, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method BaseRemove, addr 0x64707b0, size 0x78, virtual false, abstract: false, final false
   inline void BaseRemove(::System::Data::DataTable* table);
 
-  /// @brief Method CanRemove, addr 0x64895b0, size 0x45c, virtual false, abstract: false, final false
+  /// @brief Method CanRemove, addr 0x6470828, size 0x45c, virtual false, abstract: false, final false
   inline bool CanRemove(::System::Data::DataTable* table, bool fThrowException);
 
-  /// @brief Method Clear, addr 0x6489b20, size 0x2b0, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6470d98, size 0x2b0, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Contains, addr 0x6489140, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x64703b8, size 0x18, virtual false, abstract: false, final false
   inline bool Contains(::StringW name);
 
-  /// @brief Method Contains, addr 0x6489f40, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x64711b8, size 0x128, virtual false, abstract: false, final false
   inline bool Contains(::StringW name, bool caseSensitive);
 
-  /// @brief Method Contains, addr 0x6489dd0, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x6471048, size 0x170, virtual false, abstract: false, final false
   inline bool Contains(::StringW name, ::StringW tableNamespace, bool checkProperty, bool caseSensitive);
 
-  /// @brief Method GetTable, addr 0x648885c, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method GetTable, addr 0x646fad4, size 0x118, virtual false, abstract: false, final false
   inline ::System::Data::DataTable* GetTable(::StringW name, ::StringW ns);
 
-  /// @brief Method GetTableSmart, addr 0x6488974, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method GetTableSmart, addr 0x646fbec, size 0x134, virtual false, abstract: false, final false
   inline ::System::Data::DataTable* GetTableSmart(::StringW name, ::StringW ns);
 
-  /// @brief Method IndexOf, addr 0x648a068, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x64712e0, size 0xe8, virtual false, abstract: false, final false
   inline int32_t IndexOf(::System::Data::DataTable* table);
 
-  /// @brief Method IndexOf, addr 0x648a150, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x64713c8, size 0x18, virtual false, abstract: false, final false
   inline int32_t IndexOf(::StringW tableName);
 
-  /// @brief Method IndexOf, addr 0x648a168, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x64713e0, size 0x60, virtual false, abstract: false, final false
   inline int32_t IndexOf(::StringW tableName, ::StringW tableNamespace, bool chekforNull);
 
-  /// @brief Method InternalIndexOf, addr 0x6488508, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method InternalIndexOf, addr 0x646f780, size 0x1cc, virtual false, abstract: false, final false
   inline int32_t InternalIndexOf(::StringW tableName);
 
-  /// @brief Method InternalIndexOf, addr 0x64886d4, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method InternalIndexOf, addr 0x646f94c, size 0x188, virtual false, abstract: false, final false
   inline int32_t InternalIndexOf(::StringW tableName, ::StringW tableNamespace);
 
-  /// @brief Method MakeName, addr 0x648906c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method MakeName, addr 0x64702e4, size 0xd4, virtual false, abstract: false, final false
   inline ::StringW MakeName(int32_t index);
 
   static inline ::System::Data::DataTableCollection* New_ctor(::System::Data::DataSet* dataSet);
 
-  /// @brief Method OnCollectionChanged, addr 0x6488f3c, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method OnCollectionChanged, addr 0x64701b4, size 0xe8, virtual false, abstract: false, final false
   inline void OnCollectionChanged(::System::ComponentModel::CollectionChangeEventArgs* ccevent);
 
-  /// @brief Method OnCollectionChanging, addr 0x6488d20, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method OnCollectionChanging, addr 0x646ff98, size 0xe8, virtual false, abstract: false, final false
   inline void OnCollectionChanging(::System::ComponentModel::CollectionChangeEventArgs* ccevent);
 
-  /// @brief Method RegisterName, addr 0x6489158, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method RegisterName, addr 0x64703d0, size 0x264, virtual false, abstract: false, final false
   inline void RegisterName(::StringW name, ::StringW tbNamespace);
 
-  /// @brief Method Remove, addr 0x648a218, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x6471490, size 0x1d8, virtual false, abstract: false, final false
   inline void Remove(::System::Data::DataTable* table);
 
-  /// @brief Method ReplaceFromInference, addr 0x648a1c8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method ReplaceFromInference, addr 0x6471440, size 0x50, virtual false, abstract: false, final false
   inline void ReplaceFromInference(::System::Collections::Generic::List_1<::System::Data::DataTable*>* tableList);
 
-  /// @brief Method UnregisterName, addr 0x6489a0c, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method UnregisterName, addr 0x6470c84, size 0x114, virtual false, abstract: false, final false
   inline void UnregisterName(::StringW name);
 
   constexpr ::System::Data::DataSet* const& __cordl_internal_get__dataSet() const;
@@ -199,24 +199,24 @@ public:
 
   constexpr void __cordl_internal_set__onCollectionChangingDelegate(::System::ComponentModel::CollectionChangeEventHandler* value);
 
-  /// @brief Method .ctor, addr 0x6488158, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x646f3d0, size 0x160, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataSet* dataSet);
 
   static inline int32_t getStaticF_s_objectTypeCount();
 
-  /// @brief Method get_Item, addr 0x64882c8, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x646f540, size 0x140, virtual false, abstract: false, final false
   inline ::System::Data::DataTable* get_Item(int32_t index);
 
-  /// @brief Method get_Item, addr 0x6488408, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x646f680, size 0x100, virtual false, abstract: false, final false
   inline ::System::Data::DataTable* get_Item(::StringW name);
 
-  /// @brief Method get_Item, addr 0x6480cac, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6467f24, size 0x10c, virtual false, abstract: false, final false
   inline ::System::Data::DataTable* get_Item(::StringW name, ::StringW tableNamespace);
 
-  /// @brief Method get_List, addr 0x64882b8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_List, addr 0x646f530, size 0x8, virtual true, abstract: false, final false
   inline ::System::Collections::ArrayList* get_List();
 
-  /// @brief Method get_ObjectID, addr 0x64882c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ObjectID, addr 0x646f538, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_ObjectID();
 
   static inline void setStaticF_s_objectTypeCount(int32_t value);
@@ -236,7 +236,7 @@ public:
   DataTableCollection(DataTableCollection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14039 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14037 };
 
   /// @brief Field _dataSet, offset: 0x10, size: 0x8, def value: None
   ::System::Data::DataSet* ____dataSet;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/Volatile.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -154,15 +154,15 @@ public:
   static inline T Read(::by_ref<T> location);
 
   /// [Intrinsic]
-  /// @brief Method Read, addr 0x6111918, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Read, addr 0x60f8b84, size 0xc, virtual false, abstract: false, final false
   static inline bool Read(::by_ref<bool> location);
 
   /// [Intrinsic]
-  /// @brief Method Read, addr 0x6111930, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Read, addr 0x60f8b9c, size 0xc, virtual false, abstract: false, final false
   static inline int32_t Read(::by_ref<int32_t> location);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method Read, addr 0x6111948, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Read, addr 0x60f8bb4, size 0xc, virtual false, abstract: false, final false
   static inline int64_t Read(::by_ref<int64_t> location);
 
   /// [Intrinsic]
@@ -172,15 +172,15 @@ public:
   static inline void Write(::by_ref<T> location, T value);
 
   /// [Intrinsic]
-  /// @brief Method Write, addr 0x6111924, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Write, addr 0x60f8b90, size 0xc, virtual false, abstract: false, final false
   static inline void Write(::by_ref<bool> location, bool value);
 
   /// [Intrinsic]
-  /// @brief Method Write, addr 0x611193c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Write, addr 0x60f8ba8, size 0xc, virtual false, abstract: false, final false
   static inline void Write(::by_ref<int32_t> location, int32_t value);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method Write, addr 0x6111954, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Write, addr 0x60f8bc0, size 0xc, virtual false, abstract: false, final false
   static inline void Write(::by_ref<int64_t> location, int64_t value);
 
 protected:

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OculusLevelProductCollectionModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ProductDisplayMode_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OculusLevelProductCollectionModel)
 namespace GlobalNamespace {
 struct BeatmapLevelDataVersion;
@@ -98,7 +98,7 @@ public:
 
   constexpr void __cordl_internal_set_noEnvironmentKeywordsSku(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39fc030, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e6848, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -116,7 +116,7 @@ public:
   OculusLevelProductCollectionModel_AdditionalSkus(OculusLevelProductCollectionModel_AdditionalSkus const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14619 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14617 };
 
   /// @brief Field checkAdditionalSkus, offset: 0x10, size: 0x1, def value: None
   bool ___checkAdditionalSkus;
@@ -190,19 +190,19 @@ public:
 
   constexpr void __cordl_internal_set__sku(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39fc054, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e686c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_additionalSkus, addr 0x39fc03c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_additionalSkus, addr 0x39e6854, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OculusLevelProductCollectionModel_AdditionalSkus* get_additionalSkus();
 
-  /// @brief Method get_displayMode, addr 0x39fc04c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_displayMode, addr 0x39e6864, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::ProductDisplayMode get_displayMode();
 
-  /// @brief Method get_levelId, addr 0x39fc044, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_levelId, addr 0x39e685c, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_levelId();
 
-  /// @brief Method get_sku, addr 0x39fc034, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sku, addr 0x39e684c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_sku();
 
   /// @brief Convert to "::GlobalNamespace::ILevelProductData"
@@ -223,7 +223,7 @@ public:
   OculusLevelProductCollectionModel_LevelProductData(OculusLevelProductCollectionModel_LevelProductData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14620 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14618 };
 
   /// [SerializeField]
   /// @brief Field _levelId, offset: 0x10, size: 0x8, def value: None
@@ -324,22 +324,22 @@ public:
 
   constexpr void __cordl_internal_set__sku(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39fc080, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e6898, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::StringW levelPackId, ::StringW sku, ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::OculusLevelProductCollectionModel_LevelProductData*>* levelProductsData);
 
-  /// @brief Method get_additionalSkus, addr 0x39fc060, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_additionalSkus, addr 0x39e6878, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OculusLevelProductCollectionModel_AdditionalSkus* get_additionalSkus();
 
-  /// @brief Method get_displayMode, addr 0x39fc070, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_displayMode, addr 0x39e6888, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::ProductDisplayMode get_displayMode();
 
-  /// @brief Method get_levelPackId, addr 0x39fc068, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_levelPackId, addr 0x39e6880, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_levelPackId();
 
-  /// @brief Method get_levelProductsData, addr 0x39fc078, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_levelProductsData, addr 0x39e6890, size 0x8, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::OculusLevelProductCollectionModel_LevelProductData*>* get_levelProductsData();
 
-  /// @brief Method get_sku, addr 0x39fc058, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sku, addr 0x39e6870, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_sku();
 
   /// @brief Convert to "::GlobalNamespace::ILevelPackProductData_1<::GlobalNamespace::OculusLevelProductCollectionModel_LevelProductData*>"
@@ -361,7 +361,7 @@ public:
   OculusLevelProductCollectionModel_LevelPackProductData(OculusLevelProductCollectionModel_LevelPackProductData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14621 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14619 };
 
   /// [SerializeField]
   /// @brief Field _levelPackId, offset: 0x10, size: 0x8, def value: None
@@ -452,19 +452,19 @@ public:
 
   constexpr void __cordl_internal_set__validUntilDate(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39fc114, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e692c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_redirectedSku, addr 0x39fc104, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_redirectedSku, addr 0x39e691c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_redirectedSku();
 
-  /// @brief Method get_shouldOwnLevelPackId, addr 0x39fc0fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_shouldOwnLevelPackId, addr 0x39e6914, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_shouldOwnLevelPackId();
 
-  /// @brief Method get_targetLevelPackId, addr 0x39fc0f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_targetLevelPackId, addr 0x39e690c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_targetLevelPackId();
 
-  /// @brief Method get_validUntilDate, addr 0x39fc10c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_validUntilDate, addr 0x39e6924, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_validUntilDate();
 
 protected:
@@ -482,7 +482,7 @@ public:
   OculusLevelProductCollectionModel_LevelPackRedirectionData(OculusLevelProductCollectionModel_LevelPackRedirectionData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14622 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14620 };
 
   /// [SerializeField]
   /// @brief Field _targetLevelPackId, offset: 0x10, size: 0x8, def value: None
@@ -547,19 +547,19 @@ public:
 
   __declspec(property(get = get_levelProductsData)) ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::OculusLevelProductCollectionModel_LevelProductData*>* levelProductsData;
 
-  /// @brief Method GetLevelPackProductData, addr 0x39fbebc, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetLevelPackProductData, addr 0x39e66d4, size 0x7c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OculusLevelProductCollectionModel_LevelPackProductData* GetLevelPackProductData(::StringW levelPackId);
 
-  /// @brief Method GetLevelPackRedirectionData, addr 0x39fbfb4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetLevelPackRedirectionData, addr 0x39e67cc, size 0x7c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OculusLevelProductCollectionModel_LevelPackRedirectionData* GetLevelPackRedirectionData(::StringW levelPackId);
 
-  /// @brief Method GetLevelProductData, addr 0x39fbe40, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetLevelProductData, addr 0x39e6658, size 0x7c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OculusLevelProductCollectionModel_LevelProductData* GetLevelProductData(::StringW levelId);
 
-  /// @brief Method GetLevelSku, addr 0x39fbf38, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetLevelSku, addr 0x39e6750, size 0x7c, virtual false, abstract: false, final false
   inline ::StringW GetLevelSku(::StringW assetFile);
 
-  /// @brief Method InsertAdditionalSkuIfValid, addr 0x39fbd08, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method InsertAdditionalSkuIfValid, addr 0x39e6520, size 0xe4, virtual false, abstract: false, final false
   inline void InsertAdditionalSkuIfValid(::StringW levelId, ::StringW additionalSku, ::GlobalNamespace::BeatmapLevelDataVersion additionalSkuType);
 
   static inline ::GlobalNamespace::OculusLevelProductCollectionModel*
@@ -593,10 +593,10 @@ public:
   constexpr void
   __cordl_internal_set__levelPackRedirectionData(::System::Collections::Generic::Dictionary_2<::StringW, ::GlobalNamespace::OculusLevelProductCollectionModel_LevelPackRedirectionData*>* value);
 
-  /// @brief Method .ctor, addr 0x39fb1f8, size 0xb10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e5a10, size 0xb10, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::IEnumerable_1<::UnityW<::GlobalNamespace::OculusLevelProductPacksSO>>* levelProductPacksSOs);
 
-  /// @brief Method get_levelProductsData, addr 0x39fbdec, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_levelProductsData, addr 0x39e6604, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::OculusLevelProductCollectionModel_LevelProductData*>* get_levelProductsData();
 
 protected:
@@ -614,7 +614,7 @@ public:
   OculusLevelProductCollectionModel(OculusLevelProductCollectionModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14623 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14621 };
 
   /// @brief Field _levelIdToProductData, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::Dictionary_2<::StringW, ::GlobalNamespace::OculusLevelProductCollectionModel_LevelProductData*>* ____levelIdToProductData;

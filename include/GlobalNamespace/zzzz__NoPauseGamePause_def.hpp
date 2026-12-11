@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NoPauseGamePause.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -44,13 +44,13 @@ public:
 
   static inline ::GlobalNamespace::NoPauseGamePause* New_ctor();
 
-  /// @brief Method Pause, addr 0x5e0b674, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method Pause, addr 0x5df27e4, size 0x24, virtual true, abstract: false, final true
   inline void Pause();
 
-  /// @brief Method Resume, addr 0x5e0b6b4, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method Resume, addr 0x5df2824, size 0x20, virtual true, abstract: false, final true
   inline void Resume();
 
-  /// @brief Method WillResume, addr 0x5e0b698, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method WillResume, addr 0x5df2808, size 0x1c, virtual true, abstract: false, final true
   inline void WillResume();
 
   constexpr bool const& __cordl_internal_get__pause() const;
@@ -77,37 +77,37 @@ public:
 
   constexpr void __cordl_internal_set_willResumeEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e0b6d4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df2844, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didPauseEvent, addr 0x5e0b26c, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method add_didPauseEvent, addr 0x5df23dc, size 0xac, virtual true, abstract: false, final true
   inline void add_didPauseEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didResumeEvent, addr 0x5e0b51c, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method add_didResumeEvent, addr 0x5df268c, size 0xac, virtual true, abstract: false, final true
   inline void add_didResumeEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_willResumeEvent, addr 0x5e0b3c4, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method add_willResumeEvent, addr 0x5df2534, size 0xac, virtual true, abstract: false, final true
   inline void add_willResumeEvent(::System::Action* value);
 
-  /// @brief Method get_isPaused, addr 0x5e0b264, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isPaused, addr 0x5df23d4, size 0x8, virtual true, abstract: false, final true
   inline bool get_isPaused();
 
   /// @brief Convert to "::GlobalNamespace::IGamePause"
   constexpr ::GlobalNamespace::IGamePause* i___GlobalNamespace__IGamePause() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didPauseEvent, addr 0x5e0b318, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method remove_didPauseEvent, addr 0x5df2488, size 0xac, virtual true, abstract: false, final true
   inline void remove_didPauseEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didResumeEvent, addr 0x5e0b5c8, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method remove_didResumeEvent, addr 0x5df2738, size 0xac, virtual true, abstract: false, final true
   inline void remove_didResumeEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_willResumeEvent, addr 0x5e0b470, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method remove_willResumeEvent, addr 0x5df25e0, size 0xac, virtual true, abstract: false, final true
   inline void remove_willResumeEvent(::System::Action* value);
 
 protected:

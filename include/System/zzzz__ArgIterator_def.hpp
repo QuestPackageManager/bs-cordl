@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/ArgIterator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -24,10 +24,10 @@ namespace System {
 struct CORDL_TYPE ArgIterator {
 public:
   // Declarations
-  /// @brief Method Equals, addr 0x60e54c4, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x60cc730, size 0x4c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* o);
 
-  /// @brief Method GetHashCode, addr 0x60e5510, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x60cc77c, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   // Ctor Parameters []

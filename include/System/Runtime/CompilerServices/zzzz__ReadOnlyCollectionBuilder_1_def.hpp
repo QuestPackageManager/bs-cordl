@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/ReadOnlyCollectionBuilder_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ReadOnlyCollectionBuilder_1)
 namespace System::Collections::Generic {
@@ -161,7 +161,7 @@ public:
   ReadOnlyCollectionBuilder_1_Enumerator(ReadOnlyCollectionBuilder_1_Enumerator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17193 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17191 };
 
   /// @brief Field _builder, offset: 0x10, size: 0x8, def value: None
   ::System::Runtime::CompilerServices::ReadOnlyCollectionBuilder_1<T>* ____builder;
@@ -393,7 +393,7 @@ public:
   ReadOnlyCollectionBuilder_1(ReadOnlyCollectionBuilder_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17194 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17192 };
 
   /// @brief Field _items, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<T> ____items;

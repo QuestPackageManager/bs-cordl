@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Internal/MultiColumnHeaderColumnIcon.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__Image_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MultiColumnHeaderColumnIcon)
 namespace UnityEngine::UIElements {
 class CustomStyleResolvedEvent;
@@ -33,7 +33,7 @@ public:
 
   static inline ::UnityEngine::UIElements::Internal::MultiColumnHeaderColumnIcon* New_ctor();
 
-  /// @brief Method UpdateClassList, addr 0x7219dc0, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method UpdateClassList, addr 0x7201044, size 0x17c, virtual false, abstract: false, final false
   inline void UpdateClassList();
 
   constexpr bool const& __cordl_internal_get__isImageInline_k__BackingField() const;
@@ -43,22 +43,22 @@ public:
   constexpr void __cordl_internal_set__isImageInline_k__BackingField(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method <.ctor>b__5_0, addr 0x7219fe0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__5_0, addr 0x7201264, size 0x4, virtual false, abstract: false, final false
   inline void __ctor_b__5_0(::UnityEngine::UIElements::CustomStyleResolvedEvent* evt);
 
-  /// @brief Method .ctor, addr 0x7219cac, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7200f30, size 0x114, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::StringW getStaticF_ussClassName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isImageInline, addr 0x7219c9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isImageInline, addr 0x7200f20, size 0x8, virtual false, abstract: false, final false
   inline bool get_isImageInline();
 
   static inline void setStaticF_ussClassName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isImageInline, addr 0x7219ca4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isImageInline, addr 0x7200f28, size 0x8, virtual false, abstract: false, final false
   inline void set_isImageInline(bool value);
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/BaseValidator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BaseValidator)
 namespace System::Text {
@@ -143,15 +143,15 @@ public:
   /// @brief Field xmlResolver, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get_xmlResolver, put = __cordl_internal_set_xmlResolver)) ::System::Xml::XmlResolver* xmlResolver;
 
-  /// @brief Method CompleteValidation, addr 0x677ef94, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method CompleteValidation, addr 0x676620c, size 0x4, virtual true, abstract: false, final false
   inline void CompleteValidation();
 
-  /// @brief Method CreateInstance, addr 0x677fd08, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method CreateInstance, addr 0x6766f80, size 0x1ac, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::BaseValidator* CreateInstance(::System::Xml::ValidationType valType, ::System::Xml::XmlValidatingReaderImpl* reader,
                                                                      ::System::Xml::Schema::XmlSchemaCollection* schemaCollection, ::System::Xml::IValidationEventHandling* eventHandling,
                                                                      bool processIdentityConstraints);
 
-  /// @brief Method FindId, addr 0x677ef98, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method FindId, addr 0x6766210, size 0x8, virtual true, abstract: false, final false
   inline ::System::Object* FindId(::StringW name);
 
   static inline ::System::Xml::Schema::BaseValidator* New_ctor(::System::Xml::Schema::BaseValidator* other);
@@ -159,45 +159,45 @@ public:
   static inline ::System::Xml::Schema::BaseValidator* New_ctor(::System::Xml::XmlValidatingReaderImpl* reader, ::System::Xml::Schema::XmlSchemaCollection* schemaCollection,
                                                                ::System::Xml::IValidationEventHandling* eventHandling);
 
-  /// @brief Method ProcessEntity, addr 0x677fad4, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method ProcessEntity, addr 0x6766d4c, size 0x234, virtual false, abstract: false, final false
   static inline void ProcessEntity(::System::Xml::Schema::SchemaInfo* sinfo, ::StringW name, ::System::Xml::IValidationEventHandling* eventHandling, ::StringW baseUriStr, int32_t lineNumber,
                                    int32_t linePosition);
 
-  /// @brief Method ProcessEntity, addr 0x677f8c8, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method ProcessEntity, addr 0x6766b40, size 0x20c, virtual false, abstract: false, final false
   static inline void ProcessEntity(::System::Xml::Schema::SchemaInfo* sinfo, ::StringW name, ::System::Object* sender, ::System::Xml::Schema::ValidationEventHandler* eventhandler, ::StringW baseUri,
                                    int32_t lineNumber, int32_t linePosition);
 
-  /// @brief Method SaveTextValue, addr 0x677f408, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method SaveTextValue, addr 0x6766680, size 0x74, virtual false, abstract: false, final false
   inline void SaveTextValue(::StringW value);
 
-  /// @brief Method SendValidationEvent, addr 0x677f5b4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SendValidationEvent, addr 0x676682c, size 0x14, virtual false, abstract: false, final false
   inline void SendValidationEvent(::StringW code);
 
-  /// @brief Method SendValidationEvent, addr 0x677f210, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method SendValidationEvent, addr 0x6766488, size 0xec, virtual false, abstract: false, final false
   inline void SendValidationEvent(::StringW code, ::StringW arg);
 
-  /// @brief Method SendValidationEvent, addr 0x677f2fc, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method SendValidationEvent, addr 0x6766574, size 0x10c, virtual false, abstract: false, final false
   inline void SendValidationEvent(::StringW code, ::ArrayW<::StringW> args);
 
-  /// @brief Method SendValidationEvent, addr 0x677f7b0, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method SendValidationEvent, addr 0x6766a28, size 0x118, virtual false, abstract: false, final false
   inline void SendValidationEvent(::StringW code, ::ArrayW<::StringW> args, ::System::Xml::Schema::XmlSeverityType severity);
 
-  /// @brief Method SendValidationEvent, addr 0x677f6b8, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method SendValidationEvent, addr 0x6766930, size 0xf8, virtual false, abstract: false, final false
   inline void SendValidationEvent(::StringW code, ::StringW msg, ::System::Xml::Schema::XmlSeverityType severity);
 
-  /// @brief Method SendValidationEvent, addr 0x677f5c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SendValidationEvent, addr 0x6766840, size 0x8, virtual false, abstract: false, final false
   inline void SendValidationEvent(::System::Xml::Schema::XmlSchemaException* e);
 
-  /// @brief Method SendValidationEvent, addr 0x677f5d0, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method SendValidationEvent, addr 0x6766848, size 0xe8, virtual false, abstract: false, final false
   inline void SendValidationEvent(::System::Xml::Schema::XmlSchemaException* e, ::System::Xml::Schema::XmlSeverityType severity);
 
-  /// @brief Method Validate, addr 0x677ef90, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Validate, addr 0x6766208, size 0x4, virtual true, abstract: false, final false
   inline void Validate();
 
-  /// @brief Method ValidateText, addr 0x677efa0, size 0x270, virtual false, abstract: false, final false
+  /// @brief Method ValidateText, addr 0x6766218, size 0x270, virtual false, abstract: false, final false
   inline void ValidateText();
 
-  /// @brief Method ValidateWhitespace, addr 0x677f47c, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method ValidateWhitespace, addr 0x67666f4, size 0x138, virtual false, abstract: false, final false
   inline void ValidateWhitespace();
 
   constexpr ::System::Uri* const& __cordl_internal_get_baseUri() const;
@@ -290,49 +290,49 @@ public:
 
   constexpr void __cordl_internal_set_xmlResolver(::System::Xml::XmlResolver* value);
 
-  /// @brief Method .ctor, addr 0x677ed48, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6765fc0, size 0x40, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::BaseValidator* other);
 
-  /// @brief Method .ctor, addr 0x677d79c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6764a14, size 0xc4, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlValidatingReaderImpl* reader, ::System::Xml::Schema::XmlSchemaCollection* schemaCollection, ::System::Xml::IValidationEventHandling* eventHandling);
 
-  /// @brief Method get_BaseUri, addr 0x677edb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BaseUri, addr 0x6766030, size 0x8, virtual false, abstract: false, final false
   inline ::System::Uri* get_BaseUri();
 
-  /// @brief Method get_EventHandler, addr 0x677edc8, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method get_EventHandler, addr 0x6766040, size 0xd8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::ValidationEventHandler* get_EventHandler();
 
-  /// @brief Method get_NameTable, addr 0x677ed98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NameTable, addr 0x6766010, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlNameTable* get_NameTable();
 
-  /// @brief Method get_PositionInfo, addr 0x677eda0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PositionInfo, addr 0x6766018, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::PositionInfo* get_PositionInfo();
 
-  /// @brief Method get_PreserveWhitespace, addr 0x677ef88, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_PreserveWhitespace, addr 0x6766200, size 0x8, virtual true, abstract: false, final false
   inline bool get_PreserveWhitespace();
 
-  /// @brief Method get_Reader, addr 0x677ed88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Reader, addr 0x6766000, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlValidatingReaderImpl* get_Reader();
 
-  /// @brief Method get_SchemaCollection, addr 0x677ed90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SchemaCollection, addr 0x6766008, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaCollection* get_SchemaCollection();
 
-  /// @brief Method get_SchemaInfo, addr 0x677eea0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SchemaInfo, addr 0x6766118, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::SchemaInfo* get_SchemaInfo();
 
-  /// @brief Method get_SchemaNames, addr 0x677dc98, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method get_SchemaNames, addr 0x6764f10, size 0x8c, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::SchemaNames* get_SchemaNames();
 
-  /// @brief Method get_XmlResolver, addr 0x677eda8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlResolver, addr 0x6766020, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlResolver* get_XmlResolver();
 
-  /// @brief Method set_BaseUri, addr 0x677edc0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BaseUri, addr 0x6766038, size 0x8, virtual false, abstract: false, final false
   inline void set_BaseUri(::System::Uri* value);
 
-  /// @brief Method set_DtdInfo, addr 0x677eea8, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method set_DtdInfo, addr 0x6766120, size 0xe0, virtual false, abstract: false, final false
   inline void set_DtdInfo(::System::Xml::IDtdInfo* value);
 
-  /// @brief Method set_XmlResolver, addr 0x677edb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_XmlResolver, addr 0x6766028, size 0x8, virtual false, abstract: false, final false
   inline void set_XmlResolver(::System::Xml::XmlResolver* value);
 
 protected:
@@ -350,7 +350,7 @@ public:
   BaseValidator(BaseValidator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11545 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11543 };
 
   /// @brief Field schemaCollection, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::Schema::XmlSchemaCollection* ___schemaCollection;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Data/XMLSchema.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XMLSchema)
 namespace System::ComponentModel {
 class TypeConverter;
@@ -41,24 +41,24 @@ namespace System::Data {
 class CORDL_TYPE XMLSchema : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method FEqualIdentity, addr 0x64ac5b8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method FEqualIdentity, addr 0x6493830, size 0x6c, virtual false, abstract: false, final false
   static inline bool FEqualIdentity(::System::Xml::XmlNode* node, ::StringW name, ::StringW ns);
 
-  /// @brief Method GenUniqueColumnName, addr 0x64ae34c, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method GenUniqueColumnName, addr 0x64955c4, size 0x128, virtual false, abstract: false, final false
   static inline ::StringW GenUniqueColumnName(::StringW proposedName, ::System::Data::DataTable* table);
 
-  /// @brief Method GetBooleanAttribute, addr 0x64b2104, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetBooleanAttribute, addr 0x649937c, size 0x158, virtual false, abstract: false, final false
   static inline bool GetBooleanAttribute(::System::Xml::XmlElement* element, ::StringW attrName, ::StringW attrNS, bool defVal);
 
-  /// @brief Method GetConverter, addr 0x64b20a8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetConverter, addr 0x6499320, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::ComponentModel::TypeConverter* GetConverter(::System::Type* type);
 
   static inline ::System::Data::XMLSchema* New_ctor();
 
-  /// @brief Method SetProperties, addr 0x64ae864, size 0x418, virtual false, abstract: false, final false
+  /// @brief Method SetProperties, addr 0x6495adc, size 0x418, virtual false, abstract: false, final false
   static inline void SetProperties(::System::Object* instance, ::System::Xml::XmlAttributeCollection* attrs);
 
-  /// @brief Method .ctor, addr 0x64ac3a0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6493618, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -76,7 +76,7 @@ public:
   XMLSchema(XMLSchema const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14112 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14110 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

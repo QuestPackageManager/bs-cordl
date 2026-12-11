@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Crmf/OptionalValidity.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
@@ -41,14 +41,14 @@ public:
   /// @brief Field notBefore, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_notBefore, put = __cordl_internal_set_notBefore)) ::Org::BouncyCastle::Asn1::X509::Time* notBefore;
 
-  /// @brief Method GetInstance, addr 0x361657c, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x3600d94, size 0xa0, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Crmf::OptionalValidity* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::Crmf::OptionalValidity* New_ctor(::Org::BouncyCastle::Asn1::X509::Time* notBefore, ::Org::BouncyCastle::Asn1::X509::Time* notAfter);
 
   static inline ::Org::BouncyCastle::Asn1::Crmf::OptionalValidity* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method ToAsn1Object, addr 0x3617ad0, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x36022e8, size 0xc0, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::X509::Time* const& __cordl_internal_get_notAfter() const;
@@ -63,16 +63,16 @@ public:
 
   constexpr void __cordl_internal_set_notBefore(::Org::BouncyCastle::Asn1::X509::Time* value);
 
-  /// @brief Method .ctor, addr 0x3617ab8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36022d0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::X509::Time* notBefore, ::Org::BouncyCastle::Asn1::X509::Time* notAfter);
 
-  /// @brief Method .ctor, addr 0x36177c8, size 0x2f0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3601fe0, size 0x2f0, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method get_NotAfter, addr 0x3617ac8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NotAfter, addr 0x36022e0, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::Time* get_NotAfter();
 
-  /// @brief Method get_NotBefore, addr 0x3617ac0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NotBefore, addr 0x36022d8, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::Time* get_NotBefore();
 
 protected:

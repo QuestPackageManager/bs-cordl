@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Http/Headers/ViaHeaderValue.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ViaHeaderValue)
 namespace System::Collections::Generic {
@@ -59,24 +59,24 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method Equals, addr 0x654a0ac, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6531324, size 0xec, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x654a198, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6531410, size 0xbc, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::Net::Http::Headers::ViaHeaderValue* New_ctor();
 
-  /// @brief Method System.ICloneable.Clone, addr 0x654a0a8, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.ICloneable.Clone, addr 0x6531320, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* System_ICloneable_Clone();
 
-  /// @brief Method ToString, addr 0x654a598, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6531810, size 0x11c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method TryParse, addr 0x654a254, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method TryParse, addr 0x65314cc, size 0xb4, virtual false, abstract: false, final false
   static inline bool TryParse(::StringW input, int32_t minimalCount, ::by_ref<::System::Collections::Generic::List_1<::System::Net::Http::Headers::ViaHeaderValue*>*> result);
 
-  /// @brief Method TryParseElement, addr 0x654a308, size 0x290, virtual false, abstract: false, final false
+  /// @brief Method TryParseElement, addr 0x6531580, size 0x290, virtual false, abstract: false, final false
   static inline bool TryParseElement(::System::Net::Http::Headers::Lexer* lexer, ::by_ref<::System::Net::Http::Headers::ViaHeaderValue*> parsedValue, ::by_ref<::System::Net::Http::Headers::Token> t);
 
   constexpr ::StringW const& __cordl_internal_get__Comment_k__BackingField() const;
@@ -103,42 +103,42 @@ public:
 
   constexpr void __cordl_internal_set__ReceivedBy_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x654a064, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65312dc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Comment, addr 0x654a068, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Comment, addr 0x65312e0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Comment();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ProtocolName, addr 0x654a078, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ProtocolName, addr 0x65312f0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ProtocolName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ProtocolVersion, addr 0x654a088, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ProtocolVersion, addr 0x6531300, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ProtocolVersion();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ReceivedBy, addr 0x654a098, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ReceivedBy, addr 0x6531310, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ReceivedBy();
 
   /// @brief Convert to "::System::ICloneable"
   constexpr ::System::ICloneable* i___System__ICloneable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_Comment, addr 0x654a070, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Comment, addr 0x65312e8, size 0x8, virtual false, abstract: false, final false
   inline void set_Comment(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ProtocolName, addr 0x654a080, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ProtocolName, addr 0x65312f8, size 0x8, virtual false, abstract: false, final false
   inline void set_ProtocolName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ProtocolVersion, addr 0x654a090, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ProtocolVersion, addr 0x6531308, size 0x8, virtual false, abstract: false, final false
   inline void set_ProtocolVersion(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ReceivedBy, addr 0x654a0a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ReceivedBy, addr 0x6531318, size 0x8, virtual false, abstract: false, final false
   inline void set_ReceivedBy(::StringW value);
 
 protected:
@@ -156,7 +156,7 @@ public:
   ViaHeaderValue(ViaHeaderValue const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21062 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21060 };
 
   /// [CompilerGenerated]
   /// @brief Field <Comment>k__BackingField, offset: 0x10, size: 0x8, def value: None

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/SubsystemDescriptorBindings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SubsystemDescriptorBindings)
 namespace System {
 struct IntPtr;
@@ -26,13 +26,13 @@ namespace UnityEngine {
 class CORDL_TYPE SubsystemDescriptorBindings : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Create, addr 0x7054f08, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x703c18c, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr Create(::System::IntPtr descriptorPtr);
 
-  /// @brief Method GetId, addr 0x7054e2c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method GetId, addr 0x703c0b0, size 0xcc, virtual false, abstract: false, final false
   static inline ::StringW GetId(::System::IntPtr descriptorPtr);
 
-  /// @brief Method GetId_Injected, addr 0x7054f44, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetId_Injected, addr 0x703c1c8, size 0x44, virtual false, abstract: false, final false
   static inline void GetId_Injected(::System::IntPtr descriptorPtr, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> ret);
 
 protected:
@@ -50,7 +50,7 @@ public:
   SubsystemDescriptorBindings(SubsystemDescriptorBindings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23407 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23323 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

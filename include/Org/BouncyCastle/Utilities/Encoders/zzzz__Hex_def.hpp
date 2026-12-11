@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/Encoders/Hex.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Hex)
 namespace Org::BouncyCastle::Utilities::Encoders {
@@ -31,42 +31,42 @@ public:
   /// @brief Field encoder, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_encoder, put = setStaticF_encoder)) ::Org::BouncyCastle::Utilities::Encoders::HexEncoder* encoder;
 
-  /// @brief Method Decode, addr 0x38ddc54, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method Decode, addr 0x38c846c, size 0xd8, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Decode(::ArrayW<uint8_t> data);
 
-  /// @brief Method Decode, addr 0x38de044, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method Decode, addr 0x38c885c, size 0xd0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Decode(::StringW data);
 
-  /// @brief Method Decode, addr 0x38de408, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Decode, addr 0x38c8c20, size 0x7c, virtual false, abstract: false, final false
   static inline int32_t Decode(::StringW data, ::System::IO::Stream* outStream);
 
-  /// @brief Method DecodeStrict, addr 0x38de484, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method DecodeStrict, addr 0x38c8c9c, size 0x78, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> DecodeStrict(::StringW str);
 
-  /// @brief Method DecodeStrict, addr 0x38de72c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method DecodeStrict, addr 0x38c8f44, size 0x84, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> DecodeStrict(::StringW str, int32_t off, int32_t len);
 
-  /// @brief Method Encode, addr 0x38dd9c0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x38c81d8, size 0x68, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Encode(::ArrayW<uint8_t> data);
 
-  /// @brief Method Encode, addr 0x38dd8f0, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x38c8108, size 0xd0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Encode(::ArrayW<uint8_t> data, int32_t off, int32_t length);
 
-  /// @brief Method Encode, addr 0x38ddbc0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x38c83d8, size 0x94, virtual false, abstract: false, final false
   static inline int32_t Encode(::ArrayW<uint8_t> data, int32_t off, int32_t length, ::System::IO::Stream* outStream);
 
-  /// @brief Method Encode, addr 0x38ddb38, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x38c8350, size 0x88, virtual false, abstract: false, final false
   static inline int32_t Encode(::ArrayW<uint8_t> data, ::System::IO::Stream* outStream);
 
   static inline ::Org::BouncyCastle::Utilities::Encoders::Hex* New_ctor();
 
-  /// @brief Method ToHexString, addr 0x38dd810, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method ToHexString, addr 0x38c8028, size 0x68, virtual false, abstract: false, final false
   static inline ::StringW ToHexString(::ArrayW<uint8_t> data);
 
-  /// @brief Method ToHexString, addr 0x38dd878, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method ToHexString, addr 0x38c8090, size 0x78, virtual false, abstract: false, final false
   static inline ::StringW ToHexString(::ArrayW<uint8_t> data, int32_t off, int32_t length);
 
-  /// @brief Method .ctor, addr 0x38dd80c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38c8024, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Org::BouncyCastle::Utilities::Encoders::HexEncoder* getStaticF_encoder();

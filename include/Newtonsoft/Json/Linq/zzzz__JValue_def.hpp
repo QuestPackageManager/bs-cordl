@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Linq/JValue.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Linq/zzzz__JTokenType_def.hpp"
 #include "Newtonsoft/Json/Linq/zzzz__JToken_def.hpp"
 #include "Newtonsoft/Json/Utilities/zzzz__DynamicProxy_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(JValue)
@@ -124,14 +124,14 @@ public:
   // Declarations
   static inline ::Newtonsoft::Json::Linq::JValue_JValueDynamicProxy* New_ctor();
 
-  /// @brief Method TryBinaryOperation, addr 0x61e3008, size 0x330, virtual true, abstract: false, final false
+  /// @brief Method TryBinaryOperation, addr 0x61ca274, size 0x330, virtual true, abstract: false, final false
   inline bool TryBinaryOperation(::Newtonsoft::Json::Linq::JValue* instance, ::System::Dynamic::BinaryOperationBinder* binder, ::System::Object* arg,
                                  /* [Nullable(2)] [NotNullWhen(true)] */ ::by_ref<::System::Object*> result);
 
-  /// @brief Method TryConvert, addr 0x61e2e50, size 0x1b8, virtual true, abstract: false, final false
+  /// @brief Method TryConvert, addr 0x61ca0bc, size 0x1b8, virtual true, abstract: false, final false
   inline bool TryConvert(::Newtonsoft::Json::Linq::JValue* instance, ::System::Dynamic::ConvertBinder* binder, /* [Nullable(2)] [NotNullWhen(true)] */ ::by_ref<::System::Object*> result);
 
-  /// @brief Method .ctor, addr 0x61e2754, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c99c0, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -149,7 +149,7 @@ public:
   JValue_JValueDynamicProxy(JValue_JValueDynamicProxy const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13864 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13862 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -196,63 +196,63 @@ public:
   constexpr operator ::System::IFormattable*() noexcept;
 
   /// [NullableContext(1)]
-  /// @brief Method CloneToken, addr 0x61e186c, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method CloneToken, addr 0x61c8ad8, size 0x6c, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* CloneToken(/* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonCloneSettings* settings);
 
-  /// @brief Method Compare, addr 0x61e0430, size 0xaec, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x61c769c, size 0xaec, virtual false, abstract: false, final false
   static inline int32_t Compare(::Newtonsoft::Json::Linq::JTokenType valueType, ::System::Object* objA, ::System::Object* objB);
 
   /// [NullableContext(1)]
-  /// @brief Method CompareBigInteger, addr 0x61e013c, size 0x2f4, virtual false, abstract: false, final false
+  /// @brief Method CompareBigInteger, addr 0x61c73a8, size 0x2f4, virtual false, abstract: false, final false
   static inline int32_t CompareBigInteger(::System::Numerics::BigInteger i1, ::System::Object* i2);
 
   /// [NullableContext(1)]
-  /// @brief Method CompareFloat, addr 0x61e0f1c, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method CompareFloat, addr 0x61c8188, size 0x138, virtual false, abstract: false, final false
   static inline int32_t CompareFloat(::System::Object* objA, ::System::Object* objB);
 
-  /// @brief Method CompareTo, addr 0x61e2850, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x61c9abc, size 0x30, virtual true, abstract: false, final true
   inline int32_t CompareTo(::Newtonsoft::Json::Linq::JValue* obj);
 
   /// [NullableContext(1)]
-  /// @brief Method CreateComment, addr 0x61ddf30, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method CreateComment, addr 0x61c519c, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JValue* CreateComment(/* [Nullable(2)] */ ::StringW value);
 
   /// [NullableContext(1)]
-  /// @brief Method CreateNull, addr 0x61ddcb0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method CreateNull, addr 0x61c4f1c, size 0x5c, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JValue* CreateNull();
 
   /// [NullableContext(1)]
-  /// @brief Method CreateString, addr 0x61e18d8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method CreateString, addr 0x61c8b44, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JValue* CreateString(/* [Nullable(2)] */ ::StringW value);
 
   /// [NullableContext(1)]
-  /// @brief Method CreateUndefined, addr 0x61dde30, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method CreateUndefined, addr 0x61c509c, size 0x5c, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JValue* CreateUndefined();
 
   /// [NullableContext(1)]
-  /// @brief Method DeepEquals, addr 0x61e002c, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method DeepEquals, addr 0x61c7298, size 0xac, virtual true, abstract: false, final false
   inline bool DeepEquals(::Newtonsoft::Json::Linq::JToken* node);
 
-  /// @brief Method Equals, addr 0x61e2414, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x61c9680, size 0x9c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x61e2404, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x61c9670, size 0x10, virtual true, abstract: false, final true
   inline bool Equals(::Newtonsoft::Json::Linq::JValue* other);
 
-  /// @brief Method GetDeepHashCode, addr 0x61e23d8, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method GetDeepHashCode, addr 0x61c9644, size 0x2c, virtual true, abstract: false, final false
   inline int32_t GetDeepHashCode();
 
-  /// @brief Method GetHashCode, addr 0x61e24b0, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x61c971c, size 0x18, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// [NullableContext(1)]
-  /// @brief Method GetMetaObject, addr 0x61e267c, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method GetMetaObject, addr 0x61c98e8, size 0xd8, virtual true, abstract: false, final false
   inline ::System::Dynamic::DynamicMetaObject* GetMetaObject(::System::Linq::Expressions::Expression* parameter);
 
-  /// @brief Method GetStringValueType, addr 0x61e1938, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method GetStringValueType, addr 0x61c8ba4, size 0x8c, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JTokenType GetStringValueType(::System::Nullable_1<::Newtonsoft::Json::Linq::JTokenType> current);
 
-  /// @brief Method GetValueType, addr 0x61dfcc8, size 0x364, virtual false, abstract: false, final false
+  /// @brief Method GetValueType, addr 0x61c6f34, size 0x364, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JTokenType GetValueType(::System::Nullable_1<::Newtonsoft::Json::Linq::JTokenType> current, ::System::Object* value);
 
   /// @brief [NullableContext(1)]
@@ -292,86 +292,86 @@ public:
   /// @brief [CLSCompliant(false)]
   static inline ::Newtonsoft::Json::Linq::JValue* New_ctor(uint64_t value);
 
-  /// @brief Method Operation, addr 0x61e1054, size 0x818, virtual false, abstract: false, final false
+  /// @brief Method Operation, addr 0x61c82c0, size 0x818, virtual false, abstract: false, final false
   static inline bool Operation(::System::Linq::Expressions::ExpressionType operation, ::System::Object* objA, ::System::Object* objB, ::by_ref<::System::Object*> result);
 
-  /// @brief Method System.IComparable.CompareTo, addr 0x61e2790, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method System.IComparable.CompareTo, addr 0x61c99fc, size 0xc0, virtual true, abstract: false, final true
   inline int32_t System_IComparable_CompareTo(::System::Object* obj);
 
-  /// @brief Method System.IConvertible.GetTypeCode, addr 0x61e2880, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.GetTypeCode, addr 0x61c9aec, size 0xc0, virtual true, abstract: false, final true
   inline ::System::TypeCode System_IConvertible_GetTypeCode();
 
-  /// @brief Method System.IConvertible.ToBoolean, addr 0x61e2940, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToBoolean, addr 0x61c9bac, size 0x5c, virtual true, abstract: false, final true
   inline bool System_IConvertible_ToBoolean(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToByte, addr 0x61e2a54, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToByte, addr 0x61c9cc0, size 0x5c, virtual true, abstract: false, final true
   inline uint8_t System_IConvertible_ToByte(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToChar, addr 0x61e299c, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToChar, addr 0x61c9c08, size 0x5c, virtual true, abstract: false, final true
   inline char16_t System_IConvertible_ToChar(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToDateTime, addr 0x61e2dec, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToDateTime, addr 0x61ca058, size 0x5c, virtual true, abstract: false, final true
   inline ::System::DateTime System_IConvertible_ToDateTime(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToDecimal, addr 0x61e2d90, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToDecimal, addr 0x61c9ffc, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Decimal System_IConvertible_ToDecimal(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToDouble, addr 0x61e2d34, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToDouble, addr 0x61c9fa0, size 0x5c, virtual true, abstract: false, final true
   inline double_t System_IConvertible_ToDouble(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToInt16, addr 0x61e2ab0, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToInt16, addr 0x61c9d1c, size 0x5c, virtual true, abstract: false, final true
   inline int16_t System_IConvertible_ToInt16(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToInt32, addr 0x61e2b68, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToInt32, addr 0x61c9dd4, size 0x5c, virtual true, abstract: false, final true
   inline int32_t System_IConvertible_ToInt32(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToInt64, addr 0x61e2c20, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToInt64, addr 0x61c9e8c, size 0x5c, virtual true, abstract: false, final true
   inline int64_t System_IConvertible_ToInt64(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToSByte, addr 0x61e29f8, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToSByte, addr 0x61c9c64, size 0x5c, virtual true, abstract: false, final true
   inline int8_t System_IConvertible_ToSByte(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToSingle, addr 0x61e2cd8, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToSingle, addr 0x61c9f44, size 0x5c, virtual true, abstract: false, final true
   inline float_t System_IConvertible_ToSingle(::System::IFormatProvider* provider);
 
   /// [NullableContext(1)]
-  /// @brief Method System.IConvertible.ToType, addr 0x61e2e48, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToType, addr 0x61ca0b4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_IConvertible_ToType(::System::Type* conversionType, /* [Nullable(2)] */ ::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToUInt16, addr 0x61e2b0c, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToUInt16, addr 0x61c9d78, size 0x5c, virtual true, abstract: false, final true
   inline uint16_t System_IConvertible_ToUInt16(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToUInt32, addr 0x61e2bc4, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToUInt32, addr 0x61c9e30, size 0x5c, virtual true, abstract: false, final true
   inline uint32_t System_IConvertible_ToUInt32(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToUInt64, addr 0x61e2c7c, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToUInt64, addr 0x61c9ee8, size 0x5c, virtual true, abstract: false, final true
   inline uint64_t System_IConvertible_ToUInt64(::System::IFormatProvider* provider);
 
   /// [NullableContext(1)]
-  /// @brief Method ToString, addr 0x61e24c8, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x61c9734, size 0x28, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// [NullableContext(1)]
-  /// @brief Method ToString, addr 0x61e24f0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x61c975c, size 0x74, virtual false, abstract: false, final false
   inline ::StringW ToString(::StringW format);
 
-  /// @brief Method ToString, addr 0x61e2564, size 0x10c, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x61c97d0, size 0x10c, virtual true, abstract: false, final true
   inline ::StringW ToString(::StringW format, ::System::IFormatProvider* formatProvider);
 
   /// [NullableContext(1)]
-  /// @brief Method ToString, addr 0x61e2670, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x61c98dc, size 0xc, virtual true, abstract: false, final true
   inline ::StringW ToString(/* [Nullable(2)] */ ::System::IFormatProvider* formatProvider);
 
   /// [NullableContext(1)]
-  /// @brief Method ValuesEquals, addr 0x61e00d8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ValuesEquals, addr 0x61c7344, size 0x5c, virtual false, abstract: false, final false
   static inline bool ValuesEquals(::Newtonsoft::Json::Linq::JValue* v1, ::Newtonsoft::Json::Linq::JValue* v2);
 
   /// [NullableContext(1)]
-  /// @brief Method WriteTo, addr 0x61e1a94, size 0x944, virtual true, abstract: false, final false
+  /// @brief Method WriteTo, addr 0x61c8d00, size 0x944, virtual true, abstract: false, final false
   inline void WriteTo(::Newtonsoft::Json::JsonWriter* writer, /* [ParamArray] */ ::ArrayW<::Newtonsoft::Json::JsonConverter*> converters);
 
   /// [NullableContext(1)]
-  /// @brief Method WriteToAsync, addr 0x61df178, size 0x98c, virtual true, abstract: false, final false
+  /// @brief Method WriteToAsync, addr 0x61c63e4, size 0x98c, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WriteToAsync(::Newtonsoft::Json::JsonWriter* writer, ::System::Threading::CancellationToken cancellationToken,
                                                         /* [ParamArray] */ ::ArrayW<::Newtonsoft::Json::JsonConverter*> converters);
 
@@ -388,66 +388,66 @@ public:
   constexpr void __cordl_internal_set__valueType(::Newtonsoft::Json::Linq::JTokenType value);
 
   /// [NullableContext(1)]
-  /// @brief Method .ctor, addr 0x61dfbd4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c6e40, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::Linq::JValue* other);
 
   /// [NullableContext(1)]
-  /// @brief Method .ctor, addr 0x61dfb04, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c6d70, size 0xd0, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::Linq::JValue* other, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonCloneSettings* settings);
 
-  /// @brief Method .ctor, addr 0x61de020, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c528c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW value);
 
-  /// @brief Method .ctor, addr 0x61de9f4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c5c60, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::DateTime value);
 
-  /// @brief Method .ctor, addr 0x61deaf4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c5d60, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::System::DateTimeOffset value);
 
-  /// @brief Method .ctor, addr 0x61de8a4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c5b10, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Decimal value);
 
-  /// @brief Method .ctor, addr 0x61ded78, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c5fe4, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::System::Guid value);
 
-  /// @brief Method .ctor, addr 0x61dfc98, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c6f04, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x61ddbb8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c4e24, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* value, ::Newtonsoft::Json::Linq::JTokenType type);
 
-  /// @brief Method .ctor, addr 0x61dec78, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c5ee4, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::TimeSpan value);
 
-  /// @brief Method .ctor, addr 0x61dee6c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c60d8, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::System::Uri* value);
 
-  /// @brief Method .ctor, addr 0x61de534, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c57a0, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(bool value);
 
-  /// @brief Method .ctor, addr 0x61dfc60, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c6ecc, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(char16_t value);
 
-  /// @brief Method .ctor, addr 0x61de430, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c569c, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(double_t value);
 
-  /// @brief Method .ctor, addr 0x61de36c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c55d8, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(float_t value);
 
-  /// @brief Method .ctor, addr 0x61de16c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c53d8, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(int64_t value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method .ctor, addr 0x61de28c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c54f8, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(uint64_t value);
 
-  /// @brief Method get_HasValues, addr 0x61e0134, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_HasValues, addr 0x61c73a0, size 0x8, virtual true, abstract: false, final false
   inline bool get_HasValues();
 
-  /// @brief Method get_Type, addr 0x61e19c4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Type, addr 0x61c8c30, size 0x8, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JTokenType get_Type();
 
-  /// @brief Method get_Value, addr 0x61e19cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x61c8c38, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Value();
 
   /// @brief Convert to "::System::IComparable"
@@ -465,7 +465,7 @@ public:
   /// @brief Convert to "::System::IFormattable"
   constexpr ::System::IFormattable* i___System__IFormattable() noexcept;
 
-  /// @brief Method set_Value, addr 0x61e19d4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method set_Value, addr 0x61c8c40, size 0xc0, virtual false, abstract: false, final false
   inline void set_Value(::System::Object* value);
 
 protected:
@@ -483,7 +483,7 @@ public:
   JValue(JValue const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13865 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13863 };
 
   /// @brief Field _valueType, offset: 0x30, size: 0x4, def value: None
   ::Newtonsoft::Json::Linq::JTokenType ____valueType;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/OrdinalComparer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__StringComparer_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(OrdinalComparer)
 namespace System {
@@ -27,19 +27,19 @@ public:
   /// @brief Field _ignoreCase, offset 0x10, size 0x1
   __declspec(property(get = __cordl_internal_get__ignoreCase, put = __cordl_internal_set__ignoreCase)) bool _ignoreCase;
 
-  /// @brief Method Compare, addr 0x60b4d74, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method Compare, addr 0x609bfe0, size 0x64, virtual true, abstract: false, final false
   inline int32_t Compare(::StringW x, ::StringW y);
 
-  /// @brief Method Equals, addr 0x60b4ef4, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x609c160, size 0x98, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x60b4dd8, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x609c044, size 0x84, virtual true, abstract: false, final false
   inline bool Equals(::StringW x, ::StringW y);
 
-  /// @brief Method GetHashCode, addr 0x60b4f8c, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x609c1f8, size 0x68, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetHashCode, addr 0x60b4e5c, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x609c0c8, size 0x98, virtual true, abstract: false, final false
   inline int32_t GetHashCode(::StringW obj);
 
   static inline ::System::OrdinalComparer* New_ctor(bool ignoreCase);
@@ -50,7 +50,7 @@ public:
 
   constexpr void __cordl_internal_set__ignoreCase(bool value);
 
-  /// @brief Method .ctor, addr 0x60b4d0c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x609bf78, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(bool ignoreCase);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/PointerManipulator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__MouseManipulator_def.hpp"
@@ -26,10 +26,10 @@ public:
   /// @brief Field m_CurrentPointerId, offset 0x20, size 0x4
   __declspec(property(get = __cordl_internal_get_m_CurrentPointerId, put = __cordl_internal_set_m_CurrentPointerId)) int32_t m_CurrentPointerId;
 
-  /// @brief Method CanStartManipulation, addr 0x72af72c, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method CanStartManipulation, addr 0x72969b0, size 0x1ac, virtual false, abstract: false, final false
   inline bool CanStartManipulation(::UnityEngine::UIElements::IPointerEvent* e);
 
-  /// @brief Method CanStopManipulation, addr 0x72af8d8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method CanStopManipulation, addr 0x7296b5c, size 0xc0, virtual false, abstract: false, final false
   inline bool CanStopManipulation(::UnityEngine::UIElements::IPointerEvent* e);
 
   static inline ::UnityEngine::UIElements::PointerManipulator* New_ctor();
@@ -40,7 +40,7 @@ public:
 
   constexpr void __cordl_internal_set_m_CurrentPointerId(int32_t value);
 
-  /// @brief Method .ctor, addr 0x72af998, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7296c1c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

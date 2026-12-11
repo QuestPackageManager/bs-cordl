@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/Sig/SignatureExpirationTime.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__SignatureSubpacket_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SignatureExpirationTime)
 // Forward declare root types
@@ -27,16 +27,16 @@ public:
 
   static inline ::Org::BouncyCastle::Bcpg::Sig::SignatureExpirationTime* New_ctor(bool critical, int64_t seconds);
 
-  /// @brief Method TimeToBytes, addr 0x3945c80, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method TimeToBytes, addr 0x3930498, size 0x98, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> TimeToBytes(int64_t t);
 
-  /// @brief Method .ctor, addr 0x3945d18, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3930530, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(bool critical, bool isLongLength, ::ArrayW<uint8_t> data);
 
-  /// @brief Method .ctor, addr 0x3945d30, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3930548, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(bool critical, int64_t seconds);
 
-  /// @brief Method get_Time, addr 0x3945d68, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Time, addr 0x3930580, size 0x5c, virtual false, abstract: false, final false
   inline int64_t get_Time();
 
 protected:

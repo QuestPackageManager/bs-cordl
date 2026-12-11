@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/DataSourceContextChanged.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BindingId_def.hpp"
@@ -31,7 +31,7 @@ namespace UnityEngine::UIElements {
 struct CORDL_TYPE DataSourceContextChanged {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x70c7dc0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70af044, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::VisualElement* element, /* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingId const> bindingId,
                     /* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::DataSourceContext const> previousContext,
                     /* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::DataSourceContext const> newContext);

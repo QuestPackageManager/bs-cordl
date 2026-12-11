@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/SerializationEntry.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(SerializationEntry)
 namespace System {
@@ -31,13 +31,13 @@ public:
 
   __declspec(property(get = get_Value)) ::System::Object* Value;
 
-  /// @brief Method .ctor, addr 0x5fa07a4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f87a10, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW entryName, ::System::Object* entryValue, ::System::Type* entryType);
 
-  /// @brief Method get_Name, addr 0x5fa07b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x5f87a24, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_Value, addr 0x5fa07b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x5f87a1c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Value();
 
   // Ctor Parameters []

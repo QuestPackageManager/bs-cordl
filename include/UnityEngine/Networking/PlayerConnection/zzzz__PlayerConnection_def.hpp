@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Networking/PlayerConnection/PlayerConnection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Guid_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PlayerConnection)
 namespace System::Collections::Generic {
@@ -81,7 +81,7 @@ public:
 
   static inline ::UnityEngine::Networking::PlayerConnection::PlayerConnection___c__DisplayClass12_0* New_ctor();
 
-  /// @brief Method <Register>b__0, addr 0x6f9c858, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method <Register>b__0, addr 0x6f83adc, size 0x68, virtual false, abstract: false, final false
   inline bool _Register_b__0(::UnityEngine::Networking::PlayerConnection::PlayerEditorConnectionEvents_MessageTypeSubscribers* x);
 
   constexpr ::System::Guid const& __cordl_internal_get_messageId() const;
@@ -90,7 +90,7 @@ public:
 
   constexpr void __cordl_internal_set_messageId(::System::Guid value);
 
-  /// @brief Method .ctor, addr 0x6f9b5a4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f82828, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -108,7 +108,7 @@ public:
   PlayerConnection___c__DisplayClass12_0(PlayerConnection___c__DisplayClass12_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10253 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10251 };
 
   /// @brief Field messageId, offset: 0x10, size: 0x10, def value: None
   ::System::Guid ___messageId;
@@ -134,7 +134,7 @@ public:
 
   static inline ::UnityEngine::Networking::PlayerConnection::PlayerConnection___c__DisplayClass13_0* New_ctor();
 
-  /// @brief Method <Unregister>b__0, addr 0x6f9c8ec, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method <Unregister>b__0, addr 0x6f83b70, size 0x68, virtual false, abstract: false, final false
   inline bool _Unregister_b__0(::UnityEngine::Networking::PlayerConnection::PlayerEditorConnectionEvents_MessageTypeSubscribers* x);
 
   constexpr ::System::Guid const& __cordl_internal_get_messageId() const;
@@ -143,7 +143,7 @@ public:
 
   constexpr void __cordl_internal_set_messageId(::System::Guid value);
 
-  /// @brief Method .ctor, addr 0x6f9b924, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f82ba8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -161,7 +161,7 @@ public:
   PlayerConnection___c__DisplayClass13_0(PlayerConnection___c__DisplayClass13_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10254 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10252 };
 
   /// @brief Field messageId, offset: 0x10, size: 0x10, def value: None
   ::System::Guid ___messageId;
@@ -187,7 +187,7 @@ public:
 
   static inline ::UnityEngine::Networking::PlayerConnection::PlayerConnection___c__DisplayClass20_0* New_ctor();
 
-  /// @brief Method <BlockUntilRecvMsg>b__0, addr 0x6f9c954, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method <BlockUntilRecvMsg>b__0, addr 0x6f83bd8, size 0xc, virtual false, abstract: false, final false
   inline void _BlockUntilRecvMsg_b__0(::UnityEngine::Networking::PlayerConnection::MessageEventArgs* args);
 
   constexpr bool const& __cordl_internal_get_msgReceived() const;
@@ -196,7 +196,7 @@ public:
 
   constexpr void __cordl_internal_set_msgReceived(bool value);
 
-  /// @brief Method .ctor, addr 0x6f9c228, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f834ac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -214,7 +214,7 @@ public:
   PlayerConnection___c__DisplayClass20_0(PlayerConnection___c__DisplayClass20_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10255 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10253 };
 
   /// @brief Field msgReceived, offset: 0x10, size: 0x1, def value: None
   bool ___msgReceived;
@@ -261,57 +261,57 @@ public:
   /// @brief Convert operator to "::UnityEngine::Networking::PlayerConnection::IEditorPlayerConnection"
   constexpr operator ::UnityEngine::Networking::PlayerConnection::IEditorPlayerConnection*() noexcept;
 
-  /// @brief Method BlockUntilRecvMsg, addr 0x6f9bfc8, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method BlockUntilRecvMsg, addr 0x6f8324c, size 0x260, virtual false, abstract: false, final false
   inline bool BlockUntilRecvMsg(::System::Guid messageId, int32_t timeout);
 
   /// [RequiredByNativeCode]
-  /// @brief Method ConnectedCallbackInternal, addr 0x6f9c580, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method ConnectedCallbackInternal, addr 0x6f83804, size 0xe0, virtual false, abstract: false, final false
   static inline void ConnectedCallbackInternal(int32_t playerId);
 
-  /// @brief Method CreateInstance, addr 0x6f9b0dc, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method CreateInstance, addr 0x6f82360, size 0x88, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Networking::PlayerConnection::PlayerConnection> CreateInstance();
 
-  /// @brief Method DisconnectAll, addr 0x6f9c22c, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method DisconnectAll, addr 0x6f834b0, size 0xa8, virtual true, abstract: false, final true
   inline void DisconnectAll();
 
   /// [RequiredByNativeCode]
-  /// @brief Method DisconnectedCallback, addr 0x6f9c660, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method DisconnectedCallback, addr 0x6f838e4, size 0x9c, virtual false, abstract: false, final false
   static inline void DisconnectedCallback(int32_t playerId);
 
-  /// @brief Method GetConnectionNativeApi, addr 0x6f9b20c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetConnectionNativeApi, addr 0x6f82490, size 0x78, virtual false, abstract: false, final false
   inline ::UnityEngine::IPlayerEditorConnectionNative* GetConnectionNativeApi();
 
   /// [RequiredByNativeCode]
-  /// @brief Method MessageCallbackInternal, addr 0x6f9c2d4, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method MessageCallbackInternal, addr 0x6f83558, size 0x128, virtual false, abstract: false, final false
   static inline void MessageCallbackInternal(::System::IntPtr data, uint64_t size, uint64_t guid, ::StringW messageId);
 
   static inline ::UnityEngine::Networking::PlayerConnection::PlayerConnection* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x6f9b284, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6f82508, size 0xc4, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method Register, addr 0x6f9b348, size 0x25c, virtual true, abstract: false, final true
+  /// @brief Method Register, addr 0x6f825cc, size 0x25c, virtual true, abstract: false, final true
   inline void Register(::System::Guid messageId, ::UnityEngine::Events::UnityAction_1<::UnityEngine::Networking::PlayerConnection::MessageEventArgs*>* callback);
 
-  /// @brief Method RegisterConnection, addr 0x6f9ba70, size 0x14c, virtual true, abstract: false, final true
+  /// @brief Method RegisterConnection, addr 0x6f82cf4, size 0x14c, virtual true, abstract: false, final true
   inline void RegisterConnection(::UnityEngine::Events::UnityAction_1<int32_t>* callback);
 
-  /// @brief Method RegisterDisconnection, addr 0x6f9bbbc, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method RegisterDisconnection, addr 0x6f82e40, size 0x6c, virtual true, abstract: false, final true
   inline void RegisterDisconnection(::UnityEngine::Events::UnityAction_1<int32_t>* callback);
 
-  /// @brief Method Send, addr 0x6f9bd00, size 0x164, virtual true, abstract: false, final true
+  /// @brief Method Send, addr 0x6f82f84, size 0x164, virtual true, abstract: false, final true
   inline void Send(::System::Guid messageId, ::ArrayW<uint8_t> data);
 
-  /// @brief Method TrySend, addr 0x6f9be64, size 0x164, virtual true, abstract: false, final true
+  /// @brief Method TrySend, addr 0x6f830e8, size 0x164, virtual true, abstract: false, final true
   inline bool TrySend(::System::Guid messageId, ::ArrayW<uint8_t> data);
 
-  /// @brief Method Unregister, addr 0x6f9b774, size 0x1b0, virtual true, abstract: false, final true
+  /// @brief Method Unregister, addr 0x6f829f8, size 0x1b0, virtual true, abstract: false, final true
   inline void Unregister(::System::Guid messageId, ::UnityEngine::Events::UnityAction_1<::UnityEngine::Networking::PlayerConnection::MessageEventArgs*>* callback);
 
-  /// @brief Method UnregisterConnection, addr 0x6f9bc28, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method UnregisterConnection, addr 0x6f82eac, size 0x6c, virtual true, abstract: false, final true
   inline void UnregisterConnection(::UnityEngine::Events::UnityAction_1<int32_t>* callback);
 
-  /// @brief Method UnregisterDisconnection, addr 0x6f9bc94, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method UnregisterDisconnection, addr 0x6f82f18, size 0x6c, virtual true, abstract: false, final true
   inline void UnregisterDisconnection(::UnityEngine::Events::UnityAction_1<int32_t>* callback);
 
   constexpr bool const& __cordl_internal_get_m_IsInitilized() const;
@@ -332,17 +332,17 @@ public:
 
   constexpr void __cordl_internal_set_m_connectedPlayers(::System::Collections::Generic::List_1<int32_t>* value);
 
-  /// @brief Method .ctor, addr 0x6f9c6fc, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f83980, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::IPlayerEditorConnectionNative* getStaticF_connectionNative();
 
   static inline ::UnityW<::UnityEngine::Networking::PlayerConnection::PlayerConnection> getStaticF_s_Instance();
 
-  /// @brief Method get_instance, addr 0x6f9b040, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_instance, addr 0x6f822c4, size 0x9c, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Networking::PlayerConnection::PlayerConnection> get_instance();
 
-  /// @brief Method get_isConnected, addr 0x6f9b164, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_isConnected, addr 0x6f823e8, size 0xa8, virtual false, abstract: false, final false
   inline bool get_isConnected();
 
   /// @brief Convert to "::UnityEngine::Networking::PlayerConnection::IEditorPlayerConnection"
@@ -367,7 +367,7 @@ public:
   PlayerConnection(PlayerConnection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10256 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10254 };
 
   /// [SerializeField]
   /// @brief Field m_PlayerEditorConnectionEvents, offset: 0x18, size: 0x8, def value: None

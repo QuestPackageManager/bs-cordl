@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ButtonStripField.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BaseField_1_def.hpp"
@@ -46,7 +46,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::ButtonStripField_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71ea4ac, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d1730, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -82,7 +82,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::ButtonStripField_UxmlTraits* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71ea514, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d1798, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -124,10 +124,10 @@ public:
 
   static inline ::UnityEngine::UIElements::ButtonStripField* New_ctor();
 
-  /// @brief Method RefreshButtonsState, addr 0x71ea3e4, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method RefreshButtonsState, addr 0x71d1668, size 0xc8, virtual false, abstract: false, final false
   inline void RefreshButtonsState();
 
-  /// @brief Method SetValueWithoutNotify, addr 0x71ea34c, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method SetValueWithoutNotify, addr 0x71d15d0, size 0x98, virtual true, abstract: false, final false
   inline void SetValueWithoutNotify(int32_t newValue);
 
   constexpr ::System::Collections::Generic::List_1<::UnityEngine::UIElements::Button*>* const& __cordl_internal_get_m_Buttons() const;
@@ -136,7 +136,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Buttons(::System::Collections::Generic::List_1<::UnityEngine::UIElements::Button*>* value);
 
-  /// @brief Method .ctor, addr 0x71ea28c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d1510, size 0xc0, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

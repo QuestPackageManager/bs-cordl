@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/IO/MemoryOutputStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__MemoryStream_def.hpp"
@@ -23,10 +23,10 @@ public:
 
   static inline ::Org::BouncyCastle::Utilities::IO::MemoryOutputStream* New_ctor();
 
-  /// @brief Method .ctor, addr 0x38dfc0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38ca424, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_CanRead, addr 0x38dfc04, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_CanRead, addr 0x38ca41c, size 0x8, virtual true, abstract: false, final true
   inline bool get_CanRead();
 
 protected:

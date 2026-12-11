@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/Design/DesignerOptionService.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__PropertyDescriptor_def.hpp"
 #include "System/ComponentModel/zzzz__TypeConverter_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DesignerOptionService)
 namespace System::Collections {
@@ -108,22 +108,22 @@ public:
   /// @brief Field target, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get_target, put = __cordl_internal_set_target)) ::System::Object* target;
 
-  /// @brief Method CanResetValue, addr 0x6851140, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method CanResetValue, addr 0x68383b8, size 0x28, virtual true, abstract: false, final false
   inline bool CanResetValue(::System::Object* component);
 
-  /// @brief Method GetValue, addr 0x6851168, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x68383e0, size 0x28, virtual true, abstract: false, final false
   inline ::System::Object* GetValue(::System::Object* component);
 
   static inline ::System::ComponentModel::Design::DesignerOptionCollection_DesignerOptionService_WrappedPropertyDescriptor* New_ctor(::System::ComponentModel::PropertyDescriptor* property,
                                                                                                                                      ::System::Object* target);
 
-  /// @brief Method ResetValue, addr 0x6851190, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method ResetValue, addr 0x6838408, size 0x28, virtual true, abstract: false, final false
   inline void ResetValue(::System::Object* component);
 
-  /// @brief Method SetValue, addr 0x68511b8, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x6838430, size 0x28, virtual true, abstract: false, final false
   inline void SetValue(::System::Object* component, ::System::Object* value);
 
-  /// @brief Method ShouldSerializeValue, addr 0x68511e0, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method ShouldSerializeValue, addr 0x6838458, size 0x28, virtual true, abstract: false, final false
   inline bool ShouldSerializeValue(::System::Object* component);
 
   constexpr ::System::ComponentModel::PropertyDescriptor* const& __cordl_internal_get_property() const;
@@ -138,19 +138,19 @@ public:
 
   constexpr void __cordl_internal_set_target(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x6850ff8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6838270, size 0x50, virtual false, abstract: false, final false
   inline void _ctor(::System::ComponentModel::PropertyDescriptor* property, ::System::Object* target);
 
-  /// @brief Method get_Attributes, addr 0x68510c4, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_Attributes, addr 0x683833c, size 0x1c, virtual true, abstract: false, final false
   inline ::System::ComponentModel::AttributeCollection* get_Attributes();
 
-  /// @brief Method get_ComponentType, addr 0x68510e0, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_ComponentType, addr 0x6838358, size 0x20, virtual true, abstract: false, final false
   inline ::System::Type* get_ComponentType();
 
-  /// @brief Method get_IsReadOnly, addr 0x6851100, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x6838378, size 0x20, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_PropertyType, addr 0x6851120, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_PropertyType, addr 0x6838398, size 0x20, virtual true, abstract: false, final false
   inline ::System::Type* get_PropertyType();
 
 protected:
@@ -168,7 +168,7 @@ public:
   DesignerOptionCollection_DesignerOptionService_WrappedPropertyDescriptor(DesignerOptionCollection_DesignerOptionService_WrappedPropertyDescriptor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12296 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12294 };
 
   /// @brief Field target, offset: 0x88, size: 0x8, def value: None
   ::System::Object* ___target;
@@ -226,19 +226,19 @@ public:
   /// @brief Convert operator to "::System::Collections::ICollection"
   constexpr operator ::System::Collections::ICollection*() noexcept;
 
-  /// @brief Method CopyTo, addr 0x6851048, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method CopyTo, addr 0x68382c0, size 0x44, virtual true, abstract: false, final true
   inline void CopyTo(::System::Array* array, int32_t index);
 
-  /// @brief Method EnsurePopulated, addr 0x6850880, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method EnsurePopulated, addr 0x6837af8, size 0x8c, virtual false, abstract: false, final false
   inline void EnsurePopulated();
 
-  /// @brief Method GetEnumerator, addr 0x685108c, size 0x2c, virtual true, abstract: false, final true
+  /// @brief Method GetEnumerator, addr 0x6838304, size 0x2c, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* GetEnumerator();
 
-  /// @brief Method System.Collections.ICollection.get_IsSynchronized, addr 0x68510b8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_IsSynchronized, addr 0x6838330, size 0x8, virtual true, abstract: false, final true
   inline bool System_Collections_ICollection_get_IsSynchronized();
 
-  /// @brief Method System.Collections.ICollection.get_SyncRoot, addr 0x68510c0, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_SyncRoot, addr 0x6838338, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_ICollection_get_SyncRoot();
 
   constexpr ::System::Collections::ArrayList* const& __cordl_internal_get__children() const;
@@ -271,13 +271,13 @@ public:
 
   constexpr void __cordl_internal_set__value(::System::Object* value);
 
-  /// @brief Method get_Count, addr 0x6850854, size 0x2c, virtual true, abstract: false, final true
+  /// @brief Method get_Count, addr 0x6837acc, size 0x2c, virtual true, abstract: false, final true
   inline int32_t get_Count();
 
-  /// @brief Method get_Name, addr 0x685090c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x6837b84, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_Properties, addr 0x6850914, size 0x6e4, virtual false, abstract: false, final false
+  /// @brief Method get_Properties, addr 0x6837b8c, size 0x6e4, virtual false, abstract: false, final false
   inline ::System::ComponentModel::PropertyDescriptorCollection* get_Properties();
 
   /// @brief Convert to "::System::Collections::ICollection"
@@ -298,7 +298,7 @@ public:
   DesignerOptionService_DesignerOptionCollection(DesignerOptionService_DesignerOptionCollection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12297 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12295 };
 
   /// @brief Field _service, offset: 0x10, size: 0x8, def value: None
   ::System::ComponentModel::Design::DesignerOptionService* ____service;
@@ -347,22 +347,22 @@ public:
   /// @brief Field _option, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get__option, put = __cordl_internal_set__option)) ::System::ComponentModel::Design::DesignerOptionService_DesignerOptionCollection* _option;
 
-  /// @brief Method CanResetValue, addr 0x68518c8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CanResetValue, addr 0x6838b40, size 0x8, virtual true, abstract: false, final false
   inline bool CanResetValue(::System::Object* component);
 
-  /// @brief Method GetValue, addr 0x68518d0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x6838b48, size 0x8, virtual true, abstract: false, final false
   inline ::System::Object* GetValue(::System::Object* component);
 
   static inline ::System::ComponentModel::Design::DesignerOptionConverter_DesignerOptionService_OptionPropertyDescriptor*
   New_ctor(::System::ComponentModel::Design::DesignerOptionService_DesignerOptionCollection* option);
 
-  /// @brief Method ResetValue, addr 0x68518d8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ResetValue, addr 0x6838b50, size 0x4, virtual true, abstract: false, final false
   inline void ResetValue(::System::Object* component);
 
-  /// @brief Method SetValue, addr 0x68518dc, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x6838b54, size 0x4, virtual true, abstract: false, final false
   inline void SetValue(::System::Object* component, ::System::Object* value);
 
-  /// @brief Method ShouldSerializeValue, addr 0x68518e0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ShouldSerializeValue, addr 0x6838b58, size 0x8, virtual true, abstract: false, final false
   inline bool ShouldSerializeValue(::System::Object* component);
 
   constexpr ::System::ComponentModel::Design::DesignerOptionService_DesignerOptionCollection* const& __cordl_internal_get__option() const;
@@ -371,16 +371,16 @@ public:
 
   constexpr void __cordl_internal_set__option(::System::ComponentModel::Design::DesignerOptionService_DesignerOptionCollection* value);
 
-  /// @brief Method .ctor, addr 0x6851788, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6838a00, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::System::ComponentModel::Design::DesignerOptionService_DesignerOptionCollection* option);
 
-  /// @brief Method get_ComponentType, addr 0x6851888, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_ComponentType, addr 0x6838b00, size 0x1c, virtual true, abstract: false, final false
   inline ::System::Type* get_ComponentType();
 
-  /// @brief Method get_IsReadOnly, addr 0x68518a4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x6838b1c, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_PropertyType, addr 0x68518ac, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_PropertyType, addr 0x6838b24, size 0x1c, virtual true, abstract: false, final false
   inline ::System::Type* get_PropertyType();
 
 protected:
@@ -398,7 +398,7 @@ public:
   DesignerOptionConverter_DesignerOptionService_OptionPropertyDescriptor(DesignerOptionConverter_DesignerOptionService_OptionPropertyDescriptor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12298 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12296 };
 
   /// @brief Field _option, offset: 0x88, size: 0x8, def value: None
   ::System::ComponentModel::Design::DesignerOptionService_DesignerOptionCollection* ____option;
@@ -420,19 +420,19 @@ public:
   // Declarations
   using OptionPropertyDescriptor = ::System::ComponentModel::Design::DesignerOptionConverter_DesignerOptionService_OptionPropertyDescriptor;
 
-  /// @brief Method ConvertTo, addr 0x68517c0, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method ConvertTo, addr 0x6838a38, size 0xc4, virtual true, abstract: false, final false
   inline ::System::Object* ConvertTo(::System::ComponentModel::ITypeDescriptorContext* cxt, ::System::Globalization::CultureInfo* culture, ::System::Object* value, ::System::Type* destinationType);
 
-  /// @brief Method GetProperties, addr 0x6851210, size 0x578, virtual true, abstract: false, final false
+  /// @brief Method GetProperties, addr 0x6838488, size 0x578, virtual true, abstract: false, final false
   inline ::System::ComponentModel::PropertyDescriptorCollection* GetProperties(::System::ComponentModel::ITypeDescriptorContext* cxt, ::System::Object* value,
                                                                                ::ArrayW<::System::Attribute*> attributes);
 
-  /// @brief Method GetPropertiesSupported, addr 0x6851208, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetPropertiesSupported, addr 0x6838480, size 0x8, virtual true, abstract: false, final false
   inline bool GetPropertiesSupported(::System::ComponentModel::ITypeDescriptorContext* cxt);
 
   static inline ::System::ComponentModel::Design::DesignerOptionService_DesignerOptionConverter* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6851884, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6838afc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -450,7 +450,7 @@ public:
   DesignerOptionService_DesignerOptionConverter(DesignerOptionService_DesignerOptionConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12299 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12297 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -469,7 +469,7 @@ public:
 
   using DesignerOptionConverter = ::System::ComponentModel::Design::DesignerOptionService_DesignerOptionConverter;
 
-  /// @brief Method PopulateOptionCollection, addr 0x6850850, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method PopulateOptionCollection, addr 0x6837ac8, size 0x4, virtual true, abstract: false, final false
   inline void PopulateOptionCollection(::System::ComponentModel::Design::DesignerOptionService_DesignerOptionCollection* options);
 
 protected:
@@ -487,7 +487,7 @@ public:
   DesignerOptionService(DesignerOptionService const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12300 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12298 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

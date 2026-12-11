@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Categorization/ElementInfoAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ElementInfoAttribute)
 // Forward declare root types
@@ -44,11 +44,11 @@ public:
 
   constexpr void __cordl_internal_set__Order_k__BackingField(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6f97f28, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f7f1ac, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Order, addr 0x6f97f20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Order, addr 0x6f7f1a4, size 0x8, virtual false, abstract: false, final false
   inline void set_Order(int32_t value);
 
 protected:
@@ -66,7 +66,7 @@ public:
   ElementInfoAttribute(ElementInfoAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10062 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10060 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

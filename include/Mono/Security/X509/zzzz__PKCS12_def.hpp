@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/X509/PKCS12.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PKCS12)
 namespace Mono::Security::Cryptography {
@@ -98,19 +98,19 @@ public:
   /// @brief Field macDiversifier, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_macDiversifier, put = setStaticF_macDiversifier)) ::ArrayW<uint8_t> macDiversifier;
 
-  /// @brief Method Adjust, addr 0x5ee7500, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Adjust, addr 0x5ece76c, size 0xb0, virtual false, abstract: false, final false
   inline void Adjust(::ArrayW<uint8_t> a, int32_t aOff, ::ArrayW<uint8_t> b);
 
-  /// @brief Method Derive, addr 0x5ee75b0, size 0x454, virtual false, abstract: false, final false
+  /// @brief Method Derive, addr 0x5ece81c, size 0x454, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> Derive(::ArrayW<uint8_t> diversifier, int32_t n);
 
-  /// @brief Method DeriveIV, addr 0x5ee3468, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method DeriveIV, addr 0x5eca6d4, size 0x74, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> DeriveIV(int32_t size);
 
-  /// @brief Method DeriveKey, addr 0x5ee33f4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method DeriveKey, addr 0x5eca660, size 0x74, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> DeriveKey(int32_t size);
 
-  /// @brief Method DeriveMAC, addr 0x5ee4afc, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method DeriveMAC, addr 0x5ecbd68, size 0x74, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> DeriveMAC(int32_t size);
 
   static inline ::Mono::Security::X509::PKCS12_DeriveBytes* New_ctor();
@@ -139,7 +139,7 @@ public:
 
   constexpr void __cordl_internal_set__salt(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x5ee32a8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5eca514, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<uint8_t> getStaticF_ivDiversifier();
@@ -154,16 +154,16 @@ public:
 
   static inline void setStaticF_macDiversifier(::ArrayW<uint8_t> value);
 
-  /// @brief Method set_HashName, addr 0x5ee74f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_HashName, addr 0x5ece75c, size 0x8, virtual false, abstract: false, final false
   inline void set_HashName(::StringW value);
 
-  /// @brief Method set_IterationCount, addr 0x5ee74f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IterationCount, addr 0x5ece764, size 0x8, virtual false, abstract: false, final false
   inline void set_IterationCount(int32_t value);
 
-  /// @brief Method set_Password, addr 0x5ee32ac, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method set_Password, addr 0x5eca518, size 0xac, virtual false, abstract: false, final false
   inline void set_Password(::ArrayW<uint8_t> value);
 
-  /// @brief Method set_Salt, addr 0x5ee3358, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method set_Salt, addr 0x5eca5c4, size 0x9c, virtual false, abstract: false, final false
   inline void set_Salt(::ArrayW<uint8_t> value);
 
 protected:
@@ -181,7 +181,7 @@ public:
   PKCS12_DeriveBytes(PKCS12_DeriveBytes const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20013 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20011 };
 
   /// @brief Field _hashName, offset: 0x10, size: 0x8, def value: None
   ::StringW ____hashName;
@@ -264,52 +264,52 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method AddCertificate, addr 0x5ee6968, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method AddCertificate, addr 0x5ecdbd4, size 0x8, virtual false, abstract: false, final false
   inline void AddCertificate(::Mono::Security::X509::X509Certificate* cert);
 
-  /// @brief Method AddCertificate, addr 0x5ee6c18, size 0x24c, virtual false, abstract: false, final false
+  /// @brief Method AddCertificate, addr 0x5ecde84, size 0x24c, virtual false, abstract: false, final false
   inline void AddCertificate(::Mono::Security::X509::X509Certificate* cert, ::System::Collections::IDictionary* attributes);
 
-  /// @brief Method AddPrivateKey, addr 0x5ee3db4, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method AddPrivateKey, addr 0x5ecb020, size 0x26c, virtual false, abstract: false, final false
   inline void AddPrivateKey(::Mono::Security::Cryptography::PKCS8_PrivateKeyInfo* pki);
 
-  /// @brief Method CertificateSafeBag, addr 0x5ee4020, size 0xadc, virtual false, abstract: false, final false
+  /// @brief Method CertificateSafeBag, addr 0x5ecb28c, size 0xadc, virtual false, abstract: false, final false
   inline ::Mono::Security::ASN1* CertificateSafeBag(::Mono::Security::X509::X509Certificate* x509, ::System::Collections::IDictionary* attributes);
 
-  /// @brief Method Clone, addr 0x5ee7374, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x5ece5e0, size 0xd0, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method Compare, addr 0x5ee17e0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x5ec8a4c, size 0x70, virtual false, abstract: false, final false
   inline bool Compare(::ArrayW<uint8_t> expected, ::ArrayW<uint8_t> actual);
 
-  /// @brief Method Decode, addr 0x5ee0fc8, size 0x68c, virtual false, abstract: false, final false
+  /// @brief Method Decode, addr 0x5ec8234, size 0x68c, virtual false, abstract: false, final false
   inline void Decode(::ArrayW<uint8_t> data);
 
-  /// @brief Method Decrypt, addr 0x5ee26c0, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method Decrypt, addr 0x5ec992c, size 0x198, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> Decrypt(::StringW algorithmOid, ::ArrayW<uint8_t> salt, int32_t iterationCount, ::ArrayW<uint8_t> encryptedData);
 
-  /// @brief Method Decrypt, addr 0x5ee1ef0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Decrypt, addr 0x5ec915c, size 0x90, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> Decrypt(::Mono::Security::PKCS7_EncryptedData* ed);
 
-  /// @brief Method Encrypt, addr 0x5ee34dc, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method Encrypt, addr 0x5eca748, size 0x1f8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> Encrypt(::StringW algorithmOid, ::ArrayW<uint8_t> salt, int32_t iterationCount, ::ArrayW<uint8_t> data);
 
-  /// @brief Method EncryptedContentInfo, addr 0x5ee6970, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method EncryptedContentInfo, addr 0x5ecdbdc, size 0x2a8, virtual false, abstract: false, final false
   inline ::Mono::Security::PKCS7_ContentInfo* EncryptedContentInfo(::Mono::Security::ASN1* safeBags, ::StringW algorithmOid);
 
-  /// @brief Method Finalize, addr 0x5ee1f80, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x5ec91ec, size 0x60, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method GetBytes, addr 0x5ee4b70, size 0x1df0, virtual false, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5ecbddc, size 0x1df0, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetBytes();
 
-  /// @brief Method GetExistingParameters, addr 0x5ee36d4, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method GetExistingParameters, addr 0x5eca940, size 0x254, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::DSAParameters GetExistingParameters(::by_ref<bool> found);
 
-  /// @brief Method GetSymmetricAlgorithm, addr 0x5ee2c90, size 0x618, virtual false, abstract: false, final false
+  /// @brief Method GetSymmetricAlgorithm, addr 0x5ec9efc, size 0x618, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::SymmetricAlgorithm* GetSymmetricAlgorithm(::StringW algorithmOid, ::ArrayW<uint8_t> salt, int32_t iterationCount);
 
-  /// @brief Method MAC, addr 0x5ee168c, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method MAC, addr 0x5ec88f8, size 0x154, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> MAC(::ArrayW<uint8_t> password, ::ArrayW<uint8_t> salt, int32_t iterations, ::ArrayW<uint8_t> data);
 
   static inline ::Mono::Security::X509::PKCS12* New_ctor();
@@ -318,13 +318,13 @@ public:
 
   static inline ::Mono::Security::X509::PKCS12* New_ctor(::ArrayW<uint8_t> data, ::StringW password);
 
-  /// @brief Method ReadSafeBag, addr 0x5ee1850, size 0x6a0, virtual false, abstract: false, final false
+  /// @brief Method ReadSafeBag, addr 0x5ec8abc, size 0x6a0, virtual false, abstract: false, final false
   inline void ReadSafeBag(::Mono::Security::ASN1* safeBag);
 
-  /// @brief Method RemoveCertificate, addr 0x5ee6960, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method RemoveCertificate, addr 0x5ecdbcc, size 0x8, virtual false, abstract: false, final false
   inline void RemoveCertificate(::Mono::Security::X509::X509Certificate* cert);
 
-  /// @brief Method RemoveCertificate, addr 0x5ee6e64, size 0x510, virtual false, abstract: false, final false
+  /// @brief Method RemoveCertificate, addr 0x5ece0d0, size 0x510, virtual false, abstract: false, final false
   inline void RemoveCertificate(::Mono::Security::X509::X509Certificate* cert, ::System::Collections::IDictionary* attrs);
 
   constexpr ::Mono::Security::X509::X509CertificateCollection* const& __cordl_internal_get__certs() const;
@@ -387,30 +387,30 @@ public:
 
   constexpr void __cordl_internal_set__secretBagsChanged(bool value);
 
-  /// @brief Method .ctor, addr 0x5ee0cec, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ec7f58, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5ee0db8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ec8024, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> data);
 
-  /// @brief Method .ctor, addr 0x5ee1654, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ec88c0, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> data, ::StringW password);
 
   static inline int32_t getStaticF_password_max_length();
 
-  /// @brief Method get_Certificates, addr 0x5ee2858, size 0x418, virtual false, abstract: false, final false
+  /// @brief Method get_Certificates, addr 0x5ec9ac4, size 0x418, virtual false, abstract: false, final false
   inline ::Mono::Security::X509::X509CertificateCollection* get_Certificates();
 
-  /// @brief Method get_IterationCount, addr 0x5ee1fe0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IterationCount, addr 0x5ec924c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_IterationCount();
 
-  /// @brief Method get_Keys, addr 0x5ee1ff0, size 0x6d0, virtual false, abstract: false, final false
+  /// @brief Method get_Keys, addr 0x5ec925c, size 0x6d0, virtual false, abstract: false, final false
   inline ::System::Collections::ArrayList* get_Keys();
 
-  /// @brief Method get_MaximumPasswordLength, addr 0x5ee7444, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_MaximumPasswordLength, addr 0x5ece6b0, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_MaximumPasswordLength();
 
-  /// @brief Method get_RNG, addr 0x5ee2c70, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_RNG, addr 0x5ec9edc, size 0x20, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::RandomNumberGenerator* get_RNG();
 
   /// @brief Convert to "::System::ICloneable"
@@ -418,10 +418,10 @@ public:
 
   static inline void setStaticF_password_max_length(int32_t value);
 
-  /// @brief Method set_IterationCount, addr 0x5ee1fe8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IterationCount, addr 0x5ec9254, size 0x8, virtual false, abstract: false, final false
   inline void set_IterationCount(int32_t value);
 
-  /// @brief Method set_Password, addr 0x5ee0dec, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method set_Password, addr 0x5ec8058, size 0x1dc, virtual false, abstract: false, final false
   inline void set_Password(::StringW value);
 
 protected:
@@ -439,7 +439,7 @@ public:
   PKCS12(PKCS12 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20014 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20012 };
 
   /// @brief Field _password, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<uint8_t> ____password;

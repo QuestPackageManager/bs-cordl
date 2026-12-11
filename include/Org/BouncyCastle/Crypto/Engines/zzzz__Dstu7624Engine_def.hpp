@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Engines/Dstu7624Engine.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Dstu7624Engine)
 namespace Org::BouncyCastle::Crypto {
@@ -80,84 +80,84 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IBlockCipher"
   constexpr operator ::Org::BouncyCastle::Crypto::IBlockCipher*() noexcept;
 
-  /// @brief Method AddRoundKey, addr 0x365dbb4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method AddRoundKey, addr 0x36483cc, size 0x88, virtual false, abstract: false, final false
   inline void AddRoundKey(int32_t round);
 
-  /// @brief Method DecryptBlock_128, addr 0x365dcc4, size 0x3b0, virtual false, abstract: false, final false
+  /// @brief Method DecryptBlock_128, addr 0x36484dc, size 0x3b0, virtual false, abstract: false, final false
   inline void DecryptBlock_128(::ArrayW<uint8_t> input, int32_t inOff, ::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method DecryptionRound, addr 0x365e0fc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method DecryptionRound, addr 0x3648914, size 0x20, virtual false, abstract: false, final false
   inline void DecryptionRound();
 
-  /// @brief Method EncryptBlock_128, addr 0x365d808, size 0x3ac, virtual false, abstract: false, final false
+  /// @brief Method EncryptBlock_128, addr 0x3648020, size 0x3ac, virtual false, abstract: false, final false
   inline void EncryptBlock_128(::ArrayW<uint8_t> input, int32_t inOff, ::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method EncryptionRound, addr 0x365d390, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method EncryptionRound, addr 0x3647ba8, size 0x20, virtual false, abstract: false, final false
   inline void EncryptionRound();
 
-  /// @brief Method GetBlockSize, addr 0x365ed6c, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method GetBlockSize, addr 0x3649584, size 0xc, virtual true, abstract: false, final false
   inline int32_t GetBlockSize();
 
-  /// @brief Method Init, addr 0x365c954, size 0x2e8, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x364716c, size 0x2e8, virtual true, abstract: false, final false
   inline void Init(bool forEncryption, ::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
-  /// @brief Method InvShiftRows, addr 0x365e6ac, size 0x250, virtual false, abstract: false, final false
+  /// @brief Method InvShiftRows, addr 0x3648ec4, size 0x250, virtual false, abstract: false, final false
   inline void InvShiftRows();
 
-  /// @brief Method InvSubBytes, addr 0x365e8fc, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method InvSubBytes, addr 0x3649114, size 0x1c0, virtual false, abstract: false, final false
   inline void InvSubBytes();
 
-  /// @brief Method MixColumn, addr 0x365ec18, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method MixColumn, addr 0x3649430, size 0xbc, virtual false, abstract: false, final false
   static inline uint64_t MixColumn(uint64_t c);
 
-  /// @brief Method MixColumnInv, addr 0x365eabc, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method MixColumnInv, addr 0x36492d4, size 0x15c, virtual false, abstract: false, final false
   static inline uint64_t MixColumnInv(uint64_t c);
 
-  /// @brief Method MixColumns, addr 0x365e52c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method MixColumns, addr 0x3648d44, size 0xc0, virtual false, abstract: false, final false
   inline void MixColumns();
 
-  /// @brief Method MixColumnsInv, addr 0x365e5ec, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method MixColumnsInv, addr 0x3648e04, size 0xc0, virtual false, abstract: false, final false
   inline void MixColumnsInv();
 
-  /// @brief Method MulX, addr 0x365ecd4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method MulX, addr 0x36494ec, size 0x20, virtual false, abstract: false, final false
   static inline uint64_t MulX(uint64_t n);
 
-  /// @brief Method MulX2, addr 0x365ecfc, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method MulX2, addr 0x3649514, size 0x2c, virtual false, abstract: false, final false
   static inline uint64_t MulX2(uint64_t n);
 
   static inline ::Org::BouncyCastle::Crypto::Engines::Dstu7624Engine* New_ctor(int32_t blockSizeBits);
 
-  /// @brief Method ProcessBlock, addr 0x365d5b8, size 0x250, virtual true, abstract: false, final false
+  /// @brief Method ProcessBlock, addr 0x3647dd0, size 0x250, virtual true, abstract: false, final false
   inline int32_t ProcessBlock(::ArrayW<uint8_t> input, int32_t inOff, ::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method Reset, addr 0x365ed80, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x3649598, size 0x20, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Rotate, addr 0x365ecf4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Rotate, addr 0x364950c, size 0x8, virtual false, abstract: false, final false
   static inline uint64_t Rotate(int32_t n, uint64_t x);
 
-  /// @brief Method RotateLeft, addr 0x365d3b0, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method RotateLeft, addr 0x3647bc8, size 0x208, virtual false, abstract: false, final false
   inline void RotateLeft(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> z);
 
-  /// @brief Method ShiftRows, addr 0x365e2dc, size 0x250, virtual false, abstract: false, final false
+  /// @brief Method ShiftRows, addr 0x3648af4, size 0x250, virtual false, abstract: false, final false
   inline void ShiftRows();
 
-  /// @brief Method SubBytes, addr 0x365e11c, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method SubBytes, addr 0x3648934, size 0x1c0, virtual false, abstract: false, final false
   inline void SubBytes();
 
-  /// @brief Method SubRoundKey, addr 0x365e074, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method SubRoundKey, addr 0x364888c, size 0x88, virtual false, abstract: false, final false
   inline void SubRoundKey(int32_t round);
 
-  /// @brief Method WorkingKeyExpandEven, addr 0x365ceb0, size 0x46c, virtual false, abstract: false, final false
+  /// @brief Method WorkingKeyExpandEven, addr 0x36476c8, size 0x46c, virtual false, abstract: false, final false
   inline void WorkingKeyExpandEven(::ArrayW<uint64_t> workingKey, ::ArrayW<uint64_t> tempKey);
 
-  /// @brief Method WorkingKeyExpandKT, addr 0x365cc3c, size 0x274, virtual false, abstract: false, final false
+  /// @brief Method WorkingKeyExpandKT, addr 0x3647454, size 0x274, virtual false, abstract: false, final false
   inline void WorkingKeyExpandKT(::ArrayW<uint64_t> workingKey, ::ArrayW<uint64_t> tempKeys);
 
-  /// @brief Method WorkingKeyExpandOdd, addr 0x365d31c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method WorkingKeyExpandOdd, addr 0x3647b34, size 0x74, virtual false, abstract: false, final false
   inline void WorkingKeyExpandOdd();
 
-  /// @brief Method XorRoundKey, addr 0x365dc3c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method XorRoundKey, addr 0x3648454, size 0x88, virtual false, abstract: false, final false
   inline void XorRoundKey(int32_t round);
 
   constexpr bool const& __cordl_internal_get_forEncryption() const;
@@ -202,7 +202,7 @@ public:
 
   constexpr void __cordl_internal_set_workingKey(::ArrayW<uint64_t> value);
 
-  /// @brief Method .ctor, addr 0x365c890, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36470a8, size 0xc4, virtual false, abstract: false, final false
   inline void _ctor(int32_t blockSizeBits);
 
   static inline ::ArrayW<uint8_t> getStaticF_S0();
@@ -221,10 +221,10 @@ public:
 
   static inline ::ArrayW<uint8_t> getStaticF_T3();
 
-  /// @brief Method get_AlgorithmName, addr 0x365ed28, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x3649540, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
-  /// @brief Method get_IsPartialBlockOkay, addr 0x365ed78, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsPartialBlockOkay, addr 0x3649590, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsPartialBlockOkay();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IBlockCipher"

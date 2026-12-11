@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/GraphQL/Client/GraphQLUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__ConfiguredTaskAwaitable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(GraphQLUtils)
@@ -90,7 +90,7 @@ public:
   GraphQLUtils___c__DisplayClass6_0_1(GraphQLUtils___c__DisplayClass6_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21115 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21113 };
 
   /// @brief Field data, offset: 0x10, size: 0x8, def value: None
   ::StringW ___data;
@@ -133,7 +133,7 @@ public:
                                                   ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_1_ConfiguredTaskAwaiter<T> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21116 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21114 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -165,10 +165,10 @@ public:
 
   template <typename T> using __c__DisplayClass6_0_1 = ::OculusStudios::GraphQL::Client::GraphQLUtils___c__DisplayClass6_0_1<T>;
 
-  /// @brief Method Convert4Json, addr 0x6379644, size 0x824, virtual false, abstract: false, final false
+  /// @brief Method Convert4Json, addr 0x63608b0, size 0x824, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IDictionary_2<::StringW, ::System::Object*>* Convert4Json(::System::Collections::Generic::IDictionary_2<::StringW, ::System::Object*>* inDict);
 
-  /// @brief Method ConvertObject2Json, addr 0x637a208, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method ConvertObject2Json, addr 0x6361474, size 0x11c, virtual false, abstract: false, final false
   static inline ::System::Object* ConvertObject2Json(::System::Object* item);
 
   /// @brief Method ConvertString2Enum, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -202,7 +202,7 @@ public:
   static constexpr ::ConstString UNKNOWN_ENUM_VALUE{ u"__UnknownValue" };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21117 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21115 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

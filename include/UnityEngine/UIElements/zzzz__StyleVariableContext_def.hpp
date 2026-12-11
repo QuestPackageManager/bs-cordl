@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleVariableContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StyleVariableContext)
@@ -86,27 +86,27 @@ public:
   /// @brief Field none, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_none, put = setStaticF_none)) ::UnityEngine::UIElements::StyleVariableContext* none;
 
-  /// @brief Method Add, addr 0x7158164, size 0x354, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x713f3e8, size 0x354, virtual false, abstract: false, final false
   inline void Add(::UnityEngine::UIElements::StyleVariable sv);
 
-  /// @brief Method AddInitialRange, addr 0x71584c4, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method AddInitialRange, addr 0x713f748, size 0x15c, virtual false, abstract: false, final false
   inline void AddInitialRange(::UnityEngine::UIElements::StyleVariableContext* other);
 
-  /// @brief Method Clear, addr 0x7158620, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x713f8a4, size 0xc8, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method GetVariableHash, addr 0x71589c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetVariableHash, addr 0x713fc48, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetVariableHash();
 
   static inline ::UnityEngine::UIElements::StyleVariableContext* New_ctor();
 
   static inline ::UnityEngine::UIElements::StyleVariableContext* New_ctor(::UnityEngine::UIElements::StyleVariableContext* other);
 
-  /// @brief Method TryFindVariable, addr 0x71588d8, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method TryFindVariable, addr 0x713fb5c, size 0xec, virtual false, abstract: false, final false
   inline bool TryFindVariable(::StringW name, ::by_ref<::UnityEngine::UIElements::StyleVariable> v);
 
   /// [CompilerGenerated]
-  /// @brief Method <Add>g__ComputeOrderSensitiveHash|7_0, addr 0x71584b8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method <Add>g__ComputeOrderSensitiveHash|7_0, addr 0x713f73c, size 0xc, virtual false, abstract: false, final false
   static inline int32_t _Add_g__ComputeOrderSensitiveHash_7_0(int32_t index, ::by_ref<::UnityEngine::UIElements::StyleVariableContext___c__DisplayClass7_0> _cordl_fixed_empty_name_whitespace);
 
   constexpr ::System::Collections::Generic::List_1<int32_t>* const& __cordl_internal_get_m_SortedHash() const;
@@ -133,10 +133,10 @@ public:
 
   constexpr void __cordl_internal_set_m_Variables(::System::Collections::Generic::List_1<::UnityEngine::UIElements::StyleVariable>* value);
 
-  /// @brief Method .ctor, addr 0x71586e8, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x713f96c, size 0xe0, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x71587c8, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x713fa4c, size 0x110, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::StyleVariableContext* other);
 
   static inline ::UnityEngine::UIElements::StyleVariableContext* getStaticF_none();

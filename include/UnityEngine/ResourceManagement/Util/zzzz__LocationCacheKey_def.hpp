@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/Util/LocationCacheKey.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -47,16 +47,16 @@ public:
   /// @brief Convert operator to "::UnityEngine::ResourceManagement::Util::IOperationCacheKey"
   constexpr operator ::UnityEngine::ResourceManagement::Util::IOperationCacheKey*() noexcept;
 
-  /// @brief Method Equals, addr 0x6d7cb08, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6d63d80, size 0x70, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6d7cd08, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6d63f80, size 0x70, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::ResourceManagement::Util::IOperationCacheKey* other);
 
-  /// @brief Method Equals, addr 0x6d7cb78, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x6d63df0, size 0x190, virtual false, abstract: false, final false
   inline bool Equals(::UnityEngine::ResourceManagement::Util::LocationCacheKey* other);
 
-  /// @brief Method GetHashCode, addr 0x6d7ca58, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6d63cd0, size 0xb0, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::UnityEngine::ResourceManagement::Util::LocationCacheKey* New_ctor(::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* location, ::System::Type* desiredType);
@@ -73,7 +73,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Location(::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* value);
 
-  /// @brief Method .ctor, addr 0x6d73890, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d5ab08, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* location, ::System::Type* desiredType);
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::ResourceManagement::Util::IOperationCacheKey*>"
@@ -97,7 +97,7 @@ public:
   LocationCacheKey(LocationCacheKey const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19200 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19198 };
 
   /// @brief Field m_Location, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* ___m_Location;

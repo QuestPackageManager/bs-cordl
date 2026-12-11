@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MainEffectCore.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MainEffectCore)
@@ -33,13 +33,13 @@ public:
 
   static inline ::GlobalNamespace::MainEffectCore* New_ctor();
 
-  /// @brief Method SetGlobalShaderValues, addr 0x639bad8, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method SetGlobalShaderValues, addr 0x6382d50, size 0x168, virtual false, abstract: false, final false
   static inline void SetGlobalShaderValues(::UnityEngine::Rendering::IBaseCommandBuffer* cmd, float_t baseColorBoost, float_t baseColorBoostThreshold);
 
-  /// @brief Method UpdateKeyword, addr 0x639b9ac, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method UpdateKeyword, addr 0x6382c24, size 0x12c, virtual false, abstract: false, final false
   static inline void UpdateKeyword(::UnityEngine::Rendering::IBaseCommandBuffer* cmd, bool enabled);
 
-  /// @brief Method .ctor, addr 0x639bc40, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6382eb8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__baseColorBoostID();
@@ -65,7 +65,7 @@ public:
   MainEffectCore(MainEffectCore const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21183 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21181 };
 
   /// @brief Field kMainEffectEnabledKeyword offset 0xffffffff size 0x8
   static constexpr ::ConstString kMainEffectEnabledKeyword{ u"MAIN_EFFECT_ENABLED" };

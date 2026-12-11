@@ -14,7 +14,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays::*)()>(
     &::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays::get_IsCreated)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6c985b4;
+  constexpr static std::size_t addrs = 0x6c7f82c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -28,7 +28,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays::*)(int32_t)>(
     &::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays::_ctor)> {
   constexpr static std::size_t size = 0xf0;
-  constexpr static std::size_t addrs = 0x6c97c74;
+  constexpr static std::size_t addrs = 0x6c7eeec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -42,7 +42,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays::*)()>(
     &::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays::Dispose)> {
   constexpr static std::size_t size = 0x58;
-  constexpr static std::size_t addrs = 0x6c97a5c;
+  constexpr static std::size_t addrs = 0x6c7ecd4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -56,7 +56,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays::*)(int32_t, int32_t)>(
     &::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays::Remove)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x6c97f14;
+  constexpr static std::size_t addrs = 0x6c7f18c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays>(),
@@ -70,7 +70,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays::*)(int32_t, int32_t)>(
     &::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays::Grow)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x6c98304;
+  constexpr static std::size_t addrs = 0x6c7f57c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays>(),
@@ -84,7 +84,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays::*)(int32_t)>(
     &::UnityEngine::Rendering::CPUPerCameraInstanceData_PerCameraInstanceDataArrays::SetDefault)> {
   constexpr static std::size_t size = 0x60;
-  constexpr static std::size_t addrs = 0x6c98554;
+  constexpr static std::size_t addrs = 0x6c7f7cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -145,7 +145,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::CPUPerCameraInstanceData::*)()>(&::UnityEngine::Rendering::CPUPerCameraInstanceData::get_instancesLength)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6c97780;
+  constexpr static std::size_t addrs = 0x6c7e9f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::CPUPerCameraInstanceData>(), { "get_instancesLength", {}, {} })));
@@ -158,7 +158,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData::*)(int32_t)>(
     &::UnityEngine::Rendering::CPUPerCameraInstanceData::set_instancesLength)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6c9778c;
+  constexpr static std::size_t addrs = 0x6c7ea04;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -171,7 +171,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::CPUPerCameraInstanceData::*)()>(&::UnityEngine::Rendering::CPUPerCameraInstanceData::get_instancesCapacity)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6c97798;
+  constexpr static std::size_t addrs = 0x6c7ea10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -185,7 +185,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData::*)(int32_t)>(
     &::UnityEngine::Rendering::CPUPerCameraInstanceData::set_instancesCapacity)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6c977a4;
+  constexpr static std::size_t addrs = 0x6c7ea1c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -198,7 +198,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::CPUPerCameraInstanceData::*)()>(&::UnityEngine::Rendering::CPUPerCameraInstanceData::get_cameraCount)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x6c977b0;
+  constexpr static std::size_t addrs = 0x6c7ea28;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::CPUPerCameraInstanceData>(), { "get_cameraCount", {}, {} })));
@@ -210,7 +210,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData::*)(int32_t)>(&::UnityEngine::Rendering::CPUPerCameraInstanceData::Initialize)> {
   constexpr static std::size_t size = 0xbc;
-  constexpr static std::size_t addrs = 0x6c977fc;
+  constexpr static std::size_t addrs = 0x6c7ea74;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -224,7 +224,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData::*)(::Unity::Collections::NativeArray_1<::UnityEngine::EntityId>)>(
     &::UnityEngine::Rendering::CPUPerCameraInstanceData::DeallocateCameras)> {
   constexpr static std::size_t size = 0x1a4;
-  constexpr static std::size_t addrs = 0x6c978b8;
+  constexpr static std::size_t addrs = 0x6c7eb30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -239,7 +239,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData::*)(::Unity::Collections::NativeArray_1<::UnityEngine::EntityId>)>(
     &::UnityEngine::Rendering::CPUPerCameraInstanceData::AllocateCameras)> {
   constexpr static std::size_t size = 0x1c0;
-  constexpr static std::size_t addrs = 0x6c97ab4;
+  constexpr static std::size_t addrs = 0x6c7ed2c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -253,7 +253,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData::*)(int32_t)>(&::UnityEngine::Rendering::CPUPerCameraInstanceData::Remove)> {
   constexpr static std::size_t size = 0x1b0;
-  constexpr static std::size_t addrs = 0x6c97d64;
+  constexpr static std::size_t addrs = 0x6c7efdc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -266,7 +266,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData::*)()>(&::UnityEngine::Rendering::CPUPerCameraInstanceData::IncreaseInstanceCount)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6c97f90;
+  constexpr static std::size_t addrs = 0x6c7f208;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -279,7 +279,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData::*)()>(&::UnityEngine::Rendering::CPUPerCameraInstanceData::Dispose)> {
   constexpr static std::size_t size = 0x1c0;
-  constexpr static std::size_t addrs = 0x6c97fa4;
+  constexpr static std::size_t addrs = 0x6c7f21c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::CPUPerCameraInstanceData>(), { "Dispose", {}, {} })));
@@ -291,7 +291,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData::*)(int32_t)>(&::UnityEngine::Rendering::CPUPerCameraInstanceData::Grow)> {
   constexpr static std::size_t size = 0x1a0;
-  constexpr static std::size_t addrs = 0x6c98164;
+  constexpr static std::size_t addrs = 0x6c7f3dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -304,7 +304,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CPUPerCameraInstanceData::*)(int32_t)>(&::UnityEngine::Rendering::CPUPerCameraInstanceData::SetDefault)> {
   constexpr static std::size_t size = 0x1e4;
-  constexpr static std::size_t addrs = 0x6c98370;
+  constexpr static std::size_t addrs = 0x6c7f5e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

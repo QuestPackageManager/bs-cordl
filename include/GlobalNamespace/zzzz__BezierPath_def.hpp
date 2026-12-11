@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BezierPath.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -134,52 +134,52 @@ public:
 
   __declspec(property(get = get_segmentsCount)) int32_t segmentsCount;
 
-  /// @brief Method AddSegmentToEnd, addr 0x5d56dcc, size 0x530, virtual false, abstract: false, final false
+  /// @brief Method AddSegmentToEnd, addr 0x5d3e68c, size 0x530, virtual false, abstract: false, final false
   inline void AddSegmentToEnd(::UnityEngine::Vector3 anchorPos);
 
-  /// @brief Method AutoSetAllAffectedControlPoints, addr 0x5d576ac, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method AutoSetAllAffectedControlPoints, addr 0x5d3ef6c, size 0x9c, virtual false, abstract: false, final false
   inline void AutoSetAllAffectedControlPoints(int32_t updatedAnchorIndex);
 
-  /// @brief Method AutoSetAllControlPoints, addr 0x5d55f30, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method AutoSetAllControlPoints, addr 0x5d3d7f0, size 0x88, virtual false, abstract: false, final false
   inline void AutoSetAllControlPoints();
 
-  /// @brief Method AutoSetAnchorControlPoints, addr 0x5d57b14, size 0x500, virtual false, abstract: false, final false
+  /// @brief Method AutoSetAnchorControlPoints, addr 0x5d3f3d4, size 0x500, virtual false, abstract: false, final false
   inline void AutoSetAnchorControlPoints(int32_t anchorIndex);
 
-  /// @brief Method AutoSetStartAndEndControls, addr 0x5d58014, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method AutoSetStartAndEndControls, addr 0x5d3f8d4, size 0x294, virtual false, abstract: false, final false
   inline void AutoSetStartAndEndControls();
 
-  /// @brief Method GetAnchorNormalAngle, addr 0x5d578e8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetAnchorNormalAngle, addr 0x5d3f1a8, size 0x70, virtual false, abstract: false, final false
   inline float_t GetAnchorNormalAngle(int32_t anchorIndex);
 
-  /// @brief Method GetPoint, addr 0x5d57648, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetPoint, addr 0x5d3ef08, size 0x64, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 GetPoint(int32_t i);
 
-  /// @brief Method GetPointsInSegment, addr 0x5d577e0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method GetPointsInSegment, addr 0x5d3f0a0, size 0x108, virtual false, abstract: false, final false
   inline void GetPointsInSegment(int32_t segmentIndex, ::by_ref<::UnityEngine::Vector3> p0, ::by_ref<::UnityEngine::Vector3> p1, ::by_ref<::UnityEngine::Vector3> p2,
                                  ::by_ref<::UnityEngine::Vector3> p3);
 
-  /// @brief Method GetPointsInSegment, addr 0x5d57748, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetPointsInSegment, addr 0x5d3f008, size 0x98, virtual false, abstract: false, final false
   inline void GetPointsInSegment(int32_t segmentIndex, ::by_ref<::ArrayW<::UnityEngine::Vector3>> points);
 
-  /// @brief Method LoopIndex, addr 0x5d57aac, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method LoopIndex, addr 0x5d3f36c, size 0x68, virtual false, abstract: false, final false
   inline int32_t LoopIndex(int32_t i);
 
   static inline ::GlobalNamespace::BezierPath* New_ctor(::UnityEngine::Vector3 centre, bool initTwoSegments);
 
-  /// @brief Method NotifyPathModified, addr 0x5d55fb8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method NotifyPathModified, addr 0x5d3d878, size 0x1c, virtual false, abstract: false, final false
   inline void NotifyPathModified();
 
-  /// @brief Method SetAnchorNormalAngle, addr 0x5d57958, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method SetAnchorNormalAngle, addr 0x5d3f218, size 0x154, virtual false, abstract: false, final false
   inline void SetAnchorNormalAngle(int32_t anchorIndex, float_t angle);
 
-  /// @brief Method SetPoint, addr 0x5d57580, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method SetPoint, addr 0x5d3ee40, size 0xc4, virtual false, abstract: false, final false
   inline void SetPoint(int32_t i, ::UnityEngine::Vector3 localPosition, bool suppressPathModified);
 
-  /// @brief Method UpdateByAnchorPoints, addr 0x5d567b0, size 0x61c, virtual false, abstract: false, final false
+  /// @brief Method UpdateByAnchorPoints, addr 0x5d3e070, size 0x61c, virtual false, abstract: false, final false
   inline void UpdateByAnchorPoints(::System::Collections::Generic::IReadOnlyList_1<::UnityEngine::Vector3>* points);
 
-  /// @brief Method UpdateControlPoints, addr 0x5d572fc, size 0x284, virtual false, abstract: false, final false
+  /// @brief Method UpdateControlPoints, addr 0x5d3ebbc, size 0x284, virtual false, abstract: false, final false
   inline void UpdateControlPoints(::System::Collections::Generic::IReadOnlyList_1<::UnityEngine::Vector3>* points);
 
   constexpr ::GlobalNamespace::BezierPath_ControlMode const& __cordl_internal_get__controlMode() const;
@@ -212,33 +212,33 @@ public:
 
   constexpr void __cordl_internal_set_bezierPathWasModifiedEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5d56250, size 0x560, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d3db10, size 0x560, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 centre, bool initTwoSegments);
 
   /// [CompilerGenerated]
-  /// @brief Method add_bezierPathWasModifiedEvent, addr 0x5d55fd4, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_bezierPathWasModifiedEvent, addr 0x5d3d894, size 0xac, virtual false, abstract: false, final false
   inline void add_bezierPathWasModifiedEvent(::System::Action* value);
 
-  /// @brief Method get_Item, addr 0x5d57644, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x5d3ef04, size 0x4, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_Item(int32_t i);
 
-  /// @brief Method get_anchorPointsCount, addr 0x5d5617c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_anchorPointsCount, addr 0x5d3da3c, size 0x6c, virtual false, abstract: false, final false
   inline int32_t get_anchorPointsCount();
 
-  /// @brief Method get_controlPointMode, addr 0x5d55edc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_controlPointMode, addr 0x5d3d79c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BezierPath_ControlMode get_controlPointMode();
 
-  /// @brief Method get_pointsCount, addr 0x5d5612c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_pointsCount, addr 0x5d3d9ec, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_pointsCount();
 
-  /// @brief Method get_segmentsCount, addr 0x5d561e8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_segmentsCount, addr 0x5d3daa8, size 0x68, virtual false, abstract: false, final false
   inline int32_t get_segmentsCount();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_bezierPathWasModifiedEvent, addr 0x5d56080, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_bezierPathWasModifiedEvent, addr 0x5d3d940, size 0xac, virtual false, abstract: false, final false
   inline void remove_bezierPathWasModifiedEvent(::System::Action* value);
 
-  /// @brief Method set_controlPointMode, addr 0x5d55ee4, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method set_controlPointMode, addr 0x5d3d7a4, size 0x4c, virtual false, abstract: false, final false
   inline void set_controlPointMode(::GlobalNamespace::BezierPath_ControlMode value);
 
 protected:

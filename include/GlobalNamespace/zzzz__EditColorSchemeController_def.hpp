@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/EditColorSchemeController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -79,31 +79,31 @@ public:
   /// @brief Field didFinishEvent, offset 0x48, size 0x8
   __declspec(property(get = __cordl_internal_get_didFinishEvent, put = __cordl_internal_set_didFinishEvent)) ::System::Action* didFinishEvent;
 
-  /// @brief Method HandleColorSchemeColorsToggleGroupSelectedColorDidChange, addr 0x5d771bc, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method HandleColorSchemeColorsToggleGroupSelectedColorDidChange, addr 0x5d5ea80, size 0x98, virtual false, abstract: false, final false
   inline void HandleColorSchemeColorsToggleGroupSelectedColorDidChange(::UnityEngine::Color color);
 
-  /// @brief Method HandleHSVPanelControllerColorDidChange, addr 0x5d77328, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method HandleHSVPanelControllerColorDidChange, addr 0x5d5ebec, size 0xe4, virtual false, abstract: false, final false
   inline void HandleHSVPanelControllerColorDidChange(::UnityEngine::Color color, ::GlobalNamespace::ColorChangeUIEventType colorChangeUIEventType);
 
-  /// @brief Method HandlePreviousColorPanelControllerColorWasSelected, addr 0x5d7740c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method HandlePreviousColorPanelControllerColorWasSelected, addr 0x5d5ecd0, size 0xc8, virtual false, abstract: false, final false
   inline void HandlePreviousColorPanelControllerColorWasSelected(::UnityEngine::Color color);
 
-  /// @brief Method HandleRGBPanelControllerColorDidChange, addr 0x5d77254, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method HandleRGBPanelControllerColorDidChange, addr 0x5d5eb18, size 0xd4, virtual false, abstract: false, final false
   inline void HandleRGBPanelControllerColorDidChange(::UnityEngine::Color color, ::GlobalNamespace::ColorChangeUIEventType colorChangeUIEventType);
 
   static inline ::GlobalNamespace::EditColorSchemeController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d76f34, size 0x288, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5d5e7f8, size 0x288, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method SetColorScheme, addr 0x5d76b04, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SetColorScheme, addr 0x5d5e3c8, size 0x14, virtual false, abstract: false, final false
   inline void SetColorScheme(::GlobalNamespace::ColorScheme* colorScheme);
 
-  /// @brief Method Start, addr 0x5d76bb8, size 0x37c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5d5e47c, size 0x37c, virtual false, abstract: false, final false
   inline void Start();
 
   /// [CompilerGenerated]
-  /// @brief Method <Start>b__13_0, addr 0x5d774d8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <Start>b__13_0, addr 0x5d5ed9c, size 0x1c, virtual false, abstract: false, final false
   inline void _Start_b__13_0();
 
   constexpr ::HMUI::ButtonBinder* const& __cordl_internal_get__buttonBinder() const;
@@ -154,23 +154,23 @@ public:
 
   constexpr void __cordl_internal_set_didFinishEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5d774d4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d5ed98, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didChangeColorSchemeEvent, addr 0x5d75d88, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didChangeColorSchemeEvent, addr 0x5d5d64c, size 0xc0, virtual false, abstract: false, final false
   inline void add_didChangeColorSchemeEvent(::System::Action_1<::GlobalNamespace::ColorScheme*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didFinishEvent, addr 0x5d75cdc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didFinishEvent, addr 0x5d5d5a0, size 0xac, virtual false, abstract: false, final false
   inline void add_didFinishEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didChangeColorSchemeEvent, addr 0x5d7622c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didChangeColorSchemeEvent, addr 0x5d5daf0, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didChangeColorSchemeEvent(::System::Action_1<::GlobalNamespace::ColorScheme*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didFinishEvent, addr 0x5d76180, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didFinishEvent, addr 0x5d5da44, size 0xac, virtual false, abstract: false, final false
   inline void remove_didFinishEvent(::System::Action* value);
 
 protected:

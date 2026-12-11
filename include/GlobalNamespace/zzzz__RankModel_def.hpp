@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RankModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RankModel)
@@ -89,7 +89,7 @@ public:
   static ::GlobalNamespace::RankModel_Rank const SSS;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22055 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21971 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -114,13 +114,13 @@ public:
   // Declarations
   using Rank = ::GlobalNamespace::RankModel_Rank;
 
-  /// @brief Method GetRankForScore, addr 0x3a3a454, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetRankForScore, addr 0x3a24ecc, size 0xc8, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::RankModel_Rank GetRankForScore(int32_t multipliedScore, int32_t modifiedScore, int32_t maxMultipliedScore, int32_t maxModifiedScore);
 
-  /// @brief Method GetRankForScore, addr 0x3a3a434, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetRankForScore, addr 0x3a24eac, size 0x20, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::RankModel_Rank GetRankForScore(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::LevelScore const> score);
 
-  /// @brief Method GetRankName, addr 0x3a3a330, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method GetRankName, addr 0x3a24da8, size 0x104, virtual false, abstract: false, final false
   static inline ::StringW GetRankName(::GlobalNamespace::RankModel_Rank rank);
 
 protected:
@@ -138,7 +138,7 @@ public:
   RankModel(RankModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22056 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21972 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

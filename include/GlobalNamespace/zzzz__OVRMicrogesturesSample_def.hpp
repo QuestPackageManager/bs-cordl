@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRMicrogesturesSample.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(OVRMicrogesturesSample)
@@ -108,26 +108,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x62c9ce4, size 0x128, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x62b0f50, size 0x128, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::OVRMicrogesturesSample__HighlightIconCoroutine_d__22* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x62c9e0c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x62b1078, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x62c9e14, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x62b1080, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x62c9e4c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x62b10b8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x62c9ce0, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x62b0f4c, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -167,7 +167,7 @@ public:
   constexpr void __cordl_internal_set_navIcon(::UnityW<::UnityEngine::UI::Image> value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x62c9924, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62b0b90, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -194,7 +194,7 @@ public:
   OVRMicrogesturesSample__HighlightIconCoroutine_d__22(OVRMicrogesturesSample__HighlightIconCoroutine_d__22 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7379 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7377 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -268,26 +268,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x62c9e58, size 0xe4, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x62b10c4, size 0xe4, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::OVRMicrogesturesSample__ShowGestureLabel_d__26* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x62c9f3c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x62b11a8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x62c9f44, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x62b11b0, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x62c9f7c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x62b11e8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x62c9e54, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x62b10c0, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -321,7 +321,7 @@ public:
   constexpr void __cordl_internal_set_label(::StringW value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x62c9c00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62b0e6c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -348,7 +348,7 @@ public:
   OVRMicrogesturesSample__ShowGestureLabel_d__26(OVRMicrogesturesSample__ShowGestureLabel_d__26 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7380 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7378 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -451,40 +451,40 @@ public:
   /// @brief Field upArrowR, offset 0x80, size 0x8
   __declspec(property(get = __cordl_internal_get_upArrowR, put = __cordl_internal_set_upArrowR)) ::UnityW<::UnityEngine::UI::Image> upArrowR;
 
-  /// @brief Method HighlightGesture, addr 0x62c96e4, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method HighlightGesture, addr 0x62b0950, size 0xa0, virtual false, abstract: false, final false
   inline void HighlightGesture(::GlobalNamespace::OVRPlugin_Hand hand, ::GlobalNamespace::OVRHand_MicrogestureType gesture);
 
-  /// @brief Method HighlightIcon, addr 0x62c9784, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method HighlightIcon, addr 0x62b09f0, size 0x140, virtual false, abstract: false, final false
   inline void HighlightIcon(::UnityEngine::UI::Image* icon);
 
-  /// @brief Method HighlightIcon, addr 0x62c992c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method HighlightIcon, addr 0x62b0b98, size 0x68, virtual false, abstract: false, final false
   inline void HighlightIcon(::UnityEngine::UI::Image* navIcon, bool state);
 
   /// [IteratorStateMachine(typeof(OVRMicrogesturesSample::<HighlightIconCoroutine>d__22))]
-  /// @brief Method HighlightIconCoroutine, addr 0x62c98c4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method HighlightIconCoroutine, addr 0x62b0b30, size 0x60, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* HighlightIconCoroutine(::UnityEngine::UI::Image* navIcon);
 
   static inline ::GlobalNamespace::OVRMicrogesturesSample* New_ctor();
 
-  /// @brief Method OnGestureRecognized, addr 0x62c9994, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method OnGestureRecognized, addr 0x62b0c00, size 0xb4, virtual false, abstract: false, final false
   inline void OnGestureRecognized(::GlobalNamespace::OVRPlugin_Hand hand, ::GlobalNamespace::OVRHand_MicrogestureType gesture);
 
   /// [IteratorStateMachine(typeof(OVRMicrogesturesSample::<ShowGestureLabel>d__26))]
-  /// @brief Method ShowGestureLabel, addr 0x62c9b98, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method ShowGestureLabel, addr 0x62b0e04, size 0x68, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* ShowGestureLabel(::UnityEngine::UI::Text* gestureLabel, ::StringW label);
 
-  /// @brief Method ShowRecognizedGestureLabel, addr 0x62c9a48, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method ShowRecognizedGestureLabel, addr 0x62b0cb4, size 0x150, virtual false, abstract: false, final false
   inline void ShowRecognizedGestureLabel(::UnityEngine::UI::Text* gestureLabel, ::StringW label);
 
-  /// @brief Method Start, addr 0x62c9570, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x62b07dc, size 0x174, virtual false, abstract: false, final false
   inline void Start();
 
   /// [CompilerGenerated]
-  /// @brief Method <Start>b__19_0, addr 0x62c9cc8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method <Start>b__19_0, addr 0x62b0f34, size 0xc, virtual false, abstract: false, final false
   inline void _Start_b__19_0(::GlobalNamespace::OVRHand_MicrogestureType gesture);
 
   /// [CompilerGenerated]
-  /// @brief Method <Start>b__19_1, addr 0x62c9cd4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method <Start>b__19_1, addr 0x62b0f40, size 0xc, virtual false, abstract: false, final false
   inline void _Start_b__19_1(::GlobalNamespace::OVRHand_MicrogestureType gesture);
 
   constexpr ::UnityW<::UnityEngine::UI::Image> const& __cordl_internal_get_downArrowL() const;
@@ -601,7 +601,7 @@ public:
 
   constexpr void __cordl_internal_set_upArrowR(::UnityW<::UnityEngine::UI::Image> value);
 
-  /// @brief Method .ctor, addr 0x62c9c08, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62b0e74, size 0xc0, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -619,7 +619,7 @@ public:
   OVRMicrogesturesSample(OVRMicrogesturesSample const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7381 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7379 };
 
   /// [SerializeField]
   /// @brief Field leftGestureSource, offset: 0x20, size: 0x8, def value: None

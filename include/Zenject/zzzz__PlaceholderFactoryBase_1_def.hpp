@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/PlaceholderFactoryBase_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(PlaceholderFactoryBase_1)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -124,7 +124,7 @@ public:
   PlaceholderFactoryBase_1(PlaceholderFactoryBase_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15403 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15401 };
 
   /// @brief Field _provider, offset: 0x10, size: 0x8, def value: None
   ::Zenject::IProvider* ____provider;

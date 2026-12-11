@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "MS/Internal/Xml/Cache/XPathDocumentNavigator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "MS/Internal/Xml/Cache/zzzz__XPathNode_def.hpp"
 #include "System/Xml/XPath/zzzz__XPathNavigator_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XPathDocumentNavigator)
 namespace MS::Internal::Xml::Cache {
@@ -77,25 +77,25 @@ public:
   /// @brief Convert operator to "::System::Xml::IXmlLineInfo"
   constexpr operator ::System::Xml::IXmlLineInfo*() noexcept;
 
-  /// @brief Method Clone, addr 0x66dfa14, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method Clone, addr 0x66c6c8c, size 0x78, virtual true, abstract: false, final false
   inline ::System::Xml::XPath::XPathNavigator* Clone();
 
-  /// @brief Method GetPositionHashCode, addr 0x66e0364, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetPositionHashCode, addr 0x66c75dc, size 0xc, virtual false, abstract: false, final false
   inline int32_t GetPositionHashCode();
 
-  /// @brief Method HasLineInfo, addr 0x66e0174, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method HasLineInfo, addr 0x66c73ec, size 0x44, virtual true, abstract: false, final true
   inline bool HasLineInfo();
 
-  /// @brief Method IsSamePosition, addr 0x66e00b8, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method IsSamePosition, addr 0x66c7330, size 0xac, virtual true, abstract: false, final false
   inline bool IsSamePosition(::System::Xml::XPath::XPathNavigator* other);
 
-  /// @brief Method MoveToFirstNamespace, addr 0x66dfc28, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method MoveToFirstNamespace, addr 0x66c6ea0, size 0xe8, virtual true, abstract: false, final false
   inline bool MoveToFirstNamespace(::System::Xml::XPath::XPathNamespaceScope namespaceScope);
 
-  /// @brief Method MoveToNextNamespace, addr 0x66dfef4, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method MoveToNextNamespace, addr 0x66c716c, size 0x11c, virtual true, abstract: false, final false
   inline bool MoveToNextNamespace(::System::Xml::XPath::XPathNamespaceScope scope);
 
-  /// @brief Method MoveToParent, addr 0x66e0030, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method MoveToParent, addr 0x66c72a8, size 0x2c, virtual true, abstract: false, final false
   inline bool MoveToParent();
 
   static inline ::MS::Internal::Xml::Cache::XPathDocumentNavigator* New_ctor(::ArrayW<::MS::Internal::Xml::Cache::XPathNode> pageCurrent, int32_t idxCurrent,
@@ -125,34 +125,34 @@ public:
 
   constexpr void __cordl_internal_set__pageParent(::ArrayW<::MS::Internal::Xml::Cache::XPathNode> value);
 
-  /// @brief Method .ctor, addr 0x66df5c8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66c6840, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::MS::Internal::Xml::Cache::XPathNode> pageCurrent, int32_t idxCurrent, ::ArrayW<::MS::Internal::Xml::Cache::XPathNode> pageParent, int32_t idxParent);
 
-  /// @brief Method get_LineNumber, addr 0x66e01b8, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method get_LineNumber, addr 0x66c7430, size 0x8c, virtual true, abstract: false, final true
   inline int32_t get_LineNumber();
 
-  /// @brief Method get_LinePosition, addr 0x66e0268, size 0xb4, virtual true, abstract: false, final true
+  /// @brief Method get_LinePosition, addr 0x66c74e0, size 0xb4, virtual true, abstract: false, final true
   inline int32_t get_LinePosition();
 
-  /// @brief Method get_LocalName, addr 0x66dfad0, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method get_LocalName, addr 0x66c6d48, size 0x3c, virtual true, abstract: false, final false
   inline ::StringW get_LocalName();
 
-  /// @brief Method get_NameTable, addr 0x66dfbcc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_NameTable, addr 0x66c6e44, size 0x44, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNameTable* get_NameTable();
 
-  /// @brief Method get_NamespaceURI, addr 0x66dfb24, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method get_NamespaceURI, addr 0x66c6d9c, size 0x3c, virtual true, abstract: false, final false
   inline ::StringW get_NamespaceURI();
 
-  /// @brief Method get_NodeType, addr 0x66dfa8c, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_NodeType, addr 0x66c6d04, size 0x38, virtual true, abstract: false, final false
   inline ::System::Xml::XPath::XPathNodeType get_NodeType();
 
-  /// @brief Method get_Prefix, addr 0x66dfb78, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method get_Prefix, addr 0x66c6df0, size 0x3c, virtual true, abstract: false, final false
   inline ::StringW get_Prefix();
 
-  /// @brief Method get_UnderlyingObject, addr 0x66e0164, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method get_UnderlyingObject, addr 0x66c73dc, size 0x10, virtual true, abstract: false, final false
   inline ::System::Object* get_UnderlyingObject();
 
-  /// @brief Method get_Value, addr 0x66df644, size 0x1ec, virtual true, abstract: false, final false
+  /// @brief Method get_Value, addr 0x66c68bc, size 0x1ec, virtual true, abstract: false, final false
   inline ::StringW get_Value();
 
   /// @brief Convert to "::System::Xml::IXmlLineInfo"
@@ -173,7 +173,7 @@ public:
   XPathDocumentNavigator(XPathDocumentNavigator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11851 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11849 };
 
   /// @brief Field _pageCurrent, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::MS::Internal::Xml::Cache::XPathNode> ____pageCurrent;

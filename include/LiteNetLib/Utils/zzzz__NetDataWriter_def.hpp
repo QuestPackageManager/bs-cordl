@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "LiteNetLib/Utils/NetDataWriter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "LiteNetLib/Utils/zzzz__INetSerializable_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(NetDataWriter)
@@ -45,16 +45,16 @@ public:
   /// @brief Field _position, offset 0x18, size 0x4
   __declspec(property(get = __cordl_internal_get__position, put = __cordl_internal_set__position)) int32_t _position;
 
-  /// @brief Method CopyData, addr 0x5cfaadc, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method CopyData, addr 0x5ce26fc, size 0x78, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> CopyData();
 
-  /// @brief Method FromBytes, addr 0x5cfa748, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method FromBytes, addr 0x5ce2368, size 0xb0, virtual false, abstract: false, final false
   static inline ::LiteNetLib::Utils::NetDataWriter* FromBytes(::ArrayW<uint8_t> bytes, bool copy);
 
-  /// @brief Method FromBytes, addr 0x5cfa86c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method FromBytes, addr 0x5ce248c, size 0x90, virtual false, abstract: false, final false
   static inline ::LiteNetLib::Utils::NetDataWriter* FromBytes(::ArrayW<uint8_t> bytes, int32_t offset, int32_t length);
 
-  /// @brief Method FromString, addr 0x5cf2870, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method FromString, addr 0x5cda490, size 0x74, virtual false, abstract: false, final false
   static inline ::LiteNetLib::Utils::NetDataWriter* FromString(::StringW value);
 
   static inline ::LiteNetLib::Utils::NetDataWriter* New_ctor();
@@ -63,13 +63,13 @@ public:
 
   static inline ::LiteNetLib::Utils::NetDataWriter* New_ctor(bool autoResize, int32_t initialSize);
 
-  /// @brief Method Put, addr 0x5cfa7f8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce2418, size 0x74, virtual false, abstract: false, final false
   inline void Put(::ArrayW<uint8_t> data);
 
-  /// @brief Method Put, addr 0x5cfa8fc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce251c, size 0x6c, virtual false, abstract: false, final false
   inline void Put(::ArrayW<uint8_t> data, int32_t offset, int32_t length);
 
-  /// @brief Method Put, addr 0x5cfb4a0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce30c0, size 0x4c, virtual false, abstract: false, final false
   inline void Put(::System::Net::IPEndPoint* endPoint);
 
   /// @brief Method Put, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -77,106 +77,106 @@ public:
     requires(::cordl_internals::type_constraint<T, ::LiteNetLib::Utils::INetSerializable*>)
   inline void Put(T obj);
 
-  /// @brief Method Put, addr 0x5cfa968, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce2588, size 0xc4, virtual false, abstract: false, final false
   inline void Put(::StringW value);
 
-  /// @brief Method Put, addr 0x5cfb3c8, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce2fe8, size 0xd8, virtual false, abstract: false, final false
   inline void Put(::StringW value, int32_t maxLength);
 
-  /// @brief Method Put, addr 0x5cfb13c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce2d5c, size 0x6c, virtual false, abstract: false, final false
   inline void Put(bool value);
 
-  /// @brief Method Put, addr 0x5cfad44, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce2964, size 0x50, virtual false, abstract: false, final false
   inline void Put(char16_t value);
 
-  /// @brief Method Put, addr 0x5cfabb4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce27d4, size 0x50, virtual false, abstract: false, final false
   inline void Put(double_t value);
 
-  /// @brief Method Put, addr 0x5cfab64, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce2784, size 0x50, virtual false, abstract: false, final false
   inline void Put(float_t value);
 
-  /// @brief Method Put, addr 0x5cfade4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce2a04, size 0x50, virtual false, abstract: false, final false
   inline void Put(int16_t value);
 
-  /// @brief Method Put, addr 0x5cfaca4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce28c4, size 0x50, virtual false, abstract: false, final false
   inline void Put(int32_t value);
 
-  /// @brief Method Put, addr 0x5cfac04, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce2824, size 0x50, virtual false, abstract: false, final false
   inline void Put(int64_t value);
 
-  /// @brief Method Put, addr 0x5cfae34, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce2a54, size 0x68, virtual false, abstract: false, final false
   inline void Put(int8_t value);
 
-  /// @brief Method Put, addr 0x5cfad94, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce29b4, size 0x50, virtual false, abstract: false, final false
   inline void Put(uint16_t value);
 
-  /// @brief Method Put, addr 0x5cfacf4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce2914, size 0x50, virtual false, abstract: false, final false
   inline void Put(uint32_t value);
 
-  /// @brief Method Put, addr 0x5cfac54, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce2874, size 0x50, virtual false, abstract: false, final false
   inline void Put(uint64_t value);
 
-  /// @brief Method Put, addr 0x5cfae9c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Put, addr 0x5ce2abc, size 0x68, virtual false, abstract: false, final false
   inline void Put(uint8_t value);
 
-  /// @brief Method PutArray, addr 0x5cfb1a8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method PutArray, addr 0x5ce2dc8, size 0xac, virtual false, abstract: false, final false
   inline void PutArray(::System::Array* arr, int32_t sz);
 
-  /// @brief Method PutArray, addr 0x5cfb2a4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method PutArray, addr 0x5ce2ec4, size 0x88, virtual false, abstract: false, final false
   inline void PutArray(::ArrayW<::StringW> value);
 
-  /// @brief Method PutArray, addr 0x5cfb32c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method PutArray, addr 0x5ce2f4c, size 0x9c, virtual false, abstract: false, final false
   inline void PutArray(::ArrayW<::StringW> value, int32_t maxLength);
 
-  /// @brief Method PutArray, addr 0x5cfb29c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method PutArray, addr 0x5ce2ebc, size 0x8, virtual false, abstract: false, final false
   inline void PutArray(::ArrayW<bool> value);
 
-  /// @brief Method PutArray, addr 0x5cfb264, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method PutArray, addr 0x5ce2e84, size 0x8, virtual false, abstract: false, final false
   inline void PutArray(::ArrayW<double_t> value);
 
-  /// @brief Method PutArray, addr 0x5cfb25c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method PutArray, addr 0x5ce2e7c, size 0x8, virtual false, abstract: false, final false
   inline void PutArray(::ArrayW<float_t> value);
 
-  /// @brief Method PutArray, addr 0x5cfb294, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method PutArray, addr 0x5ce2eb4, size 0x8, virtual false, abstract: false, final false
   inline void PutArray(::ArrayW<int16_t> value);
 
-  /// @brief Method PutArray, addr 0x5cfb27c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method PutArray, addr 0x5ce2e9c, size 0x8, virtual false, abstract: false, final false
   inline void PutArray(::ArrayW<int32_t> value);
 
-  /// @brief Method PutArray, addr 0x5cfb26c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method PutArray, addr 0x5ce2e8c, size 0x8, virtual false, abstract: false, final false
   inline void PutArray(::ArrayW<int64_t> value);
 
-  /// @brief Method PutArray, addr 0x5cfb28c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method PutArray, addr 0x5ce2eac, size 0x8, virtual false, abstract: false, final false
   inline void PutArray(::ArrayW<uint16_t> value);
 
-  /// @brief Method PutArray, addr 0x5cfb284, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method PutArray, addr 0x5ce2ea4, size 0x8, virtual false, abstract: false, final false
   inline void PutArray(::ArrayW<uint32_t> value);
 
-  /// @brief Method PutArray, addr 0x5cfb274, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method PutArray, addr 0x5ce2e94, size 0x8, virtual false, abstract: false, final false
   inline void PutArray(::ArrayW<uint64_t> value);
 
-  /// @brief Method PutArray, addr 0x5cfb254, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method PutArray, addr 0x5ce2e74, size 0x8, virtual false, abstract: false, final false
   inline void PutArray(::ArrayW<uint8_t> value);
 
-  /// @brief Method PutBytesWithLength, addr 0x5cfb0ac, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method PutBytesWithLength, addr 0x5ce2ccc, size 0x90, virtual false, abstract: false, final false
   inline void PutBytesWithLength(::ArrayW<uint8_t> data);
 
-  /// @brief Method PutBytesWithLength, addr 0x5cfb020, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method PutBytesWithLength, addr 0x5ce2c40, size 0x8c, virtual false, abstract: false, final false
   inline void PutBytesWithLength(::ArrayW<uint8_t> data, int32_t offset, int32_t length);
 
-  /// @brief Method PutSBytesWithLength, addr 0x5cfaf90, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method PutSBytesWithLength, addr 0x5ce2bb0, size 0x90, virtual false, abstract: false, final false
   inline void PutSBytesWithLength(::ArrayW<int8_t> data);
 
-  /// @brief Method PutSBytesWithLength, addr 0x5cfaf04, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method PutSBytesWithLength, addr 0x5ce2b24, size 0x8c, virtual false, abstract: false, final false
   inline void PutSBytesWithLength(::ArrayW<int8_t> data, int32_t offset, int32_t length);
 
-  /// @brief Method Reset, addr 0x5cfaad4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x5ce26f4, size 0x8, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Reset, addr 0x5cfaabc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x5ce26dc, size 0x18, virtual false, abstract: false, final false
   inline void Reset(int32_t size);
 
-  /// @brief Method ResizeIfNeed, addr 0x5cfaa2c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method ResizeIfNeed, addr 0x5ce264c, size 0x90, virtual false, abstract: false, final false
   inline void ResizeIfNeed(int32_t newSize);
 
   constexpr bool const& __cordl_internal_get__autoResize() const;
@@ -197,22 +197,22 @@ public:
 
   constexpr void __cordl_internal_set__position(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5ceb6f4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cd3314, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5cfa740, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ce2360, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(bool autoResize);
 
-  /// @brief Method .ctor, addr 0x5cfa6d4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ce22f4, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(bool autoResize, int32_t initialSize);
 
-  /// @brief Method get_Capacity, addr 0x5cfa6bc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Capacity, addr 0x5ce22dc, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_Capacity();
 
-  /// @brief Method get_Data, addr 0x5cfab54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Data, addr 0x5ce2774, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Data();
 
-  /// @brief Method get_Length, addr 0x5cfab5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Length, addr 0x5ce277c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Length();
 
 protected:
@@ -233,7 +233,7 @@ public:
   static constexpr int32_t InitialSize{ static_cast<int32_t>(0x40) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20644 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20642 };
 
   /// @brief Field _data, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<uint8_t> ____data;

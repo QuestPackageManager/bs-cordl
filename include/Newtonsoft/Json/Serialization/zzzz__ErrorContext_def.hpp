@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Serialization/ErrorContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ErrorContext)
 namespace System {
 class Exception;
@@ -99,41 +99,41 @@ public:
 
   constexpr void __cordl_internal_set__Traced_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x61976ec, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x617e958, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(/* [Nullable(2)] */ ::System::Object* originalObject, /* [Nullable(2)] */ ::System::Object* member, ::StringW path, ::System::Exception* error);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Error, addr 0x6197708, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Error, addr 0x617e974, size 0x8, virtual false, abstract: false, final false
   inline ::System::Exception* get_Error();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Handled, addr 0x6197728, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Handled, addr 0x617e994, size 0x8, virtual false, abstract: false, final false
   inline bool get_Handled();
 
   /// [NullableContext(2)]
   /// [CompilerGenerated]
-  /// @brief Method get_Member, addr 0x6197718, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Member, addr 0x617e984, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Member();
 
   /// [NullableContext(2)]
   /// [CompilerGenerated]
-  /// @brief Method get_OriginalObject, addr 0x6197710, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_OriginalObject, addr 0x617e97c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_OriginalObject();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Path, addr 0x6197720, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Path, addr 0x617e98c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Path();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Traced, addr 0x61976f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Traced, addr 0x617e964, size 0x8, virtual false, abstract: false, final false
   inline bool get_Traced();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Handled, addr 0x6197730, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Handled, addr 0x617e99c, size 0x8, virtual false, abstract: false, final false
   inline void set_Handled(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Traced, addr 0x6197700, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Traced, addr 0x617e96c, size 0x8, virtual false, abstract: false, final false
   inline void set_Traced(bool value);
 
 protected:
@@ -151,7 +151,7 @@ public:
   ErrorContext(ErrorContext const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13734 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13732 };
 
   /// [CompilerGenerated]
   /// @brief Field <Traced>k__BackingField, offset: 0x10, size: 0x1, def value: None

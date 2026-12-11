@@ -9,7 +9,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::IDisposable* (::BGLib::DotnetExtension::Disposables::SingleDisposable::*)()>(
     &::BGLib::DotnetExtension::Disposables::SingleDisposable::get_disposable)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x35bf9bc;
+  constexpr static std::size_t addrs = 0x35aa1d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BGLib::DotnetExtension::Disposables::SingleDisposable*>(), { "get_disposable", {}, {} })));
@@ -22,7 +22,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BGLib::DotnetExtension::Disposables::SingleDisposable::*)(::System::IDisposable*)>(
     &::BGLib::DotnetExtension::Disposables::SingleDisposable::set_disposable)> {
   constexpr static std::size_t size = 0xb4;
-  constexpr static std::size_t addrs = 0x35bf9c4;
+  constexpr static std::size_t addrs = 0x35aa1dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -35,7 +35,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BGLib::DotnetExtension::Disposables::SingleDisposable::*)()>(&::BGLib::DotnetExtension::Disposables::SingleDisposable::Dispose)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x35bfa78;
+  constexpr static std::size_t addrs = 0x35aa290;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BGLib::DotnetExtension::Disposables::SingleDisposable*>(), { "Dispose", {}, {} })));
@@ -47,7 +47,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BGLib::DotnetExtension::Disposables::SingleDisposable::*)()>(&::BGLib::DotnetExtension::Disposables::SingleDisposable::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x35bfb24;
+  constexpr static std::size_t addrs = 0x35aa33c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BGLib::DotnetExtension::Disposables::SingleDisposable*>(), { ".ctor", {}, {} })));

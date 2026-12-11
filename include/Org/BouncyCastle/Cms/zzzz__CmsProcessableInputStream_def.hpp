@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cms/CmsProcessableInputStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -43,19 +43,19 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Cms::CmsReadable"
   constexpr operator ::Org::BouncyCastle::Cms::CmsReadable*() noexcept;
 
-  /// @brief Method CheckSingleUsage, addr 0x39607c8, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method CheckSingleUsage, addr 0x394afe0, size 0xf0, virtual true, abstract: false, final false
   inline void CheckSingleUsage();
 
   /// [Obsolete]
-  /// @brief Method GetContent, addr 0x39607bc, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method GetContent, addr 0x394afd4, size 0xc, virtual true, abstract: false, final false
   inline ::System::Object* GetContent();
 
-  /// @brief Method GetInputStream, addr 0x3960700, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method GetInputStream, addr 0x394af18, size 0x20, virtual true, abstract: false, final false
   inline ::System::IO::Stream* GetInputStream();
 
   static inline ::Org::BouncyCastle::Cms::CmsProcessableInputStream* New_ctor(::System::IO::Stream* input);
 
-  /// @brief Method Write, addr 0x3960720, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x394af38, size 0x9c, virtual true, abstract: false, final false
   inline void Write(::System::IO::Stream* output);
 
   constexpr ::System::IO::Stream* const& __cordl_internal_get_input() const;
@@ -70,7 +70,7 @@ public:
 
   constexpr void __cordl_internal_set_used(bool value);
 
-  /// @brief Method .ctor, addr 0x395f934, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x394a14c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* input);
 
   /// @brief Convert to "::Org::BouncyCastle::Cms::CmsProcessable"

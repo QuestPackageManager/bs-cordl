@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/KeySequence.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__TypedObject_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(KeySequence)
 namespace System {
@@ -48,18 +48,18 @@ public:
   /// @brief Field posline, offset 0x20, size 0x4
   __declspec(property(get = __cordl_internal_get_posline, put = __cordl_internal_set_posline)) int32_t posline;
 
-  /// @brief Method Equals, addr 0x6782268, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x67694e0, size 0xec, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
-  /// @brief Method GetHashCode, addr 0x6781efc, size 0x36c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6769174, size 0x36c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method IsQualified, addr 0x6781e90, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method IsQualified, addr 0x6769108, size 0x6c, virtual false, abstract: false, final false
   inline bool IsQualified();
 
   static inline ::System::Xml::Schema::KeySequence* New_ctor(int32_t dim, int32_t line, int32_t col);
 
-  /// @brief Method ToString, addr 0x6782354, size 0x134, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x67695cc, size 0x134, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr int32_t const& __cordl_internal_get_dim() const;
@@ -92,19 +92,19 @@ public:
 
   constexpr void __cordl_internal_set_posline(int32_t value);
 
-  /// @brief Method .ctor, addr 0x678137c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67685f4, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(int32_t dim, int32_t line, int32_t col);
 
-  /// @brief Method get_Item, addr 0x6781d64, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6768fdc, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* get_Item(int32_t index);
 
-  /// @brief Method get_PosCol, addr 0x6781d5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PosCol, addr 0x6768fd4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_PosCol();
 
-  /// @brief Method get_PosLine, addr 0x6781d54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PosLine, addr 0x6768fcc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_PosLine();
 
-  /// @brief Method set_Item, addr 0x6781d94, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x676900c, size 0xfc, virtual false, abstract: false, final false
   inline void set_Item(int32_t index, ::System::Object* value);
 
 protected:
@@ -122,7 +122,7 @@ public:
   KeySequence(KeySequence const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11556 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11554 };
 
   /// @brief Field ks, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::System::Xml::Schema::TypedObject*> ___ks;

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "BeatmapDataLoaderVersion4/ChainItemConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatmapSaveDataVersion4/zzzz__Chain_def.hpp"
 #include "BeatmapSaveDataVersion4/zzzz__ColorNote_def.hpp"
 #include "GlobalNamespace/zzzz__BeatToTimeConverter_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ChainItemConverter)
 namespace BeatmapSaveDataVersion4 {
 class ChainBeatIndex;
@@ -43,7 +43,7 @@ public:
   /// @brief Field _colorNotes, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__colorNotes, put = __cordl_internal_set__colorNotes)) ::ArrayW<::BeatmapSaveDataVersion4::ColorNote> _colorNotes;
 
-  /// @brief Method Convert, addr 0x3a1b594, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method Convert, addr 0x3a05dac, size 0x158, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapObjectData* Convert(::BeatmapSaveDataVersion4::ChainBeatIndex* index);
 
   static inline ::BeatmapDataLoaderVersion4::ChainItemConverter* New_ctor(::ArrayW<::BeatmapSaveDataVersion4::ColorNote> colorNotes, ::ArrayW<::BeatmapSaveDataVersion4::Chain> chains,
@@ -61,7 +61,7 @@ public:
 
   constexpr void __cordl_internal_set__colorNotes(::ArrayW<::BeatmapSaveDataVersion4::ColorNote> value);
 
-  /// @brief Method .ctor, addr 0x3a1b300, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a05b18, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::BeatmapSaveDataVersion4::ColorNote> colorNotes, ::ArrayW<::BeatmapSaveDataVersion4::Chain> chains, ::GlobalNamespace::BpmTimeProcessor* bpmTimeProcessor);
 
 protected:
@@ -79,7 +79,7 @@ public:
   ChainItemConverter(ChainItemConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14917 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14915 };
 
   /// @brief Field _colorNotes, offset: 0x18, size: 0x8, def value: None
   ::ArrayW<::BeatmapSaveDataVersion4::ColorNote> ____colorNotes;

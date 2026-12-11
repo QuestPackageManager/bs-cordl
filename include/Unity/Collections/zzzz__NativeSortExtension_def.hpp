@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/NativeSortExtension.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__IComparer_1_def.hpp"
@@ -73,7 +73,7 @@ public:
   constexpr NativeSortExtension_DefaultComparer_1();
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15973 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15971 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };
@@ -475,7 +475,7 @@ public:
   NativeSortExtension(NativeSortExtension const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15974 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15972 };
 
   /// @brief Field k_IntrosortSizeThreshold offset 0xffffffff size 0x4
   static constexpr int32_t k_IntrosortSizeThreshold{ static_cast<int32_t>(0x10) };

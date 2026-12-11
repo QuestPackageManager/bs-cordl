@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/EnhancedTouch/EnhancedTouchSupport.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,35 +35,35 @@ public:
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method CheckEnabled, addr 0x6a10124, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method CheckEnabled, addr 0x69f739c, size 0x9c, virtual false, abstract: false, final false
   static inline void CheckEnabled();
 
-  /// @brief Method Disable, addr 0x6a0f974, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method Disable, addr 0x69f6bec, size 0x1a8, virtual false, abstract: false, final false
   static inline void Disable();
 
-  /// @brief Method Enable, addr 0x6a0f62c, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method Enable, addr 0x69f68a4, size 0x180, virtual false, abstract: false, final false
   static inline void Enable();
 
-  /// @brief Method OnDeviceChange, addr 0x6a0fde4, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method OnDeviceChange, addr 0x69f705c, size 0x124, virtual false, abstract: false, final false
   static inline void OnDeviceChange(::UnityEngine::InputSystem::InputDevice* device, ::UnityEngine::InputSystem::InputDeviceChange change);
 
-  /// @brief Method OnSettingsChange, addr 0x6a10084, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method OnSettingsChange, addr 0x69f72fc, size 0xa0, virtual false, abstract: false, final false
   static inline void OnSettingsChange();
 
-  /// @brief Method Reset, addr 0x6a0fcbc, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x69f6f34, size 0xa4, virtual false, abstract: false, final false
   static inline void Reset();
 
-  /// @brief Method SetUpState, addr 0x6a0f7ac, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method SetUpState, addr 0x69f6a24, size 0x1c8, virtual false, abstract: false, final false
   static inline void SetUpState();
 
-  /// @brief Method TearDownState, addr 0x6a0fb1c, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method TearDownState, addr 0x69f6d94, size 0x1a0, virtual false, abstract: false, final false
   static inline void TearDownState();
 
   static inline int32_t getStaticF_s_Enabled();
 
   static inline ::UnityEngine::InputSystem::InputSettings_UpdateMode getStaticF_s_UpdateMode();
 
-  /// @brief Method get_enabled, addr 0x6a0f5d8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_enabled, addr 0x69f6850, size 0x54, virtual false, abstract: false, final false
   static inline bool get_enabled();
 
   static inline void setStaticF_s_Enabled(int32_t value);
@@ -85,7 +85,7 @@ public:
   EnhancedTouchSupport(EnhancedTouchSupport const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10876 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10874 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

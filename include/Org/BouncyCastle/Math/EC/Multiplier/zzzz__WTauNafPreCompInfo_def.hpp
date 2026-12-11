@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/Multiplier/WTauNafPreCompInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Math/EC/zzzz__AbstractF2mPoint_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(WTauNafPreCompInfo)
 namespace Org::BouncyCastle::Math::EC::Multiplier {
 class PreCompInfo;
@@ -43,16 +43,16 @@ public:
 
   constexpr void __cordl_internal_set_m_preComp(::ArrayW<::Org::BouncyCastle::Math::EC::AbstractF2mPoint*> value);
 
-  /// @brief Method .ctor, addr 0x37c2374, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37acb8c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_PreComp, addr 0x37c2378, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_PreComp, addr 0x37acb90, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Math::EC::AbstractF2mPoint*> get_PreComp();
 
   /// @brief Convert to "::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo"
   constexpr ::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* i___Org__BouncyCastle__Math__EC__Multiplier__PreCompInfo() noexcept;
 
-  /// @brief Method set_PreComp, addr 0x37c2380, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_PreComp, addr 0x37acb98, size 0x8, virtual true, abstract: false, final false
   inline void set_PreComp(::ArrayW<::Org::BouncyCastle::Math::EC::AbstractF2mPoint*> value);
 
 protected:

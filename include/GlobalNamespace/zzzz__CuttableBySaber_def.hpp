@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CuttableBySaber.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -50,19 +50,19 @@ namespace GlobalNamespace {
 class CORDL_TYPE CuttableBySaber_WasCutBySaberDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x5e47940, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x5e2eab0, size 0xf4, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::GlobalNamespace::Saber* saber, ::UnityEngine::Vector3 cutPoint, ::UnityEngine::Quaternion orientation, ::UnityEngine::Vector3 cutDirVec,
                                              ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x5e47a34, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x5e2eba4, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x5e4791c, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x5e2ea8c, size 0x24, virtual true, abstract: false, final false
   inline void Invoke(::GlobalNamespace::Saber* saber, ::UnityEngine::Vector3 cutPoint, ::UnityEngine::Quaternion orientation, ::UnityEngine::Vector3 cutDirVec);
 
   static inline ::GlobalNamespace::CuttableBySaber_WasCutBySaberDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x5e477d4, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2e944, size 0x148, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -104,7 +104,7 @@ public:
   /// @brief Field wasCutBySaberEvent, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_wasCutBySaberEvent, put = __cordl_internal_set_wasCutBySaberEvent)) ::GlobalNamespace::CuttableBySaber_WasCutBySaberDelegate* wasCutBySaberEvent;
 
-  /// @brief Method CallWasCutBySaberEvent, addr 0x5e475f0, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method CallWasCutBySaberEvent, addr 0x5e2e760, size 0x2c, virtual false, abstract: false, final false
   inline void CallWasCutBySaberEvent(::GlobalNamespace::Saber* saber, ::UnityEngine::Vector3 cutPoint, ::UnityEngine::Quaternion orientation, ::UnityEngine::Vector3 cutDirVec);
 
   /// @brief Method Cut, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -118,11 +118,11 @@ public:
 
   constexpr void __cordl_internal_set_wasCutBySaberEvent(::GlobalNamespace::CuttableBySaber_WasCutBySaberDelegate* value);
 
-  /// @brief Method .ctor, addr 0x5e47678, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2e7e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_wasCutBySaberEvent, addr 0x5e4767c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_wasCutBySaberEvent, addr 0x5e2e7ec, size 0xac, virtual false, abstract: false, final false
   inline void add_wasCutBySaberEvent(::GlobalNamespace::CuttableBySaber_WasCutBySaberDelegate* value);
 
   /// @brief Method get_canBeCut, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -132,7 +132,7 @@ public:
   inline float_t get_radius();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_wasCutBySaberEvent, addr 0x5e47728, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_wasCutBySaberEvent, addr 0x5e2e898, size 0xac, virtual false, abstract: false, final false
   inline void remove_wasCutBySaberEvent(::GlobalNamespace::CuttableBySaber_WasCutBySaberDelegate* value);
 
   /// @brief Method set_canBeCut, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false

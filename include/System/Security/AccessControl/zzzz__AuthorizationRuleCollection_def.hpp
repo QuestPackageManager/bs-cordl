@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/AccessControl/AuthorizationRuleCollection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/zzzz__ReadOnlyCollectionBase_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(AuthorizationRuleCollection)
 namespace System::Security::AccessControl {
 class AuthorizationRule;
@@ -26,7 +26,7 @@ public:
   // Declarations
   static inline ::System::Security::AccessControl::AuthorizationRuleCollection* New_ctor(::ArrayW<::System::Security::AccessControl::AuthorizationRule*> rules);
 
-  /// @brief Method .ctor, addr 0x5f71614, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f58880, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::System::Security::AccessControl::AuthorizationRule*> rules);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/StringBuilderExtension.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,15 +27,15 @@ class CORDL_TYPE StringBuilderExtension : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method AppendNumber, addr 0x35bbfd4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method AppendNumber, addr 0x35a67ec, size 0x10, virtual false, abstract: false, final false
   static inline void AppendNumber(::System::Text::StringBuilder* sb, int32_t number);
 
   /// [Extension]
-  /// @brief Method AppendNumber, addr 0x35bbffc, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method AppendNumber, addr 0x35a6814, size 0x88, virtual false, abstract: false, final false
   static inline void AppendNumber(::System::Text::StringBuilder* sb, uint32_t uNumber, bool isNegative);
 
   /// [Extension]
-  /// @brief Method Swap, addr 0x35bbddc, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method Swap, addr 0x35a65f4, size 0x1f8, virtual false, abstract: false, final false
   static inline void Swap(::System::Text::StringBuilder* sb, int32_t startIndex, int32_t endIndex);
 
 protected:
@@ -53,7 +53,7 @@ public:
   StringBuilderExtension(StringBuilderExtension const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21288 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21286 };
 
   /// @brief Field kCharZero offset 0xffffffff size 0x2
   static constexpr char16_t kCharZero{ u'0' };

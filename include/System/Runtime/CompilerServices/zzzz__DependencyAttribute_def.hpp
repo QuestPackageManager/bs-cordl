@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/DependencyAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__LoadHint_def.hpp"
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DependencyAttribute)
 namespace System::Runtime::CompilerServices {
 struct LoadHint;
@@ -45,7 +45,7 @@ public:
 
   constexpr void __cordl_internal_set_loadHint(::System::Runtime::CompilerServices::LoadHint value);
 
-  /// @brief Method .ctor, addr 0x5fc78e8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5faeb54, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW dependentAssemblyArgument, ::System::Runtime::CompilerServices::LoadHint loadHintArgument);
 
 protected:

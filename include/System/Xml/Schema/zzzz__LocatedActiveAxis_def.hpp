@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/LocatedActiveAxis.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__ActiveAxis_def.hpp"
@@ -39,7 +39,7 @@ public:
 
   static inline ::System::Xml::Schema::LocatedActiveAxis* New_ctor(::System::Xml::Schema::Asttree* astfield, ::System::Xml::Schema::KeySequence* ks, int32_t column);
 
-  /// @brief Method Reactivate, addr 0x6780f94, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Reactivate, addr 0x676820c, size 0x18, virtual false, abstract: false, final false
   inline void Reactivate(::System::Xml::Schema::KeySequence* ks);
 
   constexpr ::System::Xml::Schema::KeySequence* const& __cordl_internal_get_Ks() const;
@@ -60,10 +60,10 @@ public:
 
   constexpr void __cordl_internal_set_isMatched(bool value);
 
-  /// @brief Method .ctor, addr 0x6780f64, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67681dc, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::Asttree* astfield, ::System::Xml::Schema::KeySequence* ks, int32_t column);
 
-  /// @brief Method get_Column, addr 0x6780f5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Column, addr 0x67681d4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Column();
 
 protected:
@@ -81,7 +81,7 @@ public:
   LocatedActiveAxis(LocatedActiveAxis const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11551 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11549 };
 
   /// @brief Field column, offset: 0x28, size: 0x4, def value: None
   int32_t ___column;

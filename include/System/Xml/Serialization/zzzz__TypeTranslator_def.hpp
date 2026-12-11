@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/TypeTranslator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TypeTranslator)
 namespace System::Collections {
 class Hashtable;
@@ -41,25 +41,25 @@ public:
   /// @brief Field primitiveTypes, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_primitiveTypes, put = setStaticF_primitiveTypes)) ::System::Collections::Hashtable* primitiveTypes;
 
-  /// @brief Method FindPrimitiveTypeData, addr 0x67571a8, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method FindPrimitiveTypeData, addr 0x673e420, size 0xc8, virtual false, abstract: false, final false
   static inline ::System::Xml::Serialization::TypeData* FindPrimitiveTypeData(::StringW typeName);
 
-  /// @brief Method GetArrayName, addr 0x6752430, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method GetArrayName, addr 0x67396a8, size 0x104, virtual false, abstract: false, final false
   static inline ::StringW GetArrayName(::StringW elemName);
 
-  /// @brief Method GetPrimitiveTypeData, addr 0x6756f3c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetPrimitiveTypeData, addr 0x673e1b4, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Xml::Serialization::TypeData* GetPrimitiveTypeData(::StringW typeName);
 
-  /// @brief Method GetPrimitiveTypeData, addr 0x6756f98, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method GetPrimitiveTypeData, addr 0x673e210, size 0x210, virtual false, abstract: false, final false
   static inline ::System::Xml::Serialization::TypeData* GetPrimitiveTypeData(::StringW typeName, bool nullable);
 
-  /// @brief Method GetTypeData, addr 0x675662c, size 0x910, virtual false, abstract: false, final false
+  /// @brief Method GetTypeData, addr 0x673d8a4, size 0x910, virtual false, abstract: false, final false
   static inline ::System::Xml::Serialization::TypeData* GetTypeData(::System::Type* runtimeType, ::StringW xmlDataType, bool underlyingEnumType);
 
-  /// @brief Method GetTypeData, addr 0x67516a0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetTypeData, addr 0x6738918, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Xml::Serialization::TypeData* GetTypeData(::System::Type* type);
 
-  /// @brief Method ParseArrayType, addr 0x6757270, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method ParseArrayType, addr 0x673e4e8, size 0x190, virtual false, abstract: false, final false
   static inline void ParseArrayType(::StringW arrayType, ::by_ref<::StringW> type, ::by_ref<::StringW> ns, ::by_ref<::StringW> dimensions);
 
   static inline ::System::Collections::Hashtable* getStaticF_nameCache();
@@ -93,7 +93,7 @@ public:
   TypeTranslator(TypeTranslator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11467 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11465 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

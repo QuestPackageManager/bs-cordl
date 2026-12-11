@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/IL2CPP/Metadata/__Il2CppFullySharedGenericType.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__ValueType_def.hpp"

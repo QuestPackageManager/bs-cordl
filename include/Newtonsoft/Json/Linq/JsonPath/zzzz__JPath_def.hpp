@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Linq/JsonPath/JPath.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(JPath)
 namespace Newtonsoft::Json::Linq::JsonPath {
@@ -66,70 +66,70 @@ public:
   /// @brief Field _expression, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__expression, put = __cordl_internal_set__expression)) ::StringW _expression;
 
-  /// @brief Method CreatePathFilter, addr 0x61e7008, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method CreatePathFilter, addr 0x61ce274, size 0x80, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JsonPath::PathFilter* CreatePathFilter(/* [Nullable(2)] */ ::StringW member, bool scan);
 
-  /// @brief Method CreateUnexpectedCharacterException, addr 0x61e8630, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method CreateUnexpectedCharacterException, addr 0x61cf89c, size 0xf0, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::JsonException* CreateUnexpectedCharacterException();
 
-  /// @brief Method EatWhitespace, addr 0x61e69cc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method EatWhitespace, addr 0x61cdc38, size 0x58, virtual false, abstract: false, final false
   inline void EatWhitespace();
 
-  /// @brief Method EnsureLength, addr 0x61e7198, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method EnsureLength, addr 0x61ce404, size 0x6c, virtual false, abstract: false, final false
   inline void EnsureLength(::StringW message);
 
-  /// @brief Method Evaluate, addr 0x61e93ac, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method Evaluate, addr 0x61d0618, size 0x19c, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>*
   Evaluate(::System::Collections::Generic::List_1<::Newtonsoft::Json::Linq::JsonPath::PathFilter*>* filters, ::Newtonsoft::Json::Linq::JToken* root, ::Newtonsoft::Json::Linq::JToken* t,
            /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonSelectSettings* settings);
 
-  /// @brief Method Evaluate, addr 0x61e9328, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Evaluate, addr 0x61d0594, size 0x84, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* Evaluate(::Newtonsoft::Json::Linq::JToken* root, ::Newtonsoft::Json::Linq::JToken* t,
                                                                                                     /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonSelectSettings* settings);
 
-  /// @brief Method Match, addr 0x61e8e18, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method Match, addr 0x61d0084, size 0xbc, virtual false, abstract: false, final false
   inline bool Match(::StringW s);
 
   static inline ::Newtonsoft::Json::Linq::JsonPath::JPath* New_ctor(::StringW expression);
 
-  /// @brief Method ParseArrayIndexer, addr 0x61e778c, size 0x7fc, virtual false, abstract: false, final false
+  /// @brief Method ParseArrayIndexer, addr 0x61ce9f8, size 0x7fc, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JsonPath::PathFilter* ParseArrayIndexer(char16_t indexerCloseChar);
 
-  /// @brief Method ParseExpression, addr 0x61e7f88, size 0x49c, virtual false, abstract: false, final false
+  /// @brief Method ParseExpression, addr 0x61cf1f4, size 0x49c, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JsonPath::QueryExpression* ParseExpression();
 
-  /// @brief Method ParseIndexer, addr 0x61e7088, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method ParseIndexer, addr 0x61ce2f4, size 0x108, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JsonPath::PathFilter* ParseIndexer(char16_t indexerOpenChar, bool scan);
 
-  /// @brief Method ParseMain, addr 0x61e6880, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method ParseMain, addr 0x61cdaec, size 0x14c, virtual false, abstract: false, final false
   inline void ParseMain();
 
-  /// @brief Method ParseOperator, addr 0x61e8b84, size 0x288, virtual false, abstract: false, final false
+  /// @brief Method ParseOperator, addr 0x61cfdf0, size 0x288, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JsonPath::QueryOperator ParseOperator();
 
-  /// @brief Method ParsePath, addr 0x61e6a24, size 0x5e4, virtual false, abstract: false, final false
+  /// @brief Method ParsePath, addr 0x61cdc90, size 0x5e4, virtual false, abstract: false, final false
   inline bool ParsePath(::System::Collections::Generic::List_1<::Newtonsoft::Json::Linq::JsonPath::PathFilter*>* filters, int32_t currentPartStartIndex, bool query);
 
-  /// @brief Method ParseQuery, addr 0x61e758c, size 0x200, virtual false, abstract: false, final false
+  /// @brief Method ParseQuery, addr 0x61ce7f8, size 0x200, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JsonPath::PathFilter* ParseQuery(char16_t indexerCloseChar, bool scan);
 
-  /// @brief Method ParseQuotedField, addr 0x61e7204, size 0x388, virtual false, abstract: false, final false
+  /// @brief Method ParseQuotedField, addr 0x61ce470, size 0x388, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JsonPath::PathFilter* ParseQuotedField(char16_t indexerCloseChar, bool scan);
 
-  /// @brief Method ParseSide, addr 0x61e8720, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method ParseSide, addr 0x61cf98c, size 0x118, virtual false, abstract: false, final false
   inline ::System::Object* ParseSide();
 
-  /// @brief Method ReadQuotedString, addr 0x61e8f58, size 0x27c, virtual false, abstract: false, final false
+  /// @brief Method ReadQuotedString, addr 0x61d01c4, size 0x27c, virtual false, abstract: false, final false
   inline ::StringW ReadQuotedString();
 
-  /// @brief Method ReadRegexString, addr 0x61e91d4, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method ReadRegexString, addr 0x61d0440, size 0x14c, virtual false, abstract: false, final false
   inline ::StringW ReadRegexString();
 
-  /// @brief Method TryParseExpression, addr 0x61e8434, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method TryParseExpression, addr 0x61cf6a0, size 0x1fc, virtual false, abstract: false, final false
   inline bool TryParseExpression(/* [Nullable(new[] { 2, 1 })] */ ::by_ref<::System::Collections::Generic::List_1<::Newtonsoft::Json::Linq::JsonPath::PathFilter*>*> expressionPath);
 
   /// [NullableContext(2)]
-  /// @brief Method TryParseValue, addr 0x61e8838, size 0x34c, virtual false, abstract: false, final false
+  /// @brief Method TryParseValue, addr 0x61cfaa4, size 0x34c, virtual false, abstract: false, final false
   inline bool TryParseValue(::by_ref<::System::Object*> value);
 
   constexpr ::System::Collections::Generic::List_1<::Newtonsoft::Json::Linq::JsonPath::PathFilter*>* const& __cordl_internal_get__Filters_k__BackingField() const;
@@ -150,13 +150,13 @@ public:
 
   constexpr void __cordl_internal_set__expression(::StringW value);
 
-  /// @brief Method .ctor, addr 0x61e67d0, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61cda3c, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor(::StringW expression);
 
   static inline ::ArrayW<char16_t> getStaticF_FloatCharacters();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Filters, addr 0x61e67c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Filters, addr 0x61cda34, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::Newtonsoft::Json::Linq::JsonPath::PathFilter*>* get_Filters();
 
   static inline void setStaticF_FloatCharacters(::ArrayW<char16_t> value);
@@ -176,7 +176,7 @@ public:
   JPath(JPath const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13880 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13878 };
 
   /// @brief Field _expression, offset: 0x10, size: 0x8, def value: None
   ::StringW ____expression;

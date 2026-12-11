@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/SupportedOnRendererAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
 #include "System/zzzz__Type_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(SupportedOnRendererAttribute)
 namespace System {
 class Type;
@@ -40,14 +40,14 @@ public:
 
   constexpr void __cordl_internal_set__rendererTypes_k__BackingField(::ArrayW<::System::Type*> value);
 
-  /// @brief Method .ctor, addr 0x6d33e6c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d1b0e4, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* renderer);
 
-  /// @brief Method .ctor, addr 0x6d33f10, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d1b188, size 0x18c, virtual false, abstract: false, final false
   inline void _ctor(/* [ParamArray] */ ::ArrayW<::System::Type*> renderers);
 
   /// [CompilerGenerated]
-  /// @brief Method get_rendererTypes, addr 0x6d33e64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rendererTypes, addr 0x6d1b0dc, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Type*> get_rendererTypes();
 
 protected:
@@ -65,7 +65,7 @@ public:
   SupportedOnRendererAttribute(SupportedOnRendererAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13215 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13213 };
 
   /// [CompilerGenerated]
   /// @brief Field <rendererTypes>k__BackingField, offset: 0x10, size: 0x8, def value: None

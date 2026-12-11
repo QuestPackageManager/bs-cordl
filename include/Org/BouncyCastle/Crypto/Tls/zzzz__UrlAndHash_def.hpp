@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/UrlAndHash.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(UrlAndHash)
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -38,12 +38,12 @@ public:
   /// @brief Field mUrl, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_mUrl, put = __cordl_internal_set_mUrl)) ::StringW mUrl;
 
-  /// @brief Method Encode, addr 0x37495e8, size 0x108, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x3733e00, size 0x108, virtual true, abstract: false, final false
   inline void Encode(::System::IO::Stream* output);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::UrlAndHash* New_ctor(::StringW url, ::ArrayW<uint8_t> sha1Hash);
 
-  /// @brief Method Parse, addr 0x37496f0, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x3733f08, size 0x184, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Tls::UrlAndHash* Parse(::Org::BouncyCastle::Crypto::Tls::TlsContext* context, ::System::IO::Stream* input);
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get_mSha1Hash() const;
@@ -58,13 +58,13 @@ public:
 
   constexpr void __cordl_internal_set_mUrl(::StringW value);
 
-  /// @brief Method .ctor, addr 0x374950c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3733d24, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor(::StringW url, ::ArrayW<uint8_t> sha1Hash);
 
-  /// @brief Method get_Sha1Hash, addr 0x37495e0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Sha1Hash, addr 0x3733df8, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Sha1Hash();
 
-  /// @brief Method get_Url, addr 0x37495d8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Url, addr 0x3733df0, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Url();
 
 protected:

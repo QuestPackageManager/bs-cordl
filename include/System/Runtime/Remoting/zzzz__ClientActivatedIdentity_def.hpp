@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/ClientActivatedIdentity.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Remoting/zzzz__ServerIdentity_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ClientActivatedIdentity)
 namespace System::Runtime::Remoting::Messaging {
 class IMessageCtrl;
@@ -38,22 +38,22 @@ public:
   /// @brief Field _targetThis, offset 0x70, size 0x8
   __declspec(property(get = __cordl_internal_get__targetThis, put = __cordl_internal_set__targetThis)) ::System::MarshalByRefObject* _targetThis;
 
-  /// @brief Method AsyncObjectProcessMessage, addr 0x5f83ce0, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method AsyncObjectProcessMessage, addr 0x5f6af4c, size 0xf4, virtual true, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::IMessageCtrl* AsyncObjectProcessMessage(::System::Runtime::Remoting::Messaging::IMessage* msg,
                                                                                          ::System::Runtime::Remoting::Messaging::IMessageSink* replySink);
 
-  /// @brief Method GetServerObject, addr 0x5f839cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetServerObject, addr 0x5f6ac38, size 0x8, virtual false, abstract: false, final false
   inline ::System::MarshalByRefObject* GetServerObject();
 
   static inline ::System::Runtime::Remoting::ClientActivatedIdentity* New_ctor(::StringW objectUri, ::System::Type* objectType);
 
-  /// @brief Method OnLifetimeExpired, addr 0x5f839dc, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method OnLifetimeExpired, addr 0x5f6ac48, size 0x60, virtual true, abstract: false, final false
   inline void OnLifetimeExpired();
 
-  /// @brief Method SetClientProxy, addr 0x5f839d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetClientProxy, addr 0x5f6ac40, size 0x8, virtual false, abstract: false, final false
   inline void SetClientProxy(::System::MarshalByRefObject* obj);
 
-  /// @brief Method SyncObjectProcessMessage, addr 0x5f83a3c, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method SyncObjectProcessMessage, addr 0x5f6aca8, size 0xe8, virtual true, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::IMessage* SyncObjectProcessMessage(::System::Runtime::Remoting::Messaging::IMessage* msg);
 
   constexpr ::System::MarshalByRefObject* const& __cordl_internal_get__targetThis() const;
@@ -62,7 +62,7 @@ public:
 
   constexpr void __cordl_internal_set__targetThis(::System::MarshalByRefObject* value);
 
-  /// @brief Method .ctor, addr 0x5f81db0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f6901c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::StringW objectUri, ::System::Type* objectType);
 
 protected:

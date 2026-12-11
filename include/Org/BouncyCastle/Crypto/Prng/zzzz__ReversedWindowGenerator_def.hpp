@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Prng/ReversedWindowGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ReversedWindowGenerator)
 namespace Org::BouncyCastle::Crypto::Prng {
@@ -36,18 +36,18 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::Prng::IRandomGenerator"
   constexpr operator ::Org::BouncyCastle::Crypto::Prng::IRandomGenerator*() noexcept;
 
-  /// @brief Method AddSeedMaterial, addr 0x36ce814, size 0x130, virtual true, abstract: false, final false
+  /// @brief Method AddSeedMaterial, addr 0x36b902c, size 0x130, virtual true, abstract: false, final false
   inline void AddSeedMaterial(::ArrayW<uint8_t> seed);
 
-  /// @brief Method AddSeedMaterial, addr 0x36ce944, size 0x134, virtual true, abstract: false, final false
+  /// @brief Method AddSeedMaterial, addr 0x36b915c, size 0x134, virtual true, abstract: false, final false
   inline void AddSeedMaterial(int64_t seed);
 
   static inline ::Org::BouncyCastle::Crypto::Prng::ReversedWindowGenerator* New_ctor(::Org::BouncyCastle::Crypto::Prng::IRandomGenerator* generator, int32_t windowSize);
 
-  /// @brief Method NextBytes, addr 0x36cea78, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method NextBytes, addr 0x36b9290, size 0x18, virtual true, abstract: false, final false
   inline void NextBytes(::ArrayW<uint8_t> bytes);
 
-  /// @brief Method NextBytes, addr 0x36cec90, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method NextBytes, addr 0x36b94a8, size 0x4, virtual true, abstract: false, final false
   inline void NextBytes(::ArrayW<uint8_t> bytes, int32_t start, int32_t len);
 
   constexpr ::Org::BouncyCastle::Crypto::Prng::IRandomGenerator* const& __cordl_internal_get_generator() const;
@@ -68,10 +68,10 @@ public:
 
   constexpr void __cordl_internal_set_windowCount(int32_t value);
 
-  /// @brief Method .ctor, addr 0x36ce710, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36b8f28, size 0x104, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Prng::IRandomGenerator* generator, int32_t windowSize);
 
-  /// @brief Method doNextBytes, addr 0x36cea90, size 0x200, virtual false, abstract: false, final false
+  /// @brief Method doNextBytes, addr 0x36b92a8, size 0x200, virtual false, abstract: false, final false
   inline void doNextBytes(::ArrayW<uint8_t> bytes, int32_t start, int32_t len);
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::Prng::IRandomGenerator"

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ContactPoint2D.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__EntityId_def.hpp"
@@ -43,7 +43,7 @@ public:
                            ::UnityEngine::EntityId m_OtherRigidbody, int32_t m_Enabled) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21563 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21477 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };

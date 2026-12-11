@@ -68,7 +68,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IPointerMoveHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x72f40e0;
+  constexpr static std::size_t addrs = 0x72db364;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -84,7 +84,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IPointerEnterHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x72f41e0;
+  constexpr static std::size_t addrs = 0x72db464;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -100,7 +100,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IPointerExitHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x72f42e0;
+  constexpr static std::size_t addrs = 0x72db564;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -116,7 +116,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IPointerDownHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x72f43e0;
+  constexpr static std::size_t addrs = 0x72db664;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -132,7 +132,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IPointerUpHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x72f44e0;
+  constexpr static std::size_t addrs = 0x72db764;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -148,7 +148,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IPointerClickHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x72f45e0;
+  constexpr static std::size_t addrs = 0x72db864;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -164,7 +164,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IInitializePotentialDragHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x72f46e0;
+  constexpr static std::size_t addrs = 0x72db964;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -180,7 +180,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IBeginDragHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x72f47e0;
+  constexpr static std::size_t addrs = 0x72dba64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -196,7 +196,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IDragHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x72f48e0;
+  constexpr static std::size_t addrs = 0x72dbb64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -211,7 +211,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IEndDragHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x72f49e0;
+  constexpr static std::size_t addrs = 0x72dbc64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -227,7 +227,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IDropHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x72f4ae0;
+  constexpr static std::size_t addrs = 0x72dbd64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -242,7 +242,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IScrollHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x72f4be0;
+  constexpr static std::size_t addrs = 0x72dbe64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -257,7 +257,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IUpdateSelectedHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x72f4ce0;
+  constexpr static std::size_t addrs = 0x72dbf64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -273,7 +273,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::ISelectHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x72f4d90;
+  constexpr static std::size_t addrs = 0x72dc014;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -288,7 +288,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IDeselectHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x72f4e40;
+  constexpr static std::size_t addrs = 0x72dc0c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -304,7 +304,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::IMoveHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x72f4ef0;
+  constexpr static std::size_t addrs = 0x72dc174;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -319,7 +319,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::ISubmitHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x72f4ff0;
+  constexpr static std::size_t addrs = 0x72dc274;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -334,7 +334,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::EventSystems::ICancelHandler*, ::UnityEngine::EventSystems::BaseEventData*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::Execute)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x72f50a0;
+  constexpr static std::size_t addrs = 0x72dc324;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -349,7 +349,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IPointerMoveHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_pointerMoveHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f5150;
+  constexpr static std::size_t addrs = 0x72dc3d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_pointerMoveHandler", {}, {} })));
@@ -362,7 +362,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IPointerEnterHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_pointerEnterHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f51ac;
+  constexpr static std::size_t addrs = 0x72dc430;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_pointerEnterHandler", {}, {} })));
@@ -375,7 +375,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IPointerExitHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_pointerExitHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f5208;
+  constexpr static std::size_t addrs = 0x72dc48c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_pointerExitHandler", {}, {} })));
@@ -388,7 +388,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IPointerDownHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_pointerDownHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f5264;
+  constexpr static std::size_t addrs = 0x72dc4e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_pointerDownHandler", {}, {} })));
@@ -401,7 +401,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IPointerUpHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_pointerUpHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f52c0;
+  constexpr static std::size_t addrs = 0x72dc544;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_pointerUpHandler", {}, {} })));
@@ -414,7 +414,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IPointerClickHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_pointerClickHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f531c;
+  constexpr static std::size_t addrs = 0x72dc5a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_pointerClickHandler", {}, {} })));
@@ -427,7 +427,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IInitializePotentialDragHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_initializePotentialDrag)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f5378;
+  constexpr static std::size_t addrs = 0x72dc5fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_initializePotentialDrag", {}, {} })));
@@ -440,7 +440,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IBeginDragHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_beginDragHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f53d4;
+  constexpr static std::size_t addrs = 0x72dc658;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_beginDragHandler", {}, {} })));
@@ -453,7 +453,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IDragHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_dragHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f5430;
+  constexpr static std::size_t addrs = 0x72dc6b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_dragHandler", {}, {} })));
@@ -466,7 +466,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IEndDragHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_endDragHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f548c;
+  constexpr static std::size_t addrs = 0x72dc710;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_endDragHandler", {}, {} })));
@@ -479,7 +479,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IDropHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_dropHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f54e8;
+  constexpr static std::size_t addrs = 0x72dc76c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_dropHandler", {}, {} })));
@@ -492,7 +492,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IScrollHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_scrollHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f5544;
+  constexpr static std::size_t addrs = 0x72dc7c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_scrollHandler", {}, {} })));
@@ -505,7 +505,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IUpdateSelectedHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_updateSelectedHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f55a0;
+  constexpr static std::size_t addrs = 0x72dc824;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_updateSelectedHandler", {}, {} })));
@@ -518,7 +518,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::ISelectHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_selectHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f55fc;
+  constexpr static std::size_t addrs = 0x72dc880;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_selectHandler", {}, {} })));
@@ -531,7 +531,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IDeselectHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_deselectHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f5658;
+  constexpr static std::size_t addrs = 0x72dc8dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_deselectHandler", {}, {} })));
@@ -544,7 +544,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::IMoveHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_moveHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f56b4;
+  constexpr static std::size_t addrs = 0x72dc938;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_moveHandler", {}, {} })));
@@ -557,7 +557,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::ISubmitHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_submitHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f5710;
+  constexpr static std::size_t addrs = 0x72dc994;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_submitHandler", {}, {} })));
@@ -570,7 +570,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EventSystems::ExecuteEvents_EventFunction_1<::UnityEngine::EventSystems::ICancelHandler*>* (*)()>(
     &::UnityEngine::EventSystems::ExecuteEvents::get_cancelHandler)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x72f576c;
+  constexpr static std::size_t addrs = 0x72dc9f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::EventSystems::ExecuteEvents*>(), { "get_cancelHandler", {}, {} })));
@@ -583,7 +583,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::GameObject*, ::System::Collections::Generic::IList_1<::UnityW<::UnityEngine::Transform>>*)>(
     &::UnityEngine::EventSystems::ExecuteEvents::GetEventChain)> {
   constexpr static std::size_t size = 0x198;
-  constexpr static std::size_t addrs = 0x72f57c8;
+  constexpr static std::size_t addrs = 0x72dca4c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

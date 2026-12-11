@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleRule.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__StyleComplexSelector_def.hpp"
 #include "UnityEngine/UIElements/zzzz__StyleProperty_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(StyleRule)
 namespace UnityEngine::UIElements {
@@ -56,15 +56,15 @@ public:
 
   __declspec(property(get = get_styleSheet, put = set_styleSheet)) ::UnityW<::UnityEngine::UIElements::StyleSheet> styleSheet;
 
-  /// @brief Method AddProperty, addr 0x71538a8, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method AddProperty, addr 0x713ab2c, size 0xcc, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleProperty* AddProperty(::StringW propertyName);
 
-  /// @brief Method AddSelector, addr 0x715383c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method AddSelector, addr 0x713aac0, size 0x6c, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleComplexSelector* AddSelector(::StringW selectorStr);
 
   static inline ::UnityEngine::UIElements::StyleRule* New_ctor(::UnityEngine::UIElements::StyleSheet* styleSheet);
 
-  /// @brief Method TryAddSelector, addr 0x71536ec, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method TryAddSelector, addr 0x713a970, size 0x10c, virtual false, abstract: false, final false
   inline bool TryAddSelector(::StringW selectorStr, ::by_ref<::UnityEngine::UIElements::StyleComplexSelector*> selector, ::by_ref<::StringW> error);
 
   constexpr ::UnityW<::UnityEngine::UIElements::StyleSheet> const& __cordl_internal_get__styleSheet_k__BackingField() const;
@@ -97,21 +97,21 @@ public:
 
   constexpr void __cordl_internal_set_m_Properties(::ArrayW<::UnityEngine::UIElements::StyleProperty*> value);
 
-  /// @brief Method .ctor, addr 0x71535b8, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x713a83c, size 0x124, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::StyleSheet* styleSheet);
 
-  /// @brief Method get_complexSelectors, addr 0x71536dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_complexSelectors, addr 0x713a960, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::UIElements::StyleComplexSelector*> get_complexSelectors();
 
-  /// @brief Method get_properties, addr 0x71536e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_properties, addr 0x713a968, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::UIElements::StyleProperty*> get_properties();
 
   /// [CompilerGenerated]
-  /// @brief Method get_styleSheet, addr 0x71535a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_styleSheet, addr 0x713a82c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UIElements::StyleSheet> get_styleSheet();
 
   /// [CompilerGenerated]
-  /// @brief Method set_styleSheet, addr 0x71535b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_styleSheet, addr 0x713a834, size 0x8, virtual false, abstract: false, final false
   inline void set_styleSheet(::UnityEngine::UIElements::StyleSheet* value);
 
 protected:

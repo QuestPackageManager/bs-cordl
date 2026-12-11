@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PoseObjectIdSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PoseObjectIdSO)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -33,10 +33,10 @@ public:
 
   constexpr void __cordl_internal_set__serializedId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5d3cff4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d248b4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_id, addr 0x5d3cfec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_id, addr 0x5d248ac, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_id();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/JsonConverterCollection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/ObjectModel/zzzz__Collection_1_def.hpp"
@@ -25,7 +25,7 @@ public:
   // Declarations
   static inline ::Newtonsoft::Json::JsonConverterCollection* New_ctor();
 
-  /// @brief Method .ctor, addr 0x612d764, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61149d0, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -43,7 +43,7 @@ public:
   JsonConverterCollection(JsonConverterCollection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13498 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13496 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

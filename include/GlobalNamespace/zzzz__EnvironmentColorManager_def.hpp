@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/EnvironmentColorManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -69,15 +69,15 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IEnvironmentColorProvider"
   constexpr operator ::GlobalNamespace::IEnvironmentColorProvider*() noexcept;
 
-  /// @brief Method Awake, addr 0x5d2fe3c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5d176fc, size 0x28, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method InitColors, addr 0x5d2fe64, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method InitColors, addr 0x5d17724, size 0xe4, virtual false, abstract: false, final false
   inline void InitColors();
 
   static inline ::GlobalNamespace::EnvironmentColorManager* New_ctor();
 
-  /// @brief Method SetColorScheme, addr 0x5d2ff48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetColorScheme, addr 0x5d17808, size 0x8, virtual false, abstract: false, final false
   inline void SetColorScheme(::GlobalNamespace::ColorScheme* colorScheme);
 
   constexpr ::GlobalNamespace::ColorScheme* const& __cordl_internal_get__colorScheme() const;
@@ -122,30 +122,30 @@ public:
 
   constexpr void __cordl_internal_set_didChangeColorEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5d2ff50, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d17810, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didChangeColorEvent, addr 0x5d2fce4, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method add_didChangeColorEvent, addr 0x5d175a4, size 0xac, virtual true, abstract: false, final true
   inline void add_didChangeColorEvent(::System::Action* value);
 
-  /// @brief Method get_environmentColor0, addr 0x5d2fbf4, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method get_environmentColor0, addr 0x5d174b4, size 0x1c, virtual true, abstract: false, final true
   inline ::UnityEngine::Color get_environmentColor0();
 
-  /// @brief Method get_environmentColor0Boost, addr 0x5d2fc2c, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method get_environmentColor0Boost, addr 0x5d174ec, size 0x5c, virtual true, abstract: false, final true
   inline ::UnityEngine::Color get_environmentColor0Boost();
 
-  /// @brief Method get_environmentColor1, addr 0x5d2fc10, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method get_environmentColor1, addr 0x5d174d0, size 0x1c, virtual true, abstract: false, final true
   inline ::UnityEngine::Color get_environmentColor1();
 
-  /// @brief Method get_environmentColor1Boost, addr 0x5d2fc88, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method get_environmentColor1Boost, addr 0x5d17548, size 0x5c, virtual true, abstract: false, final true
   inline ::UnityEngine::Color get_environmentColor1Boost();
 
   /// @brief Convert to "::GlobalNamespace::IEnvironmentColorProvider"
   constexpr ::GlobalNamespace::IEnvironmentColorProvider* i___GlobalNamespace__IEnvironmentColorProvider() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didChangeColorEvent, addr 0x5d2fd90, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method remove_didChangeColorEvent, addr 0x5d17650, size 0xac, virtual true, abstract: false, final true
   inline void remove_didChangeColorEvent(::System::Action* value);
 
 protected:

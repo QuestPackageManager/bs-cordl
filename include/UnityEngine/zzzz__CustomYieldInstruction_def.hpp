@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/CustomYieldInstruction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -32,18 +32,18 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerator"
   constexpr operator ::System::Collections::IEnumerator*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6f76a10, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6f5dc88, size 0xc, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   static inline ::UnityEngine::CustomYieldInstruction* New_ctor();
 
-  /// @brief Method Reset, addr 0x6f76a1c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x6f5dc94, size 0x4, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method .ctor, addr 0x6f76a20, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f5dc98, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Current, addr 0x6f76a08, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_Current, addr 0x6f5dc80, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* get_Current();
 
   /// @brief Method get_keepWaiting, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -67,7 +67,7 @@ public:
   CustomYieldInstruction(CustomYieldInstruction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9930 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9928 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

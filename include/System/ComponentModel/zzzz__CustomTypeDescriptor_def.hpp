@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/CustomTypeDescriptor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CustomTypeDescriptor)
 namespace System::ComponentModel {
 class AttributeCollection;
@@ -57,40 +57,40 @@ public:
   /// @brief Convert operator to "::System::ComponentModel::ICustomTypeDescriptor"
   constexpr operator ::System::ComponentModel::ICustomTypeDescriptor*() noexcept;
 
-  /// @brief Method GetAttributes, addr 0x682387c, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method GetAttributes, addr 0x680aaf4, size 0xe0, virtual true, abstract: false, final false
   inline ::System::ComponentModel::AttributeCollection* GetAttributes();
 
-  /// @brief Method GetClassName, addr 0x682395c, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method GetClassName, addr 0x680abd4, size 0xb4, virtual true, abstract: false, final false
   inline ::StringW GetClassName();
 
-  /// @brief Method GetComponentName, addr 0x6823a10, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method GetComponentName, addr 0x680ac88, size 0xb4, virtual true, abstract: false, final false
   inline ::StringW GetComponentName();
 
-  /// @brief Method GetConverter, addr 0x6823ac4, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method GetConverter, addr 0x680ad3c, size 0xcc, virtual true, abstract: false, final false
   inline ::System::ComponentModel::TypeConverter* GetConverter();
 
-  /// @brief Method GetDefaultEvent, addr 0x6823b90, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method GetDefaultEvent, addr 0x680ae08, size 0xb4, virtual true, abstract: false, final false
   inline ::System::ComponentModel::EventDescriptor* GetDefaultEvent();
 
-  /// @brief Method GetDefaultProperty, addr 0x6823c44, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method GetDefaultProperty, addr 0x680aebc, size 0xb4, virtual true, abstract: false, final false
   inline ::System::ComponentModel::PropertyDescriptor* GetDefaultProperty();
 
-  /// @brief Method GetEditor, addr 0x6823cf8, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method GetEditor, addr 0x680af70, size 0xc8, virtual true, abstract: false, final false
   inline ::System::Object* GetEditor(::System::Type* editorBaseType);
 
-  /// @brief Method GetEvents, addr 0x6823dc0, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method GetEvents, addr 0x680b038, size 0xe4, virtual true, abstract: false, final false
   inline ::System::ComponentModel::EventDescriptorCollection* GetEvents();
 
-  /// @brief Method GetEvents, addr 0x6823ea4, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method GetEvents, addr 0x680b11c, size 0xf8, virtual true, abstract: false, final false
   inline ::System::ComponentModel::EventDescriptorCollection* GetEvents(::ArrayW<::System::Attribute*> attributes);
 
-  /// @brief Method GetProperties, addr 0x6823f9c, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method GetProperties, addr 0x680b214, size 0xe4, virtual true, abstract: false, final false
   inline ::System::ComponentModel::PropertyDescriptorCollection* GetProperties();
 
-  /// @brief Method GetProperties, addr 0x6824080, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method GetProperties, addr 0x680b2f8, size 0xf8, virtual true, abstract: false, final false
   inline ::System::ComponentModel::PropertyDescriptorCollection* GetProperties(::ArrayW<::System::Attribute*> attributes);
 
-  /// @brief Method GetPropertyOwner, addr 0x6824178, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method GetPropertyOwner, addr 0x680b3f0, size 0xc8, virtual true, abstract: false, final false
   inline ::System::Object* GetPropertyOwner(::System::ComponentModel::PropertyDescriptor* pd);
 
   static inline ::System::ComponentModel::CustomTypeDescriptor* New_ctor();
@@ -101,7 +101,7 @@ public:
 
   constexpr void __cordl_internal_set__parent(::System::ComponentModel::ICustomTypeDescriptor* value);
 
-  /// @brief Method .ctor, addr 0x6823878, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x680aaf0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::ComponentModel::ICustomTypeDescriptor"
@@ -122,7 +122,7 @@ public:
   CustomTypeDescriptor(CustomTypeDescriptor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12193 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12191 };
 
   /// @brief Field _parent, offset: 0x10, size: 0x8, def value: None
   ::System::ComponentModel::ICustomTypeDescriptor* ____parent;

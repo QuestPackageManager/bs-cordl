@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLocalActivePlayerFacade.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__MultiplayerPlayerStartState_def.hpp"
 #include "UnityEngine/zzzz__GameObject_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "Zenject/zzzz__PlaceholderFactory_2_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(MultiplayerLocalActivePlayerFacade)
 namespace GlobalNamespace {
 class BeatmapCallbacksUpdater;
@@ -76,7 +76,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::MultiplayerLocalActivePlayerFacade_Factory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5e1ea8c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e05bfc, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -165,27 +165,27 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IStartSeekSongControllerProvider"
   constexpr operator ::GlobalNamespace::IStartSeekSongControllerProvider*() noexcept;
 
-  /// @brief Method InactivatePlayer, addr 0x5e1e9a0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method InactivatePlayer, addr 0x5e05b10, size 0x74, virtual false, abstract: false, final false
   inline void InactivatePlayer();
 
   static inline ::GlobalNamespace::MultiplayerLocalActivePlayerFacade* New_ctor();
 
-  /// @brief Method PauseSpawning, addr 0x5e1ea14, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method PauseSpawning, addr 0x5e05b84, size 0x1c, virtual false, abstract: false, final false
   inline void PauseSpawning();
 
-  /// @brief Method ReportPlayerDidFinish, addr 0x5e1e968, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method ReportPlayerDidFinish, addr 0x5e05ad8, size 0x1c, virtual true, abstract: false, final true
   inline void ReportPlayerDidFinish(::GlobalNamespace::MultiplayerLevelCompletionResults* results);
 
-  /// @brief Method ReportPlayerNetworkDidFailed, addr 0x5e1e984, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method ReportPlayerNetworkDidFailed, addr 0x5e05af4, size 0x1c, virtual true, abstract: false, final true
   inline void ReportPlayerNetworkDidFailed(::GlobalNamespace::MultiplayerLevelCompletionResults* results);
 
-  /// @brief Method ResumeSpawning, addr 0x5e1ea30, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method ResumeSpawning, addr 0x5e05ba0, size 0x1c, virtual false, abstract: false, final false
   inline void ResumeSpawning();
 
-  /// @brief Method __ForceStopSong, addr 0x5e1ea4c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method __ForceStopSong, addr 0x5e05bbc, size 0x34, virtual false, abstract: false, final false
   inline void __ForceStopSong();
 
-  /// @brief Method __GetActiveOnlyGameObjects, addr 0x5e1ea80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method __GetActiveOnlyGameObjects, addr 0x5e05bf0, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::GameObject>> __GetActiveOnlyGameObjects();
 
   constexpr ::ArrayW<::UnityW<::UnityEngine::GameObject>> const& __cordl_internal_get__activeOnlyGameObjects() const;
@@ -254,31 +254,31 @@ public:
 
   constexpr void __cordl_internal_set_playerWillBeInactivatedEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e1ea88, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e05bf8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_playerDidFinishEvent, addr 0x5e1e668, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_playerDidFinishEvent, addr 0x5e057d8, size 0xc0, virtual true, abstract: false, final true
   inline void add_playerDidFinishEvent(::System::Action_1<::GlobalNamespace::MultiplayerLevelCompletionResults*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_playerNetworkDidFailedEvent, addr 0x5e1e7e8, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_playerNetworkDidFailedEvent, addr 0x5e05958, size 0xc0, virtual true, abstract: false, final true
   inline void add_playerNetworkDidFailedEvent(::System::Action_1<::GlobalNamespace::MultiplayerLevelCompletionResults*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_playerWillBeInactivatedEvent, addr 0x5e1e510, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_playerWillBeInactivatedEvent, addr 0x5e05680, size 0xac, virtual false, abstract: false, final false
   inline void add_playerWillBeInactivatedEvent(::System::Action* value);
 
-  /// @brief Method get_currentLocalPlayerLevelCompletionResult, addr 0x5e1e4f0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_currentLocalPlayerLevelCompletionResult, addr 0x5e05660, size 0x20, virtual false, abstract: false, final false
   inline ::GlobalNamespace::LevelCompletionResults* get_currentLocalPlayerLevelCompletionResult();
 
-  /// @brief Method get_introAnimator, addr 0x5e1e4d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_introAnimator, addr 0x5e05648, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::MultiplayerLocalActivePlayerIntroAnimator> get_introAnimator();
 
-  /// @brief Method get_outroAnimator, addr 0x5e1e4e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_outroAnimator, addr 0x5e05650, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_outroAnimator();
 
-  /// @brief Method get_songController, addr 0x5e1e4e8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_songController, addr 0x5e05658, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::IStartSeekSongController* get_songController();
 
   /// @brief Convert to "::GlobalNamespace::IMultiplayerLevelEndActionsListener"
@@ -291,15 +291,15 @@ public:
   constexpr ::GlobalNamespace::IStartSeekSongControllerProvider* i___GlobalNamespace__IStartSeekSongControllerProvider() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_playerDidFinishEvent, addr 0x5e1e728, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_playerDidFinishEvent, addr 0x5e05898, size 0xc0, virtual true, abstract: false, final true
   inline void remove_playerDidFinishEvent(::System::Action_1<::GlobalNamespace::MultiplayerLevelCompletionResults*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_playerNetworkDidFailedEvent, addr 0x5e1e8a8, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_playerNetworkDidFailedEvent, addr 0x5e05a18, size 0xc0, virtual true, abstract: false, final true
   inline void remove_playerNetworkDidFailedEvent(::System::Action_1<::GlobalNamespace::MultiplayerLevelCompletionResults*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_playerWillBeInactivatedEvent, addr 0x5e1e5bc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_playerWillBeInactivatedEvent, addr 0x5e0572c, size 0xac, virtual false, abstract: false, final false
   inline void remove_playerWillBeInactivatedEvent(::System::Action* value);
 
 protected:

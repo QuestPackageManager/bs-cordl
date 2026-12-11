@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Destinations/DestinationMissionObjectiveTypeExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DestinationMissionObjectiveTypeExtensions)
 namespace BeatSaber::Destinations {
 struct MissionObjectiveType;
@@ -26,7 +26,7 @@ public:
   // Declarations
   /// [NullableContext(1)]
   /// [Extension]
-  /// @brief Method ToObjectiveName, addr 0x352a764, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method ToObjectiveName, addr 0x351df6c, size 0x130, virtual false, abstract: false, final false
   static inline ::StringW ToObjectiveName(::BeatSaber::Destinations::MissionObjectiveType missionObjectiveType);
 
 protected:
@@ -44,7 +44,7 @@ public:
   DestinationMissionObjectiveTypeExtensions(DestinationMissionObjectiveTypeExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23919 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23835 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

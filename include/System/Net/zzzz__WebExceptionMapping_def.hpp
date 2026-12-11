@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/WebExceptionMapping.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(WebExceptionMapping)
 namespace System::Net {
 struct WebExceptionStatus;
@@ -27,7 +27,7 @@ public:
   /// @brief Field s_Mapping, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_Mapping, put = setStaticF_s_Mapping)) ::ArrayW<::StringW> s_Mapping;
 
-  /// @brief Method GetWebStatusString, addr 0x6874e24, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method GetWebStatusString, addr 0x685c09c, size 0x19c, virtual false, abstract: false, final false
   static inline ::StringW GetWebStatusString(::System::Net::WebExceptionStatus status);
 
   static inline ::ArrayW<::StringW> getStaticF_s_Mapping();
@@ -49,7 +49,7 @@ public:
   WebExceptionMapping(WebExceptionMapping const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12453 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12451 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

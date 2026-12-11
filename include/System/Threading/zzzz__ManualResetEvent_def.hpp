@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/ManualResetEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Threading/zzzz__EventWaitHandle_def.hpp"
@@ -21,7 +21,7 @@ public:
   // Declarations
   static inline ::System::Threading::ManualResetEvent* New_ctor(bool initialState);
 
-  /// @brief Method .ctor, addr 0x60ff5c0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60e682c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(bool initialState);
 
 protected:

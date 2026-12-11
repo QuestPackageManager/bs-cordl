@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/LoopExpression.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__Expression_def.hpp"
@@ -56,13 +56,13 @@ public:
   __declspec(property(get = __cordl_internal_get__ContinueLabel_k__BackingField,
                       put = __cordl_internal_set__ContinueLabel_k__BackingField)) ::System::Linq::Expressions::LabelTarget* _ContinueLabel_k__BackingField;
 
-  /// @brief Method Accept, addr 0x63dfd74, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method Accept, addr 0x63c6fec, size 0x28, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* Accept(::System::Linq::Expressions::ExpressionVisitor* visitor);
 
   static inline ::System::Linq::Expressions::LoopExpression* New_ctor(::System::Linq::Expressions::Expression* body, ::System::Linq::Expressions::LabelTarget* _cordl_break,
                                                                       ::System::Linq::Expressions::LabelTarget* _cordl_continue);
 
-  /// @brief Method Update, addr 0x63dde74, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x63c50ec, size 0xbc, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::LoopExpression* Update(::System::Linq::Expressions::LabelTarget* breakLabel, ::System::Linq::Expressions::LabelTarget* continueLabel,
                                                              ::System::Linq::Expressions::Expression* body);
 
@@ -84,25 +84,25 @@ public:
 
   constexpr void __cordl_internal_set__ContinueLabel_k__BackingField(::System::Linq::Expressions::LabelTarget* value);
 
-  /// @brief Method .ctor, addr 0x63dfc9c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63c6f14, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::System::Linq::Expressions::Expression* body, ::System::Linq::Expressions::LabelTarget* _cordl_break, ::System::Linq::Expressions::LabelTarget* _cordl_continue);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Body, addr 0x63dfd5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Body, addr 0x63c6fd4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* get_Body();
 
   /// [CompilerGenerated]
-  /// @brief Method get_BreakLabel, addr 0x63dfd64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BreakLabel, addr 0x63c6fdc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::LabelTarget* get_BreakLabel();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ContinueLabel, addr 0x63dfd6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ContinueLabel, addr 0x63c6fe4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::LabelTarget* get_ContinueLabel();
 
-  /// @brief Method get_NodeType, addr 0x63dfd54, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_NodeType, addr 0x63c6fcc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Linq::Expressions::ExpressionType get_NodeType();
 
-  /// @brief Method get_Type, addr 0x63dfd14, size 0x40, virtual true, abstract: false, final true
+  /// @brief Method get_Type, addr 0x63c6f8c, size 0x40, virtual true, abstract: false, final true
   inline ::System::Type* get_Type();
 
 protected:
@@ -120,7 +120,7 @@ public:
   LoopExpression(LoopExpression const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16754 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16752 };
 
   /// [CompilerGenerated]
   /// @brief Field <Body>k__BackingField, offset: 0x10, size: 0x8, def value: None

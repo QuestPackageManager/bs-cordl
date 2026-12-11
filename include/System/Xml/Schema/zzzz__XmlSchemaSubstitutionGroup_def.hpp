@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaSubstitutionGroup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaObject_def.hpp"
@@ -51,16 +51,16 @@ public:
 
   constexpr void __cordl_internal_set_membersList(::System::Collections::ArrayList* value);
 
-  /// @brief Method .ctor, addr 0x66a1160, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66883d8, size 0x94, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Examplar, addr 0x66a1150, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Examplar, addr 0x66883c8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* get_Examplar();
 
-  /// @brief Method get_Members, addr 0x66a1148, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Members, addr 0x66883c0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::ArrayList* get_Members();
 
-  /// @brief Method set_Examplar, addr 0x66a1158, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Examplar, addr 0x66883d0, size 0x8, virtual false, abstract: false, final false
   inline void set_Examplar(::System::Xml::XmlQualifiedName* value);
 
 protected:
@@ -78,7 +78,7 @@ public:
   XmlSchemaSubstitutionGroup(XmlSchemaSubstitutionGroup const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11791 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11789 };
 
   /// @brief Field membersList, offset: 0x38, size: 0x8, def value: None
   ::System::Collections::ArrayList* ___membersList;

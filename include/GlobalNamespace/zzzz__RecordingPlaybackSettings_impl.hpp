@@ -10,7 +10,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::RecordingPlaybackSettings::*)(::UnityEngine::Vector3, ::UnityEngine::Vector3, float_t, float_t, float_t, float_t)>(
     &::GlobalNamespace::RecordingPlaybackSettings::_ctor)> {
   constexpr static std::size_t size = 0x24;
-  constexpr static std::size_t addrs = 0x3a0b464;
+  constexpr static std::size_t addrs = 0x39f5c7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

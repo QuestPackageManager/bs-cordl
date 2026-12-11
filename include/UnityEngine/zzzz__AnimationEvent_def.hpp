@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AnimationEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__AnimationEventSource_def.hpp"
 #include "UnityEngine/zzzz__AnimatorClipInfo_def.hpp"
 #include "UnityEngine/zzzz__AnimatorStateInfo_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(AnimationEvent)
@@ -133,7 +133,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Time(float_t value);
 
-  /// @brief Method .ctor, addr 0x6ec5fd8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ead250, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -151,7 +151,7 @@ public:
   AnimationEvent(AnimationEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20928 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20926 };
 
   /// @brief Field m_Time, offset: 0x10, size: 0x4, def value: None
   float_t ___m_Time;

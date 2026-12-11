@@ -26,7 +26,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::*)()>(
     &::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::MoveNext)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x72867a0;
+  constexpr static std::size_t addrs = 0x726da24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -40,7 +40,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::*)()>(
     &::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::Reset)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x7286820;
+  constexpr static std::size_t addrs = 0x726daa4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -54,7 +54,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::ValueTuple_3<::UnityEngine::Ray, ::UnityW<::UnityEngine::Camera>, bool> (
     ::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::*)()>(&::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::get_Current)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x728682c;
+  constexpr static std::size_t addrs = 0x726dab0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -68,7 +68,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::*)()>(
     &::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::System_Collections_IEnumerator_get_Current)> {
   constexpr static std::size_t size = 0x9c;
-  constexpr static std::size_t addrs = 0x7286898;
+  constexpr static std::size_t addrs = 0x726db1c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -82,7 +82,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::Generic::IEnumerator_1<::System::ValueTuple_3<::UnityEngine::Ray, ::UnityW<::UnityEngine::Camera>, bool>>* (
     ::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::*)()>(&::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::GetEnumerator)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x7286934;
+  constexpr static std::size_t addrs = 0x726dbb8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -96,7 +96,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::IEnumerator* (::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::*)()>(
     &::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::System_Collections_IEnumerable_GetEnumerator)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x7286938;
+  constexpr static std::size_t addrs = 0x726dbbc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -111,7 +111,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator* (*)(::ArrayW<::UnityEngine::Camera*>, int32_t, ::UnityEngine::Vector2, ::System::Nullable_1<int32_t>)>(
         &::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::GetPooled)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x7286468;
+  constexpr static std::size_t addrs = 0x726d6ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator*>(),
@@ -128,7 +128,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::*)()>(
     &::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::Dispose)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x728693c;
+  constexpr static std::size_t addrs = 0x726dbc0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -142,7 +142,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::*)()>(
     &::UnityEngine::UIElements::CameraScreenRaycaster_CameraRayEnumerator::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x72869bc;
+  constexpr static std::size_t addrs = 0x726dc40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -352,7 +352,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::CameraScreenRaycaster___c::*)()>(&::UnityEngine::UIElements::CameraScreenRaycaster___c::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x7286a1c;
+  constexpr static std::size_t addrs = 0x726dca0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::CameraScreenRaycaster___c*>(), { ".ctor", {}, {} })));
@@ -365,7 +365,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::UIElements::CameraScreenRaycaster___c::*)(::UnityEngine::Camera*, ::UnityEngine::Camera*)>(
     &::UnityEngine::UIElements::CameraScreenRaycaster___c::_Update_b__3_0)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x7286a20;
+  constexpr static std::size_t addrs = 0x726dca4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -408,7 +408,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::CameraScreenRaycaster::*)()>(&::UnityEngine::UIElements::CameraScreenRaycaster::Update)> {
   constexpr static std::size_t size = 0x104;
-  constexpr static std::size_t addrs = 0x7286268;
+  constexpr static std::size_t addrs = 0x726d4ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -422,7 +422,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::Generic::IEnumerable_1<::System::ValueTuple_3<::UnityEngine::Ray, ::UnityW<::UnityEngine::Camera>, bool>>* (
     ::UnityEngine::UIElements::CameraScreenRaycaster::*)(::UnityEngine::Vector2, int32_t, ::System::Nullable_1<int32_t>)>(&::UnityEngine::UIElements::CameraScreenRaycaster::MakeRay)> {
   constexpr static std::size_t size = 0xfc;
-  constexpr static std::size_t addrs = 0x728636c;
+  constexpr static std::size_t addrs = 0x726d5f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -436,7 +436,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::Camera*, int32_t, ::System::Nullable_1<int32_t>)>(&::UnityEngine::UIElements::CameraScreenRaycaster::IsValid)> {
   constexpr static std::size_t size = 0xec;
-  constexpr static std::size_t addrs = 0x7286514;
+  constexpr static std::size_t addrs = 0x726d798;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -451,7 +451,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::Camera*, ::UnityEngine::Vector2, ::by_ref<::UnityEngine::Ray>)>(
     &::UnityEngine::UIElements::CameraScreenRaycaster::MakeRay)> {
   constexpr static std::size_t size = 0x1a0;
-  constexpr static std::size_t addrs = 0x7286600;
+  constexpr static std::size_t addrs = 0x726d884;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -466,7 +466,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::CameraScreenRaycaster::*)()>(&::UnityEngine::UIElements::CameraScreenRaycaster::_ctor)> {
   constexpr static std::size_t size = 0xd0;
-  constexpr static std::size_t addrs = 0x72839ac;
+  constexpr static std::size_t addrs = 0x726ac30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::CameraScreenRaycaster*>(), { ".ctor", {}, {} })));

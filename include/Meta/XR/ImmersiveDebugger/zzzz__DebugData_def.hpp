@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/DebugData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DebugData)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -43,7 +43,7 @@ public:
 
   constexpr void __cordl_internal_set_DebugTypes(::System::Collections::Generic::List_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x5e96708, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e7d974, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW assemblyName, ::System::Collections::Generic::List_1<::StringW>* types);
 
 protected:
@@ -61,7 +61,7 @@ public:
   DebugData(DebugData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18908 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18906 };
 
   /// [SerializeField]
   /// @brief Field AssemblyName, offset: 0x10, size: 0x8, def value: None

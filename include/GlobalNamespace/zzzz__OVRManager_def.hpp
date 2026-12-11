@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRPlugin_def.hpp"
@@ -11,7 +11,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__LayerMask_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -391,7 +391,7 @@ public:
   static ::GlobalNamespace::OVRManager_XrApi const VRAPI;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7353 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7351 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -450,7 +450,7 @@ public:
   static ::GlobalNamespace::OVRManager_TrackingOrigin const Stage;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7354 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7352 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -509,7 +509,7 @@ public:
   static ::GlobalNamespace::OVRManager_EyeTextureFormat const R16G16B16A16_FP;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7355 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7353 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -576,7 +576,7 @@ public:
   static ::GlobalNamespace::OVRManager_FoveatedRenderingLevel const Off;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7356 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7354 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -644,7 +644,7 @@ public:
   static ::GlobalNamespace::OVRManager_FixedFoveatedRenderingLevel const Off;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7357 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7355 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -712,7 +712,7 @@ public:
   static ::GlobalNamespace::OVRManager_TiledMultiResLevel const Off;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7358 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7356 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -887,7 +887,7 @@ public:
   static ::GlobalNamespace::OVRManager_SystemHeadsetType const Rift_S;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7359 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7357 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -942,7 +942,7 @@ public:
   static ::GlobalNamespace::OVRManager_SystemHeadsetTheme const Light;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7360 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7358 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1001,7 +1001,7 @@ public:
   static ::GlobalNamespace::OVRManager_XRDevice const Unknown;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7361 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7359 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1084,7 +1084,7 @@ public:
   static ::GlobalNamespace::OVRManager_ColorSpace const Unmanaged;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7362 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7360 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1147,7 +1147,7 @@ public:
   static ::GlobalNamespace::OVRManager_ProcessorPerformanceLevel const SustainedLow;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7363 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7361 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1206,7 +1206,7 @@ public:
   static ::GlobalNamespace::OVRManager_ControllerDrivenHandPosesType const None;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7364 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7362 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1237,7 +1237,7 @@ public:
   OVRManager_EventListener(OVRManager_EventListener const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7365 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7363 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -1282,7 +1282,7 @@ public:
   static ::GlobalNamespace::OVRManager_CompositionMethod const External;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7366 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7364 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1342,7 +1342,7 @@ public:
   static ::GlobalNamespace::OVRManager_CameraDevice const ZEDCamera;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7367 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7365 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1402,7 +1402,7 @@ public:
   static ::GlobalNamespace::OVRManager_DepthQuality const Medium;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7368 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7366 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1462,7 +1462,7 @@ public:
   static ::GlobalNamespace::OVRManager_VirtualGreenScreenType const PlayArea;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7369 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7367 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1517,7 +1517,7 @@ public:
   static ::GlobalNamespace::OVRManager_MrcActivationMode const Disabled;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7370 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7368 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1576,7 +1576,7 @@ public:
   static ::GlobalNamespace::OVRManager_MrcCameraType const Normal;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7371 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7369 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1599,19 +1599,19 @@ namespace GlobalNamespace {
 class CORDL_TYPE OVRManager_InstantiateMrcCameraDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x62c926c, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x62b04d8, size 0x98, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::UnityEngine::GameObject* mainCameraGameObject, ::GlobalNamespace::OVRManager_MrcCameraType cameraType, ::System::AsyncCallback* callback,
                                              ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x62c9304, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x62b0570, size 0xc, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x62c9258, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x62b04c4, size 0x14, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> Invoke(::UnityEngine::GameObject* mainCameraGameObject, ::GlobalNamespace::OVRManager_MrcCameraType cameraType);
 
   static inline ::GlobalNamespace::OVRManager_InstantiateMrcCameraDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x62c91d8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62b0444, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -1629,7 +1629,7 @@ public:
   OVRManager_InstantiateMrcCameraDelegate(OVRManager_InstantiateMrcCameraDelegate const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7372 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7370 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -1684,7 +1684,7 @@ public:
   static ::GlobalNamespace::OVRManager_PassthroughInitializationState const Unspecified;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7373 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7371 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1744,19 +1744,19 @@ public:
 
   constexpr void __cordl_internal_set__SupportsPassthrough_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x62c8c78, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62afee4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(bool supportsPassthrough, bool supportsColorPassthrough, uint32_t maxColorLutResolution);
 
   /// [CompilerGenerated]
-  /// @brief Method get_MaxColorLutResolution, addr 0x62c9320, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MaxColorLutResolution, addr 0x62b058c, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_MaxColorLutResolution();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SupportsColorPassthrough, addr 0x62c9318, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SupportsColorPassthrough, addr 0x62b0584, size 0x8, virtual false, abstract: false, final false
   inline bool get_SupportsColorPassthrough();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SupportsPassthrough, addr 0x62c9310, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SupportsPassthrough, addr 0x62b057c, size 0x8, virtual false, abstract: false, final false
   inline bool get_SupportsPassthrough();
 
 protected:
@@ -1774,7 +1774,7 @@ public:
   OVRManager_PassthroughCapabilities(OVRManager_PassthroughCapabilities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7374 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7372 };
 
   /// [CompilerGenerated]
   /// @brief Field <SupportsPassthrough>k__BackingField, offset: 0x10, size: 0x1, def value: None
@@ -1865,7 +1865,7 @@ public:
   OVRManager_Observable_1(OVRManager_Observable_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7375 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7373 };
 
   /// @brief Field _value, offset: 0x10, size: 0x8, def value: None
   T ____value;
@@ -1896,16 +1896,16 @@ public:
 
   static inline ::GlobalNamespace::OVRManager___c* New_ctor();
 
-  /// @brief Method <FindMainCamera>b__479_0, addr 0x62c939c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method <FindMainCamera>b__479_0, addr 0x62b0608, size 0x8c, virtual false, abstract: false, final false
   inline int32_t _FindMainCamera_b__479_0(::UnityEngine::Camera* c0, ::UnityEngine::Camera* c1);
 
-  /// @brief Method <InitOVRManager>b__462_0, addr 0x62c9380, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <InitOVRManager>b__462_0, addr 0x62b05ec, size 0x1c, virtual false, abstract: false, final false
   inline ::StringW _InitOVRManager_b__462_0(float_t f);
 
-  /// @brief Method <.cctor>b__516_0, addr 0x62c9428, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__516_0, addr 0x62b0694, size 0x84, virtual false, abstract: false, final false
   inline void __cctor_b__516_0(::GlobalNamespace::OVRManager_PassthroughInitializationState newValue);
 
-  /// @brief Method .ctor, addr 0x62c937c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62b05e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::OVRManager___c* getStaticF___9();
@@ -1935,7 +1935,7 @@ public:
   OVRManager___c(OVRManager___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7376 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7374 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -2605,382 +2605,382 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::OVRMixedRealityCaptureConfiguration"
   constexpr operator ::GlobalNamespace::OVRMixedRealityCaptureConfiguration*() noexcept;
 
-  /// @brief Method Awake, addr 0x62c348c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x62aa6f8, size 0x70, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method CreateMixedRealityCaptureConfigurationFileFromCmd, addr 0x62c0aec, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method CreateMixedRealityCaptureConfigurationFileFromCmd, addr 0x62a7d58, size 0xa4, virtual false, abstract: false, final false
   static inline bool CreateMixedRealityCaptureConfigurationFileFromCmd();
 
-  /// @brief Method DeregisterEventListener, addr 0x62c0798, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method DeregisterEventListener, addr 0x62a7a04, size 0x64, virtual false, abstract: false, final false
   inline void DeregisterEventListener(::GlobalNamespace::OVRManager_EventListener* listener);
 
-  /// @brief Method FindMainCamera, addr 0x62bf98c, size 0x61c, virtual false, abstract: false, final false
+  /// @brief Method FindMainCamera, addr 0x62a6bf8, size 0x61c, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Camera> FindMainCamera();
 
-  /// @brief Method FixedUpdate, addr 0x62c80fc, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method FixedUpdate, addr 0x62af368, size 0x54, virtual false, abstract: false, final false
   inline void FixedUpdate();
 
-  /// @brief Method GetCurrentDisplaySubsystem, addr 0x62c3640, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentDisplaySubsystem, addr 0x62aa8ac, size 0x1ac, virtual false, abstract: false, final false
   static inline Il2CppObject* GetCurrentDisplaySubsystem();
 
-  /// @brief Method GetCurrentDisplaySubsystemDescriptor, addr 0x62c37ec, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentDisplaySubsystemDescriptor, addr 0x62aaa58, size 0x1ac, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::XRDisplaySubsystemDescriptor* GetCurrentDisplaySubsystemDescriptor();
 
-  /// @brief Method GetCurrentInputSubsystem, addr 0x62c03b0, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentInputSubsystem, addr 0x62a761c, size 0x1ac, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::XRInputSubsystem* GetCurrentInputSubsystem();
 
-  /// @brief Method GetDynamicFoveatedRenderingEnabled, addr 0x62b9580, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GetDynamicFoveatedRenderingEnabled, addr 0x62a07ec, size 0xa8, virtual false, abstract: false, final false
   static inline bool GetDynamicFoveatedRenderingEnabled();
 
-  /// @brief Method GetEyeTrackedFoveatedRenderingEnabled, addr 0x62b9768, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetEyeTrackedFoveatedRenderingEnabled, addr 0x62a09d4, size 0xa0, virtual false, abstract: false, final false
   static inline bool GetEyeTrackedFoveatedRenderingEnabled();
 
-  /// @brief Method GetEyeTrackedFoveatedRenderingSupported, addr 0x62b96c8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetEyeTrackedFoveatedRenderingSupported, addr 0x62a0934, size 0xa0, virtual false, abstract: false, final false
   static inline bool GetEyeTrackedFoveatedRenderingSupported();
 
-  /// @brief Method GetFixedFoveatedRenderingSupported, addr 0x62b91f8, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method GetFixedFoveatedRenderingSupported, addr 0x62a0464, size 0x118, virtual false, abstract: false, final false
   static inline bool GetFixedFoveatedRenderingSupported();
 
-  /// @brief Method GetFoveatedRenderingLevel, addr 0x62b9440, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetFoveatedRenderingLevel, addr 0x62a06ac, size 0xa0, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRManager_FoveatedRenderingLevel GetFoveatedRenderingLevel();
 
-  /// @brief Method GetOpenVRControllerOffset, addr 0x62bf4f8, size 0x244, virtual false, abstract: false, final false
+  /// @brief Method GetOpenVRControllerOffset, addr 0x62a6764, size 0x244, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRPose GetOpenVRControllerOffset(::UnityEngine::XR::XRNode hand);
 
-  /// @brief Method GetPassthroughCapabilities, addr 0x62c8b28, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method GetPassthroughCapabilities, addr 0x62afd94, size 0x150, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRManager_PassthroughCapabilities* GetPassthroughCapabilities();
 
-  /// @brief Method GetSpaceWarp, addr 0x62c0064, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetSpaceWarp, addr 0x62a72d0, size 0x5c, virtual false, abstract: false, final false
   static inline bool GetSpaceWarp();
 
-  /// @brief Method GetSystemHeadsetTheme, addr 0x62bf064, size 0x2c0, virtual false, abstract: false, final false
+  /// @brief Method GetSystemHeadsetTheme, addr 0x62a62d0, size 0x2c0, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRManager_SystemHeadsetTheme GetSystemHeadsetTheme();
 
-  /// @brief Method HasInsightPassthroughInitFailed, addr 0x62c8d0c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method HasInsightPassthroughInitFailed, addr 0x62aff78, size 0x84, virtual false, abstract: false, final false
   static inline bool HasInsightPassthroughInitFailed();
 
-  /// @brief Method InitOVRManager, addr 0x62c0d50, size 0x195c, virtual false, abstract: false, final false
+  /// @brief Method InitOVRManager, addr 0x62a7fbc, size 0x195c, virtual false, abstract: false, final false
   inline void InitOVRManager();
 
-  /// @brief Method InitPermissionRequest, addr 0x62c2f34, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method InitPermissionRequest, addr 0x62aa1a0, size 0x158, virtual false, abstract: false, final false
   inline void InitPermissionRequest();
 
-  /// @brief Method Initialize, addr 0x62c2c70, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x62a9edc, size 0x2c4, virtual false, abstract: false, final false
   inline void Initialize();
 
-  /// @brief Method InitializeBoundary, addr 0x62c33a4, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method InitializeBoundary, addr 0x62aa610, size 0xe8, virtual false, abstract: false, final false
   inline void InitializeBoundary();
 
-  /// @brief Method InitializeInsightPassthrough, addr 0x62c308c, size 0x2a0, virtual false, abstract: false, final false
+  /// @brief Method InitializeInsightPassthrough, addr 0x62aa2f8, size 0x2a0, virtual false, abstract: false, final false
   static inline bool InitializeInsightPassthrough();
 
   /// [Obsolete("Deprecated. Use Dynamic Render Scaling instead.", false)]
-  /// @brief Method IsAdaptiveResSupportedByEngine, addr 0x62bd97c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsAdaptiveResSupportedByEngine, addr 0x62a4be8, size 0x8, virtual false, abstract: false, final false
   static inline bool IsAdaptiveResSupportedByEngine();
 
-  /// @brief Method IsInsightPassthroughInitPending, addr 0x62c8d90, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method IsInsightPassthroughInitPending, addr 0x62afffc, size 0x84, virtual false, abstract: false, final false
   static inline bool IsInsightPassthroughInitPending();
 
-  /// @brief Method IsInsightPassthroughInitialized, addr 0x62c8c88, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method IsInsightPassthroughInitialized, addr 0x62afef4, size 0x84, virtual false, abstract: false, final false
   static inline bool IsInsightPassthroughInitialized();
 
-  /// @brief Method IsInsightPassthroughSupported, addr 0x62c8ad4, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method IsInsightPassthroughSupported, addr 0x62afd40, size 0x54, virtual false, abstract: false, final false
   static inline bool IsInsightPassthroughSupported();
 
-  /// @brief Method IsMultimodalHandsControllersSupported, addr 0x62c8a80, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method IsMultimodalHandsControllersSupported, addr 0x62afcec, size 0x54, virtual false, abstract: false, final false
   static inline bool IsMultimodalHandsControllersSupported();
 
-  /// @brief Method IsOpenXRLoaderActive, addr 0x62b9310, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method IsOpenXRLoaderActive, addr 0x62a057c, size 0x130, virtual false, abstract: false, final false
   static inline bool IsOpenXRLoaderActive();
 
-  /// @brief Method IsPassthroughRecommended, addr 0x62c8e14, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method IsPassthroughRecommended, addr 0x62b0080, size 0x70, virtual false, abstract: false, final false
   static inline bool IsPassthroughRecommended();
 
-  /// @brief Method IsUnityAlphaOrBetaVersion, addr 0x62c0c34, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method IsUnityAlphaOrBetaVersion, addr 0x62a7ea0, size 0xb8, virtual false, abstract: false, final false
   static inline bool IsUnityAlphaOrBetaVersion();
 
-  /// @brief Method LateUpdate, addr 0x62c7d98, size 0x364, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x62af004, size 0x364, virtual false, abstract: false, final false
   inline void LateUpdate();
 
-  /// @brief Method LoadMixedRealityCaptureConfigurationFileFromCmd, addr 0x62c0b90, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method LoadMixedRealityCaptureConfigurationFileFromCmd, addr 0x62a7dfc, size 0xa4, virtual false, abstract: false, final false
   static inline bool LoadMixedRealityCaptureConfigurationFileFromCmd();
 
-  /// @brief Method MixedRealityEnabledFromCmd, addr 0x62c0900, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method MixedRealityEnabledFromCmd, addr 0x62a7b6c, size 0xa4, virtual false, abstract: false, final false
   static inline bool MixedRealityEnabledFromCmd();
 
   static inline ::GlobalNamespace::OVRManager* New_ctor();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_capturingCameraDevice, addr 0x62bdccc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_capturingCameraDevice, addr 0x62a4f38, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::OVRManager_CameraDevice OVRMixedRealityCaptureConfiguration_get_capturingCameraDevice();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_chromaKeyColor, addr 0x62bdd2c, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_chromaKeyColor, addr 0x62a4f98, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::Color OVRMixedRealityCaptureConfiguration_get_chromaKeyColor();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_chromaKeySimilarity, addr 0x62bdd44, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_chromaKeySimilarity, addr 0x62a4fb0, size 0x8, virtual true, abstract: false, final true
   inline float_t OVRMixedRealityCaptureConfiguration_get_chromaKeySimilarity();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_chromaKeySmoothRange, addr 0x62bdd54, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_chromaKeySmoothRange, addr 0x62a4fc0, size 0x8, virtual true, abstract: false, final true
   inline float_t OVRMixedRealityCaptureConfiguration_get_chromaKeySmoothRange();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_chromaKeySpillRange, addr 0x62bdd64, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_chromaKeySpillRange, addr 0x62a4fd0, size 0x8, virtual true, abstract: false, final true
   inline float_t OVRMixedRealityCaptureConfiguration_get_chromaKeySpillRange();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_compositionMethod, addr 0x62bdc8c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_compositionMethod, addr 0x62a4ef8, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::OVRManager_CompositionMethod OVRMixedRealityCaptureConfiguration_get_compositionMethod();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_depthQuality, addr 0x62bdd84, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_depthQuality, addr 0x62a4ff0, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::OVRManager_DepthQuality OVRMixedRealityCaptureConfiguration_get_depthQuality();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_dynamicCullingMask, addr 0x62bdc7c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_dynamicCullingMask, addr 0x62a4ee8, size 0x8, virtual true, abstract: false, final true
   inline bool OVRMixedRealityCaptureConfiguration_get_dynamicCullingMask();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_dynamicLightingDepthVariationClampingValue, addr 0x62bdda4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_dynamicLightingDepthVariationClampingValue, addr 0x62a5010, size 0x8, virtual true, abstract: false, final true
   inline float_t OVRMixedRealityCaptureConfiguration_get_dynamicLightingDepthVariationClampingValue();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_dynamicLightingSmoothFactor, addr 0x62bdd94, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_dynamicLightingSmoothFactor, addr 0x62a5000, size 0x8, virtual true, abstract: false, final true
   inline float_t OVRMixedRealityCaptureConfiguration_get_dynamicLightingSmoothFactor();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_enableMixedReality, addr 0x62bdc4c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_enableMixedReality, addr 0x62a4eb8, size 0x8, virtual true, abstract: false, final true
   inline bool OVRMixedRealityCaptureConfiguration_get_enableMixedReality();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_externalCompositionBackdropColorQuest, addr 0x62bdcb4, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_externalCompositionBackdropColorQuest, addr 0x62a4f20, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::Color OVRMixedRealityCaptureConfiguration_get_externalCompositionBackdropColorQuest();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_externalCompositionBackdropColorRift, addr 0x62bdc9c, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_externalCompositionBackdropColorRift, addr 0x62a4f08, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::Color OVRMixedRealityCaptureConfiguration_get_externalCompositionBackdropColorRift();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_extraHiddenLayers, addr 0x62bdc5c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_extraHiddenLayers, addr 0x62a4ec8, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::LayerMask OVRMixedRealityCaptureConfiguration_get_extraHiddenLayers();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_extraVisibleLayers, addr 0x62bdc6c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_extraVisibleLayers, addr 0x62a4ed8, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::LayerMask OVRMixedRealityCaptureConfiguration_get_extraVisibleLayers();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_flipCameraFrameHorizontally, addr 0x62bdcdc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_flipCameraFrameHorizontally, addr 0x62a4f48, size 0x8, virtual true, abstract: false, final true
   inline bool OVRMixedRealityCaptureConfiguration_get_flipCameraFrameHorizontally();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_flipCameraFrameVertically, addr 0x62bdcec, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_flipCameraFrameVertically, addr 0x62a4f58, size 0x8, virtual true, abstract: false, final true
   inline bool OVRMixedRealityCaptureConfiguration_get_flipCameraFrameVertically();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_handPoseStateLatency, addr 0x62bdcfc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_handPoseStateLatency, addr 0x62a4f68, size 0x8, virtual true, abstract: false, final true
   inline float_t OVRMixedRealityCaptureConfiguration_get_handPoseStateLatency();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_instantiateMixedRealityCameraGameObject, addr 0x62bde14, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_instantiateMixedRealityCameraGameObject, addr 0x62a5080, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::OVRManager_InstantiateMrcCameraDelegate* OVRMixedRealityCaptureConfiguration_get_instantiateMixedRealityCameraGameObject();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_mrcActivationMode, addr 0x62bde04, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_mrcActivationMode, addr 0x62a5070, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::OVRManager_MrcActivationMode OVRMixedRealityCaptureConfiguration_get_mrcActivationMode();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_sandwichCompositionBufferedFrames, addr 0x62bdd1c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_sandwichCompositionBufferedFrames, addr 0x62a4f88, size 0x8, virtual true, abstract: false, final true
   inline int32_t OVRMixedRealityCaptureConfiguration_get_sandwichCompositionBufferedFrames();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_sandwichCompositionRenderLatency, addr 0x62bdd0c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_sandwichCompositionRenderLatency, addr 0x62a4f78, size 0x8, virtual true, abstract: false, final true
   inline float_t OVRMixedRealityCaptureConfiguration_get_sandwichCompositionRenderLatency();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_useDynamicLighting, addr 0x62bdd74, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_useDynamicLighting, addr 0x62a4fe0, size 0x8, virtual true, abstract: false, final true
   inline bool OVRMixedRealityCaptureConfiguration_get_useDynamicLighting();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenApplyDepthCulling, addr 0x62bdde4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenApplyDepthCulling, addr 0x62a5050, size 0x8, virtual true, abstract: false, final true
   inline bool OVRMixedRealityCaptureConfiguration_get_virtualGreenScreenApplyDepthCulling();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenBottomY, addr 0x62bddd4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenBottomY, addr 0x62a5040, size 0x8, virtual true, abstract: false, final true
   inline float_t OVRMixedRealityCaptureConfiguration_get_virtualGreenScreenBottomY();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenDepthTolerance, addr 0x62bddf4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenDepthTolerance, addr 0x62a5060, size 0x8, virtual true, abstract: false, final true
   inline float_t OVRMixedRealityCaptureConfiguration_get_virtualGreenScreenDepthTolerance();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenTopY, addr 0x62bddc4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenTopY, addr 0x62a5030, size 0x8, virtual true, abstract: false, final true
   inline float_t OVRMixedRealityCaptureConfiguration_get_virtualGreenScreenTopY();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenType, addr 0x62bddb4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenType, addr 0x62a5020, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::OVRManager_VirtualGreenScreenType OVRMixedRealityCaptureConfiguration_get_virtualGreenScreenType();
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_capturingCameraDevice, addr 0x62bdcd4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_capturingCameraDevice, addr 0x62a4f40, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_capturingCameraDevice(::GlobalNamespace::OVRManager_CameraDevice value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_chromaKeyColor, addr 0x62bdd38, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_chromaKeyColor, addr 0x62a4fa4, size 0xc, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_chromaKeyColor(::UnityEngine::Color value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_chromaKeySimilarity, addr 0x62bdd4c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_chromaKeySimilarity, addr 0x62a4fb8, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_chromaKeySimilarity(float_t value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_chromaKeySmoothRange, addr 0x62bdd5c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_chromaKeySmoothRange, addr 0x62a4fc8, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_chromaKeySmoothRange(float_t value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_chromaKeySpillRange, addr 0x62bdd6c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_chromaKeySpillRange, addr 0x62a4fd8, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_chromaKeySpillRange(float_t value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_compositionMethod, addr 0x62bdc94, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_compositionMethod, addr 0x62a4f00, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_compositionMethod(::GlobalNamespace::OVRManager_CompositionMethod value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_depthQuality, addr 0x62bdd8c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_depthQuality, addr 0x62a4ff8, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_depthQuality(::GlobalNamespace::OVRManager_DepthQuality value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_dynamicCullingMask, addr 0x62bdc84, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_dynamicCullingMask, addr 0x62a4ef0, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_dynamicCullingMask(bool value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_dynamicLightingDepthVariationClampingValue, addr 0x62bddac, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_dynamicLightingDepthVariationClampingValue, addr 0x62a5018, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_dynamicLightingDepthVariationClampingValue(float_t value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_dynamicLightingSmoothFactor, addr 0x62bdd9c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_dynamicLightingSmoothFactor, addr 0x62a5008, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_dynamicLightingSmoothFactor(float_t value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_enableMixedReality, addr 0x62bdc54, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_enableMixedReality, addr 0x62a4ec0, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_enableMixedReality(bool value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_externalCompositionBackdropColorQuest, addr 0x62bdcc0, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_externalCompositionBackdropColorQuest, addr 0x62a4f2c, size 0xc, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_externalCompositionBackdropColorQuest(::UnityEngine::Color value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_externalCompositionBackdropColorRift, addr 0x62bdca8, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_externalCompositionBackdropColorRift, addr 0x62a4f14, size 0xc, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_externalCompositionBackdropColorRift(::UnityEngine::Color value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_extraHiddenLayers, addr 0x62bdc64, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_extraHiddenLayers, addr 0x62a4ed0, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_extraHiddenLayers(::UnityEngine::LayerMask value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_extraVisibleLayers, addr 0x62bdc74, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_extraVisibleLayers, addr 0x62a4ee0, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_extraVisibleLayers(::UnityEngine::LayerMask value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_flipCameraFrameHorizontally, addr 0x62bdce4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_flipCameraFrameHorizontally, addr 0x62a4f50, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_flipCameraFrameHorizontally(bool value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_flipCameraFrameVertically, addr 0x62bdcf4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_flipCameraFrameVertically, addr 0x62a4f60, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_flipCameraFrameVertically(bool value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_handPoseStateLatency, addr 0x62bdd04, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_handPoseStateLatency, addr 0x62a4f70, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_handPoseStateLatency(float_t value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_instantiateMixedRealityCameraGameObject, addr 0x62bde1c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_instantiateMixedRealityCameraGameObject, addr 0x62a5088, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_instantiateMixedRealityCameraGameObject(::GlobalNamespace::OVRManager_InstantiateMrcCameraDelegate* value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_mrcActivationMode, addr 0x62bde0c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_mrcActivationMode, addr 0x62a5078, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_mrcActivationMode(::GlobalNamespace::OVRManager_MrcActivationMode value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_sandwichCompositionBufferedFrames, addr 0x62bdd24, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_sandwichCompositionBufferedFrames, addr 0x62a4f90, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_sandwichCompositionBufferedFrames(int32_t value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_sandwichCompositionRenderLatency, addr 0x62bdd14, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_sandwichCompositionRenderLatency, addr 0x62a4f80, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_sandwichCompositionRenderLatency(float_t value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_useDynamicLighting, addr 0x62bdd7c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_useDynamicLighting, addr 0x62a4fe8, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_useDynamicLighting(bool value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenApplyDepthCulling, addr 0x62bddec, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenApplyDepthCulling, addr 0x62a5058, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_virtualGreenScreenApplyDepthCulling(bool value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenBottomY, addr 0x62bdddc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenBottomY, addr 0x62a5048, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_virtualGreenScreenBottomY(float_t value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenDepthTolerance, addr 0x62bddfc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenDepthTolerance, addr 0x62a5068, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_virtualGreenScreenDepthTolerance(float_t value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenTopY, addr 0x62bddcc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenTopY, addr 0x62a5038, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_virtualGreenScreenTopY(float_t value);
 
-  /// @brief Method OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenType, addr 0x62bddbc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenType, addr 0x62a5028, size 0x8, virtual true, abstract: false, final true
   inline void OVRMixedRealityCaptureConfiguration_set_virtualGreenScreenType(::GlobalNamespace::OVRManager_VirtualGreenScreenType value);
 
-  /// @brief Method OnApplicationFocus, addr 0x62c8294, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method OnApplicationFocus, addr 0x62af500, size 0x9c, virtual false, abstract: false, final false
   inline void OnApplicationFocus(bool focus);
 
-  /// @brief Method OnApplicationPause, addr 0x62c81f8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method OnApplicationPause, addr 0x62af464, size 0x9c, virtual false, abstract: false, final false
   inline void OnApplicationPause(bool pause);
 
-  /// @brief Method OnApplicationQuit, addr 0x62c8330, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method OnApplicationQuit, addr 0x62af59c, size 0x70, virtual false, abstract: false, final false
   inline void OnApplicationQuit();
 
-  /// @brief Method OnDestroy, addr 0x62c8150, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x62af3bc, size 0xa8, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnDisable, addr 0x62c7ce4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x62aef50, size 0xb4, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnPermissionGranted, addr 0x62be9d4, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method OnPermissionGranted, addr 0x62a5c40, size 0xd8, virtual false, abstract: false, final false
   static inline void OnPermissionGranted(::StringW permissionId);
 
-  /// @brief Method PassthroughInitializedOrPending, addr 0x62c8a70, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method PassthroughInitializedOrPending, addr 0x62afcdc, size 0x10, virtual false, abstract: false, final false
   static inline bool PassthroughInitializedOrPending(::GlobalNamespace::OVRManager_PassthroughInitializationState state);
 
   /// [Obsolete("Deprecated. This function will not be supported in OpenXR", false)]
-  /// @brief Method PlatformUIConfirmQuit, addr 0x62c83f0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method PlatformUIConfirmQuit, addr 0x62af65c, size 0x94, virtual false, abstract: false, final false
   static inline void PlatformUIConfirmQuit();
 
-  /// @brief Method PrepareCameraForSpaceWarp, addr 0x62bffa8, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method PrepareCameraForSpaceWarp, addr 0x62a7214, size 0xbc, virtual false, abstract: false, final false
   static inline void PrepareCameraForSpaceWarp(::UnityEngine::Camera* camera);
 
-  /// @brief Method RegisterEventListener, addr 0x62c0728, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method RegisterEventListener, addr 0x62a7994, size 0x70, virtual false, abstract: false, final false
   inline void RegisterEventListener(::GlobalNamespace::OVRManager_EventListener* listener);
 
-  /// @brief Method Reset, addr 0x62c0cec, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x62a7f58, size 0x64, virtual false, abstract: false, final false
   inline void Reset();
 
   /// [Obsolete("Deprecated. This function will not be supported in OpenXR", false)]
-  /// @brief Method ReturnToLauncher, addr 0x62c83a0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method ReturnToLauncher, addr 0x62af60c, size 0x50, virtual false, abstract: false, final false
   inline void ReturnToLauncher();
 
-  /// @brief Method SetAppSpacePosition, addr 0x62b995c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method SetAppSpacePosition, addr 0x62a0bc8, size 0xdc, virtual false, abstract: false, final false
   static inline void SetAppSpacePosition(float_t x, float_t y, float_t z);
 
-  /// @brief Method SetAppSpaceRotation, addr 0x62b9a38, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method SetAppSpaceRotation, addr 0x62a0ca4, size 0xe4, virtual false, abstract: false, final false
   static inline void SetAppSpaceRotation(float_t x, float_t y, float_t z, float_t w);
 
-  /// @brief Method SetColorScaleAndOffset, addr 0x62bf324, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method SetColorScaleAndOffset, addr 0x62a6590, size 0xb8, virtual false, abstract: false, final false
   static inline void SetColorScaleAndOffset(::UnityEngine::Vector4 colorScale, ::UnityEngine::Vector4 colorOffset, bool applyToAllLayers);
 
-  /// @brief Method SetColorScaleAndOffset_Internal, addr 0x62b9b1c, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method SetColorScaleAndOffset_Internal, addr 0x62a0d88, size 0x10c, virtual false, abstract: false, final false
   static inline bool SetColorScaleAndOffset_Internal(::UnityEngine::Vector4 colorScale, ::UnityEngine::Vector4 colorOffset, bool applyToAllLayers);
 
-  /// @brief Method SetCurrentXRDevice, addr 0x62c34fc, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method SetCurrentXRDevice, addr 0x62aa768, size 0x144, virtual false, abstract: false, final false
   inline void SetCurrentXRDevice();
 
-  /// @brief Method SetDynamicFoveatedRenderingEnabled, addr 0x62b9628, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method SetDynamicFoveatedRenderingEnabled, addr 0x62a0894, size 0xa0, virtual false, abstract: false, final false
   static inline void SetDynamicFoveatedRenderingEnabled(bool enabled);
 
-  /// @brief Method SetEyeTrackedFoveatedRenderingEnabled, addr 0x62b9808, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method SetEyeTrackedFoveatedRenderingEnabled, addr 0x62a0a74, size 0xa0, virtual false, abstract: false, final false
   static inline void SetEyeTrackedFoveatedRenderingEnabled(bool enabled);
 
-  /// @brief Method SetFoveatedRenderingLevel, addr 0x62b94e0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method SetFoveatedRenderingLevel, addr 0x62a074c, size 0xa0, virtual false, abstract: false, final false
   static inline void SetFoveatedRenderingLevel(::GlobalNamespace::OVRManager_FoveatedRenderingLevel level);
 
-  /// @brief Method SetOpenVRLocalPose, addr 0x62bf3dc, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method SetOpenVRLocalPose, addr 0x62a6648, size 0x11c, virtual false, abstract: false, final false
   static inline void SetOpenVRLocalPose(::UnityEngine::Vector3 leftPos, ::UnityEngine::Vector3 rightPos, ::UnityEngine::Quaternion leftRot, ::UnityEngine::Quaternion rightRot);
 
-  /// @brief Method SetSpaceWarp, addr 0x62bf73c, size 0x250, virtual false, abstract: false, final false
+  /// @brief Method SetSpaceWarp, addr 0x62a69a8, size 0x250, virtual false, abstract: false, final false
   static inline void SetSpaceWarp(bool enabled);
 
-  /// @brief Method SetSpaceWarp_Internal, addr 0x62b98a8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method SetSpaceWarp_Internal, addr 0x62a0b14, size 0xb4, virtual false, abstract: false, final false
   static inline void SetSpaceWarp_Internal(bool enabled);
 
-  /// @brief Method ShutdownInsightPassthrough, addr 0x62c5f6c, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method ShutdownInsightPassthrough, addr 0x62ad1d8, size 0x1c0, virtual false, abstract: false, final false
   static inline void ShutdownInsightPassthrough();
 
-  /// @brief Method StaticInitializeMixedRealityCapture, addr 0x62c26ac, size 0x5c4, virtual false, abstract: false, final false
+  /// @brief Method StaticInitializeMixedRealityCapture, addr 0x62a9918, size 0x5c4, virtual false, abstract: false, final false
   static inline void StaticInitializeMixedRealityCapture(::GlobalNamespace::OVRMixedRealityCaptureConfiguration* configuration);
 
-  /// @brief Method StaticShutdownMixedRealityCapture, addr 0x62c5e58, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method StaticShutdownMixedRealityCapture, addr 0x62ad0c4, size 0x114, virtual false, abstract: false, final false
   static inline void StaticShutdownMixedRealityCapture(::GlobalNamespace::OVRMixedRealityCaptureConfiguration* configuration);
 
-  /// @brief Method StaticUpdateMixedRealityCapture, addr 0x62c73cc, size 0x4ec, virtual false, abstract: false, final false
+  /// @brief Method StaticUpdateMixedRealityCapture, addr 0x62ae638, size 0x4ec, virtual false, abstract: false, final false
   static inline void StaticUpdateMixedRealityCapture(::GlobalNamespace::OVRMixedRealityCaptureConfiguration* configuration, ::UnityEngine::GameObject* gameObject,
                                                      ::GlobalNamespace::OVRManager_TrackingOrigin trackingOrigin);
 
-  /// @brief Method Update, addr 0x62c3998, size 0x24c0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x62aac04, size 0x24c0, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateBoundary, addr 0x62c7b7c, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method UpdateBoundary, addr 0x62aede8, size 0x168, virtual false, abstract: false, final false
   inline void UpdateBoundary();
 
-  /// @brief Method UpdateDynamicResolutionVersion, addr 0x62c332c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method UpdateDynamicResolutionVersion, addr 0x62aa598, size 0x78, virtual false, abstract: false, final false
   inline void UpdateDynamicResolutionVersion();
 
-  /// @brief Method UpdateHMDEvents, addr 0x62c612c, size 0x12a0, virtual false, abstract: false, final false
+  /// @brief Method UpdateHMDEvents, addr 0x62ad398, size 0x12a0, virtual false, abstract: false, final false
   inline void UpdateHMDEvents();
 
-  /// @brief Method UpdateInsightPassthrough, addr 0x62c78b8, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method UpdateInsightPassthrough, addr 0x62aeb24, size 0x2c4, virtual false, abstract: false, final false
   static inline void UpdateInsightPassthrough(bool shouldBeEnabled);
 
-  /// @brief Method UseDirectCompositionFromCmd, addr 0x62c09a4, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method UseDirectCompositionFromCmd, addr 0x62a7c10, size 0xa4, virtual false, abstract: false, final false
   static inline bool UseDirectCompositionFromCmd();
 
-  /// @brief Method UseExternalCompositionFromCmd, addr 0x62c0a48, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method UseExternalCompositionFromCmd, addr 0x62a7cb4, size 0xa4, virtual false, abstract: false, final false
   static inline bool UseExternalCompositionFromCmd();
 
   constexpr bool const& __cordl_internal_get_AllowRecenter() const;
@@ -3415,107 +3415,107 @@ public:
 
   constexpr void __cordl_internal_set_wideMotionModeHandPosesEnabled(bool value);
 
-  /// @brief Method .ctor, addr 0x62c8e84, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62b00f0, size 0x120, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_AudioInChanged, addr 0x62bb1b8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_AudioInChanged, addr 0x62a2424, size 0xf0, virtual false, abstract: false, final false
   static inline void add_AudioInChanged(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_AudioOutChanged, addr 0x62bafd8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_AudioOutChanged, addr 0x62a2244, size 0xf0, virtual false, abstract: false, final false
   static inline void add_AudioOutChanged(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_BoundaryVisibilityChanged, addr 0x62bce08, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method add_BoundaryVisibilityChanged, addr 0x62a4074, size 0x108, virtual false, abstract: false, final false
   static inline void add_BoundaryVisibilityChanged(::System::Action_1<::GlobalNamespace::OVRPlugin_BoundaryVisibility>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_DisplayRefreshRateChanged, addr 0x62bb758, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method add_DisplayRefreshRateChanged, addr 0x62a29c4, size 0x108, virtual false, abstract: false, final false
   static inline void add_DisplayRefreshRateChanged(::System::Action_2<float_t, float_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_HMDAcquired, addr 0x62ba0d8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_HMDAcquired, addr 0x62a1344, size 0xf0, virtual false, abstract: false, final false
   static inline void add_HMDAcquired(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_HMDLost, addr 0x62ba2b8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_HMDLost, addr 0x62a1524, size 0xf0, virtual false, abstract: false, final false
   static inline void add_HMDLost(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_HMDMounted, addr 0x62ba498, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_HMDMounted, addr 0x62a1704, size 0xf0, virtual false, abstract: false, final false
   static inline void add_HMDMounted(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_HMDUnmounted, addr 0x62ba678, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_HMDUnmounted, addr 0x62a18e4, size 0xf0, virtual false, abstract: false, final false
   static inline void add_HMDUnmounted(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_HSWDismissed, addr 0x62bd018, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_HSWDismissed, addr 0x62a4284, size 0xf0, virtual false, abstract: false, final false
   static inline void add_HSWDismissed(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_InputFocusAcquired, addr 0x62bac18, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_InputFocusAcquired, addr 0x62a1e84, size 0xf0, virtual false, abstract: false, final false
   static inline void add_InputFocusAcquired(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_InputFocusLost, addr 0x62badf8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_InputFocusLost, addr 0x62a2064, size 0xf0, virtual false, abstract: false, final false
   static inline void add_InputFocusLost(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_PassthroughLayerResumed, addr 0x62bcbf8, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method add_PassthroughLayerResumed, addr 0x62a3e64, size 0x108, virtual false, abstract: false, final false
   static inline void add_PassthroughLayerResumed(::System::Action_1<int32_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_SceneCaptureComplete, addr 0x62bc9e8, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method add_SceneCaptureComplete, addr 0x62a3c54, size 0x108, virtual false, abstract: false, final false
   static inline void add_SceneCaptureComplete(::System::Action_2<uint64_t, bool>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_ShareSpacesComplete, addr 0x62bc5c8, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method add_ShareSpacesComplete, addr 0x62a3834, size 0x108, virtual false, abstract: false, final false
   static inline void add_ShareSpacesComplete(::System::Action_2<uint64_t, ::GlobalNamespace::OVRSpatialAnchor_OperationResult>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_SpaceEraseComplete, addr 0x62bc3b8, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method add_SpaceEraseComplete, addr 0x62a3624, size 0x108, virtual false, abstract: false, final false
   static inline void add_SpaceEraseComplete(::System::Action_4<uint64_t, bool, ::System::Guid, ::GlobalNamespace::OVRPlugin_SpaceStorageLocation>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_SpaceListSaveComplete, addr 0x62bc7d8, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method add_SpaceListSaveComplete, addr 0x62a3a44, size 0x108, virtual false, abstract: false, final false
   static inline void add_SpaceListSaveComplete(::System::Action_2<uint64_t, ::GlobalNamespace::OVRSpatialAnchor_OperationResult>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_SpaceQueryComplete, addr 0x62bbf98, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method add_SpaceQueryComplete, addr 0x62a3204, size 0x108, virtual false, abstract: false, final false
   static inline void add_SpaceQueryComplete(::System::Action_2<uint64_t, bool>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_SpaceQueryResults, addr 0x62bbd88, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method add_SpaceQueryResults, addr 0x62a2ff4, size 0x108, virtual false, abstract: false, final false
   static inline void add_SpaceQueryResults(::System::Action_1<uint64_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_SpaceSaveComplete, addr 0x62bc1a8, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method add_SpaceSaveComplete, addr 0x62a3414, size 0x108, virtual false, abstract: false, final false
   static inline void add_SpaceSaveComplete(::System::Action_4<uint64_t, ::GlobalNamespace::OVRSpace, bool, ::System::Guid>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_SpaceSetComponentStatusComplete, addr 0x62bbb78, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method add_SpaceSetComponentStatusComplete, addr 0x62a2de4, size 0x108, virtual false, abstract: false, final false
   static inline void add_SpaceSetComponentStatusComplete(::System::Action_6<uint64_t, bool, ::GlobalNamespace::OVRSpace, ::System::Guid, ::GlobalNamespace::OVRPlugin_SpaceComponentType, bool>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_SpatialAnchorCreateComplete, addr 0x62bb968, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method add_SpatialAnchorCreateComplete, addr 0x62a2bd4, size 0x108, virtual false, abstract: false, final false
   static inline void add_SpatialAnchorCreateComplete(::System::Action_4<uint64_t, bool, ::GlobalNamespace::OVRSpace, ::System::Guid>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_TrackingAcquired, addr 0x62bb398, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_TrackingAcquired, addr 0x62a2604, size 0xf0, virtual false, abstract: false, final false
   static inline void add_TrackingAcquired(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_TrackingLost, addr 0x62bb578, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_TrackingLost, addr 0x62a27e4, size 0xf0, virtual false, abstract: false, final false
   static inline void add_TrackingLost(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_VrFocusAcquired, addr 0x62ba858, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_VrFocusAcquired, addr 0x62a1ac4, size 0xf0, virtual false, abstract: false, final false
   static inline void add_VrFocusAcquired(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_VrFocusLost, addr 0x62baa38, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_VrFocusLost, addr 0x62a1ca4, size 0xf0, virtual false, abstract: false, final false
   static inline void add_VrFocusLost(::System::Action* value);
 
   static inline ::System::Action* getStaticF_AudioInChanged();
@@ -3672,280 +3672,280 @@ public:
 
   static inline bool getStaticF_wasPositionTracked();
 
-  /// @brief Method get_IsSimultaneousHandsAndControllersSupported, addr 0x62c055c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_IsSimultaneousHandsAndControllersSupported, addr 0x62a77c8, size 0x78, virtual false, abstract: false, final false
   inline bool get_IsSimultaneousHandsAndControllersSupported();
 
-  /// @brief Method get_audioInId, addr 0x62bd374, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_audioInId, addr 0x62a45e0, size 0x54, virtual false, abstract: false, final false
   static inline ::StringW get_audioInId();
 
-  /// @brief Method get_audioOutId, addr 0x62bd320, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_audioOutId, addr 0x62a458c, size 0x54, virtual false, abstract: false, final false
   static inline ::StringW get_audioOutId();
 
-  /// @brief Method get_batteryLevel, addr 0x62be05c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_batteryLevel, addr 0x62a52c8, size 0x94, virtual false, abstract: false, final false
   static inline float_t get_batteryLevel();
 
-  /// @brief Method get_batteryStatus, addr 0x62be184, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_batteryStatus, addr 0x62a53f0, size 0x94, virtual false, abstract: false, final false
   static inline int32_t get_batteryStatus();
 
-  /// @brief Method get_batteryTemperature, addr 0x62be0f0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_batteryTemperature, addr 0x62a535c, size 0x94, virtual false, abstract: false, final false
   static inline float_t get_batteryTemperature();
 
   /// [CompilerGenerated]
-  /// @brief Method get_boundary, addr 0x62b9e5c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_boundary, addr 0x62a10c8, size 0x5c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRBoundary* get_boundary();
 
-  /// @brief Method get_chromatic, addr 0x62bd560, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_chromatic, addr 0x62a47cc, size 0x94, virtual false, abstract: false, final false
   inline bool get_chromatic();
 
-  /// @brief Method get_colorGamut, addr 0x62bd83c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_colorGamut, addr 0x62a4aa8, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRManager_ColorSpace get_colorGamut();
 
-  /// @brief Method get_cpuLevel, addr 0x62be504, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_cpuLevel, addr 0x62a5770, size 0x94, virtual false, abstract: false, final false
   static inline int32_t get_cpuLevel();
 
   /// [CompilerGenerated]
-  /// @brief Method get_display, addr 0x62b9ce4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_display, addr 0x62a0f50, size 0x5c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRDisplay* get_display();
 
-  /// @brief Method get_enableDynamicResolution, addr 0x62bd904, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_enableDynamicResolution, addr 0x62a4b70, size 0x8, virtual false, abstract: false, final false
   inline bool get_enableDynamicResolution();
 
-  /// @brief Method get_eyeFovPremultipliedAlphaModeEnabled, addr 0x62bdb9c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_eyeFovPremultipliedAlphaModeEnabled, addr 0x62a4e08, size 0x54, virtual false, abstract: false, final false
   static inline bool get_eyeFovPremultipliedAlphaModeEnabled();
 
-  /// @brief Method get_eyeTextureFormat, addr 0x62be7f0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_eyeTextureFormat, addr 0x62a5a5c, size 0x54, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRManager_EyeTextureFormat get_eyeTextureFormat();
 
-  /// @brief Method get_eyeTrackedFoveatedRenderingEnabled, addr 0x62be8f0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_eyeTrackedFoveatedRenderingEnabled, addr 0x62a5b5c, size 0x50, virtual false, abstract: false, final false
   static inline bool get_eyeTrackedFoveatedRenderingEnabled();
 
-  /// @brief Method get_eyeTrackedFoveatedRenderingSupported, addr 0x62be8a0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_eyeTrackedFoveatedRenderingSupported, addr 0x62a5b0c, size 0x50, virtual false, abstract: false, final false
   static inline bool get_eyeTrackedFoveatedRenderingSupported();
 
-  /// @brief Method get_fixedFoveatedRenderingLevel, addr 0x62beba4, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_fixedFoveatedRenderingLevel, addr 0x62a5e10, size 0x54, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRManager_FixedFoveatedRenderingLevel get_fixedFoveatedRenderingLevel();
 
-  /// @brief Method get_fixedFoveatedRenderingSupported, addr 0x62beb54, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_fixedFoveatedRenderingSupported, addr 0x62a5dc0, size 0x50, virtual false, abstract: false, final false
   static inline bool get_fixedFoveatedRenderingSupported();
 
-  /// @brief Method get_foveatedRenderingLevel, addr 0x62beaac, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_foveatedRenderingLevel, addr 0x62a5d18, size 0x50, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRManager_FoveatedRenderingLevel get_foveatedRenderingLevel();
 
-  /// @brief Method get_gpuLevel, addr 0x62be630, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_gpuLevel, addr 0x62a589c, size 0x94, virtual false, abstract: false, final false
   static inline int32_t get_gpuLevel();
 
-  /// @brief Method get_gpuUtilLevel, addr 0x62bef04, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method get_gpuUtilLevel, addr 0x62a6170, size 0xbc, virtual false, abstract: false, final false
   static inline float_t get_gpuUtilLevel();
 
-  /// @brief Method get_gpuUtilSupported, addr 0x62beeb0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_gpuUtilSupported, addr 0x62a611c, size 0x54, virtual false, abstract: false, final false
   static inline bool get_gpuUtilSupported();
 
-  /// @brief Method get_hasInputFocus, addr 0x62bd50c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_hasInputFocus, addr 0x62a4778, size 0x54, virtual false, abstract: false, final false
   static inline bool get_hasInputFocus();
 
-  /// @brief Method get_hasVrFocus, addr 0x62bd3c8, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method get_hasVrFocus, addr 0x62a4634, size 0xd8, virtual false, abstract: false, final false
   static inline bool get_hasVrFocus();
 
-  /// @brief Method get_headPoseRelativeOffsetRotation, addr 0x62bd984, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_headPoseRelativeOffsetRotation, addr 0x62a4bf0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_headPoseRelativeOffsetRotation();
 
-  /// @brief Method get_headPoseRelativeOffsetTranslation, addr 0x62bda88, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_headPoseRelativeOffsetTranslation, addr 0x62a4cf4, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_headPoseRelativeOffsetTranslation();
 
   /// [CompilerGenerated]
-  /// @brief Method get_instance, addr 0x62b9c28, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_instance, addr 0x62a0e94, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityW<::GlobalNamespace::OVRManager> get_instance();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isBoundaryVisibilitySuppressed, addr 0x62bde24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isBoundaryVisibilitySuppressed, addr 0x62a5090, size 0x8, virtual false, abstract: false, final false
   inline bool get_isBoundaryVisibilitySuppressed();
 
-  /// @brief Method get_isHmdPresent, addr 0x62bd1f8, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method get_isHmdPresent, addr 0x62a4464, size 0x128, virtual false, abstract: false, final false
   static inline bool get_isHmdPresent();
 
-  /// @brief Method get_isPowerSavingActive, addr 0x62be75c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_isPowerSavingActive, addr 0x62a59c8, size 0x94, virtual false, abstract: false, final false
   static inline bool get_isPowerSavingActive();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isSupportedPlatform, addr 0x62c05d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isSupportedPlatform, addr 0x62a7840, size 0x8, virtual false, abstract: false, final false
   inline bool get_isSupportedPlatform();
 
-  /// @brief Method get_isUserPresent, addr 0x62c05e4, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method get_isUserPresent, addr 0x62a7850, size 0xd8, virtual false, abstract: false, final false
   inline bool get_isUserPresent();
 
-  /// @brief Method get_monoscopic, addr 0x62bd68c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_monoscopic, addr 0x62a48f8, size 0x98, virtual false, abstract: false, final false
   inline bool get_monoscopic();
 
-  /// @brief Method get_nativeColorGamut, addr 0x62bd8b0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_nativeColorGamut, addr 0x62a4b1c, size 0x54, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRManager_ColorSpace get_nativeColorGamut();
 
-  /// @brief Method get_pluginVersion, addr 0x62c0858, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_pluginVersion, addr 0x62a7ac4, size 0x54, virtual false, abstract: false, final false
   static inline ::System::Version* get_pluginVersion();
 
-  /// @brief Method get_profile, addr 0x62b9fd4, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method get_profile, addr 0x62a1240, size 0x104, virtual false, abstract: false, final false
   static inline ::UnityW<::GlobalNamespace::OVRProfile> get_profile();
 
   /// [CompilerGenerated]
-  /// @brief Method get_runtimeSettings, addr 0x62b9f18, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_runtimeSettings, addr 0x62a1184, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityW<::GlobalNamespace::OVRRuntimeSettings> get_runtimeSettings();
 
-  /// @brief Method get_sdkVersion, addr 0x62c08ac, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_sdkVersion, addr 0x62a7b18, size 0x54, virtual false, abstract: false, final false
   static inline ::System::Version* get_sdkVersion();
 
-  /// @brief Method get_sharpenType, addr 0x62bd7c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sharpenType, addr 0x62a4a34, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPlugin_LayerSharpenType get_sharpenType();
 
-  /// @brief Method get_suggestedCpuPerfLevel, addr 0x62be2ac, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_suggestedCpuPerfLevel, addr 0x62a5518, size 0x94, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRManager_ProcessorPerformanceLevel get_suggestedCpuPerfLevel();
 
-  /// @brief Method get_suggestedGpuPerfLevel, addr 0x62be3d8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_suggestedGpuPerfLevel, addr 0x62a5644, size 0x94, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRManager_ProcessorPerformanceLevel get_suggestedGpuPerfLevel();
 
-  /// @brief Method get_systemHeadsetTheme, addr 0x62bf014, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_systemHeadsetTheme, addr 0x62a6280, size 0x50, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRManager_SystemHeadsetTheme get_systemHeadsetTheme();
 
-  /// @brief Method get_systemHeadsetType, addr 0x62befc0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_systemHeadsetType, addr 0x62a622c, size 0x54, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRManager_SystemHeadsetType get_systemHeadsetType();
 
-  /// @brief Method get_tiledMultiResLevel, addr 0x62bee00, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_tiledMultiResLevel, addr 0x62a606c, size 0x54, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRManager_TiledMultiResLevel get_tiledMultiResLevel();
 
-  /// @brief Method get_tiledMultiResSupported, addr 0x62bedac, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_tiledMultiResSupported, addr 0x62a6018, size 0x54, virtual false, abstract: false, final false
   static inline bool get_tiledMultiResSupported();
 
   /// [CompilerGenerated]
-  /// @brief Method get_tracker, addr 0x62b9da0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_tracker, addr 0x62a100c, size 0x5c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRTracker* get_tracker();
 
-  /// @brief Method get_trackingOriginType, addr 0x62c00c0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_trackingOriginType, addr 0x62a732c, size 0x98, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRManager_TrackingOrigin get_trackingOriginType();
 
-  /// @brief Method get_useDynamicFixedFoveatedRendering, addr 0x62becfc, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_useDynamicFixedFoveatedRendering, addr 0x62a5f68, size 0x54, virtual false, abstract: false, final false
   static inline bool get_useDynamicFixedFoveatedRendering();
 
-  /// @brief Method get_useDynamicFoveatedRendering, addr 0x62bec54, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_useDynamicFoveatedRendering, addr 0x62a5ec0, size 0x50, virtual false, abstract: false, final false
   static inline bool get_useDynamicFoveatedRendering();
 
-  /// @brief Method get_utilitiesVersion, addr 0x62c07fc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_utilitiesVersion, addr 0x62a7a68, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Version* get_utilitiesVersion();
 
-  /// @brief Method get_volumeLevel, addr 0x62be218, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_volumeLevel, addr 0x62a5484, size 0x94, virtual false, abstract: false, final false
   static inline float_t get_volumeLevel();
 
-  /// @brief Method get_vsyncCount, addr 0x62bdf30, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_vsyncCount, addr 0x62a519c, size 0x94, virtual false, abstract: false, final false
   inline int32_t get_vsyncCount();
 
-  /// @brief Method get_xrApi, addr 0x62bde34, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_xrApi, addr 0x62a50a0, size 0x54, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRManager_XrApi get_xrApi();
 
-  /// @brief Method get_xrInstance, addr 0x62bde88, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_xrInstance, addr 0x62a50f4, size 0x54, virtual false, abstract: false, final false
   inline uint64_t get_xrInstance();
 
-  /// @brief Method get_xrSession, addr 0x62bdedc, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_xrSession, addr 0x62a5148, size 0x54, virtual false, abstract: false, final false
   inline uint64_t get_xrSession();
 
   /// @brief Convert to "::GlobalNamespace::OVRMixedRealityCaptureConfiguration"
   constexpr ::GlobalNamespace::OVRMixedRealityCaptureConfiguration* i___GlobalNamespace__OVRMixedRealityCaptureConfiguration() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_AudioInChanged, addr 0x62bb2a8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_AudioInChanged, addr 0x62a2514, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_AudioInChanged(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_AudioOutChanged, addr 0x62bb0c8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_AudioOutChanged, addr 0x62a2334, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_AudioOutChanged(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_BoundaryVisibilityChanged, addr 0x62bcf10, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method remove_BoundaryVisibilityChanged, addr 0x62a417c, size 0x108, virtual false, abstract: false, final false
   static inline void remove_BoundaryVisibilityChanged(::System::Action_1<::GlobalNamespace::OVRPlugin_BoundaryVisibility>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_DisplayRefreshRateChanged, addr 0x62bb860, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method remove_DisplayRefreshRateChanged, addr 0x62a2acc, size 0x108, virtual false, abstract: false, final false
   static inline void remove_DisplayRefreshRateChanged(::System::Action_2<float_t, float_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_HMDAcquired, addr 0x62ba1c8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_HMDAcquired, addr 0x62a1434, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_HMDAcquired(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_HMDLost, addr 0x62ba3a8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_HMDLost, addr 0x62a1614, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_HMDLost(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_HMDMounted, addr 0x62ba588, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_HMDMounted, addr 0x62a17f4, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_HMDMounted(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_HMDUnmounted, addr 0x62ba768, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_HMDUnmounted, addr 0x62a19d4, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_HMDUnmounted(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_HSWDismissed, addr 0x62bd108, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_HSWDismissed, addr 0x62a4374, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_HSWDismissed(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_InputFocusAcquired, addr 0x62bad08, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_InputFocusAcquired, addr 0x62a1f74, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_InputFocusAcquired(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_InputFocusLost, addr 0x62baee8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_InputFocusLost, addr 0x62a2154, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_InputFocusLost(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_PassthroughLayerResumed, addr 0x62bcd00, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method remove_PassthroughLayerResumed, addr 0x62a3f6c, size 0x108, virtual false, abstract: false, final false
   static inline void remove_PassthroughLayerResumed(::System::Action_1<int32_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_SceneCaptureComplete, addr 0x62bcaf0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method remove_SceneCaptureComplete, addr 0x62a3d5c, size 0x108, virtual false, abstract: false, final false
   static inline void remove_SceneCaptureComplete(::System::Action_2<uint64_t, bool>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_ShareSpacesComplete, addr 0x62bc6d0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method remove_ShareSpacesComplete, addr 0x62a393c, size 0x108, virtual false, abstract: false, final false
   static inline void remove_ShareSpacesComplete(::System::Action_2<uint64_t, ::GlobalNamespace::OVRSpatialAnchor_OperationResult>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_SpaceEraseComplete, addr 0x62bc4c0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method remove_SpaceEraseComplete, addr 0x62a372c, size 0x108, virtual false, abstract: false, final false
   static inline void remove_SpaceEraseComplete(::System::Action_4<uint64_t, bool, ::System::Guid, ::GlobalNamespace::OVRPlugin_SpaceStorageLocation>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_SpaceListSaveComplete, addr 0x62bc8e0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method remove_SpaceListSaveComplete, addr 0x62a3b4c, size 0x108, virtual false, abstract: false, final false
   static inline void remove_SpaceListSaveComplete(::System::Action_2<uint64_t, ::GlobalNamespace::OVRSpatialAnchor_OperationResult>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_SpaceQueryComplete, addr 0x62bc0a0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method remove_SpaceQueryComplete, addr 0x62a330c, size 0x108, virtual false, abstract: false, final false
   static inline void remove_SpaceQueryComplete(::System::Action_2<uint64_t, bool>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_SpaceQueryResults, addr 0x62bbe90, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method remove_SpaceQueryResults, addr 0x62a30fc, size 0x108, virtual false, abstract: false, final false
   static inline void remove_SpaceQueryResults(::System::Action_1<uint64_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_SpaceSaveComplete, addr 0x62bc2b0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method remove_SpaceSaveComplete, addr 0x62a351c, size 0x108, virtual false, abstract: false, final false
   static inline void remove_SpaceSaveComplete(::System::Action_4<uint64_t, ::GlobalNamespace::OVRSpace, bool, ::System::Guid>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_SpaceSetComponentStatusComplete, addr 0x62bbc80, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method remove_SpaceSetComponentStatusComplete, addr 0x62a2eec, size 0x108, virtual false, abstract: false, final false
   static inline void
   remove_SpaceSetComponentStatusComplete(::System::Action_6<uint64_t, bool, ::GlobalNamespace::OVRSpace, ::System::Guid, ::GlobalNamespace::OVRPlugin_SpaceComponentType, bool>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_SpatialAnchorCreateComplete, addr 0x62bba70, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method remove_SpatialAnchorCreateComplete, addr 0x62a2cdc, size 0x108, virtual false, abstract: false, final false
   static inline void remove_SpatialAnchorCreateComplete(::System::Action_4<uint64_t, bool, ::GlobalNamespace::OVRSpace, ::System::Guid>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_TrackingAcquired, addr 0x62bb488, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_TrackingAcquired, addr 0x62a26f4, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_TrackingAcquired(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_TrackingLost, addr 0x62bb668, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_TrackingLost, addr 0x62a28d4, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_TrackingLost(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_VrFocusAcquired, addr 0x62ba948, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_VrFocusAcquired, addr 0x62a1bb4, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_VrFocusAcquired(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_VrFocusLost, addr 0x62bab28, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_VrFocusLost, addr 0x62a1d94, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_VrFocusLost(::System::Action* value);
 
   static inline void setStaticF_AudioInChanged(::System::Action* value);
@@ -4104,100 +4104,100 @@ public:
   static inline void setStaticF_wasPositionTracked(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_boundary, addr 0x62b9eb8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_boundary, addr 0x62a1124, size 0x60, virtual false, abstract: false, final false
   static inline void set_boundary(::GlobalNamespace::OVRBoundary* value);
 
-  /// @brief Method set_chromatic, addr 0x62bd5f4, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method set_chromatic, addr 0x62a4860, size 0x98, virtual false, abstract: false, final false
   inline void set_chromatic(bool value);
 
-  /// @brief Method set_colorGamut, addr 0x62bd844, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method set_colorGamut, addr 0x62a4ab0, size 0x6c, virtual false, abstract: false, final false
   inline void set_colorGamut(::GlobalNamespace::OVRManager_ColorSpace value);
 
-  /// @brief Method set_cpuLevel, addr 0x62be598, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method set_cpuLevel, addr 0x62a5804, size 0x98, virtual false, abstract: false, final false
   static inline void set_cpuLevel(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_display, addr 0x62b9d40, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_display, addr 0x62a0fac, size 0x60, virtual false, abstract: false, final false
   static inline void set_display(::GlobalNamespace::OVRDisplay* value);
 
-  /// @brief Method set_enableDynamicResolution, addr 0x62bd90c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_enableDynamicResolution, addr 0x62a4b78, size 0x70, virtual false, abstract: false, final false
   inline void set_enableDynamicResolution(bool value);
 
-  /// @brief Method set_eyeFovPremultipliedAlphaModeEnabled, addr 0x62bdbf0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_eyeFovPremultipliedAlphaModeEnabled, addr 0x62a4e5c, size 0x5c, virtual false, abstract: false, final false
   static inline void set_eyeFovPremultipliedAlphaModeEnabled(bool value);
 
-  /// @brief Method set_eyeTextureFormat, addr 0x62be844, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_eyeTextureFormat, addr 0x62a5ab0, size 0x5c, virtual false, abstract: false, final false
   static inline void set_eyeTextureFormat(::GlobalNamespace::OVRManager_EyeTextureFormat value);
 
-  /// @brief Method set_eyeTrackedFoveatedRenderingEnabled, addr 0x62be940, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method set_eyeTrackedFoveatedRenderingEnabled, addr 0x62a5bac, size 0x94, virtual false, abstract: false, final false
   static inline void set_eyeTrackedFoveatedRenderingEnabled(bool value);
 
-  /// @brief Method set_fixedFoveatedRenderingLevel, addr 0x62bebf8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_fixedFoveatedRenderingLevel, addr 0x62a5e64, size 0x5c, virtual false, abstract: false, final false
   static inline void set_fixedFoveatedRenderingLevel(::GlobalNamespace::OVRManager_FixedFoveatedRenderingLevel value);
 
-  /// @brief Method set_foveatedRenderingLevel, addr 0x62beafc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_foveatedRenderingLevel, addr 0x62a5d68, size 0x58, virtual false, abstract: false, final false
   static inline void set_foveatedRenderingLevel(::GlobalNamespace::OVRManager_FoveatedRenderingLevel value);
 
-  /// @brief Method set_gpuLevel, addr 0x62be6c4, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method set_gpuLevel, addr 0x62a5930, size 0x98, virtual false, abstract: false, final false
   static inline void set_gpuLevel(int32_t value);
 
-  /// @brief Method set_hasVrFocus, addr 0x62bd4a0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method set_hasVrFocus, addr 0x62a470c, size 0x6c, virtual false, abstract: false, final false
   static inline void set_hasVrFocus(bool value);
 
-  /// @brief Method set_headPoseRelativeOffsetRotation, addr 0x62bd990, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method set_headPoseRelativeOffsetRotation, addr 0x62a4bfc, size 0xf8, virtual false, abstract: false, final false
   inline void set_headPoseRelativeOffsetRotation(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_headPoseRelativeOffsetTranslation, addr 0x62bda94, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method set_headPoseRelativeOffsetTranslation, addr 0x62a4d00, size 0x108, virtual false, abstract: false, final false
   inline void set_headPoseRelativeOffsetTranslation(::UnityEngine::Vector3 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_instance, addr 0x62b9c84, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_instance, addr 0x62a0ef0, size 0x60, virtual false, abstract: false, final false
   static inline void set_instance(::GlobalNamespace::OVRManager* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isBoundaryVisibilitySuppressed, addr 0x62bde2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isBoundaryVisibilitySuppressed, addr 0x62a5098, size 0x8, virtual false, abstract: false, final false
   inline void set_isBoundaryVisibilitySuppressed(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isSupportedPlatform, addr 0x62c05dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isSupportedPlatform, addr 0x62a7848, size 0x8, virtual false, abstract: false, final false
   inline void set_isSupportedPlatform(bool value);
 
-  /// @brief Method set_isUserPresent, addr 0x62c06bc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method set_isUserPresent, addr 0x62a7928, size 0x6c, virtual false, abstract: false, final false
   inline void set_isUserPresent(bool value);
 
-  /// @brief Method set_monoscopic, addr 0x62bd724, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method set_monoscopic, addr 0x62a4990, size 0xa4, virtual false, abstract: false, final false
   inline void set_monoscopic(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_runtimeSettings, addr 0x62b9f74, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_runtimeSettings, addr 0x62a11e0, size 0x60, virtual false, abstract: false, final false
   static inline void set_runtimeSettings(::GlobalNamespace::OVRRuntimeSettings* value);
 
-  /// @brief Method set_sharpenType, addr 0x62bd7d0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method set_sharpenType, addr 0x62a4a3c, size 0x6c, virtual false, abstract: false, final false
   inline void set_sharpenType(::GlobalNamespace::OVRPlugin_LayerSharpenType value);
 
-  /// @brief Method set_suggestedCpuPerfLevel, addr 0x62be340, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method set_suggestedCpuPerfLevel, addr 0x62a55ac, size 0x98, virtual false, abstract: false, final false
   static inline void set_suggestedCpuPerfLevel(::GlobalNamespace::OVRManager_ProcessorPerformanceLevel value);
 
-  /// @brief Method set_suggestedGpuPerfLevel, addr 0x62be46c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method set_suggestedGpuPerfLevel, addr 0x62a56d8, size 0x98, virtual false, abstract: false, final false
   static inline void set_suggestedGpuPerfLevel(::GlobalNamespace::OVRManager_ProcessorPerformanceLevel value);
 
-  /// @brief Method set_tiledMultiResLevel, addr 0x62bee54, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_tiledMultiResLevel, addr 0x62a60c0, size 0x5c, virtual false, abstract: false, final false
   static inline void set_tiledMultiResLevel(::GlobalNamespace::OVRManager_TiledMultiResLevel value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_tracker, addr 0x62b9dfc, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_tracker, addr 0x62a1068, size 0x60, virtual false, abstract: false, final false
   static inline void set_tracker(::GlobalNamespace::OVRTracker* value);
 
-  /// @brief Method set_trackingOriginType, addr 0x62c0158, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method set_trackingOriginType, addr 0x62a73c4, size 0x258, virtual false, abstract: false, final false
   inline void set_trackingOriginType(::GlobalNamespace::OVRManager_TrackingOrigin value);
 
-  /// @brief Method set_useDynamicFixedFoveatedRendering, addr 0x62bed50, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_useDynamicFixedFoveatedRendering, addr 0x62a5fbc, size 0x5c, virtual false, abstract: false, final false
   static inline void set_useDynamicFixedFoveatedRendering(bool value);
 
-  /// @brief Method set_useDynamicFoveatedRendering, addr 0x62beca4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_useDynamicFoveatedRendering, addr 0x62a5f10, size 0x58, virtual false, abstract: false, final false
   static inline void set_useDynamicFoveatedRendering(bool value);
 
-  /// @brief Method set_vsyncCount, addr 0x62bdfc4, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method set_vsyncCount, addr 0x62a5230, size 0x98, virtual false, abstract: false, final false
   inline void set_vsyncCount(int32_t value);
 
 protected:
@@ -4215,7 +4215,7 @@ public:
   OVRManager(OVRManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7377 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7375 };
 
   /// @brief Field _pixelStepPerFrame offset 0xffffffff size 0x4
   static constexpr int32_t _pixelStepPerFrame{ static_cast<int32_t>(0x20) };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Bindings/PreventReadOnlyInstanceModificationAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -23,7 +23,7 @@ public:
   // Declarations
   static inline ::UnityEngine::Bindings::PreventReadOnlyInstanceModificationAttribute* New_ctor();
 
-  /// @brief Method .ctor, addr 0x705306c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703a2f0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -41,7 +41,7 @@ public:
   PreventReadOnlyInstanceModificationAttribute(PreventReadOnlyInstanceModificationAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23679 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23595 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

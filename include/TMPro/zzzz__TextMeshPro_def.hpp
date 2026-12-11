@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TextMeshPro.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "TMPro/zzzz__MaskingTypes_def.hpp"
@@ -9,8 +9,8 @@ CORDL_MODULE_INIT
 #include "Unity/Profiling/zzzz__ProfilerMarker_def.hpp"
 #include "UnityEngine/zzzz__Matrix4x4_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextMeshPro)
@@ -224,186 +224,186 @@ public:
   /// @brief Convert operator to "::UnityEngine::UI::ILayoutElement"
   constexpr operator ::UnityEngine::UI::ILayoutElement*() noexcept;
 
-  /// @brief Method Awake, addr 0x6e03d68, size 0x2cc, virtual true, abstract: false, final false
+  /// @brief Method Awake, addr 0x6deafe0, size 0x2cc, virtual true, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method CalculateLayoutInputHorizontal, addr 0x6e03d60, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method CalculateLayoutInputHorizontal, addr 0x6deafd8, size 0x4, virtual true, abstract: false, final true
   inline void CalculateLayoutInputHorizontal();
 
-  /// @brief Method CalculateLayoutInputVertical, addr 0x6e03d64, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method CalculateLayoutInputVertical, addr 0x6deafdc, size 0x4, virtual true, abstract: false, final true
   inline void CalculateLayoutInputVertical();
 
-  /// @brief Method ClearMesh, addr 0x6e03770, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method ClearMesh, addr 0x6dea9e8, size 0xcc, virtual true, abstract: false, final false
   inline void ClearMesh(bool updateMesh);
 
-  /// @brief Method ComputeMarginSize, addr 0x6e0819c, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method ComputeMarginSize, addr 0x6def414, size 0x11c, virtual true, abstract: false, final false
   inline void ComputeMarginSize();
 
-  /// @brief Method CreateMaterialInstance, addr 0x6e04e5c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method CreateMaterialInstance, addr 0x6dec0d4, size 0xbc, virtual false, abstract: false, final false
   inline void CreateMaterialInstance();
 
-  /// @brief Method DestroySubMeshObjects, addr 0x6e08bac, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method DestroySubMeshObjects, addr 0x6defe24, size 0xe0, virtual true, abstract: false, final false
   inline void DestroySubMeshObjects();
 
-  /// @brief Method DisableMasking, addr 0x6e04d64, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method DisableMasking, addr 0x6debfdc, size 0xf8, virtual false, abstract: false, final false
   inline void DisableMasking();
 
-  /// @brief Method EnableMasking, addr 0x6e04be4, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method EnableMasking, addr 0x6debe5c, size 0xfc, virtual false, abstract: false, final false
   inline void EnableMasking();
 
-  /// @brief Method ForceMeshUpdate, addr 0x6e036f4, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method ForceMeshUpdate, addr 0x6dea96c, size 0x10, virtual true, abstract: false, final false
   inline void ForceMeshUpdate(bool ignoreActiveState, bool forceTextReparsing);
 
-  /// @brief Method GenerateTextMesh, addr 0x6debcd4, size 0x71f8, virtual true, abstract: false, final false
+  /// @brief Method GenerateTextMesh, addr 0x6dd2f4c, size 0x71f8, virtual true, abstract: false, final false
   inline void GenerateTextMesh();
 
-  /// @brief Method GetCompoundBounds, addr 0x6e08c8c, size 0x194, virtual true, abstract: false, final false
+  /// @brief Method GetCompoundBounds, addr 0x6deff04, size 0x194, virtual true, abstract: false, final false
   inline ::UnityEngine::Bounds GetCompoundBounds();
 
-  /// @brief Method GetMaterial, addr 0x6e04f18, size 0x114, virtual true, abstract: false, final false
+  /// @brief Method GetMaterial, addr 0x6dec190, size 0x114, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> GetMaterial(::UnityEngine::Material* mat);
 
-  /// @brief Method GetMaterials, addr 0x6e0502c, size 0x1b0, virtual true, abstract: false, final false
+  /// @brief Method GetMaterials, addr 0x6dec2a4, size 0x1b0, virtual true, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Material>> GetMaterials(::ArrayW<::UnityEngine::Material*> mats);
 
-  /// @brief Method GetSharedMaterials, addr 0x6e05218, size 0x18c, virtual true, abstract: false, final false
+  /// @brief Method GetSharedMaterials, addr 0x6dec490, size 0x18c, virtual true, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Material>> GetSharedMaterials();
 
-  /// @brief Method GetTextContainerLocalCorners, addr 0x6e087f8, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method GetTextContainerLocalCorners, addr 0x6defa70, size 0x9c, virtual true, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Vector3> GetTextContainerLocalCorners();
 
-  /// @brief Method GetTextInfo, addr 0x6e03704, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method GetTextInfo, addr 0x6dea97c, size 0x6c, virtual true, abstract: false, final false
   inline ::TMPro::TMP_TextInfo* GetTextInfo(::StringW text);
 
-  /// @brief Method InternalUpdate, addr 0x6e0849c, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method InternalUpdate, addr 0x6def714, size 0xa8, virtual true, abstract: false, final false
   inline void InternalUpdate();
 
-  /// @brief Method LoadFontAsset, addr 0x6e0429c, size 0x5ac, virtual true, abstract: false, final false
+  /// @brief Method LoadFontAsset, addr 0x6deb514, size 0x5ac, virtual true, abstract: false, final false
   inline void LoadFontAsset();
 
   static inline ::TMPro::TextMeshPro* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x6e041d8, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x6deb450, size 0xc4, virtual true, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnDidApplyAnimationProperties, addr 0x6e082b8, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method OnDidApplyAnimationProperties, addr 0x6def530, size 0x1c, virtual true, abstract: false, final false
   inline void OnDidApplyAnimationProperties();
 
-  /// @brief Method OnDisable, addr 0x6e04130, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x6deb3a8, size 0xa8, virtual true, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x6e04034, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6deb2ac, size 0xfc, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnPreRenderObject, addr 0x6e03270, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method OnPreRenderObject, addr 0x6dea4e8, size 0x254, virtual false, abstract: false, final false
   inline void OnPreRenderObject();
 
-  /// @brief Method OnRectTransformDimensionsChange, addr 0x6e08304, size 0x198, virtual true, abstract: false, final false
+  /// @brief Method OnRectTransformDimensionsChange, addr 0x6def57c, size 0x198, virtual true, abstract: false, final false
   inline void OnRectTransformDimensionsChange();
 
-  /// @brief Method OnTransformParentChanged, addr 0x6e082d4, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method OnTransformParentChanged, addr 0x6def54c, size 0x30, virtual true, abstract: false, final false
   inline void OnTransformParentChanged();
 
-  /// @brief Method Rebuild, addr 0x6e03184, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method Rebuild, addr 0x6dea3fc, size 0xec, virtual true, abstract: false, final false
   inline void Rebuild(::UnityEngine::UI::CanvasUpdate update);
 
-  /// @brief Method SetActiveSubMeshes, addr 0x6e08a8c, size 0x120, virtual true, abstract: false, final false
+  /// @brief Method SetActiveSubMeshes, addr 0x6defd04, size 0x120, virtual true, abstract: false, final false
   inline void SetActiveSubMeshes(bool state);
 
-  /// @brief Method SetActiveSubTextObjectRenderers, addr 0x6e086b8, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method SetActiveSubTextObjectRenderers, addr 0x6def930, size 0x140, virtual false, abstract: false, final false
   inline void SetActiveSubTextObjectRenderers(bool state);
 
-  /// @brief Method SetAllDirty, addr 0x6e03140, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method SetAllDirty, addr 0x6dea3b8, size 0x44, virtual true, abstract: false, final false
   inline void SetAllDirty();
 
-  /// @brief Method SetArraySizes, addr 0x6e05e40, size 0x235c, virtual true, abstract: false, final false
+  /// @brief Method SetArraySizes, addr 0x6ded0b8, size 0x235c, virtual true, abstract: false, final false
   inline int32_t SetArraySizes(::ArrayW<::TMPro::TMP_Text_TextProcessingElement> textProcessingArray);
 
-  /// @brief Method SetCulling, addr 0x6e05ac4, size 0x2f0, virtual true, abstract: false, final false
+  /// @brief Method SetCulling, addr 0x6decd3c, size 0x2f0, virtual true, abstract: false, final false
   inline void SetCulling();
 
-  /// @brief Method SetFaceColor, addr 0x6e05854, size 0x124, virtual true, abstract: false, final false
+  /// @brief Method SetFaceColor, addr 0x6decacc, size 0x124, virtual true, abstract: false, final false
   inline void SetFaceColor(::UnityEngine::Color32 color);
 
-  /// @brief Method SetLayoutDirty, addr 0x6e03058, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method SetLayoutDirty, addr 0x6dea2d0, size 0xd8, virtual true, abstract: false, final false
   inline void SetLayoutDirty();
 
-  /// @brief Method SetMask, addr 0x6e02c04, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method SetMask, addr 0x6de9e7c, size 0x164, virtual false, abstract: false, final false
   inline void SetMask(::TMPro::MaskingTypes maskType);
 
-  /// @brief Method SetMask, addr 0x6e02d68, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method SetMask, addr 0x6de9fe0, size 0x48, virtual false, abstract: false, final false
   inline void SetMask(::TMPro::MaskingTypes type, ::UnityEngine::Vector4 maskCoords);
 
-  /// @brief Method SetMask, addr 0x6e02e50, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method SetMask, addr 0x6dea0c8, size 0x60, virtual false, abstract: false, final false
   inline void SetMask(::TMPro::MaskingTypes type, ::UnityEngine::Vector4 maskCoords, float_t softnessX, float_t softnessY);
 
-  /// @brief Method SetMaskCoordinates, addr 0x6e02db0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method SetMaskCoordinates, addr 0x6dea028, size 0xa0, virtual false, abstract: false, final false
   inline void SetMaskCoordinates(::UnityEngine::Vector4 coords);
 
-  /// @brief Method SetMaskCoordinates, addr 0x6e02eb0, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method SetMaskCoordinates, addr 0x6dea128, size 0xe8, virtual false, abstract: false, final false
   inline void SetMaskCoordinates(::UnityEngine::Vector4 coords, float_t softX, float_t softY);
 
-  /// @brief Method SetMaterialDirty, addr 0x6e03130, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method SetMaterialDirty, addr 0x6dea3a8, size 0x10, virtual true, abstract: false, final false
   inline void SetMaterialDirty();
 
-  /// @brief Method SetMeshFilters, addr 0x6e08894, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method SetMeshFilters, addr 0x6defb0c, size 0x1f8, virtual false, abstract: false, final false
   inline void SetMeshFilters(bool state);
 
-  /// @brief Method SetOutlineColor, addr 0x6e05978, size 0x124, virtual true, abstract: false, final false
+  /// @brief Method SetOutlineColor, addr 0x6decbf0, size 0x124, virtual true, abstract: false, final false
   inline void SetOutlineColor(::UnityEngine::Color32 color);
 
-  /// @brief Method SetOutlineThickness, addr 0x6e0572c, size 0x128, virtual true, abstract: false, final false
+  /// @brief Method SetOutlineThickness, addr 0x6dec9a4, size 0x128, virtual true, abstract: false, final false
   inline void SetOutlineThickness(float_t thickness);
 
-  /// @brief Method SetPerspectiveCorrection, addr 0x6e05db4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method SetPerspectiveCorrection, addr 0x6ded02c, size 0x8c, virtual false, abstract: false, final false
   inline void SetPerspectiveCorrection();
 
-  /// @brief Method SetShaderDepth, addr 0x6e05a9c, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method SetShaderDepth, addr 0x6decd14, size 0x28, virtual true, abstract: false, final false
   inline void SetShaderDepth();
 
-  /// @brief Method SetSharedMaterial, addr 0x6e051dc, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method SetSharedMaterial, addr 0x6dec454, size 0x3c, virtual true, abstract: false, final false
   inline void SetSharedMaterial(::UnityEngine::Material* mat);
 
-  /// @brief Method SetSharedMaterials, addr 0x6e053a4, size 0x388, virtual true, abstract: false, final false
+  /// @brief Method SetSharedMaterials, addr 0x6dec61c, size 0x388, virtual true, abstract: false, final false
   inline void SetSharedMaterials(::ArrayW<::UnityEngine::Material*> materials);
 
-  /// @brief Method SetVerticesDirty, addr 0x6e02f98, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method SetVerticesDirty, addr 0x6dea210, size 0xc0, virtual true, abstract: false, final false
   inline void SetVerticesDirty();
 
-  /// @brief Method UpdateEnvMapMatrix, addr 0x6e04978, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method UpdateEnvMapMatrix, addr 0x6debbf0, size 0x26c, virtual false, abstract: false, final false
   inline void UpdateEnvMapMatrix();
 
-  /// @brief Method UpdateFontAsset, addr 0x6e03d50, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method UpdateFontAsset, addr 0x6deafc8, size 0x10, virtual false, abstract: false, final false
   inline void UpdateFontAsset();
 
-  /// @brief Method UpdateGeometry, addr 0x6e039bc, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method UpdateGeometry, addr 0x6deac34, size 0x18, virtual true, abstract: false, final false
   inline void UpdateGeometry(::UnityEngine::Mesh* mesh, int32_t index);
 
-  /// @brief Method UpdateMask, addr 0x6e04ce0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method UpdateMask, addr 0x6debf58, size 0x84, virtual false, abstract: false, final false
   inline void UpdateMask();
 
-  /// @brief Method UpdateMaterial, addr 0x6e034c4, size 0x12c, virtual true, abstract: false, final false
+  /// @brief Method UpdateMaterial, addr 0x6dea73c, size 0x12c, virtual true, abstract: false, final false
   inline void UpdateMaterial();
 
-  /// @brief Method UpdateMeshPadding, addr 0x6e035f0, size 0x104, virtual true, abstract: false, final false
+  /// @brief Method UpdateMeshPadding, addr 0x6dea868, size 0x104, virtual true, abstract: false, final false
   inline void UpdateMeshPadding();
 
-  /// @brief Method UpdateSDFScale, addr 0x6e08544, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method UpdateSDFScale, addr 0x6def7bc, size 0x174, virtual false, abstract: false, final false
   inline void UpdateSDFScale(float_t scaleDelta);
 
-  /// @brief Method UpdateSubMeshSortingLayerID, addr 0x6e02574, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method UpdateSubMeshSortingLayerID, addr 0x6de97ec, size 0x110, virtual false, abstract: false, final false
   inline void UpdateSubMeshSortingLayerID(int32_t id);
 
-  /// @brief Method UpdateSubMeshSortingOrder, addr 0x6e027d4, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method UpdateSubMeshSortingOrder, addr 0x6de9a4c, size 0x110, virtual false, abstract: false, final false
   inline void UpdateSubMeshSortingOrder(int32_t order);
 
-  /// @brief Method UpdateVertexData, addr 0x6e03b78, size 0x1d8, virtual true, abstract: false, final false
+  /// @brief Method UpdateVertexData, addr 0x6deadf0, size 0x1d8, virtual true, abstract: false, final false
   inline void UpdateVertexData();
 
-  /// @brief Method UpdateVertexData, addr 0x6e039d4, size 0x1a4, virtual true, abstract: false, final false
+  /// @brief Method UpdateVertexData, addr 0x6deac4c, size 0x1a4, virtual true, abstract: false, final false
   inline void UpdateVertexData(::TMPro::TMP_VertexDataUpdateFlags flags);
 
-  /// @brief Method ValidateEnvMapProperty, addr 0x6e04848, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method ValidateEnvMapProperty, addr 0x6debac0, size 0x130, virtual false, abstract: false, final false
   inline void ValidateEnvMapProperty();
 
   constexpr ::System::Action_1<::TMPro::TMP_TextInfo*>* const& __cordl_internal_get_OnPreRenderText() const;
@@ -508,11 +508,11 @@ public:
 
   constexpr void __cordl_internal_set_materialIndexPairs(::System::Collections::Generic::Dictionary_2<int32_t, int32_t>* value);
 
-  /// @brief Method .ctor, addr 0x6e08e20, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6df0098, size 0x138, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_OnPreRenderText, addr 0x6e0383c, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method add_OnPreRenderText, addr 0x6deaab4, size 0xc0, virtual true, abstract: false, final false
   inline void add_OnPreRenderText(::System::Action_1<::TMPro::TMP_TextInfo*>* value);
 
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_k_CalculateVerticesPositionMarker();
@@ -557,38 +557,38 @@ public:
 
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_k_SetArraySizesMarker();
 
-  /// @brief Method get_autoSizeTextContainer, addr 0x6e028e4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_autoSizeTextContainer, addr 0x6de9b5c, size 0x8, virtual true, abstract: false, final false
   inline bool get_autoSizeTextContainer();
 
-  /// @brief Method get_maskType, addr 0x6e02bf4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_maskType, addr 0x6de9e6c, size 0x8, virtual false, abstract: false, final false
   inline ::TMPro::MaskingTypes get_maskType();
 
-  /// @brief Method get_mesh, addr 0x6e02a30, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method get_mesh, addr 0x6de9ca8, size 0xb8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Mesh> get_mesh();
 
-  /// @brief Method get_meshFilter, addr 0x6e02ae8, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method get_meshFilter, addr 0x6de9d60, size 0x10c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::MeshFilter> get_meshFilter();
 
-  /// @brief Method get_renderer, addr 0x6e02420, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_renderer, addr 0x6de9698, size 0x9c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Renderer> get_renderer();
 
-  /// @brief Method get_sortingLayerID, addr 0x6e02388, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_sortingLayerID, addr 0x6de9600, size 0x98, virtual false, abstract: false, final false
   inline int32_t get_sortingLayerID();
 
-  /// @brief Method get_sortingOrder, addr 0x6e02684, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_sortingOrder, addr 0x6de98fc, size 0x98, virtual false, abstract: false, final false
   inline int32_t get_sortingOrder();
 
-  /// @brief Method get_textContainer, addr 0x6e0298c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_textContainer, addr 0x6de9c04, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::TMPro::TextContainer> get_textContainer();
 
-  /// @brief Method get_transform, addr 0x6e02994, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_transform, addr 0x6de9c0c, size 0x9c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_transform();
 
   /// @brief Convert to "::UnityEngine::UI::ILayoutElement"
   constexpr ::UnityEngine::UI::ILayoutElement* i___UnityEngine__UI__ILayoutElement() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_OnPreRenderText, addr 0x6e038fc, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method remove_OnPreRenderText, addr 0x6deab74, size 0xc0, virtual true, abstract: false, final false
   inline void remove_OnPreRenderText(::System::Action_1<::TMPro::TMP_TextInfo*>* value);
 
   static inline void setStaticF_k_CalculateVerticesPositionMarker(::Unity::Profiling::ProfilerMarker value);
@@ -633,16 +633,16 @@ public:
 
   static inline void setStaticF_k_SetArraySizesMarker(::Unity::Profiling::ProfilerMarker value);
 
-  /// @brief Method set_autoSizeTextContainer, addr 0x6e028ec, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method set_autoSizeTextContainer, addr 0x6de9b64, size 0xa0, virtual true, abstract: false, final false
   inline void set_autoSizeTextContainer(bool value);
 
-  /// @brief Method set_maskType, addr 0x6e02bfc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_maskType, addr 0x6de9e74, size 0x8, virtual false, abstract: false, final false
   inline void set_maskType(::TMPro::MaskingTypes value);
 
-  /// @brief Method set_sortingLayerID, addr 0x6e024bc, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method set_sortingLayerID, addr 0x6de9734, size 0xb8, virtual false, abstract: false, final false
   inline void set_sortingLayerID(int32_t value);
 
-  /// @brief Method set_sortingOrder, addr 0x6e0271c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method set_sortingOrder, addr 0x6de9994, size 0xb8, virtual false, abstract: false, final false
   inline void set_sortingOrder(int32_t value);
 
 protected:
@@ -660,7 +660,7 @@ public:
   TextMeshPro(TextMeshPro const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16303 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16301 };
 
   /// [SerializeField]
   /// @brief Field _SortingLayer, offset: 0x6e8, size: 0x4, def value: None

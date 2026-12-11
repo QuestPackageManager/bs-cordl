@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/AdditionalLightsShadowAtlasLayout.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Collections/zzzz__NativeArray_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -112,7 +112,7 @@ public:
   static ::UnityEngine::Rendering::Universal::ShadowResolutionRequest_AdditionalLightsShadowAtlasLayout_SettingsOptions const SoftShadow;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13067 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13065 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x2 };
@@ -141,16 +141,16 @@ public:
 
   __declspec(property(get = get_softShadow, put = set_softShadow)) bool softShadow;
 
-  /// @brief Method get_pointLightShadow, addr 0x6cfe3ec, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_pointLightShadow, addr 0x6ce5664, size 0xc, virtual false, abstract: false, final false
   inline bool get_pointLightShadow();
 
-  /// @brief Method get_softShadow, addr 0x6cfe3e0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_softShadow, addr 0x6ce5658, size 0xc, virtual false, abstract: false, final false
   inline bool get_softShadow();
 
-  /// @brief Method set_pointLightShadow, addr 0x6cfe360, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_pointLightShadow, addr 0x6ce55d8, size 0x20, virtual false, abstract: false, final false
   inline void set_pointLightShadow(bool value);
 
-  /// @brief Method set_softShadow, addr 0x6cfe350, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_softShadow, addr 0x6ce55c8, size 0x10, virtual false, abstract: false, final false
   inline void set_softShadow(bool value);
 
   // Ctor Parameters []
@@ -167,7 +167,7 @@ public:
       ::UnityEngine::Rendering::Universal::ShadowResolutionRequest_AdditionalLightsShadowAtlasLayout_SettingsOptions m_ShadowProperties) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13068 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13066 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xe };
@@ -231,11 +231,11 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout___c* New_ctor();
 
-  /// @brief Method <CreateCompareShadowResolutionRequesPredicate>b__24_0, addr 0x6cfe53c, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method <CreateCompareShadowResolutionRequesPredicate>b__24_0, addr 0x6ce57b4, size 0x128, virtual false, abstract: false, final false
   inline int32_t _CreateCompareShadowResolutionRequesPredicate_b__24_0(::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout_ShadowResolutionRequest curr,
                                                                        ::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout_ShadowResolutionRequest other);
 
-  /// @brief Method .ctor, addr 0x6cfe538, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ce57b0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout___c* getStaticF___9();
@@ -264,7 +264,7 @@ public:
   AdditionalLightsShadowAtlasLayout___c(AdditionalLightsShadowAtlasLayout___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13069 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13067 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -305,44 +305,44 @@ public:
   __declspec(property(get = getStaticF_s_VisibleLightIndexToCameraSquareDistance, put = setStaticF_s_VisibleLightIndexToCameraSquareDistance)) ::ArrayW<float_t>
       s_VisibleLightIndexToCameraSquareDistance;
 
-  /// @brief Method ClearStaticCaches, addr 0x6cfe484, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method ClearStaticCaches, addr 0x6ce56fc, size 0x60, virtual false, abstract: false, final false
   static inline void ClearStaticCaches();
 
-  /// @brief Method CreateCompareShadowResolutionRequesPredicate, addr 0x6cfe27c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method CreateCompareShadowResolutionRequesPredicate, addr 0x6ce54f4, size 0xd4, virtual false, abstract: false, final false
   static inline ::System::Func_3<::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout_ShadowResolutionRequest,
                                  ::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout_ShadowResolutionRequest, int32_t>*
   CreateCompareShadowResolutionRequesPredicate();
 
-  /// @brief Method EstimateScaleFactorNeededToFitAllShadowsInAtlas, addr 0x6cfe380, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method EstimateScaleFactorNeededToFitAllShadowsInAtlas, addr 0x6ce55f8, size 0x60, virtual false, abstract: false, final false
   static inline int32_t EstimateScaleFactorNeededToFitAllShadowsInAtlas(
       /* [IsReadOnly] */ ::by_ref<::Unity::Collections::NativeArray_1<::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout_ShadowResolutionRequest> const> shadowResolutionRequests,
       int32_t endIndex, int32_t atlasSize);
 
-  /// @brief Method GetAtlasSize, addr 0x6cfe418, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetAtlasSize, addr 0x6ce5690, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetAtlasSize();
 
-  /// @brief Method GetShadowSlicesScaleFactor, addr 0x6cfe410, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetShadowSlicesScaleFactor, addr 0x6ce5688, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetShadowSlicesScaleFactor();
 
-  /// @brief Method GetSliceShadowResolutionRequest, addr 0x6cfe458, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method GetSliceShadowResolutionRequest, addr 0x6ce56d0, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout_ShadowResolutionRequest GetSliceShadowResolutionRequest(int32_t originalVisibleLightIndex, int32_t sliceIndex);
 
-  /// @brief Method GetSortedShadowResolutionRequest, addr 0x6cfe434, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method GetSortedShadowResolutionRequest, addr 0x6ce56ac, size 0x24, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::AdditionalLightsShadowAtlasLayout_ShadowResolutionRequest GetSortedShadowResolutionRequest(int32_t sortedShadowResolutionRequestIndex);
 
-  /// @brief Method GetTotalShadowResolutionRequestCount, addr 0x6cfe400, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetTotalShadowResolutionRequestCount, addr 0x6ce5678, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetTotalShadowResolutionRequestCount();
 
-  /// @brief Method GetTotalShadowSlicesCount, addr 0x6cfe3f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetTotalShadowSlicesCount, addr 0x6ce5670, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetTotalShadowSlicesCount();
 
-  /// @brief Method HasSpaceForLight, addr 0x6cfe420, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method HasSpaceForLight, addr 0x6ce5698, size 0x14, virtual false, abstract: false, final false
   inline bool HasSpaceForLight(int32_t originalVisibleLightIndex);
 
-  /// @brief Method HasTooManyShadowMaps, addr 0x6cfe408, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method HasTooManyShadowMaps, addr 0x6ce5680, size 0x8, virtual false, abstract: false, final false
   inline bool HasTooManyShadowMaps();
 
-  /// @brief Method .ctor, addr 0x6cfd3f4, size 0xe88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ce466c, size 0xe88, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::UniversalLightData* lightData, ::UnityEngine::Rendering::Universal::UniversalShadowData* shadowData,
                     ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData);
 
@@ -386,7 +386,7 @@ public:
       bool m_TooManyShadowMaps, int32_t m_ShadowSlicesScaleFactor, int32_t m_AtlasSize) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13070 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13068 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };

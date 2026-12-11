@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/DelegateProperty_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__Property_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DelegateProperty_2)
 namespace Unity::Properties {
 template <typename TContainer, typename TValue> class PropertyGetter_2;
@@ -93,7 +93,7 @@ public:
   DelegateProperty_2(DelegateProperty_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20764 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20762 };
 
   /// @brief Field m_Getter, offset: 0x18, size: 0x8, def value: None
   ::Unity::Properties::PropertyGetter_2<TContainer, TValue>* ___m_Getter;

@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "TMPro/LigatureSubstitutionRecord.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(LigatureSubstitutionRecord)
@@ -25,22 +25,22 @@ public:
 
   __declspec(property(get = get_ligatureGlyphID, put = set_ligatureGlyphID)) uint32_t ligatureGlyphID;
 
-  /// @brief Method get_componentGlyphIDs, addr 0x6d8d3b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_componentGlyphIDs, addr 0x6d7462c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint32_t> get_componentGlyphIDs();
 
-  /// @brief Method get_ligatureGlyphID, addr 0x6d8d3c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ligatureGlyphID, addr 0x6d7463c, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_ligatureGlyphID();
 
-  /// @brief Method op_Equality, addr 0x6d8d3d4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6d7464c, size 0x78, virtual false, abstract: false, final false
   static inline bool op_Equality(::TMPro::LigatureSubstitutionRecord lhs, ::TMPro::LigatureSubstitutionRecord rhs);
 
-  /// @brief Method op_Inequality, addr 0x6d8d44c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6d746c4, size 0x18, virtual false, abstract: false, final false
   static inline bool op_Inequality(::TMPro::LigatureSubstitutionRecord lhs, ::TMPro::LigatureSubstitutionRecord rhs);
 
-  /// @brief Method set_componentGlyphIDs, addr 0x6d8d3bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_componentGlyphIDs, addr 0x6d74634, size 0x8, virtual false, abstract: false, final false
   inline void set_componentGlyphIDs(::ArrayW<uint32_t> value);
 
-  /// @brief Method set_ligatureGlyphID, addr 0x6d8d3cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ligatureGlyphID, addr 0x6d74644, size 0x8, virtual false, abstract: false, final false
   inline void set_ligatureGlyphID(uint32_t value);
 
   // Ctor Parameters []
@@ -52,7 +52,7 @@ public:
   constexpr LigatureSubstitutionRecord(::ArrayW<uint32_t> m_ComponentGlyphIDs, uint32_t m_LigatureGlyphID) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16136 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16134 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

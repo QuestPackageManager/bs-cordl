@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/InstanceTypeInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__List_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Rendering/zzzz__InstanceType_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(InstanceTypeInfo)
 namespace System::Collections::Generic {
@@ -38,25 +38,25 @@ public:
   /// @brief Field s_ParentTypes, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_ParentTypes, put = setStaticF_s_ParentTypes)) ::ArrayW<::UnityEngine::Rendering::InstanceType> s_ParentTypes;
 
-  /// @brief Method FlattenChildInstanceTypes, addr 0x6ca2024, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method FlattenChildInstanceTypes, addr 0x6c8929c, size 0x194, virtual false, abstract: false, final false
   static inline void FlattenChildInstanceTypes(::UnityEngine::Rendering::InstanceType instanceType, ::Unity::Collections::NativeList_1<::UnityEngine::Rendering::InstanceType> instanceTypes);
 
-  /// @brief Method GetChildTypes, addr 0x6ca2238, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetChildTypes, addr 0x6c894b0, size 0x80, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::UnityEngine::Rendering::InstanceType>* GetChildTypes(::UnityEngine::Rendering::InstanceType type);
 
-  /// @brief Method GetMaxChildTypeRecursively, addr 0x6ca1eb4, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method GetMaxChildTypeRecursively, addr 0x6c8912c, size 0x170, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::InstanceType GetMaxChildTypeRecursively(::UnityEngine::Rendering::InstanceType type);
 
-  /// @brief Method GetParentType, addr 0x6ca21b8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetParentType, addr 0x6c89430, size 0x80, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::InstanceType GetParentType(::UnityEngine::Rendering::InstanceType type);
 
-  /// @brief Method InitChildTypes, addr 0x6ca1b24, size 0x250, virtual false, abstract: false, final false
+  /// @brief Method InitChildTypes, addr 0x6c88d9c, size 0x250, virtual false, abstract: false, final false
   static inline void InitChildTypes();
 
-  /// @brief Method InitParentTypes, addr 0x6ca1a6c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method InitParentTypes, addr 0x6c88ce4, size 0xb8, virtual false, abstract: false, final false
   static inline void InitParentTypes();
 
-  /// @brief Method ValidateTypeRelationsAreCorrectlySorted, addr 0x6ca1d74, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method ValidateTypeRelationsAreCorrectlySorted, addr 0x6c88fec, size 0x140, virtual false, abstract: false, final false
   static inline void ValidateTypeRelationsAreCorrectlySorted();
 
   static inline ::ArrayW<::System::Collections::Generic::List_1<::UnityEngine::Rendering::InstanceType>*> getStaticF_s_ChildTypes();
@@ -82,7 +82,7 @@ public:
   InstanceTypeInfo(InstanceTypeInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18300 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18298 };
 
   /// @brief Field kInstanceTypeBitCount offset 0xffffffff size 0x4
   static constexpr int32_t kInstanceTypeBitCount{ static_cast<int32_t>(0x1) };

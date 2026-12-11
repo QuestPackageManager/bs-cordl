@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/NetworkInformation/LinuxNetworkInterface.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/NetworkInformation/zzzz__UnixNetworkInterface_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LinuxNetworkInterface)
 namespace System::Net::NetworkInformation {
 class IPInterfaceProperties;
@@ -39,12 +39,12 @@ public:
   /// @brief Field iface_path, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get_iface_path, put = __cordl_internal_set_iface_path)) ::StringW iface_path;
 
-  /// @brief Method GetIPProperties, addr 0x67baa08, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method GetIPProperties, addr 0x67a1c80, size 0x70, virtual true, abstract: false, final false
   inline ::System::Net::NetworkInformation::IPInterfaceProperties* GetIPProperties();
 
   static inline ::System::Net::NetworkInformation::LinuxNetworkInterface* New_ctor(::StringW name);
 
-  /// @brief Method ReadLine, addr 0x67badbc, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method ReadLine, addr 0x67a2034, size 0x264, virtual false, abstract: false, final false
   static inline ::StringW ReadLine(::StringW path);
 
   constexpr ::StringW const& __cordl_internal_get_iface_flags_path() const;
@@ -65,16 +65,16 @@ public:
 
   constexpr void __cordl_internal_set_iface_path(::StringW value);
 
-  /// @brief Method .ctor, addr 0x67ba914, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67a1b8c, size 0xe4, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
-  /// @brief Method get_IfacePath, addr 0x67baa00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IfacePath, addr 0x67a1c78, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_IfacePath();
 
-  /// @brief Method get_OperationalStatus, addr 0x67baa78, size 0x344, virtual true, abstract: false, final false
+  /// @brief Method get_OperationalStatus, addr 0x67a1cf0, size 0x344, virtual true, abstract: false, final false
   inline ::System::Net::NetworkInformation::OperationalStatus get_OperationalStatus();
 
-  /// @brief Method unitydroid_get_network_interface_up_state, addr 0x67ba9fc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method unitydroid_get_network_interface_up_state, addr 0x67a1c74, size 0x4, virtual false, abstract: false, final false
   static inline bool unitydroid_get_network_interface_up_state(::StringW ifname, ::by_ref<bool> is_up);
 
 protected:
@@ -92,7 +92,7 @@ public:
   LinuxNetworkInterface(LinuxNetworkInterface const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12634 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12632 };
 
   /// @brief Field iface_path, offset: 0x38, size: 0x8, def value: None
   ::StringW ___iface_path;

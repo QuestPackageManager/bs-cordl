@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Gameplay/EventSenders/NoopBlockLevelGameplayEventSender.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NoopBlockLevelGameplayEventSender)
 namespace BeatSaber::Analytics::Gameplay::EventSenders {
 class GameAnalyticsBeatmapLevelData;
@@ -32,10 +32,10 @@ public:
   static inline ::BeatSaber::Analytics::Gameplay::EventSenders::NoopBlockLevelGameplayEventSender* New_ctor();
 
   /// [NullableContext(1)]
-  /// @brief Method SendBlockLevelGameplayEvent, addr 0x350654c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method SendBlockLevelGameplayEvent, addr 0x34f9d54, size 0x4, virtual true, abstract: false, final true
   inline void SendBlockLevelGameplayEvent(::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData* levelData, ::StringW blockLevelJSON);
 
-  /// @brief Method .ctor, addr 0x350333c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34f6b44, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::BeatSaber::Analytics::Gameplay::EventSenders::IBlockLevelGameplayEventSender"
@@ -56,7 +56,7 @@ public:
   NoopBlockLevelGameplayEventSender(NoopBlockLevelGameplayEventSender const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22925 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22841 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/X509/X509V2CrlGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509V2CrlGenerator)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -84,64 +84,64 @@ public:
   /// @brief Field tbsGen, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_tbsGen, put = __cordl_internal_set_tbsGen)) ::Org::BouncyCastle::Asn1::X509::V2TbsCertListGenerator* tbsGen;
 
-  /// @brief Method AddCrl, addr 0x3905784, size 0x498, virtual false, abstract: false, final false
+  /// @brief Method AddCrl, addr 0x38eff9c, size 0x498, virtual false, abstract: false, final false
   inline void AddCrl(::Org::BouncyCastle::X509::X509Crl* other);
 
-  /// @brief Method AddCrlEntry, addr 0x39056bc, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method AddCrlEntry, addr 0x38efed4, size 0xc8, virtual false, abstract: false, final false
   inline void AddCrlEntry(::Org::BouncyCastle::Math::BigInteger* userCertificate, ::System::DateTime revocationDate, ::Org::BouncyCastle::Asn1::X509::X509Extensions* extensions);
 
-  /// @brief Method AddCrlEntry, addr 0x39054f4, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method AddCrlEntry, addr 0x38efd0c, size 0xc8, virtual false, abstract: false, final false
   inline void AddCrlEntry(::Org::BouncyCastle::Math::BigInteger* userCertificate, ::System::DateTime revocationDate, int32_t reason);
 
-  /// @brief Method AddCrlEntry, addr 0x39055bc, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method AddCrlEntry, addr 0x38efdd4, size 0x100, virtual false, abstract: false, final false
   inline void AddCrlEntry(::Org::BouncyCastle::Math::BigInteger* userCertificate, ::System::DateTime revocationDate, int32_t reason, ::System::DateTime invalidityDate);
 
-  /// @brief Method AddExtension, addr 0x3905efc, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method AddExtension, addr 0x38f0714, size 0x94, virtual false, abstract: false, final false
   inline void AddExtension(::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid, bool critical, ::ArrayW<uint8_t> extensionValue);
 
-  /// @brief Method AddExtension, addr 0x3905e1c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method AddExtension, addr 0x38f0634, size 0x1c, virtual false, abstract: false, final false
   inline void AddExtension(::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid, bool critical, ::Org::BouncyCastle::Asn1::Asn1Encodable* extensionValue);
 
-  /// @brief Method AddExtension, addr 0x3905e38, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method AddExtension, addr 0x38f0650, size 0xc4, virtual false, abstract: false, final false
   inline void AddExtension(::StringW oid, bool critical, ::ArrayW<uint8_t> extensionValue);
 
-  /// @brief Method AddExtension, addr 0x3905d84, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method AddExtension, addr 0x38f059c, size 0x98, virtual false, abstract: false, final false
   inline void AddExtension(::StringW oid, bool critical, ::Org::BouncyCastle::Asn1::Asn1Encodable* extensionValue);
 
   /// [Obsolete("Use Generate with an ISignatureFactory")]
-  /// @brief Method Generate, addr 0x3905f90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x38f07a8, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Crl* Generate(::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* privateKey);
 
   /// [Obsolete("Use Generate with an ISignatureFactory")]
-  /// @brief Method Generate, addr 0x3905f98, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x38f07b0, size 0x80, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Crl* Generate(::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* privateKey, ::Org::BouncyCastle::Security::SecureRandom* random);
 
-  /// @brief Method Generate, addr 0x3906018, size 0x47c, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x38f0830, size 0x47c, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Crl* Generate(::Org::BouncyCastle::Crypto::ISignatureFactory* signatureCalculatorFactory);
 
-  /// @brief Method GenerateCertList, addr 0x3906494, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method GenerateCertList, addr 0x38f0cac, size 0x58, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::TbsCertificateList* GenerateCertList();
 
-  /// @brief Method GenerateJcaObject, addr 0x39064ec, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method GenerateJcaObject, addr 0x38f0d04, size 0x190, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Crl* GenerateJcaObject(::Org::BouncyCastle::Asn1::X509::TbsCertificateList* tbsCrl, ::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* algId,
                                                                ::ArrayW<uint8_t> signature);
 
   static inline ::Org::BouncyCastle::X509::X509V2CrlGenerator* New_ctor();
 
-  /// @brief Method Reset, addr 0x3905380, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x38efb98, size 0x6c, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SetIssuerDN, addr 0x39053ec, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetIssuerDN, addr 0x38efc04, size 0x18, virtual false, abstract: false, final false
   inline void SetIssuerDN(::Org::BouncyCastle::Asn1::X509::X509Name* issuer);
 
-  /// @brief Method SetNextUpdate, addr 0x390547c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SetNextUpdate, addr 0x38efc94, size 0x78, virtual false, abstract: false, final false
   inline void SetNextUpdate(::System::DateTime date);
 
   /// [Obsolete("Not needed if Generate used with an ISignatureFactory")]
-  /// @brief Method SetSignatureAlgorithm, addr 0x3905c1c, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method SetSignatureAlgorithm, addr 0x38f0434, size 0x168, virtual false, abstract: false, final false
   inline void SetSignatureAlgorithm(::StringW signatureAlgorithm);
 
-  /// @brief Method SetThisUpdate, addr 0x3905404, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SetThisUpdate, addr 0x38efc1c, size 0x78, virtual false, abstract: false, final false
   inline void SetThisUpdate(::System::DateTime date);
 
   constexpr ::Org::BouncyCastle::Asn1::X509::X509ExtensionsGenerator* const& __cordl_internal_get_extGenerator() const;
@@ -174,10 +174,10 @@ public:
 
   constexpr void __cordl_internal_set_tbsGen(::Org::BouncyCastle::Asn1::X509::V2TbsCertListGenerator* value);
 
-  /// @brief Method .ctor, addr 0x39052f4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38efb0c, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_SignatureAlgNames, addr 0x390667c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_SignatureAlgNames, addr 0x38f0e94, size 0x50, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerable* get_SignatureAlgNames();
 
 protected:

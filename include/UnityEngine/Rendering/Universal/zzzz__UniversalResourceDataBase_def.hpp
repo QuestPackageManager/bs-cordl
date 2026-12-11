@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/UniversalResourceDataBase.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__ContextItem_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(UniversalResourceDataBase)
@@ -65,7 +65,7 @@ public:
   static ::UnityEngine::Rendering::Universal::UniversalResourceDataBase_ActiveID const Camera;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13002 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13000 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -95,26 +95,26 @@ public:
 
   __declspec(property(get = get_isAccessible, put = set_isAccessible)) bool isAccessible;
 
-  /// @brief Method CheckAndGetTextureHandle, addr 0x6cf3a3c, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method CheckAndGetTextureHandle, addr 0x6cdacb4, size 0x100, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Rendering::RenderGraphModule::TextureHandle> CheckAndGetTextureHandle(::by_ref<::ArrayW<::UnityEngine::Rendering::RenderGraphModule::TextureHandle>> handle);
 
-  /// @brief Method CheckAndGetTextureHandle, addr 0x6cf3c3c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method CheckAndGetTextureHandle, addr 0x6cdaeb4, size 0xb0, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle CheckAndGetTextureHandle(::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureHandle> handle);
 
-  /// @brief Method CheckAndSetTextureHandle, addr 0x6cf3b48, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method CheckAndSetTextureHandle, addr 0x6cdadc0, size 0xec, virtual false, abstract: false, final false
   inline void CheckAndSetTextureHandle(::by_ref<::ArrayW<::UnityEngine::Rendering::RenderGraphModule::TextureHandle>> handle,
                                        ::ArrayW<::UnityEngine::Rendering::RenderGraphModule::TextureHandle> newHandle);
 
-  /// @brief Method CheckAndSetTextureHandle, addr 0x6cf3d18, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method CheckAndSetTextureHandle, addr 0x6cdaf90, size 0x2c, virtual false, abstract: false, final false
   inline void CheckAndSetTextureHandle(::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureHandle> handle, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle newHandle);
 
-  /// @brief Method CheckAndWarnAboutAccessibility, addr 0x6cf38a8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method CheckAndWarnAboutAccessibility, addr 0x6cdab20, size 0x94, virtual false, abstract: false, final false
   inline bool CheckAndWarnAboutAccessibility();
 
-  /// @brief Method EndFrame, addr 0x6cf1dec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method EndFrame, addr 0x6cd9064, size 0x8, virtual false, abstract: false, final false
   inline void EndFrame();
 
-  /// @brief Method InitFrame, addr 0x6ceec80, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method InitFrame, addr 0x6cd5ef8, size 0xc, virtual false, abstract: false, final false
   inline void InitFrame();
 
   static inline ::UnityEngine::Rendering::Universal::UniversalResourceDataBase* New_ctor();
@@ -125,15 +125,15 @@ public:
 
   constexpr void __cordl_internal_set__isAccessible_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x6cf4260, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cdb4d8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isAccessible, addr 0x6cf4318, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isAccessible, addr 0x6cdb590, size 0x8, virtual false, abstract: false, final false
   inline bool get_isAccessible();
 
   /// [CompilerGenerated]
-  /// @brief Method set_isAccessible, addr 0x6cf4320, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isAccessible, addr 0x6cdb598, size 0x8, virtual false, abstract: false, final false
   inline void set_isAccessible(bool value);
 
 protected:
@@ -151,7 +151,7 @@ public:
   UniversalResourceDataBase(UniversalResourceDataBase const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13003 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13001 };
 
   /// [CompilerGenerated]
   /// @brief Field <isAccessible>k__BackingField, offset: 0x10, size: 0x1, def value: None

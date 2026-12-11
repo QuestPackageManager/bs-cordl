@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapCharacteristicAsyncInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/AppFlow/Initialization/zzzz__ScriptableObjectReferenceAsyncInstaller_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BeatmapCharacteristicAsyncInstaller)
 namespace GlobalNamespace {
 class BeatmapCharacteristicCollectionSO;
@@ -29,18 +29,18 @@ public:
   // Declarations
   __declspec(property(get = get_assetRuntimeKey)) ::StringW assetRuntimeKey;
 
-  /// @brief Method InstallBindings, addr 0x3a2859c, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x3a12d6c, size 0x98, virtual true, abstract: false, final false
   inline void InstallBindings();
 
-  /// @brief Method LoadCharacteristicCollectionAsync, addr 0x3a28634, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method LoadCharacteristicCollectionAsync, addr 0x3a12e04, size 0x84, virtual false, abstract: false, final false
   static inline ::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<::UnityW<::GlobalNamespace::BeatmapCharacteristicCollectionSO>> LoadCharacteristicCollectionAsync();
 
   static inline ::GlobalNamespace::BeatmapCharacteristicAsyncInstaller* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3a286b8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a12e88, size 0x44, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_assetRuntimeKey, addr 0x3a28558, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_assetRuntimeKey, addr 0x3a12d28, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_assetRuntimeKey();
 
 protected:
@@ -58,7 +58,7 @@ public:
   BeatmapCharacteristicAsyncInstaller(BeatmapCharacteristicAsyncInstaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21825 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21739 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

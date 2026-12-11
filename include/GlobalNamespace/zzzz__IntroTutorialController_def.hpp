@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/IntroTutorialController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -92,26 +92,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x5e50d6c, size 0x158, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e37fd8, size 0x158, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::IntroTutorialController__ShowFinishAnimationCoroutine_d__22* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5e50ec4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5e38130, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5e50ecc, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5e38138, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5e50f04, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5e38170, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x5e50d68, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x5e37fd4, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -139,7 +139,7 @@ public:
   constexpr void __cordl_internal_set__elapsedTime_5__2(float_t value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x5e50d60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e37fcc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -243,34 +243,34 @@ public:
   /// @brief Field introTutorialDidFinishEvent, offset 0x68, size 0x8
   __declspec(property(get = __cordl_internal_get_introTutorialDidFinishEvent, put = __cordl_internal_set_introTutorialDidFinishEvent)) ::System::Action* introTutorialDidFinishEvent;
 
-  /// @brief Method CleanUp, addr 0x5e50910, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method CleanUp, addr 0x5e37b7c, size 0x1e4, virtual false, abstract: false, final false
   inline void CleanUp();
 
-  /// @brief Method HandleGameDidPause, addr 0x5e50bf4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method HandleGameDidPause, addr 0x5e37e60, size 0x70, virtual false, abstract: false, final false
   inline void HandleGameDidPause();
 
-  /// @brief Method HandleGameDidResume, addr 0x5e50c64, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method HandleGameDidResume, addr 0x5e37ed0, size 0x38, virtual false, abstract: false, final false
   inline void HandleGameDidResume();
 
   static inline ::GlobalNamespace::IntroTutorialController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e5090c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e37b78, size 0x4, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method SetFinishAnimationParams, addr 0x5e50cf0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method SetFinishAnimationParams, addr 0x5e37f5c, size 0x6c, virtual false, abstract: false, final false
   inline void SetFinishAnimationParams(float_t progress);
 
-  /// @brief Method ShowFinishAnimation, addr 0x5e50b7c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method ShowFinishAnimation, addr 0x5e37de8, size 0x78, virtual false, abstract: false, final false
   inline void ShowFinishAnimation();
 
   /// [IteratorStateMachine(typeof(IntroTutorialController::<ShowFinishAnimationCoroutine>d__22))]
-  /// @brief Method ShowFinishAnimationCoroutine, addr 0x5e50c9c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method ShowFinishAnimationCoroutine, addr 0x5e37f08, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* ShowFinishAnimationCoroutine();
 
-  /// @brief Method Start, addr 0x5e50770, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e379dc, size 0x19c, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5e50af4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e37d60, size 0x88, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::GlobalNamespace::BloomFogParamsAnimator> const& __cordl_internal_get__bloomFogAnimator() const;
@@ -351,15 +351,15 @@ public:
 
   constexpr void __cordl_internal_set_introTutorialDidFinishEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e50d5c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e37fc8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_introTutorialDidFinishEvent, addr 0x5e50618, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_introTutorialDidFinishEvent, addr 0x5e37884, size 0xac, virtual false, abstract: false, final false
   inline void add_introTutorialDidFinishEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_introTutorialDidFinishEvent, addr 0x5e506c4, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_introTutorialDidFinishEvent, addr 0x5e37930, size 0xac, virtual false, abstract: false, final false
   inline void remove_introTutorialDidFinishEvent(::System::Action* value);
 
 protected:

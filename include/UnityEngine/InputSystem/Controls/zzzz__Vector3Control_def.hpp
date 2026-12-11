@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Controls/Vector3Control.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__InputControl_1_def.hpp"
@@ -48,21 +48,21 @@ public:
   /// @brief [InputControl(offset = 8, displayName = "Z")]
   __declspec(property(get = get_z, put = set_z)) ::UnityEngine::InputSystem::Controls::AxisControl* z;
 
-  /// @brief Method CalculateOptimizedControlDataType, addr 0x6964944, size 0x1ac, virtual true, abstract: false, final false
+  /// @brief Method CalculateOptimizedControlDataType, addr 0x694bbbc, size 0x1ac, virtual true, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::FourCC CalculateOptimizedControlDataType();
 
-  /// @brief Method EvaluateMagnitude, addr 0x6964874, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method EvaluateMagnitude, addr 0x694baec, size 0xd0, virtual true, abstract: false, final false
   inline float_t EvaluateMagnitude(void* statePtr);
 
-  /// @brief Method FinishSetup, addr 0x6964574, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x694b7ec, size 0xec, virtual true, abstract: false, final false
   inline void FinishSetup();
 
   static inline ::UnityEngine::InputSystem::Controls::Vector3Control* New_ctor();
 
-  /// @brief Method ReadUnprocessedValueFromState, addr 0x6964660, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method ReadUnprocessedValueFromState, addr 0x694b8d8, size 0xfc, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector3 ReadUnprocessedValueFromState(void* statePtr);
 
-  /// @brief Method WriteValueIntoState, addr 0x696475c, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method WriteValueIntoState, addr 0x694b9d4, size 0x118, virtual true, abstract: false, final false
   inline void WriteValueIntoState(::UnityEngine::Vector3 value, void* statePtr);
 
   constexpr ::UnityEngine::InputSystem::Controls::AxisControl* const& __cordl_internal_get__x_k__BackingField() const;
@@ -83,31 +83,31 @@ public:
 
   constexpr void __cordl_internal_set__z_k__BackingField(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
-  /// @brief Method .ctor, addr 0x69644f0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x694b768, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_x, addr 0x69644c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_x, addr 0x694b738, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::AxisControl* get_x();
 
   /// [CompilerGenerated]
-  /// @brief Method get_y, addr 0x69644d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_y, addr 0x694b748, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::AxisControl* get_y();
 
   /// [CompilerGenerated]
-  /// @brief Method get_z, addr 0x69644e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_z, addr 0x694b758, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::AxisControl* get_z();
 
   /// [CompilerGenerated]
-  /// @brief Method set_x, addr 0x69644c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_x, addr 0x694b740, size 0x8, virtual false, abstract: false, final false
   inline void set_x(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_y, addr 0x69644d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_y, addr 0x694b750, size 0x8, virtual false, abstract: false, final false
   inline void set_y(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_z, addr 0x69644e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_z, addr 0x694b760, size 0x8, virtual false, abstract: false, final false
   inline void set_z(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
 protected:
@@ -125,7 +125,7 @@ public:
   Vector3Control(Vector3Control const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11111 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11109 };
 
   /// [CompilerGenerated]
   /// @brief Field <x>k__BackingField, offset: 0x118, size: 0x8, def value: None

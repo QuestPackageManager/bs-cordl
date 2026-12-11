@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Data/ZeroOpNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/zzzz__ExpressionNode_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ZeroOpNode)
 namespace System::Collections::Generic {
@@ -45,33 +45,33 @@ public:
   /// @brief Field _op, offset 0x18, size 0x4
   __declspec(property(get = __cordl_internal_get__op, put = __cordl_internal_set__op)) int32_t _op;
 
-  /// @brief Method Bind, addr 0x649e504, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Bind, addr 0x648577c, size 0x4, virtual true, abstract: false, final false
   inline void Bind(::System::Data::DataTable* table, ::System::Collections::Generic::List_1<::System::Data::DataColumn*>* list);
 
-  /// @brief Method Eval, addr 0x649e508, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method Eval, addr 0x6485780, size 0xb4, virtual true, abstract: false, final false
   inline ::System::Object* Eval();
 
-  /// @brief Method Eval, addr 0x649e5c8, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method Eval, addr 0x6485840, size 0xc, virtual true, abstract: false, final false
   inline ::System::Object* Eval(::ArrayW<int32_t> recordNos);
 
-  /// @brief Method Eval, addr 0x649e5bc, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method Eval, addr 0x6485834, size 0xc, virtual true, abstract: false, final false
   inline ::System::Object* Eval(::System::Data::DataRow* row, ::System::Data::DataRowVersion version);
 
-  /// @brief Method HasLocalAggregate, addr 0x649e5e4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method HasLocalAggregate, addr 0x648585c, size 0x8, virtual true, abstract: false, final false
   inline bool HasLocalAggregate();
 
-  /// @brief Method HasRemoteAggregate, addr 0x649e5ec, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method HasRemoteAggregate, addr 0x6485864, size 0x8, virtual true, abstract: false, final false
   inline bool HasRemoteAggregate();
 
-  /// @brief Method IsConstant, addr 0x649e5d4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method IsConstant, addr 0x648584c, size 0x8, virtual true, abstract: false, final false
   inline bool IsConstant();
 
-  /// @brief Method IsTableConstant, addr 0x649e5dc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method IsTableConstant, addr 0x6485854, size 0x8, virtual true, abstract: false, final false
   inline bool IsTableConstant();
 
   static inline ::System::Data::ZeroOpNode* New_ctor(int32_t op);
 
-  /// @brief Method Optimize, addr 0x649e5f4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Optimize, addr 0x648586c, size 0x4, virtual true, abstract: false, final false
   inline ::System::Data::ExpressionNode* Optimize();
 
   constexpr int32_t const& __cordl_internal_get__op() const;
@@ -80,7 +80,7 @@ public:
 
   constexpr void __cordl_internal_set__op(int32_t value);
 
-  /// @brief Method .ctor, addr 0x649e4f8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6485770, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t op);
 
 protected:
@@ -98,7 +98,7 @@ public:
   ZeroOpNode(ZeroOpNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14076 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14074 };
 
   /// @brief Field _op, offset: 0x18, size: 0x4, def value: None
   int32_t ____op;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/SupplementalDataEntry.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SupplementalDataEntry)
 // Forward declare root types
@@ -45,13 +45,13 @@ public:
 
   constexpr void __cordl_internal_set_mDataType(int32_t value);
 
-  /// @brief Method .ctor, addr 0x37225fc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x370ce14, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t dataType, ::ArrayW<uint8_t> data);
 
-  /// @brief Method get_Data, addr 0x3722610, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Data, addr 0x370ce28, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Data();
 
-  /// @brief Method get_DataType, addr 0x3722608, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_DataType, addr 0x370ce20, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_DataType();
 
 protected:

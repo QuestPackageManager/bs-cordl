@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Icao/LdsVersionInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LdsVersionInfo)
 namespace Org::BouncyCastle::Asn1 {
 class Asn1Object;
@@ -38,20 +38,20 @@ public:
   /// @brief Field unicodeVersion, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_unicodeVersion, put = __cordl_internal_set_unicodeVersion)) ::Org::BouncyCastle::Asn1::DerPrintableString* unicodeVersion;
 
-  /// @brief Method GetInstance, addr 0x36ffcfc, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x36ea514, size 0xa0, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Icao::LdsVersionInfo* GetInstance(::System::Object* obj);
 
-  /// @brief Method GetLdsVersion, addr 0x37002e0, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method GetLdsVersion, addr 0x36eaaf8, size 0x1c, virtual true, abstract: false, final false
   inline ::StringW GetLdsVersion();
 
-  /// @brief Method GetUnicodeVersion, addr 0x37002fc, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method GetUnicodeVersion, addr 0x36eab14, size 0x1c, virtual true, abstract: false, final false
   inline ::StringW GetUnicodeVersion();
 
   static inline ::Org::BouncyCastle::Asn1::Icao::LdsVersionInfo* New_ctor(::StringW ldsVersion, ::StringW unicodeVersion);
 
   static inline ::Org::BouncyCastle::Asn1::Icao::LdsVersionInfo* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method ToAsn1Object, addr 0x3700318, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x36eab30, size 0xf0, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::DerPrintableString* const& __cordl_internal_get_ldsVersion() const;
@@ -66,10 +66,10 @@ public:
 
   constexpr void __cordl_internal_set_unicodeVersion(::Org::BouncyCastle::Asn1::DerPrintableString* value);
 
-  /// @brief Method .ctor, addr 0x3700178, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36ea990, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::StringW ldsVersion, ::StringW unicodeVersion);
 
-  /// @brief Method .ctor, addr 0x3700204, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36eaa1c, size 0xdc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
 protected:

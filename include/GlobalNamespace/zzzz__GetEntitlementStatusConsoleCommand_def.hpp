@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GetEntitlementStatusConsoleCommand.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ConsoleCommandBase_def.hpp"
 #include "GlobalNamespace/zzzz__EntitlementStatus_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(GetEntitlementStatusConsoleCommand)
@@ -58,11 +58,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x3587298, size 0x7d4, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x3571ab0, size 0x7d4, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x3587a6c, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x3572284, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -81,7 +81,7 @@ public:
                                                                   ::System::Runtime::CompilerServices::TaskAwaiter_1<::GlobalNamespace::EntitlementStatus> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19781 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19779 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -139,10 +139,10 @@ public:
   __declspec(property(get = get_description)) ::StringW description;
 
   /// [AsyncStateMachine(typeof(GetEntitlementStatusConsoleCommand::<ExecuteAsync>d__9))]
-  /// @brief Method ExecuteAsync, addr 0x358706c, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method ExecuteAsync, addr 0x3571884, size 0xdc, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<bool>* ExecuteAsync(::System::Collections::Generic::List_1<::GlobalNamespace::ConsoleMessage>* messages);
 
-  /// @brief Method Initialize, addr 0x35868fc, size 0x770, virtual true, abstract: false, final false
+  /// @brief Method Initialize, addr 0x3571114, size 0x770, virtual true, abstract: false, final false
   inline void Initialize();
 
   static inline ::GlobalNamespace::GetEntitlementStatusConsoleCommand* New_ctor();
@@ -171,13 +171,13 @@ public:
 
   constexpr void __cordl_internal_set__packId(::GlobalNamespace::OptionalArgument_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x3587148, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3571960, size 0x150, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_commandName, addr 0x3586874, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_commandName, addr 0x357108c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_commandName();
 
-  /// @brief Method get_description, addr 0x35868b8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_description, addr 0x35710d0, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_description();
 
 protected:
@@ -195,7 +195,7 @@ public:
   GetEntitlementStatusConsoleCommand(GetEntitlementStatusConsoleCommand const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19782 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19780 };
 
   /// [Inject]
   /// @brief Field _entitlementModel, offset: 0x38, size: 0x8, def value: None

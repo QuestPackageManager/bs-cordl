@@ -37,7 +37,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::CompositeLightController_AxisTargetRegistration::*)(::GlobalNamespace::LightAxis, ::UnityEngine::Transform*)>(
     &::GlobalNamespace::CompositeLightController_AxisTargetRegistration::AssignAxis)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x5de7c7c;
+  constexpr static std::size_t addrs = 0x5dcedec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -52,7 +52,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::CompositeLightController_AxisTargetRegistration::*)()>(
     &::GlobalNamespace::CompositeLightController_AxisTargetRegistration::_ctor)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x5de7c08;
+  constexpr static std::size_t addrs = 0x5dced78;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -129,7 +129,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::CompositeLightController___c__DisplayClass21_0::*)()>(
     &::GlobalNamespace::CompositeLightController___c__DisplayClass21_0::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5de9838;
+  constexpr static std::size_t addrs = 0x5dd09a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -164,7 +164,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::CompositeLightController___c__DisplayClass21_1::*)()>(
     &::GlobalNamespace::CompositeLightController___c__DisplayClass21_1::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5de983c;
+  constexpr static std::size_t addrs = 0x5dd09ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -178,7 +178,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::CompositeLightController___c__DisplayClass21_1::*)(float_t)>(
     &::GlobalNamespace::CompositeLightController___c__DisplayClass21_1::_RegisterFloatFxCallbacks_b__0)> {
   constexpr static std::size_t size = 0xe0;
-  constexpr static std::size_t addrs = 0x5deb38c;
+  constexpr static std::size_t addrs = 0x5dd24fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::CompositeLightController___c__DisplayClass21_1*>(),
@@ -242,7 +242,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::CompositeLightControllerSet*>* (
     ::GlobalNamespace::CompositeLightController::*)()>(&::GlobalNamespace::CompositeLightController::get_sets)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5de55c0;
+  constexpr static std::size_t addrs = 0x5dcc730;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::CompositeLightController*>(), { "get_sets", {}, {} })));
@@ -255,7 +255,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::GlobalNamespace::CompositeLayoutBase* (::GlobalNamespace::CompositeLightController::*)()>(
     &::GlobalNamespace::CompositeLightController::get_layout)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5de55c8;
+  constexpr static std::size_t addrs = 0x5dcc738;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::CompositeLightController*>(), { "get_layout", {}, {} })));
@@ -269,7 +269,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::
     ::GlobalNamespace::BeatmapCallbacksController*, ::GlobalNamespace::ColorManager*, ::Tweening::SongTimeTweeningManager*, ::GlobalNamespace::LightWithIdManager*,
     ::GlobalNamespace::IBpmController*)>(&::GlobalNamespace::CompositeLightController::Initialize)> {
   constexpr static std::size_t size = 0x770;
-  constexpr static std::size_t addrs = 0x5de55d0;
+  constexpr static std::size_t addrs = 0x5dcc740;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -287,7 +287,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::CompositeLightController::*)()>(&::GlobalNamespace::CompositeLightController::OnDestroy)> {
   constexpr static std::size_t size = 0x8e0;
-  constexpr static std::size_t addrs = 0x5de6e8c;
+  constexpr static std::size_t addrs = 0x5dcdffc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::CompositeLightController*>(), { "OnDestroy", {}, {} })));
@@ -300,7 +300,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Color (::GlobalNamespace::CompositeLightController::*)(::GlobalNamespace::EnvironmentColorType, bool, float_t)>(
     &::GlobalNamespace::CompositeLightController::ResolveColor)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x5de792c;
+  constexpr static std::size_t addrs = 0x5dcea9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -317,7 +317,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
                          ::System::Collections::Generic::Dictionary_2<::UnityW<::UnityEngine::Transform>, ::GlobalNamespace::CompositeLightController_AxisTargetRegistration*>*)>(
         &::GlobalNamespace::CompositeLightController::CollectAxisTargets)> {
   constexpr static std::size_t size = 0x2a8;
-  constexpr static std::size_t addrs = 0x5de7960;
+  constexpr static std::size_t addrs = 0x5dcead0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -338,7 +338,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::
     ::GlobalNamespace::BeatmapCallbacksController*, ::GlobalNamespace::CompositeLightControllerSet*, ::GlobalNamespace::CompositeModificationFlags, ::Tweening::SongTimeTweeningManager*,
     ::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::LightRotationEventHandler*>*)>(&::GlobalNamespace::CompositeLightController::RegisterRotationCallbacks)> {
   constexpr static std::size_t size = 0x56c;
-  constexpr static std::size_t addrs = 0x5de5d40;
+  constexpr static std::size_t addrs = 0x5dcceb0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -359,7 +359,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::
     ::GlobalNamespace::LightGroupTranslationLimits*, ::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::LightTranslationEventHandler*>*)>(
     &::GlobalNamespace::CompositeLightController::RegisterTranslationCallbacks)> {
   constexpr static std::size_t size = 0x5ac;
-  constexpr static std::size_t addrs = 0x5de62ac;
+  constexpr static std::size_t addrs = 0x5dcd41c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -380,7 +380,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::
     ::GlobalNamespace::BeatmapCallbacksController*, ::GlobalNamespace::CompositeLightControllerSet*, ::Tweening::SongTimeTweeningManager*,
     ::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::FloatFxEventHandler*>*)>(&::GlobalNamespace::CompositeLightController::RegisterFloatFxCallbacks)> {
   constexpr static std::size_t size = 0x3cc;
-  constexpr static std::size_t addrs = 0x5de6858;
+  constexpr static std::size_t addrs = 0x5dcd9c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -401,7 +401,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::
     ::GlobalNamespace::IBpmController*, ::System::Collections::Generic::Dictionary_2<int32_t, ::System::Collections::Generic::List_1<::GlobalNamespace::LightColorEventHandler*>*>*)>(
     &::GlobalNamespace::CompositeLightController::RegisterColorTargetsCallbacks)> {
   constexpr static std::size_t size = 0x1b0;
-  constexpr static std::size_t addrs = 0x5de6c24;
+  constexpr static std::size_t addrs = 0x5dcdd94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -423,7 +423,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::
     ::System::Collections::Generic::Dictionary_2<int32_t, ::System::Collections::Generic::List_1<::GlobalNamespace::LightColorEventHandler*>*>*, int32_t, int32_t)>(
     &::GlobalNamespace::CompositeLightController::RegisterOneColorHandler)> {
   constexpr static std::size_t size = 0x3d0;
-  constexpr static std::size_t addrs = 0x5de9924;
+  constexpr static std::size_t addrs = 0x5dd0a94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -444,7 +444,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::CompositeLightController::*)(::GlobalNamespace::BeatmapCallbacksController*)>(
     &::GlobalNamespace::CompositeLightController::RegisterColorBoostCallbacks)> {
   constexpr static std::size_t size = 0xb8;
-  constexpr static std::size_t addrs = 0x5de6dd4;
+  constexpr static std::size_t addrs = 0x5dcdf44;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -459,7 +459,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::CompositeLightController::*)(::GlobalNamespace::LightRotationBeatmapEventData*)>(
     &::GlobalNamespace::CompositeLightController::HandleRotationChangeBeatmapEvent)> {
   constexpr static std::size_t size = 0x15c;
-  constexpr static std::size_t addrs = 0x5dea028;
+  constexpr static std::size_t addrs = 0x5dd1198;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -474,7 +474,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::CompositeLightController::*)(::GlobalNamespace::LightTranslationBeatmapEventData*)>(
     &::GlobalNamespace::CompositeLightController::HandleTranslationChangeBeatmapEvent)> {
   constexpr static std::size_t size = 0x15c;
-  constexpr static std::size_t addrs = 0x5dea1cc;
+  constexpr static std::size_t addrs = 0x5dd133c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -489,7 +489,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::CompositeLightController::*)(::GlobalNamespace::FloatFxBeatmapEventData*)>(
     &::GlobalNamespace::CompositeLightController::HandleFloatFxChangeBeatmapEvent)> {
   constexpr static std::size_t size = 0x15c;
-  constexpr static std::size_t addrs = 0x5dea3c4;
+  constexpr static std::size_t addrs = 0x5dd1534;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -504,7 +504,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::CompositeLightController::*)(::GlobalNamespace::LightColorBeatmapEventData*)>(
     &::GlobalNamespace::CompositeLightController::HandleColorTargetsChangeBeatmapEvent)> {
   constexpr static std::size_t size = 0x210;
-  constexpr static std::size_t addrs = 0x5dea5d8;
+  constexpr static std::size_t addrs = 0x5dd1748;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -519,7 +519,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::CompositeLightController::*)(::GlobalNamespace::ColorBoostBeatmapEventData*)>(
     &::GlobalNamespace::CompositeLightController::HandleColorBoostBeatmapEvent)> {
   constexpr static std::size_t size = 0x2dc;
-  constexpr static std::size_t addrs = 0x5deac38;
+  constexpr static std::size_t addrs = 0x5dd1da8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -533,7 +533,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::CompositeLightController::*)()>(&::GlobalNamespace::CompositeLightController::_ctor)> {
   constexpr static std::size_t size = 0x27c;
-  constexpr static std::size_t addrs = 0x5deb074;
+  constexpr static std::size_t addrs = 0x5dd21e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::CompositeLightController*>(), { ".ctor", {}, {} })));

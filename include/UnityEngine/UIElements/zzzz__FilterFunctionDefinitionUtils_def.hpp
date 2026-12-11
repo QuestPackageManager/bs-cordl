@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/FilterFunctionDefinitionUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FilterFunctionDefinitionUtils)
 namespace UnityEngine::UIElements {
 class FilterFunctionDefinition;
@@ -62,28 +62,28 @@ public:
   /// @brief Field s_TintDef, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_TintDef, put = setStaticF_s_TintDef)) ::UnityW<::UnityEngine::UIElements::FilterFunctionDefinition> s_TintDef;
 
-  /// @brief Method ApplyBlurSettings, addr 0x7275038, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method ApplyBlurSettings, addr 0x725c2bc, size 0xc8, virtual false, abstract: false, final false
   static inline void ApplyBlurSettings(::UnityEngine::MaterialPropertyBlock* mpb, ::UnityEngine::UIElements::FilterPassContext context);
 
-  /// @brief Method ApplySettings, addr 0x7275100, size 0x5d8, virtual false, abstract: false, final false
+  /// @brief Method ApplySettings, addr 0x725c384, size 0x5d8, virtual false, abstract: false, final false
   static inline void ApplySettings(::UnityEngine::MaterialPropertyBlock* mpb, ::UnityEngine::UIElements::FilterPassContext context);
 
-  /// @brief Method ComputeHorizontalBlurMargins, addr 0x7274e54, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method ComputeHorizontalBlurMargins, addr 0x725c0d8, size 0xf4, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::PostProcessingMargins ComputeHorizontalBlurMargins(::UnityEngine::UIElements::FilterFunction func);
 
-  /// @brief Method ComputeVerticalBlurMargins, addr 0x7274f48, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method ComputeVerticalBlurMargins, addr 0x725c1cc, size 0xf0, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::PostProcessingMargins ComputeVerticalBlurMargins(::UnityEngine::UIElements::FilterFunction func);
 
-  /// @brief Method CreateBlurFilterFunctionDefinition, addr 0x72747f0, size 0x3c0, virtual false, abstract: false, final false
+  /// @brief Method CreateBlurFilterFunctionDefinition, addr 0x725ba74, size 0x3c0, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::UIElements::FilterFunctionDefinition> CreateBlurFilterFunctionDefinition();
 
-  /// @brief Method CreateColorEffectFilterFunctionDefinition, addr 0x7274bb0, size 0x2a4, virtual false, abstract: false, final false
+  /// @brief Method CreateColorEffectFilterFunctionDefinition, addr 0x725be34, size 0x2a4, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::UIElements::FilterFunctionDefinition> CreateColorEffectFilterFunctionDefinition(::UnityEngine::UIElements::FilterFunctionType filterType);
 
-  /// @brief Method GetBuiltinDefinition, addr 0x727444c, size 0x3a4, virtual false, abstract: false, final false
+  /// @brief Method GetBuiltinDefinition, addr 0x725b6d0, size 0x3a4, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::UIElements::FilterFunctionDefinition> GetBuiltinDefinition(::UnityEngine::UIElements::FilterFunctionType type);
 
-  /// @brief Method GetBuiltinFilterName, addr 0x72742c8, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method GetBuiltinFilterName, addr 0x725b54c, size 0x184, virtual false, abstract: false, final false
   static inline ::StringW GetBuiltinFilterName(::UnityEngine::UIElements::FilterFunctionType type);
 
   static inline ::UnityW<::UnityEngine::UIElements::FilterFunctionDefinition> getStaticF_s_BlurDef();

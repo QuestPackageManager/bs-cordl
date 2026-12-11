@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightSwitchEventEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BasicBeatmapEventType_def.hpp"
@@ -133,39 +133,39 @@ public:
 
   __declspec(property(get = get_lightsId)) int32_t lightsId;
 
-  /// @brief Method ApplyDefaultColor, addr 0x5df5d14, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method ApplyDefaultColor, addr 0x5ddce84, size 0xdc, virtual false, abstract: false, final false
   inline void ApplyDefaultColor();
 
-  /// @brief Method CheckNextEventForFade, addr 0x5df61f4, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method CheckNextEventForFade, addr 0x5ddd364, size 0x23c, virtual false, abstract: false, final false
   inline void CheckNextEventForFade(::GlobalNamespace::BasicBeatmapEventData* basicBeatmapEventData);
 
-  /// @brief Method GetDefaultColors, addr 0x5df5b40, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultColors, addr 0x5ddccb0, size 0xe4, virtual false, abstract: false, final false
   inline ::System::ValueTuple_2<::UnityEngine::Color, ::UnityEngine::Color> GetDefaultColors();
 
-  /// @brief Method GetHighlightColor, addr 0x5df64cc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method GetHighlightColor, addr 0x5ddd63c, size 0x9c, virtual false, abstract: false, final false
   inline ::UnityEngine::Color GetHighlightColor(int32_t beatmapEventValue, bool colorBoost);
 
-  /// @brief Method GetNormalColor, addr 0x5df6430, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method GetNormalColor, addr 0x5ddd5a0, size 0x9c, virtual false, abstract: false, final false
   inline ::UnityEngine::Color GetNormalColor(int32_t beatmapEventValue, bool colorBoost);
 
-  /// @brief Method HandleColorBoostBeatmapEvent, addr 0x5df6568, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method HandleColorBoostBeatmapEvent, addr 0x5ddd6d8, size 0xdc, virtual false, abstract: false, final false
   inline void HandleColorBoostBeatmapEvent(::GlobalNamespace::ColorBoostBeatmapEventData* eventData);
 
-  /// @brief Method HandleColorChangeBeatmapEvent, addr 0x5df5e10, size 0x3e4, virtual false, abstract: false, final false
+  /// @brief Method HandleColorChangeBeatmapEvent, addr 0x5ddcf80, size 0x3e4, virtual false, abstract: false, final false
   inline void HandleColorChangeBeatmapEvent(::GlobalNamespace::BasicBeatmapEventData* basicBeatmapEventData);
 
   static inline ::GlobalNamespace::LightSwitchEventEffect* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5df5c60, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5ddcdd0, size 0xb4, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method SetColor, addr 0x5df5df0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetColor, addr 0x5ddcf60, size 0x20, virtual false, abstract: false, final false
   inline void SetColor(::UnityEngine::Color color);
 
-  /// @brief Method SetupTweenAndSaveOtherColors, addr 0x5df5c24, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method SetupTweenAndSaveOtherColors, addr 0x5ddcd94, size 0x3c, virtual false, abstract: false, final false
   inline void SetupTweenAndSaveOtherColors(::UnityEngine::Color fromColor, ::UnityEngine::Color toColor, ::UnityEngine::Color alternativeFromColor, ::UnityEngine::Color alternativeToColor);
 
-  /// @brief Method Start, addr 0x5df5840, size 0x300, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5ddc9b0, size 0x300, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityEngine::Color const& __cordl_internal_get__alternativeFromColor() const;
@@ -300,13 +300,13 @@ public:
 
   constexpr void __cordl_internal_set__usingBoostColors(bool value);
 
-  /// @brief Method .ctor, addr 0x5df6644, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ddd7b4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_eventType, addr 0x5df5838, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_eventType, addr 0x5ddc9a8, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BasicBeatmapEventType get_eventType();
 
-  /// @brief Method get_lightsId, addr 0x5df5830, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightsId, addr 0x5ddc9a0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_lightsId();
 
 protected:

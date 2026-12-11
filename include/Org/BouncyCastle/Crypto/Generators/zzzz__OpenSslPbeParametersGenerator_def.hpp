@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Generators/OpenSslPbeParametersGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Crypto/zzzz__PbeParametersGenerator_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(OpenSslPbeParametersGenerator)
 namespace Org::BouncyCastle::Crypto {
@@ -31,30 +31,30 @@ public:
   /// @brief Field digest, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_digest, put = __cordl_internal_set_digest)) ::Org::BouncyCastle::Crypto::IDigest* digest;
 
-  /// @brief Method GenerateDerivedKey, addr 0x3691288, size 0x388, virtual false, abstract: false, final false
+  /// @brief Method GenerateDerivedKey, addr 0x367baa0, size 0x388, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GenerateDerivedKey(int32_t bytesNeeded);
 
-  /// @brief Method GenerateDerivedMacParameters, addr 0x36918a4, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method GenerateDerivedMacParameters, addr 0x367c0bc, size 0x98, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::ICipherParameters* GenerateDerivedMacParameters(int32_t keySize);
 
-  /// @brief Method GenerateDerivedParameters, addr 0x369161c, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method GenerateDerivedParameters, addr 0x367be34, size 0x9c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::ICipherParameters* GenerateDerivedParameters(::StringW algorithm, int32_t keySize);
 
-  /// @brief Method GenerateDerivedParameters, addr 0x36917a0, size 0x104, virtual true, abstract: false, final false
+  /// @brief Method GenerateDerivedParameters, addr 0x367bfb8, size 0x104, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::ICipherParameters* GenerateDerivedParameters(::StringW algorithm, int32_t keySize, int32_t ivSize);
 
   /// [Obsolete("Use version with \'algorithm\' parameter")]
-  /// @brief Method GenerateDerivedParameters, addr 0x3691610, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method GenerateDerivedParameters, addr 0x367be28, size 0xc, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::ICipherParameters* GenerateDerivedParameters(int32_t keySize);
 
   /// [Obsolete("Use version with \'algorithm\' parameter")]
-  /// @brief Method GenerateDerivedParameters, addr 0x36916b8, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method GenerateDerivedParameters, addr 0x367bed0, size 0xe8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::ICipherParameters* GenerateDerivedParameters(int32_t keySize, int32_t ivSize);
 
-  /// @brief Method Init, addr 0x3691280, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x367ba98, size 0x8, virtual true, abstract: false, final false
   inline void Init(::ArrayW<uint8_t> password, ::ArrayW<uint8_t> salt);
 
-  /// @brief Method Init, addr 0x3691278, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x367ba90, size 0x8, virtual true, abstract: false, final false
   inline void Init(::ArrayW<uint8_t> password, ::ArrayW<uint8_t> salt, int32_t iterationCount);
 
   static inline ::Org::BouncyCastle::Crypto::Generators::OpenSslPbeParametersGenerator* New_ctor();
@@ -65,7 +65,7 @@ public:
 
   constexpr void __cordl_internal_set_digest(::Org::BouncyCastle::Crypto::IDigest* value);
 
-  /// @brief Method .ctor, addr 0x369121c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x367ba34, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

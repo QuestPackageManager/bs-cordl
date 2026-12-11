@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Prng/X931Rng.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X931Rng)
 namespace Org::BouncyCastle::Crypto {
@@ -50,22 +50,22 @@ public:
   /// @brief Field mV, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get_mV, put = __cordl_internal_set_mV)) ::ArrayW<uint8_t> mV;
 
-  /// @brief Method Generate, addr 0x36d1234, size 0x480, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x36bba4c, size 0x480, virtual false, abstract: false, final false
   inline int32_t Generate(::ArrayW<uint8_t> output, bool predictionResistant);
 
-  /// @brief Method Increment, addr 0x36d1808, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Increment, addr 0x36bc020, size 0x44, virtual false, abstract: false, final false
   inline void Increment(::ArrayW<uint8_t> val);
 
-  /// @brief Method IsTooLarge, addr 0x36d16b4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method IsTooLarge, addr 0x36bbecc, size 0x14, virtual false, abstract: false, final false
   static inline bool IsTooLarge(::ArrayW<uint8_t> bytes, int32_t maxBytes);
 
   static inline ::Org::BouncyCastle::Crypto::Prng::X931Rng* New_ctor(::Org::BouncyCastle::Crypto::IBlockCipher* engine, ::ArrayW<uint8_t> dateTimeVector,
                                                                      ::Org::BouncyCastle::Crypto::IEntropySource* entropySource);
 
-  /// @brief Method Process, addr 0x36d16c8, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method Process, addr 0x36bbee0, size 0x140, virtual false, abstract: false, final false
   inline void Process(::ArrayW<uint8_t> res, ::ArrayW<uint8_t> a, ::ArrayW<uint8_t> b);
 
-  /// @brief Method Reseed, addr 0x36d184c, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method Reseed, addr 0x36bc064, size 0x190, virtual false, abstract: false, final false
   inline void Reseed();
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get_mDT() const;
@@ -110,10 +110,10 @@ public:
 
   constexpr void __cordl_internal_set_mV(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x36d1038, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36bb850, size 0x1fc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IBlockCipher* engine, ::ArrayW<uint8_t> dateTimeVector, ::Org::BouncyCastle::Crypto::IEntropySource* entropySource);
 
-  /// @brief Method get_EntropySource, addr 0x36d19dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_EntropySource, addr 0x36bc1f4, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::IEntropySource* get_EntropySource();
 
 protected:

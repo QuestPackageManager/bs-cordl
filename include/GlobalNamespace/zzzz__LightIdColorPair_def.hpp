@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightIdColorPair.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -79,16 +79,16 @@ public:
 
   constexpr void __cordl_internal_set_lightId(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5e84bf8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e6be64, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_lightColor, addr 0x5e84ba8, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method get_lightColor, addr 0x5e6be14, size 0x40, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_lightColor();
 
-  /// @brief Method get_useScriptableObjectColor, addr 0x5e84be8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useScriptableObjectColor, addr 0x5e6be54, size 0x8, virtual false, abstract: false, final false
   inline bool get_useScriptableObjectColor();
 
-  /// @brief Method set_useScriptableObjectColor, addr 0x5e84bf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_useScriptableObjectColor, addr 0x5e6be5c, size 0x8, virtual false, abstract: false, final false
   inline void set_useScriptableObjectColor(bool value);
 
 protected:
@@ -106,7 +106,7 @@ public:
   LightIdColorPair(LightIdColorPair const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24533 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24449 };
 
   /// @brief Field lightId, offset: 0x10, size: 0x4, def value: None
   int32_t ___lightId;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Unity/Mathematics/float3.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -99,7 +99,7 @@ public:
 
   constexpr void __cordl_internal_set_z(float_t value);
 
-  /// @brief Method .ctor, addr 0x6ab7f70, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9f1e8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::float3 v);
 
 protected:
@@ -117,7 +117,7 @@ public:
   float3_DebuggerProxy(float3_DebuggerProxy const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13412 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13410 };
 
   /// @brief Field x, offset: 0x10, size: 0x4, def value: None
   float_t ___x;
@@ -514,420 +514,420 @@ public:
   /// @brief Convert operator to "::System::IFormattable"
   constexpr operator ::System::IFormattable*();
 
-  /// @brief Method Equals, addr 0x6ab7cd4, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6a9ef4c, size 0x9c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* o);
 
-  /// @brief Method Equals, addr 0x6ab7ca4, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6a9ef1c, size 0x30, virtual true, abstract: false, final true
   inline bool Equals(::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method GetHashCode, addr 0x6ab7d70, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6a9efe8, size 0x44, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x6ab7db4, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6a9f02c, size 0xd8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ToString, addr 0x6ab7e8c, size 0xdc, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x6a9f104, size 0xdc, virtual true, abstract: false, final true
   inline ::StringW ToString(::StringW format, ::System::IFormatProvider* formatProvider);
 
-  /// @brief Method .ctor, addr 0x6ab6c30, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9dea8, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::bool3 v);
 
-  /// @brief Method .ctor, addr 0x6ab6e04, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9e07c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::double3 v);
 
-  /// @brief Method .ctor, addr 0x6ab6cc4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9df3c, size 0x60, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::half v);
 
-  /// @brief Method .ctor, addr 0x6ab6d24, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9df9c, size 0xd0, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::half3 v);
 
-  /// @brief Method .ctor, addr 0x6ab6c7c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9def4, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::int3 v);
 
-  /// @brief Method .ctor, addr 0x6ab6ca8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9df20, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::uint3 v);
 
-  /// @brief Method .ctor, addr 0x6ab6c14, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9de8c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(bool v);
 
-  /// @brief Method .ctor, addr 0x6ab6df4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9e06c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(double_t v);
 
-  /// @brief Method .ctor, addr 0x6ab6c08, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9de80, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t v);
 
-  /// @brief Method .ctor, addr 0x6ab6c6c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9dee4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(int32_t v);
 
-  /// @brief Method .ctor, addr 0x6ab6c98, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9df10, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(uint32_t v);
 
-  /// @brief Method .ctor, addr 0x6ab6bd8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9de50, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t x, float_t y, float_t z);
 
-  /// @brief Method .ctor, addr 0x6ab6be4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9de5c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t x, ::Unity::Mathematics::float2 yz);
 
-  /// @brief Method .ctor, addr 0x6ab6bf0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9de68, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::float2 xy, float_t z);
 
-  /// @brief Method .ctor, addr 0x6ab6bfc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a9de74, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::float3 xyz);
 
   static inline ::Unity::Mathematics::float3 getStaticF_zero();
 
-  /// @brief Method get_Item, addr 0x6ab7c94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6a9ef0c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_Item(int32_t index);
 
-  /// @brief Method get_xx, addr 0x6ab7c00, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_xx, addr 0x6a9ee78, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float2 get_xx();
 
-  /// @brief Method get_xxx, addr 0x6ab7a50, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xxx, addr 0x6a9ecc8, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_xxx();
 
-  /// @brief Method get_xxxx, addr 0x6ab74fc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_xxxx, addr 0x6a9e774, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xxxx();
 
-  /// @brief Method get_xxxy, addr 0x6ab7510, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xxxy, addr 0x6a9e788, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xxxy();
 
-  /// @brief Method get_xxxz, addr 0x6ab7520, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_xxxz, addr 0x6a9e798, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xxxz();
 
-  /// @brief Method get_xxy, addr 0x6ab7a60, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_xxy, addr 0x6a9ecd8, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_xxy();
 
-  /// @brief Method get_xxyx, addr 0x6ab7534, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xxyx, addr 0x6a9e7ac, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xxyx();
 
-  /// @brief Method get_xxyy, addr 0x6ab7544, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xxyy, addr 0x6a9e7bc, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xxyy();
 
-  /// @brief Method get_xxyz, addr 0x6ab7554, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xxyz, addr 0x6a9e7cc, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xxyz();
 
-  /// @brief Method get_xxz, addr 0x6ab7a6c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xxz, addr 0x6a9ece4, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_xxz();
 
-  /// @brief Method get_xxzx, addr 0x6ab7564, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_xxzx, addr 0x6a9e7dc, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xxzx();
 
-  /// @brief Method get_xxzy, addr 0x6ab7578, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xxzy, addr 0x6a9e7f0, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xxzy();
 
-  /// @brief Method get_xxzz, addr 0x6ab7588, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_xxzz, addr 0x6a9e800, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xxzz();
 
-  /// @brief Method get_xy, addr 0x6ab7c0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_xy, addr 0x6a9ee84, size 0x8, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float2 get_xy();
 
-  /// @brief Method get_xyx, addr 0x6ab7a7c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_xyx, addr 0x6a9ecf4, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_xyx();
 
-  /// @brief Method get_xyxx, addr 0x6ab759c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xyxx, addr 0x6a9e814, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xyxx();
 
-  /// @brief Method get_xyxy, addr 0x6ab75ac, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xyxy, addr 0x6a9e824, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xyxy();
 
-  /// @brief Method get_xyxz, addr 0x6ab75bc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xyxz, addr 0x6a9e834, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xyxz();
 
-  /// @brief Method get_xyy, addr 0x6ab7a88, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_xyy, addr 0x6a9ed00, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_xyy();
 
-  /// @brief Method get_xyyx, addr 0x6ab75cc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xyyx, addr 0x6a9e844, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xyyx();
 
-  /// @brief Method get_xyyy, addr 0x6ab75dc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xyyy, addr 0x6a9e854, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xyyy();
 
-  /// @brief Method get_xyyz, addr 0x6ab75ec, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xyyz, addr 0x6a9e864, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xyyz();
 
-  /// @brief Method get_xyz, addr 0x6ab7a94, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_xyz, addr 0x6a9ed0c, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_xyz();
 
-  /// @brief Method get_xyzx, addr 0x6ab75fc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xyzx, addr 0x6a9e874, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xyzx();
 
-  /// @brief Method get_xyzy, addr 0x6ab760c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xyzy, addr 0x6a9e884, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xyzy();
 
-  /// @brief Method get_xyzz, addr 0x6ab761c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xyzz, addr 0x6a9e894, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xyzz();
 
-  /// @brief Method get_xz, addr 0x6ab7c1c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_xz, addr 0x6a9ee94, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float2 get_xz();
 
-  /// @brief Method get_xzx, addr 0x6ab7aac, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xzx, addr 0x6a9ed24, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_xzx();
 
-  /// @brief Method get_xzxx, addr 0x6ab762c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_xzxx, addr 0x6a9e8a4, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xzxx();
 
-  /// @brief Method get_xzxy, addr 0x6ab7640, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xzxy, addr 0x6a9e8b8, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xzxy();
 
-  /// @brief Method get_xzxz, addr 0x6ab7650, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_xzxz, addr 0x6a9e8c8, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xzxz();
 
-  /// @brief Method get_xzy, addr 0x6ab7abc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_xzy, addr 0x6a9ed34, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_xzy();
 
-  /// @brief Method get_xzyx, addr 0x6ab7664, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xzyx, addr 0x6a9e8dc, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xzyx();
 
-  /// @brief Method get_xzyy, addr 0x6ab7674, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xzyy, addr 0x6a9e8ec, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xzyy();
 
-  /// @brief Method get_xzyz, addr 0x6ab7684, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xzyz, addr 0x6a9e8fc, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xzyz();
 
-  /// @brief Method get_xzz, addr 0x6ab7ad4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xzz, addr 0x6a9ed4c, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_xzz();
 
-  /// @brief Method get_xzzx, addr 0x6ab7694, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_xzzx, addr 0x6a9e90c, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xzzx();
 
-  /// @brief Method get_xzzy, addr 0x6ab76a8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_xzzy, addr 0x6a9e920, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xzzy();
 
-  /// @brief Method get_xzzz, addr 0x6ab76b8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_xzzz, addr 0x6a9e930, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_xzzz();
 
-  /// @brief Method get_yx, addr 0x6ab7c34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_yx, addr 0x6a9eeac, size 0x8, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float2 get_yx();
 
-  /// @brief Method get_yxx, addr 0x6ab7ae4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_yxx, addr 0x6a9ed5c, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_yxx();
 
-  /// @brief Method get_yxxx, addr 0x6ab76cc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yxxx, addr 0x6a9e944, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yxxx();
 
-  /// @brief Method get_yxxy, addr 0x6ab76dc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yxxy, addr 0x6a9e954, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yxxy();
 
-  /// @brief Method get_yxxz, addr 0x6ab76ec, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yxxz, addr 0x6a9e964, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yxxz();
 
-  /// @brief Method get_yxy, addr 0x6ab7af0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_yxy, addr 0x6a9ed68, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_yxy();
 
-  /// @brief Method get_yxyx, addr 0x6ab76fc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yxyx, addr 0x6a9e974, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yxyx();
 
-  /// @brief Method get_yxyy, addr 0x6ab770c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yxyy, addr 0x6a9e984, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yxyy();
 
-  /// @brief Method get_yxyz, addr 0x6ab771c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yxyz, addr 0x6a9e994, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yxyz();
 
-  /// @brief Method get_yxz, addr 0x6ab7afc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_yxz, addr 0x6a9ed74, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_yxz();
 
-  /// @brief Method get_yxzx, addr 0x6ab772c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yxzx, addr 0x6a9e9a4, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yxzx();
 
-  /// @brief Method get_yxzy, addr 0x6ab773c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yxzy, addr 0x6a9e9b4, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yxzy();
 
-  /// @brief Method get_yxzz, addr 0x6ab774c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yxzz, addr 0x6a9e9c4, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yxzz();
 
-  /// @brief Method get_yy, addr 0x6ab7c44, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_yy, addr 0x6a9eebc, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float2 get_yy();
 
-  /// @brief Method get_yyx, addr 0x6ab7b14, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_yyx, addr 0x6a9ed8c, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_yyx();
 
-  /// @brief Method get_yyxx, addr 0x6ab775c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yyxx, addr 0x6a9e9d4, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yyxx();
 
-  /// @brief Method get_yyxy, addr 0x6ab776c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yyxy, addr 0x6a9e9e4, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yyxy();
 
-  /// @brief Method get_yyxz, addr 0x6ab777c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yyxz, addr 0x6a9e9f4, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yyxz();
 
-  /// @brief Method get_yyy, addr 0x6ab7b20, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yyy, addr 0x6a9ed98, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_yyy();
 
-  /// @brief Method get_yyyx, addr 0x6ab778c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yyyx, addr 0x6a9ea04, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yyyx();
 
-  /// @brief Method get_yyyy, addr 0x6ab779c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_yyyy, addr 0x6a9ea14, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yyyy();
 
-  /// @brief Method get_yyyz, addr 0x6ab77b0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yyyz, addr 0x6a9ea28, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yyyz();
 
-  /// @brief Method get_yyz, addr 0x6ab7b30, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_yyz, addr 0x6a9eda8, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_yyz();
 
-  /// @brief Method get_yyzx, addr 0x6ab77c0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yyzx, addr 0x6a9ea38, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yyzx();
 
-  /// @brief Method get_yyzy, addr 0x6ab77d0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yyzy, addr 0x6a9ea48, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yyzy();
 
-  /// @brief Method get_yyzz, addr 0x6ab77e0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yyzz, addr 0x6a9ea58, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yyzz();
 
-  /// @brief Method get_yz, addr 0x6ab7c50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_yz, addr 0x6a9eec8, size 0x8, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float2 get_yz();
 
-  /// @brief Method get_yzx, addr 0x6ab7b3c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_yzx, addr 0x6a9edb4, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_yzx();
 
-  /// @brief Method get_yzxx, addr 0x6ab77f0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yzxx, addr 0x6a9ea68, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yzxx();
 
-  /// @brief Method get_yzxy, addr 0x6ab7800, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yzxy, addr 0x6a9ea78, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yzxy();
 
-  /// @brief Method get_yzxz, addr 0x6ab7810, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yzxz, addr 0x6a9ea88, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yzxz();
 
-  /// @brief Method get_yzy, addr 0x6ab7b54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_yzy, addr 0x6a9edcc, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_yzy();
 
-  /// @brief Method get_yzyx, addr 0x6ab7820, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yzyx, addr 0x6a9ea98, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yzyx();
 
-  /// @brief Method get_yzyy, addr 0x6ab7830, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yzyy, addr 0x6a9eaa8, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yzyy();
 
-  /// @brief Method get_yzyz, addr 0x6ab7840, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yzyz, addr 0x6a9eab8, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yzyz();
 
-  /// @brief Method get_yzz, addr 0x6ab7b60, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_yzz, addr 0x6a9edd8, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_yzz();
 
-  /// @brief Method get_yzzx, addr 0x6ab7850, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yzzx, addr 0x6a9eac8, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yzzx();
 
-  /// @brief Method get_yzzy, addr 0x6ab7860, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yzzy, addr 0x6a9ead8, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yzzy();
 
-  /// @brief Method get_yzzz, addr 0x6ab7870, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_yzzz, addr 0x6a9eae8, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_yzzz();
 
-  /// @brief Method get_zx, addr 0x6ab7c60, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_zx, addr 0x6a9eed8, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float2 get_zx();
 
-  /// @brief Method get_zxx, addr 0x6ab7b6c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zxx, addr 0x6a9ede4, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_zxx();
 
-  /// @brief Method get_zxxx, addr 0x6ab7880, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_zxxx, addr 0x6a9eaf8, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zxxx();
 
-  /// @brief Method get_zxxy, addr 0x6ab7894, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zxxy, addr 0x6a9eb0c, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zxxy();
 
-  /// @brief Method get_zxxz, addr 0x6ab78a4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_zxxz, addr 0x6a9eb1c, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zxxz();
 
-  /// @brief Method get_zxy, addr 0x6ab7b7c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_zxy, addr 0x6a9edf4, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_zxy();
 
-  /// @brief Method get_zxyx, addr 0x6ab78b8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zxyx, addr 0x6a9eb30, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zxyx();
 
-  /// @brief Method get_zxyy, addr 0x6ab78c8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zxyy, addr 0x6a9eb40, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zxyy();
 
-  /// @brief Method get_zxyz, addr 0x6ab78d8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zxyz, addr 0x6a9eb50, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zxyz();
 
-  /// @brief Method get_zxz, addr 0x6ab7b94, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zxz, addr 0x6a9ee0c, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_zxz();
 
-  /// @brief Method get_zxzx, addr 0x6ab78e8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_zxzx, addr 0x6a9eb60, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zxzx();
 
-  /// @brief Method get_zxzy, addr 0x6ab78fc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zxzy, addr 0x6a9eb74, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zxzy();
 
-  /// @brief Method get_zxzz, addr 0x6ab790c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_zxzz, addr 0x6a9eb84, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zxzz();
 
-  /// @brief Method get_zy, addr 0x6ab7c78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_zy, addr 0x6a9eef0, size 0x8, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float2 get_zy();
 
-  /// @brief Method get_zyx, addr 0x6ab7ba4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_zyx, addr 0x6a9ee1c, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_zyx();
 
-  /// @brief Method get_zyxx, addr 0x6ab7920, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zyxx, addr 0x6a9eb98, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zyxx();
 
-  /// @brief Method get_zyxy, addr 0x6ab7930, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zyxy, addr 0x6a9eba8, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zyxy();
 
-  /// @brief Method get_zyxz, addr 0x6ab7940, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zyxz, addr 0x6a9ebb8, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zyxz();
 
-  /// @brief Method get_zyy, addr 0x6ab7bbc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_zyy, addr 0x6a9ee34, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_zyy();
 
-  /// @brief Method get_zyyx, addr 0x6ab7950, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zyyx, addr 0x6a9ebc8, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zyyx();
 
-  /// @brief Method get_zyyy, addr 0x6ab7960, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zyyy, addr 0x6a9ebd8, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zyyy();
 
-  /// @brief Method get_zyyz, addr 0x6ab7970, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zyyz, addr 0x6a9ebe8, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zyyz();
 
-  /// @brief Method get_zyz, addr 0x6ab7bc8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_zyz, addr 0x6a9ee40, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_zyz();
 
-  /// @brief Method get_zyzx, addr 0x6ab7980, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zyzx, addr 0x6a9ebf8, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zyzx();
 
-  /// @brief Method get_zyzy, addr 0x6ab7990, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zyzy, addr 0x6a9ec08, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zyzy();
 
-  /// @brief Method get_zyzz, addr 0x6ab79a0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zyzz, addr 0x6a9ec18, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zyzz();
 
-  /// @brief Method get_zz, addr 0x6ab7c88, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_zz, addr 0x6a9ef00, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float2 get_zz();
 
-  /// @brief Method get_zzx, addr 0x6ab7bd4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zzx, addr 0x6a9ee4c, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_zzx();
 
-  /// @brief Method get_zzxx, addr 0x6ab79b0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_zzxx, addr 0x6a9ec28, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zzxx();
 
-  /// @brief Method get_zzxy, addr 0x6ab79c4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zzxy, addr 0x6a9ec3c, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zzxy();
 
-  /// @brief Method get_zzxz, addr 0x6ab79d4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_zzxz, addr 0x6a9ec4c, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zzxz();
 
-  /// @brief Method get_zzy, addr 0x6ab7be4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_zzy, addr 0x6a9ee5c, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_zzy();
 
-  /// @brief Method get_zzyx, addr 0x6ab79e8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zzyx, addr 0x6a9ec60, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zzyx();
 
-  /// @brief Method get_zzyy, addr 0x6ab79f8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zzyy, addr 0x6a9ec70, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zzyy();
 
-  /// @brief Method get_zzyz, addr 0x6ab7a08, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zzyz, addr 0x6a9ec80, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zzyz();
 
-  /// @brief Method get_zzz, addr 0x6ab7bf0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zzz, addr 0x6a9ee68, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float3 get_zzz();
 
-  /// @brief Method get_zzzx, addr 0x6ab7a18, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_zzzx, addr 0x6a9ec90, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zzzx();
 
-  /// @brief Method get_zzzy, addr 0x6ab7a2c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_zzzy, addr 0x6a9eca4, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zzzy();
 
-  /// @brief Method get_zzzz, addr 0x6ab7a3c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_zzzz, addr 0x6a9ecb4, size 0x14, virtual false, abstract: false, final false
   inline ::Unity::Mathematics::float4 get_zzzz();
 
   /// @brief Convert to "::System::IEquatable_1<::Unity::Mathematics::float3>"
@@ -936,195 +936,195 @@ public:
   /// @brief Convert to "::System::IFormattable"
   constexpr ::System::IFormattable* i___System__IFormattable();
 
-  /// @brief Method op_Addition, addr 0x6ab7038, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Addition, addr 0x6a9e2b0, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Addition(::Unity::Mathematics::float3 lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Addition, addr 0x6ab7048, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Addition, addr 0x6a9e2c0, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Addition(::Unity::Mathematics::float3 lhs, float_t rhs);
 
-  /// @brief Method op_Addition, addr 0x6ab7058, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Addition, addr 0x6a9e2d0, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Addition(float_t lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Decrement, addr 0x6ab7204, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Decrement, addr 0x6a9e47c, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Decrement(::Unity::Mathematics::float3 val);
 
-  /// @brief Method op_Division, addr 0x6ab70a0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Division, addr 0x6a9e318, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Division(::Unity::Mathematics::float3 lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Division, addr 0x6ab70b0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Division, addr 0x6a9e328, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Division(::Unity::Mathematics::float3 lhs, float_t rhs);
 
-  /// @brief Method op_Division, addr 0x6ab70c0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Division, addr 0x6a9e338, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Division(float_t lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Equality, addr 0x6ab740c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6a9e684, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_Equality(::Unity::Mathematics::float3 lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Equality, addr 0x6ab7434, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6a9e6ac, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_Equality(::Unity::Mathematics::float3 lhs, float_t rhs);
 
-  /// @brief Method op_Equality, addr 0x6ab745c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6a9e6d4, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_Equality(float_t lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Explicit, addr 0x6ab6e44, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x6a9e0bc, size 0x24, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Explicit___Unity__Mathematics__float3(::Unity::Mathematics::bool3 v);
 
-  /// @brief Method op_Explicit, addr 0x6ab6ff4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x6a9e26c, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Explicit___Unity__Mathematics__float3(::Unity::Mathematics::double3 v);
 
-  /// @brief Method op_Explicit, addr 0x6ab6e28, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x6a9e0a0, size 0x1c, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Explicit___Unity__Mathematics__float3(bool v);
 
-  /// @brief Method op_Explicit, addr 0x6ab6fe4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x6a9e25c, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Explicit___Unity__Mathematics__float3(double_t v);
 
-  /// @brief Method op_GreaterThan, addr 0x6ab7308, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThan, addr 0x6a9e580, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_GreaterThan(::Unity::Mathematics::float3 lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_GreaterThan, addr 0x6ab7330, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThan, addr 0x6a9e5a8, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_GreaterThan(::Unity::Mathematics::float3 lhs, float_t rhs);
 
-  /// @brief Method op_GreaterThan, addr 0x6ab7358, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThan, addr 0x6a9e5d0, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_GreaterThan(float_t lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_GreaterThanOrEqual, addr 0x6ab7380, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThanOrEqual, addr 0x6a9e5f8, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_GreaterThanOrEqual(::Unity::Mathematics::float3 lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_GreaterThanOrEqual, addr 0x6ab73a8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThanOrEqual, addr 0x6a9e620, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_GreaterThanOrEqual(::Unity::Mathematics::float3 lhs, float_t rhs);
 
-  /// @brief Method op_GreaterThanOrEqual, addr 0x6ab73d0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThanOrEqual, addr 0x6a9e648, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_GreaterThanOrEqual(float_t lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Implicit, addr 0x6ab7f68, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a9f1e0, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 op_Implicit___UnityEngine__Vector3(::Unity::Mathematics::float3 v);
 
-  /// @brief Method op_Implicit, addr 0x6ab6eb0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a9e128, size 0x64, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Implicit___Unity__Mathematics__float3(::Unity::Mathematics::half v);
 
-  /// @brief Method op_Implicit, addr 0x6ab6f14, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a9e18c, size 0xd0, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Implicit___Unity__Mathematics__float3(::Unity::Mathematics::half3 v);
 
-  /// @brief Method op_Implicit, addr 0x6ab6e78, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a9e0f0, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Implicit___Unity__Mathematics__float3(::Unity::Mathematics::int3 v);
 
-  /// @brief Method op_Implicit, addr 0x6ab6e9c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a9e114, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Implicit___Unity__Mathematics__float3(::Unity::Mathematics::uint3 v);
 
-  /// @brief Method op_Implicit, addr 0x6ab7f6c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a9f1e4, size 0x4, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Implicit___Unity__Mathematics__float3(::UnityEngine::Vector3 v);
 
-  /// @brief Method op_Implicit, addr 0x6ab6e1c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a9e094, size 0xc, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Implicit___Unity__Mathematics__float3(float_t v);
 
-  /// @brief Method op_Implicit, addr 0x6ab6e68, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a9e0e0, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Implicit___Unity__Mathematics__float3(int32_t v);
 
-  /// @brief Method op_Implicit, addr 0x6ab6e8c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a9e104, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Implicit___Unity__Mathematics__float3(uint32_t v);
 
-  /// @brief Method op_Increment, addr 0x6ab71f0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Increment, addr 0x6a9e468, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Increment(::Unity::Mathematics::float3 val);
 
-  /// @brief Method op_Inequality, addr 0x6ab7484, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6a9e6fc, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_Inequality(::Unity::Mathematics::float3 lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Inequality, addr 0x6ab74ac, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6a9e724, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_Inequality(::Unity::Mathematics::float3 lhs, float_t rhs);
 
-  /// @brief Method op_Inequality, addr 0x6ab74d4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6a9e74c, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_Inequality(float_t lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_LessThan, addr 0x6ab7218, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_LessThan, addr 0x6a9e490, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_LessThan(::Unity::Mathematics::float3 lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_LessThan, addr 0x6ab7240, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_LessThan, addr 0x6a9e4b8, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_LessThan(::Unity::Mathematics::float3 lhs, float_t rhs);
 
-  /// @brief Method op_LessThan, addr 0x6ab7268, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_LessThan, addr 0x6a9e4e0, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_LessThan(float_t lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_LessThanOrEqual, addr 0x6ab7290, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_LessThanOrEqual, addr 0x6a9e508, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_LessThanOrEqual(::Unity::Mathematics::float3 lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_LessThanOrEqual, addr 0x6ab72b8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_LessThanOrEqual, addr 0x6a9e530, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_LessThanOrEqual(::Unity::Mathematics::float3 lhs, float_t rhs);
 
-  /// @brief Method op_LessThanOrEqual, addr 0x6ab72e0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_LessThanOrEqual, addr 0x6a9e558, size 0x28, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool3 op_LessThanOrEqual(float_t lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Modulus, addr 0x6ab70d4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method op_Modulus, addr 0x6a9e34c, size 0x68, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Modulus(::Unity::Mathematics::float3 lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Modulus, addr 0x6ab713c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method op_Modulus, addr 0x6a9e3b4, size 0x5c, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Modulus(::Unity::Mathematics::float3 lhs, float_t rhs);
 
-  /// @brief Method op_Modulus, addr 0x6ab7198, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method op_Modulus, addr 0x6a9e410, size 0x58, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Modulus(float_t lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Multiply, addr 0x6ab7004, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x6a9e27c, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Multiply(::Unity::Mathematics::float3 lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Multiply, addr 0x6ab7014, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x6a9e28c, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Multiply(::Unity::Mathematics::float3 lhs, float_t rhs);
 
-  /// @brief Method op_Multiply, addr 0x6ab7024, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x6a9e29c, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Multiply(float_t lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Subtraction, addr 0x6ab706c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Subtraction, addr 0x6a9e2e4, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Subtraction(::Unity::Mathematics::float3 lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_Subtraction, addr 0x6ab707c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Subtraction, addr 0x6a9e2f4, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Subtraction(::Unity::Mathematics::float3 lhs, float_t rhs);
 
-  /// @brief Method op_Subtraction, addr 0x6ab708c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Subtraction, addr 0x6a9e304, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_Subtraction(float_t lhs, ::Unity::Mathematics::float3 rhs);
 
-  /// @brief Method op_UnaryNegation, addr 0x6ab73f8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_UnaryNegation, addr 0x6a9e670, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_UnaryNegation(::Unity::Mathematics::float3 val);
 
-  /// @brief Method op_UnaryPlus, addr 0x6ab7408, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_UnaryPlus, addr 0x6a9e680, size 0x4, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3 op_UnaryPlus(::Unity::Mathematics::float3 val);
 
   static inline void setStaticF_zero(::Unity::Mathematics::float3 value);
 
-  /// @brief Method set_Item, addr 0x6ab7c9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x6a9ef14, size 0x8, virtual false, abstract: false, final false
   inline void set_Item(int32_t index, float_t value);
 
-  /// @brief Method set_xy, addr 0x6ab7c14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_xy, addr 0x6a9ee8c, size 0x8, virtual false, abstract: false, final false
   inline void set_xy(::Unity::Mathematics::float2 value);
 
-  /// @brief Method set_xyz, addr 0x6ab7aa0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_xyz, addr 0x6a9ed18, size 0xc, virtual false, abstract: false, final false
   inline void set_xyz(::Unity::Mathematics::float3 value);
 
-  /// @brief Method set_xz, addr 0x6ab7c28, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_xz, addr 0x6a9eea0, size 0xc, virtual false, abstract: false, final false
   inline void set_xz(::Unity::Mathematics::float2 value);
 
-  /// @brief Method set_xzy, addr 0x6ab7ac8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_xzy, addr 0x6a9ed40, size 0xc, virtual false, abstract: false, final false
   inline void set_xzy(::Unity::Mathematics::float3 value);
 
-  /// @brief Method set_yx, addr 0x6ab7c3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_yx, addr 0x6a9eeb4, size 0x8, virtual false, abstract: false, final false
   inline void set_yx(::Unity::Mathematics::float2 value);
 
-  /// @brief Method set_yxz, addr 0x6ab7b08, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_yxz, addr 0x6a9ed80, size 0xc, virtual false, abstract: false, final false
   inline void set_yxz(::Unity::Mathematics::float3 value);
 
-  /// @brief Method set_yz, addr 0x6ab7c58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_yz, addr 0x6a9eed0, size 0x8, virtual false, abstract: false, final false
   inline void set_yz(::Unity::Mathematics::float2 value);
 
-  /// @brief Method set_yzx, addr 0x6ab7b48, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_yzx, addr 0x6a9edc0, size 0xc, virtual false, abstract: false, final false
   inline void set_yzx(::Unity::Mathematics::float3 value);
 
-  /// @brief Method set_zx, addr 0x6ab7c6c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_zx, addr 0x6a9eee4, size 0xc, virtual false, abstract: false, final false
   inline void set_zx(::Unity::Mathematics::float2 value);
 
-  /// @brief Method set_zxy, addr 0x6ab7b88, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_zxy, addr 0x6a9ee00, size 0xc, virtual false, abstract: false, final false
   inline void set_zxy(::Unity::Mathematics::float3 value);
 
-  /// @brief Method set_zy, addr 0x6ab7c80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_zy, addr 0x6a9eef8, size 0x8, virtual false, abstract: false, final false
   inline void set_zy(::Unity::Mathematics::float2 value);
 
-  /// @brief Method set_zyx, addr 0x6ab7bb0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_zyx, addr 0x6a9ee28, size 0xc, virtual false, abstract: false, final false
   inline void set_zyx(::Unity::Mathematics::float3 value);
 
   // Ctor Parameters []
@@ -1136,7 +1136,7 @@ public:
   constexpr float3(float_t x, float_t y, float_t z) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13413 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13411 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/WindowResolutionSettingsController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ListSettingsController_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(WindowResolutionSettingsController)
 namespace GlobalNamespace {
@@ -37,15 +37,15 @@ public:
   __declspec(property(get = __cordl_internal_get__windowResolutions,
                       put = __cordl_internal_set__windowResolutions)) ::System::Collections::Generic::List_1<::Unity::Mathematics::int2>* _windowResolutions;
 
-  /// @brief Method ApplyValue, addr 0x5e70214, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method ApplyValue, addr 0x5e57480, size 0x74, virtual true, abstract: false, final false
   inline void ApplyValue(int32_t idx);
 
-  /// @brief Method GetInitValues, addr 0x5e6ff0c, size 0x308, virtual true, abstract: false, final false
+  /// @brief Method GetInitValues, addr 0x5e57178, size 0x308, virtual true, abstract: false, final false
   inline bool GetInitValues(::by_ref<int32_t> idx, ::by_ref<int32_t> numberOfElements);
 
   static inline ::GlobalNamespace::WindowResolutionSettingsController* New_ctor();
 
-  /// @brief Method TextForValue, addr 0x5e70288, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method TextForValue, addr 0x5e574f4, size 0xd0, virtual true, abstract: false, final false
   inline ::StringW TextForValue(int32_t idx);
 
   constexpr ::GlobalNamespace::SettingsManager* const& __cordl_internal_get__settingsManager() const;
@@ -60,7 +60,7 @@ public:
 
   constexpr void __cordl_internal_set__windowResolutions(::System::Collections::Generic::List_1<::Unity::Mathematics::int2>* value);
 
-  /// @brief Method .ctor, addr 0x5e70358, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e575c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

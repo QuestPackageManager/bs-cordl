@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/LocalAppContextSwitches.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -25,7 +25,7 @@ public:
 
   static inline int32_t getStaticF_s_allowArbitraryTypeInstantiation();
 
-  /// @brief Method get_AllowArbitraryTypeInstantiation, addr 0x64567d0, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method get_AllowArbitraryTypeInstantiation, addr 0x643da48, size 0x88, virtual false, abstract: false, final false
   static inline bool get_AllowArbitraryTypeInstantiation();
 
   static inline void setStaticF_s_allowArbitraryTypeInstantiation(int32_t value);
@@ -45,7 +45,7 @@ public:
   LocalAppContextSwitches(LocalAppContextSwitches const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13970 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13968 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

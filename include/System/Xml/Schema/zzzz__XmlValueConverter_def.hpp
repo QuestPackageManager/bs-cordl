@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlValueConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlValueConverter)
@@ -216,7 +216,7 @@ public:
   /// @brief Method ToString, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::StringW ToString(int64_t value);
 
-  /// @brief Method .ctor, addr 0x66ac378, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66935f0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -234,7 +234,7 @@ public:
   XmlValueConverter(XmlValueConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11804 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11802 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

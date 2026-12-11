@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/OcspStatusRequest.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -38,12 +38,12 @@ public:
   /// @brief Field mResponderIDList, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_mResponderIDList, put = __cordl_internal_set_mResponderIDList)) ::System::Collections::IList* mResponderIDList;
 
-  /// @brief Method Encode, addr 0x371c0e0, size 0x3dc, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x37068f8, size 0x3dc, virtual true, abstract: false, final false
   inline void Encode(::System::IO::Stream* output);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::OcspStatusRequest* New_ctor(::System::Collections::IList* responderIDList, ::Org::BouncyCastle::Asn1::X509::X509Extensions* requestExtensions);
 
-  /// @brief Method Parse, addr 0x371c4bc, size 0x2b0, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x3706cd4, size 0x2b0, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Tls::OcspStatusRequest* Parse(::System::IO::Stream* input);
 
   constexpr ::Org::BouncyCastle::Asn1::X509::X509Extensions* const& __cordl_internal_get_mRequestExtensions() const;
@@ -58,13 +58,13 @@ public:
 
   constexpr void __cordl_internal_set_mResponderIDList(::System::Collections::IList* value);
 
-  /// @brief Method .ctor, addr 0x371c0c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37068e0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IList* responderIDList, ::Org::BouncyCastle::Asn1::X509::X509Extensions* requestExtensions);
 
-  /// @brief Method get_RequestExtensions, addr 0x371c0d8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_RequestExtensions, addr 0x37068f0, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Extensions* get_RequestExtensions();
 
-  /// @brief Method get_ResponderIDList, addr 0x371c0d0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ResponderIDList, addr 0x37068e8, size 0x8, virtual true, abstract: false, final false
   inline ::System::Collections::IList* get_ResponderIDList();
 
 protected:

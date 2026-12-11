@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/OcclusionCullingSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__OcclusionTest_def.hpp"
@@ -24,7 +24,7 @@ namespace UnityEngine::Rendering {
 struct CORDL_TYPE OcclusionCullingSettings {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x6c85ad0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c6cd48, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(int32_t viewInstanceID, ::UnityEngine::Rendering::OcclusionTest occlusionTest);
 
   // Ctor Parameters []
@@ -36,7 +36,7 @@ public:
   constexpr OcclusionCullingSettings(int32_t viewInstanceID, ::UnityEngine::Rendering::OcclusionTest occlusionTest, int32_t instanceMultiplier) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18190 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18188 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };

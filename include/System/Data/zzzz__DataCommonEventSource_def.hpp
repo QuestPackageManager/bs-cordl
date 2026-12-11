@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Data/DataCommonEventSource.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Diagnostics/Tracing/zzzz__EventSource_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DataCommonEventSource)
 // Forward declare root types
@@ -45,11 +45,11 @@ public:
   template <typename T1, typename T2, typename T3, typename T4> inline int64_t EnterScope(::StringW format, T1 arg1, T2 arg2, T3 arg3, T4 arg4);
 
   /// [Event(2, Level = (System.Diagnostics.Tracing.EventLevel)5)]
-  /// @brief Method EnterScope, addr 0x647638c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method EnterScope, addr 0x645d604, size 0x68, virtual false, abstract: false, final false
   inline int64_t EnterScope(::StringW message);
 
   /// [Event(3, Level = (System.Diagnostics.Tracing.EventLevel)5)]
-  /// @brief Method ExitScope, addr 0x64763f4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ExitScope, addr 0x645d66c, size 0x10, virtual false, abstract: false, final false
   inline void ExitScope(int64_t scopeId);
 
   static inline ::System::Data::DataCommonEventSource* New_ctor();
@@ -80,10 +80,10 @@ public:
   inline void Trace(::StringW format, T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6);
 
   /// [Event(1, Level = (System.Diagnostics.Tracing.EventLevel)4)]
-  /// @brief Method Trace, addr 0x647637c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Trace, addr 0x645d5f4, size 0x10, virtual false, abstract: false, final false
   inline void Trace(::StringW message);
 
-  /// @brief Method .ctor, addr 0x6476404, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x645d67c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Data::DataCommonEventSource* getStaticF_Log();
@@ -109,7 +109,7 @@ public:
   DataCommonEventSource(DataCommonEventSource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14003 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14001 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FloatTextureProcessor3DMappingVectorEffectTarget.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FloatFxGroupEffectTarget_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -223,13 +223,13 @@ public:
 
   static inline ::GlobalNamespace::FloatTextureProcessor3DMappingVectorEffectTarget* New_ctor();
 
-  /// @brief Method SetFloat, addr 0x5dee824, size 0x384, virtual false, abstract: false, final false
+  /// @brief Method SetFloat, addr 0x5dd5994, size 0x384, virtual false, abstract: false, final false
   inline void SetFloat(float_t value);
 
-  /// @brief Method SetValue, addr 0x5dee820, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x5dd5990, size 0x4, virtual true, abstract: false, final false
   inline void SetValue(int32_t groupId, int32_t elementId, float_t value);
 
-  /// @brief Method TriggerValue, addr 0x5deeba8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method TriggerValue, addr 0x5dd5d18, size 0x4, virtual true, abstract: false, final false
   inline void TriggerValue(int32_t groupId, int32_t elementId, float_t value);
 
   constexpr ::GlobalNamespace::FloatTextureProcessor3DMappingVectorEffectTarget_TextureProcessor3DChannel const& __cordl_internal_get__channel() const;
@@ -292,7 +292,7 @@ public:
 
   constexpr void __cordl_internal_set__valueBounds(::UnityEngine::Vector2 value);
 
-  /// @brief Method .ctor, addr 0x5deebac, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd5d1c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<::StringW> getStaticF__propertyStrings();

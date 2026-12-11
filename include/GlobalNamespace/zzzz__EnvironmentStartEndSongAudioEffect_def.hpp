@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/EnvironmentStartEndSongAudioEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__EnvironmentContext_def.hpp"
 #include "UnityEngine/zzzz__AudioClip_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(EnvironmentStartEndSongAudioEffect)
 namespace GlobalNamespace {
@@ -80,27 +80,27 @@ public:
   /// @brief Field _songStartAudioClips, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get__songStartAudioClips, put = __cordl_internal_set__songStartAudioClips)) ::ArrayW<::UnityW<::UnityEngine::AudioClip>> _songStartAudioClips;
 
-  /// @brief Method HandleGamePauseDidPause, addr 0x5d070ac, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method HandleGamePauseDidPause, addr 0x5ceeccc, size 0x24, virtual false, abstract: false, final false
   inline void HandleGamePauseDidPause();
 
-  /// @brief Method HandleGamePauseDidResume, addr 0x5d07088, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method HandleGamePauseDidResume, addr 0x5ceeca8, size 0x24, virtual false, abstract: false, final false
   inline void HandleGamePauseDidResume();
 
-  /// @brief Method HandleLevelFailed, addr 0x5d06fcc, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method HandleLevelFailed, addr 0x5ceebec, size 0xbc, virtual false, abstract: false, final false
   inline void HandleLevelFailed();
 
-  /// @brief Method LevelWillFinishWithinAheadTime, addr 0x5d06f48, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method LevelWillFinishWithinAheadTime, addr 0x5ceeb68, size 0x84, virtual false, abstract: false, final false
   inline void LevelWillFinishWithinAheadTime();
 
   static inline ::GlobalNamespace::EnvironmentStartEndSongAudioEffect* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d069b0, size 0x2c8, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5cee5d0, size 0x2c8, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5d064c4, size 0x4ec, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5cee0e4, size 0x4ec, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5d06c78, size 0x2d0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5cee898, size 0x2d0, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::GlobalNamespace::EnvironmentAudioEffectsPlayer> const& __cordl_internal_get__audioEffectsPlayer() const;
@@ -193,7 +193,7 @@ public:
 
   constexpr void __cordl_internal_set__songStartAudioClips(::ArrayW<::UnityW<::UnityEngine::AudioClip>> value);
 
-  /// @brief Method .ctor, addr 0x5d070d0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ceecf0, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

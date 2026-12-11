@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/AbstractProgressBar.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BindableElement_def.hpp"
 #include "UnityEngine/UIElements/zzzz__BindingId_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(AbstractProgressBar)
 namespace UnityEngine::UIElements {
@@ -67,7 +67,7 @@ public:
   /// @brief Field m_Value, offset 0xa0, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Value, put = __cordl_internal_set_m_Value)) ::UnityEngine::UIElements::UxmlFloatAttributeDescription* m_Value;
 
-  /// @brief Method Init, addr 0x7232598, size 0x1c0, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x721981c, size 0x1c0, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::AbstractProgressBar_UxmlTraits* New_ctor();
@@ -96,7 +96,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Value(::UnityEngine::UIElements::UxmlFloatAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x7232758, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72199dc, size 0x1a4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -214,18 +214,18 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::INotifyValueChanged_1<float_t>"
   constexpr operator ::UnityEngine::UIElements::INotifyValueChanged_1<float_t>*() noexcept;
 
-  /// @brief Method CalculateOppositeProgressWidth, addr 0x7232030, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method CalculateOppositeProgressWidth, addr 0x72192b4, size 0x198, virtual false, abstract: false, final false
   inline float_t CalculateOppositeProgressWidth(float_t width);
 
   static inline ::UnityEngine::UIElements::AbstractProgressBar* New_ctor();
 
-  /// @brief Method OnGeometryChanged, addr 0x7231d70, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method OnGeometryChanged, addr 0x7218ff4, size 0x24, virtual false, abstract: false, final false
   inline void OnGeometryChanged(::UnityEngine::UIElements::GeometryChangedEvent* e);
 
-  /// @brief Method SetProgress, addr 0x7231868, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method SetProgress, addr 0x7218aec, size 0x12c, virtual false, abstract: false, final false
   inline void SetProgress(float_t p);
 
-  /// @brief Method SetValueWithoutNotify, addr 0x7232008, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method SetValueWithoutNotify, addr 0x721928c, size 0x28, virtual true, abstract: false, final true
   inline void SetValueWithoutNotify(float_t newValue);
 
   constexpr ::UnityEngine::UIElements::VisualElement* const& __cordl_internal_get_m_Background() const;
@@ -264,7 +264,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Value(float_t value);
 
-  /// @brief Method .ctor, addr 0x7231aa8, size 0x2c8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7218d2c, size 0x2c8, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::StringW getStaticF_backgroundUssClassName();
@@ -287,16 +287,16 @@ public:
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_valueProperty();
 
-  /// @brief Method get_highValue, addr 0x7231994, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_highValue, addr 0x7218c18, size 0x8, virtual false, abstract: false, final false
   inline float_t get_highValue();
 
-  /// @brief Method get_lowValue, addr 0x7231754, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lowValue, addr 0x72189d8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_lowValue();
 
-  /// @brief Method get_title, addr 0x7231648, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_title, addr 0x72188cc, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_title();
 
-  /// @brief Method get_value, addr 0x7231d94, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_value, addr 0x7219018, size 0x8, virtual true, abstract: false, final false
   inline float_t get_value();
 
   /// @brief Convert to "::UnityEngine::UIElements::INotifyValueChanged_1<float_t>"
@@ -322,16 +322,16 @@ public:
 
   static inline void setStaticF_valueProperty(::UnityEngine::UIElements::BindingId value);
 
-  /// @brief Method set_highValue, addr 0x723199c, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method set_highValue, addr 0x7218c20, size 0x10c, virtual false, abstract: false, final false
   inline void set_highValue(float_t value);
 
-  /// @brief Method set_lowValue, addr 0x723175c, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method set_lowValue, addr 0x72189e0, size 0x10c, virtual false, abstract: false, final false
   inline void set_lowValue(float_t value);
 
-  /// @brief Method set_title, addr 0x7231668, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method set_title, addr 0x72188ec, size 0xec, virtual false, abstract: false, final false
   inline void set_title(::StringW value);
 
-  /// @brief Method set_value, addr 0x7231d9c, size 0x26c, virtual true, abstract: false, final false
+  /// @brief Method set_value, addr 0x7219020, size 0x26c, virtual true, abstract: false, final false
   inline void set_value(float_t value);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/CanStartDragArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__EventModifiers_def.hpp"
@@ -31,7 +31,7 @@ namespace UnityEngine::UIElements {
 struct CORDL_TYPE CanStartDragArgs {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x7257480, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x723e704, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::VisualElement* draggedElement, int32_t id, ::System::Collections::Generic::IEnumerable_1<int32_t>* selectedIds, ::UnityEngine::EventModifiers modifiers);
 
   // Ctor Parameters []

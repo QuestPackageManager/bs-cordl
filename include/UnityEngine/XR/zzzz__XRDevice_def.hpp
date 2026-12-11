@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/XRDevice.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XRDevice)
 namespace System {
 template <typename T> class Action_1;
@@ -32,12 +32,12 @@ public:
   __declspec(property(get = getStaticF_deviceLoaded, put = setStaticF_deviceLoaded)) ::System::Action_1<::StringW>* deviceLoaded;
 
   /// [RequiredByNativeCode]
-  /// @brief Method InvokeDeviceLoaded, addr 0x73101a4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method InvokeDeviceLoaded, addr 0x72f7428, size 0x70, virtual false, abstract: false, final false
   static inline void InvokeDeviceLoaded(::StringW loadedDeviceName);
 
   /// [Obsolete("This is obsolete, and should no longer be used.  Please use XRInputSubsystem.TrySetTrackingOriginMode.")]
   /// [StaticAccessor("GetIVRDevice()", (UnityEngine.Bindings.StaticAccessorType)3)]
-  /// @brief Method SetTrackingSpaceType, addr 0x7310168, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method SetTrackingSpaceType, addr 0x72f73ec, size 0x3c, virtual false, abstract: false, final false
   static inline bool SetTrackingSpaceType(::UnityEngine::XR::TrackingSpaceType trackingSpaceType);
 
   static inline ::System::Action_1<::StringW>* getStaticF_deviceLoaded();
@@ -59,7 +59,7 @@ public:
   XRDevice(XRDevice const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23948 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23864 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

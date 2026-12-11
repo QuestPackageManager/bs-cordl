@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/EnableMemoryTrackerConsoleCommand.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ConsoleCommandBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(EnableMemoryTrackerConsoleCommand)
 namespace GlobalNamespace {
 struct ConsoleMessage;
@@ -46,7 +46,7 @@ public:
 
   __declspec(property(get = get_description)) ::StringW description;
 
-  /// @brief Method ExecuteAsync, addr 0x357c964, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method ExecuteAsync, addr 0x356717c, size 0xb0, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<bool>* ExecuteAsync(::System::Collections::Generic::List_1<::GlobalNamespace::ConsoleMessage>* messages);
 
   static inline ::GlobalNamespace::EnableMemoryTrackerConsoleCommand* New_ctor();
@@ -63,13 +63,13 @@ public:
 
   constexpr void __cordl_internal_set__settingsManager(::GlobalNamespace::SettingsManager* value);
 
-  /// @brief Method .ctor, addr 0x357ca14, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x356722c, size 0x134, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_commandName, addr 0x357c8dc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_commandName, addr 0x35670f4, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_commandName();
 
-  /// @brief Method get_description, addr 0x357c920, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_description, addr 0x3567138, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_description();
 
 protected:
@@ -87,7 +87,7 @@ public:
   EnableMemoryTrackerConsoleCommand(EnableMemoryTrackerConsoleCommand const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19775 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19773 };
 
   /// [Inject]
   /// @brief Field _settingsManager, offset: 0x38, size: 0x8, def value: None

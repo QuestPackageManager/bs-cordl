@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Bindings/NativeTypeAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
 #include "UnityEngine/Bindings/zzzz__CodegenOptions_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NativeTypeAttribute)
 namespace UnityEngine::Bindings {
 struct CodegenOptions;
@@ -69,28 +69,28 @@ public:
 
   constexpr void __cordl_internal_set__IntermediateScriptingStructName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7052eac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703a130, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x7052eb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703a138, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Bindings::CodegenOptions codegenOptions);
 
-  /// @brief Method .ctor, addr 0x7052fb8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703a23c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Bindings::CodegenOptions codegenOptions, ::StringW intermediateStructName);
 
-  /// @brief Method .ctor, addr 0x7052ebc, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703a140, size 0xfc, virtual false, abstract: false, final false
   inline void _ctor(::StringW header);
 
   /// [CompilerGenerated]
-  /// @brief Method set_CodegenOptions, addr 0x7052ea4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_CodegenOptions, addr 0x703a128, size 0x8, virtual true, abstract: false, final true
   inline void set_CodegenOptions(::UnityEngine::Bindings::CodegenOptions value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Header, addr 0x7052e94, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_Header, addr 0x703a118, size 0x8, virtual true, abstract: false, final true
   inline void set_Header(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_IntermediateScriptingStructName, addr 0x7052e9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IntermediateScriptingStructName, addr 0x703a120, size 0x8, virtual false, abstract: false, final false
   inline void set_IntermediateScriptingStructName(::StringW value);
 
 protected:
@@ -108,7 +108,7 @@ public:
   NativeTypeAttribute(NativeTypeAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23671 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23587 };
 
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]
   /// [CompilerGenerated]

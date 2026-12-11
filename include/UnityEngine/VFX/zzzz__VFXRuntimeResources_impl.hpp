@@ -10,7 +10,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::ComputeShader> (::UnityEngine::VFX::VFXRuntimeResources::*)()>(
     &::UnityEngine::VFX::VFXRuntimeResources::get_sdfRayMapCS)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e53084;
+  constexpr static std::size_t addrs = 0x6e3a2fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::VFXRuntimeResources*>(), { "get_sdfRayMapCS", {}, {} })));
@@ -22,7 +22,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VFXRuntimeResources::*)(::UnityEngine::ComputeShader*)>(&::UnityEngine::VFX::VFXRuntimeResources::set_sdfRayMapCS)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e5308c;
+  constexpr static std::size_t addrs = 0x6e3a304;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -36,7 +36,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::ComputeShader> (::UnityEngine::VFX::VFXRuntimeResources::*)()>(
     &::UnityEngine::VFX::VFXRuntimeResources::get_sdfNormalsCS)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e53094;
+  constexpr static std::size_t addrs = 0x6e3a30c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::VFXRuntimeResources*>(), { "get_sdfNormalsCS", {}, {} })));
@@ -48,7 +48,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VFXRuntimeResources::*)(::UnityEngine::ComputeShader*)>(&::UnityEngine::VFX::VFXRuntimeResources::set_sdfNormalsCS)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e5309c;
+  constexpr static std::size_t addrs = 0x6e3a314;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -61,7 +61,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::Shader> (::UnityEngine::VFX::VFXRuntimeResources::*)()>(&::UnityEngine::VFX::VFXRuntimeResources::get_sdfRayMapShader)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e530a4;
+  constexpr static std::size_t addrs = 0x6e3a31c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::VFXRuntimeResources*>(), { "get_sdfRayMapShader", {}, {} })));
@@ -73,7 +73,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VFXRuntimeResources::*)(::UnityEngine::Shader*)>(&::UnityEngine::VFX::VFXRuntimeResources::set_sdfRayMapShader)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e530ac;
+  constexpr static std::size_t addrs = 0x6e3a324;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -86,7 +86,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::VFX::VFXRuntimeResources> (*)()>(&::UnityEngine::VFX::VFXRuntimeResources::get_runtimeResources)> {
   constexpr static std::size_t size = 0xa8;
-  constexpr static std::size_t addrs = 0x6e530b4;
+  constexpr static std::size_t addrs = 0x6e3a32c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::VFXRuntimeResources*>(), { "get_runtimeResources", {}, {} })));
@@ -98,7 +98,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VFXRuntimeResources::*)()>(&::UnityEngine::VFX::VFXRuntimeResources::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e5315c;
+  constexpr static std::size_t addrs = 0x6e3a3d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::VFXRuntimeResources*>(), { ".ctor", {}, {} })));

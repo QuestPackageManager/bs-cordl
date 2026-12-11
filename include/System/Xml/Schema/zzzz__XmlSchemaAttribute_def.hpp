@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaAnnotated_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlSchemaForm_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlSchemaUse_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSchemaAttribute)
 namespace System::Xml::Schema {
 class SchemaAttDef;
@@ -118,15 +118,15 @@ public:
   /// @brief Field use, offset 0x6c, size 0x4
   __declspec(property(get = __cordl_internal_get_use, put = __cordl_internal_set_use)) ::System::Xml::Schema::XmlSchemaUse use;
 
-  /// @brief Method Clone, addr 0x669199c, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method Clone, addr 0x6678c14, size 0xec, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObject* Clone();
 
   static inline ::System::Xml::Schema::XmlSchemaAttribute* New_ctor();
 
-  /// @brief Method SetAttributeType, addr 0x6691974, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetAttributeType, addr 0x6678bec, size 0x8, virtual false, abstract: false, final false
   inline void SetAttributeType(::System::Xml::Schema::XmlSchemaSimpleType* value);
 
-  /// @brief Method SetQualifiedName, addr 0x669196c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetQualifiedName, addr 0x6678be4, size 0x8, virtual false, abstract: false, final false
   inline void SetQualifiedName(::System::Xml::XmlQualifiedName* value);
 
   constexpr ::System::Xml::Schema::SchemaAttDef* const& __cordl_internal_get_attDef() const;
@@ -195,76 +195,76 @@ public:
 
   constexpr void __cordl_internal_set_use(::System::Xml::Schema::XmlSchemaUse value);
 
-  /// @brief Method .ctor, addr 0x6691a88, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6678d00, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AttDef, addr 0x669197c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AttDef, addr 0x6678bf4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::SchemaAttDef* get_AttDef();
 
-  /// @brief Method get_AttributeSchemaType, addr 0x669194c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AttributeSchemaType, addr 0x6678bc4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaSimpleType* get_AttributeSchemaType();
 
-  /// @brief Method get_Datatype, addr 0x6691954, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Datatype, addr 0x6678bcc, size 0x18, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDatatype* get_Datatype();
 
-  /// @brief Method get_DefaultValue, addr 0x66917ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultValue, addr 0x6678a24, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_DefaultValue();
 
-  /// @brief Method get_FixedValue, addr 0x66917bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FixedValue, addr 0x6678a34, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_FixedValue();
 
-  /// @brief Method get_Form, addr 0x66917cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Form, addr 0x6678a44, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaForm get_Form();
 
-  /// @brief Method get_Name, addr 0x66917dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x6678a54, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_NameAttribute, addr 0x669198c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NameAttribute, addr 0x6678c04, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_NameAttribute();
 
-  /// @brief Method get_QualifiedName, addr 0x6691944, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_QualifiedName, addr 0x6678bbc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* get_QualifiedName();
 
-  /// @brief Method get_RefName, addr 0x66917ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RefName, addr 0x6678a64, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* get_RefName();
 
-  /// @brief Method get_SchemaType, addr 0x6691924, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SchemaType, addr 0x6678b9c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaSimpleType* get_SchemaType();
 
-  /// @brief Method get_SchemaTypeName, addr 0x6691888, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SchemaTypeName, addr 0x6678b00, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* get_SchemaTypeName();
 
-  /// @brief Method get_Use, addr 0x6691934, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Use, addr 0x6678bac, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaUse get_Use();
 
-  /// @brief Method set_AttDef, addr 0x6691984, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AttDef, addr 0x6678bfc, size 0x8, virtual false, abstract: false, final false
   inline void set_AttDef(::System::Xml::Schema::SchemaAttDef* value);
 
-  /// @brief Method set_DefaultValue, addr 0x66917b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_DefaultValue, addr 0x6678a2c, size 0x8, virtual false, abstract: false, final false
   inline void set_DefaultValue(::StringW value);
 
-  /// @brief Method set_FixedValue, addr 0x66917c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_FixedValue, addr 0x6678a3c, size 0x8, virtual false, abstract: false, final false
   inline void set_FixedValue(::StringW value);
 
-  /// @brief Method set_Form, addr 0x66917d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Form, addr 0x6678a4c, size 0x8, virtual false, abstract: false, final false
   inline void set_Form(::System::Xml::Schema::XmlSchemaForm value);
 
-  /// @brief Method set_Name, addr 0x66917e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x6678a5c, size 0x8, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
-  /// @brief Method set_NameAttribute, addr 0x6691994, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_NameAttribute, addr 0x6678c0c, size 0x8, virtual true, abstract: false, final false
   inline void set_NameAttribute(::StringW value);
 
-  /// @brief Method set_RefName, addr 0x66917f4, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method set_RefName, addr 0x6678a6c, size 0x94, virtual false, abstract: false, final false
   inline void set_RefName(::System::Xml::XmlQualifiedName* value);
 
-  /// @brief Method set_SchemaType, addr 0x669192c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SchemaType, addr 0x6678ba4, size 0x8, virtual false, abstract: false, final false
   inline void set_SchemaType(::System::Xml::Schema::XmlSchemaSimpleType* value);
 
-  /// @brief Method set_SchemaTypeName, addr 0x6691890, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method set_SchemaTypeName, addr 0x6678b08, size 0x94, virtual false, abstract: false, final false
   inline void set_SchemaTypeName(::System::Xml::XmlQualifiedName* value);
 
-  /// @brief Method set_Use, addr 0x669193c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Use, addr 0x6678bb4, size 0x8, virtual false, abstract: false, final false
   inline void set_Use(::System::Xml::Schema::XmlSchemaUse value);
 
 protected:
@@ -282,7 +282,7 @@ public:
   XmlSchemaAttribute(XmlSchemaAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11718 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11716 };
 
   /// @brief Field defaultValue, offset: 0x50, size: 0x8, def value: None
   ::StringW ___defaultValue;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/Exceptions/ProviderException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/ResourceManagement/Exceptions/zzzz__OperationException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ProviderException)
 namespace System {
 class Exception;
@@ -41,11 +41,11 @@ public:
 
   constexpr void __cordl_internal_set__Location_k__BackingField(::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* value);
 
-  /// @brief Method .ctor, addr 0x6d7766c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d5e8e4, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* location, ::System::Exception* innerException);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Location, addr 0x6d77694, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Location, addr 0x6d5e90c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* get_Location();
 
 protected:
@@ -63,7 +63,7 @@ public:
   ProviderException(ProviderException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19175 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19173 };
 
   /// [CompilerGenerated]
   /// @brief Field <Location>k__BackingField, offset: 0x90, size: 0x8, def value: None

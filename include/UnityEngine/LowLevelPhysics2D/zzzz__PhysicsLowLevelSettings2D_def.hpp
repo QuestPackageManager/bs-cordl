@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/LowLevelPhysics2D/PhysicsLowLevelSettings2D.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/LowLevelPhysics2D/zzzz__PhysicsBodyDefinition_def.hpp"
@@ -148,72 +148,72 @@ public:
   __declspec(property(get = get_useFullLayers, put = set_useFullLayers)) bool useFullLayers;
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetBypassLowLevel, addr 0x700ff58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetBypassLowLevel, addr 0x6ff71dc, size 0x8, virtual false, abstract: false, final false
   inline bool GetBypassLowLevel();
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetConcurrentSimulations, addr 0x700ff40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetConcurrentSimulations, addr 0x6ff71c4, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetConcurrentSimulations();
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetDrawInBuild, addr 0x700ff50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetDrawInBuild, addr 0x6ff71d4, size 0x8, virtual false, abstract: false, final false
   inline bool GetDrawInBuild();
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetLengthUnitsPerMeter, addr 0x700ff48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetLengthUnitsPerMeter, addr 0x6ff71cc, size 0x8, virtual false, abstract: false, final false
   inline float_t GetLengthUnitsPerMeter();
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetPhysicsBodyDefinition, addr 0x700fe88, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetPhysicsBodyDefinition, addr 0x6ff710c, size 0x14, virtual false, abstract: false, final false
   inline void GetPhysicsBodyDefinition(::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsBodyDefinition> definition);
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetPhysicsChainDefinition, addr 0x700feb0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetPhysicsChainDefinition, addr 0x6ff7134, size 0x18, virtual false, abstract: false, final false
   inline void GetPhysicsChainDefinition(::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsChainDefinition> definition);
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetPhysicsDistanceJointDefinition, addr 0x700fec8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetPhysicsDistanceJointDefinition, addr 0x6ff714c, size 0x14, virtual false, abstract: false, final false
   inline void GetPhysicsDistanceJointDefinition(::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsDistanceJointDefinition> definition);
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetPhysicsFixedJointDefinition, addr 0x700fedc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetPhysicsFixedJointDefinition, addr 0x6ff7160, size 0x14, virtual false, abstract: false, final false
   inline void GetPhysicsFixedJointDefinition(::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsFixedJointDefinition> definition);
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetPhysicsHingeJointDefinition, addr 0x700fef0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetPhysicsHingeJointDefinition, addr 0x6ff7174, size 0x14, virtual false, abstract: false, final false
   inline void GetPhysicsHingeJointDefinition(::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsHingeJointDefinition> definition);
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetPhysicsLayerNames, addr 0x700fe68, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetPhysicsLayerNames, addr 0x6ff70ec, size 0xc, virtual false, abstract: false, final false
   inline void GetPhysicsLayerNames(::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsLayers_LayerNames*> layerNames);
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetPhysicsRelativeJointDefinition, addr 0x700ff04, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetPhysicsRelativeJointDefinition, addr 0x6ff7188, size 0x14, virtual false, abstract: false, final false
   inline void GetPhysicsRelativeJointDefinition(::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsRelativeJointDefinition> definition);
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetPhysicsShapeDefinition, addr 0x700fe9c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetPhysicsShapeDefinition, addr 0x6ff7120, size 0x14, virtual false, abstract: false, final false
   inline void GetPhysicsShapeDefinition(::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsShapeDefinition> definition);
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetPhysicsSliderJointDefinition, addr 0x700ff18, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetPhysicsSliderJointDefinition, addr 0x6ff719c, size 0x14, virtual false, abstract: false, final false
   inline void GetPhysicsSliderJointDefinition(::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsSliderJointDefinition> definition);
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetPhysicsWheelJointDefinition, addr 0x700ff2c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetPhysicsWheelJointDefinition, addr 0x6ff71b0, size 0x14, virtual false, abstract: false, final false
   inline void GetPhysicsWheelJointDefinition(::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsWheelJointDefinition> definition);
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetPhysicsWorldDefinition, addr 0x700fe74, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetPhysicsWorldDefinition, addr 0x6ff70f8, size 0x14, virtual false, abstract: false, final false
   inline void GetPhysicsWorldDefinition(::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsWorldDefinition> definition);
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetUseFullLayers, addr 0x700ff60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetUseFullLayers, addr 0x6ff71e4, size 0x8, virtual false, abstract: false, final false
   inline bool GetUseFullLayers();
 
   static inline ::UnityEngine::LowLevelPhysics2D::PhysicsLowLevelSettings2D* New_ctor();
 
-  /// @brief Method Reset, addr 0x700f52c, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x6ff67b0, size 0x210, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr bool const& __cordl_internal_get_m_BypassLowLevel() const;
@@ -312,67 +312,67 @@ public:
 
   constexpr void __cordl_internal_set_m_UseFullLayers(bool value);
 
-  /// @brief Method .ctor, addr 0x700f510, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ff6794, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_bypassLowLevel, addr 0x700fe58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bypassLowLevel, addr 0x6ff70dc, size 0x8, virtual false, abstract: false, final false
   inline bool get_bypassLowLevel();
 
-  /// @brief Method get_concurrentSimulations, addr 0x700fe04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_concurrentSimulations, addr 0x6ff7088, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_concurrentSimulations();
 
-  /// @brief Method get_drawInBuild, addr 0x700fe48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_drawInBuild, addr 0x6ff70cc, size 0x8, virtual false, abstract: false, final false
   inline bool get_drawInBuild();
 
-  /// @brief Method get_lengthUnitsPerMeter, addr 0x700fe28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lengthUnitsPerMeter, addr 0x6ff70ac, size 0x8, virtual false, abstract: false, final false
   inline float_t get_lengthUnitsPerMeter();
 
-  /// @brief Method get_physicsBodyDefinition, addr 0x700fd9c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_physicsBodyDefinition, addr 0x6ff7020, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::LowLevelPhysics2D::PhysicsBodyDefinition get_physicsBodyDefinition();
 
-  /// @brief Method get_physicsChainDefinition, addr 0x700fdd4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_physicsChainDefinition, addr 0x6ff7058, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::LowLevelPhysics2D::PhysicsChainDefinition get_physicsChainDefinition();
 
-  /// @brief Method get_physicsLayerNames, addr 0x700fd60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_physicsLayerNames, addr 0x6ff6fe4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::LowLevelPhysics2D::PhysicsLayers_LayerNames* get_physicsLayerNames();
 
-  /// @brief Method get_physicsShapeDefinition, addr 0x700fdb8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_physicsShapeDefinition, addr 0x6ff703c, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::LowLevelPhysics2D::PhysicsShapeDefinition get_physicsShapeDefinition();
 
-  /// @brief Method get_physicsWorldDefinition, addr 0x700fd80, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_physicsWorldDefinition, addr 0x6ff7004, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::LowLevelPhysics2D::PhysicsWorldDefinition get_physicsWorldDefinition();
 
-  /// @brief Method get_useFullLayers, addr 0x700fd70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useFullLayers, addr 0x6ff6ff4, size 0x8, virtual false, abstract: false, final false
   inline bool get_useFullLayers();
 
-  /// @brief Method set_bypassLowLevel, addr 0x700fe60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_bypassLowLevel, addr 0x6ff70e4, size 0x8, virtual false, abstract: false, final false
   inline void set_bypassLowLevel(bool value);
 
-  /// @brief Method set_concurrentSimulations, addr 0x700fe0c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_concurrentSimulations, addr 0x6ff7090, size 0x1c, virtual false, abstract: false, final false
   inline void set_concurrentSimulations(int32_t value);
 
-  /// @brief Method set_drawInBuild, addr 0x700fe50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_drawInBuild, addr 0x6ff70d4, size 0x8, virtual false, abstract: false, final false
   inline void set_drawInBuild(bool value);
 
-  /// @brief Method set_lengthUnitsPerMeter, addr 0x700fe30, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_lengthUnitsPerMeter, addr 0x6ff70b4, size 0x18, virtual false, abstract: false, final false
   inline void set_lengthUnitsPerMeter(float_t value);
 
-  /// @brief Method set_physicsBodyDefinition, addr 0x700fdac, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_physicsBodyDefinition, addr 0x6ff7030, size 0xc, virtual false, abstract: false, final false
   inline void set_physicsBodyDefinition(::UnityEngine::LowLevelPhysics2D::PhysicsBodyDefinition value);
 
-  /// @brief Method set_physicsChainDefinition, addr 0x700fdec, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_physicsChainDefinition, addr 0x6ff7070, size 0x18, virtual false, abstract: false, final false
   inline void set_physicsChainDefinition(::UnityEngine::LowLevelPhysics2D::PhysicsChainDefinition value);
 
-  /// @brief Method set_physicsLayerNames, addr 0x700fd68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_physicsLayerNames, addr 0x6ff6fec, size 0x8, virtual false, abstract: false, final false
   inline void set_physicsLayerNames(::UnityEngine::LowLevelPhysics2D::PhysicsLayers_LayerNames* value);
 
-  /// @brief Method set_physicsShapeDefinition, addr 0x700fdc8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_physicsShapeDefinition, addr 0x6ff704c, size 0xc, virtual false, abstract: false, final false
   inline void set_physicsShapeDefinition(::UnityEngine::LowLevelPhysics2D::PhysicsShapeDefinition value);
 
-  /// @brief Method set_physicsWorldDefinition, addr 0x700fd90, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_physicsWorldDefinition, addr 0x6ff7014, size 0xc, virtual false, abstract: false, final false
   inline void set_physicsWorldDefinition(::UnityEngine::LowLevelPhysics2D::PhysicsWorldDefinition value);
 
-  /// @brief Method set_useFullLayers, addr 0x700fd78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_useFullLayers, addr 0x6ff6ffc, size 0x8, virtual false, abstract: false, final false
   inline void set_useFullLayers(bool value);
 
 protected:
@@ -390,7 +390,7 @@ public:
   PhysicsLowLevelSettings2D(PhysicsLowLevelSettings2D const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21567 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21481 };
 
   /// [Header("Layers")]
   /// [SerializeField]

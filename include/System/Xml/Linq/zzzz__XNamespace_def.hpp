@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Linq/XNamespace.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XNamespace)
 namespace System::Xml::Linq {
@@ -56,36 +56,36 @@ public:
   /// @brief Field s_refXmlns, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_refXmlns, put = setStaticF_s_refXmlns)) ::System::WeakReference* s_refXmlns;
 
-  /// @brief Method EnsureNamespace, addr 0x660fcb0, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method EnsureNamespace, addr 0x65f6f28, size 0xf8, virtual false, abstract: false, final false
   static inline ::System::Xml::Linq::XNamespace* EnsureNamespace(::by_ref<::System::WeakReference*> refNmsp, ::StringW namespaceName);
 
-  /// @brief Method Equals, addr 0x660fe8c, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x65f7104, size 0xc, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method ExtractLocalName, addr 0x660feac, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ExtractLocalName, addr 0x65f7124, size 0x14, virtual false, abstract: false, final false
   static inline ::StringW ExtractLocalName(::System::Xml::Linq::XName* n);
 
-  /// @brief Method ExtractNamespace, addr 0x660fec0, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method ExtractNamespace, addr 0x65f7138, size 0x7c, virtual false, abstract: false, final false
   static inline ::StringW ExtractNamespace(::System::WeakReference* r);
 
-  /// @brief Method Get, addr 0x660e6f8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x65f5970, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Xml::Linq::XNamespace* Get(::StringW namespaceName);
 
-  /// @brief Method Get, addr 0x660f60c, size 0x364, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x65f6884, size 0x364, virtual false, abstract: false, final false
   static inline ::System::Xml::Linq::XNamespace* Get(::StringW namespaceName, int32_t index, int32_t count);
 
-  /// @brief Method GetHashCode, addr 0x660fe98, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x65f7110, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetName, addr 0x660c5a4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetName, addr 0x65f381c, size 0x5c, virtual false, abstract: false, final false
   inline ::System::Xml::Linq::XName* GetName(::StringW localName);
 
-  /// @brief Method GetName, addr 0x660f970, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method GetName, addr 0x65f6be8, size 0x120, virtual false, abstract: false, final false
   inline ::System::Xml::Linq::XName* GetName(::StringW localName, int32_t index, int32_t count);
 
   static inline ::System::Xml::Linq::XNamespace* New_ctor(::StringW namespaceName);
 
-  /// @brief Method ToString, addr 0x660fca8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x65f6f20, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr int32_t const& __cordl_internal_get__hashCode() const;
@@ -106,7 +106,7 @@ public:
 
   constexpr void __cordl_internal_set__namespaceName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x660fba8, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f6e20, size 0xf8, virtual false, abstract: false, final false
   inline void _ctor(::StringW namespaceName);
 
   static inline ::System::Xml::Linq::XHashtable_1<::System::WeakReference*>* getStaticF_s_namespaces();
@@ -117,26 +117,26 @@ public:
 
   static inline ::System::WeakReference* getStaticF_s_refXmlns();
 
-  /// @brief Method get_NamespaceName, addr 0x660fca0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NamespaceName, addr 0x65f6f18, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_NamespaceName();
 
-  /// @brief Method get_None, addr 0x660fa90, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_None, addr 0x65f6d08, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Xml::Linq::XNamespace* get_None();
 
-  /// @brief Method get_Xml, addr 0x660fda8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_Xml, addr 0x65f7020, size 0x68, virtual false, abstract: false, final false
   static inline ::System::Xml::Linq::XNamespace* get_Xml();
 
-  /// @brief Method get_Xmlns, addr 0x660fe10, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_Xmlns, addr 0x65f7088, size 0x68, virtual false, abstract: false, final false
   static inline ::System::Xml::Linq::XNamespace* get_Xmlns();
 
-  /// @brief Method op_Equality, addr 0x660d940, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x65f4bb8, size 0xc, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Xml::Linq::XNamespace* left, ::System::Xml::Linq::XNamespace* right);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x660fe78, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x65f70f0, size 0x14, virtual false, abstract: false, final false
   static inline ::System::Xml::Linq::XNamespace* op_Implicit___System__Xml__Linq__XNamespace_(::StringW namespaceName);
 
-  /// @brief Method op_Inequality, addr 0x660fea0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x65f7118, size 0xc, virtual false, abstract: false, final false
   static inline bool op_Inequality(::System::Xml::Linq::XNamespace* left, ::System::Xml::Linq::XNamespace* right);
 
   static inline void setStaticF_s_namespaces(::System::Xml::Linq::XHashtable_1<::System::WeakReference*>* value);
@@ -162,7 +162,7 @@ public:
   XNamespace(XNamespace const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22826 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22742 };
 
   /// @brief Field _namespaceName, offset: 0x10, size: 0x8, def value: None
   ::StringW ____namespaceName;

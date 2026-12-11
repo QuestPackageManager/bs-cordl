@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/Datatype_union.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__Datatype_anySimpleType_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlSchemaSimpleType_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Datatype_union)
 namespace System::Xml::Schema {
@@ -80,24 +80,24 @@ public:
   /// @brief Field types, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get_types, put = __cordl_internal_set_types)) ::ArrayW<::System::Xml::Schema::XmlSchemaSimpleType*> types;
 
-  /// @brief Method Compare, addr 0x6628a64, size 0x108, virtual true, abstract: false, final false
+  /// @brief Method Compare, addr 0x660fcdc, size 0x108, virtual true, abstract: false, final false
   inline int32_t Compare(::System::Object* value1, ::System::Object* value2);
 
-  /// @brief Method CreateValueConverter, addr 0x6628a58, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method CreateValueConverter, addr 0x660fcd0, size 0xc, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlValueConverter* CreateValueConverter(::System::Xml::Schema::XmlSchemaType* schemaType);
 
-  /// @brief Method HasAtomicMembers, addr 0x6626b58, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method HasAtomicMembers, addr 0x660ddd0, size 0x70, virtual false, abstract: false, final false
   inline bool HasAtomicMembers();
 
-  /// @brief Method IsUnionBaseOf, addr 0x6626f50, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method IsUnionBaseOf, addr 0x660e1c8, size 0x7c, virtual false, abstract: false, final false
   inline bool IsUnionBaseOf(::System::Xml::Schema::DatatypeImplementation* derivedType);
 
   static inline ::System::Xml::Schema::Datatype_union* New_ctor(::ArrayW<::System::Xml::Schema::XmlSchemaSimpleType*> types);
 
-  /// @brief Method TryParseValue, addr 0x6628c98, size 0x1e4, virtual true, abstract: false, final false
+  /// @brief Method TryParseValue, addr 0x660ff10, size 0x1e4, virtual true, abstract: false, final false
   inline ::System::Exception* TryParseValue(::StringW s, ::System::Xml::XmlNameTable* nameTable, ::System::Xml::IXmlNamespaceResolver* nsmgr, ::by_ref<::System::Object*> typedValue);
 
-  /// @brief Method TryParseValue, addr 0x6628e7c, size 0x488, virtual true, abstract: false, final false
+  /// @brief Method TryParseValue, addr 0x66100f4, size 0x488, virtual true, abstract: false, final false
   inline ::System::Exception* TryParseValue(::System::Object* value, ::System::Xml::XmlNameTable* nameTable, ::System::Xml::IXmlNamespaceResolver* nsmgr, ::by_ref<::System::Object*> typedValue);
 
   constexpr ::ArrayW<::System::Xml::Schema::XmlSchemaSimpleType*> const& __cordl_internal_get_types() const;
@@ -106,29 +106,29 @@ public:
 
   constexpr void __cordl_internal_set_types(::ArrayW<::System::Xml::Schema::XmlSchemaSimpleType*> value);
 
-  /// @brief Method .ctor, addr 0x6626cec, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x660df64, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::System::Xml::Schema::XmlSchemaSimpleType*> types);
 
   static inline ::System::Type* getStaticF_atomicValueType();
 
   static inline ::System::Type* getStaticF_listValueType();
 
-  /// @brief Method get_BaseMemberTypes, addr 0x6628c90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BaseMemberTypes, addr 0x660ff08, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Xml::Schema::XmlSchemaSimpleType*> get_BaseMemberTypes();
 
-  /// @brief Method get_FacetsChecker, addr 0x6628bd0, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method get_FacetsChecker, addr 0x660fe48, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::FacetsChecker* get_FacetsChecker();
 
-  /// @brief Method get_ListValueType, addr 0x6628c2c, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method get_ListValueType, addr 0x660fea4, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Type* get_ListValueType();
 
-  /// @brief Method get_TypeCode, addr 0x6628bc8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_TypeCode, addr 0x660fe40, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlTypeCode get_TypeCode();
 
-  /// @brief Method get_ValidRestrictionFlags, addr 0x6628c88, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ValidRestrictionFlags, addr 0x660ff00, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::RestrictionFlags get_ValidRestrictionFlags();
 
-  /// @brief Method get_ValueType, addr 0x6628b6c, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method get_ValueType, addr 0x660fde4, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Type* get_ValueType();
 
   static inline void setStaticF_atomicValueType(::System::Type* value);
@@ -150,7 +150,7 @@ public:
   Datatype_union(Datatype_union const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11587 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11585 };
 
   /// @brief Field types, offset: 0x38, size: 0x8, def value: None
   ::ArrayW<::System::Xml::Schema::XmlSchemaSimpleType*> ___types;

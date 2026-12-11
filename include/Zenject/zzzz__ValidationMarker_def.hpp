@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/ValidationMarker.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -49,26 +49,26 @@ public:
 
   constexpr void __cordl_internal_set__MarkedType_k__BackingField(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x7360404, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x734768c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* markedType);
 
-  /// @brief Method .ctor, addr 0x737ac40, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7361ec8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* markedType, bool instantiateFailed);
 
   /// [CompilerGenerated]
-  /// @brief Method get_InstantiateFailed, addr 0x737ac4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InstantiateFailed, addr 0x7361ed4, size 0x8, virtual false, abstract: false, final false
   inline bool get_InstantiateFailed();
 
   /// [CompilerGenerated]
-  /// @brief Method get_MarkedType, addr 0x737ac5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MarkedType, addr 0x7361ee4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_MarkedType();
 
   /// [CompilerGenerated]
-  /// @brief Method set_InstantiateFailed, addr 0x737ac54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_InstantiateFailed, addr 0x7361edc, size 0x8, virtual false, abstract: false, final false
   inline void set_InstantiateFailed(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_MarkedType, addr 0x737ac64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MarkedType, addr 0x7361eec, size 0x8, virtual false, abstract: false, final false
   inline void set_MarkedType(::System::Type* value);
 
 protected:
@@ -86,7 +86,7 @@ public:
   ValidationMarker(ValidationMarker const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15743 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15741 };
 
   /// [CompilerGenerated]
   /// @brief Field <InstantiateFailed>k__BackingField, offset: 0x10, size: 0x1, def value: None

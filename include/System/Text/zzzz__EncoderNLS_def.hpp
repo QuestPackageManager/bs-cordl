@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Text/EncoderNLS.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Text/zzzz__Encoder_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EncoderNLS)
 namespace System::Text {
@@ -45,31 +45,31 @@ public:
   /// @brief Field _throwOnOverflow, offset 0x31, size 0x1
   __declspec(property(get = __cordl_internal_get__throwOnOverflow, put = __cordl_internal_set__throwOnOverflow)) bool _throwOnOverflow;
 
-  /// @brief Method ClearMustFlush, addr 0x5f29b24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ClearMustFlush, addr 0x5f10d90, size 0x8, virtual false, abstract: false, final false
   inline void ClearMustFlush();
 
-  /// @brief Method Convert, addr 0x5f2969c, size 0x2c8, virtual true, abstract: false, final false
+  /// @brief Method Convert, addr 0x5f10908, size 0x2c8, virtual true, abstract: false, final false
   inline void Convert(::ArrayW<char16_t> chars, int32_t charIndex, int32_t charCount, ::ArrayW<uint8_t> bytes, int32_t byteIndex, int32_t byteCount, bool flush, ::by_ref<int32_t> charsUsed,
                       ::by_ref<int32_t> bytesUsed, ::by_ref<bool> completed);
 
-  /// @brief Method Convert, addr 0x5f29964, size 0x1a0, virtual true, abstract: false, final false
+  /// @brief Method Convert, addr 0x5f10bd0, size 0x1a0, virtual true, abstract: false, final false
   inline void Convert(char16_t* chars, int32_t charCount, uint8_t* bytes, int32_t byteCount, bool flush, ::by_ref<int32_t> charsUsed, ::by_ref<int32_t> bytesUsed, ::by_ref<bool> completed);
 
-  /// @brief Method GetByteCount, addr 0x5f29030, size 0x1d8, virtual true, abstract: false, final false
+  /// @brief Method GetByteCount, addr 0x5f1029c, size 0x1d8, virtual true, abstract: false, final false
   inline int32_t GetByteCount(::ArrayW<char16_t> chars, int32_t index, int32_t count, bool flush);
 
-  /// @brief Method GetByteCount, addr 0x5f29208, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method GetByteCount, addr 0x5f10474, size 0xf0, virtual true, abstract: false, final false
   inline int32_t GetByteCount(char16_t* chars, int32_t count, bool flush);
 
-  /// @brief Method GetBytes, addr 0x5f292f8, size 0x28c, virtual true, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5f10564, size 0x28c, virtual true, abstract: false, final false
   inline int32_t GetBytes(::ArrayW<char16_t> chars, int32_t charIndex, int32_t charCount, ::ArrayW<uint8_t> bytes, int32_t byteIndex, bool flush);
 
-  /// @brief Method GetBytes, addr 0x5f29584, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5f107f0, size 0x118, virtual true, abstract: false, final false
   inline int32_t GetBytes(char16_t* chars, int32_t charCount, uint8_t* bytes, int32_t byteCount, bool flush);
 
   static inline ::System::Text::EncoderNLS* New_ctor(::System::Text::Encoding* encoding);
 
-  /// @brief Method Reset, addr 0x5f29010, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x5f1027c, size 0x20, virtual true, abstract: false, final false
   inline void Reset();
 
   constexpr char16_t const& __cordl_internal_get__charLeftOver() const;
@@ -102,16 +102,16 @@ public:
 
   constexpr void __cordl_internal_set__throwOnOverflow(bool value);
 
-  /// @brief Method .ctor, addr 0x5f28fe8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f10254, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::System::Text::Encoding* encoding);
 
-  /// @brief Method get_Encoding, addr 0x5f29b04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Encoding, addr 0x5f10d70, size 0x8, virtual false, abstract: false, final false
   inline ::System::Text::Encoding* get_Encoding();
 
-  /// @brief Method get_HasState, addr 0x5f29b14, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method get_HasState, addr 0x5f10d80, size 0x10, virtual true, abstract: false, final false
   inline bool get_HasState();
 
-  /// @brief Method get_MustFlush, addr 0x5f29b0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MustFlush, addr 0x5f10d78, size 0x8, virtual false, abstract: false, final false
   inline bool get_MustFlush();
 
 protected:

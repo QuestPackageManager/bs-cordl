@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/CameraTypeUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CameraTypeUtility)
 namespace UnityEngine::Rendering::Universal {
 struct CameraRenderType;
@@ -29,7 +29,7 @@ public:
   __declspec(property(get = getStaticF_s_CameraTypeNames, put = setStaticF_s_CameraTypeNames)) ::ArrayW<::StringW> s_CameraTypeNames;
 
   /// [Extension]
-  /// @brief Method GetName, addr 0x6d3d728, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method GetName, addr 0x6d249a0, size 0xb4, virtual false, abstract: false, final false
   static inline ::StringW GetName(::UnityEngine::Rendering::Universal::CameraRenderType type);
 
   static inline ::ArrayW<::StringW> getStaticF_s_CameraTypeNames();
@@ -51,7 +51,7 @@ public:
   CameraTypeUtility(CameraTypeUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13239 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13237 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

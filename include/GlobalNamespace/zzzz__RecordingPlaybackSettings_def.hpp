@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RecordingPlaybackSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -81,7 +81,7 @@ public:
 
   constexpr void __cordl_internal_set_headSmoothing(float_t value);
 
-  /// @brief Method .ctor, addr 0x3a0b464, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f5c7c, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 headPositionOffset, ::UnityEngine::Vector3 headRotationOffset, float_t headSmoothing, float_t controllersSmoothing, float_t controllersTimeOffsetSec,
                     float_t cameraFov);
 
@@ -100,7 +100,7 @@ public:
   RecordingPlaybackSettings(RecordingPlaybackSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14682 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14680 };
 
   /// @brief Field headPositionOffset, offset: 0x10, size: 0xc, def value: None
   ::UnityEngine::Vector3 ___headPositionOffset;

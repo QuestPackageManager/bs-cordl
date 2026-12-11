@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightWithIdMonoBehaviour.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -61,25 +61,25 @@ public:
 
   static inline ::GlobalNamespace::LightWithIdMonoBehaviour* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5cbb6a0, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5ca32c0, size 0x88, virtual true, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5cbb610, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5ca3230, size 0x4, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method RegisterLight, addr 0x5cbb614, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method RegisterLight, addr 0x5ca3234, size 0x88, virtual false, abstract: false, final false
   inline void RegisterLight();
 
-  /// @brief Method SetLightId, addr 0x5cbb728, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method SetLightId, addr 0x5ca3348, size 0xb4, virtual false, abstract: false, final false
   inline void SetLightId(int32_t newLightId);
 
-  /// @brief Method Start, addr 0x5cbb69c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Start, addr 0x5ca32bc, size 0x4, virtual true, abstract: false, final false
   inline void Start();
 
-  /// @brief Method __SetIsRegistered, addr 0x5cbb5fc, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method __SetIsRegistered, addr 0x5ca321c, size 0xc, virtual true, abstract: false, final true
   inline void __SetIsRegistered();
 
-  /// @brief Method __SetIsUnRegistered, addr 0x5cbb608, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method __SetIsUnRegistered, addr 0x5ca3228, size 0x8, virtual true, abstract: false, final true
   inline void __SetIsUnRegistered();
 
   constexpr int32_t const& __cordl_internal_get__ID() const;
@@ -112,19 +112,19 @@ public:
 
   constexpr void __cordl_internal_set__lightManager(::UnityW<::GlobalNamespace::LightWithIdManager> value);
 
-  /// @brief Method .ctor, addr 0x5cb9208, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca0e28, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_elementId, addr 0x5cbb5ec, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_elementId, addr 0x5ca320c, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_elementId();
 
-  /// @brief Method get_groupId, addr 0x5cbb5e4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_groupId, addr 0x5ca3204, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_groupId();
 
-  /// @brief Method get_isRegistered, addr 0x5cbb5f4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isRegistered, addr 0x5ca3214, size 0x8, virtual true, abstract: false, final true
   inline bool get_isRegistered();
 
-  /// @brief Method get_lightId, addr 0x5cbb5dc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_lightId, addr 0x5ca31fc, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_lightId();
 
   /// @brief Convert to "::GlobalNamespace::ILightWithId"
@@ -145,7 +145,7 @@ public:
   LightWithIdMonoBehaviour(LightWithIdMonoBehaviour const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19933 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19931 };
 
   /// [SerializeField]
   /// @brief Field _ID, offset: 0x20, size: 0x4, def value: None

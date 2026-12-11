@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/Ray2DExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Ray2DExtensions)
@@ -30,7 +30,7 @@ class CORDL_TYPE Ray2DExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method CircleIntersections, addr 0x35d6864, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method CircleIntersections, addr 0x35c107c, size 0x120, virtual false, abstract: false, final false
   static inline int32_t CircleIntersections(::UnityEngine::Ray2D ray, ::UnityEngine::Vector2 circleCenter, float_t radius, ::ArrayW<float_t> distances);
 
 protected:
@@ -48,7 +48,7 @@ public:
   Ray2DExtensions(Ray2DExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21389 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21387 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

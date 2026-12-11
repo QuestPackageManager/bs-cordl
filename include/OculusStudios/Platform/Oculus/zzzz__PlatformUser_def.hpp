@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/Platform/Oculus/PlatformUser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OculusStudios/Platform/Core/zzzz__UserAgeCategory_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -130,7 +130,7 @@ public:
 
   static inline ::OculusStudios::Platform::Oculus::PlatformUser___c__DisplayClass19_0* New_ctor();
 
-  /// @brief Method <UnlockAchievement>b__0, addr 0x638d870, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <UnlockAchievement>b__0, addr 0x6374ae8, size 0x10, virtual false, abstract: false, final false
   inline bool _UnlockAchievement_b__0(::StringW x);
 
   constexpr ::StringW const& __cordl_internal_get_achievementId() const;
@@ -139,7 +139,7 @@ public:
 
   constexpr void __cordl_internal_set_achievementId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x638d6a0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6374918, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -157,7 +157,7 @@ public:
   PlatformUser___c__DisplayClass19_0(PlatformUser___c__DisplayClass19_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23034 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22950 };
 
   /// @brief Field achievementId, offset: 0x10, size: 0x8, def value: None
   ::StringW ___achievementId;
@@ -183,10 +183,10 @@ public:
 
   static inline ::OculusStudios::Platform::Oculus::PlatformUser___c__DisplayClass20_0* New_ctor();
 
-  /// @brief Method <IsAchievementUnlockedAsync>b__0, addr 0x638d884, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <IsAchievementUnlockedAsync>b__0, addr 0x6374afc, size 0x10, virtual false, abstract: false, final false
   inline bool _IsAchievementUnlockedAsync_b__0(::StringW x);
 
-  /// @brief Method <IsAchievementUnlockedAsync>b__1, addr 0x638d894, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method <IsAchievementUnlockedAsync>b__1, addr 0x6374b0c, size 0x40, virtual false, abstract: false, final false
   inline bool _IsAchievementUnlockedAsync_b__1(::Oculus::Platform::Models::AchievementProgress* x);
 
   constexpr ::StringW const& __cordl_internal_get_achievementId() const;
@@ -195,7 +195,7 @@ public:
 
   constexpr void __cordl_internal_set_achievementId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x638d880, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6374af8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -213,7 +213,7 @@ public:
   PlatformUser___c__DisplayClass20_0(PlatformUser___c__DisplayClass20_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23035 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22951 };
 
   /// @brief Field achievementId, offset: 0x10, size: 0x8, def value: None
   ::StringW ___achievementId;
@@ -237,11 +237,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x638d8d4, size 0x314, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6374b4c, size 0x314, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x638dbe8, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x6374e60, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -259,7 +259,7 @@ public:
                                                     ::OculusStudios::Platform::Oculus::PlatformUser* __4__this, ::System::Runtime::CompilerServices::TaskAwaiter_1<::StringW> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23036 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22952 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -301,11 +301,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x638dc68, size 0x38c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6374ee0, size 0x38c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x638dff4, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x637526c, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -323,7 +323,7 @@ public:
       ::System::Runtime::CompilerServices::TaskAwaiter_1<::Oculus::Platform::Message_1<::Oculus::Platform::Models::UserAccountAgeCategory*>*> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23037 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22953 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -360,11 +360,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x638e074, size 0x6e4, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x63752ec, size 0x6e4, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x638e758, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x63759d0, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -384,7 +384,7 @@ public:
       ::System::Runtime::CompilerServices::TaskAwaiter_1<::Oculus::Platform::Message_1<::Oculus::Platform::Models::AchievementProgressList*>*> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23038 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22954 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -426,11 +426,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x638e7d8, size 0x844, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6375a50, size 0x844, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x638f01c, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x6376294, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -455,7 +455,7 @@ public:
                                                             ::System::Runtime::CompilerServices::TaskAwaiter_1<::Oculus::Platform::Message_1<::StringW>*> __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23039 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22955 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -512,11 +512,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x638f09c, size 0x51c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6376314, size 0x51c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x638f5b8, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x6376830, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -537,7 +537,7 @@ public:
       ::System::Runtime::CompilerServices::TaskAwaiter_1<::Oculus::Platform::Message_1<::Oculus::Platform::Models::AchievementProgressList*>*> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23040 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22956 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -627,44 +627,44 @@ public:
   /// @brief Convert operator to "::OculusStudios::Platform::Core::IPlatformUser"
   constexpr operator ::OculusStudios::Platform::Core::IPlatformUser*() noexcept;
 
-  /// @brief Method FlushAchievements, addr 0x638d86c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method FlushAchievements, addr 0x6374ae4, size 0x4, virtual true, abstract: false, final true
   inline void FlushAchievements();
 
   /// [AsyncStateMachine(typeof(OculusStudios.Platform.Oculus.PlatformUser::<GetAccessTokenAsync>d__12))]
-  /// @brief Method GetAccessTokenAsync, addr 0x638d260, size 0xdc, virtual true, abstract: false, final true
+  /// @brief Method GetAccessTokenAsync, addr 0x63744d8, size 0xdc, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::StringW>* GetAccessTokenAsync();
 
-  /// @brief Method GetAgeCategoryAsync, addr 0x638d428, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method GetAgeCategoryAsync, addr 0x63746a0, size 0x54, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::OculusStudios::Platform::Core::UserAgeCategory>* GetAgeCategoryAsync();
 
   /// [AsyncStateMachine(typeof(OculusStudios.Platform.Oculus.PlatformUser::<GetAgeCategoryInternalAsync>d__17))]
-  /// @brief Method GetAgeCategoryInternalAsync, addr 0x638d47c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method GetAgeCategoryInternalAsync, addr 0x63746f4, size 0xd8, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::OculusStudios::Platform::Core::UserAgeCategory>* GetAgeCategoryInternalAsync();
 
-  /// @brief Method GetAllAchievementIds, addr 0x638d554, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetAllAchievementIds, addr 0x63747cc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IReadOnlyCollection_1<::StringW>* GetAllAchievementIds();
 
-  /// @brief Method GetLocale, addr 0x638d420, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetLocale, addr 0x6374698, size 0x8, virtual true, abstract: false, final true
   inline ::StringW GetLocale();
 
   /// [AsyncStateMachine(typeof(OculusStudios.Platform.Oculus.PlatformUser::<GetUnlockedAchievementIdsAsync>d__21))]
-  /// @brief Method GetUnlockedAchievementIdsAsync, addr 0x638d790, size 0xdc, virtual true, abstract: false, final true
+  /// @brief Method GetUnlockedAchievementIdsAsync, addr 0x6374a08, size 0xdc, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::System::Collections::Generic::IReadOnlyCollection_1<::StringW>*>* GetUnlockedAchievementIdsAsync();
 
-  /// @brief Method GetXPlatformAccessTokenAsync, addr 0x638d41c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method GetXPlatformAccessTokenAsync, addr 0x6374694, size 0x4, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::StringW>* GetXPlatformAccessTokenAsync(bool skipCache);
 
   /// [AsyncStateMachine(typeof(OculusStudios.Platform.Oculus.PlatformUser::<InternalGetAccessTokenAsync>d__13))]
-  /// @brief Method InternalGetAccessTokenAsync, addr 0x638d33c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method InternalGetAccessTokenAsync, addr 0x63745b4, size 0xe0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::StringW>* InternalGetAccessTokenAsync();
 
   /// [AsyncStateMachine(typeof(OculusStudios.Platform.Oculus.PlatformUser::<IsAchievementUnlockedAsync>d__20))]
-  /// @brief Method IsAchievementUnlockedAsync, addr 0x638d6a4, size 0xec, virtual true, abstract: false, final true
+  /// @brief Method IsAchievementUnlockedAsync, addr 0x637491c, size 0xec, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<bool>* IsAchievementUnlockedAsync(::StringW achievementId);
 
   static inline ::OculusStudios::Platform::Oculus::PlatformUser* New_ctor(::OculusStudios::Platform::Core::PlatformInitParams* initParams, ::Oculus::Platform::Models::User* user);
 
-  /// @brief Method UnlockAchievement, addr 0x638d55c, size 0x144, virtual true, abstract: false, final true
+  /// @brief Method UnlockAchievement, addr 0x63747d4, size 0x144, virtual true, abstract: false, final true
   inline void UnlockAchievement(::StringW achievementId);
 
   constexpr ::StringW const& __cordl_internal_get_accessToken() const;
@@ -703,13 +703,13 @@ public:
 
   constexpr void __cordl_internal_set_user(::Oculus::Platform::Models::User* value);
 
-  /// @brief Method .ctor, addr 0x638bfb4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x637322c, size 0xc0, virtual false, abstract: false, final false
   inline void _ctor(::OculusStudios::Platform::Core::PlatformInitParams* initParams, ::Oculus::Platform::Models::User* user);
 
-  /// @brief Method get_displayName, addr 0x638d23c, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method get_displayName, addr 0x63744b4, size 0x24, virtual true, abstract: false, final true
   inline ::StringW get_displayName();
 
-  /// @brief Method get_userId, addr 0x638d224, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method get_userId, addr 0x637449c, size 0x18, virtual true, abstract: false, final true
   inline uint64_t get_userId();
 
   /// @brief Convert to "::OculusStudios::Platform::Core::IPlatformUser"
@@ -730,7 +730,7 @@ public:
   PlatformUser(PlatformUser const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23041 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22957 };
 
   /// @brief Field kCancelCheckUserAgeRequestTimeoutSeconds offset 0xffffffff size 0x4
   static constexpr float_t kCancelCheckUserAgeRequestTimeoutSeconds{ static_cast<float_t>(5.0f) };

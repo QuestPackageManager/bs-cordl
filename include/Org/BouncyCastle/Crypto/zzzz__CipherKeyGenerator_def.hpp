@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/CipherKeyGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CipherKeyGenerator)
 namespace Org::BouncyCastle::Crypto {
@@ -41,10 +41,10 @@ public:
   /// @brief Field uninitialised, offset 0x1c, size 0x1
   __declspec(property(get = __cordl_internal_get_uninitialised, put = __cordl_internal_set_uninitialised)) bool uninitialised;
 
-  /// @brief Method GenerateKey, addr 0x3685304, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method GenerateKey, addr 0x366fb1c, size 0x118, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GenerateKey();
 
-  /// @brief Method Init, addr 0x3685270, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x366fa88, size 0x60, virtual false, abstract: false, final false
   inline void Init(::Org::BouncyCastle::Crypto::KeyGenerationParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::CipherKeyGenerator* New_ctor();
@@ -75,19 +75,19 @@ public:
 
   constexpr void __cordl_internal_set_uninitialised(bool value);
 
-  /// @brief Method .ctor, addr 0x36851e0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x366f9f8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x36851ec, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x366fa04, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(int32_t defaultStrength);
 
-  /// @brief Method engineGenerateKey, addr 0x368541c, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method engineGenerateKey, addr 0x366fc34, size 0x68, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> engineGenerateKey();
 
-  /// @brief Method engineInit, addr 0x36852d0, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method engineInit, addr 0x366fae8, size 0x34, virtual true, abstract: false, final false
   inline void engineInit(::Org::BouncyCastle::Crypto::KeyGenerationParameters* parameters);
 
-  /// @brief Method get_DefaultStrength, addr 0x3685268, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultStrength, addr 0x366fa80, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_DefaultStrength();
 
 protected:

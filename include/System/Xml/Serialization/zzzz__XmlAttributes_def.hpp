@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlAttributes.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -137,7 +137,7 @@ public:
   /// @brief Field xmlns, offset 0x59, size 0x1
   __declspec(property(get = __cordl_internal_get_xmlns, put = __cordl_internal_set_xmlns)) bool xmlns;
 
-  /// @brief Method AddKeyHash, addr 0x6758330, size 0x2e0, virtual false, abstract: false, final false
+  /// @brief Method AddKeyHash, addr 0x673f5a8, size 0x2e0, virtual false, abstract: false, final false
   inline void AddKeyHash(::System::Text::StringBuilder* sb);
 
   static inline ::System::Xml::Serialization::XmlAttributes* New_ctor();
@@ -228,55 +228,55 @@ public:
 
   constexpr void __cordl_internal_set_xmlns(bool value);
 
-  /// @brief Method .ctor, addr 0x6758610, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x673f888, size 0xf4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6758704, size 0x650, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x673f97c, size 0x650, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::ICustomAttributeProvider* provider);
 
-  /// @brief Method get_Order, addr 0x6758dbc, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method get_Order, addr 0x6740034, size 0xd8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<int32_t> get_Order();
 
-  /// @brief Method get_SortableOrder, addr 0x6758e94, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method get_SortableOrder, addr 0x674010c, size 0x88, virtual false, abstract: false, final false
   inline int32_t get_SortableOrder();
 
-  /// @brief Method get_XmlAnyAttribute, addr 0x6758d54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlAnyAttribute, addr 0x673ffcc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlAnyAttributeAttribute* get_XmlAnyAttribute();
 
-  /// @brief Method get_XmlAnyElements, addr 0x6758d5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlAnyElements, addr 0x673ffd4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlAnyElementAttributes* get_XmlAnyElements();
 
-  /// @brief Method get_XmlArray, addr 0x6758d64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlArray, addr 0x673ffdc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlArrayAttribute* get_XmlArray();
 
-  /// @brief Method get_XmlArrayItems, addr 0x6758d6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlArrayItems, addr 0x673ffe4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlArrayItemAttributes* get_XmlArrayItems();
 
-  /// @brief Method get_XmlAttribute, addr 0x6758d74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlAttribute, addr 0x673ffec, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlAttributeAttribute* get_XmlAttribute();
 
-  /// @brief Method get_XmlChoiceIdentifier, addr 0x6758d7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlChoiceIdentifier, addr 0x673fff4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlChoiceIdentifierAttribute* get_XmlChoiceIdentifier();
 
-  /// @brief Method get_XmlDefaultValue, addr 0x6758d84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlDefaultValue, addr 0x673fffc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_XmlDefaultValue();
 
-  /// @brief Method get_XmlElements, addr 0x6758d8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlElements, addr 0x6740004, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlElementAttributes* get_XmlElements();
 
-  /// @brief Method get_XmlIgnore, addr 0x6758d94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlIgnore, addr 0x674000c, size 0x8, virtual false, abstract: false, final false
   inline bool get_XmlIgnore();
 
-  /// @brief Method get_XmlRoot, addr 0x6758da4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlRoot, addr 0x674001c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlRootAttribute* get_XmlRoot();
 
-  /// @brief Method get_XmlText, addr 0x6758dac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlText, addr 0x6740024, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlTextAttribute* get_XmlText();
 
-  /// @brief Method get_XmlType, addr 0x6758db4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlType, addr 0x674002c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlTypeAttribute* get_XmlType();
 
-  /// @brief Method get_Xmlns, addr 0x6758d9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Xmlns, addr 0x6740014, size 0x8, virtual false, abstract: false, final false
   inline bool get_Xmlns();
 
 protected:
@@ -294,7 +294,7 @@ public:
   XmlAttributes(XmlAttributes const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11476 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11474 };
 
   /// @brief Field xmlAnyAttribute, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::Serialization::XmlAnyAttributeAttribute* ___xmlAnyAttribute;

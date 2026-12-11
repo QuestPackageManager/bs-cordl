@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_Settings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "TMPro/zzzz__TextWrappingModes_def.hpp"
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TMP_Settings)
@@ -83,7 +83,7 @@ public:
 
   constexpr void __cordl_internal_set_leadingCharacters(::System::Collections::Generic::HashSet_1<uint32_t>* value);
 
-  /// @brief Method .ctor, addr 0x6de2b0c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dc9d84, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -101,7 +101,7 @@ public:
   TMP_Settings_LineBreakingTable(TMP_Settings_LineBreakingTable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16232 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16230 };
 
   /// @brief Field leadingCharacters, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::HashSet_1<uint32_t>* ___leadingCharacters;
@@ -249,30 +249,30 @@ public:
   /// @brief Field s_Instance, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_Instance, put = setStaticF_s_Instance)) ::UnityW<::TMPro::TMP_Settings> s_Instance;
 
-  /// @brief Method GetCharacters, addr 0x6de2b10, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method GetCharacters, addr 0x6dc9d88, size 0xf4, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::HashSet_1<uint32_t>* GetCharacters(::UnityEngine::TextAsset* file);
 
-  /// @brief Method GetFontAsset, addr 0x6de28cc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method GetFontAsset, addr 0x6dc9b44, size 0xc0, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_FontAsset> GetFontAsset();
 
-  /// @brief Method GetSettings, addr 0x6de2814, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method GetSettings, addr 0x6dc9a8c, size 0xb8, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_Settings> GetSettings();
 
-  /// @brief Method GetSpriteAsset, addr 0x6de298c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method GetSpriteAsset, addr 0x6dc9c04, size 0xc0, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_SpriteAsset> GetSpriteAsset();
 
-  /// @brief Method GetStyleSheet, addr 0x6de2a4c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method GetStyleSheet, addr 0x6dc9cc4, size 0xc0, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_StyleSheet> GetStyleSheet();
 
-  /// @brief Method LoadDefaultSettings, addr 0x6de26d8, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method LoadDefaultSettings, addr 0x6dc9950, size 0x13c, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_Settings> LoadDefaultSettings();
 
-  /// @brief Method LoadLinebreakingRules, addr 0x6de2410, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method LoadLinebreakingRules, addr 0x6dc9688, size 0x16c, virtual false, abstract: false, final false
   static inline void LoadLinebreakingRules();
 
   static inline ::TMPro::TMP_Settings* New_ctor();
 
-  /// @brief Method SetAssetVersion, addr 0x6de1054, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method SetAssetVersion, addr 0x6dc82cc, size 0x64, virtual false, abstract: false, final false
   inline void SetAssetVersion();
 
   constexpr ::StringW const& __cordl_internal_get_assetVersion() const;
@@ -491,159 +491,159 @@ public:
 
   constexpr void __cordl_internal_set_m_warningsDisabled(bool value);
 
-  /// @brief Method .ctor, addr 0x6de2c04, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dc9e7c, size 0x104, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::StringW getStaticF_s_CurrentAssetVersion();
 
   static inline ::UnityW<::TMPro::TMP_Settings> getStaticF_s_Instance();
 
-  /// @brief Method get_autoSizeTextContainer, addr 0x6de1b18, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_autoSizeTextContainer, addr 0x6dc8d90, size 0x60, virtual false, abstract: false, final false
   static inline bool get_autoSizeTextContainer();
 
-  /// @brief Method get_clearDynamicDataOnBuild, addr 0x6de1754, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_clearDynamicDataOnBuild, addr 0x6dc89cc, size 0x60, virtual false, abstract: false, final false
   static inline bool get_clearDynamicDataOnBuild();
 
-  /// @brief Method get_defaultColorGradientPresetsPath, addr 0x6de2138, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_defaultColorGradientPresetsPath, addr 0x6dc93b0, size 0x60, virtual false, abstract: false, final false
   static inline ::StringW get_defaultColorGradientPresetsPath();
 
-  /// @brief Method get_defaultFontAsset, addr 0x6de1814, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_defaultFontAsset, addr 0x6dc8a8c, size 0x60, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_FontAsset> get_defaultFontAsset();
 
-  /// @brief Method get_defaultFontAssetPath, addr 0x6de18d8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_defaultFontAssetPath, addr 0x6dc8b50, size 0x60, virtual false, abstract: false, final false
   static inline ::StringW get_defaultFontAssetPath();
 
-  /// @brief Method get_defaultFontSize, addr 0x6de1938, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_defaultFontSize, addr 0x6dc8bb0, size 0x60, virtual false, abstract: false, final false
   static inline float_t get_defaultFontSize();
 
-  /// @brief Method get_defaultSpriteAsset, addr 0x6de1dc4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_defaultSpriteAsset, addr 0x6dc903c, size 0x60, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_SpriteAsset> get_defaultSpriteAsset();
 
-  /// @brief Method get_defaultSpriteAssetPath, addr 0x6de1e88, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_defaultSpriteAssetPath, addr 0x6dc9100, size 0x60, virtual false, abstract: false, final false
   static inline ::StringW get_defaultSpriteAssetPath();
 
-  /// @brief Method get_defaultStyleSheet, addr 0x6de2198, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_defaultStyleSheet, addr 0x6dc9410, size 0x60, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_StyleSheet> get_defaultStyleSheet();
 
-  /// @brief Method get_defaultTextAutoSizingMaxRatio, addr 0x6de19f8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_defaultTextAutoSizingMaxRatio, addr 0x6dc8c70, size 0x60, virtual false, abstract: false, final false
   static inline float_t get_defaultTextAutoSizingMaxRatio();
 
-  /// @brief Method get_defaultTextAutoSizingMinRatio, addr 0x6de1998, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_defaultTextAutoSizingMinRatio, addr 0x6dc8c10, size 0x60, virtual false, abstract: false, final false
   static inline float_t get_defaultTextAutoSizingMinRatio();
 
-  /// @brief Method get_defaultTextMeshProTextContainerSize, addr 0x6de1a58, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_defaultTextMeshProTextContainerSize, addr 0x6dc8cd0, size 0x60, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 get_defaultTextMeshProTextContainerSize();
 
-  /// @brief Method get_defaultTextMeshProUITextContainerSize, addr 0x6de1ab8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_defaultTextMeshProUITextContainerSize, addr 0x6dc8d30, size 0x60, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 get_defaultTextMeshProUITextContainerSize();
 
-  /// @brief Method get_emojiFallbackTextAssets, addr 0x6de2074, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_emojiFallbackTextAssets, addr 0x6dc92ec, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::UnityW<::TMPro::TMP_Asset>>* get_emojiFallbackTextAssets();
 
-  /// @brief Method get_enableEmojiSupport, addr 0x6de1ee8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_enableEmojiSupport, addr 0x6dc9160, size 0x60, virtual false, abstract: false, final false
   static inline bool get_enableEmojiSupport();
 
-  /// @brief Method get_enableExtraPadding, addr 0x6de14b0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_enableExtraPadding, addr 0x6dc8728, size 0x60, virtual false, abstract: false, final false
   static inline bool get_enableExtraPadding();
 
-  /// @brief Method get_enableKerning, addr 0x6de1384, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method get_enableKerning, addr 0x6dc85fc, size 0xcc, virtual false, abstract: false, final false
   static inline bool get_enableKerning();
 
-  /// @brief Method get_enableParseEscapeCharacters, addr 0x6de1570, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_enableParseEscapeCharacters, addr 0x6dc87e8, size 0x60, virtual false, abstract: false, final false
   static inline bool get_enableParseEscapeCharacters();
 
-  /// @brief Method get_enableRaycastTarget, addr 0x6de15d0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_enableRaycastTarget, addr 0x6dc8848, size 0x60, virtual false, abstract: false, final false
   static inline bool get_enableRaycastTarget();
 
-  /// @brief Method get_enableTintAllSprites, addr 0x6de1510, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_enableTintAllSprites, addr 0x6dc8788, size 0x60, virtual false, abstract: false, final false
   static inline bool get_enableTintAllSprites();
 
-  /// @brief Method get_fallbackFontAssets, addr 0x6de1c40, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_fallbackFontAssets, addr 0x6dc8eb8, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::UnityW<::TMPro::TMP_FontAsset>>* get_fallbackFontAssets();
 
-  /// @brief Method get_followingCharacters, addr 0x6de231c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_followingCharacters, addr 0x6dc9594, size 0x60, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::TextAsset> get_followingCharacters();
 
-  /// @brief Method get_fontFeatures, addr 0x6de1450, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_fontFeatures, addr 0x6dc86c8, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::UnityEngine::TextCore::OTL_FeatureTag>* get_fontFeatures();
 
-  /// @brief Method get_getFontFeaturesAtRuntime, addr 0x6de1630, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_getFontFeaturesAtRuntime, addr 0x6dc88a8, size 0x60, virtual false, abstract: false, final false
   static inline bool get_getFontFeaturesAtRuntime();
 
-  /// @brief Method get_hideSubTextObjects, addr 0x6de1d64, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_hideSubTextObjects, addr 0x6dc8fdc, size 0x60, virtual false, abstract: false, final false
   static inline bool get_hideSubTextObjects();
 
-  /// @brief Method get_instance, addr 0x6de1118, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method get_instance, addr 0x6dc8390, size 0x26c, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_Settings> get_instance();
 
-  /// @brief Method get_isTMPSettingsNull, addr 0x6de2644, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_isTMPSettingsNull, addr 0x6dc98bc, size 0x94, virtual false, abstract: false, final false
   static inline bool get_isTMPSettingsNull();
 
-  /// @brief Method get_isTextObjectScaleStatic, addr 0x6de1b78, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_isTextObjectScaleStatic, addr 0x6dc8df0, size 0x60, virtual false, abstract: false, final false
   static inline bool get_isTextObjectScaleStatic();
 
-  /// @brief Method get_leadingCharacters, addr 0x6de22bc, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_leadingCharacters, addr 0x6dc9534, size 0x60, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::TextAsset> get_leadingCharacters();
 
-  /// @brief Method get_linebreakingRules, addr 0x6de237c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_linebreakingRules, addr 0x6dc95f4, size 0x94, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_Settings_LineBreakingTable* get_linebreakingRules();
 
-  /// @brief Method get_matchMaterialPreset, addr 0x6de1d04, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_matchMaterialPreset, addr 0x6dc8f7c, size 0x60, virtual false, abstract: false, final false
   static inline bool get_matchMaterialPreset();
 
-  /// @brief Method get_missingCharacterSpriteUnicode, addr 0x6de1fb0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_missingCharacterSpriteUnicode, addr 0x6dc9228, size 0x60, virtual false, abstract: false, final false
   static inline uint32_t get_missingCharacterSpriteUnicode();
 
-  /// @brief Method get_missingGlyphCharacter, addr 0x6de1690, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_missingGlyphCharacter, addr 0x6dc8908, size 0x60, virtual false, abstract: false, final false
   static inline int32_t get_missingGlyphCharacter();
 
-  /// @brief Method get_styleSheetsResourcePath, addr 0x6de225c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_styleSheetsResourcePath, addr 0x6dc94d4, size 0x60, virtual false, abstract: false, final false
   static inline ::StringW get_styleSheetsResourcePath();
 
-  /// @brief Method get_textWrappingMode, addr 0x6de10b8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_textWrappingMode, addr 0x6dc8330, size 0x60, virtual false, abstract: false, final false
   static inline ::TMPro::TextWrappingModes get_textWrappingMode();
 
-  /// @brief Method get_useModernHangulLineBreakingRules, addr 0x6de257c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_useModernHangulLineBreakingRules, addr 0x6dc97f4, size 0x60, virtual false, abstract: false, final false
   static inline bool get_useModernHangulLineBreakingRules();
 
-  /// @brief Method get_version, addr 0x6de1010, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_version, addr 0x6dc8288, size 0x44, virtual false, abstract: false, final false
   static inline ::StringW get_version();
 
-  /// @brief Method get_warningsDisabled, addr 0x6de17b4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_warningsDisabled, addr 0x6dc8a2c, size 0x60, virtual false, abstract: false, final false
   static inline bool get_warningsDisabled();
 
   static inline void setStaticF_s_CurrentAssetVersion(::StringW value);
 
   static inline void setStaticF_s_Instance(::UnityW<::TMPro::TMP_Settings> value);
 
-  /// @brief Method set_defaultFontAsset, addr 0x6de1874, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_defaultFontAsset, addr 0x6dc8aec, size 0x64, virtual false, abstract: false, final false
   static inline void set_defaultFontAsset(::TMPro::TMP_FontAsset* value);
 
-  /// @brief Method set_defaultSpriteAsset, addr 0x6de1e24, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_defaultSpriteAsset, addr 0x6dc909c, size 0x64, virtual false, abstract: false, final false
   static inline void set_defaultSpriteAsset(::TMPro::TMP_SpriteAsset* value);
 
-  /// @brief Method set_defaultStyleSheet, addr 0x6de21f8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_defaultStyleSheet, addr 0x6dc9470, size 0x64, virtual false, abstract: false, final false
   static inline void set_defaultStyleSheet(::TMPro::TMP_StyleSheet* value);
 
-  /// @brief Method set_emojiFallbackTextAssets, addr 0x6de20d4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_emojiFallbackTextAssets, addr 0x6dc934c, size 0x64, virtual false, abstract: false, final false
   static inline void set_emojiFallbackTextAssets(::System::Collections::Generic::List_1<::UnityW<::TMPro::TMP_Asset>>* value);
 
-  /// @brief Method set_enableEmojiSupport, addr 0x6de1f48, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method set_enableEmojiSupport, addr 0x6dc91c0, size 0x68, virtual false, abstract: false, final false
   static inline void set_enableEmojiSupport(bool value);
 
-  /// @brief Method set_fallbackFontAssets, addr 0x6de1ca0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_fallbackFontAssets, addr 0x6dc8f18, size 0x64, virtual false, abstract: false, final false
   static inline void set_fallbackFontAssets(::System::Collections::Generic::List_1<::UnityW<::TMPro::TMP_FontAsset>>* value);
 
-  /// @brief Method set_isTextObjectScaleStatic, addr 0x6de1bd8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method set_isTextObjectScaleStatic, addr 0x6dc8e50, size 0x68, virtual false, abstract: false, final false
   static inline void set_isTextObjectScaleStatic(bool value);
 
-  /// @brief Method set_missingCharacterSpriteUnicode, addr 0x6de2010, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_missingCharacterSpriteUnicode, addr 0x6dc9288, size 0x64, virtual false, abstract: false, final false
   static inline void set_missingCharacterSpriteUnicode(uint32_t value);
 
-  /// @brief Method set_missingGlyphCharacter, addr 0x6de16f0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_missingGlyphCharacter, addr 0x6dc8968, size 0x64, virtual false, abstract: false, final false
   static inline void set_missingGlyphCharacter(int32_t value);
 
-  /// @brief Method set_useModernHangulLineBreakingRules, addr 0x6de25dc, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method set_useModernHangulLineBreakingRules, addr 0x6dc9854, size 0x68, virtual false, abstract: false, final false
   static inline void set_useModernHangulLineBreakingRules(bool value);
 
 protected:
@@ -661,7 +661,7 @@ public:
   TMP_Settings(TMP_Settings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16233 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16231 };
 
   /// [SerializeField]
   /// @brief Field assetVersion, offset: 0x18, size: 0x8, def value: None

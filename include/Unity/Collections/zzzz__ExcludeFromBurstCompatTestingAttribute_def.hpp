@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/ExcludeFromBurstCompatTestingAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ExcludeFromBurstCompatTestingAttribute)
 // Forward declare root types
 namespace Unity::Collections {
@@ -34,15 +34,15 @@ public:
 
   constexpr void __cordl_internal_set__Reason_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6928efc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6910174, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW _reason);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Reason, addr 0x6928eec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Reason, addr 0x6910164, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Reason();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Reason, addr 0x6928ef4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Reason, addr 0x691016c, size 0x8, virtual false, abstract: false, final false
   inline void set_Reason(::StringW value);
 
 protected:
@@ -60,7 +60,7 @@ public:
   ExcludeFromBurstCompatTestingAttribute(ExcludeFromBurstCompatTestingAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15907 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15905 };
 
   /// [CompilerGenerated]
   /// @brief Field <Reason>k__BackingField, offset: 0x10, size: 0x8, def value: None

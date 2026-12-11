@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightRotationEventEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BasicBeatmapEventType_def.hpp"
@@ -74,18 +74,18 @@ public:
   /// @brief Field _transform, offset 0x50, size 0x8
   __declspec(property(get = __cordl_internal_get__transform, put = __cordl_internal_set__transform)) ::UnityW<::UnityEngine::Transform> _transform;
 
-  /// @brief Method HandleBeatmapEvent, addr 0x5df56a8, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method HandleBeatmapEvent, addr 0x5ddc818, size 0x120, virtual false, abstract: false, final false
   inline void HandleBeatmapEvent(::GlobalNamespace::BasicBeatmapEventData* basicBeatmapEventData);
 
   static inline ::GlobalNamespace::LightRotationEventEffect* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5df568c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5ddc7fc, size 0x1c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5df5448, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5ddc5b8, size 0x158, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5df55a0, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5ddc710, size 0xec, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::GlobalNamespace::IAudioTimeSource* const& __cordl_internal_get__audioTimeSource() const;
@@ -148,7 +148,7 @@ public:
 
   constexpr void __cordl_internal_set__transform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x5df57c8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ddc938, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

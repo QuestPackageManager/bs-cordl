@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRDisplay.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -66,7 +66,7 @@ public:
   constexpr OVRDisplay_EyeFov(float_t UpFov, float_t DownFov, float_t LeftFov, float_t RightFov) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7264 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7262 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -113,7 +113,7 @@ public:
   constexpr OVRDisplay_EyeRenderDesc(::UnityEngine::Vector2 resolution, ::UnityEngine::Vector2 fov, ::GlobalNamespace::OVRDisplay_EyeFov fullFov) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7265 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7263 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -156,7 +156,7 @@ public:
   constexpr OVRDisplay_LatencyData(float_t render, float_t timeWarp, float_t postPresent, float_t renderError, float_t timeWarpError) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7266 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7264 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x14 };
@@ -244,21 +244,21 @@ public:
 
   __declspec(property(get = get_velocity)) ::UnityEngine::Vector3 velocity;
 
-  /// @brief Method ConfigureEyeDesc, addr 0x6276668, size 0x29c, virtual false, abstract: false, final false
+  /// @brief Method ConfigureEyeDesc, addr 0x625d8d4, size 0x29c, virtual false, abstract: false, final false
   inline void ConfigureEyeDesc(::UnityEngine::XR::XRNode eye);
 
-  /// @brief Method GetEyeRenderDesc, addr 0x6276258, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetEyeRenderDesc, addr 0x625d4c4, size 0x38, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRDisplay_EyeRenderDesc GetEyeRenderDesc(::UnityEngine::XR::XRNode eye);
 
   static inline ::GlobalNamespace::OVRDisplay* New_ctor();
 
-  /// @brief Method RecenterPose, addr 0x6275c34, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method RecenterPose, addr 0x625cea0, size 0x94, virtual false, abstract: false, final false
   inline void RecenterPose();
 
-  /// @brief Method Update, addr 0x6275934, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x625cba0, size 0x1a8, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateTextures, addr 0x6275914, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method UpdateTextures, addr 0x625cb80, size 0x20, virtual false, abstract: false, final false
   inline void UpdateTextures();
 
   constexpr ::System::Action* const& __cordl_internal_get_RecenteredPose() const;
@@ -297,45 +297,45 @@ public:
 
   constexpr void __cordl_internal_set_recenterRequestedFrameCount(int32_t value);
 
-  /// @brief Method .ctor, addr 0x62758a4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x625cb10, size 0x70, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_RecenteredPose, addr 0x6275adc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_RecenteredPose, addr 0x625cd48, size 0xac, virtual false, abstract: false, final false
   inline void add_RecenteredPose(::System::Action* value);
 
-  /// @brief Method get_acceleration, addr 0x6275cc8, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method get_acceleration, addr 0x625cf34, size 0x164, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_acceleration();
 
-  /// @brief Method get_angularAcceleration, addr 0x6275e2c, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method get_angularAcceleration, addr 0x625d098, size 0x164, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_angularAcceleration();
 
-  /// @brief Method get_angularVelocity, addr 0x62760f4, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method get_angularVelocity, addr 0x625d360, size 0x164, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_angularVelocity();
 
-  /// @brief Method get_appFramerate, addr 0x6276464, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_appFramerate, addr 0x625d6d0, size 0x98, virtual false, abstract: false, final false
   inline float_t get_appFramerate();
 
-  /// @brief Method get_displayFrequenciesAvailable, addr 0x627655c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_displayFrequenciesAvailable, addr 0x625d7c8, size 0x54, virtual false, abstract: false, final false
   inline ::ArrayW<float_t> get_displayFrequenciesAvailable();
 
-  /// @brief Method get_displayFrequency, addr 0x62765b0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_displayFrequency, addr 0x625d81c, size 0x54, virtual false, abstract: false, final false
   inline float_t get_displayFrequency();
 
-  /// @brief Method get_latency, addr 0x6276290, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method get_latency, addr 0x625d4fc, size 0x1d4, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRDisplay_LatencyData get_latency();
 
-  /// @brief Method get_recommendedMSAALevel, addr 0x62764fc, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_recommendedMSAALevel, addr 0x625d768, size 0x60, virtual false, abstract: false, final false
   inline int32_t get_recommendedMSAALevel();
 
-  /// @brief Method get_velocity, addr 0x6275f90, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method get_velocity, addr 0x625d1fc, size 0x164, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_velocity();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_RecenteredPose, addr 0x6275b88, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_RecenteredPose, addr 0x625cdf4, size 0xac, virtual false, abstract: false, final false
   inline void remove_RecenteredPose(::System::Action* value);
 
-  /// @brief Method set_displayFrequency, addr 0x6276604, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_displayFrequency, addr 0x625d870, size 0x64, virtual false, abstract: false, final false
   inline void set_displayFrequency(float_t value);
 
 protected:
@@ -353,7 +353,7 @@ public:
   OVRDisplay(OVRDisplay const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7267 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7265 };
 
   /// @brief Field needsConfigureTexture, offset: 0x10, size: 0x1, def value: None
   bool ___needsConfigureTexture;

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MissionToggle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/EventSystems/zzzz__UIBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MissionToggle)
 namespace GlobalNamespace {
 class Signal;
@@ -130,36 +130,36 @@ public:
   /// @brief Convert operator to "::UnityEngine::EventSystems::ISubmitHandler"
   constexpr operator ::UnityEngine::EventSystems::ISubmitHandler*() noexcept;
 
-  /// @brief Method ChangeHighlight, addr 0x5d93138, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ChangeHighlight, addr 0x5d7a774, size 0x20, virtual false, abstract: false, final false
   inline void ChangeHighlight(bool value, bool ignoreCurrentValue);
 
-  /// @brief Method ChangeSelection, addr 0x5d91da4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ChangeSelection, addr 0x5d793e0, size 0x64, virtual false, abstract: false, final false
   inline void ChangeSelection(bool value, bool callSelectionDidChange, bool ignoreCurrentValue);
 
-  /// @brief Method InternalToggle, addr 0x5d93158, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method InternalToggle, addr 0x5d7a794, size 0x30, virtual false, abstract: false, final false
   inline void InternalToggle();
 
   static inline ::GlobalNamespace::MissionToggle* New_ctor();
 
-  /// @brief Method OnPointerClick, addr 0x5d93188, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method OnPointerClick, addr 0x5d7a7c4, size 0xb8, virtual true, abstract: false, final false
   inline void OnPointerClick(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnPointerEnter, addr 0x5d932dc, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method OnPointerEnter, addr 0x5d7a918, size 0x20, virtual true, abstract: false, final false
   inline void OnPointerEnter(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnPointerExit, addr 0x5d932fc, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method OnPointerExit, addr 0x5d7a938, size 0x1c, virtual true, abstract: false, final false
   inline void OnPointerExit(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnSubmit, addr 0x5d93240, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method OnSubmit, addr 0x5d7a87c, size 0x9c, virtual true, abstract: false, final false
   inline void OnSubmit(::UnityEngine::EventSystems::BaseEventData* eventData);
 
-  /// @brief Method RefreshUI, addr 0x5d92e80, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method RefreshUI, addr 0x5d7a4bc, size 0x2ac, virtual false, abstract: false, final false
   inline void RefreshUI();
 
-  /// @brief Method SetText, addr 0x5d91d1c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetText, addr 0x5d79358, size 0x20, virtual false, abstract: false, final false
   inline void SetText(::StringW text);
 
-  /// @brief Method Start, addr 0x5d93134, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Start, addr 0x5d7a770, size 0x4, virtual true, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::UnityEngine::UI::Image> const& __cordl_internal_get__bgImage() const;
@@ -258,20 +258,20 @@ public:
 
   constexpr void __cordl_internal_set_selectionDidChangeEvent(::System::Action_1<::UnityW<::GlobalNamespace::MissionToggle>>* value);
 
-  /// @brief Method .ctor, addr 0x5d93318, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d7a954, size 0x30, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_selectionDidChangeEvent, addr 0x5d91a58, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_selectionDidChangeEvent, addr 0x5d79094, size 0xc0, virtual false, abstract: false, final false
   inline void add_selectionDidChangeEvent(::System::Action_1<::UnityW<::GlobalNamespace::MissionToggle>>* value);
 
-  /// @brief Method get_highlighted, addr 0x5d9312c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_highlighted, addr 0x5d7a768, size 0x8, virtual false, abstract: false, final false
   inline bool get_highlighted();
 
-  /// @brief Method get_interactable, addr 0x5d92e78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_interactable, addr 0x5d7a4b4, size 0x8, virtual false, abstract: false, final false
   inline bool get_interactable();
 
-  /// @brief Method get_selected, addr 0x5d92e70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selected, addr 0x5d7a4ac, size 0x8, virtual false, abstract: false, final false
   inline bool get_selected();
 
   /// @brief Convert to "::UnityEngine::EventSystems::IEventSystemHandler"
@@ -290,16 +290,16 @@ public:
   constexpr ::UnityEngine::EventSystems::ISubmitHandler* i___UnityEngine__EventSystems__ISubmitHandler() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_selectionDidChangeEvent, addr 0x5d91c5c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_selectionDidChangeEvent, addr 0x5d79298, size 0xc0, virtual false, abstract: false, final false
   inline void remove_selectionDidChangeEvent(::System::Action_1<::UnityW<::GlobalNamespace::MissionToggle>>* value);
 
-  /// @brief Method set_interactable, addr 0x5d91b18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_interactable, addr 0x5d79154, size 0x8, virtual false, abstract: false, final false
   inline void set_interactable(bool value);
 
-  /// @brief Method set_missionCleared, addr 0x5d92e68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_missionCleared, addr 0x5d7a4a4, size 0x8, virtual false, abstract: false, final false
   inline void set_missionCleared(bool value);
 
-  /// @brief Method set_selected, addr 0x5d9198c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_selected, addr 0x5d78fc8, size 0xc, virtual false, abstract: false, final false
   inline void set_selected(bool value);
 
 protected:
@@ -317,7 +317,7 @@ public:
   MissionToggle(MissionToggle const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7008 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7006 };
 
   /// [SerializeField]
   /// [SignalSender]

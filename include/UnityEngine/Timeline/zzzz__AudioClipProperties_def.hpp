@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/AudioClipProperties.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Playables/zzzz__PlayableBehaviour_def.hpp"
@@ -32,7 +32,7 @@ public:
 
   constexpr void __cordl_internal_set_volume(float_t value);
 
-  /// @brief Method .ctor, addr 0x6e24e54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e0c0cc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -50,7 +50,7 @@ public:
   AudioClipProperties(AudioClipProperties const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19337 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19335 };
 
   /// [Range(0, 1)]
   /// @brief Field volume, offset: 0x10, size: 0x4, def value: None

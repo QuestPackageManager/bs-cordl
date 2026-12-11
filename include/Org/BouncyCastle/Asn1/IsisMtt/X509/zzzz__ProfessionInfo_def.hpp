@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/IsisMtt/X509/ProfessionInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ProfessionInfo)
 namespace Org::BouncyCastle::Asn1::IsisMtt::X509 {
 class NamingAuthority;
@@ -120,13 +120,13 @@ public:
   /// @brief Field registrationNumber, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_registrationNumber, put = __cordl_internal_set_registrationNumber)) ::StringW registrationNumber;
 
-  /// @brief Method GetInstance, addr 0x3701e3c, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x36ec654, size 0x184, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::IsisMtt::X509::ProfessionInfo* GetInstance(::System::Object* obj);
 
-  /// @brief Method GetProfessionItems, addr 0x3704db8, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method GetProfessionItems, addr 0x36ef5d0, size 0x118, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Asn1::X500::DirectoryString*> GetProfessionItems();
 
-  /// @brief Method GetProfessionOids, addr 0x3704ed0, size 0x168, virtual true, abstract: false, final false
+  /// @brief Method GetProfessionOids, addr 0x36ef6e8, size 0x168, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Asn1::DerObjectIdentifier*> GetProfessionOids();
 
   static inline ::Org::BouncyCastle::Asn1::IsisMtt::X509::ProfessionInfo* New_ctor(::Org::BouncyCastle::Asn1::IsisMtt::X509::NamingAuthority* namingAuthority,
@@ -136,7 +136,7 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::IsisMtt::X509::ProfessionInfo* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method ToAsn1Object, addr 0x3704bdc, size 0x1cc, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x36ef3f4, size 0x1cc, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::Asn1OctetString* const& __cordl_internal_get_addProfessionInfo() const;
@@ -169,11 +169,11 @@ public:
 
   constexpr void __cordl_internal_set_registrationNumber(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3704b30, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36ef348, size 0xac, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::IsisMtt::X509::NamingAuthority* namingAuthority, ::ArrayW<::Org::BouncyCastle::Asn1::X500::DirectoryString*> professionItems,
                     ::ArrayW<::Org::BouncyCastle::Asn1::DerObjectIdentifier*> professionOids, ::StringW registrationNumber, ::Org::BouncyCastle::Asn1::Asn1OctetString* addProfessionInfo);
 
-  /// @brief Method .ctor, addr 0x3704284, size 0x8ac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36eea9c, size 0x8ac, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
   static inline ::Org::BouncyCastle::Asn1::DerObjectIdentifier* getStaticF_Notar();
@@ -214,13 +214,13 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::DerObjectIdentifier* getStaticF_Wirtschaftsprferin();
 
-  /// @brief Method get_AddProfessionInfo, addr 0x3704da8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_AddProfessionInfo, addr 0x36ef5c0, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1OctetString* get_AddProfessionInfo();
 
-  /// @brief Method get_NamingAuthority, addr 0x3704db0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NamingAuthority, addr 0x36ef5c8, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::IsisMtt::X509::NamingAuthority* get_NamingAuthority();
 
-  /// @brief Method get_RegistrationNumber, addr 0x3705038, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_RegistrationNumber, addr 0x36ef850, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_RegistrationNumber();
 
   static inline void setStaticF_Notar(::Org::BouncyCastle::Asn1::DerObjectIdentifier* value);

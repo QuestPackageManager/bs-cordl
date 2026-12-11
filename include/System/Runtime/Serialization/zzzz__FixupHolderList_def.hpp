@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/FixupHolderList.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/zzzz__FixupHolder_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FixupHolderList)
 namespace System::Runtime::Serialization {
@@ -31,10 +31,10 @@ public:
   /// @brief Field m_values, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_m_values, put = __cordl_internal_set_m_values)) ::ArrayW<::System::Runtime::Serialization::FixupHolder*> m_values;
 
-  /// @brief Method Add, addr 0x5fa85c8, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method Add, addr 0x5f8f834, size 0xa8, virtual true, abstract: false, final false
   inline void Add(::System::Runtime::Serialization::FixupHolder* fixup);
 
-  /// @brief Method EnlargeArray, addr 0x5fa8670, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method EnlargeArray, addr 0x5f8f8dc, size 0x8c, virtual false, abstract: false, final false
   inline void EnlargeArray();
 
   static inline ::System::Runtime::Serialization::FixupHolderList* New_ctor();
@@ -53,10 +53,10 @@ public:
 
   constexpr void __cordl_internal_set_m_values(::ArrayW<::System::Runtime::Serialization::FixupHolder*> value);
 
-  /// @brief Method .ctor, addr 0x5fa8458, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f8f6c4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fa8564, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f8f7d0, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(int32_t startingSize);
 
 protected:

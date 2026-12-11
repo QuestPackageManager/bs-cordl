@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/XR/GoogleVr/DaydreamController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/XR/zzzz__XRController_def.hpp"
@@ -104,7 +104,7 @@ public:
   /// @brief [InputControl]
   __declspec(property(get = get_volumeUp, put = set_volumeUp)) ::UnityEngine::InputSystem::Controls::ButtonControl* volumeUp;
 
-  /// @brief Method FinishSetup, addr 0x6939080, size 0x264, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x69202f8, size 0x264, virtual true, abstract: false, final false
   inline void FinishSetup();
 
   static inline ::Unity::XR::GoogleVr::DaydreamController* New_ctor();
@@ -175,95 +175,95 @@ public:
 
   constexpr void __cordl_internal_set__volumeUp_k__BackingField(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
-  /// @brief Method .ctor, addr 0x69392e4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x692055c, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_app, addr 0x6939020, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_app, addr 0x6920298, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_app();
 
   /// [CompilerGenerated]
-  /// @brief Method get_deviceAcceleration, addr 0x6939070, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_deviceAcceleration, addr 0x69202e8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::Vector3Control* get_deviceAcceleration();
 
   /// [CompilerGenerated]
-  /// @brief Method get_deviceVelocity, addr 0x6939060, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_deviceVelocity, addr 0x69202d8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::Vector3Control* get_deviceVelocity();
 
   /// [CompilerGenerated]
-  /// @brief Method get_home, addr 0x6939030, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_home, addr 0x69202a8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_home();
 
   /// [CompilerGenerated]
-  /// @brief Method get_recentered, addr 0x6938ff0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_recentered, addr 0x6920268, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_recentered();
 
   /// [CompilerGenerated]
-  /// @brief Method get_recentering, addr 0x6939010, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_recentering, addr 0x6920288, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_recentering();
 
   /// [CompilerGenerated]
-  /// @brief Method get_touchpad, addr 0x6938fd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_touchpad, addr 0x6920248, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::Vector2Control* get_touchpad();
 
   /// [CompilerGenerated]
-  /// @brief Method get_touchpadClicked, addr 0x6939040, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_touchpadClicked, addr 0x69202b8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_touchpadClicked();
 
   /// [CompilerGenerated]
-  /// @brief Method get_touchpadTouched, addr 0x6939050, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_touchpadTouched, addr 0x69202c8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_touchpadTouched();
 
   /// [CompilerGenerated]
-  /// @brief Method get_volumeDown, addr 0x6939000, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_volumeDown, addr 0x6920278, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_volumeDown();
 
   /// [CompilerGenerated]
-  /// @brief Method get_volumeUp, addr 0x6938fe0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_volumeUp, addr 0x6920258, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_volumeUp();
 
   /// [CompilerGenerated]
-  /// @brief Method set_app, addr 0x6939028, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_app, addr 0x69202a0, size 0x8, virtual false, abstract: false, final false
   inline void set_app(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_deviceAcceleration, addr 0x6939078, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_deviceAcceleration, addr 0x69202f0, size 0x8, virtual false, abstract: false, final false
   inline void set_deviceAcceleration(::UnityEngine::InputSystem::Controls::Vector3Control* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_deviceVelocity, addr 0x6939068, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_deviceVelocity, addr 0x69202e0, size 0x8, virtual false, abstract: false, final false
   inline void set_deviceVelocity(::UnityEngine::InputSystem::Controls::Vector3Control* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_home, addr 0x6939038, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_home, addr 0x69202b0, size 0x8, virtual false, abstract: false, final false
   inline void set_home(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_recentered, addr 0x6938ff8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_recentered, addr 0x6920270, size 0x8, virtual false, abstract: false, final false
   inline void set_recentered(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_recentering, addr 0x6939018, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_recentering, addr 0x6920290, size 0x8, virtual false, abstract: false, final false
   inline void set_recentering(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_touchpad, addr 0x6938fd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_touchpad, addr 0x6920250, size 0x8, virtual false, abstract: false, final false
   inline void set_touchpad(::UnityEngine::InputSystem::Controls::Vector2Control* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_touchpadClicked, addr 0x6939048, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_touchpadClicked, addr 0x69202c0, size 0x8, virtual false, abstract: false, final false
   inline void set_touchpadClicked(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_touchpadTouched, addr 0x6939058, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_touchpadTouched, addr 0x69202d0, size 0x8, virtual false, abstract: false, final false
   inline void set_touchpadTouched(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_volumeDown, addr 0x6939008, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_volumeDown, addr 0x6920280, size 0x8, virtual false, abstract: false, final false
   inline void set_volumeDown(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_volumeUp, addr 0x6938fe8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_volumeUp, addr 0x6920260, size 0x8, virtual false, abstract: false, final false
   inline void set_volumeUp(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
 protected:
@@ -281,7 +281,7 @@ public:
   DaydreamController(DaydreamController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10572 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10570 };
 
   /// [CompilerGenerated]
   /// @brief Field <touchpad>k__BackingField, offset: 0x1a8, size: 0x8, def value: None

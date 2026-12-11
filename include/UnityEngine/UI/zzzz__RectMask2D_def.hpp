@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UI/RectMask2D.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/EventSystems/zzzz__UIBehaviour_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector2Int_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(RectMask2D)
 namespace System::Collections::Generic {
 template <typename T> class HashSet_1;
@@ -125,36 +125,36 @@ public:
   /// @brief Convert operator to "::UnityEngine::UI::IClipper"
   constexpr operator ::UnityEngine::UI::IClipper*() noexcept;
 
-  /// @brief Method AddClippable, addr 0x72da3f8, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method AddClippable, addr 0x72c167c, size 0x13c, virtual false, abstract: false, final false
   inline void AddClippable(::UnityEngine::UI::IClippable* clippable);
 
-  /// @brief Method IsRaycastLocationValid, addr 0x72d98c0, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method IsRaycastLocationValid, addr 0x72c0b44, size 0xec, virtual true, abstract: false, final false
   inline bool IsRaycastLocationValid(::UnityEngine::Vector2 sp, ::UnityEngine::Camera* eventCamera);
 
   static inline ::UnityEngine::UI::RectMask2D* New_ctor();
 
-  /// @brief Method OnCanvasHierarchyChanged, addr 0x72da6fc, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method OnCanvasHierarchyChanged, addr 0x72c1980, size 0x10, virtual true, abstract: false, final false
   inline void OnCanvasHierarchyChanged();
 
-  /// @brief Method OnDestroy, addr 0x72d98b8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x72c0b3c, size 0x8, virtual true, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnDisable, addr 0x72d97e4, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x72c0a68, size 0xd4, virtual true, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x72d97bc, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x72c0a40, size 0x28, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnTransformParentChanged, addr 0x72da6ec, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method OnTransformParentChanged, addr 0x72c1970, size 0x10, virtual true, abstract: false, final false
   inline void OnTransformParentChanged();
 
-  /// @brief Method PerformClipping, addr 0x72d9aa8, size 0x6e4, virtual true, abstract: false, final false
+  /// @brief Method PerformClipping, addr 0x72c0d2c, size 0x6e4, virtual true, abstract: false, final false
   inline void PerformClipping();
 
-  /// @brief Method RemoveClippable, addr 0x72da534, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method RemoveClippable, addr 0x72c17b8, size 0x1b8, virtual false, abstract: false, final false
   inline void RemoveClippable(::UnityEngine::UI::IClippable* clippable);
 
-  /// @brief Method UpdateClipSoftness, addr 0x72da18c, size 0x26c, virtual true, abstract: false, final false
+  /// @brief Method UpdateClipSoftness, addr 0x72c1410, size 0x26c, virtual true, abstract: false, final false
   inline void UpdateClipSoftness();
 
   constexpr ::UnityW<::UnityEngine::Canvas> const& __cordl_internal_get_m_Canvas() const;
@@ -229,25 +229,25 @@ public:
 
   constexpr void __cordl_internal_set_m_VertexClipper(::UnityEngine::UI::RectangularVertexClipper* value);
 
-  /// @brief Method .ctor, addr 0x72d9658, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72c08dc, size 0x164, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Canvas, addr 0x72d9434, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method get_Canvas, addr 0x72c06b8, size 0x184, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Canvas> get_Canvas();
 
-  /// @brief Method get_canvasRect, addr 0x72d95b8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_canvasRect, addr 0x72c083c, size 0x44, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect get_canvasRect();
 
-  /// @brief Method get_padding, addr 0x72d93f0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_padding, addr 0x72c0674, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector4 get_padding();
 
-  /// @brief Method get_rectTransform, addr 0x72d95fc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_rectTransform, addr 0x72c0880, size 0x5c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::RectTransform> get_rectTransform();
 
-  /// @brief Method get_rootCanvasRect, addr 0x72d99ac, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method get_rootCanvasRect, addr 0x72c0c30, size 0xfc, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect get_rootCanvasRect();
 
-  /// @brief Method get_softness, addr 0x72d940c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_softness, addr 0x72c0690, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2Int get_softness();
 
   /// @brief Convert to "::UnityEngine::ICanvasRaycastFilter"
@@ -256,10 +256,10 @@ public:
   /// @brief Convert to "::UnityEngine::UI::IClipper"
   constexpr ::UnityEngine::UI::IClipper* i___UnityEngine__UI__IClipper() noexcept;
 
-  /// @brief Method set_padding, addr 0x72d93fc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_padding, addr 0x72c0680, size 0x10, virtual false, abstract: false, final false
   inline void set_padding(::UnityEngine::Vector4 value);
 
-  /// @brief Method set_softness, addr 0x72d9414, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_softness, addr 0x72c0698, size 0x20, virtual false, abstract: false, final false
   inline void set_softness(::UnityEngine::Vector2Int value);
 
 protected:
@@ -277,7 +277,7 @@ public:
   RectMask2D(RectMask2D const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18025 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18023 };
 
   /// @brief Field m_VertexClipper, offset: 0x20, size: 0x8, def value: None
   ::UnityEngine::UI::RectangularVertexClipper* ___m_VertexClipper;

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/X509Certificates/X500DistinguishedName.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__AsnEncodedData_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X500DistinguishedName)
 namespace System::Security::Cryptography::X509Certificates {
@@ -34,22 +34,22 @@ public:
   /// @brief Field name, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_name, put = __cordl_internal_set_name)) ::StringW name;
 
-  /// @brief Method AreEqual, addr 0x680a3bc, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method AreEqual, addr 0x67f1634, size 0x1d4, virtual false, abstract: false, final false
   static inline bool AreEqual(::System::Security::Cryptography::X509Certificates::X500DistinguishedName* name1, ::System::Security::Cryptography::X509Certificates::X500DistinguishedName* name2);
 
-  /// @brief Method Canonize, addr 0x680a1c8, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method Canonize, addr 0x67f1440, size 0x1f4, virtual false, abstract: false, final false
   static inline ::StringW Canonize(::StringW s);
 
-  /// @brief Method Decode, addr 0x6809fa0, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method Decode, addr 0x67f1218, size 0x148, virtual false, abstract: false, final false
   inline ::StringW Decode(::System::Security::Cryptography::X509Certificates::X500DistinguishedNameFlags flag);
 
-  /// @brief Method DecodeRawData, addr 0x6809eb8, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method DecodeRawData, addr 0x67f1130, size 0xe0, virtual false, abstract: false, final false
   inline void DecodeRawData();
 
-  /// @brief Method Format, addr 0x680a16c, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method Format, addr 0x67f13e4, size 0x5c, virtual true, abstract: false, final false
   inline ::StringW Format(bool multiLine);
 
-  /// @brief Method GetSeparator, addr 0x680a0e8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetSeparator, addr 0x67f1360, size 0x84, virtual false, abstract: false, final false
   static inline ::StringW GetSeparator(::System::Security::Cryptography::X509Certificates::X500DistinguishedNameFlags flag);
 
   static inline ::System::Security::Cryptography::X509Certificates::X500DistinguishedName* New_ctor(::ArrayW<uint8_t> encodedDistinguishedName);
@@ -66,10 +66,10 @@ public:
 
   constexpr void __cordl_internal_set_name(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6809dcc, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67f1044, size 0xec, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> encodedDistinguishedName);
 
-  /// @brief Method get_Name, addr 0x6809f98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x67f1210, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -87,7 +87,7 @@ public:
   X500DistinguishedName(X500DistinguishedName const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12130 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12128 };
 
   /// @brief Field name, offset: 0x20, size: 0x8, def value: None
   ::StringW ___name;

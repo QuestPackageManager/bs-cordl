@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/InputControlExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -8,8 +8,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/LowLevel/zzzz__InputEventPtr_def.hpp"
 #include "UnityEngine/InputSystem/zzzz__InputControl_def.hpp"
 #include "UnityEngine/InputSystem/zzzz__InputProcessor_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -175,7 +175,7 @@ public:
   static ::UnityEngine::InputSystem::InputControlExtensions_Enumerate const IncludeSyntheticControls;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10668 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10666 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -206,16 +206,16 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerable"
   constexpr operator ::System::Collections::IEnumerable*();
 
-  /// @brief Method GetEnumerator, addr 0x69812c4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x696853c, size 0x28, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_InputEventControlEnumerator GetEnumerator();
 
-  /// @brief Method System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputControl>.GetEnumerator, addr 0x6981bac, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputControl>.GetEnumerator, addr 0x6968e24, size 0x80, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::UnityEngine::InputSystem::InputControl*>* System_Collections_Generic_IEnumerable_UnityEngine_InputSystem_InputControl__GetEnumerator();
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6981c2c, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6968ea4, size 0x80, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
-  /// @brief Method get_eventPtr, addr 0x69819e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_eventPtr, addr 0x6968c5c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::LowLevel::InputEventPtr get_eventPtr();
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::UnityEngine::InputSystem::InputControl*>"
@@ -236,7 +236,7 @@ public:
                                                                ::UnityEngine::InputSystem::InputControlExtensions_Enumerate m_Flags, float_t m_MagnitudeThreshold) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10669 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10667 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -287,29 +287,29 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method CheckCurrent, addr 0x69820d0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method CheckCurrent, addr 0x6969348, size 0x1c, virtual false, abstract: false, final false
   inline bool CheckCurrent(uint32_t numBits);
 
-  /// @brief Method CheckDefault, addr 0x69820b0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method CheckDefault, addr 0x6969328, size 0x20, virtual false, abstract: false, final false
   inline bool CheckDefault(uint32_t numBits);
 
-  /// @brief Method Dispose, addr 0x6982108, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6969380, size 0x8, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method MoveNext, addr 0x69812ec, size 0x388, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6968564, size 0x388, virtual true, abstract: false, final true
   inline bool MoveNext();
 
-  /// @brief Method Reset, addr 0x6981cac, size 0x404, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x6968f24, size 0x404, virtual true, abstract: false, final true
   inline void Reset();
 
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6982118, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6969390, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
-  /// @brief Method .ctor, addr 0x69819ec, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6968c64, size 0x1c0, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr, ::UnityEngine::InputSystem::InputDevice* device, ::UnityEngine::InputSystem::InputControlExtensions_Enumerate flags,
                     float_t magnitudeThreshold);
 
-  /// @brief Method get_Current, addr 0x6982110, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_Current, addr 0x6969388, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::InputSystem::InputControl* get_Current();
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::UnityEngine::InputSystem::InputControl*>"
@@ -344,7 +344,7 @@ public:
                                                                float_t m_MagnitudeThreshold) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10670 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10668 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x70 };
@@ -444,47 +444,47 @@ public:
   // Declarations
   __declspec(property(get = get_control, put = set_control)) ::UnityEngine::InputSystem::InputControl* control;
 
-  /// @brief Method At, addr 0x6982130, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method At, addr 0x69693a8, size 0x88, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder At(::UnityEngine::InputSystem::InputDevice* device, int32_t index);
 
-  /// @brief Method DontReset, addr 0x6982444, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method DontReset, addr 0x69696bc, size 0x50, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder DontReset(bool value);
 
-  /// @brief Method Finish, addr 0x69824e8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Finish, addr 0x6969760, size 0x20, virtual false, abstract: false, final false
   inline void Finish();
 
-  /// @brief Method IsButton, addr 0x69824b4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method IsButton, addr 0x696972c, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder IsButton(bool value);
 
-  /// @brief Method IsNoisy, addr 0x69823e8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method IsNoisy, addr 0x6969660, size 0x28, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder IsNoisy(bool value);
 
-  /// @brief Method IsSynthetic, addr 0x6982410, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method IsSynthetic, addr 0x6969688, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder IsSynthetic(bool value);
 
-  /// @brief Method WithAliases, addr 0x698230c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method WithAliases, addr 0x6969584, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder WithAliases(int32_t startIndex, int32_t count);
 
-  /// @brief Method WithChildren, addr 0x6982328, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method WithChildren, addr 0x69695a0, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder WithChildren(int32_t startIndex, int32_t count);
 
-  /// @brief Method WithDefaultState, addr 0x6982360, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method WithDefaultState, addr 0x69695d8, size 0x3c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder WithDefaultState(::UnityEngine::InputSystem::Utilities::PrimitiveValue value);
 
-  /// @brief Method WithDisplayName, addr 0x698221c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method WithDisplayName, addr 0x6969494, size 0x5c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder WithDisplayName(::StringW displayName);
 
-  /// @brief Method WithLayout, addr 0x69822d4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method WithLayout, addr 0x696954c, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder WithLayout(::UnityEngine::InputSystem::Utilities::InternedString layout);
 
-  /// @brief Method WithMinAndMax, addr 0x69823bc, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method WithMinAndMax, addr 0x6969634, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder WithMinAndMax(::UnityEngine::InputSystem::Utilities::PrimitiveValue min,
                                                                                          ::UnityEngine::InputSystem::Utilities::PrimitiveValue max);
 
-  /// @brief Method WithName, addr 0x69821d4, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method WithName, addr 0x696944c, size 0x48, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder WithName(::StringW name);
 
-  /// @brief Method WithParent, addr 0x69821b8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method WithParent, addr 0x6969430, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder WithParent(::UnityEngine::InputSystem::InputControl* parent);
 
   /// @brief Method WithProcessor, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -493,22 +493,22 @@ public:
              ::cordl_internals::default_constructor_constraint<TValue>)
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder WithProcessor(TProcessor processor);
 
-  /// @brief Method WithShortDisplayName, addr 0x6982278, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method WithShortDisplayName, addr 0x69694f0, size 0x5c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder WithShortDisplayName(::StringW shortDisplayName);
 
-  /// @brief Method WithStateBlock, addr 0x6982344, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method WithStateBlock, addr 0x69695bc, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder WithStateBlock(::UnityEngine::InputSystem::LowLevel::InputStateBlock stateBlock);
 
-  /// @brief Method WithUsages, addr 0x69822f0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method WithUsages, addr 0x6969568, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder WithUsages(int32_t startIndex, int32_t count);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_control, addr 0x6982120, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_control, addr 0x6969398, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControl* get_control();
 
   /// [CompilerGenerated]
-  /// @brief Method set_control, addr 0x6982128, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_control, addr 0x69693a0, size 0x8, virtual false, abstract: false, final false
   inline void set_control(::UnityEngine::InputSystem::InputControl* value);
 
   // Ctor Parameters []
@@ -519,7 +519,7 @@ public:
   constexpr InputControlExtensions_ControlBuilder(::UnityEngine::InputSystem::InputControl* _control_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10671 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10669 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -545,50 +545,50 @@ public:
   // Declarations
   __declspec(property(get = get_device, put = set_device)) ::UnityEngine::InputSystem::InputDevice* device;
 
-  /// @brief Method Finish, addr 0x69828d0, size 0x274, virtual false, abstract: false, final false
+  /// @brief Method Finish, addr 0x6969b48, size 0x274, virtual false, abstract: false, final false
   inline void Finish();
 
-  /// @brief Method IsNoisy, addr 0x698266c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method IsNoisy, addr 0x69698e4, size 0x28, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder IsNoisy(bool value);
 
-  /// @brief Method WithChildren, addr 0x6982634, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method WithChildren, addr 0x69698ac, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder WithChildren(int32_t startIndex, int32_t count);
 
-  /// @brief Method WithControlAlias, addr 0x6982738, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method WithControlAlias, addr 0x69699b0, size 0x3c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder WithControlAlias(int32_t controlIndex, ::UnityEngine::InputSystem::Utilities::InternedString alias);
 
-  /// @brief Method WithControlTree, addr 0x6982790, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method WithControlTree, addr 0x6969a08, size 0x140, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder WithControlTree(::ArrayW<uint8_t> controlTreeNodes, ::ArrayW<uint16_t> controlTreeIndicies);
 
-  /// @brief Method WithControlUsage, addr 0x6982694, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method WithControlUsage, addr 0x696990c, size 0xa4, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder WithControlUsage(int32_t controlIndex, ::UnityEngine::InputSystem::Utilities::InternedString usage,
                                                                                            ::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method WithDisplayName, addr 0x6982560, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method WithDisplayName, addr 0x69697d8, size 0x5c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder WithDisplayName(::StringW displayName);
 
-  /// @brief Method WithLayout, addr 0x6982618, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method WithLayout, addr 0x6969890, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder WithLayout(::UnityEngine::InputSystem::Utilities::InternedString layout);
 
-  /// @brief Method WithName, addr 0x6982518, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method WithName, addr 0x6969790, size 0x48, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder WithName(::StringW name);
 
-  /// @brief Method WithShortDisplayName, addr 0x69825bc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method WithShortDisplayName, addr 0x6969834, size 0x5c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder WithShortDisplayName(::StringW shortDisplayName);
 
-  /// @brief Method WithStateBlock, addr 0x6982650, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method WithStateBlock, addr 0x69698c8, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder WithStateBlock(::UnityEngine::InputSystem::LowLevel::InputStateBlock stateBlock);
 
-  /// @brief Method WithStateOffsetToControlIndexMap, addr 0x6982774, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method WithStateOffsetToControlIndexMap, addr 0x69699ec, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder WithStateOffsetToControlIndexMap(::ArrayW<uint32_t> map);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_device, addr 0x6982508, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_device, addr 0x6969780, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* get_device();
 
   /// [CompilerGenerated]
-  /// @brief Method set_device, addr 0x6982510, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_device, addr 0x6969788, size 0x8, virtual false, abstract: false, final false
   inline void set_device(::UnityEngine::InputSystem::InputDevice* value);
 
   // Ctor Parameters []
@@ -599,7 +599,7 @@ public:
   constexpr InputControlExtensions_DeviceBuilder(::UnityEngine::InputSystem::InputDevice* _device_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10672 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10670 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -674,34 +674,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6982bc0, size 0x234, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6969e38, size 0x234, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::InputSystem::InputControlExtensions__GetAllButtonPresses_d__43* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputControl>.GetEnumerator, addr 0x6982e4c, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputControl>.GetEnumerator, addr 0x696a0c4, size 0xa8, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::UnityEngine::InputSystem::InputControl*>* System_Collections_Generic_IEnumerable_UnityEngine_InputSystem_InputControl__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControl>.get_Current, addr 0x6982e04, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControl>.get_Current, addr 0x696a07c, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::InputSystem::InputControl* System_Collections_Generic_IEnumerator_UnityEngine_InputSystem_InputControl__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6982ef4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x696a16c, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6982e0c, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x696a084, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6982e44, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x696a0bc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x6982b9c, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x6969e14, size 0x24, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -764,11 +764,11 @@ public:
 
   constexpr void __cordl_internal_set_magnitude(float_t value);
 
-  /// @brief Method <>m__Finally1, addr 0x6982df4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally1, addr 0x696a06c, size 0x10, virtual false, abstract: false, final false
   inline void __m__Finally1();
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x6981704, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x696897c, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::UnityEngine::InputSystem::InputControl*>"
@@ -803,7 +803,7 @@ public:
   InputControlExtensions__GetAllButtonPresses_d__43(InputControlExtensions__GetAllButtonPresses_d__43 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10673 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10671 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -882,48 +882,48 @@ public:
   using _GetAllButtonPresses_d__43 = ::UnityEngine::InputSystem::InputControlExtensions__GetAllButtonPresses_d__43;
 
   /// [Extension]
-  /// @brief Method AccumulateValueInEvent, addr 0x6980ca0, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method AccumulateValueInEvent, addr 0x6967f18, size 0x120, virtual false, abstract: false, final false
   static inline void AccumulateValueInEvent(::UnityEngine::InputSystem::InputControl_1<::UnityEngine::Vector2>* control, void* currentStatePtr,
                                             ::UnityEngine::InputSystem::LowLevel::InputEventPtr newState);
 
   /// [Extension]
-  /// @brief Method AccumulateValueInEvent, addr 0x6980b84, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method AccumulateValueInEvent, addr 0x6967dfc, size 0x11c, virtual false, abstract: false, final false
   static inline void AccumulateValueInEvent(::UnityEngine::InputSystem::InputControl_1<float_t>* control, void* currentStatePtr, ::UnityEngine::InputSystem::LowLevel::InputEventPtr newState);
 
   /// [Extension]
-  /// @brief Method BuildPath, addr 0x6980dc0, size 0x2e0, virtual false, abstract: false, final false
+  /// @brief Method BuildPath, addr 0x6968038, size 0x2e0, virtual false, abstract: false, final false
   static inline ::StringW BuildPath(::UnityEngine::InputSystem::InputControl* control, ::StringW deviceLayout, ::System::Text::StringBuilder* builder);
 
   /// [Extension]
-  /// @brief Method CheckStateIsAtDefault, addr 0x697f984, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method CheckStateIsAtDefault, addr 0x6966bfc, size 0x74, virtual false, abstract: false, final false
   static inline bool CheckStateIsAtDefault(::UnityEngine::InputSystem::InputControl* control);
 
   /// [Extension]
-  /// @brief Method CheckStateIsAtDefault, addr 0x698006c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method CheckStateIsAtDefault, addr 0x69672e4, size 0xdc, virtual false, abstract: false, final false
   static inline bool CheckStateIsAtDefault(::UnityEngine::InputSystem::InputControl* control, void* statePtr, void* maskPtr);
 
   /// [Extension]
-  /// @brief Method CheckStateIsAtDefaultIgnoringNoise, addr 0x69802bc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method CheckStateIsAtDefaultIgnoringNoise, addr 0x6967534, size 0x70, virtual false, abstract: false, final false
   static inline bool CheckStateIsAtDefaultIgnoringNoise(::UnityEngine::InputSystem::InputControl* control);
 
   /// [Extension]
-  /// @brief Method CheckStateIsAtDefaultIgnoringNoise, addr 0x698032c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method CheckStateIsAtDefaultIgnoringNoise, addr 0x69675a4, size 0xd4, virtual false, abstract: false, final false
   static inline bool CheckStateIsAtDefaultIgnoringNoise(::UnityEngine::InputSystem::InputControl* control, void* statePtr);
 
   /// [Extension]
-  /// @brief Method CompareState, addr 0x6980148, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method CompareState, addr 0x69673c0, size 0x174, virtual false, abstract: false, final false
   static inline bool CompareState(::UnityEngine::InputSystem::InputControl* control, void* firstStatePtr, void* secondStatePtr, void* maskPtr);
 
   /// [Extension]
-  /// @brief Method CompareState, addr 0x69804e8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method CompareState, addr 0x6967760, size 0xac, virtual false, abstract: false, final false
   static inline bool CompareState(::UnityEngine::InputSystem::InputControl* control, void* statePtr, void* maskPtr);
 
   /// [Extension]
-  /// @brief Method CompareStateIgnoringNoise, addr 0x6980400, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method CompareStateIgnoringNoise, addr 0x6967678, size 0xe8, virtual false, abstract: false, final false
   static inline bool CompareStateIgnoringNoise(::UnityEngine::InputSystem::InputControl* control, void* statePtr);
 
   /// [Extension]
-  /// @brief Method CopyState, addr 0x697fec8, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method CopyState, addr 0x6967140, size 0x1a4, virtual false, abstract: false, final false
   static inline void CopyState(::UnityEngine::InputSystem::InputDevice* device, void* buffer, int32_t bufferSizeInBytes);
 
   /// [Extension]
@@ -934,12 +934,12 @@ public:
   static inline void CopyState(::UnityEngine::InputSystem::InputDevice* device, ::by_ref<TState> state);
 
   /// [Extension]
-  /// @brief Method EnumerateChangedControls, addr 0x6981274, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method EnumerateChangedControls, addr 0x69684ec, size 0x38, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::InputControlExtensions_InputEventControlCollection EnumerateChangedControls(::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr,
                                                                                                                         ::UnityEngine::InputSystem::InputDevice* device, float_t magnitudeThreshold);
 
   /// [Extension]
-  /// @brief Method EnumerateControls, addr 0x69810a0, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method EnumerateControls, addr 0x6968318, size 0x1d4, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::InputControlExtensions_InputEventControlCollection EnumerateControls(::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr,
                                                                                                                  ::UnityEngine::InputSystem::InputControlExtensions_Enumerate flags,
                                                                                                                  ::UnityEngine::InputSystem::InputDevice* device, float_t magnitudeThreshold);
@@ -958,41 +958,41 @@ public:
 
   /// [IteratorStateMachine(typeof(UnityEngine.InputSystem.InputControlExtensions::<GetAllButtonPresses>d__43))]
   /// [Extension]
-  /// @brief Method GetAllButtonPresses, addr 0x6981674, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetAllButtonPresses, addr 0x69688ec, size 0x90, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::UnityEngine::InputSystem::InputControl*>* GetAllButtonPresses(::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr,
                                                                                                                               float_t magnitude, bool buttonControlsOnly);
 
   /// [Extension]
-  /// @brief Method GetFirstButtonPressOrNull, addr 0x697d540, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method GetFirstButtonPressOrNull, addr 0x69647b8, size 0x180, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::InputControl* GetFirstButtonPressOrNull(::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr, float_t magnitude, bool buttonControlsOnly);
 
   /// [Extension]
-  /// @brief Method GetStatePtrFromStateEvent, addr 0x697fbd4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetStatePtrFromStateEvent, addr 0x6966e4c, size 0x80, virtual false, abstract: false, final false
   static inline void* GetStatePtrFromStateEvent(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr);
 
   /// [Extension]
-  /// @brief Method GetStatePtrFromStateEventUnchecked, addr 0x6980704, size 0x2cc, virtual false, abstract: false, final false
+  /// @brief Method GetStatePtrFromStateEventUnchecked, addr 0x696797c, size 0x2cc, virtual false, abstract: false, final false
   static inline void* GetStatePtrFromStateEventUnchecked(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr,
                                                          ::UnityEngine::InputSystem::Utilities::FourCC eventType);
 
   /// [Extension]
-  /// @brief Method HasButtonPress, addr 0x69812ac, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method HasButtonPress, addr 0x6968524, size 0x18, virtual false, abstract: false, final false
   static inline bool HasButtonPress(::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr, float_t magnitude, bool buttonControlsOnly);
 
   /// [Extension]
-  /// @brief Method HasValueChangeInEvent, addr 0x6980640, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method HasValueChangeInEvent, addr 0x69678b8, size 0xc4, virtual false, abstract: false, final false
   static inline bool HasValueChangeInEvent(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr);
 
   /// [Extension]
-  /// @brief Method HasValueChangeInState, addr 0x6980594, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method HasValueChangeInState, addr 0x696780c, size 0xac, virtual false, abstract: false, final false
   static inline bool HasValueChangeInState(::UnityEngine::InputSystem::InputControl* control, void* statePtr);
 
   /// [Extension]
-  /// @brief Method IsActuated, addr 0x697f84c, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method IsActuated, addr 0x6966ac4, size 0x138, virtual false, abstract: false, final false
   static inline bool IsActuated(::UnityEngine::InputSystem::InputControl* control, float_t threshold);
 
   /// [Extension]
-  /// @brief Method IsPressed, addr 0x697f700, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method IsPressed, addr 0x6966978, size 0x14c, virtual false, abstract: false, final false
   static inline bool IsPressed(::UnityEngine::InputSystem::InputControl* control, float_t buttonPressPoint);
 
   /// [Extension]
@@ -1002,7 +1002,7 @@ public:
   static inline void QueueValueChange(::UnityEngine::InputSystem::InputControl_1<TValue>* control, TValue value, double_t time);
 
   /// [Extension]
-  /// @brief Method ReadDefaultValueAsObject, addr 0x697faac, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method ReadDefaultValueAsObject, addr 0x6966d24, size 0xa8, virtual false, abstract: false, final false
   static inline ::System::Object* ReadDefaultValueAsObject(::UnityEngine::InputSystem::InputControl* control);
 
   /// [Extension]
@@ -1018,7 +1018,7 @@ public:
   static inline bool ReadUnprocessedValueFromEvent(::UnityEngine::InputSystem::InputControl_1<TValue>* control, ::UnityEngine::InputSystem::LowLevel::InputEventPtr inputEvent, ::by_ref<TValue> value);
 
   /// [Extension]
-  /// @brief Method ReadValueAsObject, addr 0x697e510, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method ReadValueAsObject, addr 0x6965788, size 0x78, virtual false, abstract: false, final false
   static inline ::System::Object* ReadValueAsObject(::UnityEngine::InputSystem::InputControl* control);
 
   /// [Extension]
@@ -1034,27 +1034,27 @@ public:
   static inline bool ReadValueFromEvent(::UnityEngine::InputSystem::InputControl_1<TValue>* control, ::UnityEngine::InputSystem::LowLevel::InputEventPtr inputEvent, ::by_ref<TValue> value);
 
   /// [Extension]
-  /// @brief Method ReadValueFromEventAsObject, addr 0x697fb54, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ReadValueFromEventAsObject, addr 0x6966dcc, size 0x80, virtual false, abstract: false, final false
   static inline ::System::Object* ReadValueFromEventAsObject(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::LowLevel::InputEventPtr inputEvent);
 
   /// [Extension]
-  /// @brief Method ReadValueIntoBuffer, addr 0x697f9f8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method ReadValueIntoBuffer, addr 0x6966c70, size 0xb4, virtual false, abstract: false, final false
   static inline void ReadValueIntoBuffer(::UnityEngine::InputSystem::InputControl* control, void* buffer, int32_t bufferSize);
 
   /// [Extension]
-  /// @brief Method ResetToDefaultStateInEvent, addr 0x69809dc, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method ResetToDefaultStateInEvent, addr 0x6967c54, size 0x1a8, virtual false, abstract: false, final false
   static inline bool ResetToDefaultStateInEvent(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr);
 
   /// [Extension]
-  /// @brief Method Setup, addr 0x6981724, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x696899c, size 0xc4, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::InputControlExtensions_ControlBuilder Setup(::UnityEngine::InputSystem::InputControl* control);
 
   /// [Extension]
-  /// @brief Method Setup, addr 0x69817e8, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x6968a60, size 0x1fc, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::InputControlExtensions_DeviceBuilder Setup(::UnityEngine::InputSystem::InputDevice* device, int32_t controlCount, int32_t usageCount, int32_t aliasCount);
 
   /// [Extension]
-  /// @brief Method WriteValueFromObjectIntoEvent, addr 0x697fc54, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method WriteValueFromObjectIntoEvent, addr 0x6966ecc, size 0x90, virtual false, abstract: false, final false
   static inline void WriteValueFromObjectIntoEvent(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr, ::System::Object* value);
 
   /// [Extension]
@@ -1070,7 +1070,7 @@ public:
   static inline void WriteValueIntoEvent(::UnityEngine::InputSystem::InputControl_1<TValue>* control, TValue value, ::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr);
 
   /// [Extension]
-  /// @brief Method WriteValueIntoState, addr 0x697fce4, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method WriteValueIntoState, addr 0x6966f5c, size 0x1e4, virtual false, abstract: false, final false
   static inline void WriteValueIntoState(::UnityEngine::InputSystem::InputControl* control, void* statePtr);
 
   /// [Extension]
@@ -1114,7 +1114,7 @@ public:
   InputControlExtensions(InputControlExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10674 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10672 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

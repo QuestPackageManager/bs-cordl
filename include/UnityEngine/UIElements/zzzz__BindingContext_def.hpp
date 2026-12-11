@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/BindingContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__PropertyPath_def.hpp"
@@ -42,20 +42,20 @@ public:
 
   __declspec(property(get = get_targetElement)) ::UnityEngine::UIElements::VisualElement* targetElement;
 
-  /// @brief Method .ctor, addr 0x70c43ac, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70ab630, size 0x44, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::VisualElement* targetElement, /* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingId const> bindingId,
                     /* [IsReadOnly] */ ::by_ref<::Unity::Properties::PropertyPath const> resolvedDataSourcePath, ::System::Object* resolvedDataSource);
 
-  /// @brief Method get_bindingId, addr 0x70c4384, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_bindingId, addr 0x70ab608, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::BindingId get_bindingId();
 
-  /// @brief Method get_dataSource, addr 0x70c43a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dataSource, addr 0x70ab628, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_dataSource();
 
-  /// @brief Method get_dataSourcePath, addr 0x70c4394, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_dataSourcePath, addr 0x70ab618, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Properties::PropertyPath get_dataSourcePath();
 
-  /// @brief Method get_targetElement, addr 0x70c437c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_targetElement, addr 0x70ab600, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_targetElement();
 
   // Ctor Parameters []

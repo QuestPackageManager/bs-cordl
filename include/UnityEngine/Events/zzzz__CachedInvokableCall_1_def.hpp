@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Events/CachedInvokableCall_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Events/zzzz__InvokableCall_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(CachedInvokableCall_1)
 namespace System::Reflection {
 class MethodInfo;
@@ -66,7 +66,7 @@ public:
   CachedInvokableCall_1(CachedInvokableCall_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10045 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10043 };
 
   /// @brief Field m_Arg1, offset: 0x18, size: 0x8, def value: None
   T ___m_Arg1;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/UniversalRenderPipelineRuntimeShaders.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -89,21 +89,21 @@ public:
   /// @brief Convert operator to "::UnityEngine::Rendering::IRenderPipelineResources"
   constexpr operator ::UnityEngine::Rendering::IRenderPipelineResources*() noexcept;
 
-  /// @brief Method ClearOriginalTerrainDetailShaders, addr 0x6d232a0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ClearOriginalTerrainDetailShaders, addr 0x6d0a518, size 0xc, virtual false, abstract: false, final false
   inline void ClearOriginalTerrainDetailShaders();
 
-  /// @brief Method GetOriginalTerrainDetailGrassBillboardShader, addr 0x6d23290, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetOriginalTerrainDetailGrassBillboardShader, addr 0x6d0a508, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> GetOriginalTerrainDetailGrassBillboardShader();
 
-  /// @brief Method GetOriginalTerrainDetailGrassShader, addr 0x6d23298, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetOriginalTerrainDetailGrassShader, addr 0x6d0a510, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> GetOriginalTerrainDetailGrassShader();
 
-  /// @brief Method GetOriginalTerrainDetailLitShader, addr 0x6d23288, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetOriginalTerrainDetailLitShader, addr 0x6d0a500, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> GetOriginalTerrainDetailLitShader();
 
   static inline ::UnityEngine::Rendering::Universal::UniversalRenderPipelineRuntimeShaders* New_ctor();
 
-  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6d23028, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6d0a2a0, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_Rendering_IRenderPipelineGraphicsSettings_get_isAvailableInPlayerBuild();
 
   constexpr ::UnityW<::UnityEngine::Shader> const& __cordl_internal_get_m_BlitHDROverlay() const;
@@ -160,34 +160,34 @@ public:
 
   constexpr void __cordl_internal_set_m_Version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6d2378c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0aa04, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_blitHDROverlay, addr 0x6d230a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_blitHDROverlay, addr 0x6d0a320, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_blitHDROverlay();
 
-  /// @brief Method get_coreBlitColorAndDepthPS, addr 0x6d23198, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_coreBlitColorAndDepthPS, addr 0x6d0a410, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_coreBlitColorAndDepthPS();
 
-  /// @brief Method get_coreBlitPS, addr 0x6d23120, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_coreBlitPS, addr 0x6d0a398, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_coreBlitPS();
 
-  /// @brief Method get_fallbackErrorShader, addr 0x6d23030, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fallbackErrorShader, addr 0x6d0a2a8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_fallbackErrorShader();
 
-  /// @brief Method get_samplingPS, addr 0x6d23210, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_samplingPS, addr 0x6d0a488, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_samplingPS();
 
-  /// @brief Method get_terrainDetailGrassBillboardShader, addr 0x6d2344c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_terrainDetailGrassBillboardShader, addr 0x6d0a6c4, size 0x94, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_terrainDetailGrassBillboardShader();
 
-  /// @brief Method get_terrainDetailGrassShader, addr 0x6d235ec, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_terrainDetailGrassShader, addr 0x6d0a864, size 0x94, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_terrainDetailGrassShader();
 
-  /// @brief Method get_terrainDetailLitShader, addr 0x6d232ac, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_terrainDetailLitShader, addr 0x6d0a524, size 0x94, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_terrainDetailLitShader();
 
-  /// @brief Method get_version, addr 0x6d23020, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_version, addr 0x6d0a298, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_version();
 
   /// @brief Convert to "::UnityEngine::Rendering::IRenderPipelineGraphicsSettings"
@@ -196,28 +196,28 @@ public:
   /// @brief Convert to "::UnityEngine::Rendering::IRenderPipelineResources"
   constexpr ::UnityEngine::Rendering::IRenderPipelineResources* i___UnityEngine__Rendering__IRenderPipelineResources() noexcept;
 
-  /// @brief Method set_blitHDROverlay, addr 0x6d230b0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_blitHDROverlay, addr 0x6d0a328, size 0x70, virtual false, abstract: false, final false
   inline void set_blitHDROverlay(::UnityEngine::Shader* value);
 
-  /// @brief Method set_coreBlitColorAndDepthPS, addr 0x6d231a0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_coreBlitColorAndDepthPS, addr 0x6d0a418, size 0x70, virtual false, abstract: false, final false
   inline void set_coreBlitColorAndDepthPS(::UnityEngine::Shader* value);
 
-  /// @brief Method set_coreBlitPS, addr 0x6d23128, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_coreBlitPS, addr 0x6d0a3a0, size 0x70, virtual false, abstract: false, final false
   inline void set_coreBlitPS(::UnityEngine::Shader* value);
 
-  /// @brief Method set_fallbackErrorShader, addr 0x6d23038, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_fallbackErrorShader, addr 0x6d0a2b0, size 0x70, virtual false, abstract: false, final false
   inline void set_fallbackErrorShader(::UnityEngine::Shader* value);
 
-  /// @brief Method set_samplingPS, addr 0x6d23218, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_samplingPS, addr 0x6d0a490, size 0x70, virtual false, abstract: false, final false
   inline void set_samplingPS(::UnityEngine::Shader* value);
 
-  /// @brief Method set_terrainDetailGrassBillboardShader, addr 0x6d234e0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method set_terrainDetailGrassBillboardShader, addr 0x6d0a758, size 0x9c, virtual false, abstract: false, final false
   inline void set_terrainDetailGrassBillboardShader(::UnityEngine::Shader* value);
 
-  /// @brief Method set_terrainDetailGrassShader, addr 0x6d23680, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method set_terrainDetailGrassShader, addr 0x6d0a8f8, size 0x9c, virtual false, abstract: false, final false
   inline void set_terrainDetailGrassShader(::UnityEngine::Shader* value);
 
-  /// @brief Method set_terrainDetailLitShader, addr 0x6d23340, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method set_terrainDetailLitShader, addr 0x6d0a5b8, size 0x9c, virtual false, abstract: false, final false
   inline void set_terrainDetailLitShader(::UnityEngine::Shader* value);
 
 protected:
@@ -235,7 +235,7 @@ public:
   UniversalRenderPipelineRuntimeShaders(UniversalRenderPipelineRuntimeShaders const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13145 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13143 };
 
   /// [SerializeField]
   /// [HideInInspector]

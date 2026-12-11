@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BGLib/AppFlow/Initialization/AsyncInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/AppFlow/Initialization/zzzz__AsyncLoader_def.hpp"
@@ -56,11 +56,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x35b7394, size 0x26c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35a1bac, size 0x26c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x35b7600, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x35a1e18, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -80,7 +80,7 @@ public:
                                                    ::Zenject::DiContainer* container, ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22330 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22246 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -146,7 +146,7 @@ public:
   inline void InstallBindings();
 
   /// [AsyncStateMachine(typeof(BGLib.AppFlow.Initialization.AsyncInstaller::<LoadInternalAsync>d__8))]
-  /// @brief Method LoadInternalAsync, addr 0x35b72c8, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method LoadInternalAsync, addr 0x35a1ae0, size 0xc4, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* LoadInternalAsync(::BGLib::AppFlow::Initialization::IInstallerRegistry* registry, ::Zenject::DiContainer* container,
                                                              ::System::Threading::CancellationToken cancellationToken);
 
@@ -161,16 +161,16 @@ public:
 
   constexpr void __cordl_internal_set__container(::Zenject::DiContainer* value);
 
-  /// @brief Method .ctor, addr 0x35b738c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35a1ba4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Container, addr 0x35b72b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Container, addr 0x35a1ad0, size 0x8, virtual false, abstract: false, final false
   inline ::Zenject::DiContainer* get_Container();
 
-  /// @brief Method get_IsEnabled, addr 0x35b72c0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsEnabled, addr 0x35a1ad8, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsEnabled();
 
-  /// @brief Method get_synchronizationStep, addr 0x35b72b0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_synchronizationStep, addr 0x35a1ac8, size 0x8, virtual true, abstract: false, final false
   inline ::BGLib::AppFlow::Initialization::AsyncLoader_SynchronizationStep get_synchronizationStep();
 
   /// @brief Convert to "::Zenject::IInstaller"
@@ -191,7 +191,7 @@ public:
   AsyncInstaller(AsyncInstaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22331 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22247 };
 
   /// [Inject]
   /// @brief Field _container, offset: 0x30, size: 0x8, def value: None

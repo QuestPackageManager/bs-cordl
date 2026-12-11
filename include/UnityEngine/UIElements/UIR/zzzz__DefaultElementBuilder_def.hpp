@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/DefaultElementBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/UIR/zzzz__BaseElementBuilder_def.hpp"
@@ -28,24 +28,24 @@ public:
   /// @brief Field m_RenderTreeManager, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_m_RenderTreeManager, put = __cordl_internal_set_m_RenderTreeManager)) ::UnityEngine::UIElements::UIR::RenderTreeManager* m_RenderTreeManager;
 
-  /// @brief Method DrawVisualElementBackground, addr 0x71a3490, size 0x1394, virtual true, abstract: false, final false
+  /// @brief Method DrawVisualElementBackground, addr 0x718a714, size 0x1394, virtual true, abstract: false, final false
   inline void DrawVisualElementBackground(Il2CppObject* mgc);
 
-  /// @brief Method DrawVisualElementBorder, addr 0x71a4efc, size 0x7a0, virtual true, abstract: false, final false
+  /// @brief Method DrawVisualElementBorder, addr 0x718c180, size 0x7a0, virtual true, abstract: false, final false
   inline void DrawVisualElementBorder(Il2CppObject* mgc);
 
-  /// @brief Method DrawVisualElementStencilMask, addr 0x71a569c, size 0x104, virtual true, abstract: false, final false
+  /// @brief Method DrawVisualElementStencilMask, addr 0x718c920, size 0x104, virtual true, abstract: false, final false
   inline void DrawVisualElementStencilMask(Il2CppObject* mgc);
 
-  /// @brief Method GenerateStencilClipEntryForRoundedRectBackground, addr 0x71a57a0, size 0x7b4, virtual false, abstract: false, final false
+  /// @brief Method GenerateStencilClipEntryForRoundedRectBackground, addr 0x718ca24, size 0x7b4, virtual false, abstract: false, final false
   static inline void GenerateStencilClipEntryForRoundedRectBackground(Il2CppObject* mgc);
 
   static inline ::UnityEngine::UIElements::UIR::DefaultElementBuilder* New_ctor(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager);
 
-  /// @brief Method RequiresStencilMask, addr 0x71a339c, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method RequiresStencilMask, addr 0x718a620, size 0xf4, virtual true, abstract: false, final false
   inline bool RequiresStencilMask(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method ScheduleMeshGenerationJobs, addr 0x71a5f54, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method ScheduleMeshGenerationJobs, addr 0x718d1d8, size 0xe0, virtual true, abstract: false, final false
   inline void ScheduleMeshGenerationJobs(Il2CppObject* mgc);
 
   constexpr ::UnityEngine::UIElements::UIR::RenderTreeManager* const& __cordl_internal_get_m_RenderTreeManager() const;
@@ -54,7 +54,7 @@ public:
 
   constexpr void __cordl_internal_set_m_RenderTreeManager(::UnityEngine::UIElements::UIR::RenderTreeManager* value);
 
-  /// @brief Method .ctor, addr 0x71a3394, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x718a618, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager);
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRSceneSampleController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__KeyCode_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(OVRSceneSampleController)
 namespace GlobalNamespace {
@@ -59,24 +59,24 @@ public:
   /// @brief Field visionMode, offset 0x50, size 0x1
   __declspec(property(get = __cordl_internal_get_visionMode, put = __cordl_internal_set_visionMode)) bool visionMode;
 
-  /// @brief Method Awake, addr 0x6363f7c, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x634b1e8, size 0x1cc, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::OVRSceneSampleController* New_ctor();
 
-  /// @brief Method Start, addr 0x6364148, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x634b3b4, size 0x128, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x6364270, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x634b4dc, size 0x174, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateRecenterPose, addr 0x63643e4, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method UpdateRecenterPose, addr 0x634b650, size 0xd8, virtual false, abstract: false, final false
   inline void UpdateRecenterPose();
 
-  /// @brief Method UpdateSpeedAndRotationScaleMultiplier, addr 0x63645ac, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method UpdateSpeedAndRotationScaleMultiplier, addr 0x634b818, size 0x118, virtual false, abstract: false, final false
   inline void UpdateSpeedAndRotationScaleMultiplier();
 
-  /// @brief Method UpdateVisionMode, addr 0x63644bc, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method UpdateVisionMode, addr 0x634b728, size 0xf0, virtual false, abstract: false, final false
   inline void UpdateVisionMode();
 
   constexpr ::UnityW<::GlobalNamespace::OVRCameraRig> const& __cordl_internal_get_cameraController() const;
@@ -127,7 +127,7 @@ public:
 
   constexpr void __cordl_internal_set_visionMode(bool value);
 
-  /// @brief Method .ctor, addr 0x63646c4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x634b930, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -145,7 +145,7 @@ public:
   OVRSceneSampleController(OVRSceneSampleController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8104 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8102 };
 
   /// @brief Field quitKey, offset: 0x20, size: 0x4, def value: None
   ::UnityEngine::KeyCode ___quitKey;

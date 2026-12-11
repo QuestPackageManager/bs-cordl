@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/KeyValuePairPropertyBag_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__KeyValuePair_2_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Properties/zzzz__PropertyBag_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(KeyValuePairPropertyBag_2)
 namespace System::Collections::Generic {
@@ -108,7 +108,7 @@ public:
   KeyValuePairPropertyBag_2___c(KeyValuePairPropertyBag_2___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20806 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20804 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -242,7 +242,7 @@ public:
   KeyValuePairPropertyBag_2__GetPropertiesEnumerable_d__4(KeyValuePairPropertyBag_2__GetPropertiesEnumerable_d__4 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20807 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20805 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -328,7 +328,7 @@ public:
   KeyValuePairPropertyBag_2(KeyValuePairPropertyBag_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20808 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20806 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/UniversalRenderPipelineDebugShaders.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -63,7 +63,7 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugShaders* New_ctor();
 
-  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6d22eac, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6d0a124, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_Rendering_IRenderPipelineGraphicsSettings_get_isAvailableInPlayerBuild();
 
   constexpr ::UnityW<::UnityEngine::Shader> const& __cordl_internal_get_m_DebugReplacementPS() const;
@@ -84,19 +84,19 @@ public:
 
   constexpr void __cordl_internal_set_m_ProbeVolumeSamplingDebugComputeShader(::UnityW<::UnityEngine::ComputeShader> value);
 
-  /// @brief Method .ctor, addr 0x6d2301c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0a294, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_debugReplacementPS, addr 0x6d22eb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_debugReplacementPS, addr 0x6d0a12c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_debugReplacementPS();
 
-  /// @brief Method get_hdrDebugViewPS, addr 0x6d22f2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hdrDebugViewPS, addr 0x6d0a1a4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_hdrDebugViewPS();
 
-  /// @brief Method get_probeVolumeSamplingDebugComputeShader, addr 0x6d22fa4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_probeVolumeSamplingDebugComputeShader, addr 0x6d0a21c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::ComputeShader> get_probeVolumeSamplingDebugComputeShader();
 
-  /// @brief Method get_version, addr 0x6d22ea4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_version, addr 0x6d0a11c, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_version();
 
   /// @brief Convert to "::UnityEngine::Rendering::IRenderPipelineGraphicsSettings"
@@ -105,13 +105,13 @@ public:
   /// @brief Convert to "::UnityEngine::Rendering::IRenderPipelineResources"
   constexpr ::UnityEngine::Rendering::IRenderPipelineResources* i___UnityEngine__Rendering__IRenderPipelineResources() noexcept;
 
-  /// @brief Method set_debugReplacementPS, addr 0x6d22ebc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_debugReplacementPS, addr 0x6d0a134, size 0x70, virtual false, abstract: false, final false
   inline void set_debugReplacementPS(::UnityEngine::Shader* value);
 
-  /// @brief Method set_hdrDebugViewPS, addr 0x6d22f34, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_hdrDebugViewPS, addr 0x6d0a1ac, size 0x70, virtual false, abstract: false, final false
   inline void set_hdrDebugViewPS(::UnityEngine::Shader* value);
 
-  /// @brief Method set_probeVolumeSamplingDebugComputeShader, addr 0x6d22fac, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_probeVolumeSamplingDebugComputeShader, addr 0x6d0a224, size 0x70, virtual false, abstract: false, final false
   inline void set_probeVolumeSamplingDebugComputeShader(::UnityEngine::ComputeShader* value);
 
 protected:
@@ -129,7 +129,7 @@ public:
   UniversalRenderPipelineDebugShaders(UniversalRenderPipelineDebugShaders const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13144 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13142 };
 
   /// [SerializeField]
   /// [ResourcePath("Shaders/Debug/DebugReplacement.shader", (UnityEngine.Rendering.SearchType)0)]

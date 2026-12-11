@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/IntegrationLimits.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -46,7 +46,7 @@ public:
   constexpr IntegrationLimits__m_Joints_e__FixedBuffer(float_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19112 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19110 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -75,7 +75,7 @@ public:
   // Declarations
   using _m_Joints_e__FixedBuffer = ::UnityEngine::IntegrationLimits__m_Joints_e__FixedBuffer;
 
-  /// @brief Method GetJointLimit, addr 0x703c714, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method GetJointLimit, addr 0x7023998, size 0x24, virtual false, abstract: false, final false
   inline ::UnityEngine::JointLimitRange GetJointLimit(::UnityEngine::ArticulationJointType jointType);
 
   // Ctor Parameters []
@@ -89,7 +89,7 @@ public:
   static constexpr int32_t JointTypeCount{ static_cast<int32_t>(0x7) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19113 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19111 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };

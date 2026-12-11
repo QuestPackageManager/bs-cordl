@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/MemberAssignment.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__MemberBinding_def.hpp"
@@ -33,7 +33,7 @@ public:
 
   constexpr void __cordl_internal_set__expression(::System::Linq::Expressions::Expression* value);
 
-  /// @brief Method get_Expression, addr 0x63dfd9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Expression, addr 0x63c7014, size 0x8, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* get_Expression();
 
 protected:
@@ -51,7 +51,7 @@ public:
   MemberAssignment(MemberAssignment const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16755 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16753 };
 
   /// @brief Field _expression, offset: 0x20, size: 0x8, def value: None
   ::System::Linq::Expressions::Expression* ____expression;

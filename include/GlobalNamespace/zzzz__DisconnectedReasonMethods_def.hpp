@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/DisconnectedReasonMethods.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DisconnectedReasonMethods)
 namespace GlobalNamespace {
 struct DisconnectedReason;
@@ -25,11 +25,11 @@ class CORDL_TYPE DisconnectedReasonMethods : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method ErrorCode, addr 0x39eb6e0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method ErrorCode, addr 0x39d5ef8, size 0x94, virtual false, abstract: false, final false
   static inline ::StringW ErrorCode(::GlobalNamespace::DisconnectedReason disconnectedReason);
 
   /// [Extension]
-  /// @brief Method LocalizedKey, addr 0x39eb600, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method LocalizedKey, addr 0x39d5e18, size 0xe0, virtual false, abstract: false, final false
   static inline ::StringW LocalizedKey(::GlobalNamespace::DisconnectedReason connectionFailedReason);
 
 protected:
@@ -47,7 +47,7 @@ public:
   DisconnectedReasonMethods(DisconnectedReasonMethods const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14557 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14555 };
 
   /// @brief Field kDisconnectedKicked offset 0xffffffff size 0x8
   static constexpr ::ConstString kDisconnectedKicked{ u"DISCONNECTED_KICKED" };

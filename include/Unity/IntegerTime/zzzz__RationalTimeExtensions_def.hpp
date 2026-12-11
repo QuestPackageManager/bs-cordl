@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/IntegerTime/RationalTimeExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -28,10 +28,10 @@ public:
   // Declarations
   /// [Extension]
   /// [FreeFunction("IntegerTime::RationalTime::ConvertRate", IsFreeFunction = true, ThrowsException = true)]
-  /// @brief Method Convert, addr 0x6eec410, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Convert, addr 0x6ed3688, size 0x54, virtual false, abstract: false, final false
   static inline ::Unity::IntegerTime::RationalTime Convert(::Unity::IntegerTime::RationalTime time, ::Unity::IntegerTime::RationalTime_TicksPerSecond rate);
 
-  /// @brief Method Convert_Injected, addr 0x6eec91c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Convert_Injected, addr 0x6ed3b94, size 0x54, virtual false, abstract: false, final false
   static inline void Convert_Injected(::by_ref<::Unity::IntegerTime::RationalTime const> time, ::by_ref<::Unity::IntegerTime::RationalTime_TicksPerSecond const> rate,
                                       ::by_ref<::Unity::IntegerTime::RationalTime> ret);
 
@@ -50,7 +50,7 @@ public:
   RationalTimeExtensions(RationalTimeExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9520 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9518 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

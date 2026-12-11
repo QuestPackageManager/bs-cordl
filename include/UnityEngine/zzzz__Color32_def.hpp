@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Color32.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -63,30 +63,30 @@ public:
   constexpr operator ::System::IFormattable*();
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6f62114, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6f4938c, size 0x7c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6f62190, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6f49408, size 0x10, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::Color32 other);
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6f621a0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x6f49418, size 0x14, virtual false, abstract: false, final false
   inline bool Equals(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Color32 const> other);
 
   /// [IsReadOnly]
-  /// @brief Method GetHashCode, addr 0x6f6210c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6f49384, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method Lerp, addr 0x6f61f54, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x6f491cc, size 0xe8, virtual false, abstract: false, final false
   static inline ::UnityEngine::Color32 Lerp(::UnityEngine::Color32 a, ::UnityEngine::Color32 b, float_t t);
 
   /// [IsReadOnly]
-  /// @brief Method ToString, addr 0x6f621b4, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6f4942c, size 0x10, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// [IsReadOnly]
-  /// @brief Method ToString, addr 0x6f621c4, size 0x1e8, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x6f4943c, size 0x1e8, virtual true, abstract: false, final true
   inline ::StringW ToString(::StringW format, ::System::IFormatProvider* formatProvider);
 
   constexpr uint8_t const& __cordl_internal_get_a() const;
@@ -119,11 +119,11 @@ public:
 
   constexpr void __cordl_internal_set_rgba(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6f61c14, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f48e8c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(uint8_t r, uint8_t g, uint8_t b, uint8_t a);
 
   /// [IsReadOnly]
-  /// @brief Method get_Item, addr 0x6f6203c, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6f492b4, size 0xd0, virtual false, abstract: false, final false
   inline uint8_t get_Item(int32_t index);
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::Color32>"
@@ -132,10 +132,10 @@ public:
   /// @brief Convert to "::System::IFormattable"
   constexpr ::System::IFormattable* i___System__IFormattable();
 
-  /// @brief Method op_Implicit, addr 0x6f61f18, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6f49190, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Color op_Implicit___UnityEngine__Color(::UnityEngine::Color32 c);
 
-  /// @brief Method op_Implicit, addr 0x6f61c28, size 0x2f0, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6f48ea0, size 0x2f0, virtual false, abstract: false, final false
   static inline ::UnityEngine::Color32 op_Implicit___UnityEngine__Color32(::UnityEngine::Color c);
 
   // Ctor Parameters []
@@ -226,7 +226,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9840 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9838 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };

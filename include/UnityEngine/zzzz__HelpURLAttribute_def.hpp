@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/HelpURLAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(HelpURLAttribute)
 // Forward declare root types
 namespace UnityEngine {
@@ -53,10 +53,10 @@ public:
 
   constexpr void __cordl_internal_set_m_Url(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6f72f10, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f5a188, size 0x60, virtual false, abstract: false, final false
   inline void _ctor(::StringW url);
 
-  /// @brief Method get_URL, addr 0x6f72f70, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_URL, addr 0x6f5a1e8, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_URL();
 
 protected:
@@ -74,7 +74,7 @@ public:
   HelpURLAttribute(HelpURLAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9904 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9902 };
 
   /// @brief Field m_Url, offset: 0x10, size: 0x8, def value: None
   ::StringW ___m_Url;

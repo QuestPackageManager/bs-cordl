@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/MonoChunkStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/zzzz__WebReadStream_def.hpp"
@@ -9,7 +9,7 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__ConfiguredTaskAwaitable_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__ConfiguredTaskAwaitable_def.hpp"
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MonoChunkStream)
@@ -72,11 +72,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x679f9ec, size 0x440, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6786c64, size 0x440, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x679fe2c, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x67870a4, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -99,7 +99,7 @@ public:
                                                    ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_1_ConfiguredTaskAwaiter<int32_t> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12559 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12557 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x58 };
@@ -167,11 +167,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x679feac, size 0x490, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6787124, size 0x490, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x67a033c, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x67875b4, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -192,7 +192,7 @@ public:
                                                 ::ArrayW<uint8_t> _buffer_5__2, ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_1_ConfiguredTaskAwaiter<int32_t> __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12560 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12558 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x58 };
@@ -258,16 +258,16 @@ public:
   __declspec(property(get = __cordl_internal_get__Headers_k__BackingField, put = __cordl_internal_set__Headers_k__BackingField)) ::System::Net::WebHeaderCollection* _Headers_k__BackingField;
 
   /// [AsyncStateMachine(typeof(System.Net.MonoChunkStream::<FinishReading>d__8))]
-  /// @brief Method FinishReading, addr 0x679f8c4, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method FinishReading, addr 0x6786b3c, size 0xc8, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* FinishReading(::System::Threading::CancellationToken cancellationToken);
 
   static inline ::System::Net::MonoChunkStream* New_ctor(::System::Net::WebOperation* operation, ::System::IO::Stream* innerStream, ::System::Net::WebHeaderCollection* headers);
 
   /// [AsyncStateMachine(typeof(System.Net.MonoChunkStream::<ProcessReadAsync>d__7))]
-  /// @brief Method ProcessReadAsync, addr 0x679f7b4, size 0x110, virtual true, abstract: false, final false
+  /// @brief Method ProcessReadAsync, addr 0x6786a2c, size 0x110, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* ProcessReadAsync(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method ThrowExpectingChunkTrailer, addr 0x679f98c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method ThrowExpectingChunkTrailer, addr 0x6786c04, size 0x58, virtual false, abstract: false, final false
   static inline void ThrowExpectingChunkTrailer();
 
   constexpr ::System::Net::MonoChunkParser* const& __cordl_internal_get__Decoder_k__BackingField() const;
@@ -284,14 +284,14 @@ public:
 
   /// [CompilerGenerated]
   /// [DebuggerHidden]
-  /// @brief Method <>n__0, addr 0x679f9e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <>n__0, addr 0x6786c5c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* __n__0(::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method .ctor, addr 0x679f724, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x678699c, size 0x90, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::WebOperation* operation, ::System::IO::Stream* innerStream, ::System::Net::WebHeaderCollection* headers);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Decoder, addr 0x679f71c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Decoder, addr 0x6786994, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::MonoChunkParser* get_Decoder();
 
 protected:
@@ -309,7 +309,7 @@ public:
   MonoChunkStream(MonoChunkStream const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12561 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12559 };
 
   /// [CompilerGenerated]
   /// @brief Field <Headers>k__BackingField, offset: 0x40, size: 0x8, def value: None

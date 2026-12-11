@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "MS/Internal/Xml/Cache/XPathNodePageInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "MS/Internal/Xml/Cache/zzzz__XPathNode_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XPathNodePageInfo)
 namespace MS::Internal::Xml::Cache {
@@ -58,13 +58,13 @@ public:
 
   constexpr void __cordl_internal_set__pageNum(int32_t value);
 
-  /// @brief Method get_NextPage, addr 0x66e0494, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NextPage, addr 0x66c770c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::MS::Internal::Xml::Cache::XPathNode> get_NextPage();
 
-  /// @brief Method get_NodeCount, addr 0x66e048c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NodeCount, addr 0x66c7704, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_NodeCount();
 
-  /// @brief Method get_PageNumber, addr 0x66e0484, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PageNumber, addr 0x66c76fc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_PageNumber();
 
 protected:
@@ -82,7 +82,7 @@ public:
   XPathNodePageInfo(XPathNodePageInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11855 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11853 };
 
   /// @brief Field _pageNum, offset: 0x10, size: 0x4, def value: None
   int32_t ____pageNum;

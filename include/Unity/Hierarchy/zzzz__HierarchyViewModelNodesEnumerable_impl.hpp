@@ -17,7 +17,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Predicate::*)(::System::Object*, ::System::IntPtr)>(
     &::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Predicate::_ctor)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x6fd3e18;
+  constexpr static std::size_t addrs = 0x6fbb09c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Predicate*>(),
@@ -31,7 +31,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Predicate::*)(
     ::by_ref<::Unity::Hierarchy::HierarchyNode const>, ::Unity::Hierarchy::HierarchyNodeFlags)>(&::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Predicate::Invoke)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6fd3e98;
+  constexpr static std::size_t addrs = 0x6fbb11c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Predicate*>(),
@@ -61,7 +61,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enumerator::*)(::Unity::Hierarchy::HierarchyViewModelNodesEnumerable)>(
     &::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enumerator::_ctor)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x6fd3ddc;
+  constexpr static std::size_t addrs = 0x6fbb060;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enumerator>(),
@@ -75,7 +75,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::by_ref<::Unity::Hierarchy::HierarchyNode> (::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enumerator::*)()>(
     &::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enumerator::get_Current)> {
   constexpr static std::size_t size = 0x10c;
-  constexpr static std::size_t addrs = 0x6fd3eac;
+  constexpr static std::size_t addrs = 0x6fbb130;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -89,7 +89,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enumerator::*)()>(
     &::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enumerator::MoveNext)> {
   constexpr static std::size_t size = 0x158;
-  constexpr static std::size_t addrs = 0x6fd3fb8;
+  constexpr static std::size_t addrs = 0x6fbb23c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -103,7 +103,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enumerator::*)()>(
     &::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enumerator::ThrowIfVersionChanged)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x6fd4110;
+  constexpr static std::size_t addrs = 0x6fbb394;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -154,7 +154,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Hierarchy:
                                                                                                                        ::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Predicate*)>(
     &::Unity::Hierarchy::HierarchyViewModelNodesEnumerable::_ctor)> {
   constexpr static std::size_t size = 0x88;
-  constexpr static std::size_t addrs = 0x6fd3d18;
+  constexpr static std::size_t addrs = 0x6fbaf9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -172,7 +172,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::Hierarchy::HierarchyViewModelNodesEnumerable_Enumerator (::Unity::Hierarchy::HierarchyViewModelNodesEnumerable::*)()>(
     &::Unity::Hierarchy::HierarchyViewModelNodesEnumerable::GetEnumerator)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x6fd3da0;
+  constexpr static std::size_t addrs = 0x6fbb024;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Hierarchy::HierarchyViewModelNodesEnumerable>(), { "GetEnumerator", {}, {} })));

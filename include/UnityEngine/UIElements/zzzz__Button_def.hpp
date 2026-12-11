@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Button.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__Background_def.hpp"
 #include "UnityEngine/UIElements/zzzz__BindingId_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TextElement_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(Button)
 namespace System {
@@ -79,7 +79,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::Button_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71ea060, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d12e4, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -116,7 +116,7 @@ public:
   /// @brief Field m_IconImage, offset 0xd0, size 0x8
   __declspec(property(get = __cordl_internal_get_m_IconImage, put = __cordl_internal_set_m_IconImage)) ::UnityEngine::UIElements::UxmlImageAttributeDescription* m_IconImage;
 
-  /// @brief Method Init, addr 0x71ea17c, size 0x110, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x71d1400, size 0x110, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::Button_UxmlTraits* New_ctor();
@@ -127,7 +127,7 @@ public:
 
   constexpr void __cordl_internal_set_m_IconImage(::UnityEngine::UIElements::UxmlImageAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x71ea0c8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d134c, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -209,7 +209,7 @@ public:
   /// @brief Field ussClassName, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_ussClassName, put = setStaticF_ussClassName)) ::StringW ussClassName;
 
-  /// @brief Method DoMeasure, addr 0x71e9be8, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method DoMeasure, addr 0x71d0e6c, size 0xc0, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector2 DoMeasure(float_t desiredWidth, ::UnityEngine::UIElements::VisualElement_MeasureMode widthMode, float_t desiredHeight,
                                           ::UnityEngine::UIElements::VisualElement_MeasureMode heightMode);
 
@@ -219,13 +219,13 @@ public:
 
   static inline ::UnityEngine::UIElements::Button* New_ctor(::UnityEngine::UIElements::Background iconImage, ::System::Action* clickEvent);
 
-  /// @brief Method OnNavigationSubmit, addr 0x71e9bac, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method OnNavigationSubmit, addr 0x71d0e30, size 0x3c, virtual false, abstract: false, final false
   inline void OnNavigationSubmit(::UnityEngine::UIElements::NavigationSubmitEvent* evt);
 
-  /// @brief Method ResetButtonHierarchy, addr 0x71e9324, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method ResetButtonHierarchy, addr 0x71d05a8, size 0xf0, virtual false, abstract: false, final false
   inline void ResetButtonHierarchy();
 
-  /// @brief Method UpdateButtonHierarchy, addr 0x71e9414, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method UpdateButtonHierarchy, addr 0x71d0698, size 0x204, virtual false, abstract: false, final false
   inline void UpdateButtonHierarchy();
 
   constexpr ::UnityEngine::UIElements::Clickable* const& __cordl_internal_get_m_Clickable() const;
@@ -258,13 +258,13 @@ public:
 
   constexpr void __cordl_internal_set_m_TextElement(::UnityEngine::UIElements::TextElement* value);
 
-  /// @brief Method .ctor, addr 0x71e99a0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d0c24, size 0x34, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x71e9a14, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d0c98, size 0x198, virtual false, abstract: false, final false
   inline void _ctor(::System::Action* clickEvent);
 
-  /// @brief Method .ctor, addr 0x71e99d4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d0c58, size 0x40, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::Background iconImage, ::System::Action* clickEvent);
 
   static inline ::StringW getStaticF_NonEmptyString();
@@ -279,13 +279,13 @@ public:
 
   static inline ::StringW getStaticF_ussClassName();
 
-  /// @brief Method get_clickable, addr 0x71e9074, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_clickable, addr 0x71d02f8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Clickable* get_clickable();
 
-  /// @brief Method get_iconImage, addr 0x71e90dc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_iconImage, addr 0x71d0360, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Background get_iconImage();
 
-  /// @brief Method get_text, addr 0x71e981c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_text, addr 0x71d0aa0, size 0x20, virtual true, abstract: false, final false
   inline ::StringW get_text();
 
   static inline void setStaticF_NonEmptyString(::StringW value);
@@ -300,13 +300,13 @@ public:
 
   static inline void setStaticF_ussClassName(::StringW value);
 
-  /// @brief Method set_clickable, addr 0x71e907c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_clickable, addr 0x71d0300, size 0x60, virtual false, abstract: false, final false
   inline void set_clickable(::UnityEngine::UIElements::Clickable* value);
 
-  /// @brief Method set_iconImage, addr 0x71e90ec, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method set_iconImage, addr 0x71d0370, size 0x238, virtual false, abstract: false, final false
   inline void set_iconImage(::UnityEngine::UIElements::Background value);
 
-  /// @brief Method set_text, addr 0x71e983c, size 0x164, virtual true, abstract: false, final false
+  /// @brief Method set_text, addr 0x71d0ac0, size 0x164, virtual true, abstract: false, final false
   inline void set_text(::StringW value);
 
 protected:

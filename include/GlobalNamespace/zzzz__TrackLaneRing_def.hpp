@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TrackLaneRing.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -60,27 +60,27 @@ public:
 
   __declspec(property(get = get_destRotZ)) float_t destRotZ;
 
-  /// @brief Method FixedUpdateRing, addr 0x5e00c10, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method FixedUpdateRing, addr 0x5de7d80, size 0x70, virtual false, abstract: false, final false
   inline void FixedUpdateRing(float_t fixedDeltaTime);
 
-  /// @brief Method GetDestinationRotation, addr 0x5e00cf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetDestinationRotation, addr 0x5de7e68, size 0x8, virtual false, abstract: false, final false
   inline float_t GetDestinationRotation();
 
-  /// @brief Method GetRotation, addr 0x5e00cf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetRotation, addr 0x5de7e60, size 0x8, virtual false, abstract: false, final false
   inline float_t GetRotation();
 
-  /// @brief Method Init, addr 0x5e00b98, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5de7d08, size 0x78, virtual false, abstract: false, final false
   inline void Init(::UnityEngine::Vector3 position, ::UnityEngine::Vector3 positionOffset);
 
-  /// @brief Method LateUpdateRing, addr 0x5e00c80, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method LateUpdateRing, addr 0x5de7df0, size 0x68, virtual false, abstract: false, final false
   inline void LateUpdateRing(float_t interpolationFactor);
 
   static inline ::GlobalNamespace::TrackLaneRing* New_ctor();
 
-  /// @brief Method SetDestRotation, addr 0x5e00ce8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetDestRotation, addr 0x5de7e58, size 0x8, virtual false, abstract: false, final false
   inline void SetDestRotation(float_t destRotZ, float_t rotateSpeed);
 
-  /// @brief Method SetPosition, addr 0x5e00d00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetPosition, addr 0x5de7e70, size 0x8, virtual false, abstract: false, final false
   inline void SetPosition(float_t destPosZ, float_t moveSpeed);
 
   constexpr float_t const& __cordl_internal_get__destPosZ() const;
@@ -143,10 +143,10 @@ public:
 
   constexpr void __cordl_internal_set__transform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x5e00d08, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de7e78, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_destRotZ, addr 0x5e00b90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_destRotZ, addr 0x5de7d00, size 0x8, virtual false, abstract: false, final false
   inline float_t get_destRotZ();
 
 protected:

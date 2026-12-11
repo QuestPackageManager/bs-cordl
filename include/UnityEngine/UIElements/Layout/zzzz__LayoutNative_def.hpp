@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Layout/LayoutNative.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/Layout/zzzz__LayoutNode_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -150,7 +150,7 @@ public:
 
   constexpr void __cordl_internal_set_node(::UnityEngine::UIElements::Layout::LayoutNode value);
 
-  /// @brief Method .ctor, addr 0x71d8300, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71bf584, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -207,11 +207,11 @@ public:
   __declspec(property(get = getStaticF_onLayoutLog, put = setStaticF_onLayoutLog)) ::System::Action_1<::UnityEngine::UIElements::Layout::LayoutNative_LayoutLogData*>* onLayoutLog;
 
   /// [NativeMethod(IsThreadSafe = false)]
-  /// @brief Method CalculateLayout, addr 0x71d81d8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method CalculateLayout, addr 0x71bf45c, size 0x74, virtual false, abstract: false, final false
   static inline void CalculateLayout(::System::IntPtr node, float_t parentWidth, float_t parentHeight, int32_t parentDirection, ::System::IntPtr state, ::System::IntPtr exceptionGCHandle);
 
   /// [RequiredByNativeCode]
-  /// @brief Method LayoutLog_Internal, addr 0x71d824c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method LayoutLog_Internal, addr 0x71bf4d0, size 0xb4, virtual false, abstract: false, final false
   static inline void LayoutLog_Internal(::System::IntPtr nodePtr, ::UnityEngine::UIElements::Layout::LayoutNative_LayoutLogEventType type, ::StringW message);
 
   static inline ::System::Action_1<::UnityEngine::UIElements::Layout::LayoutNative_LayoutLogData*>* getStaticF_onLayoutLog();

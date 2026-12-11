@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ServerCodeView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ServerCodeView)
 namespace HMUI {
 class ButtonBinder;
@@ -44,21 +44,21 @@ public:
   /// @brief Field _serverCodeText, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__serverCodeText, put = __cordl_internal_set__serverCodeText)) ::UnityW<::TMPro::TextMeshProUGUI> _serverCodeText;
 
-  /// @brief Method HandleShowServerCodeButtonPressed, addr 0x5d2d4b0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method HandleShowServerCodeButtonPressed, addr 0x5d14d70, size 0x10, virtual false, abstract: false, final false
   inline void HandleShowServerCodeButtonPressed();
 
   static inline ::GlobalNamespace::ServerCodeView* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5d2d498, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5d14d58, size 0x18, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5d2d3fc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5d14cbc, size 0x9c, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method RefreshText, addr 0x5d2d358, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method RefreshText, addr 0x5d14c18, size 0xa4, virtual false, abstract: false, final false
   inline void RefreshText(bool showCode);
 
-  /// @brief Method SetCode, addr 0x5d2d348, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetCode, addr 0x5d14c08, size 0x10, virtual false, abstract: false, final false
   inline void SetCode(::StringW serverCode);
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__button() const;
@@ -91,7 +91,7 @@ public:
 
   constexpr void __cordl_internal_set__serverCodeText(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5d2d4c0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d14d80, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

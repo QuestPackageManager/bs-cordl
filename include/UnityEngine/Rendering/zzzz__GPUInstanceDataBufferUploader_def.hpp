@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/GPUInstanceDataBufferUploader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -178,7 +178,7 @@ public:
   GPUInstanceDataBufferUploader_UploadKernelIDs(GPUInstanceDataBufferUploader_UploadKernelIDs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18247 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18245 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -196,13 +196,13 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method CreateResources, addr 0x6c93e18, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method CreateResources, addr 0x6c7b090, size 0x198, virtual false, abstract: false, final false
   inline void CreateResources(int32_t newInstanceCount, int32_t sizePerInstance, int32_t newComponentCounts, int32_t validComponentIndicesCount);
 
-  /// @brief Method Dispose, addr 0x6c94538, size 0x48, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6c7b7b0, size 0x48, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method LoadShaders, addr 0x6c94484, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method LoadShaders, addr 0x6c7b6fc, size 0xb4, virtual false, abstract: false, final false
   inline void LoadShaders(::UnityEngine::Rendering::GPUResidentDrawerResources* resources);
 
   /// @brief Convert to "::System::IDisposable"
@@ -224,7 +224,7 @@ public:
                                                        int32_t m_InstanceCount, int32_t m_ComponentCounts, int32_t m_ValidComponentIndicesCount) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18248 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18246 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -296,7 +296,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobParallelFor"
   constexpr operator ::Unity::Jobs::IJobParallelFor*();
 
-  /// @brief Method Execute, addr 0x6c94580, size 0xdc, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x6c7b7f8, size 0xdc, virtual true, abstract: false, final true
   inline void Execute(int32_t index);
 
   /// @brief Convert to "::Unity::Jobs::IJobParallelFor"
@@ -318,7 +318,7 @@ public:
                                                                         ::Unity::Collections::NativeArray_1<uint32_t> tmpDataBuffer) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18249 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18247 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -400,19 +400,19 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method AllocateUploadHandles, addr 0x6c93950, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method AllocateUploadHandles, addr 0x6c7abc8, size 0x8, virtual false, abstract: false, final false
   inline void AllocateUploadHandles(int32_t handlesLength);
 
-  /// @brief Method Dispose, addr 0x6c940b0, size 0x15c, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6c7b328, size 0x15c, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method GetParamUIntOffset, addr 0x6c93944, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetParamUIntOffset, addr 0x6c7abbc, size 0xc, virtual false, abstract: false, final false
   inline int32_t GetParamUIntOffset(int32_t parameterIndex);
 
-  /// @brief Method GetUIntPerInstance, addr 0x6c9393c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetUIntPerInstance, addr 0x6c7abb4, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetUIntPerInstance();
 
-  /// @brief Method GetUploadBufferPtr, addr 0x6c938f8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetUploadBufferPtr, addr 0x6c7ab70, size 0x44, virtual false, abstract: false, final false
   inline ::System::IntPtr GetUploadBufferPtr();
 
   /// @brief Method PrepareParamWrite, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -420,11 +420,11 @@ public:
     requires(::cordl_internals::value_type_constraint<T> && ::cordl_internals::default_constructor_constraint<T>)
   inline int32_t PrepareParamWrite(int32_t parameterIndex);
 
-  /// @brief Method SubmitToGpu, addr 0x6c93958, size 0x4c0, virtual false, abstract: false, final false
+  /// @brief Method SubmitToGpu, addr 0x6c7abd0, size 0x4c0, virtual false, abstract: false, final false
   inline void SubmitToGpu(::UnityEngine::Rendering::GPUInstanceDataBuffer* instanceDataBuffer, ::Unity::Collections::NativeArray_1<::UnityEngine::Rendering::GPUInstanceIndex> gpuInstanceIndices,
                           ::by_ref<::UnityEngine::Rendering::GPUInstanceDataBufferUploader_GPUResources> gpuResources, bool submitOnlyWrittenParams);
 
-  /// @brief Method SubmitToGpu, addr 0x6c93fb0, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method SubmitToGpu, addr 0x6c7b228, size 0x100, virtual false, abstract: false, final false
   inline void SubmitToGpu(::UnityEngine::Rendering::GPUInstanceDataBuffer* instanceDataBuffer, ::Unity::Collections::NativeArray_1<::UnityEngine::Rendering::InstanceHandle> instances,
                           ::by_ref<::UnityEngine::Rendering::GPUInstanceDataBufferUploader_GPUResources> gpuResources, bool submitOnlyWrittenParams);
 
@@ -438,7 +438,7 @@ public:
     requires(::cordl_internals::value_type_constraint<T> && ::cordl_internals::default_constructor_constraint<T>)
   inline ::Unity::Jobs::JobHandle WriteInstanceDataJob(int32_t parameterIndex, ::Unity::Collections::NativeArray_1<T> instanceData, ::Unity::Collections::NativeArray_1<int32_t> gatherIndices);
 
-  /// @brief Method .ctor, addr 0x6c93698, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c7a910, size 0x260, virtual false, abstract: false, final false
   inline void _ctor(/* [IsReadOnly] */ ::by_ref<::Unity::Collections::NativeArray_1<::UnityEngine::Rendering::GPUInstanceComponentDesc> const> descriptions, int32_t capacity,
                     ::UnityEngine::Rendering::InstanceType instanceType);
 
@@ -462,7 +462,7 @@ public:
                                           ::Unity::Collections::NativeArray_1<int32_t> m_DummyArray) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18250 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18248 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x68 };

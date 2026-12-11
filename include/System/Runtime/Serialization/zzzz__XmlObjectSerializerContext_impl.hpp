@@ -25,7 +25,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::
     ::System::Runtime::Serialization::XmlObjectSerializer*, int32_t, ::System::Runtime::Serialization::StreamingContext, bool, ::System::Runtime::Serialization::DataContractResolver*)>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::_ctor)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x65caf94;
+  constexpr static std::size_t addrs = 0x65b220c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -43,7 +43,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(
     ::System::Runtime::Serialization::XmlObjectSerializer*, int32_t, ::System::Runtime::Serialization::StreamingContext, bool)>(&::System::Runtime::Serialization::XmlObjectSerializerContext::_ctor)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x65cafb0;
+  constexpr static std::size_t addrs = 0x65b2228;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -61,7 +61,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::
     ::System::Runtime::Serialization::DataContractSerializer*, ::System::Runtime::Serialization::DataContract*, ::System::Runtime::Serialization::DataContractResolver*)>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::_ctor)> {
   constexpr static std::size_t size = 0x40;
-  constexpr static std::size_t addrs = 0x65cafcc;
+  constexpr static std::size_t addrs = 0x65b2244;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -79,7 +79,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(::System::Runtime::Serialization::NetDataContractSerializer*)>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::_ctor)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x65cb00c;
+  constexpr static std::size_t addrs = 0x65b2284;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -93,7 +93,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::Serialization::SerializationMode (::System::Runtime::Serialization::XmlObjectSerializerContext::*)()>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::get_Mode)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65cb044;
+  constexpr static std::size_t addrs = 0x65b22bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -107,7 +107,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::Serialization::XmlObjectSerializerContext::*)()>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::get_IsGetOnlyCollection)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65cb04c;
+  constexpr static std::size_t addrs = 0x65b22c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -121,7 +121,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(bool)>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::set_IsGetOnlyCollection)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x65cb054;
+  constexpr static std::size_t addrs = 0x65b22cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -135,7 +135,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::XmlObjectSerializerContext::*)()>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::DemandSerializationFormatterPermission)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x65cb058;
+  constexpr static std::size_t addrs = 0x65b22d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -149,7 +149,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::XmlObjectSerializerContext::*)()>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::DemandMemberAccessPermission)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x65cb05c;
+  constexpr static std::size_t addrs = 0x65b22d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -163,7 +163,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::Serialization::StreamingContext (::System::Runtime::Serialization::XmlObjectSerializerContext::*)()>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::GetStreamingContext)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x65cb060;
+  constexpr static std::size_t addrs = 0x65b22d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -176,7 +176,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Reflection::MethodInfo* (*)()>(&::System::Runtime::Serialization::XmlObjectSerializerContext::get_IncrementItemCountMethod)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x65cb06c;
+  constexpr static std::size_t addrs = 0x65b22e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -190,7 +190,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(int32_t)>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::IncrementItemCount)> {
   constexpr static std::size_t size = 0xbc;
-  constexpr static std::size_t addrs = 0x65b6c50;
+  constexpr static std::size_t addrs = 0x659dec8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -204,7 +204,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Runtime::Serialization::XmlObjectSerializerContext::*)()>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::get_RemainingItemCount)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x65cb140;
+  constexpr static std::size_t addrs = 0x65b23b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -218,7 +218,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::Serialization::XmlObjectSerializerContext::*)()>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::get_IgnoreExtensionDataObject)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65cb14c;
+  constexpr static std::size_t addrs = 0x65b23c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -232,7 +232,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::Serialization::DataContractResolver* (::System::Runtime::Serialization::XmlObjectSerializerContext::*)()>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::get_DataContractResolver)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65cb154;
+  constexpr static std::size_t addrs = 0x65b23cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -246,7 +246,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::Serialization::KnownTypeDataContractResolver* (::System::Runtime::Serialization::XmlObjectSerializerContext::*)()>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::get_KnownTypeResolver)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x65cb15c;
+  constexpr static std::size_t addrs = 0x65b23d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -260,7 +260,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::Serialization::DataContract* (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(::System::Type*)>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::GetDataContract)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x65cb1b8;
+  constexpr static std::size_t addrs = 0x65b2430;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -274,7 +274,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::Serialization::DataContract* (
     ::System::Runtime::Serialization::XmlObjectSerializerContext::*)(::System::RuntimeTypeHandle, ::System::Type*)>(&::System::Runtime::Serialization::XmlObjectSerializerContext::GetDataContract)> {
   constexpr static std::size_t size = 0xa4;
-  constexpr static std::size_t addrs = 0x65cb204;
+  constexpr static std::size_t addrs = 0x65b247c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -289,7 +289,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Runtime::Serialization::DataContract* (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(int32_t, ::System::RuntimeTypeHandle, ::System::Type*)>(
         &::System::Runtime::Serialization::XmlObjectSerializerContext::GetDataContractSkipValidation)> {
   constexpr static std::size_t size = 0x60;
-  constexpr static std::size_t addrs = 0x65cb2a8;
+  constexpr static std::size_t addrs = 0x65b2520;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -303,7 +303,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::Serialization::DataContract* (
     ::System::Runtime::Serialization::XmlObjectSerializerContext::*)(int32_t, ::System::RuntimeTypeHandle)>(&::System::Runtime::Serialization::XmlObjectSerializerContext::GetDataContract)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x65cb308;
+  constexpr static std::size_t addrs = 0x65b2580;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -317,7 +317,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(::System::Type*, bool)>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::CheckIfTypeSerializable)> {
   constexpr static std::size_t size = 0x9c;
-  constexpr static std::size_t addrs = 0x65cb384;
+  constexpr static std::size_t addrs = 0x65b25fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -331,7 +331,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Type* (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(::System::Type*)>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::GetSurrogatedType)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65cb420;
+  constexpr static std::size_t addrs = 0x65b2698;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -345,7 +345,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::Generic::Dictionary_2<::System::Xml::XmlQualifiedName*, ::System::Runtime::Serialization::DataContract*>* (
     ::System::Runtime::Serialization::XmlObjectSerializerContext::*)()>(&::System::Runtime::Serialization::XmlObjectSerializerContext::get_SerializerKnownDataContracts)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x65cb428;
+  constexpr static std::size_t addrs = 0x65b26a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -360,7 +360,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Runtime::Serialization::DataContract* (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(::System::Xml::XmlQualifiedName*)>(
         &::System::Runtime::Serialization::XmlObjectSerializerContext::GetDataContractFromSerializerKnownTypes)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x65cb46c;
+  constexpr static std::size_t addrs = 0x65b26e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -375,7 +375,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<
     ::System::Collections::Generic::Dictionary_2<::System::Xml::XmlQualifiedName*, ::System::Runtime::Serialization::DataContract*>* (*)(::System::Collections::Generic::IList_1<::System::Type*>*)>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::GetDataContractsForKnownTypes)> {
   constexpr static std::size_t size = 0x2f8;
-  constexpr static std::size_t addrs = 0x65cb4e8;
+  constexpr static std::size_t addrs = 0x65b2760;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -391,7 +391,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::
     ::System::Runtime::Serialization::DataContract*, ::System::Collections::Generic::Dictionary_2<::System::Xml::XmlQualifiedName*, ::System::Runtime::Serialization::DataContract*>*,
     ::System::Type*)>(&::System::Runtime::Serialization::XmlObjectSerializerContext::IsKnownType)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x65bcdac;
+  constexpr static std::size_t addrs = 0x65a4024;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -410,7 +410,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(::System::Runtime::Serialization::DataContract*, ::System::Type*)>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::IsKnownType)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x65cb7e0;
+  constexpr static std::size_t addrs = 0x65b2a58;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -426,7 +426,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Runtime::Serialization::DataContract* (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(::System::Xml::XmlQualifiedName*)>(
         &::System::Runtime::Serialization::XmlObjectSerializerContext::ResolveDataContractFromKnownTypes)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x65cb994;
+  constexpr static std::size_t addrs = 0x65b2c0c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -441,7 +441,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Runtime::Serialization::DataContract* (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(::System::Xml::XmlQualifiedName*, ::System::Type*)>(
         &::System::Runtime::Serialization::XmlObjectSerializerContext::ResolveDataContractFromDataContractResolver)> {
   constexpr static std::size_t size = 0x140;
-  constexpr static std::size_t addrs = 0x65cb9e8;
+  constexpr static std::size_t addrs = 0x65b2c60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -456,7 +456,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Type* (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(::System::Xml::XmlQualifiedName*)>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::ResolveNameFromKnownTypes)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x65bcea8;
+  constexpr static std::size_t addrs = 0x65a4120;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),
@@ -471,7 +471,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::Serial
     ::System::Runtime::Serialization::XmlObjectSerializerContext::*)(::StringW, ::StringW, ::System::Runtime::Serialization::DataContract*, ::System::Type*)>(
     &::System::Runtime::Serialization::XmlObjectSerializerContext::ResolveDataContractFromKnownTypes)> {
   constexpr static std::size_t size = 0x13c;
-  constexpr static std::size_t addrs = 0x65cb858;
+  constexpr static std::size_t addrs = 0x65b2ad0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -490,7 +490,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Runtime::Serialization::DataContract* (::System::Runtime::Serialization::XmlObjectSerializerContext::*)(::System::Xml::XmlQualifiedName*)>(
         &::System::Runtime::Serialization::XmlObjectSerializerContext::ResolveDataContractFromRootDataContract)> {
   constexpr static std::size_t size = 0x130;
-  constexpr static std::size_t addrs = 0x65cbb28;
+  constexpr static std::size_t addrs = 0x65b2da0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::XmlObjectSerializerContext*>(),

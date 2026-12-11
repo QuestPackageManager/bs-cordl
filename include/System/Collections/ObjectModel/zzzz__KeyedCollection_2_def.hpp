@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/ObjectModel/KeyedCollection_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/ObjectModel/zzzz__Collection_1_def.hpp"

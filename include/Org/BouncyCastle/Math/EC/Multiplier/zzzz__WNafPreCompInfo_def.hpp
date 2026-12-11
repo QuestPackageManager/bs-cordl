@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/Multiplier/WNafPreCompInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Math/EC/zzzz__ECPoint_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(WNafPreCompInfo)
 namespace Org::BouncyCastle::Math::EC::Multiplier {
@@ -63,7 +63,7 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo"
   constexpr operator ::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo*() noexcept;
 
-  /// @brief Method DecrementPromotionCountdown, addr 0x37bf610, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method DecrementPromotionCountdown, addr 0x37a9e28, size 0x24, virtual false, abstract: false, final false
   inline int32_t DecrementPromotionCountdown();
 
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo* New_ctor();
@@ -104,49 +104,49 @@ public:
 
   constexpr void __cordl_internal_set_m_width(int32_t value);
 
-  /// @brief Method .ctor, addr 0x37bf6b0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37a9ec8, size 0x24, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_ConfWidth, addr 0x37bf660, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ConfWidth, addr 0x37a9e78, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_ConfWidth();
 
-  /// @brief Method get_IsPromoted, addr 0x37bf64c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_IsPromoted, addr 0x37a9e64, size 0x14, virtual true, abstract: false, final false
   inline bool get_IsPromoted();
 
-  /// @brief Method get_PreComp, addr 0x37bf670, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_PreComp, addr 0x37a9e88, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> get_PreComp();
 
-  /// @brief Method get_PreCompNeg, addr 0x37bf680, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_PreCompNeg, addr 0x37a9e98, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> get_PreCompNeg();
 
-  /// @brief Method get_PromotionCountdown, addr 0x37bf634, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_PromotionCountdown, addr 0x37a9e4c, size 0xc, virtual false, abstract: false, final false
   inline int32_t get_PromotionCountdown();
 
-  /// @brief Method get_Twice, addr 0x37bf690, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Twice, addr 0x37a9ea8, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECPoint* get_Twice();
 
-  /// @brief Method get_Width, addr 0x37bf6a0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Width, addr 0x37a9eb8, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Width();
 
   /// @brief Convert to "::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo"
   constexpr ::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* i___Org__BouncyCastle__Math__EC__Multiplier__PreCompInfo() noexcept;
 
-  /// @brief Method set_ConfWidth, addr 0x37bf668, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_ConfWidth, addr 0x37a9e80, size 0x8, virtual true, abstract: false, final false
   inline void set_ConfWidth(int32_t value);
 
-  /// @brief Method set_PreComp, addr 0x37bf678, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_PreComp, addr 0x37a9e90, size 0x8, virtual true, abstract: false, final false
   inline void set_PreComp(::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> value);
 
-  /// @brief Method set_PreCompNeg, addr 0x37bf688, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_PreCompNeg, addr 0x37a9ea0, size 0x8, virtual true, abstract: false, final false
   inline void set_PreCompNeg(::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> value);
 
-  /// @brief Method set_PromotionCountdown, addr 0x37bf640, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_PromotionCountdown, addr 0x37a9e58, size 0xc, virtual false, abstract: false, final false
   inline void set_PromotionCountdown(int32_t value);
 
-  /// @brief Method set_Twice, addr 0x37bf698, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_Twice, addr 0x37a9eb0, size 0x8, virtual true, abstract: false, final false
   inline void set_Twice(::Org::BouncyCastle::Math::EC::ECPoint* value);
 
-  /// @brief Method set_Width, addr 0x37bf6a8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_Width, addr 0x37a9ec0, size 0x8, virtual true, abstract: false, final false
   inline void set_Width(int32_t value);
 
 protected:

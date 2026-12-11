@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatSaberInit.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/DotnetExtension/CommandLine/zzzz__CommandLineParserResult_def.hpp"
 #include "GlobalNamespace/zzzz__AppInit_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BeatSaberInit)
@@ -61,11 +61,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x3a28300, size 0x1ec, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x3a12ad0, size 0x1ec, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x3a284ec, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x3a12cbc, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -82,7 +82,7 @@ public:
                                                             ::UnityW<::GlobalNamespace::BeatSaberInit> __4__this, ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21823 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21737 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -146,25 +146,25 @@ public:
 
   __declspec(property(get = get_settingsApplicator)) ::UnityW<::GlobalNamespace::SettingsApplicatorSO> settingsApplicator;
 
-  /// @brief Method EvaluateTargetDestination, addr 0x3a25b78, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method EvaluateTargetDestination, addr 0x3a10390, size 0x1bc, virtual false, abstract: false, final false
   inline ::BeatSaber::Destinations::Destination* EvaluateTargetDestination();
 
-  /// @brief Method InstallBindings, addr 0x3a25de4, size 0x4c8, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x3a105fc, size 0x4c8, virtual true, abstract: false, final false
   inline void InstallBindings();
 
-  /// @brief Method LogBuildInfoAndRequestQuit, addr 0x3a25a5c, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method LogBuildInfoAndRequestQuit, addr 0x3a10274, size 0x11c, virtual false, abstract: false, final false
   static inline void LogBuildInfoAndRequestQuit();
 
   static inline ::GlobalNamespace::BeatSaberInit* New_ctor();
 
-  /// @brief Method PreInitializeAsync, addr 0x3a257ec, size 0x270, virtual true, abstract: false, final false
+  /// @brief Method PreInitializeAsync, addr 0x3a10004, size 0x270, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* PreInitializeAsync(::Zenject::DiContainer* container);
 
-  /// @brief Method RepeatableSetupAsync, addr 0x3a25654, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method RepeatableSetupAsync, addr 0x3a0fe6c, size 0x11c, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* RepeatableSetupAsync();
 
   /// [AsyncStateMachine(typeof(BeatSaberInit::<TransitionToNextSceneAsync>d__14))]
-  /// @brief Method TransitionToNextSceneAsync, addr 0x3a25d34, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method TransitionToNextSceneAsync, addr 0x3a1054c, size 0xb0, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* TransitionToNextSceneAsync();
 
   constexpr ::BeatSaber::Destinations::InitialDestinationController* const& __cordl_internal_get__initialDestinationController() const;
@@ -203,10 +203,10 @@ public:
 
   constexpr void __cordl_internal_set_commandLineArguments(::BGLib::DotnetExtension::CommandLine::CommandLineParserResult value);
 
-  /// @brief Method .ctor, addr 0x3a282fc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a12acc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_settingsApplicator, addr 0x3a2564c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_settingsApplicator, addr 0x3a0fe64, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::SettingsApplicatorSO> get_settingsApplicator();
 
 protected:
@@ -224,7 +224,7 @@ public:
   BeatSaberInit(BeatSaberInit const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21824 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21738 };
 
   /// @brief Field kInBuildGameVersion offset 0xffffffff size 0x8
   static constexpr ::ConstString kInBuildGameVersion{ u"InBuildGameVersion" };

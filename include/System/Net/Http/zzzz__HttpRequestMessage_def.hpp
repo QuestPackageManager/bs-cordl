@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Http/HttpRequestMessage.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(HttpRequestMessage)
 namespace System::Net::Http::Headers {
 class HttpRequestHeaders;
@@ -72,23 +72,23 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x6538cc8, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x651ff40, size 0x10, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x6538cd8, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x651ff50, size 0x34, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method IsAllowedAbsoluteUri, addr 0x6538b70, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method IsAllowedAbsoluteUri, addr 0x651fde8, size 0x158, virtual false, abstract: false, final false
   static inline bool IsAllowedAbsoluteUri(::System::Uri* uri);
 
   static inline ::System::Net::Http::HttpRequestMessage* New_ctor();
 
   static inline ::System::Net::Http::HttpRequestMessage* New_ctor(::System::Net::Http::HttpMethod* method, ::System::Uri* requestUri);
 
-  /// @brief Method SetIsUsed, addr 0x6535544, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method SetIsUsed, addr 0x651c7bc, size 0x1c, virtual false, abstract: false, final false
   inline bool SetIsUsed();
 
-  /// @brief Method ToString, addr 0x6538d0c, size 0x288, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x651ff84, size 0x288, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::System::Net::Http::HttpContent* const& __cordl_internal_get__Content_k__BackingField() const;
@@ -133,39 +133,39 @@ public:
 
   constexpr void __cordl_internal_set_version(::System::Version* value);
 
-  /// @brief Method .ctor, addr 0x65389fc, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x651fc74, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6535138, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x651c3b0, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::Http::HttpMethod* method, ::System::Uri* requestUri);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Content, addr 0x6538b50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Content, addr 0x651fdc8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::Http::HttpContent* get_Content();
 
-  /// @brief Method get_Headers, addr 0x6531388, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_Headers, addr 0x6518600, size 0x64, virtual false, abstract: false, final false
   inline ::System::Net::Http::Headers::HttpRequestHeaders* get_Headers();
 
-  /// @brief Method get_Method, addr 0x6538b60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Method, addr 0x651fdd8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::Http::HttpMethod* get_Method();
 
-  /// @brief Method get_RequestUri, addr 0x6538b68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RequestUri, addr 0x651fde0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Uri* get_RequestUri();
 
-  /// @brief Method get_Version, addr 0x6531320, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_Version, addr 0x6518598, size 0x68, virtual false, abstract: false, final false
   inline ::System::Version* get_Version();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_Content, addr 0x6538b58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Content, addr 0x651fdd0, size 0x8, virtual false, abstract: false, final false
   inline void set_Content(::System::Net::Http::HttpContent* value);
 
-  /// @brief Method set_Method, addr 0x6538aa0, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method set_Method, addr 0x651fd18, size 0xb0, virtual false, abstract: false, final false
   inline void set_Method(::System::Net::Http::HttpMethod* value);
 
-  /// @brief Method set_RequestUri, addr 0x6531bf8, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method set_RequestUri, addr 0x6518e70, size 0xcc, virtual false, abstract: false, final false
   inline void set_RequestUri(::System::Uri* value);
 
 protected:
@@ -183,7 +183,7 @@ public:
   HttpRequestMessage(HttpRequestMessage const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21003 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21001 };
 
   /// @brief Field headers, offset: 0x10, size: 0x8, def value: None
   ::System::Net::Http::Headers::HttpRequestHeaders* ___headers;

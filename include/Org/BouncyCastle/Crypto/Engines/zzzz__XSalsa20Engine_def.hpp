@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Engines/XSalsa20Engine.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Crypto/Engines/zzzz__Salsa20Engine_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XSalsa20Engine)
 // Forward declare root types
@@ -28,16 +28,16 @@ public:
 
   static inline ::Org::BouncyCastle::Crypto::Engines::XSalsa20Engine* New_ctor();
 
-  /// @brief Method SetKey, addr 0x3683238, size 0x264, virtual true, abstract: false, final false
+  /// @brief Method SetKey, addr 0x366da50, size 0x264, virtual true, abstract: false, final false
   inline void SetKey(::ArrayW<uint8_t> keyBytes, ::ArrayW<uint8_t> ivBytes);
 
-  /// @brief Method .ctor, addr 0x368349c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x366dcb4, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AlgorithmName, addr 0x36831ec, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x366da04, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
-  /// @brief Method get_NonceSize, addr 0x3683230, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NonceSize, addr 0x366da48, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_NonceSize();
 
 protected:

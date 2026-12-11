@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/NoTransitionCircleSlider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__CircleSlider_def.hpp"
@@ -75,7 +75,7 @@ public:
   static ::HMUI::NoTransitionCircleSlider_SelectionState const Pressed;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19715 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19713 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -109,7 +109,7 @@ public:
   __declspec(property(get = __cordl_internal_get_selectionStateDidChangeEvent,
                       put = __cordl_internal_set_selectionStateDidChangeEvent)) ::System::Action_1<::HMUI::NoTransitionCircleSlider_SelectionState>* selectionStateDidChangeEvent;
 
-  /// @brief Method DoStateTransition, addr 0x5cdb3fc, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method DoStateTransition, addr 0x5cc301c, size 0x40, virtual true, abstract: false, final false
   inline void DoStateTransition(::UnityEngine::UI::Selectable_SelectionState state, bool instant);
 
   static inline ::HMUI::NoTransitionCircleSlider* New_ctor();
@@ -126,18 +126,18 @@ public:
 
   constexpr void __cordl_internal_set_selectionStateDidChangeEvent(::System::Action_1<::HMUI::NoTransitionCircleSlider_SelectionState>* value);
 
-  /// @brief Method .ctor, addr 0x5cdb43c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cc305c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_selectionStateDidChangeEvent, addr 0x5cdb27c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_selectionStateDidChangeEvent, addr 0x5cc2e9c, size 0xc0, virtual false, abstract: false, final false
   inline void add_selectionStateDidChangeEvent(::System::Action_1<::HMUI::NoTransitionCircleSlider_SelectionState>* value);
 
-  /// @brief Method get_selectionState, addr 0x5cdb274, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectionState, addr 0x5cc2e94, size 0x8, virtual false, abstract: false, final false
   inline ::HMUI::NoTransitionCircleSlider_SelectionState get_selectionState();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_selectionStateDidChangeEvent, addr 0x5cdb33c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_selectionStateDidChangeEvent, addr 0x5cc2f5c, size 0xc0, virtual false, abstract: false, final false
   inline void remove_selectionStateDidChangeEvent(::System::Action_1<::HMUI::NoTransitionCircleSlider_SelectionState>* value);
 
 protected:
@@ -155,7 +155,7 @@ public:
   NoTransitionCircleSlider(NoTransitionCircleSlider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19716 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19714 };
 
   /// [CompilerGenerated]
   /// @brief Field selectionStateDidChangeEvent, offset: 0x130, size: 0x8, def value: None

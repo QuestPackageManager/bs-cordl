@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CoroutineHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -84,26 +84,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x35d34c8, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35bdce0, size 0xac, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::CoroutineHelpers__ExecuteAfterDelayCoroutine_d__0* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35d3574, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35bdd8c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35d357c, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35bdd94, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35d35b4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35bddcc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x35d34c4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x35bdcdc, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -131,7 +131,7 @@ public:
   constexpr void __cordl_internal_set_timeSeconds(float_t value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x35d32d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35bdaec, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -158,7 +158,7 @@ public:
   CoroutineHelpers__ExecuteAfterDelayCoroutine_d__0(CoroutineHelpers__ExecuteAfterDelayCoroutine_d__0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21369 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21367 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -216,26 +216,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x35d35c0, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35bddd8, size 0x9c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::CoroutineHelpers__ExecuteAfterFrameEnd_d__1* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35d365c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35bde74, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35d3664, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35bde7c, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35d369c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35bdeb4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x35d35bc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x35bddd4, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -257,7 +257,7 @@ public:
   constexpr void __cordl_internal_set_action(::System::Action* value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x35d3330, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35bdb48, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -284,7 +284,7 @@ public:
   CoroutineHelpers__ExecuteAfterFrameEnd_d__1(CoroutineHelpers__ExecuteAfterFrameEnd_d__1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21370 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21368 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -320,19 +320,19 @@ public:
   using _ExecuteAfterFrameEnd_d__1 = ::GlobalNamespace::CoroutineHelpers__ExecuteAfterFrameEnd_d__1;
 
   /// [IteratorStateMachine(typeof(CoroutineHelpers::<ExecuteAfterDelayCoroutine>d__0))]
-  /// @brief Method ExecuteAfterDelayCoroutine, addr 0x35d3270, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ExecuteAfterDelayCoroutine, addr 0x35bda88, size 0x64, virtual false, abstract: false, final false
   static inline ::System::Collections::IEnumerator* ExecuteAfterDelayCoroutine(::System::Action* action, float_t timeSeconds);
 
   /// [IteratorStateMachine(typeof(CoroutineHelpers::<ExecuteAfterFrameEnd>d__1))]
-  /// @brief Method ExecuteAfterFrameEnd, addr 0x35d32dc, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method ExecuteAfterFrameEnd, addr 0x35bdaf4, size 0x54, virtual false, abstract: false, final false
   static inline ::System::Collections::IEnumerator* ExecuteAfterFrameEnd(::System::Action* action);
 
   /// [Extension]
-  /// @brief Method StartSingleCoroutine, addr 0x35d3338, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method StartSingleCoroutine, addr 0x35bdb50, size 0xc8, virtual false, abstract: false, final false
   static inline void StartSingleCoroutine(::GlobalNamespace::ICoroutineStarter* coroutineStarter, ::by_ref<::UnityEngine::Coroutine*> handle, ::System::Collections::IEnumerator* routine);
 
   /// [Extension]
-  /// @brief Method StopSingleCoroutine, addr 0x35d3400, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method StopSingleCoroutine, addr 0x35bdc18, size 0xc4, virtual false, abstract: false, final false
   static inline void StopSingleCoroutine(::GlobalNamespace::ICoroutineStarter* coroutineStarter, ::by_ref<::UnityEngine::Coroutine*> handle);
 
 protected:
@@ -350,7 +350,7 @@ public:
   CoroutineHelpers(CoroutineHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21371 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21369 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

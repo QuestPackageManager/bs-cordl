@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlSerializerFactory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSerializerFactory)
 namespace System::Collections {
 class Hashtable;
@@ -39,19 +39,19 @@ public:
   /// @brief Field serializersBySource, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_serializersBySource, put = setStaticF_serializersBySource)) ::System::Collections::Hashtable* serializersBySource;
 
-  /// @brief Method CreateSerializer, addr 0x6776ec8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method CreateSerializer, addr 0x675e140, size 0x14, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlSerializer* CreateSerializer(::System::Type* type);
 
-  /// @brief Method CreateSerializer, addr 0x6776edc, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method CreateSerializer, addr 0x675e154, size 0x278, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlSerializer* CreateSerializer(::System::Type* type, ::System::Xml::Serialization::XmlAttributeOverrides* overrides, ::ArrayW<::System::Type*> extraTypes,
                                                                        ::System::Xml::Serialization::XmlRootAttribute* root, ::StringW defaultNamespace);
 
-  /// @brief Method CreateSerializer, addr 0x6777154, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method CreateSerializer, addr 0x675e3cc, size 0x14, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlSerializer* CreateSerializer(::System::Type* type, ::System::Xml::Serialization::XmlRootAttribute* root);
 
   static inline ::System::Xml::Serialization::XmlSerializerFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6776ec4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x675e13c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Collections::Hashtable* getStaticF_serializersBySource();
@@ -73,7 +73,7 @@ public:
   XmlSerializerFactory(XmlSerializerFactory const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11514 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11512 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

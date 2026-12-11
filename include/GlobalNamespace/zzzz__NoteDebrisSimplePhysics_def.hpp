@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NoteDebrisSimplePhysics.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__NoteDebrisPhysics_def.hpp"
@@ -52,13 +52,13 @@ public:
 
   __declspec(property(get = get_currentLinearVelocity)) ::UnityEngine::Vector3 currentLinearVelocity;
 
-  /// @brief Method Awake, addr 0x5d25710, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5d0d330, size 0x78, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method Init, addr 0x5d25788, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x5d0d3a8, size 0xb4, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::Vector3 linearVelocity, ::UnityEngine::Vector3 angularVelocity, bool forceOnlySimplePhysics);
 
-  /// @brief Method LateUpdate, addr 0x5d25418, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x5d0d038, size 0x194, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::GlobalNamespace::NoteDebrisSimplePhysics* New_ctor();
@@ -105,13 +105,13 @@ public:
 
   constexpr void __cordl_internal_set__transform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x5d2583c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d0d45c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_currentAngularVelocityDegrees, addr 0x5d25704, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_currentAngularVelocityDegrees, addr 0x5d0d324, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_currentAngularVelocityDegrees();
 
-  /// @brief Method get_currentLinearVelocity, addr 0x5d256f8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_currentLinearVelocity, addr 0x5d0d318, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_currentLinearVelocity();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/SourceSwitch.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Diagnostics/zzzz__Switch_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SourceSwitch)
 namespace System::Diagnostics {
 struct SourceLevels;
@@ -27,16 +27,16 @@ public:
 
   static inline ::System::Diagnostics::SourceSwitch* New_ctor(::StringW displayName, ::StringW defaultSwitchValue);
 
-  /// @brief Method OnValueChanged, addr 0x67fca28, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method OnValueChanged, addr 0x67e3ca0, size 0xd4, virtual true, abstract: false, final false
   inline void OnValueChanged();
 
-  /// @brief Method .ctor, addr 0x67fc72c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67e39a4, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::StringW displayName, ::StringW defaultSwitchValue);
 
-  /// @brief Method get_Level, addr 0x67fc9e4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_Level, addr 0x67e3c5c, size 0x4, virtual false, abstract: false, final false
   inline ::System::Diagnostics::SourceLevels get_Level();
 
-  /// @brief Method set_Level, addr 0x67fca24, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method set_Level, addr 0x67e3c9c, size 0x4, virtual false, abstract: false, final false
   inline void set_Level(::System::Diagnostics::SourceLevels value);
 
 protected:
@@ -54,7 +54,7 @@ public:
   SourceSwitch(SourceSwitch const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12072 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12070 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

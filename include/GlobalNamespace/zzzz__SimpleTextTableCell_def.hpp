@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SimpleTextTableCell.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__TableCell_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SimpleTextTableCell)
 namespace TMPro {
 class TextMeshProUGUI;
@@ -36,13 +36,13 @@ public:
 
   constexpr void __cordl_internal_set__text(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5cc18dc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca94fc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_text, addr 0x5cc18bc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x5ca94dc, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
-  /// @brief Method set_text, addr 0x5cc189c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x5ca94bc, size 0x20, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
 protected:
@@ -60,7 +60,7 @@ public:
   SimpleTextTableCell(SimpleTextTableCell const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19606 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19604 };
 
   /// [SerializeField]
   /// @brief Field _text, offset: 0x78, size: 0x8, def value: None

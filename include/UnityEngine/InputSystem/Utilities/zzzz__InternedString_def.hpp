@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Utilities/InternedString.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(InternedString)
@@ -38,31 +38,31 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::InputSystem::Utilities::InternedString>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::InputSystem::Utilities::InternedString>*();
 
-  /// @brief Method CompareTo, addr 0x6968638, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x694f8b0, size 0x14, virtual true, abstract: false, final true
   inline int32_t CompareTo(::UnityEngine::InputSystem::Utilities::InternedString other);
 
-  /// @brief Method Equals, addr 0x696852c, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x694f7a4, size 0xfc, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6968628, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x694f8a0, size 0x10, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::InputSystem::Utilities::InternedString other);
 
-  /// @brief Method GetHashCode, addr 0x696864c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x694f8c4, size 0x18, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method IsEmpty, addr 0x6968514, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsEmpty, addr 0x694f78c, size 0x10, virtual false, abstract: false, final false
   inline bool IsEmpty();
 
-  /// @brief Method ToLower, addr 0x6968524, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ToLower, addr 0x694f79c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW ToLower();
 
-  /// @brief Method ToString, addr 0x695f528, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x69467a0, size 0x20, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x695fda8, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6947020, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor(::StringW text);
 
-  /// @brief Method get_length, addr 0x69684fc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_length, addr 0x694f774, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_length();
 
   /// @brief Convert to "::System::IComparable_1<::UnityEngine::InputSystem::Utilities::InternedString>"
@@ -71,31 +71,31 @@ public:
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::InputSystem::Utilities::InternedString>"
   constexpr ::System::IEquatable_1<::UnityEngine::InputSystem::Utilities::InternedString>* i___System__IEquatable_1___UnityEngine__InputSystem__Utilities__InternedString_();
 
-  /// @brief Method op_Equality, addr 0x69686b4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x694f92c, size 0x24, virtual false, abstract: false, final false
   static inline bool op_Equality(::StringW a, ::UnityEngine::InputSystem::Utilities::InternedString b);
 
-  /// @brief Method op_Equality, addr 0x6968664, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x694f8dc, size 0x28, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::InputSystem::Utilities::InternedString a, ::StringW b);
 
-  /// @brief Method op_Equality, addr 0x695f3f4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x694666c, size 0xc, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::InputSystem::Utilities::InternedString a, ::UnityEngine::InputSystem::Utilities::InternedString b);
 
-  /// @brief Method op_GreaterThan, addr 0x6968720, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThan, addr 0x694f998, size 0x28, virtual false, abstract: false, final false
   static inline bool op_GreaterThan(::UnityEngine::InputSystem::Utilities::InternedString left, ::UnityEngine::InputSystem::Utilities::InternedString right);
 
-  /// @brief Method op_Implicit, addr 0x6960130, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x69473a8, size 0x1c, virtual false, abstract: false, final false
   static inline ::StringW op_Implicit___StringW(::UnityEngine::InputSystem::Utilities::InternedString str);
 
-  /// @brief Method op_Inequality, addr 0x69686d8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x694f950, size 0x24, virtual false, abstract: false, final false
   static inline bool op_Inequality(::StringW a, ::UnityEngine::InputSystem::Utilities::InternedString b);
 
-  /// @brief Method op_Inequality, addr 0x696868c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x694f904, size 0x28, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::InputSystem::Utilities::InternedString a, ::StringW b);
 
-  /// @brief Method op_Inequality, addr 0x695fa78, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6946cf0, size 0xc, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::InputSystem::Utilities::InternedString a, ::UnityEngine::InputSystem::Utilities::InternedString b);
 
-  /// @brief Method op_LessThan, addr 0x69686fc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method op_LessThan, addr 0x694f974, size 0x24, virtual false, abstract: false, final false
   static inline bool op_LessThan(::UnityEngine::InputSystem::Utilities::InternedString left, ::UnityEngine::InputSystem::Utilities::InternedString right);
 
   // Ctor Parameters []
@@ -107,7 +107,7 @@ public:
   constexpr InternedString(::StringW m_StringOriginalCase, ::StringW m_StringLowerCase) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11137 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11135 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

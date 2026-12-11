@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Keyframe.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -39,52 +39,52 @@ public:
 
   __declspec(property(get = get_weightedMode, put = set_weightedMode)) ::UnityEngine::WeightedMode weightedMode;
 
-  /// @brief Method .ctor, addr 0x6ef58f0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6edcb68, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(float_t time, float_t value);
 
-  /// @brief Method .ctor, addr 0x6ef5900, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6edcb78, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(float_t time, float_t value, float_t inTangent, float_t outTangent);
 
-  /// @brief Method get_inTangent, addr 0x6ef5934, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_inTangent, addr 0x6edcbac, size 0x8, virtual false, abstract: false, final false
   inline float_t get_inTangent();
 
-  /// @brief Method get_inWeight, addr 0x6ef5954, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_inWeight, addr 0x6edcbcc, size 0x8, virtual false, abstract: false, final false
   inline float_t get_inWeight();
 
-  /// @brief Method get_outTangent, addr 0x6ef5944, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_outTangent, addr 0x6edcbbc, size 0x8, virtual false, abstract: false, final false
   inline float_t get_outTangent();
 
-  /// @brief Method get_outWeight, addr 0x6ef5964, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_outWeight, addr 0x6edcbdc, size 0x8, virtual false, abstract: false, final false
   inline float_t get_outWeight();
 
-  /// @brief Method get_time, addr 0x6ef5914, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_time, addr 0x6edcb8c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_time();
 
-  /// @brief Method get_value, addr 0x6ef5924, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x6edcb9c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_value();
 
-  /// @brief Method get_weightedMode, addr 0x6ef5974, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_weightedMode, addr 0x6edcbec, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::WeightedMode get_weightedMode();
 
-  /// @brief Method set_inTangent, addr 0x6ef593c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_inTangent, addr 0x6edcbb4, size 0x8, virtual false, abstract: false, final false
   inline void set_inTangent(float_t value);
 
-  /// @brief Method set_inWeight, addr 0x6ef595c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_inWeight, addr 0x6edcbd4, size 0x8, virtual false, abstract: false, final false
   inline void set_inWeight(float_t value);
 
-  /// @brief Method set_outTangent, addr 0x6ef594c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_outTangent, addr 0x6edcbc4, size 0x8, virtual false, abstract: false, final false
   inline void set_outTangent(float_t value);
 
-  /// @brief Method set_outWeight, addr 0x6ef596c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_outWeight, addr 0x6edcbe4, size 0x8, virtual false, abstract: false, final false
   inline void set_outWeight(float_t value);
 
-  /// @brief Method set_time, addr 0x6ef591c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_time, addr 0x6edcb94, size 0x8, virtual false, abstract: false, final false
   inline void set_time(float_t value);
 
-  /// @brief Method set_value, addr 0x6ef592c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_value, addr 0x6edcba4, size 0x8, virtual false, abstract: false, final false
   inline void set_value(float_t value);
 
-  /// @brief Method set_weightedMode, addr 0x6ef597c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_weightedMode, addr 0x6edcbf4, size 0x8, virtual false, abstract: false, final false
   inline void set_weightedMode(::UnityEngine::WeightedMode value);
 
   // Ctor Parameters []
@@ -98,7 +98,7 @@ public:
   constexpr Keyframe(float_t m_Time, float_t m_Value, float_t m_InTangent, float_t m_OutTangent, int32_t m_WeightedMode, float_t m_InWeight, float_t m_OutWeight) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9635 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9633 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1c };

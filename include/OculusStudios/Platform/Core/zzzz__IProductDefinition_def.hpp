@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/Platform/Core/IProductDefinition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(IProductDefinition)
 namespace AYellowpaper::SerializedCollections {
 template <typename TKey, typename TValue> class SerializedDictionary_2;
@@ -56,7 +56,7 @@ public:
   IProductDefinition(IProductDefinition const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23320 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23236 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

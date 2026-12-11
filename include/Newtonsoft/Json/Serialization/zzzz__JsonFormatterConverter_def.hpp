@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Serialization/JsonFormatterConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(JsonFormatterConverter)
@@ -63,10 +63,10 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::IFormatterConverter"
   constexpr operator ::System::Runtime::Serialization::IFormatterConverter*() noexcept;
 
-  /// @brief Method Convert, addr 0x6199be0, size 0x11c, virtual true, abstract: false, final true
+  /// @brief Method Convert, addr 0x6180e4c, size 0x11c, virtual true, abstract: false, final true
   inline ::System::Object* Convert(::System::Object* value, ::System::Type* type);
 
-  /// @brief Method Convert, addr 0x6199e20, size 0x118, virtual true, abstract: false, final true
+  /// @brief Method Convert, addr 0x618108c, size 0x118, virtual true, abstract: false, final true
   inline ::System::Object* Convert(::System::Object* value, ::System::TypeCode typeCode);
 
   /// @brief Method GetTokenValue, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -76,49 +76,49 @@ public:
                                                                                     ::Newtonsoft::Json::Serialization::JsonISerializableContract* contract,
                                                                                     /* [Nullable(2)] */ ::Newtonsoft::Json::Serialization::JsonProperty* member);
 
-  /// @brief Method ToBoolean, addr 0x6199f38, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToBoolean, addr 0x61811a4, size 0x5c, virtual true, abstract: false, final true
   inline bool ToBoolean(::System::Object* value);
 
-  /// @brief Method ToByte, addr 0x6199f94, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToByte, addr 0x6181200, size 0x5c, virtual true, abstract: false, final true
   inline uint8_t ToByte(::System::Object* value);
 
-  /// @brief Method ToChar, addr 0x6199ff0, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToChar, addr 0x618125c, size 0x5c, virtual true, abstract: false, final true
   inline char16_t ToChar(::System::Object* value);
 
-  /// @brief Method ToDateTime, addr 0x619a04c, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToDateTime, addr 0x61812b8, size 0x5c, virtual true, abstract: false, final true
   inline ::System::DateTime ToDateTime(::System::Object* value);
 
-  /// @brief Method ToDecimal, addr 0x619a0a8, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToDecimal, addr 0x6181314, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Decimal ToDecimal(::System::Object* value);
 
-  /// @brief Method ToDouble, addr 0x619a104, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToDouble, addr 0x6181370, size 0x5c, virtual true, abstract: false, final true
   inline double_t ToDouble(::System::Object* value);
 
-  /// @brief Method ToInt16, addr 0x619a160, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToInt16, addr 0x61813cc, size 0x5c, virtual true, abstract: false, final true
   inline int16_t ToInt16(::System::Object* value);
 
-  /// @brief Method ToInt32, addr 0x619a1bc, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToInt32, addr 0x6181428, size 0x5c, virtual true, abstract: false, final true
   inline int32_t ToInt32(::System::Object* value);
 
-  /// @brief Method ToInt64, addr 0x619a218, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToInt64, addr 0x6181484, size 0x5c, virtual true, abstract: false, final true
   inline int64_t ToInt64(::System::Object* value);
 
-  /// @brief Method ToSByte, addr 0x619a274, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToSByte, addr 0x61814e0, size 0x5c, virtual true, abstract: false, final true
   inline int8_t ToSByte(::System::Object* value);
 
-  /// @brief Method ToSingle, addr 0x619a2d0, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToSingle, addr 0x618153c, size 0x5c, virtual true, abstract: false, final true
   inline float_t ToSingle(::System::Object* value);
 
-  /// @brief Method ToString, addr 0x619a32c, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x6181598, size 0x5c, virtual true, abstract: false, final true
   inline ::StringW ToString(::System::Object* value);
 
-  /// @brief Method ToUInt16, addr 0x619a388, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToUInt16, addr 0x61815f4, size 0x5c, virtual true, abstract: false, final true
   inline uint16_t ToUInt16(::System::Object* value);
 
-  /// @brief Method ToUInt32, addr 0x619a3e4, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToUInt32, addr 0x6181650, size 0x5c, virtual true, abstract: false, final true
   inline uint32_t ToUInt32(::System::Object* value);
 
-  /// @brief Method ToUInt64, addr 0x619a440, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method ToUInt64, addr 0x61816ac, size 0x5c, virtual true, abstract: false, final true
   inline uint64_t ToUInt64(::System::Object* value);
 
   constexpr ::Newtonsoft::Json::Serialization::JsonISerializableContract* const& __cordl_internal_get__contract() const;
@@ -139,7 +139,7 @@ public:
 
   constexpr void __cordl_internal_set__reader(::Newtonsoft::Json::Serialization::JsonSerializerInternalReader* value);
 
-  /// @brief Method .ctor, addr 0x6199b48, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6180db4, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::Serialization::JsonSerializerInternalReader* reader, ::Newtonsoft::Json::Serialization::JsonISerializableContract* contract,
                     /* [Nullable(2)] */ ::Newtonsoft::Json::Serialization::JsonProperty* member);
 
@@ -161,7 +161,7 @@ public:
   JsonFormatterConverter(JsonFormatterConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13754 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13752 };
 
   /// @brief Field _reader, offset: 0x10, size: 0x8, def value: None
   ::Newtonsoft::Json::Serialization::JsonSerializerInternalReader* ____reader;

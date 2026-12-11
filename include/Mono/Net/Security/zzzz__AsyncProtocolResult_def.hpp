@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Mono/Net/Security/AsyncProtocolResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -50,18 +50,18 @@ public:
 
   constexpr void __cordl_internal_set__UserResult_k__BackingField(int32_t value);
 
-  /// @brief Method .ctor, addr 0x642fb38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6416db0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::ExceptionServices::ExceptionDispatchInfo* error);
 
-  /// @brief Method .ctor, addr 0x642fb30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6416da8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t result);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Error, addr 0x642fb28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Error, addr 0x6416da0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Runtime::ExceptionServices::ExceptionDispatchInfo* get_Error();
 
   /// [CompilerGenerated]
-  /// @brief Method get_UserResult, addr 0x642fb20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_UserResult, addr 0x6416d98, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_UserResult();
 
 protected:
@@ -79,7 +79,7 @@ public:
   AsyncProtocolResult(AsyncProtocolResult const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11950 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11948 };
 
   /// [CompilerGenerated]
   /// @brief Field <UserResult>k__BackingField, offset: 0x10, size: 0x4, def value: None

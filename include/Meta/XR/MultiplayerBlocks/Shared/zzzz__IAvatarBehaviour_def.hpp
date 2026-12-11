@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/MultiplayerBlocks/Shared/IAvatarBehaviour.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(IAvatarBehaviour)
 // Forward declare root types
@@ -43,7 +43,7 @@ public:
   IAvatarBehaviour(IAvatarBehaviour const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21699 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21613 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/Sig/PreferredAlgorithms.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__SignatureSubpacket_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PreferredAlgorithms)
 namespace Org::BouncyCastle::Bcpg {
@@ -24,20 +24,20 @@ namespace Org::BouncyCastle::Bcpg::Sig {
 class CORDL_TYPE PreferredAlgorithms : public ::Org::BouncyCastle::Bcpg::SignatureSubpacket {
 public:
   // Declarations
-  /// @brief Method GetPreferences, addr 0x3945438, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetPreferences, addr 0x392fc50, size 0xa0, virtual false, abstract: false, final false
   inline ::ArrayW<int32_t> GetPreferences();
 
-  /// @brief Method IntToByteArray, addr 0x3945348, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method IntToByteArray, addr 0x392fb60, size 0xa4, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> IntToByteArray(::ArrayW<int32_t> v);
 
   static inline ::Org::BouncyCastle::Bcpg::Sig::PreferredAlgorithms* New_ctor(::Org::BouncyCastle::Bcpg::SignatureSubpacketTag type, bool critical, bool isLongLength, ::ArrayW<uint8_t> data);
 
   static inline ::Org::BouncyCastle::Bcpg::Sig::PreferredAlgorithms* New_ctor(::Org::BouncyCastle::Bcpg::SignatureSubpacketTag type, bool critical, ::ArrayW<int32_t> preferences);
 
-  /// @brief Method .ctor, addr 0x39453ec, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x392fc04, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::SignatureSubpacketTag type, bool critical, bool isLongLength, ::ArrayW<uint8_t> data);
 
-  /// @brief Method .ctor, addr 0x3945400, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x392fc18, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::SignatureSubpacketTag type, bool critical, ::ArrayW<int32_t> preferences);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LevelParamsPanel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -70,19 +70,19 @@ public:
 
   constexpr void __cordl_internal_set__obstaclesCountText(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5d2b484, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d130a4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method set_bombsCount, addr 0x5d2b440, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_bombsCount, addr 0x5d13060, size 0x44, virtual false, abstract: false, final false
   inline void set_bombsCount(int32_t value);
 
-  /// @brief Method set_notesCount, addr 0x5d2b3b8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_notesCount, addr 0x5d12fd8, size 0x44, virtual false, abstract: false, final false
   inline void set_notesCount(int32_t value);
 
-  /// @brief Method set_notesPerSecond, addr 0x5d2b338, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method set_notesPerSecond, addr 0x5d12f58, size 0x80, virtual false, abstract: false, final false
   inline void set_notesPerSecond(float_t value);
 
-  /// @brief Method set_obstaclesCount, addr 0x5d2b3fc, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_obstaclesCount, addr 0x5d1301c, size 0x44, virtual false, abstract: false, final false
   inline void set_obstaclesCount(int32_t value);
 
 protected:

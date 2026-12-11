@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Tilemaps/Tilemap.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__GridLayout_def.hpp"
@@ -41,7 +41,7 @@ public:
   Tilemap(Tilemap const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24077 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23993 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -12,7 +12,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::GlobalNamespace::XRSystemStateEventsDebugger::*)()>(&::GlobalNamespace::XRSystemStateEventsDebugger::get_loggerPrefix)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x5ca9820;
+  constexpr static std::size_t addrs = 0x5c91440;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::XRSystemStateEventsDebugger*>(), { "get_loggerPrefix", {}, {} })));
@@ -24,7 +24,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::XRSystemStateEventsDebugger::*)()>(&::GlobalNamespace::XRSystemStateEventsDebugger::Initialize)> {
   constexpr static std::size_t size = 0x168;
-  constexpr static std::size_t addrs = 0x5ca9864;
+  constexpr static std::size_t addrs = 0x5c91484;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::XRSystemStateEventsDebugger*>(), { "Initialize", {}, {} })));
@@ -36,7 +36,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::XRSystemStateEventsDebugger::*)()>(&::GlobalNamespace::XRSystemStateEventsDebugger::Dispose)> {
   constexpr static std::size_t size = 0xf8;
-  constexpr static std::size_t addrs = 0x5ca99cc;
+  constexpr static std::size_t addrs = 0x5c915ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::XRSystemStateEventsDebugger*>(), { "Dispose", {}, {} })));
@@ -49,7 +49,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::XRSystemStateEventsDebugger::*)(::GlobalNamespace::XRSystemEventType)>(
     &::GlobalNamespace::XRSystemStateEventsDebugger::HandleSystemStateChange)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5ca9ac4;
+  constexpr static std::size_t addrs = 0x5c916e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::XRSystemStateEventsDebugger*>(),
@@ -62,7 +62,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::XRSystemStateEventsDebugger::*)()>(&::GlobalNamespace::XRSystemStateEventsDebugger::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5ca9ac8;
+  constexpr static std::size_t addrs = 0x5c916e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::XRSystemStateEventsDebugger*>(), { ".ctor", {}, {} })));

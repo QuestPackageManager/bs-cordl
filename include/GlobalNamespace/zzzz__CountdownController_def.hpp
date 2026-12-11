@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CountdownController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__CountdownElementController_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CountdownController)
 namespace GlobalNamespace {
@@ -62,21 +62,21 @@ public:
   /// @brief Field _timeProvider, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__timeProvider, put = __cordl_internal_set__timeProvider)) ::GlobalNamespace::ITimeProvider* _timeProvider;
 
-  /// @brief Method Awake, addr 0x5e6941c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e50688, size 0x18, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::CountdownController* New_ctor();
 
-  /// @brief Method StartCountdown, addr 0x5e6967c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method StartCountdown, addr 0x5e508e8, size 0xf0, virtual false, abstract: false, final false
   inline void StartCountdown(int64_t countdownEndTime);
 
-  /// @brief Method StopCountdown, addr 0x5e697f4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method StopCountdown, addr 0x5e50a60, size 0x74, virtual false, abstract: false, final false
   inline void StopCountdown();
 
-  /// @brief Method Update, addr 0x5e69434, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e506a0, size 0x1e8, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateCountdown, addr 0x5e69790, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method UpdateCountdown, addr 0x5e509fc, size 0x64, virtual false, abstract: false, final false
   inline void UpdateCountdown(int64_t countdownEndTime);
 
   constexpr ::UnityW<::UnityEngine::AudioSource> const& __cordl_internal_get__audioSource() const;
@@ -127,7 +127,7 @@ public:
 
   constexpr void __cordl_internal_set__timeProvider(::GlobalNamespace::ITimeProvider* value);
 
-  /// @brief Method .ctor, addr 0x5e69868, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e50ad4, size 0x80, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

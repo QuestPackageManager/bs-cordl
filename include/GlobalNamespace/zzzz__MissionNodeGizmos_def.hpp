@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MissionNodeGizmos.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -58,7 +58,7 @@ public:
 
   constexpr void __cordl_internal_set__missionProgressModel(::UnityW<::GlobalNamespace::CampaignProgressModel> value);
 
-  /// @brief Method .ctor, addr 0x5d9103c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d78678, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -76,7 +76,7 @@ public:
   MissionNodeGizmos(MissionNodeGizmos const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 6998 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 6996 };
 
   /// [SerializeField]
   /// @brief Field _missionNode, offset: 0x20, size: 0x8, def value: None

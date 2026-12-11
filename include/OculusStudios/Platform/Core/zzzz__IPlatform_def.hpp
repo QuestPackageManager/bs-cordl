@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/Platform/Core/IPlatform.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(IPlatform)
 namespace OculusStudios::Platform::Core {
@@ -67,6 +67,9 @@ public:
   /// @brief Method GetDestination, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::ValueTuple_2<::OculusStudios::Platform::Core::IRichPresenceDefinition*, ::StringW> GetDestination();
 
+  /// @brief Method Reset, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
+  inline void Reset();
+
   /// @brief Method SetRichPresenceStatus, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void SetRichPresenceStatus(::OculusStudios::Platform::Core::RichPresenceRuntimeInstance status);
 
@@ -104,7 +107,7 @@ public:
   IPlatform(IPlatform const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23318 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23234 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

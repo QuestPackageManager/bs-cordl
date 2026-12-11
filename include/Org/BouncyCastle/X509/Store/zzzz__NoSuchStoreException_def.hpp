@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/X509/Store/NoSuchStoreException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/X509/Store/zzzz__X509StoreException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NoSuchStoreException)
 namespace System {
 class Exception;
@@ -29,13 +29,13 @@ public:
 
   static inline ::Org::BouncyCastle::X509::Store::NoSuchStoreException* New_ctor(::StringW message, ::System::Exception* e);
 
-  /// @brief Method .ctor, addr 0x38f04c8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38dace0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x38f04cc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38dace4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x38f04d0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38dace8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* e);
 
 protected:

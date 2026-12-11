@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FloatFxTargetsBucket.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FloatFxGroupEffectTarget_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(FloatFxTargetsBucket)
 namespace GlobalNamespace {
 class FloatFxGroupEffectTarget;
@@ -37,10 +37,10 @@ public:
 
   constexpr void __cordl_internal_set__targets(::ArrayW<::UnityW<::GlobalNamespace::FloatFxGroupEffectTarget>> value);
 
-  /// @brief Method .ctor, addr 0x5deb474, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd25e4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_targets, addr 0x5deb46c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_targets, addr 0x5dd25dc, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::GlobalNamespace::FloatFxGroupEffectTarget>> get_targets();
 
 protected:

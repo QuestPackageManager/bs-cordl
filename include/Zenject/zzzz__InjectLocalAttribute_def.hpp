@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/InjectLocalAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__InjectAttributeBase_def.hpp"
@@ -22,7 +22,7 @@ public:
   // Declarations
   static inline ::Zenject::InjectLocalAttribute* New_ctor();
 
-  /// @brief Method .ctor, addr 0x731860c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72ff894, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -40,7 +40,7 @@ public:
   InjectLocalAttribute(InjectLocalAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23458 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23374 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

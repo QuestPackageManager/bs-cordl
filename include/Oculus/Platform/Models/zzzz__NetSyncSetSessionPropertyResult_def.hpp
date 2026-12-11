@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/Models/NetSyncSetSessionPropertyResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -36,7 +36,7 @@ public:
 
   constexpr void __cordl_internal_set_Session(::Oculus::Platform::Models::NetSyncSession* value);
 
-  /// @brief Method .ctor, addr 0x6247b00, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x622ed6c, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr o);
 
 protected:
@@ -54,7 +54,7 @@ public:
   NetSyncSetSessionPropertyResult(NetSyncSetSessionPropertyResult const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18647 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18645 };
 
   /// @brief Field Session, offset: 0x10, size: 0x8, def value: None
   ::Oculus::Platform::Models::NetSyncSession* ___Session;

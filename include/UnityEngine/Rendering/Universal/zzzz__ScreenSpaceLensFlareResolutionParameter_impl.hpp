@@ -10,7 +10,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::Universal::ScreenSpaceLensFlareResolutionParameter::*)(
     ::UnityEngine::Rendering::Universal::ScreenSpaceLensFlareResolution, bool)>(&::UnityEngine::Rendering::Universal::ScreenSpaceLensFlareResolutionParameter::_ctor)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x6cfc964;
+  constexpr static std::size_t addrs = 0x6ce3bdc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

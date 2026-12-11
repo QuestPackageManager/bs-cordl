@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrCreateSpatialDiscoverySnapshotCompletionEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrResult_def.hpp"
@@ -36,45 +36,45 @@ public:
 
   __declspec(property(get = get_type)) ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType type;
 
-  /// @brief Method .ctor, addr 0x6e80788, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e67a00, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::XR::OpenXR::NativeTypes::XrResult futureResult, uint64_t snapshot);
 
-  /// @brief Method .ctor, addr 0x6e807dc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e67a54, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(void* next, ::UnityEngine::XR::OpenXR::NativeTypes::XrResult futureResult, uint64_t snapshot);
 
-  /// @brief Method get_defaultValue, addr 0x6e7d8fc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_defaultValue, addr 0x6e64b74, size 0x1c, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::NativeTypes::XrCreateSpatialDiscoverySnapshotCompletionEXT get_defaultValue();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_futureResult, addr 0x6e807bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_futureResult, addr 0x6e67a34, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrResult get_futureResult();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_next, addr 0x6e807ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_next, addr 0x6e67a24, size 0x8, virtual false, abstract: false, final false
   inline void* get_next();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_snapshot, addr 0x6e807cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_snapshot, addr 0x6e67a44, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_snapshot();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_type, addr 0x6e807a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6e67a1c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType get_type();
 
   /// [CompilerGenerated]
-  /// @brief Method set_futureResult, addr 0x6e807c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_futureResult, addr 0x6e67a3c, size 0x8, virtual false, abstract: false, final false
   inline void set_futureResult(::UnityEngine::XR::OpenXR::NativeTypes::XrResult value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_next, addr 0x6e807b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_next, addr 0x6e67a2c, size 0x8, virtual false, abstract: false, final false
   inline void set_next(void* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_snapshot, addr 0x6e807d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_snapshot, addr 0x6e67a4c, size 0x8, virtual false, abstract: false, final false
   inline void set_snapshot(uint64_t value);
 
   // Ctor Parameters []
@@ -88,7 +88,7 @@ public:
                                                           ::UnityEngine::XR::OpenXR::NativeTypes::XrResult _futureResult_k__BackingField, uint64_t _snapshot_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17592 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17590 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "BGLib/Polyglot/LocalizationModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/Polyglot/zzzz__LocalizationLanguage_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(LocalizationModel)
 namespace BGLib::Polyglot {
@@ -98,61 +98,61 @@ public:
 
   __declspec(property(get = get_supportedLanguages)) ::System::Collections::Generic::IReadOnlyList_1<::BGLib::Polyglot::LocalizationLanguage>* supportedLanguages;
 
-  /// @brief Method AddLocalizedString, addr 0x35d0cf8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method AddLocalizedString, addr 0x35bb510, size 0x7c, virtual false, abstract: false, final false
   inline void AddLocalizedString(::StringW key, ::System::Collections::Generic::List_1<::StringW>* values);
 
-  /// @brief Method AddOnLocalizeEvent, addr 0x35cb8bc, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method AddOnLocalizeEvent, addr 0x35b60d4, size 0x1b8, virtual false, abstract: false, final false
   inline void AddOnLocalizeEvent(::BGLib::Polyglot::ILocalize* localize);
 
-  /// @brief Method ApplyLocalizationContent, addr 0x35d0cd0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method ApplyLocalizationContent, addr 0x35bb4e8, size 0x28, virtual false, abstract: false, final false
   inline void ApplyLocalizationContent(::UnityEngine::TextAsset* asset);
 
-  /// @brief Method Get, addr 0x35cc65c, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x35b6e74, size 0xe4, virtual false, abstract: false, final false
   inline ::StringW Get(::StringW key);
 
-  /// @brief Method GetCultureInfo, addr 0x35cf9b0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method GetCultureInfo, addr 0x35ba1c8, size 0xc0, virtual false, abstract: false, final false
   inline ::System::Globalization::CultureInfo* GetCultureInfo(::BGLib::Polyglot::LocalizationLanguage language);
 
-  /// @brief Method GetFormatOrKey, addr 0x35d0564, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetFormatOrKey, addr 0x35bad7c, size 0x5c, virtual false, abstract: false, final false
   inline ::StringW GetFormatOrKey(::StringW key, /* [ParamArray] */ ::ArrayW<::System::Object*> arguments);
 
-  /// @brief Method GetKeys, addr 0x35d0c5c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GetKeys, addr 0x35bb474, size 0x74, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::StringW>* GetKeys();
 
-  /// @brief Method GetLanguages, addr 0x35d0488, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetLanguages, addr 0x35baca0, size 0xb0, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::StringW>* GetLanguages(::StringW key);
 
-  /// @brief Method GetLanguages, addr 0x35cfa88, size 0x4d0, virtual false, abstract: false, final false
+  /// @brief Method GetLanguages, addr 0x35ba2a0, size 0x4d0, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::StringW>* GetLanguages(::StringW key, ::System::Collections::Generic::IReadOnlyList_1<::BGLib::Polyglot::LocalizationLanguage>* languages);
 
-  /// @brief Method GetLanguagesContains, addr 0x35d0950, size 0x30c, virtual false, abstract: false, final false
+  /// @brief Method GetLanguagesContains, addr 0x35bb168, size 0x30c, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Collections::Generic::List_1<::StringW>*>* GetLanguagesContains(::StringW key);
 
-  /// @brief Method GetLanguagesStartsWith, addr 0x35d064c, size 0x304, virtual false, abstract: false, final false
+  /// @brief Method GetLanguagesStartsWith, addr 0x35bae64, size 0x304, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Collections::Generic::List_1<::StringW>*>* GetLanguagesStartsWith(::StringW key);
 
-  /// @brief Method GetOrKey, addr 0x35d0460, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetOrKey, addr 0x35bac78, size 0x28, virtual false, abstract: false, final false
   inline ::StringW GetOrKey(::StringW key);
 
-  /// @brief Method IsValueValid, addr 0x35d0538, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method IsValueValid, addr 0x35bad50, size 0x2c, virtual false, abstract: false, final false
   static inline bool IsValueValid(::StringW currentString);
 
-  /// @brief Method KeyExist, addr 0x35d05c0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method KeyExist, addr 0x35badd8, size 0x18, virtual false, abstract: false, final false
   inline bool KeyExist(::StringW key);
 
-  /// @brief Method KeyExist, addr 0x35d05d8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method KeyExist, addr 0x35badf0, size 0x74, virtual false, abstract: false, final false
   inline bool KeyExist(::StringW key, ::BGLib::Polyglot::LocalizationLanguage language);
 
   static inline ::BGLib::Polyglot::LocalizationModel* New_ctor(::BGLib::Polyglot::Localization* localization, ::BGLib::Polyglot::LocalizationLanguage language,
                                                                ::System::Collections::Generic::List_1<::BGLib::Polyglot::LocalizationAsset*>* inputFiles);
 
-  /// @brief Method RemoveOnLocalizeEvent, addr 0x35d037c, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method RemoveOnLocalizeEvent, addr 0x35bab94, size 0xe4, virtual false, abstract: false, final false
   inline void RemoveOnLocalizeEvent(::BGLib::Polyglot::ILocalize* localize);
 
-  /// @brief Method SelectLanguage, addr 0x35d0298, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method SelectLanguage, addr 0x35baab0, size 0xe4, virtual false, abstract: false, final false
   inline void SelectLanguage(int32_t selected);
 
-  /// @brief Method TryGet, addr 0x35cbeb8, size 0x2c8, virtual false, abstract: false, final false
+  /// @brief Method TryGet, addr 0x35b66d0, size 0x2c8, virtual false, abstract: false, final false
   inline bool TryGet(::StringW key, ::BGLib::Polyglot::LocalizationLanguage language, ::by_ref<::StringW> value);
 
   constexpr ::System::Collections::Generic::List_1<::StringW>* const& __cordl_internal_get__emptyList() const;
@@ -191,49 +191,49 @@ public:
 
   constexpr void __cordl_internal_set__selectedCulture(::System::Globalization::CultureInfo* value);
 
-  /// @brief Method .ctor, addr 0x35d0134, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35ba94c, size 0x164, virtual false, abstract: false, final false
   inline void _ctor(::BGLib::Polyglot::Localization* localization, ::BGLib::Polyglot::LocalizationLanguage language,
                     ::System::Collections::Generic::List_1<::BGLib::Polyglot::LocalizationAsset*>* inputFiles);
 
   /// [CompilerGenerated]
-  /// @brief Method add__onChangeLanguage, addr 0x35cffb4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add__onChangeLanguage, addr 0x35ba7cc, size 0xc0, virtual false, abstract: false, final false
   inline void add__onChangeLanguage(/* [Nullable(new[] { 2, 1 })] */ ::System::Action_1<::BGLib::Polyglot::LocalizationModel*>* value);
 
-  /// @brief Method get_SelectedCultureInfo, addr 0x35cf7d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SelectedCultureInfo, addr 0x35b9fe8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Globalization::CultureInfo* get_SelectedCultureInfo();
 
-  /// @brief Method get_SelectedLanguage, addr 0x35cbea0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_SelectedLanguage, addr 0x35b66b8, size 0x18, virtual false, abstract: false, final false
   inline ::BGLib::Polyglot::LocalizationLanguage get_SelectedLanguage();
 
-  /// @brief Method get_englishLanguageNames, addr 0x35cba74, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_englishLanguageNames, addr 0x35b628c, size 0x5c, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::StringW>* get_englishLanguageNames();
 
-  /// @brief Method get_fallbackLanguage, addr 0x35cf7a0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_fallbackLanguage, addr 0x35b9fb8, size 0x18, virtual false, abstract: false, final false
   inline ::BGLib::Polyglot::LocalizationLanguage get_fallbackLanguage();
 
-  /// @brief Method get_inputFiles, addr 0x35cf7c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_inputFiles, addr 0x35b9fe0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::BGLib::Polyglot::LocalizationAsset*>* get_inputFiles();
 
-  /// @brief Method get_localizedLanguageNames, addr 0x35cff58, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_localizedLanguageNames, addr 0x35ba770, size 0x5c, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::StringW>* get_localizedLanguageNames();
 
-  /// @brief Method get_selectedLanguageDirection, addr 0x35cc180, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_selectedLanguageDirection, addr 0x35b6998, size 0x24, virtual false, abstract: false, final false
   inline ::BGLib::Polyglot::LanguageDirection get_selectedLanguageDirection();
 
-  /// @brief Method get_selectedLanguageIndex, addr 0x35cbad0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_selectedLanguageIndex, addr 0x35b62e8, size 0x14, virtual false, abstract: false, final false
   inline int32_t get_selectedLanguageIndex();
 
-  /// @brief Method get_supportedLanguages, addr 0x35cfa70, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_supportedLanguages, addr 0x35ba288, size 0x18, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::BGLib::Polyglot::LocalizationLanguage>* get_supportedLanguages();
 
   /// [CompilerGenerated]
-  /// @brief Method remove__onChangeLanguage, addr 0x35d0074, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove__onChangeLanguage, addr 0x35ba88c, size 0xc0, virtual false, abstract: false, final false
   inline void remove__onChangeLanguage(/* [Nullable(new[] { 2, 1 })] */ ::System::Action_1<::BGLib::Polyglot::LocalizationModel*>* value);
 
-  /// @brief Method set_SelectedCultureInfo, addr 0x35cf7d8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_SelectedCultureInfo, addr 0x35b9ff0, size 0x90, virtual false, abstract: false, final false
   inline void set_SelectedCultureInfo(::System::Globalization::CultureInfo* value);
 
-  /// @brief Method set_SelectedLanguage, addr 0x35cf868, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method set_SelectedLanguage, addr 0x35ba080, size 0x148, virtual false, abstract: false, final false
   inline void set_SelectedLanguage(::BGLib::Polyglot::LocalizationLanguage value);
 
 protected:
@@ -251,7 +251,7 @@ public:
   LocalizationModel(LocalizationModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23138 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23054 };
 
   /// @brief Field kDefaultLanguage value: I32(0)
   static ::BGLib::Polyglot::LocalizationLanguage const kDefaultLanguage;

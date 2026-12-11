@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Converters/XDeclarationWrapper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Converters/zzzz__XObjectWrapper_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XDeclarationWrapper)
 namespace Newtonsoft::Json::Converters {
 class IXmlDeclaration;
@@ -65,24 +65,24 @@ public:
   constexpr void __cordl_internal_set__Declaration_k__BackingField(::System::Xml::Linq::XDeclaration* value);
 
   /// [NullableContext(1)]
-  /// @brief Method .ctor, addr 0x61f6b8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61dddf8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Linq::XDeclaration* declaration);
 
   /// [NullableContext(1)]
   /// [CompilerGenerated]
-  /// @brief Method get_Declaration, addr 0x61f6b84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Declaration, addr 0x61dddf0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Linq::XDeclaration* get_Declaration();
 
-  /// @brief Method get_Encoding, addr 0x61f6bbc, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method get_Encoding, addr 0x61dde28, size 0x18, virtual true, abstract: false, final true
   inline ::StringW get_Encoding();
 
-  /// @brief Method get_NodeType, addr 0x61f6b9c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NodeType, addr 0x61dde08, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNodeType get_NodeType();
 
-  /// @brief Method get_Standalone, addr 0x61f6bec, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method get_Standalone, addr 0x61dde58, size 0x18, virtual true, abstract: false, final true
   inline ::StringW get_Standalone();
 
-  /// @brief Method get_Version, addr 0x61f6ba4, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method get_Version, addr 0x61dde10, size 0x18, virtual true, abstract: false, final true
   inline ::StringW get_Version();
 
   /// @brief Convert to "::Newtonsoft::Json::Converters::IXmlDeclaration"
@@ -91,10 +91,10 @@ public:
   /// @brief Convert to "::Newtonsoft::Json::Converters::IXmlNode"
   constexpr ::Newtonsoft::Json::Converters::IXmlNode* i___Newtonsoft__Json__Converters__IXmlNode() noexcept;
 
-  /// @brief Method set_Encoding, addr 0x61f6bd4, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method set_Encoding, addr 0x61dde40, size 0x18, virtual true, abstract: false, final true
   inline void set_Encoding(::StringW value);
 
-  /// @brief Method set_Standalone, addr 0x61f6c04, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method set_Standalone, addr 0x61dde70, size 0x18, virtual true, abstract: false, final true
   inline void set_Standalone(::StringW value);
 
 protected:
@@ -112,7 +112,7 @@ public:
   XDeclarationWrapper(XDeclarationWrapper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13925 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13923 };
 
   /// [Nullable(1)]
   /// [CompilerGenerated]

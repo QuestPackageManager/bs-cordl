@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/PanelTextSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/TextCore/Text/zzzz__TextSettings_def.hpp"
@@ -23,17 +23,17 @@ public:
   /// @brief Field s_DefaultPanelTextSettings, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_DefaultPanelTextSettings, put = setStaticF_s_DefaultPanelTextSettings)) ::UnityW<::UnityEngine::UIElements::PanelTextSettings> s_DefaultPanelTextSettings;
 
-  /// @brief Method InitializeDefaultPanelTextSettingsIfNull, addr 0x7163888, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method InitializeDefaultPanelTextSettingsIfNull, addr 0x714ab0c, size 0xb4, virtual false, abstract: false, final false
   static inline void InitializeDefaultPanelTextSettingsIfNull();
 
   static inline ::UnityEngine::UIElements::PanelTextSettings* New_ctor();
 
-  /// @brief Method .ctor, addr 0x716393c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x714abc0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityW<::UnityEngine::UIElements::PanelTextSettings> getStaticF_s_DefaultPanelTextSettings();
 
-  /// @brief Method get_defaultPanelTextSettings, addr 0x7163838, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_defaultPanelTextSettings, addr 0x714aabc, size 0x50, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::UIElements::PanelTextSettings> get_defaultPanelTextSettings();
 
   static inline void setStaticF_s_DefaultPanelTextSettings(::UnityW<::UnityEngine::UIElements::PanelTextSettings> value);

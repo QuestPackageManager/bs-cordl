@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVREyeGaze.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRPermissionsRequester_def.hpp"
 #include "GlobalNamespace/zzzz__OVRPlugin_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -83,7 +83,7 @@ public:
   static ::GlobalNamespace::OVREyeGaze_EyeId const Right;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7178 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7176 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -142,7 +142,7 @@ public:
   static ::GlobalNamespace::OVREyeGaze_EyeTrackingMode const WorldSpace;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7179 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7177 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -211,36 +211,36 @@ public:
   /// @brief Field _viewTransform, offset 0x60, size 0x8
   __declspec(property(get = __cordl_internal_get__viewTransform, put = __cordl_internal_set__viewTransform)) ::UnityW<::UnityEngine::Transform> _viewTransform;
 
-  /// @brief Method Awake, addr 0x624eb4c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x6235db8, size 0x7c, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method CalculateEyeRotation, addr 0x624f2cc, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method CalculateEyeRotation, addr 0x6236538, size 0x1ec, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion CalculateEyeRotation(::UnityEngine::Quaternion eyeRotation);
 
   static inline ::GlobalNamespace::OVREyeGaze* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x624f0e0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x623634c, size 0xc, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnDisable, addr 0x624f050, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x62362bc, size 0x90, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x624ee90, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x62360fc, size 0x7c, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnPermissionGranted, addr 0x624eff4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method OnPermissionGranted, addr 0x6236260, size 0x5c, virtual false, abstract: false, final false
   inline void OnPermissionGranted(::StringW permissionId);
 
-  /// @brief Method PrepareHeadDirection, addr 0x624ebcc, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method PrepareHeadDirection, addr 0x6235e38, size 0x2c4, virtual false, abstract: false, final false
   inline void PrepareHeadDirection();
 
-  /// @brief Method Start, addr 0x624ebc8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x6235e34, size 0x4, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method StartEyeTracking, addr 0x624ef0c, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method StartEyeTracking, addr 0x6236178, size 0xe8, virtual false, abstract: false, final false
   inline bool StartEyeTracking();
 
-  /// @brief Method Update, addr 0x624f0ec, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6236358, size 0x1e0, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr bool const& __cordl_internal_get_ApplyPosition() const;
@@ -309,22 +309,22 @@ public:
 
   constexpr void __cordl_internal_set__viewTransform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x624f4b8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6236724, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__trackingInstanceCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Confidence, addr 0x624eb3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Confidence, addr 0x6235da8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_Confidence();
 
-  /// @brief Method get_EyeTrackingEnabled, addr 0x624eae8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_EyeTrackingEnabled, addr 0x6235d54, size 0x54, virtual false, abstract: false, final false
   inline bool get_EyeTrackingEnabled();
 
   static inline void setStaticF__trackingInstanceCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Confidence, addr 0x624eb44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Confidence, addr 0x6235db0, size 0x8, virtual false, abstract: false, final false
   inline void set_Confidence(float_t value);
 
 protected:
@@ -345,7 +345,7 @@ public:
   static ::GlobalNamespace::OVRPermissionsRequester_Permission const EyeTrackingPermission;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7180 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7178 };
 
   /// @brief Field Eye, offset: 0x20, size: 0x4, def value: None
   ::GlobalNamespace::OVREyeGaze_EyeId ___Eye;

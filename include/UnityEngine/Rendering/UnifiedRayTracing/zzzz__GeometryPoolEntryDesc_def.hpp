@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UnifiedRayTracing/GeometryPoolEntryDesc.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/UnifiedRayTracing/zzzz__GeometryPoolSubmeshData_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(GeometryPoolEntryDesc)
 namespace UnityEngine::Rendering::UnifiedRayTracing {
@@ -36,7 +36,7 @@ public:
   constexpr GeometryPoolEntryDesc(::UnityW<::UnityEngine::Mesh> mesh, ::ArrayW<::UnityEngine::Rendering::UnifiedRayTracing::GeometryPoolSubmeshData> submeshData) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20521 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20519 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

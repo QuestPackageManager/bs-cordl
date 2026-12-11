@@ -14,7 +14,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::SilhouettePlaneCache_Slot::*)(int32_t, int32_t, int32_t)>(
     &::UnityEngine::Rendering::SilhouettePlaneCache_Slot::_ctor)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6ca7404;
+  constexpr static std::size_t addrs = 0x6c8e67c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::SilhouettePlaneCache_Slot>(),
@@ -43,7 +43,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::SilhouettePlaneCache::*)()>(&::UnityEngine::Rendering::SilhouettePlaneCache::Init)> {
   constexpr static std::size_t size = 0x114;
-  constexpr static std::size_t addrs = 0x6ca6dec;
+  constexpr static std::size_t addrs = 0x6c8e064;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::SilhouettePlaneCache>(), { "Init", {}, {} })));
@@ -55,7 +55,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::SilhouettePlaneCache::*)()>(&::UnityEngine::Rendering::SilhouettePlaneCache::Dispose)> {
   constexpr static std::size_t size = 0xb8;
-  constexpr static std::size_t addrs = 0x6ca6f00;
+  constexpr static std::size_t addrs = 0x6c8e178;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::SilhouettePlaneCache>(), { "Dispose", {}, {} })));
@@ -68,7 +68,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::SilhouettePlaneCache::*)(int32_t, ::Unity::Collections::NativeArray_1<::UnityEngine::Plane>, int32_t)>(
     &::UnityEngine::Rendering::SilhouettePlaneCache::Update)> {
   constexpr static std::size_t size = 0x44c;
-  constexpr static std::size_t addrs = 0x6ca6fb8;
+  constexpr static std::size_t addrs = 0x6c8e230;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -83,7 +83,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::SilhouettePlaneCache::*)(int32_t, int32_t)>(&::UnityEngine::Rendering::SilhouettePlaneCache::FreeUnusedSlots)> {
   constexpr static std::size_t size = 0x1a0;
-  constexpr static std::size_t addrs = 0x6ca7418;
+  constexpr static std::size_t addrs = 0x6c8e690;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -98,7 +98,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::Collections::NativeArray_1<::UnityEngine::Plane> (::UnityEngine::Rendering::SilhouettePlaneCache::*)(int32_t)>(
     &::UnityEngine::Rendering::SilhouettePlaneCache::GetSubArray)> {
   constexpr static std::size_t size = 0x11c;
-  constexpr static std::size_t addrs = 0x6ca75b8;
+  constexpr static std::size_t addrs = 0x6c8e830;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

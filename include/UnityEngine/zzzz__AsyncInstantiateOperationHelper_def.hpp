@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AsyncInstantiateOperationHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AsyncInstantiateOperationHelper)
 namespace UnityEngine {
@@ -29,7 +29,7 @@ class CORDL_TYPE AsyncInstantiateOperationHelper : public ::System::Object {
 public:
   // Declarations
   /// [RequiredByNativeCode]
-  /// @brief Method CreateAsyncInstantiateOperationResultArray, addr 0x6f71ff0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method CreateAsyncInstantiateOperationResultArray, addr 0x6f59268, size 0x18, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityW<::UnityEngine::Object>> CreateAsyncInstantiateOperationResultArray(::UnityEngine::AsyncInstantiateOperation* op, int32_t size);
 
 protected:
@@ -47,7 +47,7 @@ public:
   AsyncInstantiateOperationHelper(AsyncInstantiateOperationHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9891 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9889 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

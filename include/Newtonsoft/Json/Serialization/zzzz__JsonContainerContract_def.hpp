@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Serialization/JsonContainerContract.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Serialization/zzzz__JsonContract_def.hpp"
@@ -118,48 +118,48 @@ public:
   constexpr void __cordl_internal_set__itemContract(::Newtonsoft::Json::Serialization::JsonContract* value);
 
   /// [NullableContext(1)]
-  /// @brief Method .ctor, addr 0x6197944, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x617ebb0, size 0xf4, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* underlyingType);
 
-  /// @brief Method get_FinalItemContract, addr 0x6198288, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FinalItemContract, addr 0x617f4f4, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Serialization::JsonContract* get_FinalItemContract();
 
-  /// @brief Method get_ItemContract, addr 0x6198238, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ItemContract, addr 0x617f4a4, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Serialization::JsonContract* get_ItemContract();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ItemConverter, addr 0x6198290, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ItemConverter, addr 0x617f4fc, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::JsonConverter* get_ItemConverter();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ItemIsReference, addr 0x61982a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ItemIsReference, addr 0x617f50c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<bool> get_ItemIsReference();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ItemReferenceLoopHandling, addr 0x61982b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ItemReferenceLoopHandling, addr 0x617f51c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::Newtonsoft::Json::ReferenceLoopHandling> get_ItemReferenceLoopHandling();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ItemTypeNameHandling, addr 0x61982c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ItemTypeNameHandling, addr 0x617f52c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::Newtonsoft::Json::TypeNameHandling> get_ItemTypeNameHandling();
 
-  /// @brief Method set_ItemContract, addr 0x6198240, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method set_ItemContract, addr 0x617f4ac, size 0x48, virtual false, abstract: false, final false
   inline void set_ItemContract(::Newtonsoft::Json::Serialization::JsonContract* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ItemConverter, addr 0x6198298, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ItemConverter, addr 0x617f504, size 0x8, virtual false, abstract: false, final false
   inline void set_ItemConverter(::Newtonsoft::Json::JsonConverter* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ItemIsReference, addr 0x61982a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ItemIsReference, addr 0x617f514, size 0x8, virtual false, abstract: false, final false
   inline void set_ItemIsReference(::System::Nullable_1<bool> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ItemReferenceLoopHandling, addr 0x61982b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ItemReferenceLoopHandling, addr 0x617f524, size 0x8, virtual false, abstract: false, final false
   inline void set_ItemReferenceLoopHandling(::System::Nullable_1<::Newtonsoft::Json::ReferenceLoopHandling> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ItemTypeNameHandling, addr 0x61982c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ItemTypeNameHandling, addr 0x617f534, size 0x8, virtual false, abstract: false, final false
   inline void set_ItemTypeNameHandling(::System::Nullable_1<::Newtonsoft::Json::TypeNameHandling> value);
 
 protected:
@@ -177,7 +177,7 @@ public:
   JsonContainerContract(JsonContainerContract const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13743 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13741 };
 
   /// @brief Field _itemContract, offset: 0x90, size: 0x8, def value: None
   ::Newtonsoft::Json::Serialization::JsonContract* ____itemContract;

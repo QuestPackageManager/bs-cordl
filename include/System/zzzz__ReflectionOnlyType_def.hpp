@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/ReflectionOnlyType.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__RuntimeType_def.hpp"
@@ -26,10 +26,10 @@ public:
 
   static inline ::System::ReflectionOnlyType* New_ctor();
 
-  /// @brief Method .ctor, addr 0x60e0680, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60c78ec, size 0x54, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_TypeHandle, addr 0x60e06d4, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method get_TypeHandle, addr 0x60c7940, size 0x50, virtual true, abstract: false, final false
   inline ::System::RuntimeTypeHandle get_TypeHandle();
 
 protected:

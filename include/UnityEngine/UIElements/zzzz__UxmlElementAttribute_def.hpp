@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UxmlElementAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
 #include "System/zzzz__Type_def.hpp"
 #include "UnityEngine/UIElements/zzzz__LibraryVisibility_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UxmlElementAttribute)
 namespace System {
 class Type;
@@ -58,10 +58,10 @@ public:
 
   constexpr void __cordl_internal_set_visibility(::UnityEngine::UIElements::LibraryVisibility value);
 
-  /// @brief Method .ctor, addr 0x7184884, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x716bb08, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::StringW uxmlName);
 
-  /// @brief Method .ctor, addr 0x7184894, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x716bb18, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::StringW uxmlName, /* [ParamArray] */ ::ArrayW<::System::Type*> supportedTypes);
 
 protected:

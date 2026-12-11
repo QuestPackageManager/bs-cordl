@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Http/HttpClient.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/Http/zzzz__HttpCompletionOption_def.hpp"
@@ -10,7 +10,7 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__ConfiguredTaskAwaitable_def.hpp"
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
 #include "System/zzzz__TimeSpan_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(HttpClient)
@@ -85,11 +85,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x6535a94, size 0x6d0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x651cd0c, size 0x6d0, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x6536164, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x651d3dc, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -115,7 +115,7 @@ public:
                                               ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20988 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20986 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x70 };
@@ -187,11 +187,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x65361e4, size 0x588, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x651d45c, size 0x588, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x65368ec, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x651db64, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -213,7 +213,7 @@ public:
                                              ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_1_ConfiguredTaskAwaiter<::StringW> __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20989 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20987 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x58 };
@@ -297,14 +297,14 @@ public:
   /// @brief Field timeout, offset 0x48, size 0x8
   __declspec(property(get = __cordl_internal_get_timeout, put = __cordl_internal_set_timeout)) ::System::TimeSpan timeout;
 
-  /// @brief Method Dispose, addr 0x6534f8c, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x651c204, size 0x80, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method GetAsync, addr 0x6535044, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method GetAsync, addr 0x651c2bc, size 0xf4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::System::Net::Http::HttpResponseMessage*>* GetAsync(::System::Uri* requestUri, ::System::Net::Http::HttpCompletionOption completionOption);
 
   /// [AsyncStateMachine(typeof(System.Net.Http.HttpClient::<GetStringAsync>d__53))]
-  /// @brief Method GetStringAsync, addr 0x65358e4, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method GetStringAsync, addr 0x651cb5c, size 0xf4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::StringW>* GetStringAsync(::System::Uri* requestUri);
 
   static inline ::System::Net::Http::HttpClient* New_ctor();
@@ -313,24 +313,24 @@ public:
 
   static inline ::System::Net::Http::HttpClient* New_ctor(::System::Net::Http::HttpMessageHandler* handler, bool disposeHandler);
 
-  /// @brief Method PostAsync, addr 0x65351d4, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method PostAsync, addr 0x651c44c, size 0x10c, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::System::Net::Http::HttpResponseMessage*>* PostAsync(::System::Uri* requestUri, ::System::Net::Http::HttpContent* content,
                                                                                                   ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method SendAsync, addr 0x6535538, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method SendAsync, addr 0x651c7b0, size 0xc, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::System::Net::Http::HttpResponseMessage*>* SendAsync(::System::Net::Http::HttpRequestMessage* request,
                                                                                                   ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method SendAsync, addr 0x6535160, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method SendAsync, addr 0x651c3d8, size 0x74, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::System::Net::Http::HttpResponseMessage*>* SendAsync(::System::Net::Http::HttpRequestMessage* request,
                                                                                                   ::System::Net::Http::HttpCompletionOption completionOption);
 
-  /// @brief Method SendAsync, addr 0x65352e0, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method SendAsync, addr 0x651c558, size 0x258, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::System::Net::Http::HttpResponseMessage*>*
   SendAsync(::System::Net::Http::HttpRequestMessage* request, ::System::Net::Http::HttpCompletionOption completionOption, ::System::Threading::CancellationToken cancellationToken);
 
   /// [AsyncStateMachine(typeof(System.Net.Http.HttpClient::<SendAsyncWorker>d__47))]
-  /// @brief Method SendAsyncWorker, addr 0x65357d8, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method SendAsyncWorker, addr 0x651ca50, size 0x10c, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::System::Net::Http::HttpResponseMessage*>*
   SendAsyncWorker(::System::Net::Http::HttpRequestMessage* request, ::System::Net::Http::HttpCompletionOption completionOption, ::System::Threading::CancellationToken cancellationToken);
 
@@ -372,30 +372,30 @@ public:
 
   /// [DebuggerHidden]
   /// [CompilerGenerated]
-  /// @brief Method <>n__0, addr 0x6535a5c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <>n__0, addr 0x651ccd4, size 0x1c, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::System::Net::Http::HttpResponseMessage*>* __n__0(::System::Net::Http::HttpRequestMessage* request,
                                                                                                ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method .ctor, addr 0x6534bd4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x651be4c, size 0x70, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6534d0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x651bf84, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::Http::HttpMessageHandler* handler);
 
-  /// @brief Method .ctor, addr 0x6534c44, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x651bebc, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::Http::HttpMessageHandler* handler, bool disposeHandler);
 
   static inline ::System::TimeSpan getStaticF_TimeoutDefault();
 
-  /// @brief Method get_DefaultRequestHeaders, addr 0x6534d74, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultRequestHeaders, addr 0x651bfec, size 0x64, virtual false, abstract: false, final false
   inline ::System::Net::Http::Headers::HttpRequestHeaders* get_DefaultRequestHeaders();
 
-  /// @brief Method get_MaxResponseContentBufferSize, addr 0x6534e3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MaxResponseContentBufferSize, addr 0x651c0b4, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_MaxResponseContentBufferSize();
 
   static inline void setStaticF_TimeoutDefault(::System::TimeSpan value);
 
-  /// @brief Method set_Timeout, addr 0x6534e44, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method set_Timeout, addr 0x651c0bc, size 0x148, virtual false, abstract: false, final false
   inline void set_Timeout(::System::TimeSpan value);
 
 protected:
@@ -413,7 +413,7 @@ public:
   HttpClient(HttpClient const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20990 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20988 };
 
   /// @brief Field base_address, offset: 0x20, size: 0x8, def value: None
   ::System::Uri* ___base_address;

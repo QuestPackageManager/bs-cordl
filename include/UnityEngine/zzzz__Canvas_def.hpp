@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Canvas.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
 #include "UnityEngine/zzzz__Behaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Canvas)
@@ -67,12 +67,12 @@ namespace UnityEngine {
 class CORDL_TYPE Canvas_WillRenderCanvases : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x72c3ad8, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x72aad5c, size 0x14, virtual true, abstract: false, final false
   inline void Invoke();
 
   static inline ::UnityEngine::Canvas_WillRenderCanvases* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x72c3a70, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72aacf4, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -90,7 +90,7 @@ public:
   Canvas_WillRenderCanvases(Canvas_WillRenderCanvases const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22769 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22685 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -181,72 +181,72 @@ public:
   __declspec(property(get = get_worldCamera, put = set_worldCamera)) ::UnityW<::UnityEngine::Camera> worldCamera;
 
   /// [RequiredByNativeCode]
-  /// @brief Method BeginRenderExtraOverlays, addr 0x72c3908, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method BeginRenderExtraOverlays, addr 0x72aab8c, size 0x70, virtual false, abstract: false, final false
   static inline void BeginRenderExtraOverlays(int32_t displayIndex);
 
   /// [RequiredByNativeCode]
-  /// @brief Method EndRenderExtraOverlays, addr 0x72c39fc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method EndRenderExtraOverlays, addr 0x72aac80, size 0x70, virtual false, abstract: false, final false
   static inline void EndRenderExtraOverlays(int32_t displayIndex);
 
-  /// @brief Method ForceUpdateCanvases, addr 0x72c3828, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ForceUpdateCanvases, addr 0x72aaaac, size 0x10, virtual false, abstract: false, final false
   static inline void ForceUpdateCanvases();
 
   /// [FreeFunction("UI::GetDefaultUIMaterial")]
-  /// @brief Method GetDefaultCanvasMaterial, addr 0x72c34dc, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultCanvasMaterial, addr 0x72aa760, size 0x114, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> GetDefaultCanvasMaterial();
 
-  /// @brief Method GetDefaultCanvasMaterial_Injected, addr 0x72c35f0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultCanvasMaterial_Injected, addr 0x72aa874, size 0x28, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetDefaultCanvasMaterial_Injected();
 
   /// [FreeFunction("UI::GetDefaultUIMaterial")]
   /// [Obsolete("Shared default material now used for text and general UI elements, call Canvas.GetDefaultCanvasMaterial()", false)]
-  /// @brief Method GetDefaultCanvasTextMaterial, addr 0x72c33a0, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultCanvasTextMaterial, addr 0x72aa624, size 0x114, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> GetDefaultCanvasTextMaterial();
 
-  /// @brief Method GetDefaultCanvasTextMaterial_Injected, addr 0x72c34b4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultCanvasTextMaterial_Injected, addr 0x72aa738, size 0x28, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetDefaultCanvasTextMaterial_Injected();
 
   /// [FreeFunction("UI::GetETC1SupportedCanvasMaterial")]
-  /// @brief Method GetETC1SupportedCanvasMaterial, addr 0x72c3618, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method GetETC1SupportedCanvasMaterial, addr 0x72aa89c, size 0x114, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> GetETC1SupportedCanvasMaterial();
 
-  /// @brief Method GetETC1SupportedCanvasMaterial_Injected, addr 0x72c372c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetETC1SupportedCanvasMaterial_Injected, addr 0x72aa9b0, size 0x28, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetETC1SupportedCanvasMaterial_Injected();
 
   static inline ::UnityEngine::Canvas* New_ctor();
 
   /// [RequiredByNativeCode]
-  /// @brief Method RenderExtraOverlaysBefore, addr 0x72c3978, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method RenderExtraOverlaysBefore, addr 0x72aabfc, size 0x84, virtual false, abstract: false, final false
   static inline void RenderExtraOverlaysBefore(int32_t displayIndex, int32_t sortingOrder);
 
   /// [RequiredByNativeCode]
-  /// @brief Method SendPreWillRenderCanvases, addr 0x72c3838, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SendPreWillRenderCanvases, addr 0x72aaabc, size 0x68, virtual false, abstract: false, final false
   static inline void SendPreWillRenderCanvases();
 
   /// [RequiredByNativeCode]
-  /// @brief Method SendWillRenderCanvases, addr 0x72c38a0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SendWillRenderCanvases, addr 0x72aab24, size 0x68, virtual false, abstract: false, final false
   static inline void SendWillRenderCanvases();
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
   /// [FreeFunction("UI::CanvasManager::SetExternalCanvasEnabled")]
-  /// @brief Method SetExternalCanvasEnabled, addr 0x72c2dac, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method SetExternalCanvasEnabled, addr 0x72aa030, size 0x3c, virtual false, abstract: false, final false
   static inline void SetExternalCanvasEnabled(bool enabled);
 
-  /// @brief Method UpdateCanvasRectTransform, addr 0x72c3754, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method UpdateCanvasRectTransform, addr 0x72aa9d8, size 0x90, virtual false, abstract: false, final false
   inline void UpdateCanvasRectTransform(bool alignWithCamera);
 
-  /// @brief Method UpdateCanvasRectTransform_Injected, addr 0x72c37e4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method UpdateCanvasRectTransform_Injected, addr 0x72aaa68, size 0x44, virtual false, abstract: false, final false
   static inline void UpdateCanvasRectTransform_Injected(::System::IntPtr _unity_self, bool alignWithCamera);
 
-  /// @brief Method .ctor, addr 0x72c3a6c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72aacf0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_preWillRenderCanvases, addr 0x72c0b98, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method add_preWillRenderCanvases, addr 0x72a7e1c, size 0xcc, virtual false, abstract: false, final false
   static inline void add_preWillRenderCanvases(::UnityEngine::Canvas_WillRenderCanvases* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_willRenderCanvases, addr 0x72c0d30, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method add_willRenderCanvases, addr 0x72a7fb4, size 0xd0, virtual false, abstract: false, final false
   static inline void add_willRenderCanvases(::UnityEngine::Canvas_WillRenderCanvases* value);
 
   static inline ::System::Action_1<int32_t>* getStaticF__externBeginRenderOverlays_k__BackingField();
@@ -259,162 +259,162 @@ public:
 
   static inline ::UnityEngine::Canvas_WillRenderCanvases* getStaticF_willRenderCanvases();
 
-  /// @brief Method get_additionalShaderChannels, addr 0x72c232c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_additionalShaderChannels, addr 0x72a95b0, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::AdditionalCanvasShaderChannels get_additionalShaderChannels();
 
-  /// @brief Method get_additionalShaderChannels_Injected, addr 0x72c23ac, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_additionalShaderChannels_Injected, addr 0x72a9630, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::AdditionalCanvasShaderChannels get_additionalShaderChannels_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_cachedSortingLayerValue, addr 0x72c2270, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_cachedSortingLayerValue, addr 0x72a94f4, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_cachedSortingLayerValue();
 
-  /// @brief Method get_cachedSortingLayerValue_Injected, addr 0x72c22f0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_cachedSortingLayerValue_Injected, addr 0x72a9574, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_cachedSortingLayerValue_Injected(::System::IntPtr _unity_self);
 
   /// [CompilerGenerated]
-  /// @brief Method get_externBeginRenderOverlays, addr 0x72c2bd8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_externBeginRenderOverlays, addr 0x72a9e5c, size 0x4c, virtual false, abstract: false, final false
   static inline ::System::Action_1<int32_t>* get_externBeginRenderOverlays();
 
   /// [CompilerGenerated]
-  /// @brief Method get_externEndRenderOverlays, addr 0x72c2d10, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_externEndRenderOverlays, addr 0x72a9f94, size 0x4c, virtual false, abstract: false, final false
   static inline ::System::Action_1<int32_t>* get_externEndRenderOverlays();
 
   /// [CompilerGenerated]
-  /// @brief Method get_externRenderOverlaysBefore, addr 0x72c2c74, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_externRenderOverlaysBefore, addr 0x72a9ef8, size 0x4c, virtual false, abstract: false, final false
   static inline ::System::Action_2<int32_t, int32_t>* get_externRenderOverlaysBefore();
 
-  /// @brief Method get_isRootCanvas, addr 0x72c1060, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_isRootCanvas, addr 0x72a82e4, size 0x80, virtual false, abstract: false, final false
   inline bool get_isRootCanvas();
 
-  /// @brief Method get_isRootCanvas_Injected, addr 0x72c10e0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_isRootCanvas_Injected, addr 0x72a8364, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_isRootCanvas_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_normalizedSortingGridSize, addr 0x72c3078, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_normalizedSortingGridSize, addr 0x72aa2fc, size 0x80, virtual false, abstract: false, final false
   inline float_t get_normalizedSortingGridSize();
 
-  /// @brief Method get_normalizedSortingGridSize_Injected, addr 0x72c30f8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_normalizedSortingGridSize_Injected, addr 0x72aa37c, size 0x3c, virtual false, abstract: false, final false
   static inline float_t get_normalizedSortingGridSize_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_overridePixelPerfect, addr 0x72c152c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_overridePixelPerfect, addr 0x72a87b0, size 0x80, virtual false, abstract: false, final false
   inline bool get_overridePixelPerfect();
 
-  /// @brief Method get_overridePixelPerfect_Injected, addr 0x72c15ac, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_overridePixelPerfect_Injected, addr 0x72a8830, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_overridePixelPerfect_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_overrideSorting, addr 0x72c1c30, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_overrideSorting, addr 0x72a8eb4, size 0x80, virtual false, abstract: false, final false
   inline bool get_overrideSorting();
 
-  /// @brief Method get_overrideSorting_Injected, addr 0x72c1cb0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_overrideSorting_Injected, addr 0x72a8f34, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_overrideSorting_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_pixelPerfect, addr 0x72c184c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_pixelPerfect, addr 0x72a8ad0, size 0x80, virtual false, abstract: false, final false
   inline bool get_pixelPerfect();
 
-  /// @brief Method get_pixelPerfect_Injected, addr 0x72c18cc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_pixelPerfect_Injected, addr 0x72a8b50, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_pixelPerfect_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_pixelRect, addr 0x72c111c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_pixelRect, addr 0x72a83a0, size 0x9c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect get_pixelRect();
 
-  /// @brief Method get_pixelRect_Injected, addr 0x72c11b8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_pixelRect_Injected, addr 0x72a843c, size 0x44, virtual false, abstract: false, final false
   static inline void get_pixelRect_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Rect> ret);
 
-  /// @brief Method get_planeDistance, addr 0x72c19dc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_planeDistance, addr 0x72a8c60, size 0x80, virtual false, abstract: false, final false
   inline float_t get_planeDistance();
 
-  /// @brief Method get_planeDistance_Injected, addr 0x72c1a5c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_planeDistance_Injected, addr 0x72a8ce0, size 0x3c, virtual false, abstract: false, final false
   static inline float_t get_planeDistance_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_referencePixelsPerUnit, addr 0x72c1394, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_referencePixelsPerUnit, addr 0x72a8618, size 0x80, virtual false, abstract: false, final false
   inline float_t get_referencePixelsPerUnit();
 
-  /// @brief Method get_referencePixelsPerUnit_Injected, addr 0x72c1414, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_referencePixelsPerUnit_Injected, addr 0x72a8698, size 0x3c, virtual false, abstract: false, final false
   static inline float_t get_referencePixelsPerUnit_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_renderMode, addr 0x72c0ed0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_renderMode, addr 0x72a8154, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::RenderMode get_renderMode();
 
-  /// @brief Method get_renderMode_Injected, addr 0x72c0f50, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_renderMode_Injected, addr 0x72a81d4, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::RenderMode get_renderMode_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_renderOrder, addr 0x72c1b74, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_renderOrder, addr 0x72a8df8, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_renderOrder();
 
-  /// @brief Method get_renderOrder_Injected, addr 0x72c1bf4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_renderOrder_Injected, addr 0x72a8e78, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_renderOrder_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_renderingDisplaySize, addr 0x72c296c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_renderingDisplaySize, addr 0x72a9bf0, size 0x98, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_renderingDisplaySize();
 
-  /// @brief Method get_renderingDisplaySize_Injected, addr 0x72c2a04, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_renderingDisplaySize_Injected, addr 0x72a9c88, size 0x44, virtual false, abstract: false, final false
   static inline void get_renderingDisplaySize_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector2> ret);
 
-  /// @brief Method get_rootCanvas, addr 0x72c27e0, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method get_rootCanvas, addr 0x72a9a64, size 0x150, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Canvas> get_rootCanvas();
 
-  /// @brief Method get_rootCanvas_Injected, addr 0x72c2930, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_rootCanvas_Injected, addr 0x72a9bb4, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_rootCanvas_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_scaleFactor, addr 0x72c11fc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_scaleFactor, addr 0x72a8480, size 0x80, virtual false, abstract: false, final false
   inline float_t get_scaleFactor();
 
-  /// @brief Method get_scaleFactor_Injected, addr 0x72c127c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_scaleFactor_Injected, addr 0x72a8500, size 0x3c, virtual false, abstract: false, final false
   static inline float_t get_scaleFactor_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_sortingGridNormalizedSize, addr 0x72c3210, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_sortingGridNormalizedSize, addr 0x72aa494, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_sortingGridNormalizedSize();
 
-  /// @brief Method get_sortingGridNormalizedSize_Injected, addr 0x72c3290, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_sortingGridNormalizedSize_Injected, addr 0x72aa514, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_sortingGridNormalizedSize_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_sortingLayerID, addr 0x72c20e0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_sortingLayerID, addr 0x72a9364, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_sortingLayerID();
 
-  /// @brief Method get_sortingLayerID_Injected, addr 0x72c2160, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_sortingLayerID_Injected, addr 0x72a93e4, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_sortingLayerID_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_sortingLayerName, addr 0x72c24bc, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method get_sortingLayerName, addr 0x72a9740, size 0x134, virtual false, abstract: false, final false
   inline ::StringW get_sortingLayerName();
 
-  /// @brief Method get_sortingLayerName_Injected, addr 0x72c25f0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_sortingLayerName_Injected, addr 0x72a9874, size 0x44, virtual false, abstract: false, final false
   static inline void get_sortingLayerName_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> ret);
 
-  /// @brief Method get_sortingOrder, addr 0x72c1dc0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_sortingOrder, addr 0x72a9044, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_sortingOrder();
 
-  /// @brief Method get_sortingOrder_Injected, addr 0x72c1e40, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_sortingOrder_Injected, addr 0x72a90c4, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_sortingOrder_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_targetDisplay, addr 0x72c1f50, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_targetDisplay, addr 0x72a91d4, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_targetDisplay();
 
-  /// @brief Method get_targetDisplay_Injected, addr 0x72c1fd0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_targetDisplay_Injected, addr 0x72a9254, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_targetDisplay_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_updateRectTransformForStandalone, addr 0x72c2a48, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_updateRectTransformForStandalone, addr 0x72a9ccc, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::StandaloneRenderResize get_updateRectTransformForStandalone();
 
-  /// @brief Method get_updateRectTransformForStandalone_Injected, addr 0x72c2ac8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_updateRectTransformForStandalone_Injected, addr 0x72a9d4c, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::StandaloneRenderResize get_updateRectTransformForStandalone_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_vertexColorAlwaysGammaSpace, addr 0x72c16bc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_vertexColorAlwaysGammaSpace, addr 0x72a8940, size 0x80, virtual false, abstract: false, final false
   inline bool get_vertexColorAlwaysGammaSpace();
 
-  /// @brief Method get_vertexColorAlwaysGammaSpace_Injected, addr 0x72c173c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_vertexColorAlwaysGammaSpace_Injected, addr 0x72a89c0, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_vertexColorAlwaysGammaSpace_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_worldCamera, addr 0x72c2de8, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method get_worldCamera, addr 0x72aa06c, size 0x150, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Camera> get_worldCamera();
 
-  /// @brief Method get_worldCamera_Injected, addr 0x72c2f38, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_worldCamera_Injected, addr 0x72aa1bc, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_worldCamera_Injected(::System::IntPtr _unity_self);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_preWillRenderCanvases, addr 0x72c0c64, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method remove_preWillRenderCanvases, addr 0x72a7ee8, size 0xcc, virtual false, abstract: false, final false
   static inline void remove_preWillRenderCanvases(::UnityEngine::Canvas_WillRenderCanvases* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_willRenderCanvases, addr 0x72c0e00, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method remove_willRenderCanvases, addr 0x72a8084, size 0xd0, virtual false, abstract: false, final false
   static inline void remove_willRenderCanvases(::UnityEngine::Canvas_WillRenderCanvases* value);
 
   static inline void setStaticF__externBeginRenderOverlays_k__BackingField(::System::Action_1<int32_t>* value);
@@ -427,121 +427,121 @@ public:
 
   static inline void setStaticF_willRenderCanvases(::UnityEngine::Canvas_WillRenderCanvases* value);
 
-  /// @brief Method set_additionalShaderChannels, addr 0x72c23e8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_additionalShaderChannels, addr 0x72a966c, size 0x90, virtual false, abstract: false, final false
   inline void set_additionalShaderChannels(::UnityEngine::AdditionalCanvasShaderChannels value);
 
-  /// @brief Method set_additionalShaderChannels_Injected, addr 0x72c2478, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_additionalShaderChannels_Injected, addr 0x72a96fc, size 0x44, virtual false, abstract: false, final false
   static inline void set_additionalShaderChannels_Injected(::System::IntPtr _unity_self, ::UnityEngine::AdditionalCanvasShaderChannels value);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
   /// [CompilerGenerated]
-  /// @brief Method set_externBeginRenderOverlays, addr 0x72c2c24, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_externBeginRenderOverlays, addr 0x72a9ea8, size 0x50, virtual false, abstract: false, final false
   static inline void set_externBeginRenderOverlays(::System::Action_1<int32_t>* value);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
   /// [CompilerGenerated]
-  /// @brief Method set_externEndRenderOverlays, addr 0x72c2d5c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_externEndRenderOverlays, addr 0x72a9fe0, size 0x50, virtual false, abstract: false, final false
   static inline void set_externEndRenderOverlays(::System::Action_1<int32_t>* value);
 
   /// [CompilerGenerated]
   /// [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
-  /// @brief Method set_externRenderOverlaysBefore, addr 0x72c2cc0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_externRenderOverlaysBefore, addr 0x72a9f44, size 0x50, virtual false, abstract: false, final false
   static inline void set_externRenderOverlaysBefore(::System::Action_2<int32_t, int32_t>* value);
 
-  /// @brief Method set_normalizedSortingGridSize, addr 0x72c3134, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_normalizedSortingGridSize, addr 0x72aa3b8, size 0x90, virtual false, abstract: false, final false
   inline void set_normalizedSortingGridSize(float_t value);
 
-  /// @brief Method set_normalizedSortingGridSize_Injected, addr 0x72c31c4, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method set_normalizedSortingGridSize_Injected, addr 0x72aa448, size 0x4c, virtual false, abstract: false, final false
   static inline void set_normalizedSortingGridSize_Injected(::System::IntPtr _unity_self, float_t value);
 
-  /// @brief Method set_overridePixelPerfect, addr 0x72c15e8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_overridePixelPerfect, addr 0x72a886c, size 0x90, virtual false, abstract: false, final false
   inline void set_overridePixelPerfect(bool value);
 
-  /// @brief Method set_overridePixelPerfect_Injected, addr 0x72c1678, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_overridePixelPerfect_Injected, addr 0x72a88fc, size 0x44, virtual false, abstract: false, final false
   static inline void set_overridePixelPerfect_Injected(::System::IntPtr _unity_self, bool value);
 
-  /// @brief Method set_overrideSorting, addr 0x72c1cec, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_overrideSorting, addr 0x72a8f70, size 0x90, virtual false, abstract: false, final false
   inline void set_overrideSorting(bool value);
 
-  /// @brief Method set_overrideSorting_Injected, addr 0x72c1d7c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_overrideSorting_Injected, addr 0x72a9000, size 0x44, virtual false, abstract: false, final false
   static inline void set_overrideSorting_Injected(::System::IntPtr _unity_self, bool value);
 
-  /// @brief Method set_pixelPerfect, addr 0x72c1908, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_pixelPerfect, addr 0x72a8b8c, size 0x90, virtual false, abstract: false, final false
   inline void set_pixelPerfect(bool value);
 
-  /// @brief Method set_pixelPerfect_Injected, addr 0x72c1998, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_pixelPerfect_Injected, addr 0x72a8c1c, size 0x44, virtual false, abstract: false, final false
   static inline void set_pixelPerfect_Injected(::System::IntPtr _unity_self, bool value);
 
-  /// @brief Method set_planeDistance, addr 0x72c1a98, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_planeDistance, addr 0x72a8d1c, size 0x90, virtual false, abstract: false, final false
   inline void set_planeDistance(float_t value);
 
-  /// @brief Method set_planeDistance_Injected, addr 0x72c1b28, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method set_planeDistance_Injected, addr 0x72a8dac, size 0x4c, virtual false, abstract: false, final false
   static inline void set_planeDistance_Injected(::System::IntPtr _unity_self, float_t value);
 
-  /// @brief Method set_referencePixelsPerUnit, addr 0x72c1450, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_referencePixelsPerUnit, addr 0x72a86d4, size 0x90, virtual false, abstract: false, final false
   inline void set_referencePixelsPerUnit(float_t value);
 
-  /// @brief Method set_referencePixelsPerUnit_Injected, addr 0x72c14e0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method set_referencePixelsPerUnit_Injected, addr 0x72a8764, size 0x4c, virtual false, abstract: false, final false
   static inline void set_referencePixelsPerUnit_Injected(::System::IntPtr _unity_self, float_t value);
 
-  /// @brief Method set_renderMode, addr 0x72c0f8c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_renderMode, addr 0x72a8210, size 0x90, virtual false, abstract: false, final false
   inline void set_renderMode(::UnityEngine::RenderMode value);
 
-  /// @brief Method set_renderMode_Injected, addr 0x72c101c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_renderMode_Injected, addr 0x72a82a0, size 0x44, virtual false, abstract: false, final false
   static inline void set_renderMode_Injected(::System::IntPtr _unity_self, ::UnityEngine::RenderMode value);
 
-  /// @brief Method set_scaleFactor, addr 0x72c12b8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_scaleFactor, addr 0x72a853c, size 0x90, virtual false, abstract: false, final false
   inline void set_scaleFactor(float_t value);
 
-  /// @brief Method set_scaleFactor_Injected, addr 0x72c1348, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method set_scaleFactor_Injected, addr 0x72a85cc, size 0x4c, virtual false, abstract: false, final false
   static inline void set_scaleFactor_Injected(::System::IntPtr _unity_self, float_t value);
 
-  /// @brief Method set_sortingGridNormalizedSize, addr 0x72c32cc, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_sortingGridNormalizedSize, addr 0x72aa550, size 0x90, virtual false, abstract: false, final false
   inline void set_sortingGridNormalizedSize(int32_t value);
 
-  /// @brief Method set_sortingGridNormalizedSize_Injected, addr 0x72c335c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_sortingGridNormalizedSize_Injected, addr 0x72aa5e0, size 0x44, virtual false, abstract: false, final false
   static inline void set_sortingGridNormalizedSize_Injected(::System::IntPtr _unity_self, int32_t value);
 
-  /// @brief Method set_sortingLayerID, addr 0x72c219c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_sortingLayerID, addr 0x72a9420, size 0x90, virtual false, abstract: false, final false
   inline void set_sortingLayerID(int32_t value);
 
-  /// @brief Method set_sortingLayerID_Injected, addr 0x72c222c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_sortingLayerID_Injected, addr 0x72a94b0, size 0x44, virtual false, abstract: false, final false
   static inline void set_sortingLayerID_Injected(::System::IntPtr _unity_self, int32_t value);
 
-  /// @brief Method set_sortingLayerName, addr 0x72c2634, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method set_sortingLayerName, addr 0x72a98b8, size 0x168, virtual false, abstract: false, final false
   inline void set_sortingLayerName(::StringW value);
 
-  /// @brief Method set_sortingLayerName_Injected, addr 0x72c279c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_sortingLayerName_Injected, addr 0x72a9a20, size 0x44, virtual false, abstract: false, final false
   static inline void set_sortingLayerName_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> value);
 
-  /// @brief Method set_sortingOrder, addr 0x72c1e7c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_sortingOrder, addr 0x72a9100, size 0x90, virtual false, abstract: false, final false
   inline void set_sortingOrder(int32_t value);
 
-  /// @brief Method set_sortingOrder_Injected, addr 0x72c1f0c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_sortingOrder_Injected, addr 0x72a9190, size 0x44, virtual false, abstract: false, final false
   static inline void set_sortingOrder_Injected(::System::IntPtr _unity_self, int32_t value);
 
-  /// @brief Method set_targetDisplay, addr 0x72c200c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_targetDisplay, addr 0x72a9290, size 0x90, virtual false, abstract: false, final false
   inline void set_targetDisplay(int32_t value);
 
-  /// @brief Method set_targetDisplay_Injected, addr 0x72c209c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_targetDisplay_Injected, addr 0x72a9320, size 0x44, virtual false, abstract: false, final false
   static inline void set_targetDisplay_Injected(::System::IntPtr _unity_self, int32_t value);
 
-  /// @brief Method set_updateRectTransformForStandalone, addr 0x72c2b04, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_updateRectTransformForStandalone, addr 0x72a9d88, size 0x90, virtual false, abstract: false, final false
   inline void set_updateRectTransformForStandalone(::UnityEngine::StandaloneRenderResize value);
 
-  /// @brief Method set_updateRectTransformForStandalone_Injected, addr 0x72c2b94, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_updateRectTransformForStandalone_Injected, addr 0x72a9e18, size 0x44, virtual false, abstract: false, final false
   static inline void set_updateRectTransformForStandalone_Injected(::System::IntPtr _unity_self, ::UnityEngine::StandaloneRenderResize value);
 
-  /// @brief Method set_vertexColorAlwaysGammaSpace, addr 0x72c1778, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_vertexColorAlwaysGammaSpace, addr 0x72a89fc, size 0x90, virtual false, abstract: false, final false
   inline void set_vertexColorAlwaysGammaSpace(bool value);
 
-  /// @brief Method set_vertexColorAlwaysGammaSpace_Injected, addr 0x72c1808, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_vertexColorAlwaysGammaSpace_Injected, addr 0x72a8a8c, size 0x44, virtual false, abstract: false, final false
   static inline void set_vertexColorAlwaysGammaSpace_Injected(::System::IntPtr _unity_self, bool value);
 
-  /// @brief Method set_worldCamera, addr 0x72c2f74, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method set_worldCamera, addr 0x72aa1f8, size 0xc0, virtual false, abstract: false, final false
   inline void set_worldCamera(::UnityEngine::Camera* value);
 
-  /// @brief Method set_worldCamera_Injected, addr 0x72c3034, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_worldCamera_Injected, addr 0x72aa2b8, size 0x44, virtual false, abstract: false, final false
   static inline void set_worldCamera_Injected(::System::IntPtr _unity_self, ::System::IntPtr value);
 
 protected:
@@ -559,7 +559,7 @@ public:
   Canvas(Canvas const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22770 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22686 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

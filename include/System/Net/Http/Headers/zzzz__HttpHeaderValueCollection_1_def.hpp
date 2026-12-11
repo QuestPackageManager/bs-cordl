@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Http/Headers/HttpHeaderValueCollection_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(HttpHeaderValueCollection_1)
 namespace System::Collections::Generic {
@@ -173,7 +173,7 @@ public:
   HttpHeaderValueCollection_1(HttpHeaderValueCollection_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21026 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21024 };
 
   /// @brief Field list, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<T>* ___list;

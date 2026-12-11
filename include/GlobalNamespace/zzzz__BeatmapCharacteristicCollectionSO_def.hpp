@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapCharacteristicCollectionSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapCharacteristicSO_def.hpp"
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(BeatmapCharacteristicCollectionSO)
 namespace GlobalNamespace {
 class BeatmapCharacteristicSO;
@@ -41,10 +41,10 @@ public:
 
   constexpr void __cordl_internal_set__beatmapCharacteristics(::ArrayW<::UnityW<::GlobalNamespace::BeatmapCharacteristicSO>> value);
 
-  /// @brief Method .ctor, addr 0x39c1458, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39abc70, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_allBeatmapCharacteristics, addr 0x39c1450, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_allBeatmapCharacteristics, addr 0x39abc68, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::UnityW<::GlobalNamespace::BeatmapCharacteristicSO>>* get_allBeatmapCharacteristics();
 
 protected:
@@ -62,7 +62,7 @@ public:
   BeatmapCharacteristicCollectionSO(BeatmapCharacteristicCollectionSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14335 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14333 };
 
   /// [SerializeField]
   /// @brief Field _beatmapCharacteristics, offset: 0x18, size: 0x8, def value: None

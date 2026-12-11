@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/Interpolation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -23,7 +23,7 @@ namespace GlobalNamespace {
 class CORDL_TYPE Interpolation : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Interpolate, addr 0x68acc58, size 0x574, virtual false, abstract: false, final false
+  /// @brief Method Interpolate, addr 0x6893ed0, size 0x574, virtual false, abstract: false, final false
   static inline float_t Interpolate(float_t t, ::GlobalNamespace::EaseType easeType);
 
 protected:
@@ -41,7 +41,7 @@ public:
   Interpolation(Interpolation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23864 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23780 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

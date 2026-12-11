@@ -14,7 +14,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::*)()>(
     &::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::get_colorCount)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5cb8a10;
+  constexpr static std::size_t addrs = 0x5ca0630;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -28,7 +28,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::*)()>(
     &::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::get_floatFxCount)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5cb8a18;
+  constexpr static std::size_t addrs = 0x5ca0638;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -42,7 +42,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::*)()>(
     &::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::get_rotationXCount)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5cb8a20;
+  constexpr static std::size_t addrs = 0x5ca0640;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -56,7 +56,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::*)()>(
     &::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::get_rotationYCount)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5cb8a28;
+  constexpr static std::size_t addrs = 0x5ca0648;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -70,7 +70,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::*)()>(
     &::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::get_rotationZCount)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5cb8a30;
+  constexpr static std::size_t addrs = 0x5ca0650;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -84,7 +84,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::*)()>(
     &::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::get_translationXCount)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5cb8a38;
+  constexpr static std::size_t addrs = 0x5ca0658;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -98,7 +98,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::*)()>(
     &::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::get_translationYCount)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5cb8a40;
+  constexpr static std::size_t addrs = 0x5ca0660;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -112,7 +112,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::*)()>(
     &::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::get_translationZCount)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5cb8a48;
+  constexpr static std::size_t addrs = 0x5ca0668;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -126,7 +126,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::*)(::GlobalNamespace::LightGroupAxis)>(
     &::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::GetRotationCount)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x5cb8a50;
+  constexpr static std::size_t addrs = 0x5ca0670;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::LightGroupCountProviderComposite_SetCounts*>(),
@@ -140,7 +140,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::*)(::GlobalNamespace::LightGroupAxis)>(
     &::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::GetTranslationCount)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x5cb8a84;
+  constexpr static std::size_t addrs = 0x5ca06a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::LightGroupCountProviderComposite_SetCounts*>(),
@@ -154,7 +154,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::*)()>(
     &::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::GetMaxCount)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x5cb8ab8;
+  constexpr static std::size_t addrs = 0x5ca06d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -168,7 +168,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::*)()>(
     &::GlobalNamespace::LightGroupCountProviderComposite_SetCounts::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5cb8acc;
+  constexpr static std::size_t addrs = 0x5ca06ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::LightGroupCountProviderComposite_SetCounts*>(), { ".ctor", {}, {} })));
@@ -340,7 +340,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::LightGroupCountProviderComposite___c::*)()>(&::GlobalNamespace::LightGroupCountProviderComposite___c::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5cb8b24;
+  constexpr static std::size_t addrs = 0x5ca0744;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::LightGroupCountProviderComposite___c*>(), { ".ctor", {}, {} })));
@@ -353,7 +353,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite___c::*)(::GlobalNamespace::LightGroupCountProviderComposite_SetCounts*)>(
     &::GlobalNamespace::LightGroupCountProviderComposite___c::_get_numberOfElements_b__5_0)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x5cb8b28;
+  constexpr static std::size_t addrs = 0x5ca0748;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -368,7 +368,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite___c::*)(::GlobalNamespace::LightGroupCountProviderComposite_SetCounts*)>(
     &::GlobalNamespace::LightGroupCountProviderComposite___c::_GetColorCount_b__6_0)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x5cb8b48;
+  constexpr static std::size_t addrs = 0x5ca0768;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -383,7 +383,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite___c::*)(::GlobalNamespace::LightGroupCountProviderComposite_SetCounts*)>(
     &::GlobalNamespace::LightGroupCountProviderComposite___c::_GetFloatFxCount_b__7_0)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x5cb8b5c;
+  constexpr static std::size_t addrs = 0x5ca077c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -456,7 +456,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::LightGroupCountProviderComposite___c__DisplayClass8_0::*)()>(
     &::GlobalNamespace::LightGroupCountProviderComposite___c__DisplayClass8_0::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5cb88ac;
+  constexpr static std::size_t addrs = 0x5ca04cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -470,7 +470,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite___c__DisplayClass8_0::*)(
     ::GlobalNamespace::LightGroupCountProviderComposite_SetCounts*)>(&::GlobalNamespace::LightGroupCountProviderComposite___c__DisplayClass8_0::_GetRotationCount_b__0)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x5cb8b70;
+  constexpr static std::size_t addrs = 0x5ca0790;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -513,7 +513,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::LightGroupCountProviderComposite___c__DisplayClass9_0::*)()>(
     &::GlobalNamespace::LightGroupCountProviderComposite___c__DisplayClass9_0::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5cb896c;
+  constexpr static std::size_t addrs = 0x5ca058c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -527,7 +527,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite___c__DisplayClass9_0::*)(
     ::GlobalNamespace::LightGroupCountProviderComposite_SetCounts*)>(&::GlobalNamespace::LightGroupCountProviderComposite___c__DisplayClass9_0::_GetTranslationCount_b__0)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x5cb8bb4;
+  constexpr static std::size_t addrs = 0x5ca07d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -570,7 +570,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::LightGroupCountProviderComposite_SetCounts*>* (
     ::GlobalNamespace::LightGroupCountProviderComposite::*)()>(&::GlobalNamespace::LightGroupCountProviderComposite::get_sets)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5cb8498;
+  constexpr static std::size_t addrs = 0x5ca00b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::LightGroupCountProviderComposite*>(), { "get_sets", {}, {} })));
@@ -583,7 +583,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite::*)()>(
     &::GlobalNamespace::LightGroupCountProviderComposite::get_numberOfElements)> {
   constexpr static std::size_t size = 0xec;
-  constexpr static std::size_t addrs = 0x5cb84a0;
+  constexpr static std::size_t addrs = 0x5ca00c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::GlobalNamespace::LightGroupCountProviderComposite*>(),
@@ -596,7 +596,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite::*)()>(&::GlobalNamespace::LightGroupCountProviderComposite::GetColorCount)> {
   constexpr static std::size_t size = 0xec;
-  constexpr static std::size_t addrs = 0x5cb8618;
+  constexpr static std::size_t addrs = 0x5ca0238;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::GlobalNamespace::LightGroupCountProviderComposite*>(),
@@ -609,7 +609,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite::*)()>(&::GlobalNamespace::LightGroupCountProviderComposite::GetFloatFxCount)> {
   constexpr static std::size_t size = 0xec;
-  constexpr static std::size_t addrs = 0x5cb8704;
+  constexpr static std::size_t addrs = 0x5ca0324;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::GlobalNamespace::LightGroupCountProviderComposite*>(),
@@ -623,7 +623,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite::*)(::GlobalNamespace::LightGroupAxis)>(
     &::GlobalNamespace::LightGroupCountProviderComposite::GetRotationCount)> {
   constexpr static std::size_t size = 0xbc;
-  constexpr static std::size_t addrs = 0x5cb87f0;
+  constexpr static std::size_t addrs = 0x5ca0410;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::GlobalNamespace::LightGroupCountProviderComposite*>(),
@@ -637,7 +637,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite::*)(::GlobalNamespace::LightGroupAxis)>(
     &::GlobalNamespace::LightGroupCountProviderComposite::GetTranslationCount)> {
   constexpr static std::size_t size = 0xbc;
-  constexpr static std::size_t addrs = 0x5cb88b0;
+  constexpr static std::size_t addrs = 0x5ca04d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::GlobalNamespace::LightGroupCountProviderComposite*>(),
@@ -651,7 +651,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::GlobalNamespace::LightGroupCountProviderComposite::*)(
     ::System::Func_2<::GlobalNamespace::LightGroupCountProviderComposite_SetCounts*, int32_t>*)>(&::GlobalNamespace::LightGroupCountProviderComposite::Max)> {
   constexpr static std::size_t size = 0x8c;
-  constexpr static std::size_t addrs = 0x5cb858c;
+  constexpr static std::size_t addrs = 0x5ca01ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -665,7 +665,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::LightGroupCountProviderComposite::*)()>(&::GlobalNamespace::LightGroupCountProviderComposite::_ctor)> {
   constexpr static std::size_t size = 0xa0;
-  constexpr static std::size_t addrs = 0x5cb8970;
+  constexpr static std::size_t addrs = 0x5ca0590;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::LightGroupCountProviderComposite*>(), { ".ctor", {}, {} })));

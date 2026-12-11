@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/InputFieldViewStaticAnimations.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -49,21 +49,21 @@ public:
   /// @brief Field _selectedClip, offset 0x48, size 0x8
   __declspec(property(get = __cordl_internal_get__selectedClip, put = __cordl_internal_set__selectedClip)) ::UnityW<::UnityEngine::AnimationClip> _selectedClip;
 
-  /// @brief Method Awake, addr 0x5cd5f38, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5cbdb58, size 0x8c, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method HandleInputFieldViewSelectionStateDidChange, addr 0x5cd5fe4, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method HandleInputFieldViewSelectionStateDidChange, addr 0x5cbdc04, size 0x124, virtual false, abstract: false, final false
   inline void HandleInputFieldViewSelectionStateDidChange(::HMUI::InputFieldView_SelectionState state);
 
   static inline ::HMUI::InputFieldViewStaticAnimations* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5cd6120, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5cbdd40, size 0x110, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnEnable, addr 0x5cd6108, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5cbdd28, size 0x18, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method Start, addr 0x5cd5fc4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5cbdbe4, size 0x20, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr bool const& __cordl_internal_get__didStart() const;
@@ -108,7 +108,7 @@ public:
 
   constexpr void __cordl_internal_set__selectedClip(::UnityW<::UnityEngine::AnimationClip> value);
 
-  /// @brief Method .ctor, addr 0x5cd6230, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cbde50, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -126,7 +126,7 @@ public:
   InputFieldViewStaticAnimations(InputFieldViewStaticAnimations const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19689 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19687 };
 
   /// [SerializeField]
   /// @brief Field _inputFieldView, offset: 0x20, size: 0x8, def value: None

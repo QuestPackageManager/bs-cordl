@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OculusDeeplinkManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OculusDeeplinkManager)
 namespace GlobalNamespace {
 class Deeplink;
@@ -54,25 +54,25 @@ public:
   constexpr operator ::GlobalNamespace::IDeeplinkManager*() noexcept;
 
   /// [Inject]
-  /// @brief Method Init, addr 0x39b9f3c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x39a4754, size 0x80, virtual false, abstract: false, final false
   inline void Init();
 
-  /// @brief Method IsAtLeastOneFieldPopulated, addr 0x39ba294, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method IsAtLeastOneFieldPopulated, addr 0x39a4aac, size 0x8c, virtual false, abstract: false, final false
   inline bool IsAtLeastOneFieldPopulated(::GlobalNamespace::Deeplink* deeplink);
 
   /// [Conditional("OculusDeeplinkManagerLogging")]
-  /// @brief Method Log, addr 0x39ba090, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Log, addr 0x39a48a8, size 0x5c, virtual false, abstract: false, final false
   static inline void Log(::StringW message);
 
   static inline ::GlobalNamespace::OculusDeeplinkManager* New_ctor();
 
-  /// @brief Method OculusPlatformWasInitialized, addr 0x39b9fbc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OculusPlatformWasInitialized, addr 0x39a47d4, size 0x18, virtual false, abstract: false, final false
   inline void OculusPlatformWasInitialized();
 
-  /// @brief Method SetJoinIntentReceivedNotificationCallback, addr 0x39b9fd4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method SetJoinIntentReceivedNotificationCallback, addr 0x39a47ec, size 0xbc, virtual false, abstract: false, final false
   inline void SetJoinIntentReceivedNotificationCallback(::Oculus::Platform::Message_1<::Oculus::Platform::Models::GroupPresenceJoinIntent*>* message);
 
-  /// @brief Method UpdateDeeplinkMessage, addr 0x39ba0ec, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method UpdateDeeplinkMessage, addr 0x39a4904, size 0x1a8, virtual false, abstract: false, final false
   inline void UpdateDeeplinkMessage(::Oculus::Platform::Models::GroupPresenceJoinIntent* joinIntent, ::Oculus::Platform::Models::LaunchDetails* launchDetails);
 
   constexpr ::GlobalNamespace::Deeplink* const& __cordl_internal_get__currentDeeplink() const;
@@ -93,21 +93,21 @@ public:
 
   constexpr void __cordl_internal_set_didReceiveDeeplinkEvent(::System::Action_1<::GlobalNamespace::Deeplink*>* value);
 
-  /// @brief Method .ctor, addr 0x39ba320, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a4b38, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didReceiveDeeplinkEvent, addr 0x39b9db4, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_didReceiveDeeplinkEvent, addr 0x39a45cc, size 0xc0, virtual true, abstract: false, final true
   inline void add_didReceiveDeeplinkEvent(::System::Action_1<::GlobalNamespace::Deeplink*>* value);
 
-  /// @brief Method get_currentDeeplink, addr 0x39b9f34, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_currentDeeplink, addr 0x39a474c, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::Deeplink* get_currentDeeplink();
 
   /// @brief Convert to "::GlobalNamespace::IDeeplinkManager"
   constexpr ::GlobalNamespace::IDeeplinkManager* i___GlobalNamespace__IDeeplinkManager() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didReceiveDeeplinkEvent, addr 0x39b9e74, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_didReceiveDeeplinkEvent, addr 0x39a468c, size 0xc0, virtual true, abstract: false, final true
   inline void remove_didReceiveDeeplinkEvent(::System::Action_1<::GlobalNamespace::Deeplink*>* value);
 
 protected:
@@ -125,7 +125,7 @@ public:
   OculusDeeplinkManager(OculusDeeplinkManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14284 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14282 };
 
   /// [CompilerGenerated]
   /// @brief Field didReceiveDeeplinkEvent, offset: 0x10, size: 0x8, def value: None

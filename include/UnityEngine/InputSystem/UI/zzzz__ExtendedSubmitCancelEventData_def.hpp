@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/UI/ExtendedSubmitCancelEventData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/EventSystems/zzzz__BaseEventData_def.hpp"
@@ -44,18 +44,18 @@ public:
 
   constexpr void __cordl_internal_set__device_k__BackingField(::UnityEngine::InputSystem::InputDevice* value);
 
-  /// @brief Method .ctor, addr 0x69fc8d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69e3b48, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::EventSystems::EventSystem* eventSystem);
 
   /// [CompilerGenerated]
-  /// @brief Method get_device, addr 0x69fc8c0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_device, addr 0x69e3b38, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::InputSystem::InputDevice* get_device();
 
   /// @brief Convert to "::UnityEngine::InputSystem::UI::INavigationEventData"
   constexpr ::UnityEngine::InputSystem::UI::INavigationEventData* i___UnityEngine__InputSystem__UI__INavigationEventData() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_device, addr 0x69fc8c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_device, addr 0x69e3b40, size 0x8, virtual false, abstract: false, final false
   inline void set_device(::UnityEngine::InputSystem::InputDevice* value);
 
 protected:
@@ -73,7 +73,7 @@ public:
   ExtendedSubmitCancelEventData(ExtendedSubmitCancelEventData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10832 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10830 };
 
   /// [CompilerGenerated]
   /// @brief Field <device>k__BackingField, offset: 0x20, size: 0x8, def value: None

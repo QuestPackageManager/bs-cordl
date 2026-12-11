@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Identity.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Identity)
 namespace System::Runtime::Remoting::Contexts {
 class DynamicPropertyCollection;
@@ -77,10 +77,10 @@ public:
 
   static inline ::System::Runtime::Remoting::Identity* New_ctor(::StringW objectUri);
 
-  /// @brief Method NotifyClientDynamicSinks, addr 0x5f75b34, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method NotifyClientDynamicSinks, addr 0x5f5cda0, size 0x88, virtual false, abstract: false, final false
   inline void NotifyClientDynamicSinks(bool start, ::System::Runtime::Remoting::Messaging::IMessage* req_msg, bool client_site, bool async);
 
-  /// @brief Method NotifyServerDynamicSinks, addr 0x5f75bbc, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method NotifyServerDynamicSinks, addr 0x5f5ce28, size 0x88, virtual false, abstract: false, final false
   inline void NotifyServerDynamicSinks(bool start, ::System::Runtime::Remoting::Messaging::IMessage* req_msg, bool client_site, bool async);
 
   constexpr ::System::Runtime::Remoting::Messaging::IMessageSink* const& __cordl_internal_get__channelSink() const;
@@ -125,37 +125,37 @@ public:
 
   constexpr void __cordl_internal_set__serverDynamicProperties(::System::Runtime::Remoting::Contexts::DynamicPropertyCollection* value);
 
-  /// @brief Method .ctor, addr 0x5f75a3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f5cca8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW objectUri);
 
-  /// @brief Method get_ChannelSink, addr 0x5f75a44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ChannelSink, addr 0x5f5ccb0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::IMessageSink* get_ChannelSink();
 
-  /// @brief Method get_ClientDynamicProperties, addr 0x5f75a8c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_ClientDynamicProperties, addr 0x5f5ccf8, size 0x68, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Contexts::DynamicPropertyCollection* get_ClientDynamicProperties();
 
-  /// @brief Method get_Disposed, addr 0x5f75a7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Disposed, addr 0x5f5cce8, size 0x8, virtual false, abstract: false, final false
   inline bool get_Disposed();
 
-  /// @brief Method get_EnvoySink, addr 0x5f75a54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_EnvoySink, addr 0x5f5ccc0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::IMessageSink* get_EnvoySink();
 
-  /// @brief Method get_HasServerDynamicSinks, addr 0x5f75af4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method get_HasServerDynamicSinks, addr 0x5f5cd60, size 0x40, virtual false, abstract: false, final false
   inline bool get_HasServerDynamicSinks();
 
-  /// @brief Method get_IsConnected, addr 0x5f75a6c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsConnected, addr 0x5f5ccd8, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsConnected();
 
-  /// @brief Method get_ObjectUri, addr 0x5f75a5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ObjectUri, addr 0x5f5ccc8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ObjectUri();
 
-  /// @brief Method set_ChannelSink, addr 0x5f75a4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ChannelSink, addr 0x5f5ccb8, size 0x8, virtual false, abstract: false, final false
   inline void set_ChannelSink(::System::Runtime::Remoting::Messaging::IMessageSink* value);
 
-  /// @brief Method set_Disposed, addr 0x5f75a84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Disposed, addr 0x5f5ccf0, size 0x8, virtual false, abstract: false, final false
   inline void set_Disposed(bool value);
 
-  /// @brief Method set_ObjectUri, addr 0x5f75a64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ObjectUri, addr 0x5f5ccd0, size 0x8, virtual false, abstract: false, final false
   inline void set_ObjectUri(::StringW value);
 
 protected:

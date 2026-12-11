@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/NameInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/Formatters/Binary/zzzz__InternalArrayTypeE_def.hpp"
 #include "System/Runtime/Serialization/Formatters/Binary/zzzz__InternalPrimitiveTypeE_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NameInfo)
 namespace System {
@@ -70,7 +70,7 @@ public:
   /// @brief Field NItype, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_NItype, put = __cordl_internal_set_NItype)) ::System::Type* NItype;
 
-  /// @brief Method Init, addr 0x5fbbdc8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5fa3034, size 0x20, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::System::Runtime::Serialization::Formatters::Binary::NameInfo* New_ctor();
@@ -153,16 +153,16 @@ public:
 
   constexpr void __cordl_internal_set_NItype(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x5fbbde8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa3054, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsSealed, addr 0x5fbbb60, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_IsSealed, addr 0x5fa2dcc, size 0x54, virtual false, abstract: false, final false
   inline bool get_IsSealed();
 
-  /// @brief Method get_NIname, addr 0x5fbfddc, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method get_NIname, addr 0x5fa7048, size 0x38, virtual false, abstract: false, final false
   inline ::StringW get_NIname();
 
-  /// @brief Method set_NIname, addr 0x5fbfe14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_NIname, addr 0x5fa7080, size 0x8, virtual false, abstract: false, final false
   inline void set_NIname(::StringW value);
 
 protected:

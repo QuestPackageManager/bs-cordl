@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/FullExpression_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__ExpressionN_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FullExpression_1)
 namespace System::Collections::Generic {
 template <typename T> class IReadOnlyList_1;
@@ -83,7 +83,7 @@ public:
   FullExpression_1(FullExpression_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16752 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16750 };
 
   /// [CompilerGenerated]
   /// @brief Field <NameCore>k__BackingField, offset: 0x20, size: 0x8, def value: None

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PromoBannerInfoSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(PromoBannerInfoSO)
 namespace System {
@@ -45,7 +45,7 @@ public:
 
   __declspec(property(get = get_bannerPromoTextPosition)) float_t bannerPromoTextPosition;
 
-  /// @brief Method IsPromoTextHiddenOn, addr 0x39e4208, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method IsPromoTextHiddenOn, addr 0x39cea20, size 0x18, virtual false, abstract: false, final false
   inline bool IsPromoTextHiddenOn(::System::DateTime now);
 
   static inline ::GlobalNamespace::PromoBannerInfoSO* New_ctor();
@@ -74,19 +74,19 @@ public:
 
   constexpr void __cordl_internal_set__bannerPromoTextShowUntilDate(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39e4220, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39cea38, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_bannerImage, addr 0x39e41e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bannerImage, addr 0x39cea00, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Sprite> get_bannerImage();
 
-  /// @brief Method get_bannerPromoText, addr 0x39e41f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bannerPromoText, addr 0x39cea10, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_bannerPromoText();
 
-  /// @brief Method get_bannerPromoTextPosition, addr 0x39e4200, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bannerPromoTextPosition, addr 0x39cea18, size 0x8, virtual false, abstract: false, final false
   inline float_t get_bannerPromoTextPosition();
 
-  /// @brief Method set_bannerImage, addr 0x39e41f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_bannerImage, addr 0x39cea08, size 0x8, virtual false, abstract: false, final false
   inline void set_bannerImage(::UnityEngine::Sprite* value);
 
 protected:
@@ -104,7 +104,7 @@ public:
   PromoBannerInfoSO(PromoBannerInfoSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14494 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14492 };
 
   /// [SerializeField]
   /// @brief Field _bannerImage, offset: 0x18, size: 0x8, def value: None

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Audio/ProcessorHeader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -29,10 +29,10 @@ namespace UnityEngine::Audio {
 struct CORDL_TYPE ProcessorHeader {
 public:
   // Declarations
-  /// @brief Method InvokeProcessor, addr 0x6ee9c4c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method InvokeProcessor, addr 0x6ed0ec4, size 0x8c, virtual false, abstract: false, final false
   inline void InvokeProcessor(::UnityEngine::Audio::ProcessorFunction fn, void* args);
 
-  /// @brief Method IsSameControl, addr 0x6eea6f4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsSameControl, addr 0x6ed196c, size 0x10, virtual false, abstract: false, final false
   inline bool IsSameControl(::UnityEngine::Audio::ControlHeader* other);
 
   // Ctor Parameters []
@@ -47,7 +47,7 @@ public:
                             ::System::IntPtr ProcessorReflectionData, ::System::IntPtr ControlReflectionData) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20460 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20458 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Channels/SinkProviderData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SinkProviderData)
 namespace System::Collections {
 class ArrayList;
@@ -66,13 +66,13 @@ public:
 
   constexpr void __cordl_internal_set_sinkName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f91630, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f7889c, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
-  /// @brief Method get_Children, addr 0x5f916d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Children, addr 0x5f7893c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::IList* get_Children();
 
-  /// @brief Method get_Properties, addr 0x5f916d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Properties, addr 0x5f78944, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::IDictionary* get_Properties();
 
 protected:

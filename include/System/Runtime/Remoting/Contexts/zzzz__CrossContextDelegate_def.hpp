@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Contexts/CrossContextDelegate.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -26,12 +26,12 @@ namespace System::Runtime::Remoting::Contexts {
 class CORDL_TYPE CrossContextDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x5f8de14, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x5f75080, size 0x14, virtual true, abstract: false, final false
   inline void Invoke();
 
   static inline ::System::Runtime::Remoting::Contexts::CrossContextDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x5f8ddac, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f75018, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:

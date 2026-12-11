@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Configuration/ProxyElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Configuration/zzzz__ConfigurationElement_def.hpp"
@@ -26,10 +26,10 @@ public:
 
   static inline ::System::Net::Configuration::ProxyElement* New_ctor();
 
-  /// @brief Method .ctor, addr 0x67d71e8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67be460, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Properties, addr 0x67d7224, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method get_Properties, addr 0x67be49c, size 0x3c, virtual true, abstract: false, final false
   inline ::System::Configuration::ConfigurationPropertyCollection* get_Properties();
 
 protected:
@@ -47,7 +47,7 @@ public:
   ProxyElement(ProxyElement const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12768 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12766 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

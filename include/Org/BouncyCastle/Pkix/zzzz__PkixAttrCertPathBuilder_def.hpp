@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Pkix/PkixAttrCertPathBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -40,11 +40,11 @@ public:
   /// @brief Field certPathException, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_certPathException, put = __cordl_internal_set_certPathException)) ::System::Exception* certPathException;
 
-  /// @brief Method Build, addr 0x386e588, size 0xc40, virtual false, abstract: false, final false
+  /// @brief Method Build, addr 0x3858da0, size 0xc40, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Pkix::PkixCertPathBuilderResult* Build(::Org::BouncyCastle::X509::IX509AttributeCertificate* attrCert, ::Org::BouncyCastle::X509::X509Certificate* tbvCert,
                                                                      ::Org::BouncyCastle::Pkix::PkixBuilderParameters* pkixParams, ::System::Collections::IList* tbvPath);
 
-  /// @brief Method Build, addr 0x386c800, size 0xdf0, virtual true, abstract: false, final false
+  /// @brief Method Build, addr 0x3857018, size 0xdf0, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Pkix::PkixCertPathBuilderResult* Build(::Org::BouncyCastle::Pkix::PkixBuilderParameters* pkixParams);
 
   static inline ::Org::BouncyCastle::Pkix::PkixAttrCertPathBuilder* New_ctor();
@@ -55,7 +55,7 @@ public:
 
   constexpr void __cordl_internal_set_certPathException(::System::Exception* value);
 
-  /// @brief Method .ctor, addr 0x386fb18, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x385a330, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

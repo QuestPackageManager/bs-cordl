@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/ExperimentalPacket.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__ContainedPacket_def.hpp"
 #include "Org/BouncyCastle/Bcpg/zzzz__PacketTag_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ExperimentalPacket)
 namespace Org::BouncyCastle::Bcpg {
@@ -39,10 +39,10 @@ public:
   /// @brief Field tag, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_tag, put = __cordl_internal_set_tag)) ::Org::BouncyCastle::Bcpg::PacketTag tag;
 
-  /// @brief Method Encode, addr 0x394e7dc, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x3938ff4, size 0x24, virtual true, abstract: false, final false
   inline void Encode(::Org::BouncyCastle::Bcpg::BcpgOutputStream* bcpgOut);
 
-  /// @brief Method GetContents, addr 0x394e764, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetContents, addr 0x3938f7c, size 0x78, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetContents();
 
   static inline ::Org::BouncyCastle::Bcpg::ExperimentalPacket* New_ctor(::Org::BouncyCastle::Bcpg::PacketTag tag, ::Org::BouncyCastle::Bcpg::BcpgInputStream* bcpgIn);
@@ -59,10 +59,10 @@ public:
 
   constexpr void __cordl_internal_set_tag(::Org::BouncyCastle::Bcpg::PacketTag value);
 
-  /// @brief Method .ctor, addr 0x394bf58, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3936770, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::PacketTag tag, ::Org::BouncyCastle::Bcpg::BcpgInputStream* bcpgIn);
 
-  /// @brief Method get_Tag, addr 0x394e75c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Tag, addr 0x3938f74, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::PacketTag get_Tag();
 
 protected:

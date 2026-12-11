@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Net/WebProxy.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Text/RegularExpressions/zzzz__Regex_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(WebProxy)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -91,37 +91,37 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method AreAllBypassed, addr 0x688b380, size 0x2d4, virtual false, abstract: false, final false
+  /// @brief Method AreAllBypassed, addr 0x68725f8, size 0x2d4, virtual false, abstract: false, final false
   static inline bool AreAllBypassed(::System::Collections::Generic::IEnumerable_1<::StringW>* proxies, bool checkFirstOnly);
 
-  /// @brief Method CreateDefaultProxy, addr 0x688b310, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method CreateDefaultProxy, addr 0x6872588, size 0x54, virtual false, abstract: false, final false
   static inline ::System::Net::IWebProxy* CreateDefaultProxy();
 
-  /// @brief Method GetObjectData, addr 0x688b1d0, size 0x138, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x6872448, size 0x138, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method GetProxy, addr 0x688a684, size 0x184, virtual true, abstract: false, final true
+  /// @brief Method GetProxy, addr 0x68718fc, size 0x184, virtual true, abstract: false, final true
   inline ::System::Uri* GetProxy(::System::Uri* destination);
 
-  /// @brief Method GetProxyAuto, addr 0x688a808, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetProxyAuto, addr 0x6871a80, size 0x5c, virtual false, abstract: false, final false
   inline bool GetProxyAuto(::System::Uri* destination, ::by_ref<::System::Uri*> proxyUri);
 
-  /// @brief Method IsBypassed, addr 0x688ad28, size 0xdc, virtual true, abstract: false, final true
+  /// @brief Method IsBypassed, addr 0x6871fa0, size 0xdc, virtual true, abstract: false, final true
   inline bool IsBypassed(::System::Uri* host);
 
-  /// @brief Method IsBypassedAuto, addr 0x688ae04, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method IsBypassedAuto, addr 0x687207c, size 0x4c, virtual false, abstract: false, final false
   inline bool IsBypassedAuto(::System::Uri* destination, ::by_ref<bool> isBypassed);
 
-  /// @brief Method IsBypassedManual, addr 0x688a864, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method IsBypassedManual, addr 0x6871adc, size 0xd0, virtual false, abstract: false, final false
   inline bool IsBypassedManual(::System::Uri* host);
 
-  /// @brief Method IsLocal, addr 0x688aad4, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method IsLocal, addr 0x6871d4c, size 0x170, virtual false, abstract: false, final false
   inline bool IsLocal(::System::Uri* host);
 
-  /// @brief Method IsLocalInProxyHash, addr 0x688ac44, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method IsLocalInProxyHash, addr 0x6871ebc, size 0xe4, virtual false, abstract: false, final false
   inline bool IsLocalInProxyHash(::System::Uri* host);
 
-  /// @brief Method IsMatchInBypassList, addr 0x688a934, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method IsMatchInBypassList, addr 0x6871bac, size 0x1a0, virtual false, abstract: false, final false
   inline bool IsMatchInBypassList(::System::Uri* input);
 
   static inline ::System::Net::WebProxy* New_ctor();
@@ -132,17 +132,17 @@ public:
 
   static inline ::System::Net::WebProxy* New_ctor(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method ProxyUri, addr 0x688b654, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method ProxyUri, addr 0x68728cc, size 0xa4, virtual false, abstract: false, final false
   static inline ::System::Uri* ProxyUri(::StringW proxyName);
 
-  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x688b1c4, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x687243c, size 0xc, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_ISerializable_GetObjectData(::System::Runtime::Serialization::SerializationInfo* serializationInfo,
                                                                        ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method UnsafeUpdateFromRegistry, addr 0x688b1b8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method UnsafeUpdateFromRegistry, addr 0x6872430, size 0xc, virtual false, abstract: false, final false
   inline void UnsafeUpdateFromRegistry();
 
-  /// @brief Method UpdateRegExList, addr 0x688a344, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method UpdateRegExList, addr 0x68715bc, size 0x240, virtual false, abstract: false, final false
   inline void UpdateRegExList(bool canThrow);
 
   constexpr ::System::Collections::ArrayList* const& __cordl_internal_get__BypassList() const;
@@ -199,25 +199,25 @@ public:
 
   constexpr void __cordl_internal_set_m_ScriptEngine(::System::Net::AutoWebProxyScriptEngine* value);
 
-  /// @brief Method .ctor, addr 0x688a250, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68714c8, size 0x50, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x688a2a0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6871518, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor(::System::Uri* Address, bool BypassOnLocal, ::ArrayW<::StringW> BypassList, ::System::Net::ICredentials* Credentials);
 
-  /// @brief Method .ctor, addr 0x688b364, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68725dc, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(bool enableAutoproxy);
 
-  /// @brief Method .ctor, addr 0x688ae50, size 0x368, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68720c8, size 0x368, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method get_Credentials, addr 0x688a584, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_Credentials, addr 0x68717fc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Net::ICredentials* get_Credentials();
 
-  /// @brief Method get_ScriptEngine, addr 0x688b308, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ScriptEngine, addr 0x6872580, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::AutoWebProxyScriptEngine* get_ScriptEngine();
 
-  /// @brief Method get_UseDefaultCredentials, addr 0x688a58c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_UseDefaultCredentials, addr 0x6871804, size 0x80, virtual false, abstract: false, final false
   inline bool get_UseDefaultCredentials();
 
   /// @brief Convert to "::System::Net::IWebProxy"
@@ -226,7 +226,7 @@ public:
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"
   constexpr ::System::Runtime::Serialization::ISerializable* i___System__Runtime__Serialization__ISerializable() noexcept;
 
-  /// @brief Method set_UseDefaultCredentials, addr 0x688a60c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method set_UseDefaultCredentials, addr 0x6871884, size 0x78, virtual false, abstract: false, final false
   inline void set_UseDefaultCredentials(bool value);
 
 protected:
@@ -244,7 +244,7 @@ public:
   WebProxy(WebProxy const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12504 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12502 };
 
   /// @brief Field _UseRegistry, offset: 0x10, size: 0x1, def value: None
   bool ____UseRegistry;

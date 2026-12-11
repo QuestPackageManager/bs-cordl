@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/LinearAccelerationSensor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__Sensor_def.hpp"
@@ -32,15 +32,15 @@ public:
 
   __declspec(property(get = get_acceleration, put = set_acceleration)) ::UnityEngine::InputSystem::Controls::Vector3Control* acceleration;
 
-  /// @brief Method FinishSetup, addr 0x69cf9a4, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x69b6c1c, size 0x70, virtual true, abstract: false, final false
   inline void FinishSetup();
 
-  /// @brief Method MakeCurrent, addr 0x69cf8c4, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method MakeCurrent, addr 0x69b6b3c, size 0x50, virtual true, abstract: false, final false
   inline void MakeCurrent();
 
   static inline ::UnityEngine::InputSystem::LinearAccelerationSensor* New_ctor();
 
-  /// @brief Method OnRemoved, addr 0x69cf914, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method OnRemoved, addr 0x69b6b8c, size 0x90, virtual true, abstract: false, final false
   inline void OnRemoved();
 
   constexpr ::UnityEngine::InputSystem::Controls::Vector3Control* const& __cordl_internal_get__acceleration_k__BackingField() const;
@@ -49,27 +49,27 @@ public:
 
   constexpr void __cordl_internal_set__acceleration_k__BackingField(::UnityEngine::InputSystem::Controls::Vector3Control* value);
 
-  /// @brief Method .ctor, addr 0x69cfa14, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69b6c8c, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputSystem::LinearAccelerationSensor* getStaticF__current_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_acceleration, addr 0x69cf818, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_acceleration, addr 0x69b6a90, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::Vector3Control* get_acceleration();
 
   /// [CompilerGenerated]
-  /// @brief Method get_current, addr 0x69cf828, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_current, addr 0x69b6aa0, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::LinearAccelerationSensor* get_current();
 
   static inline void setStaticF__current_k__BackingField(::UnityEngine::InputSystem::LinearAccelerationSensor* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_acceleration, addr 0x69cf820, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_acceleration, addr 0x69b6a98, size 0x8, virtual false, abstract: false, final false
   inline void set_acceleration(::UnityEngine::InputSystem::Controls::Vector3Control* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_current, addr 0x69cf874, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_current, addr 0x69b6aec, size 0x50, virtual false, abstract: false, final false
   static inline void set_current(::UnityEngine::InputSystem::LinearAccelerationSensor* value);
 
 protected:
@@ -87,7 +87,7 @@ public:
   LinearAccelerationSensor(LinearAccelerationSensor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10733 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10731 };
 
   /// [CompilerGenerated]
   /// @brief Field <acceleration>k__BackingField, offset: 0x188, size: 0x8, def value: None

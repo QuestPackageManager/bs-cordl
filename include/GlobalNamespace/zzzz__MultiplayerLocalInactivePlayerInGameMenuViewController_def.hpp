@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLocalInactivePlayerInGameMenuViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -116,42 +116,42 @@ public:
   /// @brief Field _tweeningManager, offset 0x80, size 0x8
   __declspec(property(get = __cordl_internal_get__tweeningManager, put = __cordl_internal_set__tweeningManager)) ::UnityW<::Tweening::TimeTweeningManager> _tweeningManager;
 
-  /// @brief Method DetailsToggleValueChanged, addr 0x5e0a900, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method DetailsToggleValueChanged, addr 0x5df1a70, size 0x1c, virtual false, abstract: false, final false
   inline void DetailsToggleValueChanged(bool isOn);
 
-  /// @brief Method DisconnectButtonPressed, addr 0x5e0a8cc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method DisconnectButtonPressed, addr 0x5df1a3c, size 0x34, virtual false, abstract: false, final false
   inline void DisconnectButtonPressed();
 
-  /// @brief Method HandleDisconnectPromptViewDidViewFinish, addr 0x5e0a91c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method HandleDisconnectPromptViewDidViewFinish, addr 0x5df1a8c, size 0xd4, virtual false, abstract: false, final false
   inline void HandleDisconnectPromptViewDidViewFinish(bool disconnect);
 
-  /// @brief Method HandleStateChanged, addr 0x5e0a9f0, size 0x274, virtual false, abstract: false, final false
+  /// @brief Method HandleStateChanged, addr 0x5df1b60, size 0x274, virtual false, abstract: false, final false
   inline void HandleStateChanged(::GlobalNamespace::MultiplayerController_State state);
 
   static inline ::GlobalNamespace::MultiplayerLocalInactivePlayerInGameMenuViewController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e0a76c, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5df18dc, size 0x160, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnDisable, addr 0x5e0a4e0, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5df1650, size 0xe8, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e0a320, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5df1490, size 0x1c0, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method Start, addr 0x5e0a5c8, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5df1738, size 0x1a4, virtual false, abstract: false, final false
   inline void Start();
 
   /// [CompilerGenerated]
-  /// @brief Method <HandleDisconnectPromptViewDidViewFinish>b__22_0, addr 0x5e0acf4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <HandleDisconnectPromptViewDidViewFinish>b__22_0, addr 0x5df1e64, size 0x1c, virtual false, abstract: false, final false
   inline void _HandleDisconnectPromptViewDidViewFinish_b__22_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <HandleStateChanged>b__23_0, addr 0x5e0ad10, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <HandleStateChanged>b__23_0, addr 0x5df1e80, size 0x18, virtual false, abstract: false, final false
   inline void _HandleStateChanged_b__23_0(float_t val);
 
   /// [CompilerGenerated]
-  /// @brief Method <HandleStateChanged>b__23_1, addr 0x5e0ad28, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <HandleStateChanged>b__23_1, addr 0x5df1e98, size 0x24, virtual false, abstract: false, final false
   inline void _HandleStateChanged_b__23_1();
 
   constexpr ::HMUI::ButtonBinder* const& __cordl_internal_get__buttonBinder() const;
@@ -250,7 +250,7 @@ public:
 
   constexpr void __cordl_internal_set__tweeningManager(::UnityW<::Tweening::TimeTweeningManager> value);
 
-  /// @brief Method .ctor, addr 0x5e0ac64, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df1dd4, size 0x90, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Mono/Net/Security/MonoSslServerAuthenticationOptions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Mono/Net/Security/zzzz__MonoSslAuthenticationOptions_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MonoSslServerAuthenticationOptions)
 namespace System::Net::Security {
 struct EncryptionPolicy;
@@ -68,50 +68,50 @@ public:
 
   constexpr void __cordl_internal_set__Options_k__BackingField(::System::Net::Security::SslServerAuthenticationOptions* value);
 
-  /// @brief Method .ctor, addr 0x643325c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x641a4d4, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_ClientCertificateRequired, addr 0x64360e8, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_ClientCertificateRequired, addr 0x641d360, size 0x18, virtual true, abstract: false, final false
   inline bool get_ClientCertificateRequired();
 
-  /// @brief Method get_ClientCertificates, addr 0x64361bc, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_ClientCertificates, addr 0x641d434, size 0x38, virtual true, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509CertificateCollection* get_ClientCertificates();
 
-  /// @brief Method get_EnabledSslProtocols, addr 0x64360b8, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_EnabledSslProtocols, addr 0x641d330, size 0x18, virtual true, abstract: false, final false
   inline ::System::Security::Authentication::SslProtocols get_EnabledSslProtocols();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Options, addr 0x6436078, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Options, addr 0x641d2f0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::Security::SslServerAuthenticationOptions* get_Options();
 
-  /// @brief Method get_ServerCertificate, addr 0x643618c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_ServerCertificate, addr 0x641d404, size 0x18, virtual true, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509Certificate* get_ServerCertificate();
 
-  /// @brief Method get_ServerMode, addr 0x6436080, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ServerMode, addr 0x641d2f8, size 0x8, virtual true, abstract: false, final false
   inline bool get_ServerMode();
 
-  /// @brief Method get_TargetHost, addr 0x643611c, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_TargetHost, addr 0x641d394, size 0x38, virtual true, abstract: false, final false
   inline ::StringW get_TargetHost();
 
-  /// @brief Method set_CertificateRevocationCheckMode, addr 0x6436088, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method set_CertificateRevocationCheckMode, addr 0x641d300, size 0x18, virtual true, abstract: false, final false
   inline void set_CertificateRevocationCheckMode(::System::Security::Cryptography::X509Certificates::X509RevocationMode value);
 
-  /// @brief Method set_ClientCertificateRequired, addr 0x6436100, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method set_ClientCertificateRequired, addr 0x641d378, size 0x1c, virtual true, abstract: false, final false
   inline void set_ClientCertificateRequired(bool value);
 
-  /// @brief Method set_ClientCertificates, addr 0x64361f4, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method set_ClientCertificates, addr 0x641d46c, size 0x38, virtual true, abstract: false, final false
   inline void set_ClientCertificates(::System::Security::Cryptography::X509Certificates::X509CertificateCollection* value);
 
-  /// @brief Method set_EnabledSslProtocols, addr 0x64360d0, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method set_EnabledSslProtocols, addr 0x641d348, size 0x18, virtual true, abstract: false, final false
   inline void set_EnabledSslProtocols(::System::Security::Authentication::SslProtocols value);
 
-  /// @brief Method set_EncryptionPolicy, addr 0x64360a0, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method set_EncryptionPolicy, addr 0x641d318, size 0x18, virtual true, abstract: false, final false
   inline void set_EncryptionPolicy(::System::Net::Security::EncryptionPolicy value);
 
-  /// @brief Method set_ServerCertificate, addr 0x64361a4, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method set_ServerCertificate, addr 0x641d41c, size 0x18, virtual true, abstract: false, final false
   inline void set_ServerCertificate(::System::Security::Cryptography::X509Certificates::X509Certificate* value);
 
-  /// @brief Method set_TargetHost, addr 0x6436154, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method set_TargetHost, addr 0x641d3cc, size 0x38, virtual true, abstract: false, final false
   inline void set_TargetHost(::StringW value);
 
 protected:
@@ -129,7 +129,7 @@ public:
   MonoSslServerAuthenticationOptions(MonoSslServerAuthenticationOptions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11973 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11971 };
 
   /// [CompilerGenerated]
   /// @brief Field <Options>k__BackingField, offset: 0x18, size: 0x8, def value: None

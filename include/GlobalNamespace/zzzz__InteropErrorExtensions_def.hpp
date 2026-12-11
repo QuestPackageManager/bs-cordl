@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/InteropErrorExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,7 +27,7 @@ class CORDL_TYPE InteropErrorExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method Info, addr 0x5f01bf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Info, addr 0x5ee8e5c, size 0x8, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::Interop_ErrorInfo Info(::GlobalNamespace::Interop_Error error);
 
 protected:

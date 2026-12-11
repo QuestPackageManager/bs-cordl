@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Mathematics/Geometry/Math.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -31,13 +31,13 @@ namespace Unity::Mathematics::Geometry {
 class CORDL_TYPE Math : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Transform, addr 0x6a8c55c, size 0x2d4, virtual false, abstract: false, final false
+  /// @brief Method Transform, addr 0x6a737d4, size 0x2d4, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::Geometry::MinMaxAABB Transform(::Unity::Mathematics::RigidTransform transform, ::Unity::Mathematics::Geometry::MinMaxAABB aabb);
 
-  /// @brief Method Transform, addr 0x6a8c9d4, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method Transform, addr 0x6a73c4c, size 0x18c, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::Geometry::MinMaxAABB Transform(::Unity::Mathematics::float3x3 transform, ::Unity::Mathematics::Geometry::MinMaxAABB aabb);
 
-  /// @brief Method Transform, addr 0x6a8c830, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method Transform, addr 0x6a73aa8, size 0x1a4, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::Geometry::MinMaxAABB Transform(::Unity::Mathematics::float4x4 transform, ::Unity::Mathematics::Geometry::MinMaxAABB aabb);
 
 protected:
@@ -55,7 +55,7 @@ public:
   Math(Math const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13464 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13462 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

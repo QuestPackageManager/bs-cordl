@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LocalizedTextAsset.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/Polyglot/zzzz__LocalizationLanguage_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LocalizedTextAsset)
 namespace GlobalNamespace {
 class LocalizedTextAsset_TextInfo;
@@ -73,7 +73,7 @@ public:
 
   constexpr void __cordl_internal_set_localizedText(::UnityW<::UnityEngine::TextAsset> value);
 
-  /// @brief Method .ctor, addr 0x5d38370, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1fc30, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -125,10 +125,10 @@ public:
 
   static inline ::GlobalNamespace::LocalizedTextAsset___c* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d383c8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1fc88, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method <get_localizedText>b__6_0, addr 0x5d383cc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <get_localizedText>b__6_0, addr 0x5d1fc8c, size 0x1c, virtual false, abstract: false, final false
   inline bool _get_localizedText_b__6_0(::GlobalNamespace::LocalizedTextAsset_TextInfo* t);
 
   static inline ::GlobalNamespace::LocalizedTextAsset___c* getStaticF___9();
@@ -181,10 +181,10 @@ public:
 
   constexpr void __cordl_internal_set_language(::BGLib::Polyglot::LocalizationLanguage value);
 
-  /// @brief Method .ctor, addr 0x5d38318, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1fbd8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method <get_localizedText>b__1, addr 0x5d383e8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <get_localizedText>b__1, addr 0x5d1fca8, size 0x20, virtual false, abstract: false, final false
   inline bool _get_localizedText_b__1(::GlobalNamespace::LocalizedTextAsset_TextInfo* t);
 
 protected:
@@ -252,13 +252,13 @@ public:
 
   constexpr void __cordl_internal_set__textInfos(::ArrayW<::GlobalNamespace::LocalizedTextAsset_TextInfo*> value);
 
-  /// @brief Method .ctor, addr 0x5d3831c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1fbdc, size 0x54, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_localizedText, addr 0x5d2bd1c, size 0x34c, virtual false, abstract: false, final false
+  /// @brief Method get_localizedText, addr 0x5d135dc, size 0x34c, virtual false, abstract: false, final false
   inline ::StringW get_localizedText();
 
-  /// @brief Method get_textInfos, addr 0x5d38310, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_textInfos, addr 0x5d1fbd0, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::LocalizedTextAsset_TextInfo*> get_textInfos();
 
 protected:

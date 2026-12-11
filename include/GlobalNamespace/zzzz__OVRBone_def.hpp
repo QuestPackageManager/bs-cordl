@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRBone.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRSkeleton_def.hpp"
@@ -48,7 +48,7 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x6366acc, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x634dd38, size 0xa8, virtual true, abstract: false, final true
   inline void Dispose();
 
   static inline ::GlobalNamespace::OVRBone* New_ctor();
@@ -73,37 +73,37 @@ public:
 
   constexpr void __cordl_internal_set__Transform_k__BackingField(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x6366b74, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x634dde0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6368f2c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6350198, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRSkeleton_BoneId id, int16_t parentBoneIndex, ::UnityEngine::Transform* trans);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Id, addr 0x6368efc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Id, addr 0x6350168, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRSkeleton_BoneId get_Id();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ParentBoneIndex, addr 0x6368f0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ParentBoneIndex, addr 0x6350178, size 0x8, virtual false, abstract: false, final false
   inline int16_t get_ParentBoneIndex();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Transform, addr 0x6368f1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Transform, addr 0x6350188, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_Transform();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_Id, addr 0x6368f04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Id, addr 0x6350170, size 0x8, virtual false, abstract: false, final false
   inline void set_Id(::GlobalNamespace::OVRSkeleton_BoneId value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ParentBoneIndex, addr 0x6368f14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ParentBoneIndex, addr 0x6350180, size 0x8, virtual false, abstract: false, final false
   inline void set_ParentBoneIndex(int16_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Transform, addr 0x6368f24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Transform, addr 0x6350190, size 0x8, virtual false, abstract: false, final false
   inline void set_Transform(::UnityEngine::Transform* value);
 
 protected:
@@ -121,7 +121,7 @@ public:
   OVRBone(OVRBone const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8112 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8110 };
 
   /// [CompilerGenerated]
   /// @brief Field <Id>k__BackingField, offset: 0x10, size: 0x4, def value: None

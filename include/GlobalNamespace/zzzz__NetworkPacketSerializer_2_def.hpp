@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NetworkPacketSerializer_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "LiteNetLib/Utils/zzzz__INetSerializable_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NetworkPacketSerializer_2)
 namespace GlobalNamespace {
@@ -158,7 +158,7 @@ public:
   NetworkPacketSerializer_2___c__12_1(NetworkPacketSerializer_2___c__12_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18803 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18801 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -206,7 +206,7 @@ public:
   NetworkPacketSerializer_2___c__DisplayClass10_0_1(NetworkPacketSerializer_2___c__DisplayClass10_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18804 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18802 };
 
   /// @brief Field callback, offset: 0x10, size: 0x8, def value: None
   ::System::Action_1<TPacket>* ___callback;
@@ -269,7 +269,7 @@ public:
   NetworkPacketSerializer_2___c__DisplayClass11_0_1(NetworkPacketSerializer_2___c__DisplayClass11_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18805 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18803 };
 
   /// @brief Field callback, offset: 0x10, size: 0x8, def value: None
   ::System::Action_1<TPacket>* ___callback;
@@ -323,7 +323,7 @@ public:
   NetworkPacketSerializer_2___c__DisplayClass13_0_1(NetworkPacketSerializer_2___c__DisplayClass13_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18806 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18804 };
 
   /// @brief Field constructor, offset: 0x10, size: 0x8, def value: None
   ::System::Func_1<TPacket>* ___constructor;
@@ -395,7 +395,7 @@ public:
   NetworkPacketSerializer_2___c__DisplayClass14_0_1(NetworkPacketSerializer_2___c__DisplayClass14_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18807 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18805 };
 
   /// @brief Field constructor, offset: 0x10, size: 0x8, def value: None
   ::System::Func_2<TData, TPacket>* ___constructor;
@@ -452,7 +452,7 @@ public:
   NetworkPacketSerializer_2___c__DisplayClass16_0(NetworkPacketSerializer_2___c__DisplayClass16_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18808 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18806 };
 
   /// @brief Field subSubSerializer, offset: 0x10, size: 0x8, def value: None
   ::GlobalNamespace::INetworkPacketSubSerializer_1<TData>* ___subSubSerializer;
@@ -665,7 +665,7 @@ public:
   NetworkPacketSerializer_2(NetworkPacketSerializer_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18809 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18807 };
 
   /// @brief Field _messsageHandlers, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::Dictionary_2<uint8_t, ::System::Action_3<::LiteNetLib::Utils::NetDataReader*, int32_t, TData>*>* ____messsageHandlers;

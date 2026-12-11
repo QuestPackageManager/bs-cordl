@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLevelLoader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapLevelDataVersion_def.hpp"
@@ -140,11 +140,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5e6ab8c, size 0x4d8, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e51df8, size 0x4d8, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5e6b064, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5e522d0, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -264,22 +264,22 @@ public:
   /// @brief Convert operator to "::Zenject::ITickable"
   constexpr operator ::Zenject::ITickable*() noexcept;
 
-  /// @brief Method ClearLoading, addr 0x5e6a8d0, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method ClearLoading, addr 0x5e51b3c, size 0x48, virtual false, abstract: false, final false
   inline void ClearLoading();
 
   /// [AsyncStateMachine(typeof(MultiplayerLevelLoader::<LoadBeatmapLevelDataAsync>d__21))]
-  /// @brief Method LoadBeatmapLevelDataAsync, addr 0x5e6a7dc, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method LoadBeatmapLevelDataAsync, addr 0x5e51a48, size 0xec, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::GlobalNamespace::LoadBeatmapLevelDataResult>* LoadBeatmapLevelDataAsync(::GlobalNamespace::ILevelGameplaySetupData* gameplaySetupData);
 
-  /// @brief Method LoadLevel, addr 0x5e6a740, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method LoadLevel, addr 0x5e519ac, size 0x9c, virtual false, abstract: false, final false
   inline void LoadLevel(::GlobalNamespace::ILevelGameplaySetupData* gameplaySetupData, int64_t initialStartTime);
 
   static inline ::GlobalNamespace::MultiplayerLevelLoader* New_ctor();
 
-  /// @brief Method SetNewStartTime, addr 0x5e6a8c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetNewStartTime, addr 0x5e51b34, size 0x8, virtual false, abstract: false, final false
   inline void SetNewStartTime(int64_t newStartTime);
 
-  /// @brief Method Tick, addr 0x5e6a918, size 0x270, virtual true, abstract: false, final true
+  /// @brief Method Tick, addr 0x5e51b84, size 0x270, virtual true, abstract: false, final true
   inline void Tick();
 
   constexpr ::GlobalNamespace::IBeatmapLevelData* const& __cordl_internal_get__beatmapLevelData() const;
@@ -354,26 +354,26 @@ public:
 
   constexpr void __cordl_internal_set_stillDownloadingSongEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e6ab88, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e51df4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_countdownFinishedEvent, addr 0x5e6a5c0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_countdownFinishedEvent, addr 0x5e5182c, size 0xc0, virtual false, abstract: false, final false
   inline void add_countdownFinishedEvent(::System::Action_2<::GlobalNamespace::ILevelGameplaySetupData*, ::GlobalNamespace::IBeatmapLevelData*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_stillDownloadingSongEvent, addr 0x5e6a468, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_stillDownloadingSongEvent, addr 0x5e516d4, size 0xac, virtual false, abstract: false, final false
   inline void add_stillDownloadingSongEvent(::System::Action* value);
 
   /// @brief Convert to "::Zenject::ITickable"
   constexpr ::Zenject::ITickable* i___Zenject__ITickable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_countdownFinishedEvent, addr 0x5e6a680, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_countdownFinishedEvent, addr 0x5e518ec, size 0xc0, virtual false, abstract: false, final false
   inline void remove_countdownFinishedEvent(::System::Action_2<::GlobalNamespace::ILevelGameplaySetupData*, ::GlobalNamespace::IBeatmapLevelData*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_stillDownloadingSongEvent, addr 0x5e6a514, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_stillDownloadingSongEvent, addr 0x5e51780, size 0xac, virtual false, abstract: false, final false
   inline void remove_stillDownloadingSongEvent(::System::Action* value);
 
 protected:

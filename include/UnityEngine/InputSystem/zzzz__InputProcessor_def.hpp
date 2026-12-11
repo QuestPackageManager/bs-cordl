@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/InputProcessor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -71,7 +71,7 @@ public:
   static ::UnityEngine::InputSystem::InputProcessor_CachingPolicy const EvaluateOnEveryRead;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10686 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10684 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -101,7 +101,7 @@ public:
   /// @brief Field s_Processors, offset 0xffffffff, size 0x10
   __declspec(property(get = getStaticF_s_Processors, put = setStaticF_s_Processors)) ::UnityEngine::InputSystem::Utilities::TypeTable s_Processors;
 
-  /// @brief Method GetValueTypeFromType, addr 0x6985f60, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method GetValueTypeFromType, addr 0x696d1d8, size 0xd4, virtual false, abstract: false, final false
   static inline ::System::Type* GetValueTypeFromType(::System::Type* processorType);
 
   static inline ::UnityEngine::InputSystem::InputProcessor* New_ctor();
@@ -112,12 +112,12 @@ public:
   /// @brief Method ProcessAsObject, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Object* ProcessAsObject(::System::Object* value, ::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method .ctor, addr 0x698603c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x696d2b4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputSystem::Utilities::TypeTable getStaticF_s_Processors();
 
-  /// @brief Method get_cachingPolicy, addr 0x6986034, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_cachingPolicy, addr 0x696d2ac, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputProcessor_CachingPolicy get_cachingPolicy();
 
   static inline void setStaticF_s_Processors(::UnityEngine::InputSystem::Utilities::TypeTable value);
@@ -137,7 +137,7 @@ public:
   InputProcessor(InputProcessor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10687 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10685 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UI/MaskUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,30 +35,30 @@ namespace UnityEngine::UI {
 class CORDL_TYPE MaskUtilities : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method FindRootSortOverrideCanvas, addr 0x72d6338, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method FindRootSortOverrideCanvas, addr 0x72bd5bc, size 0x1c0, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Transform> FindRootSortOverrideCanvas(::UnityEngine::Transform* start);
 
-  /// @brief Method GetRectMaskForClippable, addr 0x72d6b68, size 0x458, virtual false, abstract: false, final false
+  /// @brief Method GetRectMaskForClippable, addr 0x72bddec, size 0x458, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::UI::RectMask2D> GetRectMaskForClippable(::UnityEngine::UI::IClippable* clippable);
 
-  /// @brief Method GetRectMasksForClip, addr 0x72d6fc0, size 0x3ac, virtual false, abstract: false, final false
+  /// @brief Method GetRectMasksForClip, addr 0x72be244, size 0x3ac, virtual false, abstract: false, final false
   static inline void GetRectMasksForClip(::UnityEngine::UI::RectMask2D* clipper, ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::UI::RectMask2D>>* masks);
 
-  /// @brief Method GetStencilDepth, addr 0x72d64f8, size 0x2a0, virtual false, abstract: false, final false
+  /// @brief Method GetStencilDepth, addr 0x72bd77c, size 0x2a0, virtual false, abstract: false, final false
   static inline int32_t GetStencilDepth(::UnityEngine::Transform* transform, ::UnityEngine::Transform* stopAfter);
 
-  /// @brief Method IsDescendantOrSelf, addr 0x72d6a18, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method IsDescendantOrSelf, addr 0x72bdc9c, size 0x150, virtual false, abstract: false, final false
   static inline bool IsDescendantOrSelf(::UnityEngine::Transform* father, ::UnityEngine::Transform* child);
 
   static inline ::UnityEngine::UI::MaskUtilities* New_ctor();
 
-  /// @brief Method Notify2DMaskStateChanged, addr 0x72d6798, size 0x280, virtual false, abstract: false, final false
+  /// @brief Method Notify2DMaskStateChanged, addr 0x72bda1c, size 0x280, virtual false, abstract: false, final false
   static inline void Notify2DMaskStateChanged(::UnityEngine::Component* mask);
 
-  /// @brief Method NotifyStencilStateChanged, addr 0x72d5b8c, size 0x27c, virtual false, abstract: false, final false
+  /// @brief Method NotifyStencilStateChanged, addr 0x72bce10, size 0x27c, virtual false, abstract: false, final false
   static inline void NotifyStencilStateChanged(::UnityEngine::Component* mask);
 
-  /// @brief Method .ctor, addr 0x72d736c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72be5f0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -76,7 +76,7 @@ public:
   MaskUtilities(MaskUtilities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18016 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18014 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRTracker.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -43,7 +43,7 @@ public:
   constexpr OVRTracker_Frustum(float_t nearZ, float_t farZ, ::UnityEngine::Vector2 fov) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7919 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7917 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -87,36 +87,36 @@ public:
 
   __declspec(property(get = get_isPresent)) bool isPresent;
 
-  /// @brief Method GetFrustum, addr 0x633c8c0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method GetFrustum, addr 0x6323b2c, size 0xb4, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRTracker_Frustum GetFrustum(int32_t tracker);
 
-  /// @brief Method GetPose, addr 0x633c974, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method GetPose, addr 0x6323be0, size 0x214, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPose GetPose(int32_t tracker);
 
-  /// @brief Method GetPoseValid, addr 0x633cb88, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method GetPoseValid, addr 0x6323df4, size 0xec, virtual false, abstract: false, final false
   inline bool GetPoseValid(int32_t tracker);
 
-  /// @brief Method GetPresent, addr 0x633c7d4, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method GetPresent, addr 0x6323a40, size 0xec, virtual false, abstract: false, final false
   inline bool GetPresent(int32_t tracker);
 
   static inline ::GlobalNamespace::OVRTracker* New_ctor();
 
-  /// @brief Method .ctor, addr 0x633cc74, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6323ee0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_count, addr 0x633c798, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_count, addr 0x6323a04, size 0x3c, virtual false, abstract: false, final false
   inline int32_t get_count();
 
-  /// @brief Method get_isEnabled, addr 0x633c664, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_isEnabled, addr 0x63238d0, size 0x98, virtual false, abstract: false, final false
   inline bool get_isEnabled();
 
-  /// @brief Method get_isPositionTracked, addr 0x633c610, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_isPositionTracked, addr 0x632387c, size 0x54, virtual false, abstract: false, final false
   inline bool get_isPositionTracked();
 
-  /// @brief Method get_isPresent, addr 0x633c578, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_isPresent, addr 0x63237e4, size 0x98, virtual false, abstract: false, final false
   inline bool get_isPresent();
 
-  /// @brief Method set_isEnabled, addr 0x633c6fc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method set_isEnabled, addr 0x6323968, size 0x9c, virtual false, abstract: false, final false
   inline void set_isEnabled(bool value);
 
 protected:
@@ -134,7 +134,7 @@ public:
   OVRTracker(OVRTracker const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7920 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7918 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

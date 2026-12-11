@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CustomLevelLoader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -54,7 +54,7 @@ public:
 
   constexpr void __cordl_internal_set__defaultEnvironmentInfo(::UnityEngine::AddressableAssets::AssetReferenceT_1<::UnityW<::GlobalNamespace::EnvironmentInfoSO>>* value);
 
-  /// @brief Method .ctor, addr 0x39b9c30, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a4448, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::GlobalNamespace::ICustomLevelLoader"
@@ -75,7 +75,7 @@ public:
   CustomLevelLoader(CustomLevelLoader const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14269 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14267 };
 
   /// [Nullable(1)]
   /// [SerializeField]

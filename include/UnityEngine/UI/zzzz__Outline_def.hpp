@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UI/Outline.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UI/zzzz__Shadow_def.hpp"
@@ -23,12 +23,12 @@ namespace UnityEngine::UI {
 class CORDL_TYPE Outline : public ::UnityEngine::UI::Shadow {
 public:
   // Declarations
-  /// @brief Method ModifyMesh, addr 0x72ea684, size 0x254, virtual true, abstract: false, final false
+  /// @brief Method ModifyMesh, addr 0x72d1908, size 0x254, virtual true, abstract: false, final false
   inline void ModifyMesh(::UnityEngine::UI::VertexHelper* vh);
 
   static inline ::UnityEngine::UI::Outline* New_ctor();
 
-  /// @brief Method .ctor, addr 0x72ea660, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72d18e4, size 0x24, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -46,7 +46,7 @@ public:
   Outline(Outline const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18064 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18062 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

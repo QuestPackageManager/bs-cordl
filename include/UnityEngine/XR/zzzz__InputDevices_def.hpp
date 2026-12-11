@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/InputDevices.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(InputDevices)
@@ -53,42 +53,42 @@ public:
   /// @brief Field deviceDisconnected, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_deviceDisconnected, put = setStaticF_deviceDisconnected)) ::System::Action_1<::UnityEngine::XR::InputDevice>* deviceDisconnected;
 
-  /// @brief Method GetDeviceAtXRNode, addr 0x73126d4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetDeviceAtXRNode, addr 0x72f995c, size 0x44, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::InputDevice GetDeviceAtXRNode(::UnityEngine::XR::XRNode node);
 
-  /// @brief Method GetDeviceCharacteristics, addr 0x7311f74, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetDeviceCharacteristics, addr 0x72f91f8, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::InputDeviceCharacteristics GetDeviceCharacteristics(uint64_t deviceId);
 
-  /// @brief Method GetDeviceManufacturer, addr 0x7311e4c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method GetDeviceManufacturer, addr 0x72f90d0, size 0xcc, virtual false, abstract: false, final false
   static inline ::StringW GetDeviceManufacturer(uint64_t deviceId);
 
-  /// @brief Method GetDeviceManufacturer_Injected, addr 0x7312874, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetDeviceManufacturer_Injected, addr 0x72f9afc, size 0x44, virtual false, abstract: false, final false
   static inline void GetDeviceManufacturer_Injected(uint64_t deviceId, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> ret);
 
-  /// @brief Method GetDeviceName, addr 0x7311d60, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method GetDeviceName, addr 0x72f8fe4, size 0xcc, virtual false, abstract: false, final false
   static inline ::StringW GetDeviceName(uint64_t deviceId);
 
-  /// @brief Method GetDeviceName_Injected, addr 0x7312830, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetDeviceName_Injected, addr 0x72f9ab8, size 0x44, virtual false, abstract: false, final false
   static inline void GetDeviceName_Injected(uint64_t deviceId, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> ret);
 
   /// [RequiredByNativeCode]
-  /// @brief Method InvokeConnectionEvent, addr 0x7312718, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method InvokeConnectionEvent, addr 0x72f99a0, size 0xc4, virtual false, abstract: false, final false
   static inline void InvokeConnectionEvent(uint64_t deviceId, ::UnityEngine::XR::ConnectionChangeType change);
 
-  /// @brief Method IsDeviceValid, addr 0x7311d04, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method IsDeviceValid, addr 0x72f8f88, size 0x3c, virtual false, abstract: false, final false
   static inline bool IsDeviceValid(uint64_t deviceId);
 
-  /// @brief Method SendHapticImpulse, addr 0x73120a8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method SendHapticImpulse, addr 0x72f932c, size 0x5c, virtual false, abstract: false, final false
   static inline bool SendHapticImpulse(uint64_t deviceId, uint32_t channel, float_t amplitude, float_t duration);
 
-  /// @brief Method StopHaptics, addr 0x731215c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method StopHaptics, addr 0x72f93e0, size 0x3c, virtual false, abstract: false, final false
   static inline void StopHaptics(uint64_t deviceId);
 
-  /// @brief Method TryGetFeatureValue_bool, addr 0x7312230, size 0x148, virtual false, abstract: false, final false
-  static inline bool TryGetFeatureValue_bool(uint64_t deviceId, ::StringW usage, ::by_ref<bool> value);
+  /// @brief Method TryGetFeatureValue_UInt32, addr 0x72f94b8, size 0x148, virtual false, abstract: false, final false
+  static inline bool TryGetFeatureValue_UInt32(uint64_t deviceId, ::StringW usage, ::by_ref<uint32_t> value);
 
-  /// @brief Method TryGetFeatureValue_bool_Injected, addr 0x73127dc, size 0x54, virtual false, abstract: false, final false
-  static inline bool TryGetFeatureValue_bool_Injected(uint64_t deviceId, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> usage, ::by_ref<bool> value);
+  /// @brief Method TryGetFeatureValue_UInt32_Injected, addr 0x72f9a64, size 0x54, virtual false, abstract: false, final false
+  static inline bool TryGetFeatureValue_UInt32_Injected(uint64_t deviceId, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> usage, ::by_ref<uint32_t> value);
 
   static inline ::System::Action_1<::UnityEngine::XR::InputDevice>* getStaticF_deviceConfigChanged();
 
@@ -117,7 +117,7 @@ public:
   InputDevices(InputDevices const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22477 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22393 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

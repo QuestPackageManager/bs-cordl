@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Base64Encoder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Base64Encoder)
 // Forward declare root types
@@ -30,10 +30,10 @@ public:
   /// @brief Field leftOverBytesCount, offset 0x18, size 0x4
   __declspec(property(get = __cordl_internal_get_leftOverBytesCount, put = __cordl_internal_set_leftOverBytesCount)) int32_t leftOverBytesCount;
 
-  /// @brief Method Encode, addr 0x65f74d0, size 0x348, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x65de748, size 0x348, virtual false, abstract: false, final false
   inline void Encode(::ArrayW<uint8_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method Flush, addr 0x65f7818, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Flush, addr 0x65dea90, size 0xac, virtual false, abstract: false, final false
   inline void Flush();
 
   static inline ::System::Xml::Base64Encoder* New_ctor();
@@ -59,7 +59,7 @@ public:
 
   constexpr void __cordl_internal_set_leftOverBytesCount(int32_t value);
 
-  /// @brief Method .ctor, addr 0x65f747c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65de6f4, size 0x54, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -77,7 +77,7 @@ public:
   Base64Encoder(Base64Encoder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11215 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11213 };
 
   /// @brief Field leftOverBytes, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<uint8_t> ___leftOverBytes;

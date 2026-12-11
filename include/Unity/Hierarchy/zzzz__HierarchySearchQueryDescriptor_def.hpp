@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Unity/Hierarchy/HierarchySearchQueryDescriptor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Hierarchy/zzzz__HierarchySearchFilter_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(HierarchySearchQueryDescriptor)
 namespace System::Collections::Generic {
 template <typename T> class HashSet_1;
@@ -54,13 +54,13 @@ public:
 
   static inline ::Unity::Hierarchy::HierarchySearchQueryDescriptor___c* New_ctor();
 
-  /// @brief Method <.ctor>b__36_0, addr 0x6fd792c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__36_0, addr 0x6fbebb0, size 0xc4, virtual false, abstract: false, final false
   inline bool __ctor_b__36_0(::Unity::Hierarchy::HierarchySearchFilter f);
 
-  /// @brief Method <.ctor>b__36_1, addr 0x6fd79f0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__36_1, addr 0x6fbec74, size 0xb8, virtual false, abstract: false, final false
   inline bool __ctor_b__36_1(::Unity::Hierarchy::HierarchySearchFilter f);
 
-  /// @brief Method .ctor, addr 0x6fd7928, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fbebac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Unity::Hierarchy::HierarchySearchQueryDescriptor___c* getStaticF___9();
@@ -90,7 +90,7 @@ public:
   HierarchySearchQueryDescriptor___c(HierarchySearchQueryDescriptor___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22712 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22628 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -152,21 +152,21 @@ public:
   __declspec(property(get = getStaticF_s_SystemFilters, put = setStaticF_s_SystemFilters)) ::System::Collections::Generic::HashSet_1<::StringW>* s_SystemFilters;
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.HierarchyModule" })]
-  /// @brief Method BuildFilterQuery, addr 0x6fd7558, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method BuildFilterQuery, addr 0x6fbe7dc, size 0x68, virtual false, abstract: false, final false
   inline ::StringW BuildFilterQuery();
 
-  /// @brief Method BuildQuery, addr 0x6fd7074, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method BuildQuery, addr 0x6fbe2f8, size 0x13c, virtual false, abstract: false, final false
   inline ::StringW BuildQuery();
 
-  /// @brief Method BuildSystemFilterQuery, addr 0x6fd75c0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method BuildSystemFilterQuery, addr 0x6fbe844, size 0x68, virtual false, abstract: false, final false
   inline ::StringW BuildSystemFilterQuery();
 
-  /// @brief Method BuildTextQuery, addr 0x6fd7628, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method BuildTextQuery, addr 0x6fbe8ac, size 0x11c, virtual false, abstract: false, final false
   inline ::StringW BuildTextQuery();
 
   static inline ::Unity::Hierarchy::HierarchySearchQueryDescriptor* New_ctor(::ArrayW<::Unity::Hierarchy::HierarchySearchFilter> filters, ::ArrayW<::StringW> textValues);
 
-  /// @brief Method ToString, addr 0x6fd7554, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6fbe7d8, size 0x4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// @brief Method Where, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -208,7 +208,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Query(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6fd71b0, size 0x3a4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fbe434, size 0x3a4, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::Unity::Hierarchy::HierarchySearchFilter> filters, ::ArrayW<::StringW> textValues);
 
   static inline ::Unity::Hierarchy::HierarchySearchQueryDescriptor* getStaticF_s_Empty();
@@ -218,18 +218,18 @@ public:
   static inline ::System::Collections::Generic::HashSet_1<::StringW>* getStaticF_s_SystemFilters();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Filters, addr 0x6fd6fa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Filters, addr 0x6fbe22c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::Unity::Hierarchy::HierarchySearchFilter> get_Filters();
 
-  /// @brief Method get_Query, addr 0x6fd6fd8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_Query, addr 0x6fbe25c, size 0x9c, virtual false, abstract: false, final false
   inline ::StringW get_Query();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SystemFilters, addr 0x6fd6f98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SystemFilters, addr 0x6fbe21c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::Unity::Hierarchy::HierarchySearchFilter> get_SystemFilters();
 
   /// [CompilerGenerated]
-  /// @brief Method get_TextValues, addr 0x6fd6fb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TextValues, addr 0x6fbe23c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> get_TextValues();
 
   static inline void setStaticF_s_Empty(::Unity::Hierarchy::HierarchySearchQueryDescriptor* value);
@@ -239,23 +239,23 @@ public:
   static inline void setStaticF_s_SystemFilters(::System::Collections::Generic::HashSet_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Filters, addr 0x6fd6fb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Filters, addr 0x6fbe234, size 0x8, virtual false, abstract: false, final false
   inline void set_Filters(::ArrayW<::Unity::Hierarchy::HierarchySearchFilter> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Invalid, addr 0x6fd6fd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Invalid, addr 0x6fbe254, size 0x8, virtual false, abstract: false, final false
   inline void set_Invalid(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Strict, addr 0x6fd6fc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Strict, addr 0x6fbe24c, size 0x8, virtual false, abstract: false, final false
   inline void set_Strict(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_SystemFilters, addr 0x6fd6fa0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SystemFilters, addr 0x6fbe224, size 0x8, virtual false, abstract: false, final false
   inline void set_SystemFilters(::ArrayW<::Unity::Hierarchy::HierarchySearchFilter> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_TextValues, addr 0x6fd6fc0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_TextValues, addr 0x6fbe244, size 0x8, virtual false, abstract: false, final false
   inline void set_TextValues(::ArrayW<::StringW> value);
 
 protected:
@@ -273,7 +273,7 @@ public:
   HierarchySearchQueryDescriptor(HierarchySearchQueryDescriptor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22713 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22629 };
 
   /// @brief Field m_Query, offset: 0x10, size: 0x8, def value: None
   ::StringW ___m_Query;

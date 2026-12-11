@@ -78,7 +78,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(&::UnityEngine::UIElements::UIToolkitConverters___c::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x713d178;
+  constexpr static std::size_t addrs = 0x71243fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters___c*>(), { ".ctor", {}, {} })));
@@ -91,7 +91,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_0)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d17c;
+  constexpr static std::size_t addrs = 0x7124400;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -105,7 +105,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_1)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d1f4;
+  constexpr static std::size_t addrs = 0x7124478;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -119,7 +119,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_2)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d26c;
+  constexpr static std::size_t addrs = 0x71244f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -133,7 +133,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_3)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d2e4;
+  constexpr static std::size_t addrs = 0x7124568;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -147,7 +147,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_4)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d35c;
+  constexpr static std::size_t addrs = 0x71245e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -161,7 +161,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_5)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d3d4;
+  constexpr static std::size_t addrs = 0x7124658;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -175,7 +175,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_6)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d44c;
+  constexpr static std::size_t addrs = 0x71246d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -189,7 +189,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_7)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d4c4;
+  constexpr static std::size_t addrs = 0x7124748;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -203,7 +203,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_8)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d53c;
+  constexpr static std::size_t addrs = 0x71247c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -217,7 +217,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_9)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d5b4;
+  constexpr static std::size_t addrs = 0x7124838;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -231,7 +231,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_10)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d62c;
+  constexpr static std::size_t addrs = 0x71248b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -245,7 +245,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_11)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d6a4;
+  constexpr static std::size_t addrs = 0x7124928;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -259,7 +259,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_12)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d71c;
+  constexpr static std::size_t addrs = 0x71249a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -273,7 +273,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_13)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d794;
+  constexpr static std::size_t addrs = 0x7124a18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -287,7 +287,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_14)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d80c;
+  constexpr static std::size_t addrs = 0x7124a90;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -301,7 +301,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_15)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d884;
+  constexpr static std::size_t addrs = 0x7124b08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -315,7 +315,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_16)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d8fc;
+  constexpr static std::size_t addrs = 0x7124b80;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -329,7 +329,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_17)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d974;
+  constexpr static std::size_t addrs = 0x7124bf8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -343,7 +343,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_18)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713d9ec;
+  constexpr static std::size_t addrs = 0x7124c70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -357,7 +357,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_19)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713da64;
+  constexpr static std::size_t addrs = 0x7124ce8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -371,7 +371,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_20)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713dadc;
+  constexpr static std::size_t addrs = 0x7124d60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -385,7 +385,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_21)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713db54;
+  constexpr static std::size_t addrs = 0x7124dd8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -399,7 +399,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_22)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713dbcc;
+  constexpr static std::size_t addrs = 0x7124e50;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -413,7 +413,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_23)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713dc44;
+  constexpr static std::size_t addrs = 0x7124ec8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -427,7 +427,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_24)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713dcbc;
+  constexpr static std::size_t addrs = 0x7124f40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -441,7 +441,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_25)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713dd34;
+  constexpr static std::size_t addrs = 0x7124fb8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -455,7 +455,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_26)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713ddac;
+  constexpr static std::size_t addrs = 0x7125030;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -469,7 +469,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_27)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713de24;
+  constexpr static std::size_t addrs = 0x71250a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -483,7 +483,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_28)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713de9c;
+  constexpr static std::size_t addrs = 0x7125120;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -497,7 +497,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_29)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713df14;
+  constexpr static std::size_t addrs = 0x7125198;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -511,7 +511,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_30)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713df8c;
+  constexpr static std::size_t addrs = 0x7125210;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -525,7 +525,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_31)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e004;
+  constexpr static std::size_t addrs = 0x7125288;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -539,7 +539,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_32)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e07c;
+  constexpr static std::size_t addrs = 0x7125300;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -553,7 +553,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_33)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e0f4;
+  constexpr static std::size_t addrs = 0x7125378;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -567,7 +567,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_34)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e16c;
+  constexpr static std::size_t addrs = 0x71253f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -581,7 +581,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_35)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e1e4;
+  constexpr static std::size_t addrs = 0x7125468;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -595,7 +595,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_36)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e25c;
+  constexpr static std::size_t addrs = 0x71254e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -609,7 +609,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_37)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e2d4;
+  constexpr static std::size_t addrs = 0x7125558;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -623,7 +623,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_38)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e34c;
+  constexpr static std::size_t addrs = 0x71255d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -637,7 +637,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_39)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e3c4;
+  constexpr static std::size_t addrs = 0x7125648;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -651,7 +651,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_40)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e43c;
+  constexpr static std::size_t addrs = 0x71256c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -665,7 +665,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_41)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e4b4;
+  constexpr static std::size_t addrs = 0x7125738;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -679,7 +679,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_42)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e52c;
+  constexpr static std::size_t addrs = 0x71257b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -693,7 +693,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_43)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e5a4;
+  constexpr static std::size_t addrs = 0x7125828;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -707,7 +707,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_44)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e61c;
+  constexpr static std::size_t addrs = 0x71258a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -721,7 +721,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_45)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e694;
+  constexpr static std::size_t addrs = 0x7125918;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -735,7 +735,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_46)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e70c;
+  constexpr static std::size_t addrs = 0x7125990;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -749,7 +749,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_47)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e784;
+  constexpr static std::size_t addrs = 0x7125a08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -763,7 +763,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_48)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e7fc;
+  constexpr static std::size_t addrs = 0x7125a80;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -777,7 +777,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_49)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e874;
+  constexpr static std::size_t addrs = 0x7125af8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -791,7 +791,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_50)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e8ec;
+  constexpr static std::size_t addrs = 0x7125b70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -805,7 +805,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_51)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e964;
+  constexpr static std::size_t addrs = 0x7125be8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -819,7 +819,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_52)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713e9dc;
+  constexpr static std::size_t addrs = 0x7125c60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -833,7 +833,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_53)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713ea54;
+  constexpr static std::size_t addrs = 0x7125cd8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -847,7 +847,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_54)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713eacc;
+  constexpr static std::size_t addrs = 0x7125d50;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -861,7 +861,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_55)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713eb44;
+  constexpr static std::size_t addrs = 0x7125dc8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -875,7 +875,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_56)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713ebbc;
+  constexpr static std::size_t addrs = 0x7125e40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -889,7 +889,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_57)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713ec34;
+  constexpr static std::size_t addrs = 0x7125eb8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -903,7 +903,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_58)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713ecac;
+  constexpr static std::size_t addrs = 0x7125f30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -917,7 +917,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_59)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713ed24;
+  constexpr static std::size_t addrs = 0x7125fa8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -931,7 +931,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_60)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713ed9c;
+  constexpr static std::size_t addrs = 0x7126020;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -945,7 +945,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_61)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713ee14;
+  constexpr static std::size_t addrs = 0x7126098;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -959,7 +959,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_62)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713ee8c;
+  constexpr static std::size_t addrs = 0x7126110;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -973,7 +973,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_63)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713ef04;
+  constexpr static std::size_t addrs = 0x7126188;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -987,7 +987,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_64)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713ef7c;
+  constexpr static std::size_t addrs = 0x7126200;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1001,7 +1001,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_65)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713eff4;
+  constexpr static std::size_t addrs = 0x7126278;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1015,7 +1015,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_66)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f06c;
+  constexpr static std::size_t addrs = 0x71262f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1029,7 +1029,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_67)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f0e4;
+  constexpr static std::size_t addrs = 0x7126368;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1043,7 +1043,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_68)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f15c;
+  constexpr static std::size_t addrs = 0x71263e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1057,7 +1057,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_69)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f1d4;
+  constexpr static std::size_t addrs = 0x7126458;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1071,7 +1071,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_70)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f24c;
+  constexpr static std::size_t addrs = 0x71264d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1085,7 +1085,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_71)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f2c4;
+  constexpr static std::size_t addrs = 0x7126548;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1099,7 +1099,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_72)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f33c;
+  constexpr static std::size_t addrs = 0x71265c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1113,7 +1113,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_73)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f3b4;
+  constexpr static std::size_t addrs = 0x7126638;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1127,7 +1127,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_74)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f42c;
+  constexpr static std::size_t addrs = 0x71266b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1141,7 +1141,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_75)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f4a4;
+  constexpr static std::size_t addrs = 0x7126728;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1155,7 +1155,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_76)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f51c;
+  constexpr static std::size_t addrs = 0x71267a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1169,7 +1169,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_77)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f594;
+  constexpr static std::size_t addrs = 0x7126818;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1183,7 +1183,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_78)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f60c;
+  constexpr static std::size_t addrs = 0x7126890;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1197,7 +1197,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_79)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f684;
+  constexpr static std::size_t addrs = 0x7126908;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1211,7 +1211,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_80)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f6fc;
+  constexpr static std::size_t addrs = 0x7126980;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1225,7 +1225,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_81)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f774;
+  constexpr static std::size_t addrs = 0x71269f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1239,7 +1239,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_82)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f7ec;
+  constexpr static std::size_t addrs = 0x7126a70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1253,7 +1253,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_83)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f864;
+  constexpr static std::size_t addrs = 0x7126ae8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1267,7 +1267,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_84)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f8dc;
+  constexpr static std::size_t addrs = 0x7126b60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1281,7 +1281,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_85)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f954;
+  constexpr static std::size_t addrs = 0x7126bd8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1295,7 +1295,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_86)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713f9cc;
+  constexpr static std::size_t addrs = 0x7126c50;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1309,7 +1309,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_87)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713fa44;
+  constexpr static std::size_t addrs = 0x7126cc8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1323,7 +1323,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_88)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713fabc;
+  constexpr static std::size_t addrs = 0x7126d40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1337,7 +1337,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_89)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713fb34;
+  constexpr static std::size_t addrs = 0x7126db8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1351,7 +1351,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_90)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713fbac;
+  constexpr static std::size_t addrs = 0x7126e30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1365,7 +1365,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_91)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713fc24;
+  constexpr static std::size_t addrs = 0x7126ea8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1379,7 +1379,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_92)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713fc9c;
+  constexpr static std::size_t addrs = 0x7126f20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1393,7 +1393,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_93)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713fd14;
+  constexpr static std::size_t addrs = 0x7126f98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1407,7 +1407,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_94)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713fd8c;
+  constexpr static std::size_t addrs = 0x7127010;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1421,7 +1421,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_95)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713fe04;
+  constexpr static std::size_t addrs = 0x7127088;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1435,7 +1435,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_96)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713fe7c;
+  constexpr static std::size_t addrs = 0x7127100;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1449,7 +1449,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_97)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713fef4;
+  constexpr static std::size_t addrs = 0x7127178;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1463,7 +1463,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_98)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713ff6c;
+  constexpr static std::size_t addrs = 0x71271f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1477,7 +1477,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_99)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x713ffe4;
+  constexpr static std::size_t addrs = 0x7127268;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1491,7 +1491,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_100)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714005c;
+  constexpr static std::size_t addrs = 0x71272e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1505,7 +1505,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_101)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71400d4;
+  constexpr static std::size_t addrs = 0x7127358;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1519,7 +1519,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_102)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714014c;
+  constexpr static std::size_t addrs = 0x71273d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1533,7 +1533,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_103)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71401c4;
+  constexpr static std::size_t addrs = 0x7127448;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1547,7 +1547,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_104)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714023c;
+  constexpr static std::size_t addrs = 0x71274c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1561,7 +1561,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_105)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71402b4;
+  constexpr static std::size_t addrs = 0x7127538;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1575,7 +1575,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_106)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714032c;
+  constexpr static std::size_t addrs = 0x71275b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1589,7 +1589,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_107)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71403a4;
+  constexpr static std::size_t addrs = 0x7127628;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1603,7 +1603,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_108)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714041c;
+  constexpr static std::size_t addrs = 0x71276a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1617,7 +1617,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_109)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140494;
+  constexpr static std::size_t addrs = 0x7127718;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1631,7 +1631,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_110)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714050c;
+  constexpr static std::size_t addrs = 0x7127790;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1645,7 +1645,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_111)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140584;
+  constexpr static std::size_t addrs = 0x7127808;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1659,7 +1659,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_112)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71405fc;
+  constexpr static std::size_t addrs = 0x7127880;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1673,7 +1673,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_113)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140674;
+  constexpr static std::size_t addrs = 0x71278f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1687,7 +1687,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_114)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71406ec;
+  constexpr static std::size_t addrs = 0x7127970;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1701,7 +1701,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_115)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140764;
+  constexpr static std::size_t addrs = 0x71279e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1715,7 +1715,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_116)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71407dc;
+  constexpr static std::size_t addrs = 0x7127a60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1729,7 +1729,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_117)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140854;
+  constexpr static std::size_t addrs = 0x7127ad8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1743,7 +1743,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_118)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71408cc;
+  constexpr static std::size_t addrs = 0x7127b50;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1757,7 +1757,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_119)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140944;
+  constexpr static std::size_t addrs = 0x7127bc8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1771,7 +1771,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_120)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71409bc;
+  constexpr static std::size_t addrs = 0x7127c40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1785,7 +1785,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_121)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140a34;
+  constexpr static std::size_t addrs = 0x7127cb8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1799,7 +1799,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_122)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140aac;
+  constexpr static std::size_t addrs = 0x7127d30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1813,7 +1813,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_123)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140b24;
+  constexpr static std::size_t addrs = 0x7127da8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1827,7 +1827,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_124)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140b9c;
+  constexpr static std::size_t addrs = 0x7127e20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1841,7 +1841,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_125)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140c14;
+  constexpr static std::size_t addrs = 0x7127e98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1855,7 +1855,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_126)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140c8c;
+  constexpr static std::size_t addrs = 0x7127f10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1869,7 +1869,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_127)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140d04;
+  constexpr static std::size_t addrs = 0x7127f88;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1883,7 +1883,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_128)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140d7c;
+  constexpr static std::size_t addrs = 0x7128000;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1897,7 +1897,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_129)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140df4;
+  constexpr static std::size_t addrs = 0x7128078;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1911,7 +1911,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_130)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140e6c;
+  constexpr static std::size_t addrs = 0x71280f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1925,7 +1925,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_131)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140ee4;
+  constexpr static std::size_t addrs = 0x7128168;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1939,7 +1939,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_132)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140f5c;
+  constexpr static std::size_t addrs = 0x71281e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1953,7 +1953,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_133)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7140fd4;
+  constexpr static std::size_t addrs = 0x7128258;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1967,7 +1967,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_134)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714104c;
+  constexpr static std::size_t addrs = 0x71282d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1981,7 +1981,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_135)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71410c4;
+  constexpr static std::size_t addrs = 0x7128348;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1995,7 +1995,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_136)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714113c;
+  constexpr static std::size_t addrs = 0x71283c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2009,7 +2009,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_137)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71411b4;
+  constexpr static std::size_t addrs = 0x7128438;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2023,7 +2023,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_138)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714122c;
+  constexpr static std::size_t addrs = 0x71284b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2037,7 +2037,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_139)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71412a4;
+  constexpr static std::size_t addrs = 0x7128528;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2051,7 +2051,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_140)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714131c;
+  constexpr static std::size_t addrs = 0x71285a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2065,7 +2065,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_141)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141394;
+  constexpr static std::size_t addrs = 0x7128618;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2079,7 +2079,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_142)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714140c;
+  constexpr static std::size_t addrs = 0x7128690;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2093,7 +2093,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_143)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141484;
+  constexpr static std::size_t addrs = 0x7128708;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2107,7 +2107,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_144)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71414fc;
+  constexpr static std::size_t addrs = 0x7128780;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2121,7 +2121,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_145)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141574;
+  constexpr static std::size_t addrs = 0x71287f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2135,7 +2135,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_146)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71415ec;
+  constexpr static std::size_t addrs = 0x7128870;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2149,7 +2149,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_147)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141664;
+  constexpr static std::size_t addrs = 0x71288e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2163,7 +2163,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_148)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71416dc;
+  constexpr static std::size_t addrs = 0x7128960;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2177,7 +2177,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_149)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141754;
+  constexpr static std::size_t addrs = 0x71289d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2191,7 +2191,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_150)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71417cc;
+  constexpr static std::size_t addrs = 0x7128a50;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2205,7 +2205,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_151)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141844;
+  constexpr static std::size_t addrs = 0x7128ac8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2219,7 +2219,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_152)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71418bc;
+  constexpr static std::size_t addrs = 0x7128b40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2233,7 +2233,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_153)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141934;
+  constexpr static std::size_t addrs = 0x7128bb8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2247,7 +2247,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_154)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71419ac;
+  constexpr static std::size_t addrs = 0x7128c30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2261,7 +2261,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_155)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141a24;
+  constexpr static std::size_t addrs = 0x7128ca8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2275,7 +2275,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_156)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141a9c;
+  constexpr static std::size_t addrs = 0x7128d20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2289,7 +2289,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_157)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141b14;
+  constexpr static std::size_t addrs = 0x7128d98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2303,7 +2303,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_158)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141b8c;
+  constexpr static std::size_t addrs = 0x7128e10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2317,7 +2317,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterBuiltInStyleConverters_b__160_159)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141c04;
+  constexpr static std::size_t addrs = 0x7128e88;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2331,7 +2331,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_0)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141c7c;
+  constexpr static std::size_t addrs = 0x7128f00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2345,7 +2345,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_1)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141cf4;
+  constexpr static std::size_t addrs = 0x7128f78;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2359,7 +2359,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_2)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141d6c;
+  constexpr static std::size_t addrs = 0x7128ff0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2373,7 +2373,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_3)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141de4;
+  constexpr static std::size_t addrs = 0x7129068;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2387,7 +2387,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_4)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141e5c;
+  constexpr static std::size_t addrs = 0x71290e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2401,7 +2401,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_5)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141ed4;
+  constexpr static std::size_t addrs = 0x7129158;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2415,7 +2415,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_6)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141f4c;
+  constexpr static std::size_t addrs = 0x71291d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2429,7 +2429,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_7)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7141fc4;
+  constexpr static std::size_t addrs = 0x7129248;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2443,7 +2443,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_8)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714203c;
+  constexpr static std::size_t addrs = 0x71292c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2457,7 +2457,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_9)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71420b4;
+  constexpr static std::size_t addrs = 0x7129338;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2471,7 +2471,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_10)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714212c;
+  constexpr static std::size_t addrs = 0x71293b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2485,7 +2485,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_11)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71421a4;
+  constexpr static std::size_t addrs = 0x7129428;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2499,7 +2499,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_12)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714221c;
+  constexpr static std::size_t addrs = 0x71294a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2513,7 +2513,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_13)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7142294;
+  constexpr static std::size_t addrs = 0x7129518;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2527,7 +2527,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_14)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x714230c;
+  constexpr static std::size_t addrs = 0x7129590;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2541,7 +2541,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_15)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7142384;
+  constexpr static std::size_t addrs = 0x7129608;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2555,7 +2555,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_16)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71423fc;
+  constexpr static std::size_t addrs = 0x7129680;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2569,7 +2569,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_17)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7142474;
+  constexpr static std::size_t addrs = 0x71296f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2583,7 +2583,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_18)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71424ec;
+  constexpr static std::size_t addrs = 0x7129770;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2597,7 +2597,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_19)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7142564;
+  constexpr static std::size_t addrs = 0x71297e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2611,7 +2611,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_20)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71425dc;
+  constexpr static std::size_t addrs = 0x7129860;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2625,7 +2625,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_21)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7142654;
+  constexpr static std::size_t addrs = 0x71298d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2639,7 +2639,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_22)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71426cc;
+  constexpr static std::size_t addrs = 0x7129950;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2653,7 +2653,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_23)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7142744;
+  constexpr static std::size_t addrs = 0x71299c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2667,7 +2667,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_24)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x71427bc;
+  constexpr static std::size_t addrs = 0x7129a40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -2681,7 +2681,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::UnityEngine::UIElements::UIToolkitConverters___c::*)()>(
     &::UnityEngine::UIElements::UIToolkitConverters___c::_RegisterAdditionalConverters_b__188_25)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x7142834;
+  constexpr static std::size_t addrs = 0x7129ab8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -4943,7 +4943,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Align (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Align>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleAlignEnumToAlign)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7130d04;
+  constexpr static std::size_t addrs = 0x7117f88;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -4958,7 +4958,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Align>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertAlignToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x7130d58;
+  constexpr static std::size_t addrs = 0x7117fdc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -4973,7 +4973,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Align> (*)(::by_ref<::UnityEngine::UIElements::Align>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertAlignToStyleAlignEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7130d9c;
+  constexpr static std::size_t addrs = 0x7118020;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -4987,7 +4987,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Align> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleAlignEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7130de8;
+  constexpr static std::size_t addrs = 0x711806c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5002,7 +5002,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Ratio (*)(::by_ref<::UnityEngine::UIElements::StyleRatio>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleRatioToRatio)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x7130e34;
+  constexpr static std::size_t addrs = 0x71180b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -5016,7 +5016,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleRatio>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertRatioToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7130e50;
+  constexpr static std::size_t addrs = 0x71180d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5031,7 +5031,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleRatio (*)(::by_ref<::UnityEngine::UIElements::Ratio>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertRatioToStyleRatio)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7130e58;
+  constexpr static std::size_t addrs = 0x71180dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -5045,7 +5045,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleRatio (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleRatio)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7130e60;
+  constexpr static std::size_t addrs = 0x71180e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5060,7 +5060,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Color (*)(::by_ref<::UnityEngine::UIElements::StyleColor>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleColorToColor)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x7130e70;
+  constexpr static std::size_t addrs = 0x71180f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -5074,7 +5074,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleColor>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertColorToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7130e98;
+  constexpr static std::size_t addrs = 0x711811c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5089,7 +5089,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleColor (*)(::by_ref<::UnityEngine::Color>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertColorToStyleColor)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7130ea0;
+  constexpr static std::size_t addrs = 0x7118124;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -5103,7 +5103,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleColor (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleColor)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7130eb0;
+  constexpr static std::size_t addrs = 0x7118134;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5118,7 +5118,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Background (*)(::by_ref<::UnityEngine::UIElements::StyleBackground>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleBackgroundToBackground)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x7130ec0;
+  constexpr static std::size_t addrs = 0x7118144;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5133,7 +5133,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleBackground>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertBackgroundToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7130ef0;
+  constexpr static std::size_t addrs = 0x7118174;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5148,7 +5148,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleBackground (*)(::by_ref<::UnityEngine::UIElements::Background>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertBackgroundToStyleBackground)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7130ef8;
+  constexpr static std::size_t addrs = 0x711817c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5163,7 +5163,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleBackground (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleBackground)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x7130f08;
+  constexpr static std::size_t addrs = 0x711818c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5178,7 +5178,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::BackgroundPosition (*)(::by_ref<::UnityEngine::UIElements::StyleBackgroundPosition>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleBackgroundPositionToBackgroundPosition)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x7130f1c;
+  constexpr static std::size_t addrs = 0x71181a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5193,7 +5193,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleBackgroundPosition>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertBackgroundPositionToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7130f3c;
+  constexpr static std::size_t addrs = 0x71181c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5208,7 +5208,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleBackgroundPosition (*)(::by_ref<::UnityEngine::UIElements::BackgroundPosition>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertBackgroundPositionToStyleBackgroundPosition)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7130f44;
+  constexpr static std::size_t addrs = 0x71181c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5223,7 +5223,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleBackgroundPosition (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleBackgroundPosition)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x7130f54;
+  constexpr static std::size_t addrs = 0x71181d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5238,7 +5238,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::BackgroundRepeat (*)(::by_ref<::UnityEngine::UIElements::StyleBackgroundRepeat>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleBackgroundRepeatToBackgroundRepeat)> {
   constexpr static std::size_t size = 0x24;
-  constexpr static std::size_t addrs = 0x7130f68;
+  constexpr static std::size_t addrs = 0x71181ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5253,7 +5253,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleBackgroundRepeat>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertBackgroundRepeatToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7130f8c;
+  constexpr static std::size_t addrs = 0x7118210;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5268,7 +5268,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleBackgroundRepeat (*)(::by_ref<::UnityEngine::UIElements::BackgroundRepeat>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertBackgroundRepeatToStyleBackgroundRepeat)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x7130f94;
+  constexpr static std::size_t addrs = 0x7118218;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5283,7 +5283,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleBackgroundRepeat (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleBackgroundRepeat)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7130fa0;
+  constexpr static std::size_t addrs = 0x7118224;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5298,7 +5298,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::BackgroundSize (*)(::by_ref<::UnityEngine::UIElements::StyleBackgroundSize>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleBackgroundSizeToBackgroundSize)> {
   constexpr static std::size_t size = 0x40;
-  constexpr static std::size_t addrs = 0x7130fb0;
+  constexpr static std::size_t addrs = 0x7118234;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5313,7 +5313,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleBackgroundSize>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertBackgroundSizeToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7130ff0;
+  constexpr static std::size_t addrs = 0x7118274;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5328,7 +5328,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleBackgroundSize (*)(::by_ref<::UnityEngine::UIElements::BackgroundSize>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertBackgroundSizeToStyleBackgroundSize)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x7130ff8;
+  constexpr static std::size_t addrs = 0x711827c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5343,7 +5343,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleBackgroundSize (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleBackgroundSize)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x713100c;
+  constexpr static std::size_t addrs = 0x7118290;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5358,7 +5358,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Length (*)(::by_ref<::UnityEngine::UIElements::StyleLength>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleLengthToLength)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x713101c;
+  constexpr static std::size_t addrs = 0x71182a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5373,7 +5373,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleLength>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertLengthToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7131044;
+  constexpr static std::size_t addrs = 0x71182c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5388,7 +5388,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleLength (*)(::by_ref<::UnityEngine::UIElements::Length>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertLengthToStyleLength)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x713104c;
+  constexpr static std::size_t addrs = 0x71182d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -5402,7 +5402,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleLength (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleLength)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7131064;
+  constexpr static std::size_t addrs = 0x71182e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5416,7 +5416,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)(::by_ref<::UnityEngine::UIElements::StyleFloat>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleFloatToFloat)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x7131074;
+  constexpr static std::size_t addrs = 0x71182f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -5430,7 +5430,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleFloat>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertFloatToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x713108c;
+  constexpr static std::size_t addrs = 0x7118310;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5444,7 +5444,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleFloat (*)(::by_ref<float_t>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertFloatToStyleFloat)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7131094;
+  constexpr static std::size_t addrs = 0x7118318;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5458,7 +5458,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleFloat (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleFloat)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x713109c;
+  constexpr static std::size_t addrs = 0x7118320;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5473,7 +5473,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Cursor (*)(::by_ref<::UnityEngine::UIElements::StyleCursor>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleCursorToCursor)> {
   constexpr static std::size_t size = 0x40;
-  constexpr static std::size_t addrs = 0x71310a8;
+  constexpr static std::size_t addrs = 0x711832c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5488,7 +5488,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleCursor>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertCursorToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71310e8;
+  constexpr static std::size_t addrs = 0x711836c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5503,7 +5503,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleCursor (*)(::by_ref<::UnityEngine::UIElements::Cursor>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertCursorToStyleCursor)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x71310f0;
+  constexpr static std::size_t addrs = 0x7118374;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -5517,7 +5517,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleCursor (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleCursor)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x7131104;
+  constexpr static std::size_t addrs = 0x7118388;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5532,7 +5532,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::DisplayStyle (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::DisplayStyle>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleDisplayStyleEnumToDisplayStyle)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7131118;
+  constexpr static std::size_t addrs = 0x711839c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5548,7 +5548,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::DisplayStyle>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertDisplayStyleToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x713116c;
+  constexpr static std::size_t addrs = 0x71183f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5564,7 +5564,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::DisplayStyle> (*)(::by_ref<::UnityEngine::UIElements::DisplayStyle>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertDisplayStyleToStyleDisplayStyleEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x71311b0;
+  constexpr static std::size_t addrs = 0x7118434;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5579,7 +5579,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::DisplayStyle> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleDisplayStyleEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x71311fc;
+  constexpr static std::size_t addrs = 0x7118480;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5595,7 +5595,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>* (*)(::by_ref<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::FilterFunction>>)>(
         &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleFilterFunctionListToFilterFunctionList)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7131248;
+  constexpr static std::size_t addrs = 0x71184cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5612,7 +5612,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::FilterFunction>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertFilterFunctionListToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x713129c;
+  constexpr static std::size_t addrs = 0x7118520;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5629,7 +5629,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::FilterFunction> (*)(::by_ref<::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*>)>(
         &::UnityEngine::UIElements::UIToolkitConverters::ConvertFilterFunctionListToStyleFilterFunctionList)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x71312e0;
+  constexpr static std::size_t addrs = 0x7118564;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5646,7 +5646,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::FilterFunction> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleFilterFunctionList)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x713132c;
+  constexpr static std::size_t addrs = 0x71185b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5661,7 +5661,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::FlexDirection (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::FlexDirection>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleFlexDirectionEnumToFlexDirection)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7131378;
+  constexpr static std::size_t addrs = 0x71185fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5677,7 +5677,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::FlexDirection>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertFlexDirectionToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x71313cc;
+  constexpr static std::size_t addrs = 0x7118650;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5693,7 +5693,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::FlexDirection> (*)(::by_ref<::UnityEngine::UIElements::FlexDirection>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertFlexDirectionToStyleFlexDirectionEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7131410;
+  constexpr static std::size_t addrs = 0x7118694;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5708,7 +5708,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::FlexDirection> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleFlexDirectionEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x713145c;
+  constexpr static std::size_t addrs = 0x71186e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5723,7 +5723,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Wrap (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Wrap>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleWrapEnumToWrap)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x71314a8;
+  constexpr static std::size_t addrs = 0x711872c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5738,7 +5738,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Wrap>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertWrapToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x71314fc;
+  constexpr static std::size_t addrs = 0x7118780;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5753,7 +5753,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Wrap> (*)(::by_ref<::UnityEngine::UIElements::Wrap>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertWrapToStyleWrapEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7131540;
+  constexpr static std::size_t addrs = 0x71187c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -5767,7 +5767,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Wrap> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleWrapEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x713158c;
+  constexpr static std::size_t addrs = 0x7118810;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5782,7 +5782,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Justify (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Justify>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleJustifyEnumToJustify)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x71315d8;
+  constexpr static std::size_t addrs = 0x711885c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5798,7 +5798,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Justify>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertJustifyToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x713162c;
+  constexpr static std::size_t addrs = 0x71188b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5813,7 +5813,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Justify> (*)(::by_ref<::UnityEngine::UIElements::Justify>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertJustifyToStyleJustifyEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7131670;
+  constexpr static std::size_t addrs = 0x71188f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5828,7 +5828,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Justify> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleJustifyEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x71316bc;
+  constexpr static std::size_t addrs = 0x7118940;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5843,7 +5843,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Overflow (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Overflow>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleOverflowEnumToOverflow)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7131708;
+  constexpr static std::size_t addrs = 0x711898c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5859,7 +5859,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Overflow>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertOverflowToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x713175c;
+  constexpr static std::size_t addrs = 0x71189e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5874,7 +5874,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Overflow> (*)(::by_ref<::UnityEngine::UIElements::Overflow>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertOverflowToStyleOverflowEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x71317a0;
+  constexpr static std::size_t addrs = 0x7118a24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5889,7 +5889,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Overflow> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleOverflowEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x71317ec;
+  constexpr static std::size_t addrs = 0x7118a70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5904,7 +5904,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Position (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Position>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStylePositionEnumToPosition)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7131838;
+  constexpr static std::size_t addrs = 0x7118abc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5920,7 +5920,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Position>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertPositionToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x713188c;
+  constexpr static std::size_t addrs = 0x7118b10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -5935,7 +5935,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Position> (*)(::by_ref<::UnityEngine::UIElements::Position>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertPositionToStylePositionEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x71318d0;
+  constexpr static std::size_t addrs = 0x7118b54;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5950,7 +5950,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Position> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStylePositionEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x713191c;
+  constexpr static std::size_t addrs = 0x7118ba0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5965,7 +5965,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Rotate (*)(::by_ref<::UnityEngine::UIElements::StyleRotate>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleRotateToRotate)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x7131968;
+  constexpr static std::size_t addrs = 0x7118bec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5980,7 +5980,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleRotate>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertRotateToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x713199c;
+  constexpr static std::size_t addrs = 0x7118c20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -5995,7 +5995,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleRotate (*)(::by_ref<::UnityEngine::UIElements::Rotate>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertRotateToStyleRotate)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x71319a4;
+  constexpr static std::size_t addrs = 0x7118c28;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -6009,7 +6009,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleRotate (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleRotate)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x71319bc;
+  constexpr static std::size_t addrs = 0x7118c40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6024,7 +6024,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Scale (*)(::by_ref<::UnityEngine::UIElements::StyleScale>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleScaleToScale)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71319d0;
+  constexpr static std::size_t addrs = 0x7118c54;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -6038,7 +6038,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleScale>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertScaleToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71319d8;
+  constexpr static std::size_t addrs = 0x7118c5c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6053,7 +6053,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleScale (*)(::by_ref<::UnityEngine::UIElements::Scale>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertScaleToStyleScale)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x71319e0;
+  constexpr static std::size_t addrs = 0x7118c64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -6067,7 +6067,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleScale (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleScale)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x71319f0;
+  constexpr static std::size_t addrs = 0x7118c74;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6082,7 +6082,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::TextOverflow (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::TextOverflow>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleTextOverflowEnumToTextOverflow)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7131a00;
+  constexpr static std::size_t addrs = 0x7118c84;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6098,7 +6098,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::TextOverflow>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTextOverflowToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x7131a54;
+  constexpr static std::size_t addrs = 0x7118cd8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6114,7 +6114,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::TextOverflow> (*)(::by_ref<::UnityEngine::UIElements::TextOverflow>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTextOverflowToStyleTextOverflowEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7131a98;
+  constexpr static std::size_t addrs = 0x7118d1c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6129,7 +6129,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::TextOverflow> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleTextOverflowEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7131ae4;
+  constexpr static std::size_t addrs = 0x7118d68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6144,7 +6144,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::TextShadow (*)(::by_ref<::UnityEngine::UIElements::StyleTextShadow>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleTextShadowToTextShadow)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x7131b30;
+  constexpr static std::size_t addrs = 0x7118db4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6159,7 +6159,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleTextShadow>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTextShadowToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7131b74;
+  constexpr static std::size_t addrs = 0x7118df8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6174,7 +6174,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleTextShadow (*)(::by_ref<::UnityEngine::UIElements::TextShadow>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTextShadowToStyleTextShadow)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x7131b7c;
+  constexpr static std::size_t addrs = 0x7118e00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6189,7 +6189,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleTextShadow (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleTextShadow)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x7131b94;
+  constexpr static std::size_t addrs = 0x7118e18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6204,7 +6204,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::TransformOrigin (*)(::by_ref<::UnityEngine::UIElements::StyleTransformOrigin>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleTransformOriginToTransformOrigin)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x7131bb0;
+  constexpr static std::size_t addrs = 0x7118e34;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6219,7 +6219,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleTransformOrigin>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTransformOriginToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7131be4;
+  constexpr static std::size_t addrs = 0x7118e68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6234,7 +6234,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleTransformOrigin (*)(::by_ref<::UnityEngine::UIElements::TransformOrigin>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTransformOriginToStyleTransformOrigin)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x7131bec;
+  constexpr static std::size_t addrs = 0x7118e70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6249,7 +6249,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleTransformOrigin (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleTransformOrigin)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7131c00;
+  constexpr static std::size_t addrs = 0x7118e84;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6265,7 +6265,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Collections::Generic::List_1<::UnityEngine::UIElements::TimeValue>* (*)(::by_ref<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::TimeValue>>)>(
         &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleTimeValueListToTimeValueList)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7131c10;
+  constexpr static std::size_t addrs = 0x7118e94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6281,7 +6281,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::TimeValue>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTimeValueListToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x7131c64;
+  constexpr static std::size_t addrs = 0x7118ee8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6297,7 +6297,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::TimeValue> (*)(
     ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::UIElements::TimeValue>*>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertTimeValueListToStyleTimeValueList)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7131ca8;
+  constexpr static std::size_t addrs = 0x7118f2c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6313,7 +6313,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::TimeValue> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleTimeValueList)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7131cf4;
+  constexpr static std::size_t addrs = 0x7118f78;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6329,7 +6329,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<
     ::System::Collections::Generic::List_1<::UnityEngine::UIElements::StylePropertyName>* (*)(::by_ref<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::StylePropertyName>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleStylePropertyNameListToStylePropertyNameList)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7131d40;
+  constexpr static std::size_t addrs = 0x7118fc4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6346,7 +6346,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::StylePropertyName>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStylePropertyNameListToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x7131d94;
+  constexpr static std::size_t addrs = 0x7119018;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6364,7 +6364,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements
     ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::UIElements::StylePropertyName>*>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStylePropertyNameListToStyleStylePropertyNameList)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7131dd8;
+  constexpr static std::size_t addrs = 0x711905c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6381,7 +6381,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::StylePropertyName> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleStylePropertyNameList)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7131e24;
+  constexpr static std::size_t addrs = 0x71190a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6397,7 +6397,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Collections::Generic::List_1<::UnityEngine::UIElements::EasingFunction>* (*)(::by_ref<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::EasingFunction>>)>(
         &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleEasingFunctionListToEasingFunctionList)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7131e70;
+  constexpr static std::size_t addrs = 0x71190f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6414,7 +6414,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::EasingFunction>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertEasingFunctionListToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x7131ec4;
+  constexpr static std::size_t addrs = 0x7119148;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6431,7 +6431,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::EasingFunction> (*)(::by_ref<::System::Collections::Generic::List_1<::UnityEngine::UIElements::EasingFunction>*>)>(
         &::UnityEngine::UIElements::UIToolkitConverters::ConvertEasingFunctionListToStyleEasingFunctionList)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7131f08;
+  constexpr static std::size_t addrs = 0x711918c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6448,7 +6448,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleList_1<::UnityEngine::UIElements::EasingFunction> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleEasingFunctionList)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7131f54;
+  constexpr static std::size_t addrs = 0x71191d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6463,7 +6463,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Translate (*)(::by_ref<::UnityEngine::UIElements::StyleTranslate>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleTranslateToTranslate)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x7131fa0;
+  constexpr static std::size_t addrs = 0x7119224;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6478,7 +6478,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleTranslate>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTranslateToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7131fd4;
+  constexpr static std::size_t addrs = 0x7119258;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6493,7 +6493,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleTranslate (*)(::by_ref<::UnityEngine::UIElements::Translate>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTranslateToStyleTranslate)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x7131fdc;
+  constexpr static std::size_t addrs = 0x7119260;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6508,7 +6508,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleTranslate (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleTranslate)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x7131ff4;
+  constexpr static std::size_t addrs = 0x7119278;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6524,7 +6524,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::UnityEngine::UIElements::EditorTextRenderingMode (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::EditorTextRenderingMode>>)>(
         &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleEditorTextRenderingModeEnumToEditorTextRenderingMode)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7132008;
+  constexpr static std::size_t addrs = 0x711928c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6542,7 +6542,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::EditorTextRenderingMode>>)>(
         &::UnityEngine::UIElements::UIToolkitConverters::ConvertEditorTextRenderingModeToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x713205c;
+  constexpr static std::size_t addrs = 0x71192e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6559,7 +6559,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::EditorTextRenderingMode> (*)(
     ::by_ref<::UnityEngine::UIElements::EditorTextRenderingMode>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertEditorTextRenderingModeToStyleEditorTextRenderingModeEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x71320a0;
+  constexpr static std::size_t addrs = 0x7119324;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6575,7 +6575,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::EditorTextRenderingMode> (*)(
     ::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleEditorTextRenderingModeEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x71320ec;
+  constexpr static std::size_t addrs = 0x7119370;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6590,7 +6590,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::Font> (*)(::by_ref<::UnityEngine::UIElements::StyleFont>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleFontToFont)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x7132138;
+  constexpr static std::size_t addrs = 0x71193bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -6604,7 +6604,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleFont>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertFontToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7132150;
+  constexpr static std::size_t addrs = 0x71193d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -6618,7 +6618,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleFont (*)(::by_ref<::UnityEngine::Font*>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertFontToStyleFont)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x7132158;
+  constexpr static std::size_t addrs = 0x71193dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6633,7 +6633,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleFont (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleFont)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7132164;
+  constexpr static std::size_t addrs = 0x71193e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6648,7 +6648,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::FontDefinition (*)(::by_ref<::UnityEngine::UIElements::StyleFontDefinition>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleFontDefinitionToFontDefinition)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x7132174;
+  constexpr static std::size_t addrs = 0x71193f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6663,7 +6663,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleFontDefinition>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertFontDefinitionToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7132190;
+  constexpr static std::size_t addrs = 0x7119414;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6678,7 +6678,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleFontDefinition (*)(::by_ref<::UnityEngine::UIElements::FontDefinition>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertFontDefinitionToStyleFontDefinition)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7132198;
+  constexpr static std::size_t addrs = 0x711941c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6693,7 +6693,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleFontDefinition (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleFontDefinition)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x71321a8;
+  constexpr static std::size_t addrs = 0x711942c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6708,7 +6708,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::FontStyle (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::FontStyle>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleFontStyleEnumToFontStyle)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x71321c0;
+  constexpr static std::size_t addrs = 0x7119444;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6723,7 +6723,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::FontStyle>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertFontStyleToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x7132214;
+  constexpr static std::size_t addrs = 0x7119498;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6738,7 +6738,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::FontStyle> (*)(::by_ref<::UnityEngine::FontStyle>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertFontStyleToStyleFontStyleEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7132258;
+  constexpr static std::size_t addrs = 0x71194dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -6752,7 +6752,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::FontStyle> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleFontStyleEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x71322a4;
+  constexpr static std::size_t addrs = 0x7119528;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6767,7 +6767,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::MaterialDefinition (*)(::by_ref<::UnityEngine::UIElements::StyleMaterialDefinition>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleMaterialDefinitionToMaterialDefinition)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x71322f0;
+  constexpr static std::size_t addrs = 0x7119574;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6782,7 +6782,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleMaterialDefinition>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertMaterialDefinitionToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71322fc;
+  constexpr static std::size_t addrs = 0x7119580;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6797,7 +6797,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleMaterialDefinition (*)(::by_ref<::UnityEngine::UIElements::MaterialDefinition>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertMaterialDefinitionToStyleMaterialDefinition)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7132304;
+  constexpr static std::size_t addrs = 0x7119588;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6812,7 +6812,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleMaterialDefinition (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleMaterialDefinition)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7132314;
+  constexpr static std::size_t addrs = 0x7119598;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6827,7 +6827,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::OverflowClipBox (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::OverflowClipBox>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleOverflowClipBoxEnumToOverflowClipBox)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7132324;
+  constexpr static std::size_t addrs = 0x71195a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6844,7 +6844,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::OverflowClipBox>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertOverflowClipBoxToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x7132378;
+  constexpr static std::size_t addrs = 0x71195fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6860,7 +6860,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::OverflowClipBox> (*)(::by_ref<::UnityEngine::UIElements::OverflowClipBox>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertOverflowClipBoxToStyleOverflowClipBoxEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x71323bc;
+  constexpr static std::size_t addrs = 0x7119640;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6875,7 +6875,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::OverflowClipBox> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleOverflowClipBoxEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7132408;
+  constexpr static std::size_t addrs = 0x711968c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6889,7 +6889,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)(::by_ref<::UnityEngine::UIElements::StyleInt>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleIntToInt)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x7132454;
+  constexpr static std::size_t addrs = 0x71196d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -6903,7 +6903,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleInt>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertIntToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x713246c;
+  constexpr static std::size_t addrs = 0x71196f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -6916,7 +6916,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleInt (*)(::by_ref<int32_t>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertIntToStyleInt)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7132474;
+  constexpr static std::size_t addrs = 0x71196f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6930,7 +6930,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleInt (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleInt)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x713247c;
+  constexpr static std::size_t addrs = 0x7119700;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6945,7 +6945,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::SliceType (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::SliceType>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleSliceTypeEnumToSliceType)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7132488;
+  constexpr static std::size_t addrs = 0x711970c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -6961,7 +6961,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::SliceType>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertSliceTypeToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x71324dc;
+  constexpr static std::size_t addrs = 0x7119760;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6977,7 +6977,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::SliceType> (*)(::by_ref<::UnityEngine::UIElements::SliceType>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertSliceTypeToStyleSliceTypeEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7132520;
+  constexpr static std::size_t addrs = 0x71197a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -6992,7 +6992,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::SliceType> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleSliceTypeEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x713256c;
+  constexpr static std::size_t addrs = 0x71197f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7007,7 +7007,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::TextAnchor (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::TextAnchor>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleTextAnchorEnumToTextAnchor)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x71325b8;
+  constexpr static std::size_t addrs = 0x711983c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -7022,7 +7022,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::TextAnchor>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTextAnchorToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x713260c;
+  constexpr static std::size_t addrs = 0x7119890;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -7037,7 +7037,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::TextAnchor> (*)(::by_ref<::UnityEngine::TextAnchor>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTextAnchorToStyleTextAnchorEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7132650;
+  constexpr static std::size_t addrs = 0x71198d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7052,7 +7052,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::TextAnchor> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleTextAnchorEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x713269c;
+  constexpr static std::size_t addrs = 0x7119920;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7067,7 +7067,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::TextAutoSize (*)(::by_ref<::UnityEngine::UIElements::StyleTextAutoSize>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleTextAutoSizeToTextAutoSize)> {
   constexpr static std::size_t size = 0x40;
-  constexpr static std::size_t addrs = 0x71326e8;
+  constexpr static std::size_t addrs = 0x711996c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7082,7 +7082,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleTextAutoSize>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTextAutoSizeToStyleKeyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7132728;
+  constexpr static std::size_t addrs = 0x71199ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7097,7 +7097,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleTextAutoSize (*)(::by_ref<::UnityEngine::UIElements::TextAutoSize>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTextAutoSizeToStyleTextAutoSize)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x7132730;
+  constexpr static std::size_t addrs = 0x71199b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7112,7 +7112,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleTextAutoSize (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleTextAutoSize)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x7132748;
+  constexpr static std::size_t addrs = 0x71199cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7127,7 +7127,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::TextGeneratorType (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::TextGeneratorType>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleTextGeneratorTypeEnumToTextGeneratorType)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7132760;
+  constexpr static std::size_t addrs = 0x71199e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -7143,7 +7143,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::TextGeneratorType>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTextGeneratorTypeToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x71327b4;
+  constexpr static std::size_t addrs = 0x7119a38;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7159,7 +7159,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::TextGeneratorType> (*)(::by_ref<::UnityEngine::TextGeneratorType>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTextGeneratorTypeToStyleTextGeneratorTypeEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x71327f8;
+  constexpr static std::size_t addrs = 0x7119a7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7174,7 +7174,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::TextGeneratorType> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleTextGeneratorTypeEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7132844;
+  constexpr static std::size_t addrs = 0x7119ac8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7190,7 +7190,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::UnityEngine::UIElements::TextOverflowPosition (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::TextOverflowPosition>>)>(
         &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleTextOverflowPositionEnumToTextOverflowPosition)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7132890;
+  constexpr static std::size_t addrs = 0x7119b14;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7207,7 +7207,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::TextOverflowPosition>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTextOverflowPositionToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x71328e4;
+  constexpr static std::size_t addrs = 0x7119b68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -7224,7 +7224,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::TextOverflowPosition> (*)(
     ::by_ref<::UnityEngine::UIElements::TextOverflowPosition>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertTextOverflowPositionToStyleTextOverflowPositionEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7132928;
+  constexpr static std::size_t addrs = 0x7119bac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7240,7 +7240,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::TextOverflowPosition> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleTextOverflowPositionEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7132974;
+  constexpr static std::size_t addrs = 0x7119bf8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7255,7 +7255,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Visibility (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Visibility>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleVisibilityEnumToVisibility)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x71329c0;
+  constexpr static std::size_t addrs = 0x7119c44;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -7271,7 +7271,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Visibility>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertVisibilityToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x7132a14;
+  constexpr static std::size_t addrs = 0x7119c98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7287,7 +7287,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Visibility> (*)(::by_ref<::UnityEngine::UIElements::Visibility>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertVisibilityToStyleVisibilityEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7132a58;
+  constexpr static std::size_t addrs = 0x7119cdc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7302,7 +7302,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Visibility> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleVisibilityEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7132aa4;
+  constexpr static std::size_t addrs = 0x7119d28;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7317,7 +7317,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::WhiteSpace (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::WhiteSpace>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleWhiteSpaceEnumToWhiteSpace)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x7132af0;
+  constexpr static std::size_t addrs = 0x7119d74;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -7333,7 +7333,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::WhiteSpace>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertWhiteSpaceToStyleKeyword)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x7132b44;
+  constexpr static std::size_t addrs = 0x7119dc8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7349,7 +7349,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::WhiteSpace> (*)(::by_ref<::UnityEngine::UIElements::WhiteSpace>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertWhiteSpaceToStyleWhiteSpaceEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7132b88;
+  constexpr static std::size_t addrs = 0x7119e0c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7364,7 +7364,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::WhiteSpace> (*)(::by_ref<::UnityEngine::UIElements::StyleKeyword>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleKeywordToStyleWhiteSpaceEnum)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7132bd4;
+  constexpr static std::size_t addrs = 0x7119e58;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7378,7 +7378,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::UIElements::UIToolkitConverters::RegisterBuiltInStyleConverters)> {
   constexpr static std::size_t size = 0x89ec;
-  constexpr static std::size_t addrs = 0x7132c20;
+  constexpr static std::size_t addrs = 0x7119ea4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7392,7 +7392,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Overflow (*)(::by_ref<::UnityEngine::UIElements::OverflowInternal>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertOverflowInternalToOverflow)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x713b60c;
+  constexpr static std::size_t addrs = 0x7122890;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7407,7 +7407,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Overflow> (*)(::by_ref<::UnityEngine::UIElements::OverflowInternal>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertOverflowInternalToStyleOverflow)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x713b614;
+  constexpr static std::size_t addrs = 0x7122898;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7422,7 +7422,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::OverflowInternal (*)(::by_ref<::UnityEngine::UIElements::Overflow>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertOverflowToOverflowInternal)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x713b660;
+  constexpr static std::size_t addrs = 0x71228e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7437,7 +7437,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::OverflowInternal (*)(::by_ref<::UnityEngine::UIElements::StyleEnum_1<::UnityEngine::UIElements::Overflow>>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleOverflowToOverflowInternal)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x713b668;
+  constexpr static std::size_t addrs = 0x71228ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -7453,7 +7453,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleColor (*)(::by_ref<::UnityEngine::Color32>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertColor32ToStyleColor)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x713b6bc;
+  constexpr static std::size_t addrs = 0x7122940;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -7467,7 +7467,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Color32 (*)(::by_ref<::UnityEngine::UIElements::StyleColor>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleColorToColor32)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x713b708;
+  constexpr static std::size_t addrs = 0x712298c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7481,7 +7481,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleRatio (*)(::by_ref<float_t>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleRatioToFloat)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x713b730;
+  constexpr static std::size_t addrs = 0x71229b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -7494,7 +7494,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)(::by_ref<::UnityEngine::UIElements::StyleRatio>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertFloatToStyleRatio)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x713b738;
+  constexpr static std::size_t addrs = 0x71229bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -7508,7 +7508,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleBackground (*)(::by_ref<::UnityEngine::Texture2D*>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertTexture2DToStyleBackground)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x713b754;
+  constexpr static std::size_t addrs = 0x71229d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -7522,7 +7522,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleBackground (*)(::by_ref<::UnityEngine::Sprite*>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertSpriteToStyleBackground)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x713b78c;
+  constexpr static std::size_t addrs = 0x7122a10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -7536,7 +7536,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleBackground (*)(::by_ref<::UnityEngine::UIElements::VectorImage*>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertVectorImageToStyleBackground)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x713b7c4;
+  constexpr static std::size_t addrs = 0x7122a48;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7551,7 +7551,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleBackground (*)(::by_ref<::UnityEngine::RenderTexture*>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertRenderTextureToStyleBackground)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x713b7fc;
+  constexpr static std::size_t addrs = 0x7122a80;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7566,7 +7566,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::Texture2D> (*)(::by_ref<::UnityEngine::UIElements::StyleBackground>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleBackgroundToTexture2D)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x713b834;
+  constexpr static std::size_t addrs = 0x7122ab8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7581,7 +7581,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::Sprite> (*)(::by_ref<::UnityEngine::UIElements::StyleBackground>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleBackgroundToSprite)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x713b84c;
+  constexpr static std::size_t addrs = 0x7122ad0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7596,7 +7596,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::UIElements::VectorImage> (*)(::by_ref<::UnityEngine::UIElements::StyleBackground>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleBackgroundToVectorImage)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x713b864;
+  constexpr static std::size_t addrs = 0x7122ae8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7611,7 +7611,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::RenderTexture> (*)(::by_ref<::UnityEngine::UIElements::StyleBackground>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleBackgroundToRenderTexture)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x713b87c;
+  constexpr static std::size_t addrs = 0x7122b00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7625,7 +7625,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)(::by_ref<::UnityEngine::UIElements::StyleLength>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleLengthToFloat)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x713b894;
+  constexpr static std::size_t addrs = 0x7122b18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7639,7 +7639,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)(::by_ref<::UnityEngine::UIElements::StyleLength>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleLengthToInt)> {
   constexpr static std::size_t size = 0x40;
-  constexpr static std::size_t addrs = 0x713b8bc;
+  constexpr static std::size_t addrs = 0x7122b40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -7652,7 +7652,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleLength (*)(::by_ref<float_t>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertFloatToStyleLength)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x713b8fc;
+  constexpr static std::size_t addrs = 0x7122b80;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -7665,7 +7665,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleLength (*)(::by_ref<int32_t>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertIntToStyleLength)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x713b924;
+  constexpr static std::size_t addrs = 0x7122ba8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -7678,7 +7678,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)(::by_ref<::UnityEngine::UIElements::StyleFloat>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleFloatToInt)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x713b950;
+  constexpr static std::size_t addrs = 0x7122bd4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -7691,7 +7691,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleFloat (*)(::by_ref<int32_t>)>(&::UnityEngine::UIElements::UIToolkitConverters::ConvertIntToStyleFloat)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x713b97c;
+  constexpr static std::size_t addrs = 0x7122c00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -7705,7 +7705,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleFontDefinition (*)(::by_ref<::UnityEngine::Font*>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertFontToStyleFontDefinition)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x713b98c;
+  constexpr static std::size_t addrs = 0x7122c10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(),
@@ -7719,7 +7719,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleFontDefinition (*)(::by_ref<::UnityEngine::TextCore::Text::FontAsset*>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertFontAssetToStyleFontDefinition)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x713b99c;
+  constexpr static std::size_t addrs = 0x7122c20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7734,7 +7734,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::Font> (*)(::by_ref<::UnityEngine::UIElements::StyleFontDefinition>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleFontDefinitionToFont)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x713b9ac;
+  constexpr static std::size_t addrs = 0x7122c30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7749,7 +7749,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::TextCore::Text::FontAsset> (*)(::by_ref<::UnityEngine::UIElements::StyleFontDefinition>)>(
     &::UnityEngine::UIElements::UIToolkitConverters::ConvertStyleFontDefinitionToFontAsset)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x713b9c4;
+  constexpr static std::size_t addrs = 0x7122c48;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -7763,7 +7763,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::UIElements::UIToolkitConverters::Register)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x713b9dc;
+  constexpr static std::size_t addrs = 0x7122c60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitConverters*>(), { "Register", {}, {} })));
@@ -7775,7 +7775,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::UIElements::UIToolkitConverters::RegisterAdditionalConverters)> {
   constexpr static std::size_t size = 0x1738;
-  constexpr static std::size_t addrs = 0x713b9ec;
+  constexpr static std::size_t addrs = 0x7122c70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

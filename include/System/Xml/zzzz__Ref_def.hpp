@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Ref.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Ref)
 // Forward declare root types
 namespace System::Xml {
@@ -20,7 +20,7 @@ namespace System::Xml {
 class CORDL_TYPE Ref : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Equal, addr 0x6733a54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Equal, addr 0x671accc, size 0xc, virtual false, abstract: false, final false
   static inline bool Equal(::StringW strA, ::StringW strB);
 
 protected:
@@ -38,7 +38,7 @@ public:
   Ref(Ref const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11394 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11392 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

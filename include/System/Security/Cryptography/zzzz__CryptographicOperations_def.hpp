@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/CryptographicOperations.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -23,7 +23,7 @@ namespace System::Security::Cryptography {
 class CORDL_TYPE CryptographicOperations : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ZeroMemory, addr 0x5f4b98c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ZeroMemory, addr 0x5f32bf8, size 0x5c, virtual false, abstract: false, final false
   static inline void ZeroMemory(::System::Span_1<uint8_t> buffer);
 
 protected:

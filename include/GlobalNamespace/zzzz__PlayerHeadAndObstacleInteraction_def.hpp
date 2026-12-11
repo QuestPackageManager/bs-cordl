@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlayerHeadAndObstacleInteraction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -74,10 +74,10 @@ public:
 
   static inline ::GlobalNamespace::PlayerHeadAndObstacleInteraction* New_ctor();
 
-  /// @brief Method RefreshIntersectingObstacles, addr 0x5e453f8, size 0x368, virtual false, abstract: false, final false
+  /// @brief Method RefreshIntersectingObstacles, addr 0x5e2c568, size 0x368, virtual false, abstract: false, final false
   inline void RefreshIntersectingObstacles(::UnityEngine::Vector3 worldPos);
 
-  /// @brief Method Update, addr 0x5e45760, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e2c8d0, size 0x94, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::GlobalNamespace::BeatmapObjectManager* const& __cordl_internal_get__beatmapObjectManager() const;
@@ -128,34 +128,34 @@ public:
 
   constexpr void __cordl_internal_set_headDidLeaveObstacleEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
-  /// @brief Method .ctor, addr 0x5e457f4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2c964, size 0x80, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_headDidEnterObstacleEvent, addr 0x5e44018, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_headDidEnterObstacleEvent, addr 0x5e2b188, size 0xc0, virtual false, abstract: false, final false
   inline void add_headDidEnterObstacleEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_headDidEnterObstaclesEvent, addr 0x5e452a0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_headDidEnterObstaclesEvent, addr 0x5e2c410, size 0xac, virtual false, abstract: false, final false
   inline void add_headDidEnterObstaclesEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_headDidLeaveObstacleEvent, addr 0x5e440d8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_headDidLeaveObstacleEvent, addr 0x5e2b248, size 0xc0, virtual false, abstract: false, final false
   inline void add_headDidLeaveObstacleEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
-  /// @brief Method get_playerHeadIsInObstacle, addr 0x5e44644, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_playerHeadIsInObstacle, addr 0x5e2b7b4, size 0x58, virtual false, abstract: false, final false
   inline bool get_playerHeadIsInObstacle();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_headDidEnterObstacleEvent, addr 0x5e443b4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_headDidEnterObstacleEvent, addr 0x5e2b524, size 0xc0, virtual false, abstract: false, final false
   inline void remove_headDidEnterObstacleEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_headDidEnterObstaclesEvent, addr 0x5e4534c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_headDidEnterObstaclesEvent, addr 0x5e2c4bc, size 0xac, virtual false, abstract: false, final false
   inline void remove_headDidEnterObstaclesEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_headDidLeaveObstacleEvent, addr 0x5e44474, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_headDidLeaveObstacleEvent, addr 0x5e2b5e4, size 0xc0, virtual false, abstract: false, final false
   inline void remove_headDidLeaveObstacleEvent(::System::Action_1<::UnityW<::GlobalNamespace::ObstacleController>>* value);
 
 protected:

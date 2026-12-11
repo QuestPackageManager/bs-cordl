@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MirroredBeatmapObjectManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -128,32 +128,32 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x5d1bc04, size 0x2d4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x5d03824, size 0x2d4, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method HandleDidHideAllBeatmapObjects, addr 0x5d1c8e4, size 0x520, virtual false, abstract: false, final false
+  /// @brief Method HandleDidHideAllBeatmapObjects, addr 0x5d04504, size 0x520, virtual false, abstract: false, final false
   inline void HandleDidHideAllBeatmapObjects(bool hide);
 
-  /// @brief Method HandleNoteWasDespawned, addr 0x5d1c0fc, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteWasDespawned, addr 0x5d03d1c, size 0x1b4, virtual false, abstract: false, final false
   inline void HandleNoteWasDespawned(::GlobalNamespace::NoteController* noteController);
 
-  /// @brief Method HandleNoteWasSpawned, addr 0x5d1bed8, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteWasSpawned, addr 0x5d03af8, size 0x224, virtual false, abstract: false, final false
   inline void HandleNoteWasSpawned(::GlobalNamespace::NoteController* noteController);
 
-  /// @brief Method HandleObstacleWasDespawned, addr 0x5d1c4dc, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method HandleObstacleWasDespawned, addr 0x5d040fc, size 0xd8, virtual false, abstract: false, final false
   inline void HandleObstacleWasDespawned(::GlobalNamespace::ObstacleController* obstacleController);
 
-  /// @brief Method HandleObstacleWasSpawned, addr 0x5d1c2b0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method HandleObstacleWasSpawned, addr 0x5d03ed0, size 0xb8, virtual false, abstract: false, final false
   inline void HandleObstacleWasSpawned(::GlobalNamespace::ObstacleController* obstacleController);
 
-  /// @brief Method HandleSliderWasDespawned, addr 0x5d1c80c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method HandleSliderWasDespawned, addr 0x5d0442c, size 0xd8, virtual false, abstract: false, final false
   inline void HandleSliderWasDespawned(::GlobalNamespace::SliderController* sliderController);
 
-  /// @brief Method HandleSliderWasSpawned, addr 0x5d1c5b4, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method HandleSliderWasSpawned, addr 0x5d041d4, size 0xb8, virtual false, abstract: false, final false
   inline void HandleSliderWasSpawned(::GlobalNamespace::SliderController* sliderController);
 
   /// [Inject]
-  /// @brief Method Init, addr 0x5d1b7a0, size 0x464, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d033c0, size 0x464, virtual false, abstract: false, final false
   inline void Init(::GlobalNamespace::BeatmapObjectManager* beatmapObjectManager,
                    /* [Inject(Id = (NoteData::GameplayType)0)] */ ::GlobalNamespace::MirroredGameNoteController_Pool* mirroredBasicGameNotePool,
                    /* [Inject(Id = (NoteData::GameplayType)2)] */ ::GlobalNamespace::MirroredGameNoteController_Pool* burstSliderHeadGameNotePool,
@@ -163,10 +163,10 @@ public:
 
   static inline ::GlobalNamespace::MirroredBeatmapObjectManager* New_ctor();
 
-  /// @brief Method __InvalidateBombNotePool, addr 0x5d1cf1c, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method __InvalidateBombNotePool, addr 0x5d04b3c, size 0xa0, virtual false, abstract: false, final false
   inline void __InvalidateBombNotePool();
 
-  /// @brief Method __InvalidateGameNotePools, addr 0x5d1ce5c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method __InvalidateGameNotePools, addr 0x5d04a7c, size 0xc0, virtual false, abstract: false, final false
   inline void __InvalidateGameNotePools();
 
   constexpr ::GlobalNamespace::BeatmapObjectManager* const& __cordl_internal_get__beatmapObjectManager() const;
@@ -253,7 +253,7 @@ public:
   constexpr void __cordl_internal_set__sliderControllersToMirroredSliderControllers(
       ::System::Collections::Generic::Dictionary_2<::UnityW<::GlobalNamespace::SliderController>, ::UnityW<::GlobalNamespace::MirroredSliderController>>* value);
 
-  /// @brief Method .ctor, addr 0x5d1cfbc, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d04bdc, size 0x1dc, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::IDisposable"

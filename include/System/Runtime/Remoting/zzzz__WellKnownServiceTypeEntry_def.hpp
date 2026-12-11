@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/WellKnownServiceTypeEntry.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Remoting/zzzz__TypeEntry_def.hpp"
 #include "System/Runtime/Remoting/zzzz__WellKnownObjectMode_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(WellKnownServiceTypeEntry)
 namespace System::Runtime::Remoting {
 struct WellKnownObjectMode;
@@ -46,7 +46,7 @@ public:
   static inline ::System::Runtime::Remoting::WellKnownServiceTypeEntry* New_ctor(::StringW typeName, ::StringW assemblyName, ::StringW objectUri,
                                                                                  ::System::Runtime::Remoting::WellKnownObjectMode mode);
 
-  /// @brief Method ToString, addr 0x5f85b24, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5f6cd90, size 0xe0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::System::Runtime::Remoting::WellKnownObjectMode const& __cordl_internal_get_obj_mode() const;
@@ -67,16 +67,16 @@ public:
 
   constexpr void __cordl_internal_set_obj_uri(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f85a18, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f6cc84, size 0xf4, virtual false, abstract: false, final false
   inline void _ctor(::StringW typeName, ::StringW assemblyName, ::StringW objectUri, ::System::Runtime::Remoting::WellKnownObjectMode mode);
 
-  /// @brief Method get_Mode, addr 0x5f85b0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Mode, addr 0x5f6cd78, size 0x8, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::WellKnownObjectMode get_Mode();
 
-  /// @brief Method get_ObjectType, addr 0x5f85b14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ObjectType, addr 0x5f6cd80, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_ObjectType();
 
-  /// @brief Method get_ObjectUri, addr 0x5f85b1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ObjectUri, addr 0x5f6cd88, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ObjectUri();
 
 protected:

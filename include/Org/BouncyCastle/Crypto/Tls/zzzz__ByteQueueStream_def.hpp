@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/ByteQueueStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__Stream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ByteQueueStream)
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -42,39 +42,39 @@ public:
   /// @brief Field buffer, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_buffer, put = __cordl_internal_set_buffer)) ::Org::BouncyCastle::Crypto::Tls::ByteQueue* buffer;
 
-  /// @brief Method Flush, addr 0x36e8ef4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x36d370c, size 0x4, virtual true, abstract: false, final false
   inline void Flush();
 
   static inline ::Org::BouncyCastle::Crypto::Tls::ByteQueueStream* New_ctor();
 
-  /// @brief Method Peek, addr 0x36e8f30, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method Peek, addr 0x36d3748, size 0xa4, virtual true, abstract: false, final false
   inline int32_t Peek(::ArrayW<uint8_t> buf);
 
-  /// @brief Method Read, addr 0x36e9044, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x36d385c, size 0x24, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buf);
 
-  /// @brief Method Read, addr 0x36e9068, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x36d3880, size 0xb8, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buf, int32_t off, int32_t len);
 
-  /// @brief Method ReadByte, addr 0x36e9120, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method ReadByte, addr 0x36d3938, size 0x48, virtual true, abstract: false, final false
   inline int32_t ReadByte();
 
-  /// @brief Method Seek, addr 0x36e9168, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Seek, addr 0x36d3980, size 0x38, virtual true, abstract: false, final false
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin origin);
 
-  /// @brief Method SetLength, addr 0x36e91a0, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method SetLength, addr 0x36d39b8, size 0x38, virtual true, abstract: false, final false
   inline void SetLength(int64_t value);
 
-  /// @brief Method Skip, addr 0x36e91d8, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method Skip, addr 0x36d39f0, size 0x90, virtual true, abstract: false, final false
   inline int32_t Skip(int32_t n);
 
-  /// @brief Method Write, addr 0x36e9268, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x36d3a80, size 0x24, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buf);
 
-  /// @brief Method Write, addr 0x36e928c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x36d3aa4, size 0x14, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buf, int32_t off, int32_t len);
 
-  /// @brief Method WriteByte, addr 0x36e92a0, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x36d3ab8, size 0x8c, virtual true, abstract: false, final false
   inline void WriteByte(uint8_t b);
 
   constexpr ::Org::BouncyCastle::Crypto::Tls::ByteQueue* const& __cordl_internal_get_buffer() const;
@@ -83,28 +83,28 @@ public:
 
   constexpr void __cordl_internal_set_buffer(::Org::BouncyCastle::Crypto::Tls::ByteQueue* value);
 
-  /// @brief Method .ctor, addr 0x36e8e40, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36d3658, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Available, addr 0x36e8ec4, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_Available, addr 0x36d36dc, size 0x18, virtual true, abstract: false, final false
   inline int32_t get_Available();
 
-  /// @brief Method get_CanRead, addr 0x36e8edc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x36d36f4, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x36e8ee4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x36d36fc, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanWrite, addr 0x36e8eec, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x36d3704, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_Length, addr 0x36e8ef8, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_Length, addr 0x36d3710, size 0x38, virtual true, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_Position, addr 0x36e8fd4, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x36d37ec, size 0x38, virtual true, abstract: false, final false
   inline int64_t get_Position();
 
-  /// @brief Method set_Position, addr 0x36e900c, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method set_Position, addr 0x36d3824, size 0x38, virtual true, abstract: false, final false
   inline void set_Position(int64_t value);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapDataAddTestSlidersTransform.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -36,16 +36,16 @@ namespace GlobalNamespace {
 class CORDL_TYPE BeatmapDataAddTestSlidersTransform : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CreateTransformedData, addr 0x39b69e0, size 0x334, virtual false, abstract: false, final false
+  /// @brief Method CreateTransformedData, addr 0x39a11f8, size 0x334, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::IReadonlyBeatmapData* CreateTransformedData(::GlobalNamespace::IReadonlyBeatmapData* beatmapData);
 
-  /// @brief Method FindNextSameColorTypeNote, addr 0x39b7160, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method FindNextSameColorTypeNote, addr 0x39a1978, size 0x1f8, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::NoteData* FindNextSameColorTypeNote(::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::BeatmapDataItem*>* beatmapDataItems, int32_t startIndex,
                                                                        ::GlobalNamespace::ColorType colorType);
 
   static inline ::GlobalNamespace::BeatmapDataAddTestSlidersTransform* New_ctor();
 
-  /// @brief Method .ctor, addr 0x39b7358, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a1b70, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -63,7 +63,7 @@ public:
   BeatmapDataAddTestSlidersTransform(BeatmapDataAddTestSlidersTransform const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14251 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14249 };
 
   /// @brief Field kMaxTimeDiff offset 0xffffffff size 0x4
   static constexpr float_t kMaxTimeDiff{ static_cast<float_t>(2.0f) };

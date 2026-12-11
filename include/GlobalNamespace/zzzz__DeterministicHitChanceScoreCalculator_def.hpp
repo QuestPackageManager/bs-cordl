@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/DeterministicHitChanceScoreCalculator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -36,7 +36,7 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IMockPlayerScoreCalculator"
   constexpr operator ::GlobalNamespace::IMockPlayerScoreCalculator*() noexcept;
 
-  /// @brief Method GetScoreForNote, addr 0x5e22194, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method GetScoreForNote, addr 0x5e09304, size 0x30, virtual true, abstract: false, final true
   inline int32_t GetScoreForNote(::GlobalNamespace::MockNoteData* noteData);
 
   static inline ::GlobalNamespace::DeterministicHitChanceScoreCalculator* New_ctor(float_t hitChance);
@@ -53,7 +53,7 @@ public:
 
   constexpr void __cordl_internal_set__hitChance(float_t value);
 
-  /// @brief Method .ctor, addr 0x5e2218c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e092fc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(float_t hitChance);
 
   /// @brief Convert to "::GlobalNamespace::IMockPlayerScoreCalculator"

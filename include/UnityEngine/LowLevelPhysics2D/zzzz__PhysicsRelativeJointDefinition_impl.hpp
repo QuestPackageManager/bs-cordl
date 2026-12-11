@@ -10,7 +10,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::PhysicsRelativeJointDefinition::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsRelativeJointDefinition::_ctor)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x7011f58;
+  constexpr static std::size_t addrs = 0x6ff91dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsRelativeJointDefinition>(), { ".ctor", {}, {} })));
@@ -23,7 +23,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::PhysicsRelativeJointDefinition::*)(bool)>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsRelativeJointDefinition::_ctor)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x700fae0;
+  constexpr static std::size_t addrs = 0x6ff6d64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -37,7 +37,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsRelativeJointDefinition (*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsRelativeJointDefinition::get_defaultDefinition)> {
   constexpr static std::size_t size = 0x88;
-  constexpr static std::size_t addrs = 0x7011f88;
+  constexpr static std::size_t addrs = 0x6ff920c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

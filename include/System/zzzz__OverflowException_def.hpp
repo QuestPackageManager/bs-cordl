@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/OverflowException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__ArithmeticException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OverflowException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -37,16 +37,16 @@ public:
 
   static inline ::System::OverflowException* New_ctor(::StringW message, ::System::Exception* innerException);
 
-  /// @brief Method .ctor, addr 0x60add04, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6094f70, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60adda0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x609500c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x60add60, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6094fcc, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x60add80, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6094fec, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* innerException);
 
 protected:

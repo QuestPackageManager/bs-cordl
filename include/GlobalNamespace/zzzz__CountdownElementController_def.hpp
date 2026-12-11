@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CountdownElementController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CountdownElementController)
 namespace TMPro {
 class TextMeshProUGUI;
@@ -34,10 +34,10 @@ public:
 
   static inline ::GlobalNamespace::CountdownElementController* New_ctor();
 
-  /// @brief Method SetTextAndRunAnimation, addr 0x5e6961c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method SetTextAndRunAnimation, addr 0x5e50888, size 0x60, virtual false, abstract: false, final false
   inline void SetTextAndRunAnimation(::StringW text);
 
-  /// @brief Method StopAndHide, addr 0x5e6976c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method StopAndHide, addr 0x5e509d8, size 0x24, virtual false, abstract: false, final false
   inline void StopAndHide();
 
   constexpr ::UnityW<::UnityEngine::Animation> const& __cordl_internal_get__animation() const;
@@ -52,7 +52,7 @@ public:
 
   constexpr void __cordl_internal_set__text(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5e698e8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e50b54, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

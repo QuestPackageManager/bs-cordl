@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/BeatAvatarAdapter/AvatarDataMultiplayerAvatarsDataConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,11 +27,11 @@ class CORDL_TYPE AvatarDataMultiplayerAvatarsDataConverter : public ::System::Ob
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method CreateAvatarData, addr 0x351d9e0, size 0x584, virtual false, abstract: false, final false
+  /// @brief Method CreateAvatarData, addr 0x35111e8, size 0x584, virtual false, abstract: false, final false
   static inline ::BeatSaber::BeatAvatarSDK::AvatarData* CreateAvatarData(::GlobalNamespace::MultiplayerAvatarData multiplayerAvatarsData);
 
   /// [Extension]
-  /// @brief Method CreateMultiplayerAvatarsData, addr 0x351d544, size 0x49c, virtual false, abstract: false, final false
+  /// @brief Method CreateMultiplayerAvatarsData, addr 0x3510d4c, size 0x49c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::MultiplayerAvatarData CreateMultiplayerAvatarsData(::BeatSaber::BeatAvatarSDK::AvatarData* avatarData);
 
 protected:
@@ -49,7 +49,7 @@ public:
   AvatarDataMultiplayerAvatarsDataConverter(AvatarDataMultiplayerAvatarsDataConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22504 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22420 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

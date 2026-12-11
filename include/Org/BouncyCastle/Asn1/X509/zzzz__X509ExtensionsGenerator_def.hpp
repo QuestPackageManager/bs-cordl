@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/X509/X509ExtensionsGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509ExtensionsGenerator)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -44,18 +44,18 @@ public:
   /// @brief Field extensions, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_extensions, put = __cordl_internal_set_extensions)) ::System::Collections::IDictionary* extensions;
 
-  /// @brief Method AddExtension, addr 0x391fb40, size 0x280, virtual false, abstract: false, final false
+  /// @brief Method AddExtension, addr 0x390a358, size 0x280, virtual false, abstract: false, final false
   inline void AddExtension(::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid, bool critical, ::ArrayW<uint8_t> extValue);
 
-  /// @brief Method AddExtension, addr 0x391fa30, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method AddExtension, addr 0x390a248, size 0x110, virtual false, abstract: false, final false
   inline void AddExtension(::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid, bool critical, ::Org::BouncyCastle::Asn1::Asn1Encodable* extValue);
 
-  /// @brief Method Generate, addr 0x391fe74, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x390a68c, size 0x64, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Extensions* Generate();
 
   static inline ::Org::BouncyCastle::Asn1::X509::X509ExtensionsGenerator* New_ctor();
 
-  /// @brief Method Reset, addr 0x391f9c4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x390a1dc, size 0x6c, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr ::System::Collections::IList* const& __cordl_internal_get_extOrdering() const;
@@ -70,10 +70,10 @@ public:
 
   constexpr void __cordl_internal_set_extensions(::System::Collections::IDictionary* value);
 
-  /// @brief Method .ctor, addr 0x391fed8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x390a6f0, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsEmpty, addr 0x391fdc0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method get_IsEmpty, addr 0x390a5d8, size 0xb4, virtual false, abstract: false, final false
   inline bool get_IsEmpty();
 
 protected:

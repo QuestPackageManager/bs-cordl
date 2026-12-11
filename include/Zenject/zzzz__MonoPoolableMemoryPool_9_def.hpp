@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/MonoPoolableMemoryPool_9.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__MemoryPool_9_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(MonoPoolableMemoryPool_9)
 namespace System {
 class Object;
@@ -82,7 +82,7 @@ public:
   MonoPoolableMemoryPool_9(MonoPoolableMemoryPool_9 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15441 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15439 };
 
   /// @brief Field _originalParent, offset: 0x38, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Transform> ____originalParent;

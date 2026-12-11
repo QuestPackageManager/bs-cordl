@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/Specialized/ListDictionary.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -106,12 +106,12 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerator"
   constexpr operator ::System::Collections::IEnumerator*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x685326c, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x683a4e4, size 0x9c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   static inline ::System::Collections::Specialized::ListDictionary_NodeEnumerator* New_ctor(::System::Collections::Specialized::ListDictionary* list);
 
-  /// @brief Method Reset, addr 0x6853308, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x683a580, size 0x7c, virtual true, abstract: false, final true
   inline void Reset();
 
   constexpr ::System::Collections::Specialized::ListDictionary_DictionaryNode* const& __cordl_internal_get__current() const;
@@ -138,19 +138,19 @@ public:
 
   constexpr void __cordl_internal_set__version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6852ec8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x683a140, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Specialized::ListDictionary* list);
 
-  /// @brief Method get_Current, addr 0x68530f0, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method get_Current, addr 0x683a368, size 0x68, virtual true, abstract: false, final true
   inline ::System::Object* get_Current();
 
-  /// @brief Method get_Entry, addr 0x6853158, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method get_Entry, addr 0x683a3d0, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Collections::DictionaryEntry get_Entry();
 
-  /// @brief Method get_Key, addr 0x68531b4, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method get_Key, addr 0x683a42c, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Object* get_Key();
 
-  /// @brief Method get_Value, addr 0x6853210, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method get_Value, addr 0x683a488, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Object* get_Value();
 
   /// @brief Convert to "::System::Collections::IDictionaryEnumerator"
@@ -174,7 +174,7 @@ public:
   ListDictionary_NodeEnumerator(ListDictionary_NodeEnumerator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12305 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12303 };
 
   /// @brief Field _list, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Specialized::ListDictionary* ____list;
@@ -229,12 +229,12 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerator"
   constexpr operator ::System::Collections::IEnumerator*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x685362c, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x683a8a4, size 0x9c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   static inline ::System::Collections::Specialized::NodeKeyValueCollection_ListDictionary_NodeKeyValueEnumerator* New_ctor(::System::Collections::Specialized::ListDictionary* list, bool isKeys);
 
-  /// @brief Method Reset, addr 0x68536c8, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x683a940, size 0x7c, virtual true, abstract: false, final true
   inline void Reset();
 
   constexpr ::System::Collections::Specialized::ListDictionary_DictionaryNode* const& __cordl_internal_get__current() const;
@@ -267,10 +267,10 @@ public:
 
   constexpr void __cordl_internal_set__version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6853590, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x683a808, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Specialized::ListDictionary* list, bool isKeys);
 
-  /// @brief Method get_Current, addr 0x68535bc, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method get_Current, addr 0x683a834, size 0x70, virtual true, abstract: false, final true
   inline ::System::Object* get_Current();
 
   /// @brief Convert to "::System::Collections::IEnumerator"
@@ -291,7 +291,7 @@ public:
   NodeKeyValueCollection_ListDictionary_NodeKeyValueEnumerator(NodeKeyValueCollection_ListDictionary_NodeKeyValueEnumerator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12306 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12304 };
 
   /// @brief Field _list, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Specialized::ListDictionary* ____list;
@@ -353,19 +353,19 @@ public:
 
   static inline ::System::Collections::Specialized::ListDictionary_NodeKeyValueCollection* New_ctor(::System::Collections::Specialized::ListDictionary* list, bool isKeys);
 
-  /// @brief Method System.Collections.ICollection.CopyTo, addr 0x6853384, size 0x140, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.CopyTo, addr 0x683a5fc, size 0x140, virtual true, abstract: false, final true
   inline void System_Collections_ICollection_CopyTo(::System::Array* array, int32_t index);
 
-  /// @brief Method System.Collections.ICollection.get_Count, addr 0x68534c4, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_Count, addr 0x683a73c, size 0x38, virtual true, abstract: false, final true
   inline int32_t System_Collections_ICollection_get_Count();
 
-  /// @brief Method System.Collections.ICollection.get_IsSynchronized, addr 0x68534fc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_IsSynchronized, addr 0x683a774, size 0x8, virtual true, abstract: false, final true
   inline bool System_Collections_ICollection_get_IsSynchronized();
 
-  /// @brief Method System.Collections.ICollection.get_SyncRoot, addr 0x6853504, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_SyncRoot, addr 0x683a77c, size 0x14, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_ICollection_get_SyncRoot();
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6853518, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x683a790, size 0x78, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   constexpr bool const& __cordl_internal_get__isKeys() const;
@@ -380,7 +380,7 @@ public:
 
   constexpr void __cordl_internal_set__list(::System::Collections::Specialized::ListDictionary* value);
 
-  /// @brief Method .ctor, addr 0x6852858, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6839ad0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Specialized::ListDictionary* list, bool isKeys);
 
   /// @brief Convert to "::System::Collections::ICollection"
@@ -404,7 +404,7 @@ public:
   ListDictionary_NodeKeyValueCollection(ListDictionary_NodeKeyValueCollection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12307 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12305 };
 
   /// @brief Field _list, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Specialized::ListDictionary* ____list;
@@ -458,7 +458,7 @@ public:
 
   constexpr void __cordl_internal_set_value(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x68527f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6839a6c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -476,7 +476,7 @@ public:
   ListDictionary_DictionaryNode(ListDictionary_DictionaryNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12308 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12306 };
 
   /// @brief Field key, offset: 0x10, size: 0x8, def value: None
   ::System::Object* ___key;
@@ -553,29 +553,29 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerable"
   constexpr operator ::System::Collections::IEnumerable*() noexcept;
 
-  /// @brief Method Add, addr 0x685293c, size 0x208, virtual true, abstract: false, final true
+  /// @brief Method Add, addr 0x6839bb4, size 0x208, virtual true, abstract: false, final true
   inline void Add(::System::Object* key, ::System::Object* value);
 
-  /// @brief Method Clear, addr 0x6852b44, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method Clear, addr 0x6839dbc, size 0x14, virtual true, abstract: false, final true
   inline void Clear();
 
-  /// @brief Method Contains, addr 0x6852b58, size 0x154, virtual true, abstract: false, final true
+  /// @brief Method Contains, addr 0x6839dd0, size 0x154, virtual true, abstract: false, final true
   inline bool Contains(::System::Object* key);
 
-  /// @brief Method CopyTo, addr 0x6852cac, size 0x1b0, virtual true, abstract: false, final true
+  /// @brief Method CopyTo, addr 0x6839f24, size 0x1b0, virtual true, abstract: false, final true
   inline void CopyTo(::System::Array* array, int32_t index);
 
-  /// @brief Method GetEnumerator, addr 0x6852e5c, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method GetEnumerator, addr 0x683a0d4, size 0x6c, virtual true, abstract: false, final true
   inline ::System::Collections::IDictionaryEnumerator* GetEnumerator();
 
   static inline ::System::Collections::Specialized::ListDictionary* New_ctor();
 
   static inline ::System::Collections::Specialized::ListDictionary* New_ctor(::System::Collections::IComparer* comparer);
 
-  /// @brief Method Remove, addr 0x6852f5c, size 0x194, virtual true, abstract: false, final true
+  /// @brief Method Remove, addr 0x683a1d4, size 0x194, virtual true, abstract: false, final true
   inline void Remove(::System::Object* key);
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6852ef0, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x683a168, size 0x6c, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   constexpr ::System::Object* const& __cordl_internal_get__syncRoot() const;
@@ -608,34 +608,34 @@ public:
 
   constexpr void __cordl_internal_set_version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x68524cc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6839744, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x68524d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6839748, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IComparer* comparer);
 
-  /// @brief Method get_Count, addr 0x68527f8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_Count, addr 0x6839a70, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_Count();
 
-  /// @brief Method get_IsFixedSize, addr 0x685286c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_IsFixedSize, addr 0x6839ae4, size 0x8, virtual true, abstract: false, final true
   inline bool get_IsFixedSize();
 
-  /// @brief Method get_IsReadOnly, addr 0x6852864, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_IsReadOnly, addr 0x6839adc, size 0x8, virtual true, abstract: false, final true
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_IsSynchronized, addr 0x6852874, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_IsSynchronized, addr 0x6839aec, size 0x8, virtual true, abstract: false, final true
   inline bool get_IsSynchronized();
 
-  /// @brief Method get_Item, addr 0x68524d8, size 0x160, virtual true, abstract: false, final true
+  /// @brief Method get_Item, addr 0x6839750, size 0x160, virtual true, abstract: false, final true
   inline ::System::Object* get_Item(::System::Object* key);
 
-  /// @brief Method get_Keys, addr 0x6852800, size 0x58, virtual true, abstract: false, final true
+  /// @brief Method get_Keys, addr 0x6839a78, size 0x58, virtual true, abstract: false, final true
   inline ::System::Collections::ICollection* get_Keys();
 
-  /// @brief Method get_SyncRoot, addr 0x685287c, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method get_SyncRoot, addr 0x6839af4, size 0x6c, virtual true, abstract: false, final true
   inline ::System::Object* get_SyncRoot();
 
-  /// @brief Method get_Values, addr 0x68528e8, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method get_Values, addr 0x6839b60, size 0x54, virtual true, abstract: false, final true
   inline ::System::Collections::ICollection* get_Values();
 
   /// @brief Convert to "::System::Collections::ICollection"
@@ -647,7 +647,7 @@ public:
   /// @brief Convert to "::System::Collections::IEnumerable"
   constexpr ::System::Collections::IEnumerable* i___System__Collections__IEnumerable() noexcept;
 
-  /// @brief Method set_Item, addr 0x6852638, size 0x1bc, virtual true, abstract: false, final true
+  /// @brief Method set_Item, addr 0x68398b0, size 0x1bc, virtual true, abstract: false, final true
   inline void set_Item(::System::Object* key, ::System::Object* value);
 
 protected:
@@ -665,7 +665,7 @@ public:
   ListDictionary(ListDictionary const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12309 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12307 };
 
   /// @brief Field head, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Specialized::ListDictionary_DictionaryNode* ___head;

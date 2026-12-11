@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/RuntimeTypeHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RuntimeTypeHandle)
@@ -67,137 +67,137 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*();
 
-  /// @brief Method CanCastTo, addr 0x60ef184, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method CanCastTo, addr 0x60d63f0, size 0x10, virtual false, abstract: false, final false
   static inline bool CanCastTo(::System::RuntimeType* type, ::System::RuntimeType* target);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method Equals, addr 0x60eee44, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x60d60b0, size 0x10, virtual false, abstract: false, final false
   inline bool Equals(::System::RuntimeTypeHandle handle);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method Equals, addr 0x60eed5c, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x60d5fc8, size 0xe8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetArrayRank, addr 0x60ef0fc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetArrayRank, addr 0x60d6368, size 0x1c, virtual false, abstract: false, final false
   static inline int32_t GetArrayRank(::System::RuntimeType* type);
 
-  /// @brief Method GetAssembly, addr 0x60ef118, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetAssembly, addr 0x60d6384, size 0x20, virtual false, abstract: false, final false
   static inline ::System::Reflection::RuntimeAssembly* GetAssembly(::System::RuntimeType* type);
 
-  /// @brief Method GetAttributes, addr 0x60eee5c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method GetAttributes, addr 0x60d60c8, size 0x24, virtual false, abstract: false, final false
   static inline ::System::Reflection::TypeAttributes GetAttributes(::System::RuntimeType* type);
 
-  /// @brief Method GetBaseType, addr 0x60ef180, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetBaseType, addr 0x60d63ec, size 0x4, virtual false, abstract: false, final false
   static inline ::System::RuntimeType* GetBaseType(::System::RuntimeType* type);
 
-  /// @brief Method GetCorElementType, addr 0x60eef04, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetCorElementType, addr 0x60d6170, size 0x1c, virtual false, abstract: false, final false
   static inline ::System::Reflection::CorElementType GetCorElementType(::System::RuntimeType* type);
 
-  /// @brief Method GetElementType, addr 0x60ef138, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetElementType, addr 0x60d63a4, size 0x4, virtual false, abstract: false, final false
   static inline ::System::RuntimeType* GetElementType(::System::RuntimeType* type);
 
-  /// @brief Method GetGenericParameterInfo, addr 0x60ef1cc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetGenericParameterInfo, addr 0x60d6438, size 0x4, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetGenericParameterInfo(::System::RuntimeType* type);
 
-  /// @brief Method GetGenericTypeDefinition, addr 0x60eeecc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetGenericTypeDefinition, addr 0x60d6138, size 0x4, virtual false, abstract: false, final false
   static inline ::System::Type* GetGenericTypeDefinition(::System::RuntimeType* type);
 
-  /// @brief Method GetGenericTypeDefinition_impl, addr 0x60eeec8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetGenericTypeDefinition_impl, addr 0x60d6134, size 0x4, virtual false, abstract: false, final false
   static inline ::System::Type* GetGenericTypeDefinition_impl(::System::RuntimeType* type);
 
-  /// @brief Method GetHashCode, addr 0x60eee54, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x60d60c0, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetMetadataToken, addr 0x60eee80, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method GetMetadataToken, addr 0x60d60ec, size 0x24, virtual false, abstract: false, final false
   static inline int32_t GetMetadataToken(::System::RuntimeType* type);
 
-  /// @brief Method GetModule, addr 0x60ef13c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetModule, addr 0x60d63a8, size 0x1c, virtual false, abstract: false, final false
   static inline ::System::Reflection::RuntimeModule* GetModule(::System::RuntimeType* type);
 
-  /// @brief Method GetObjectData, addr 0x60eebd8, size 0x184, virtual true, abstract: false, final true
+  /// @brief Method GetObjectData, addr 0x60d5e44, size 0x184, virtual true, abstract: false, final true
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method GetToken, addr 0x60eeea4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method GetToken, addr 0x60d6110, size 0x24, virtual false, abstract: false, final false
   static inline int32_t GetToken(::System::RuntimeType* type);
 
-  /// @brief Method GetTypeByName, addr 0x60ef1f8, size 0x338, virtual false, abstract: false, final false
+  /// @brief Method GetTypeByName, addr 0x60d6464, size 0x338, virtual false, abstract: false, final false
   static inline ::System::RuntimeType* GetTypeByName(::StringW typeName, bool throwOnError, bool ignoreCase, bool reflectionOnly, ::by_ref<::System::Threading::StackCrawlMark> stackMark,
                                                      bool loadTypeFromPartialName);
 
-  /// @brief Method HasElementType, addr 0x60eefa0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method HasElementType, addr 0x60d620c, size 0x44, virtual false, abstract: false, final false
   static inline bool HasElementType(::System::RuntimeType* type);
 
-  /// @brief Method HasInstantiation, addr 0x60eefe4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HasInstantiation, addr 0x60d6250, size 0x4, virtual false, abstract: false, final false
   static inline bool HasInstantiation(::System::RuntimeType* type);
 
-  /// @brief Method HasReferences, addr 0x60ef020, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method HasReferences, addr 0x60d628c, size 0x24, virtual false, abstract: false, final false
   static inline bool HasReferences(::System::RuntimeType* type);
 
-  /// @brief Method IsArray, addr 0x60eef58, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method IsArray, addr 0x60d61c4, size 0x2c, virtual false, abstract: false, final false
   static inline bool IsArray(::System::RuntimeType* type);
 
-  /// @brief Method IsByRef, addr 0x60eef20, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsByRef, addr 0x60d618c, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsByRef(::System::RuntimeType* type);
 
-  /// @brief Method IsComObject, addr 0x60eefe8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsComObject, addr 0x60d6254, size 0x8, virtual false, abstract: false, final false
   static inline bool IsComObject(::System::RuntimeType* type);
 
-  /// @brief Method IsComObject, addr 0x60ef044, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsComObject, addr 0x60d62b0, size 0x8, virtual false, abstract: false, final false
   static inline bool IsComObject(::System::RuntimeType* type, bool isGenericCOM);
 
-  /// @brief Method IsContextful, addr 0x60ef04c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method IsContextful, addr 0x60d62b8, size 0x80, virtual false, abstract: false, final false
   static inline bool IsContextful(::System::RuntimeType* type);
 
-  /// @brief Method IsEquivalentTo, addr 0x60ef0cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsEquivalentTo, addr 0x60d6338, size 0x8, virtual false, abstract: false, final false
   static inline bool IsEquivalentTo(::System::RuntimeType* rtType1, ::System::RuntimeType* rtType2);
 
-  /// @brief Method IsGenericTypeDefinition, addr 0x60ef198, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method IsGenericTypeDefinition, addr 0x60d6404, size 0x34, virtual false, abstract: false, final false
   static inline bool IsGenericTypeDefinition(::System::RuntimeType* type);
 
-  /// @brief Method IsGenericVariable, addr 0x60ef158, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method IsGenericVariable, addr 0x60d63c4, size 0x28, virtual false, abstract: false, final false
   static inline bool IsGenericVariable(::System::RuntimeType* type);
 
-  /// @brief Method IsInstanceOfType, addr 0x60eeff0, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method IsInstanceOfType, addr 0x60d625c, size 0x30, virtual false, abstract: false, final false
   static inline bool IsInstanceOfType(::System::RuntimeType* type, ::System::Object* o);
 
-  /// @brief Method IsInterface, addr 0x60ef0d4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method IsInterface, addr 0x60d6340, size 0x28, virtual false, abstract: false, final false
   static inline bool IsInterface(::System::RuntimeType* type);
 
-  /// @brief Method IsPointer, addr 0x60eef3c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsPointer, addr 0x60d61a8, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsPointer(::System::RuntimeType* type);
 
-  /// @brief Method IsPrimitive, addr 0x60eeed0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method IsPrimitive, addr 0x60d613c, size 0x34, virtual false, abstract: false, final false
   static inline bool IsPrimitive(::System::RuntimeType* type);
 
-  /// @brief Method IsSubclassOf, addr 0x60ef1d0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method IsSubclassOf, addr 0x60d643c, size 0x20, virtual false, abstract: false, final false
   static inline bool IsSubclassOf(::System::RuntimeType* childType, ::System::RuntimeType* baseType);
 
-  /// @brief Method IsSzArray, addr 0x60eef84, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsSzArray, addr 0x60d61f0, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsSzArray(::System::RuntimeType* type);
 
-  /// @brief Method .ctor, addr 0x60eea4c, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60d5cb8, size 0x184, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x60eea34, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60d5ca0, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::System::RuntimeType* type);
 
-  /// @brief Method .ctor, addr 0x60eea2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60d5c98, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr val);
 
-  /// @brief Method get_Value, addr 0x60eebd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x60d5e3c, size 0x8, virtual false, abstract: false, final false
   inline ::System::IntPtr get_Value();
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"
   constexpr ::System::Runtime::Serialization::ISerializable* i___System__Runtime__Serialization__ISerializable();
 
-  /// @brief Method internal_from_name, addr 0x60ef1f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method internal_from_name, addr 0x60d6460, size 0x4, virtual false, abstract: false, final false
   static inline ::System::RuntimeType* internal_from_name(::StringW name, ::by_ref<::System::Threading::StackCrawlMark> stackMark, ::System::Reflection::Assembly* callerAssembly, bool throwOnError,
                                                           bool ignoreCase, bool reflectionOnly);
 
-  /// @brief Method is_subclass_of, addr 0x60ef1f0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method is_subclass_of, addr 0x60d645c, size 0x4, virtual false, abstract: false, final false
   static inline bool is_subclass_of(::System::IntPtr childType, ::System::IntPtr baseType);
 
-  /// @brief Method type_is_assignable_from, addr 0x60ef194, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method type_is_assignable_from, addr 0x60d6400, size 0x4, virtual false, abstract: false, final false
   static inline bool type_is_assignable_from(::System::Type* a, ::System::Type* b);
 
   // Ctor Parameters []

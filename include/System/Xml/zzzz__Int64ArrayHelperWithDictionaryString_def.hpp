@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Int64ArrayHelperWithDictionaryString.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__ArrayHelper_2_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Int64ArrayHelperWithDictionaryString)
 namespace System::Xml {
@@ -36,15 +36,15 @@ public:
 
   static inline ::System::Xml::Int64ArrayHelperWithDictionaryString* New_ctor();
 
-  /// @brief Method ReadArray, addr 0x6557ff0, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method ReadArray, addr 0x653f268, size 0x38, virtual true, abstract: false, final false
   inline int32_t ReadArray(::System::Xml::XmlDictionaryReader* reader, ::System::Xml::XmlDictionaryString* localName, ::System::Xml::XmlDictionaryString* namespaceUri, ::ArrayW<int64_t> array,
                            int32_t offset, int32_t count);
 
-  /// @brief Method WriteArray, addr 0x6558028, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method WriteArray, addr 0x653f2a0, size 0x3c, virtual true, abstract: false, final false
   inline void WriteArray(::System::Xml::XmlDictionaryWriter* writer, ::StringW prefix, ::System::Xml::XmlDictionaryString* localName, ::System::Xml::XmlDictionaryString* namespaceUri,
                          ::ArrayW<int64_t> array, int32_t offset, int32_t count);
 
-  /// @brief Method .ctor, addr 0x6558064, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x653f2dc, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Xml::Int64ArrayHelperWithDictionaryString* getStaticF_Instance();
@@ -66,7 +66,7 @@ public:
   Int64ArrayHelperWithDictionaryString(Int64ArrayHelperWithDictionaryString const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16327 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16325 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

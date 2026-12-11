@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/Internal/FinalBlitPass.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__TextureHandle_def.hpp"
 #include "UnityEngine/Rendering/Universal/zzzz__ScriptableRenderPass_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(FinalBlitPass)
@@ -141,7 +141,7 @@ public:
   static constexpr ::ConstString NearestSampler{ u"NearestDebugDraw" };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13335 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13333 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -192,7 +192,7 @@ public:
   static ::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_BlitType const HDR;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13336 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13334 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -224,7 +224,7 @@ public:
   constexpr FinalBlitPass_BlitMaterialData(::UnityW<::UnityEngine::Material> material, int32_t nearestSamplerPass, int32_t bilinearSamplerPass) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13337 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13335 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -341,7 +341,7 @@ public:
 
   constexpr void __cordl_internal_set_useFullScreenViewport(bool value);
 
-  /// @brief Method .ctor, addr 0x6d69eb8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d51130, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -359,7 +359,7 @@ public:
   FinalBlitPass_PassData(FinalBlitPass_PassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13338 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13336 };
 
   /// @brief Field source, offset: 0x10, size: 0x10, def value: None
   ::UnityEngine::Rendering::RenderGraphModule::TextureHandle ___source;
@@ -430,10 +430,10 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::Internal::FinalBlitPass___c* New_ctor();
 
-  /// @brief Method <Render>b__15_0, addr 0x6d69f14, size 0x430, virtual false, abstract: false, final false
+  /// @brief Method <Render>b__15_0, addr 0x6d5118c, size 0x430, virtual false, abstract: false, final false
   inline void _Render_b__15_0(::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_PassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method .ctor, addr 0x6d69f10, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d51188, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::Universal::Internal::FinalBlitPass___c* getStaticF___9();
@@ -462,7 +462,7 @@ public:
   FinalBlitPass___c(FinalBlitPass___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13339 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13337 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -495,19 +495,19 @@ public:
   /// @brief Field s_CameraDepthTextureID, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_s_CameraDepthTextureID, put = setStaticF_s_CameraDepthTextureID)) int32_t s_CameraDepthTextureID;
 
-  /// @brief Method Dispose, addr 0x6d68e34, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6d500ac, size 0x4, virtual false, abstract: false, final false
   inline void Dispose();
 
   /// [Obsolete("This rendering path is for Compatibility Mode only which has been deprecated and hidden behind URP_COMPATIBILITY_MODE define. This will do nothing.")]
-  /// @brief Method Execute, addr 0x6d68c78, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Execute, addr 0x6d4fef0, size 0x4, virtual true, abstract: false, final false
   inline void Execute(::UnityEngine::Rendering::ScriptableRenderContext context, ::by_ref<::UnityEngine::Rendering::Universal::RenderingData> renderingData);
 
-  /// @brief Method ExecutePass, addr 0x6d68fc4, size 0x31c, virtual false, abstract: false, final false
+  /// @brief Method ExecutePass, addr 0x6d5023c, size 0x31c, virtual false, abstract: false, final false
   static inline void ExecutePass(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_PassData* data,
                                  ::UnityEngine::Rendering::RTHandle* source, ::UnityEngine::Rendering::RTHandle* destination, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData,
                                  ::UnityEngine::Vector4 scaleBias);
 
-  /// @brief Method InitPassData, addr 0x6d692e0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method InitPassData, addr 0x6d50558, size 0xa4, virtual false, abstract: false, final false
   inline void InitPassData(::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData, ::by_ref<::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_PassData*> passData,
                            ::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_BlitType blitType, bool enableAlphaOutput, bool useFullScreenViewport);
 
@@ -515,23 +515,23 @@ public:
                                                                                        ::UnityEngine::Material* blitHDRMaterial);
 
   /// [Obsolete("This rendering path is for Compatibility Mode only which has been deprecated and hidden behind URP_COMPATIBILITY_MODE define. This will do nothing.")]
-  /// @brief Method OnCameraSetup, addr 0x6d68c74, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnCameraSetup, addr 0x6d4feec, size 0x4, virtual true, abstract: false, final false
   inline void OnCameraSetup(::UnityEngine::Rendering::CommandBuffer* cmd, ::by_ref<::UnityEngine::Rendering::Universal::RenderingData> renderingData);
 
-  /// @brief Method Render, addr 0x6d69384, size 0xac4, virtual false, abstract: false, final false
+  /// @brief Method Render, addr 0x6d505fc, size 0xac4, virtual false, abstract: false, final false
   inline void Render(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::ContextContainer* frameData,
                      ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureHandle const> src,
                      /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureHandle const> dest, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle overlayUITexture,
                      bool useFullScreenViewport);
 
-  /// @brief Method Setup, addr 0x6d68e84, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x6d500fc, size 0x4, virtual false, abstract: false, final false
   inline void Setup(::UnityEngine::RenderTextureDescriptor baseDescriptor, ::UnityEngine::Rendering::RTHandle* colorHandle);
 
   /// [Obsolete("Use RTHandles for colorHandle. #from(2022.1) #breakingFrom(2023.1)", true)]
-  /// @brief Method Setup, addr 0x6d68e38, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x6d500b0, size 0x4c, virtual false, abstract: false, final false
   inline void Setup(::UnityEngine::RenderTextureDescriptor baseDescriptor, ::UnityEngine::Rendering::Universal::RenderTargetHandle colorHandle);
 
-  /// @brief Method SetupHDROutput, addr 0x6d68e88, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method SetupHDROutput, addr 0x6d50100, size 0x13c, virtual false, abstract: false, final false
   static inline void SetupHDROutput(::UnityEngine::ColorGamut hdrDisplayColorGamut, ::UnityEngine::Material* material, ::UnityEngine::Rendering::HDROutputUtils_Operation hdrOperation,
                                     ::UnityEngine::Vector4 hdrOutputParameters, bool rendersOverlayUI);
 
@@ -541,7 +541,7 @@ public:
 
   constexpr void __cordl_internal_set_m_BlitMaterialData(::ArrayW<::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_BlitMaterialData> value);
 
-  /// @brief Method .ctor, addr 0x6d68c7c, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d4fef4, size 0x1b8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt, ::UnityEngine::Material* blitMaterial, ::UnityEngine::Material* blitHDRMaterial);
 
   static inline int32_t getStaticF_s_CameraDepthTextureID();
@@ -563,7 +563,7 @@ public:
   FinalBlitPass(FinalBlitPass const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13340 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13338 };
 
   /// @brief Field m_BlitMaterialData, offset: 0x60, size: 0x8, def value: None
   ::ArrayW<::UnityEngine::Rendering::Universal::Internal::FinalBlitPass_BlitMaterialData> ___m_BlitMaterialData;

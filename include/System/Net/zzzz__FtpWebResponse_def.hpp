@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Net/FtpWebResponse.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__MemoryStream_def.hpp"
 #include "System/Net/zzzz__FtpStatusCode_def.hpp"
 #include "System/Net/zzzz__WebResponse_def.hpp"
 #include "System/zzzz__DateTime_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FtpWebResponse)
 namespace System::IO {
@@ -52,7 +52,7 @@ public:
   // Declarations
   static inline ::System::Net::FtpWebResponse_EmptyStream* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6870534, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68577ac, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -70,7 +70,7 @@ public:
   FtpWebResponse_EmptyStream(FtpWebResponse_EmptyStream const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12417 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12415 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -126,19 +126,19 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Close, addr 0x68705dc, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x6857854, size 0xfc, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method GetResponseStream, addr 0x68704d0, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method GetResponseStream, addr 0x6857748, size 0x64, virtual true, abstract: false, final false
   inline ::System::IO::Stream* GetResponseStream();
 
   static inline ::System::Net::FtpWebResponse* New_ctor(::System::IO::Stream* responseStream, int64_t contentLength, ::System::Uri* responseUri, ::System::Net::FtpStatusCode statusCode,
                                                         ::StringW statusLine, ::System::DateTime lastModified, ::StringW bannerMessage, ::StringW welcomeMessage, ::StringW exitMessage);
 
-  /// @brief Method SetResponseStream, addr 0x686fd14, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method SetResponseStream, addr 0x6856f8c, size 0xa4, virtual false, abstract: false, final false
   inline void SetResponseStream(::System::IO::Stream* stream);
 
-  /// @brief Method UpdateStatus, addr 0x686e6b4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method UpdateStatus, addr 0x685592c, size 0x10, virtual false, abstract: false, final false
   inline void UpdateStatus(::System::Net::FtpStatusCode statusCode, ::StringW statusLine, ::StringW exitMessage);
 
   constexpr ::StringW const& __cordl_internal_get__bannerMessage() const;
@@ -201,17 +201,17 @@ public:
 
   constexpr void __cordl_internal_set__welcomeMessage(::StringW value);
 
-  /// @brief Method .ctor, addr 0x686fdb8, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6857030, size 0x10c, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* responseStream, int64_t contentLength, ::System::Uri* responseUri, ::System::Net::FtpStatusCode statusCode, ::StringW statusLine,
                     ::System::DateTime lastModified, ::StringW bannerMessage, ::StringW welcomeMessage, ::StringW exitMessage);
 
-  /// @brief Method get_Headers, addr 0x68706d8, size 0x110, virtual true, abstract: false, final false
+  /// @brief Method get_Headers, addr 0x6857950, size 0x110, virtual true, abstract: false, final false
   inline ::System::Net::WebHeaderCollection* get_Headers();
 
-  /// @brief Method get_ResponseUri, addr 0x68707e8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ResponseUri, addr 0x6857a60, size 0x8, virtual true, abstract: false, final false
   inline ::System::Uri* get_ResponseUri();
 
-  /// @brief Method get_StatusCode, addr 0x68707f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_StatusCode, addr 0x6857a68, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::FtpStatusCode get_StatusCode();
 
   /// @brief Convert to "::System::IDisposable"
@@ -232,7 +232,7 @@ public:
   FtpWebResponse(FtpWebResponse const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12418 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12416 };
 
   /// @brief Field _responseStream, offset: 0x20, size: 0x8, def value: None
   ::System::IO::Stream* ____responseStream;

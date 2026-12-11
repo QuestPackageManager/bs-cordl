@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/StaticMemoryPool_4.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__StaticMemoryPoolBase_1_def.hpp"
@@ -93,7 +93,7 @@ public:
   StaticMemoryPool_4(StaticMemoryPool_4 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15466 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15464 };
 
   /// @brief Field _onSpawnMethod, offset: 0x28, size: 0x8, def value: None
   ::System::Action_4<TParam1, TParam2, TParam3, TValue>* ____onSpawnMethod;

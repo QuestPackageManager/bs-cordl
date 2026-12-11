@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/IndexedCollectionPropertyBag_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__PropertyBag_1_def.hpp"
 #include "Unity/Properties/zzzz__Property_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(IndexedCollectionPropertyBag_2)
 namespace Unity::Properties {
@@ -154,7 +154,7 @@ public:
   IndexedCollectionPropertyBag_2_ListElementProperty(IndexedCollectionPropertyBag_2_ListElementProperty const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20800 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20798 };
 
   /// @brief Field m_Index, offset: 0x18, size: 0x4, def value: None
   int32_t ___m_Index;
@@ -311,7 +311,7 @@ public:
   IndexedCollectionPropertyBag_2(IndexedCollectionPropertyBag_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20801 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20799 };
 
   /// @brief Field m_Property, offset: 0x18, size: 0x8, def value: None
   ::Unity::Properties::IndexedCollectionPropertyBag_2_ListElementProperty<TList, TElement>* ___m_Property;

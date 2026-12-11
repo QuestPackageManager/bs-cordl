@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Rotate.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__ContainerPropertyBag_1_def.hpp"
 #include "Unity/Properties/zzzz__Property_2_def.hpp"
 #include "UnityEngine/UIElements/zzzz__Angle_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Rotate)
@@ -74,55 +74,55 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::UIElements::Rotate>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::UIElements::Rotate>*();
 
-  /// @brief Method Equals, addr 0x71454cc, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x712c750, size 0xa4, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7145488, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x712c70c, size 0x44, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::Rotate other);
 
-  /// @brief Method GetHashCode, addr 0x7145570, size 0x108, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x712c7f4, size 0x108, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method Initial, addr 0x7145224, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method Initial, addr 0x712c4a8, size 0xc0, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Rotate Initial();
 
-  /// @brief Method None, addr 0x71452e4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method None, addr 0x712c568, size 0x58, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Rotate None();
 
-  /// @brief Method ToQuaternion, addr 0x7145718, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ToQuaternion, addr 0x712c99c, size 0x84, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion ToQuaternion();
 
-  /// @brief Method ToString, addr 0x7145678, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x712c8fc, size 0xa0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x71450e0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712c364, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::Angle angle);
 
-  /// @brief Method .ctor, addr 0x71450cc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712c350, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::Angle angle, ::UnityEngine::Vector3 axis);
 
-  /// @brief Method .ctor, addr 0x7145144, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712c3c8, size 0xe0, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Quaternion quaternion);
 
-  /// @brief Method get_angle, addr 0x714533c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_angle, addr 0x712c5c0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Angle get_angle();
 
-  /// @brief Method get_axis, addr 0x714534c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_axis, addr 0x712c5d0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_axis();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::Rotate>"
   constexpr ::System::IEquatable_1<::UnityEngine::UIElements::Rotate>* i___System__IEquatable_1___UnityEngine__UIElements__Rotate_();
 
-  /// @brief Method op_Equality, addr 0x7145364, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x712c5e8, size 0xdc, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::UIElements::Rotate lhs, ::UnityEngine::UIElements::Rotate rhs);
 
-  /// @brief Method op_Inequality, addr 0x7145440, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x712c6c4, size 0x48, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::UIElements::Rotate lhs, ::UnityEngine::UIElements::Rotate rhs);
 
-  /// @brief Method set_angle, addr 0x7145344, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_angle, addr 0x712c5c8, size 0x8, virtual false, abstract: false, final false
   inline void set_angle(::UnityEngine::UIElements::Angle value);
 
-  /// @brief Method set_axis, addr 0x7145358, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_axis, addr 0x712c5dc, size 0xc, virtual false, abstract: false, final false
   inline void set_axis(::UnityEngine::Vector3 value);
 
   // Ctor Parameters []
@@ -180,12 +180,12 @@ public:
   /// @brief Field <Name>k__BackingField, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__Name_k__BackingField, put = __cordl_internal_set__Name_k__BackingField)) ::StringW _Name_k__BackingField;
 
-  /// @brief Method GetValue, addr 0x714598c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x712cc10, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::Angle GetValue(::by_ref<::UnityEngine::UIElements::Rotate> container);
 
   static inline ::UnityEngine::UIElements::PropertyBag_Rotate_AngleProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7145994, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x712cc18, size 0x8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::Rotate> container, ::UnityEngine::UIElements::Angle value);
 
   constexpr bool const& __cordl_internal_get__IsReadOnly_k__BackingField() const;
@@ -200,15 +200,15 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x71458b4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712cb38, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsReadOnly, addr 0x7145984, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x712cc08, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x714597c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x712cc00, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -265,12 +265,12 @@ public:
   /// @brief Field <Name>k__BackingField, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__Name_k__BackingField, put = __cordl_internal_set__Name_k__BackingField)) ::StringW _Name_k__BackingField;
 
-  /// @brief Method GetValue, addr 0x71459ac, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x712cc30, size 0xc, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector3 GetValue(::by_ref<::UnityEngine::UIElements::Rotate> container);
 
   static inline ::UnityEngine::UIElements::PropertyBag_Rotate_AxisProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71459b8, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x712cc3c, size 0xc, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::Rotate> container, ::UnityEngine::Vector3 value);
 
   constexpr bool const& __cordl_internal_get__IsReadOnly_k__BackingField() const;
@@ -285,15 +285,15 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7145918, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712cb9c, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsReadOnly, addr 0x71459a4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x712cc28, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x714599c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x712cc20, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -346,7 +346,7 @@ public:
 
   static inline ::UnityEngine::UIElements::Rotate_PropertyBag* New_ctor();
 
-  /// @brief Method .ctor, addr 0x714579c, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712ca20, size 0x118, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

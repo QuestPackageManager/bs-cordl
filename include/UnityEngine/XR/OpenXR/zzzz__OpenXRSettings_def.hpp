@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/OpenXRSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/XR/OpenXR/Features/zzzz__OpenXRFeature_def.hpp"
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -142,7 +142,7 @@ public:
   constexpr OpenXRSettings_ColorSubmissionModeGroup(int32_t value__) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17498 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17496 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -191,7 +191,7 @@ public:
 
   constexpr void __cordl_internal_set_m_List(::ArrayW<::UnityEngine::XR::OpenXR::OpenXRSettings_ColorSubmissionModeGroup> value);
 
-  /// @brief Method .ctor, addr 0x6e6ccd4, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e53f4c, size 0x54, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -209,7 +209,7 @@ public:
   OpenXRSettings_ColorSubmissionModeList(OpenXRSettings_ColorSubmissionModeList const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17499 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17497 };
 
   /// @brief Field m_List, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::UnityEngine::XR::OpenXR::OpenXRSettings_ColorSubmissionModeGroup> ___m_List;
@@ -261,7 +261,7 @@ public:
   static ::UnityEngine::XR::OpenXR::OpenXRSettings_RenderMode const SinglePassInstanced;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17500 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17498 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -316,7 +316,7 @@ public:
   static ::UnityEngine::XR::OpenXR::OpenXRSettings_LatencyOptimization const PrioritizeRendering;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17501 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17499 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -375,7 +375,7 @@ public:
   static ::UnityEngine::XR::OpenXR::OpenXRSettings_DepthSubmissionMode const None;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17502 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17500 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -434,7 +434,7 @@ public:
   static ::UnityEngine::XR::OpenXR::OpenXRSettings_BackendFovationApi const SRPFoveation;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17503 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17501 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };
@@ -489,7 +489,7 @@ public:
   static ::UnityEngine::XR::OpenXR::OpenXRSettings_SpaceWarpMotionVectorTextureFormat const RGBA16f;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17504 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17502 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -548,7 +548,7 @@ public:
   static ::UnityEngine::XR::OpenXR::OpenXRSettings_MultiviewRenderRegionsOptimizationMode const None;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17505 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17503 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };
@@ -586,16 +586,16 @@ public:
 
   static inline ::UnityEngine::XR::OpenXR::OpenXRSettings___c* New_ctor();
 
-  /// @brief Method <ApplyRenderSettings>b__64_0, addr 0x6e6cd90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <ApplyRenderSettings>b__64_0, addr 0x6e54008, size 0x8, virtual false, abstract: false, final false
   inline int32_t _ApplyRenderSettings_b__64_0(::UnityEngine::XR::OpenXR::OpenXRSettings_ColorSubmissionModeGroup e);
 
-  /// @brief Method .ctor, addr 0x6e6cd7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e53ff4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method <get_colorSubmissionModes>b__47_0, addr 0x6e6cd80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <get_colorSubmissionModes>b__47_0, addr 0x6e53ff8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::OpenXRSettings_ColorSubmissionModeGroup _get_colorSubmissionModes_b__47_0(int32_t i);
 
-  /// @brief Method <set_colorSubmissionModes>b__48_0, addr 0x6e6cd88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <set_colorSubmissionModes>b__48_0, addr 0x6e54000, size 0x8, virtual false, abstract: false, final false
   inline int32_t _set_colorSubmissionModes_b__48_0(::UnityEngine::XR::OpenXR::OpenXRSettings_ColorSubmissionModeGroup e);
 
   static inline ::UnityEngine::XR::OpenXR::OpenXRSettings___c* getStaticF___9();
@@ -629,7 +629,7 @@ public:
   OpenXRSettings___c(OpenXRSettings___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17506 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17504 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -765,19 +765,19 @@ public:
   /// @brief Convert operator to "::UnityEngine::ISerializationCallbackReceiver"
   constexpr operator ::UnityEngine::ISerializationCallbackReceiver*() noexcept;
 
-  /// @brief Method ApplyPermissionSettings, addr 0x6e6a208, size 0x380, virtual false, abstract: false, final false
+  /// @brief Method ApplyPermissionSettings, addr 0x6e51480, size 0x380, virtual false, abstract: false, final false
   inline void ApplyPermissionSettings();
 
-  /// @brief Method ApplyRenderSettings, addr 0x6e6b6f0, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method ApplyRenderSettings, addr 0x6e52968, size 0x190, virtual false, abstract: false, final false
   inline void ApplyRenderSettings();
 
-  /// @brief Method ApplySettings, addr 0x6e6ca64, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method ApplySettings, addr 0x6e53cdc, size 0x7c, virtual false, abstract: false, final false
   inline void ApplySettings(bool logSettings);
 
-  /// @brief Method Awake, addr 0x6e6ca14, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x6e53c8c, size 0x50, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method GetFeature, addr 0x6e699d8, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method GetFeature, addr 0x6e50c50, size 0x8c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::XR::OpenXR::Features::OpenXRFeature> GetFeature(::System::Type* featureType);
 
   /// @brief Method GetFeature, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -785,19 +785,19 @@ public:
     requires(::cordl_internals::type_constraint<TFeature, ::UnityEngine::XR::OpenXR::Features::OpenXRFeature*>)
   inline TFeature GetFeature();
 
-  /// @brief Method GetFeatures, addr 0x6e69d48, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetFeatures, addr 0x6e50fc0, size 0x90, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::XR::OpenXR::Features::OpenXRFeature>> GetFeatures();
 
   /// @brief Method GetFeatures, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename TFeature> inline ::ArrayW<::UnityW<::UnityEngine::XR::OpenXR::Features::OpenXRFeature>> GetFeatures();
 
-  /// @brief Method GetFeatures, addr 0x6e69a64, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method GetFeatures, addr 0x6e50cdc, size 0x17c, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::XR::OpenXR::Features::OpenXRFeature>> GetFeatures(::System::Type* featureType);
 
-  /// @brief Method GetFeatures, addr 0x6e69be0, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method GetFeatures, addr 0x6e50e58, size 0x168, virtual false, abstract: false, final false
   inline int32_t GetFeatures(::System::Type* featureType, ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::XR::OpenXR::Features::OpenXRFeature>>* featuresOut);
 
-  /// @brief Method GetFeatures, addr 0x6e69dd8, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method GetFeatures, addr 0x6e51050, size 0xd0, virtual false, abstract: false, final false
   inline int32_t GetFeatures(::System::Collections::Generic::List_1<::UnityW<::UnityEngine::XR::OpenXR::Features::OpenXRFeature>>* featuresOut);
 
   /// @brief Method GetFeatures, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -805,102 +805,102 @@ public:
     requires(::cordl_internals::type_constraint<TFeature, ::UnityEngine::XR::OpenXR::Features::OpenXRFeature*>)
   inline int32_t GetFeatures(::System::Collections::Generic::List_1<TFeature>* featuresOut);
 
-  /// @brief Method GetInstance, addr 0x6e6a0d0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x6e51348, size 0xb4, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::XR::OpenXR::OpenXRSettings> GetInstance(bool useActiveBuildTarget);
 
-  /// @brief Method Internal_GetAllowRecentering, addr 0x6e69fa4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetAllowRecentering, addr 0x6e5121c, size 0x6c, virtual false, abstract: false, final false
   static inline bool Internal_GetAllowRecentering();
 
-  /// @brief Method Internal_GetColorSubmissionModes, addr 0x6e6ac5c, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetColorSubmissionModes, addr 0x6e51ed4, size 0xe8, virtual false, abstract: false, final false
   static inline int32_t Internal_GetColorSubmissionModes(::ArrayW<int32_t> colorSubmissionMode, int32_t arraySize);
 
-  /// @brief Method Internal_GetDepthSubmissionMode, addr 0x6e6b0c0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetDepthSubmissionMode, addr 0x6e52338, size 0x64, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::OpenXRSettings_DepthSubmissionMode Internal_GetDepthSubmissionMode();
 
-  /// @brief Method Internal_GetFloorOffset, addr 0x6e6a014, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetFloorOffset, addr 0x6e5128c, size 0x64, virtual false, abstract: false, final false
   static inline float_t Internal_GetFloorOffset();
 
-  /// @brief Method Internal_GetIsUsingLegacyXRDisplay, addr 0x6e6c9a8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetIsUsingLegacyXRDisplay, addr 0x6e53c20, size 0x6c, virtual false, abstract: false, final false
   static inline bool Internal_GetIsUsingLegacyXRDisplay();
 
-  /// @brief Method Internal_GetLatencyOptimization, addr 0x6e6a94c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetLatencyOptimization, addr 0x6e51bc4, size 0x64, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::OpenXRSettings_LatencyOptimization Internal_GetLatencyOptimization();
 
-  /// @brief Method Internal_GetRenderMode, addr 0x6e6a67c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetRenderMode, addr 0x6e518f4, size 0x64, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::OpenXRSettings_RenderMode Internal_GetRenderMode();
 
-  /// @brief Method Internal_GetSpaceWarpMotionVectorTextureFormat, addr 0x6e6b390, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetSpaceWarpMotionVectorTextureFormat, addr 0x6e52608, size 0x64, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::OpenXRSettings_SpaceWarpMotionVectorTextureFormat Internal_GetSpaceWarpMotionVectorTextureFormat();
 
-  /// @brief Method Internal_GetUseOpenXRPredictedTime, addr 0x6e6c7b8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetUseOpenXRPredictedTime, addr 0x6e53a30, size 0x6c, virtual false, abstract: false, final false
   static inline bool Internal_GetUseOpenXRPredictedTime();
 
-  /// @brief Method Internal_GetUsedFoveatedRenderingApi, addr 0x6e6c564, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetUsedFoveatedRenderingApi, addr 0x6e537dc, size 0x64, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::OpenXRSettings_BackendFovationApi Internal_GetUsedFoveatedRenderingApi();
 
-  /// @brief Method Internal_RegenerateTrackingOrigin, addr 0x6e69f3c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Internal_RegenerateTrackingOrigin, addr 0x6e511b4, size 0x64, virtual false, abstract: false, final false
   static inline void Internal_RegenerateTrackingOrigin();
 
-  /// @brief Method Internal_SetAllowRecentering, addr 0x6e69eac, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetAllowRecentering, addr 0x6e51124, size 0x8c, virtual false, abstract: false, final false
   static inline void Internal_SetAllowRecentering(bool active, float_t height);
 
-  /// @brief Method Internal_SetColorSubmissionMode, addr 0x6e6c924, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetColorSubmissionMode, addr 0x6e53b9c, size 0x84, virtual false, abstract: false, final false
   static inline void Internal_SetColorSubmissionMode(::ArrayW<::UnityEngine::XR::OpenXR::OpenXRSettings_ColorSubmissionModeGroup> colorSubmissionMode);
 
-  /// @brief Method Internal_SetColorSubmissionModes, addr 0x6e6af40, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetColorSubmissionModes, addr 0x6e521b8, size 0x8c, virtual false, abstract: false, final false
   static inline void Internal_SetColorSubmissionModes(::ArrayW<int32_t> colorSubmissionMode, int32_t arraySize);
 
-  /// @brief Method Internal_SetDepthSubmissionMode, addr 0x6e6b220, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetDepthSubmissionMode, addr 0x6e52498, size 0x7c, virtual false, abstract: false, final false
   static inline void Internal_SetDepthSubmissionMode(::UnityEngine::XR::OpenXR::OpenXRSettings_DepthSubmissionMode depthSubmissionMode);
 
-  /// @brief Method Internal_SetHasEyeTrackingPermissions, addr 0x6e6a184, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetHasEyeTrackingPermissions, addr 0x6e513fc, size 0x7c, virtual false, abstract: false, final false
   static inline void Internal_SetHasEyeTrackingPermissions(bool value);
 
-  /// @brief Method Internal_SetLatencyOptimization, addr 0x6e6ba70, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetLatencyOptimization, addr 0x6e52ce8, size 0x7c, virtual false, abstract: false, final false
   static inline void Internal_SetLatencyOptimization(::UnityEngine::XR::OpenXR::OpenXRSettings_LatencyOptimization latencyOptimzation);
 
-  /// @brief Method Internal_SetMultiviewRenderRegionsOptimizationMode, addr 0x6e6b8fc, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetMultiviewRenderRegionsOptimizationMode, addr 0x6e52b74, size 0x7c, virtual false, abstract: false, final false
   static inline void Internal_SetMultiviewRenderRegionsOptimizationMode(::UnityEngine::XR::OpenXR::OpenXRSettings_MultiviewRenderRegionsOptimizationMode mode);
 
-  /// @brief Method Internal_SetOptimizeBufferDiscards, addr 0x6e6b674, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetOptimizeBufferDiscards, addr 0x6e528ec, size 0x7c, virtual false, abstract: false, final false
   static inline void Internal_SetOptimizeBufferDiscards(bool enabled);
 
-  /// @brief Method Internal_SetRenderMode, addr 0x6e6a7dc, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetRenderMode, addr 0x6e51a54, size 0x7c, virtual false, abstract: false, final false
   static inline void Internal_SetRenderMode(::UnityEngine::XR::OpenXR::OpenXRSettings_RenderMode renderMode);
 
-  /// @brief Method Internal_SetSpaceWarpMotionVectorTextureFormat, addr 0x6e6b4f0, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetSpaceWarpMotionVectorTextureFormat, addr 0x6e52768, size 0x7c, virtual false, abstract: false, final false
   static inline void Internal_SetSpaceWarpMotionVectorTextureFormat(::UnityEngine::XR::OpenXR::OpenXRSettings_SpaceWarpMotionVectorTextureFormat spaceWarpMotionVectorTextureFormat);
 
-  /// @brief Method Internal_SetSymmetricProjection, addr 0x6e6b880, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetSymmetricProjection, addr 0x6e52af8, size 0x7c, virtual false, abstract: false, final false
   static inline void Internal_SetSymmetricProjection(bool enabled);
 
-  /// @brief Method Internal_SetUseOpenXRPredictedTime, addr 0x6e6b978, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetUseOpenXRPredictedTime, addr 0x6e52bf0, size 0x7c, virtual false, abstract: false, final false
   static inline void Internal_SetUseOpenXRPredictedTime(bool enabled);
 
-  /// @brief Method Internal_SetUsedFoveatedRenderingApi, addr 0x6e6b9f4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetUsedFoveatedRenderingApi, addr 0x6e52c6c, size 0x7c, virtual false, abstract: false, final false
   static inline void Internal_SetUsedFoveatedRenderingApi(::UnityEngine::XR::OpenXR::OpenXRSettings_BackendFovationApi api);
 
-  /// @brief Method IsPermissionGranted, addr 0x6e6a200, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsPermissionGranted, addr 0x6e51478, size 0x8, virtual false, abstract: false, final false
   static inline bool IsPermissionGranted(::StringW permissionName);
 
-  /// @brief Method LogRendererSettings, addr 0x6e6baec, size 0x570, virtual false, abstract: false, final false
+  /// @brief Method LogRendererSettings, addr 0x6e52d64, size 0x570, virtual false, abstract: false, final false
   inline void LogRendererSettings(uint64_t diagnosticsSectionHandle);
 
   static inline ::UnityEngine::XR::OpenXR::OpenXRSettings* New_ctor();
 
-  /// @brief Method OnAfterDeserialize, addr 0x6e6c12c, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method OnAfterDeserialize, addr 0x6e533a4, size 0x20, virtual true, abstract: false, final true
   inline void OnAfterDeserialize();
 
-  /// @brief Method OnBeforeSerialize, addr 0x6e6c118, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method OnBeforeSerialize, addr 0x6e53390, size 0x14, virtual true, abstract: false, final true
   inline void OnBeforeSerialize();
 
-  /// @brief Method PermissionGrantedCallback, addr 0x6e6a078, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method PermissionGrantedCallback, addr 0x6e512f0, size 0x58, virtual false, abstract: false, final false
   static inline void PermissionGrantedCallback(::StringW permissionName);
 
-  /// @brief Method RefreshRecenterSpace, addr 0x6e69f38, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method RefreshRecenterSpace, addr 0x6e511b0, size 0x4, virtual false, abstract: false, final false
   static inline void RefreshRecenterSpace();
 
-  /// @brief Method SetAllowRecentering, addr 0x6e69ea8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SetAllowRecentering, addr 0x6e51120, size 0x4, virtual false, abstract: false, final false
   static inline void SetAllowRecentering(bool allowRecentering, float_t floorOffset);
 
   constexpr ::StringW const& __cordl_internal_get_customLoaderName() const;
@@ -1005,62 +1005,62 @@ public:
 
   constexpr void __cordl_internal_set_m_useOpenXRPredictedTime(bool value);
 
-  /// @brief Method .ctor, addr 0x6e6cbec, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e53e64, size 0xe8, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::XR::OpenXR::OpenXRSettings_ColorSubmissionModeGroup getStaticF_kDefaultColorMode();
 
   static inline ::UnityW<::UnityEngine::XR::OpenXR::OpenXRSettings> getStaticF_s_RuntimeInstance();
 
-  /// @brief Method get_ActiveBuildTargetInstance, addr 0x6e68d4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ActiveBuildTargetInstance, addr 0x6e4ffc4, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::XR::OpenXR::OpenXRSettings> get_ActiveBuildTargetInstance();
 
-  /// @brief Method get_AllowRecentering, addr 0x6e69fa0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_AllowRecentering, addr 0x6e51218, size 0x4, virtual false, abstract: false, final false
   static inline bool get_AllowRecentering();
 
-  /// @brief Method get_FloorOffset, addr 0x6e6a010, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_FloorOffset, addr 0x6e51288, size 0x4, virtual false, abstract: false, final false
   static inline float_t get_FloorOffset();
 
-  /// @brief Method get_Instance, addr 0x6e6cbe4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Instance, addr 0x6e53e5c, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::XR::OpenXR::OpenXRSettings> get_Instance();
 
-  /// @brief Method get_autoColorSubmissionMode, addr 0x6e6a9b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_autoColorSubmissionMode, addr 0x6e51c30, size 0x8, virtual false, abstract: false, final false
   inline bool get_autoColorSubmissionMode();
 
-  /// @brief Method get_colorSubmissionModes, addr 0x6e6a9c8, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method get_colorSubmissionModes, addr 0x6e51c40, size 0x294, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::XR::OpenXR::OpenXRSettings_ColorSubmissionModeGroup> get_colorSubmissionModes();
 
-  /// @brief Method get_depthSubmissionMode, addr 0x6e6afcc, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method get_depthSubmissionMode, addr 0x6e52244, size 0xf4, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::OpenXRSettings_DepthSubmissionMode get_depthSubmissionMode();
 
-  /// @brief Method get_featureCount, addr 0x6e699c0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_featureCount, addr 0x6e50c38, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_featureCount();
 
-  /// @brief Method get_foveatedRenderingApi, addr 0x6e6c470, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method get_foveatedRenderingApi, addr 0x6e536e8, size 0xf4, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::OpenXRSettings_BackendFovationApi get_foveatedRenderingApi();
 
-  /// @brief Method get_latencyOptimization, addr 0x6e6a858, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method get_latencyOptimization, addr 0x6e51ad0, size 0xf4, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::OpenXRSettings_LatencyOptimization get_latencyOptimization();
 
-  /// @brief Method get_multiviewRenderRegionsOptimizationMode, addr 0x6e6c36c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_multiviewRenderRegionsOptimizationMode, addr 0x6e535e4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::OpenXRSettings_MultiviewRenderRegionsOptimizationMode get_multiviewRenderRegionsOptimizationMode();
 
-  /// @brief Method get_optimizeBufferDiscards, addr 0x6e6b56c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_optimizeBufferDiscards, addr 0x6e527e4, size 0x8, virtual false, abstract: false, final false
   inline bool get_optimizeBufferDiscards();
 
-  /// @brief Method get_optimizeMultiviewRenderRegions, addr 0x6e6c254, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_optimizeMultiviewRenderRegions, addr 0x6e534cc, size 0x14, virtual false, abstract: false, final false
   inline bool get_optimizeMultiviewRenderRegions();
 
-  /// @brief Method get_renderMode, addr 0x6e6a588, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method get_renderMode, addr 0x6e51800, size 0xf4, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::OpenXRSettings_RenderMode get_renderMode();
 
-  /// @brief Method get_spacewarpMotionVectorTextureFormat, addr 0x6e6b29c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method get_spacewarpMotionVectorTextureFormat, addr 0x6e52514, size 0xf4, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::OpenXRSettings_SpaceWarpMotionVectorTextureFormat get_spacewarpMotionVectorTextureFormat();
 
-  /// @brief Method get_symmetricProjection, addr 0x6e6c14c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_symmetricProjection, addr 0x6e533c4, size 0x8, virtual false, abstract: false, final false
   inline bool get_symmetricProjection();
 
-  /// @brief Method get_useOpenXRPredictedTime, addr 0x6e6c6c4, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method get_useOpenXRPredictedTime, addr 0x6e5393c, size 0xf4, virtual false, abstract: false, final false
   inline bool get_useOpenXRPredictedTime();
 
   /// @brief Convert to "::UnityEngine::ISerializationCallbackReceiver"
@@ -1070,40 +1070,40 @@ public:
 
   static inline void setStaticF_s_RuntimeInstance(::UnityW<::UnityEngine::XR::OpenXR::OpenXRSettings> value);
 
-  /// @brief Method set_autoColorSubmissionMode, addr 0x6e6a9c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_autoColorSubmissionMode, addr 0x6e51c38, size 0x8, virtual false, abstract: false, final false
   inline void set_autoColorSubmissionMode(bool value);
 
-  /// @brief Method set_colorSubmissionModes, addr 0x6e6ad44, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method set_colorSubmissionModes, addr 0x6e51fbc, size 0x1fc, virtual false, abstract: false, final false
   inline void set_colorSubmissionModes(::ArrayW<::UnityEngine::XR::OpenXR::OpenXRSettings_ColorSubmissionModeGroup> value);
 
-  /// @brief Method set_depthSubmissionMode, addr 0x6e6b124, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method set_depthSubmissionMode, addr 0x6e5239c, size 0xfc, virtual false, abstract: false, final false
   inline void set_depthSubmissionMode(::UnityEngine::XR::OpenXR::OpenXRSettings_DepthSubmissionMode value);
 
-  /// @brief Method set_foveatedRenderingApi, addr 0x6e6c5c8, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method set_foveatedRenderingApi, addr 0x6e53840, size 0xfc, virtual false, abstract: false, final false
   inline void set_foveatedRenderingApi(::UnityEngine::XR::OpenXR::OpenXRSettings_BackendFovationApi value);
 
-  /// @brief Method set_latencyOptimization, addr 0x6e6a9b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_latencyOptimization, addr 0x6e51c28, size 0x8, virtual false, abstract: false, final false
   inline void set_latencyOptimization(::UnityEngine::XR::OpenXR::OpenXRSettings_LatencyOptimization value);
 
-  /// @brief Method set_multiviewRenderRegionsOptimizationMode, addr 0x6e6c374, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method set_multiviewRenderRegionsOptimizationMode, addr 0x6e535ec, size 0xfc, virtual false, abstract: false, final false
   inline void set_multiviewRenderRegionsOptimizationMode(::UnityEngine::XR::OpenXR::OpenXRSettings_MultiviewRenderRegionsOptimizationMode value);
 
-  /// @brief Method set_optimizeBufferDiscards, addr 0x6e6b574, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method set_optimizeBufferDiscards, addr 0x6e527ec, size 0x100, virtual false, abstract: false, final false
   inline void set_optimizeBufferDiscards(bool value);
 
-  /// @brief Method set_optimizeMultiviewRenderRegions, addr 0x6e6c268, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method set_optimizeMultiviewRenderRegions, addr 0x6e534e0, size 0x104, virtual false, abstract: false, final false
   inline void set_optimizeMultiviewRenderRegions(bool value);
 
-  /// @brief Method set_renderMode, addr 0x6e6a6e0, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method set_renderMode, addr 0x6e51958, size 0xfc, virtual false, abstract: false, final false
   inline void set_renderMode(::UnityEngine::XR::OpenXR::OpenXRSettings_RenderMode value);
 
-  /// @brief Method set_spacewarpMotionVectorTextureFormat, addr 0x6e6b3f4, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method set_spacewarpMotionVectorTextureFormat, addr 0x6e5266c, size 0xfc, virtual false, abstract: false, final false
   inline void set_spacewarpMotionVectorTextureFormat(::UnityEngine::XR::OpenXR::OpenXRSettings_SpaceWarpMotionVectorTextureFormat value);
 
-  /// @brief Method set_symmetricProjection, addr 0x6e6c154, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method set_symmetricProjection, addr 0x6e533cc, size 0x100, virtual false, abstract: false, final false
   inline void set_symmetricProjection(bool value);
 
-  /// @brief Method set_useOpenXRPredictedTime, addr 0x6e6c824, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method set_useOpenXRPredictedTime, addr 0x6e53a9c, size 0x100, virtual false, abstract: false, final false
   inline void set_useOpenXRPredictedTime(bool value);
 
 protected:
@@ -1124,7 +1124,7 @@ public:
   static constexpr ::ConstString LibraryName{ u"UnityOpenXR" };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17507 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17505 };
 
   /// [FormerlySerializedAs("extensions")]
   /// [HideInInspector]

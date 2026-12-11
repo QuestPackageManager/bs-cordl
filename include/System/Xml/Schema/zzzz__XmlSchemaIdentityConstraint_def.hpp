@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaIdentityConstraint.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaAnnotated_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSchemaIdentityConstraint)
 namespace System::Xml::Schema {
 class CompiledIdentityConstraint;
@@ -67,7 +67,7 @@ public:
 
   static inline ::System::Xml::Schema::XmlSchemaIdentityConstraint* New_ctor();
 
-  /// @brief Method SetQualifiedName, addr 0x66967bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetQualifiedName, addr 0x667da34, size 0x8, virtual false, abstract: false, final false
   inline void SetQualifiedName(::System::Xml::XmlQualifiedName* value);
 
   constexpr ::System::Xml::Schema::CompiledIdentityConstraint* const& __cordl_internal_get_compiledConstraint() const;
@@ -100,37 +100,37 @@ public:
 
   constexpr void __cordl_internal_set_selector(::System::Xml::Schema::XmlSchemaXPath* value);
 
-  /// @brief Method .ctor, addr 0x66967e4, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667da5c, size 0x94, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_CompiledConstraint, addr 0x66967c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CompiledConstraint, addr 0x667da3c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::CompiledIdentityConstraint* get_CompiledConstraint();
 
-  /// @brief Method get_Fields, addr 0x66967ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Fields, addr 0x667da24, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObjectCollection* get_Fields();
 
-  /// @brief Method get_Name, addr 0x669678c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x667da04, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_NameAttribute, addr 0x66967d4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NameAttribute, addr 0x667da4c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_NameAttribute();
 
-  /// @brief Method get_QualifiedName, addr 0x66967b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_QualifiedName, addr 0x667da2c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* get_QualifiedName();
 
-  /// @brief Method get_Selector, addr 0x669679c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Selector, addr 0x667da14, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaXPath* get_Selector();
 
-  /// @brief Method set_CompiledConstraint, addr 0x66967cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CompiledConstraint, addr 0x667da44, size 0x8, virtual false, abstract: false, final false
   inline void set_CompiledConstraint(::System::Xml::Schema::CompiledIdentityConstraint* value);
 
-  /// @brief Method set_Name, addr 0x6696794, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x667da0c, size 0x8, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
-  /// @brief Method set_NameAttribute, addr 0x66967dc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_NameAttribute, addr 0x667da54, size 0x8, virtual true, abstract: false, final false
   inline void set_NameAttribute(::StringW value);
 
-  /// @brief Method set_Selector, addr 0x66967a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Selector, addr 0x667da1c, size 0x8, virtual false, abstract: false, final false
   inline void set_Selector(::System::Xml::Schema::XmlSchemaXPath* value);
 
 protected:
@@ -148,7 +148,7 @@ public:
   XmlSchemaIdentityConstraint(XmlSchemaIdentityConstraint const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11759 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11757 };
 
   /// @brief Field name, offset: 0x50, size: 0x8, def value: None
   ::StringW ___name;

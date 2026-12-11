@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Signers/Ed25519phSigner.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Ed25519phSigner)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -57,24 +57,24 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::ISigner"
   constexpr operator ::Org::BouncyCastle::Crypto::ISigner*() noexcept;
 
-  /// @brief Method BlockUpdate, addr 0x36d64f8, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method BlockUpdate, addr 0x36c0d10, size 0xd0, virtual true, abstract: false, final false
   inline void BlockUpdate(::ArrayW<uint8_t> buf, int32_t off, int32_t len);
 
-  /// @brief Method GenerateSignature, addr 0x36d65c8, size 0x244, virtual true, abstract: false, final false
+  /// @brief Method GenerateSignature, addr 0x36c0de0, size 0x244, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GenerateSignature();
 
-  /// @brief Method Init, addr 0x36d62b4, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x36c0acc, size 0xe4, virtual true, abstract: false, final false
   inline void Init(bool forSigning, ::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Signers::Ed25519phSigner* New_ctor(::ArrayW<uint8_t> context);
 
-  /// @brief Method Reset, addr 0x36d6398, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x36c0bb0, size 0xa8, virtual true, abstract: false, final true
   inline void Reset();
 
-  /// @brief Method Update, addr 0x36d6440, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x36c0c58, size 0xb8, virtual true, abstract: false, final false
   inline void Update(uint8_t b);
 
-  /// @brief Method VerifySignature, addr 0x36d680c, size 0x1b0, virtual true, abstract: false, final false
+  /// @brief Method VerifySignature, addr 0x36c1024, size 0x1b0, virtual true, abstract: false, final false
   inline bool VerifySignature(::ArrayW<uint8_t> signature);
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get_context() const;
@@ -107,10 +107,10 @@ public:
 
   constexpr void __cordl_internal_set_publicKey(::Org::BouncyCastle::Crypto::Parameters::Ed25519PublicKeyParameters* value);
 
-  /// @brief Method .ctor, addr 0x36d61c8, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36c09e0, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> context);
 
-  /// @brief Method get_AlgorithmName, addr 0x36d6270, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x36c0a88, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::ISigner"

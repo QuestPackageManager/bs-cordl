@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "TMPro/Mesh_Extents.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(Mesh_Extents)
 namespace UnityEngine {
@@ -24,10 +24,10 @@ namespace TMPro {
 struct CORDL_TYPE Mesh_Extents {
 public:
   // Declarations
-  /// @brief Method ToString, addr 0x6e01310, size 0x1b8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6de8588, size 0x1b8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6e01304, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6de857c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector2 min, ::UnityEngine::Vector2 max);
 
   // Ctor Parameters []
@@ -39,7 +39,7 @@ public:
   constexpr Mesh_Extents(::UnityEngine::Vector2 min, ::UnityEngine::Vector2 max) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16297 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16295 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

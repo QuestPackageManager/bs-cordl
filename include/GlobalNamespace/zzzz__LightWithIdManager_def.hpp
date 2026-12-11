@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightWithIdManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ILightWithId_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(LightWithIdManager)
 namespace GlobalNamespace {
@@ -85,7 +85,7 @@ public:
 
   constexpr void __cordl_internal_set_lightInstances(::ArrayW<::GlobalNamespace::ILightWithId*> value);
 
-  /// @brief Method .ctor, addr 0x5cbad68, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca2988, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -103,7 +103,7 @@ public:
   LightWithIdManager_LightMapData(LightWithIdManager_LightMapData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19930 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19928 };
 
   /// @brief Field lightInstances, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::GlobalNamespace::ILightWithId*> ___lightInstances;
@@ -142,10 +142,10 @@ public:
 
   static inline ::GlobalNamespace::LightWithIdManager___c* New_ctor();
 
-  /// @brief Method <OnEnable>b__9_0, addr 0x5cbb5c8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__9_0, addr 0x5ca31e8, size 0x14, virtual false, abstract: false, final false
   inline int32_t _OnEnable_b__9_0(::GlobalNamespace::LightGroup* lg);
 
-  /// @brief Method .ctor, addr 0x5cbb5c4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca31e4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::LightWithIdManager___c* getStaticF___9();
@@ -171,7 +171,7 @@ public:
   LightWithIdManager___c(LightWithIdManager___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19931 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19929 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -206,36 +206,36 @@ public:
   /// @brief Field didChangeSomeColorsThisFrameEvent, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_didChangeSomeColorsThisFrameEvent, put = __cordl_internal_set_didChangeSomeColorsThisFrameEvent)) ::System::Action* didChangeSomeColorsThisFrameEvent;
 
-  /// @brief Method GetColorForId, addr 0x5cbb3a4, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetColorForId, addr 0x5ca2fc4, size 0x98, virtual false, abstract: false, final false
   inline ::UnityEngine::Color GetColorForId(int32_t groupId, int32_t elementId, bool initializeIfNull);
 
-  /// @brief Method GetColorForId, addr 0x5cbb2f8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetColorForId, addr 0x5ca2f18, size 0x84, virtual false, abstract: false, final false
   inline ::UnityEngine::Color GetColorForId(int32_t lightId, bool initializeIfNull);
 
-  /// @brief Method GetColorForId, addr 0x5cbb37c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetColorForId, addr 0x5ca2f9c, size 0x28, virtual false, abstract: false, final false
   inline bool GetColorForId(::GlobalNamespace::LightWithIdManager_LightMapData* lightMapData, ::by_ref<::UnityEngine::Color> color);
 
-  /// @brief Method LateUpdate, addr 0x5cba6a8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x5ca22c8, size 0x34, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::GlobalNamespace::LightWithIdManager* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x5cba444, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5ca2064, size 0x264, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method RegisterLight, addr 0x5cba6dc, size 0x68c, virtual false, abstract: false, final false
+  /// @brief Method RegisterLight, addr 0x5ca22fc, size 0x68c, virtual false, abstract: false, final false
   inline void RegisterLight(::GlobalNamespace::ILightWithId* lightWithId);
 
-  /// @brief Method SetColorForId, addr 0x5cb8140, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method SetColorForId, addr 0x5c9fd60, size 0x1b4, virtual false, abstract: false, final false
   inline void SetColorForId(int32_t groupId, int32_t elementId, ::UnityEngine::Color color);
 
-  /// @brief Method SetColorForId, addr 0x5cb82f4, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method SetColorForId, addr 0x5c9ff14, size 0x19c, virtual false, abstract: false, final false
   inline void SetColorForId(int32_t lightId, ::UnityEngine::Color color);
 
-  /// @brief Method SetColorForId, addr 0x5cbb164, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method SetColorForId, addr 0x5ca2d84, size 0x194, virtual false, abstract: false, final false
   inline void SetColorForId(::GlobalNamespace::LightWithIdManager_LightMapData* lightMapData, ::UnityEngine::Color color);
 
-  /// @brief Method UnregisterLight, addr 0x5cbad6c, size 0x3f8, virtual false, abstract: false, final false
+  /// @brief Method UnregisterLight, addr 0x5ca298c, size 0x3f8, virtual false, abstract: false, final false
   inline void UnregisterLight(::GlobalNamespace::ILightWithId* lightWithId);
 
   constexpr bool const& __cordl_internal_get__didChangeSomeColorsThisFrame() const;
@@ -268,15 +268,15 @@ public:
 
   constexpr void __cordl_internal_set_didChangeSomeColorsThisFrameEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5cbb43c, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca305c, size 0x134, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didChangeSomeColorsThisFrameEvent, addr 0x5cba2ec, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didChangeSomeColorsThisFrameEvent, addr 0x5ca1f0c, size 0xac, virtual false, abstract: false, final false
   inline void add_didChangeSomeColorsThisFrameEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didChangeSomeColorsThisFrameEvent, addr 0x5cba398, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didChangeSomeColorsThisFrameEvent, addr 0x5ca1fb8, size 0xac, virtual false, abstract: false, final false
   inline void remove_didChangeSomeColorsThisFrameEvent(::System::Action* value);
 
 protected:
@@ -294,7 +294,7 @@ public:
   LightWithIdManager(LightWithIdManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19932 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19930 };
 
   /// @brief Field kMaxLightId offset 0xffffffff size 0x4
   static constexpr int32_t kMaxLightId{ static_cast<int32_t>(0x226) };

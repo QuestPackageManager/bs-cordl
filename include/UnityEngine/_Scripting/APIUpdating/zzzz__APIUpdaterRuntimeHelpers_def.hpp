@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/_Scripting/APIUpdating/APIUpdaterRuntimeHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(APIUpdaterRuntimeHelpers)
 namespace System {
 class Type;
@@ -24,11 +24,11 @@ class CORDL_TYPE APIUpdaterRuntimeHelpers : public ::System::Object {
 public:
   // Declarations
   /// [RequiredByNativeCode]
-  /// @brief Method GetMovedFromAttributeDataForType, addr 0x6f93f74, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method GetMovedFromAttributeDataForType, addr 0x6f7b1f8, size 0x134, virtual false, abstract: false, final false
   static inline bool GetMovedFromAttributeDataForType(::System::Type* sourceType, ::by_ref<::StringW> assembly, ::by_ref<::StringW> nsp, ::by_ref<::StringW> klass);
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetObsoleteTypeRedirection, addr 0x6f940a8, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method GetObsoleteTypeRedirection, addr 0x6f7b32c, size 0x2c4, virtual false, abstract: false, final false
   static inline bool GetObsoleteTypeRedirection(::System::Type* sourceType, ::by_ref<::StringW> assemblyName, ::by_ref<::StringW> nsp, ::by_ref<::StringW> className);
 
 protected:
@@ -46,7 +46,7 @@ public:
   APIUpdaterRuntimeHelpers(APIUpdaterRuntimeHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10023 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10021 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Contexts/Context.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__UIntPtr_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Context)
 namespace System::Collections::Generic {
@@ -136,81 +136,81 @@ public:
   /// @brief Field static_data, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_static_data, put = __cordl_internal_set_static_data)) ::System::UIntPtr static_data;
 
-  /// @brief Method AllocateDataSlot, addr 0x5f8cec4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method AllocateDataSlot, addr 0x5f74130, size 0x68, virtual false, abstract: false, final false
   static inline ::System::LocalDataStoreSlot* AllocateDataSlot();
 
-  /// @brief Method AllocateNamedDataSlot, addr 0x5f8cf2c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method AllocateNamedDataSlot, addr 0x5f74198, size 0x70, virtual false, abstract: false, final false
   static inline ::System::LocalDataStoreSlot* AllocateNamedDataSlot(::StringW name);
 
-  /// @brief Method CreateEnvoySink, addr 0x5f834e4, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method CreateEnvoySink, addr 0x5f6a750, size 0x1c8, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::IMessageSink* CreateEnvoySink(::System::MarshalByRefObject* serverObject);
 
-  /// @brief Method CreateNewContext, addr 0x5f8cb70, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method CreateNewContext, addr 0x5f73ddc, size 0xa4, virtual false, abstract: false, final false
   static inline ::System::Runtime::Remoting::Contexts::Context* CreateNewContext(::System::Runtime::Remoting::Activation::IConstructionCallMessage* msg);
 
-  /// @brief Method CreateServerObjectSinkChain, addr 0x5f83b24, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method CreateServerObjectSinkChain, addr 0x5f6ad90, size 0x1bc, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::IMessageSink* CreateServerObjectSinkChain(::System::MarshalByRefObject* obj, bool forceInternalExecute);
 
-  /// @brief Method DoCallBack, addr 0x5f8cc14, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method DoCallBack, addr 0x5f73e80, size 0x138, virtual false, abstract: false, final false
   inline void DoCallBack(::System::Runtime::Remoting::Contexts::CrossContextDelegate* deleg);
 
-  /// @brief Method Finalize, addr 0x5f8b26c, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x5f724d8, size 0x90, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method FreeNamedDataSlot, addr 0x5f8cf9c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method FreeNamedDataSlot, addr 0x5f74208, size 0x70, virtual false, abstract: false, final false
   static inline void FreeNamedDataSlot(::StringW name);
 
-  /// @brief Method Freeze, addr 0x5f8c7a8, size 0x17c, virtual true, abstract: false, final false
+  /// @brief Method Freeze, addr 0x5f73a14, size 0x17c, virtual true, abstract: false, final false
   inline void Freeze();
 
-  /// @brief Method GetClientContextSinkChain, addr 0x5f88aa8, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method GetClientContextSinkChain, addr 0x5f6fd14, size 0x1bc, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::IMessageSink* GetClientContextSinkChain();
 
-  /// @brief Method GetData, addr 0x5f8d07c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetData, addr 0x5f742e8, size 0x44, virtual false, abstract: false, final false
   static inline ::System::Object* GetData(::System::LocalDataStoreSlot* slot);
 
-  /// @brief Method GetDynamicPropertyCollection, addr 0x5f8b520, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method GetDynamicPropertyCollection, addr 0x5f7278c, size 0x188, virtual false, abstract: false, final false
   static inline ::System::Runtime::Remoting::Contexts::DynamicPropertyCollection* GetDynamicPropertyCollection(::System::ContextBoundObject* obj, ::System::Runtime::Remoting::Contexts::Context* ctx);
 
-  /// @brief Method GetNamedDataSlot, addr 0x5f8d00c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetNamedDataSlot, addr 0x5f74278, size 0x70, virtual false, abstract: false, final false
   static inline ::System::LocalDataStoreSlot* GetNamedDataSlot(::StringW name);
 
-  /// @brief Method GetProperty, addr 0x5f8c44c, size 0x190, virtual true, abstract: false, final false
+  /// @brief Method GetProperty, addr 0x5f736b8, size 0x190, virtual true, abstract: false, final false
   inline ::System::Runtime::Remoting::Contexts::IContextProperty* GetProperty(::StringW name);
 
-  /// @brief Method GetServerContextSinkChain, addr 0x5f8c984, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method GetServerContextSinkChain, addr 0x5f73bf0, size 0x1dc, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::IMessageSink* GetServerContextSinkChain();
 
   static inline ::System::Runtime::Remoting::Contexts::Context* New_ctor();
 
-  /// @brief Method NotifyDynamicSinks, addr 0x5f8c388, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method NotifyDynamicSinks, addr 0x5f735f4, size 0x84, virtual false, abstract: false, final false
   inline void NotifyDynamicSinks(bool start, ::System::Runtime::Remoting::Messaging::IMessage* req_msg, bool client_site, bool async);
 
-  /// @brief Method NotifyGlobalDynamicSinks, addr 0x5f8bbfc, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method NotifyGlobalDynamicSinks, addr 0x5f72e68, size 0x104, virtual false, abstract: false, final false
   static inline void NotifyGlobalDynamicSinks(bool start, ::System::Runtime::Remoting::Messaging::IMessage* req_msg, bool client_site, bool async);
 
-  /// @brief Method RegisterContext, addr 0x5f8b1dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method RegisterContext, addr 0x5f72448, size 0x8, virtual false, abstract: false, final false
   static inline void RegisterContext(::System::Runtime::Remoting::Contexts::Context* ctx);
 
-  /// @brief Method RegisterDynamicProperty, addr 0x5f8b4a4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method RegisterDynamicProperty, addr 0x5f72710, size 0x7c, virtual false, abstract: false, final false
   static inline bool RegisterDynamicProperty(::System::Runtime::Remoting::Contexts::IDynamicProperty* prop, ::System::ContextBoundObject* obj, ::System::Runtime::Remoting::Contexts::Context* ctx);
 
-  /// @brief Method ReleaseContext, addr 0x5f8b1e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ReleaseContext, addr 0x5f72450, size 0x8, virtual false, abstract: false, final false
   static inline void ReleaseContext(::System::Runtime::Remoting::Contexts::Context* ctx);
 
-  /// @brief Method SetData, addr 0x5f8d0c0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x5f7432c, size 0x54, virtual false, abstract: false, final false
   static inline void SetData(::System::LocalDataStoreSlot* slot, ::System::Object* data);
 
-  /// @brief Method SetProperty, addr 0x5f8c5dc, size 0x1cc, virtual true, abstract: false, final false
+  /// @brief Method SetProperty, addr 0x5f73848, size 0x1cc, virtual true, abstract: false, final false
   inline void SetProperty(::System::Runtime::Remoting::Contexts::IContextProperty* prop);
 
-  /// @brief Method SwitchToContext, addr 0x5f8cb68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SwitchToContext, addr 0x5f73dd4, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Runtime::Remoting::Contexts::Context* SwitchToContext(::System::Runtime::Remoting::Contexts::Context* newContext);
 
-  /// @brief Method ToString, addr 0x5f8c924, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5f73b90, size 0x60, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method UnregisterDynamicProperty, addr 0x5f8b9ac, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method UnregisterDynamicProperty, addr 0x5f72c18, size 0x7c, virtual false, abstract: false, final false
   static inline bool UnregisterDynamicProperty(::StringW name, ::System::ContextBoundObject* obj, ::System::Runtime::Remoting::Contexts::Context* ctx);
 
   constexpr ::System::LocalDataStoreHolder* const& __cordl_internal_get__localDataStore() const;
@@ -273,7 +273,7 @@ public:
 
   constexpr void __cordl_internal_set_static_data(::System::UIntPtr value);
 
-  /// @brief Method .ctor, addr 0x5f8b1ec, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f72458, size 0x80, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::LocalDataStoreMgr* getStaticF__localDataStoreMgr();
@@ -286,31 +286,31 @@ public:
 
   static inline ::ArrayW<::System::Object*> getStaticF_local_slots();
 
-  /// @brief Method get_ContextID, addr 0x5f8b2fc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ContextID, addr 0x5f72568, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_ContextID();
 
-  /// @brief Method get_ContextProperties, addr 0x5f8b304, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method get_ContextProperties, addr 0x5f72570, size 0x7c, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Runtime::Remoting::Contexts::IContextProperty*> get_ContextProperties();
 
-  /// @brief Method get_DefaultContext, addr 0x5f81dc0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultContext, addr 0x5f6902c, size 0x24, virtual false, abstract: false, final false
   static inline ::System::Runtime::Remoting::Contexts::Context* get_DefaultContext();
 
-  /// @brief Method get_HasDynamicSinks, addr 0x5f8c40c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method get_HasDynamicSinks, addr 0x5f73678, size 0x40, virtual false, abstract: false, final false
   inline bool get_HasDynamicSinks();
 
-  /// @brief Method get_HasExitSinks, addr 0x5f889e8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method get_HasExitSinks, addr 0x5f6fc54, size 0xc0, virtual false, abstract: false, final false
   inline bool get_HasExitSinks();
 
-  /// @brief Method get_HasGlobalDynamicSinks, addr 0x5f8c2e0, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_HasGlobalDynamicSinks, addr 0x5f7354c, size 0xa8, virtual false, abstract: false, final false
   static inline bool get_HasGlobalDynamicSinks();
 
-  /// @brief Method get_IsDefaultContext, addr 0x5f8b380, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsDefaultContext, addr 0x5f725ec, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsDefaultContext();
 
-  /// @brief Method get_MyLocalStore, addr 0x5f8cd54, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method get_MyLocalStore, addr 0x5f73fc0, size 0x170, virtual false, abstract: false, final false
   inline ::System::LocalDataStore* get_MyLocalStore();
 
-  /// @brief Method get_NeedsContextSink, addr 0x5f8b390, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method get_NeedsContextSink, addr 0x5f725fc, size 0xe4, virtual false, abstract: false, final false
   inline bool get_NeedsContextSink();
 
   static inline void setStaticF__localDataStoreMgr(::System::LocalDataStoreMgr* value);

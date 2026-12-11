@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/DataMemberAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DataMemberAttribute)
 // Forward declare root types
@@ -79,28 +79,28 @@ public:
 
   constexpr void __cordl_internal_set_order(int32_t value);
 
-  /// @brief Method .ctor, addr 0x65b0138, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65973b0, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_EmitDefaultValue, addr 0x65b0184, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_EmitDefaultValue, addr 0x65973fc, size 0x8, virtual false, abstract: false, final false
   inline bool get_EmitDefaultValue();
 
-  /// @brief Method get_IsNameSetExplicitly, addr 0x65b0164, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsNameSetExplicitly, addr 0x65973dc, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsNameSetExplicitly();
 
-  /// @brief Method get_IsRequired, addr 0x65b0174, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsRequired, addr 0x65973ec, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsRequired();
 
-  /// @brief Method get_Name, addr 0x65b014c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x65973c4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_Order, addr 0x65b016c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Order, addr 0x65973e4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Order();
 
-  /// @brief Method set_IsRequired, addr 0x65b017c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IsRequired, addr 0x65973f4, size 0x8, virtual false, abstract: false, final false
   inline void set_IsRequired(bool value);
 
-  /// @brief Method set_Name, addr 0x65b0154, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x65973cc, size 0x10, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
 protected:
@@ -118,7 +118,7 @@ public:
   DataMemberAttribute(DataMemberAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16446 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16444 };
 
   /// @brief Field name, offset: 0x10, size: 0x8, def value: None
   ::StringW ___name;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/OpenPgp/PgpCompressedData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/OpenPgp/zzzz__PgpObject_def.hpp"
@@ -36,10 +36,10 @@ public:
   /// @brief Field data, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_data, put = __cordl_internal_set_data)) ::Org::BouncyCastle::Bcpg::CompressedDataPacket* data;
 
-  /// @brief Method GetDataStream, addr 0x382b3e4, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method GetDataStream, addr 0x3815bfc, size 0x17c, virtual false, abstract: false, final false
   inline ::System::IO::Stream* GetDataStream();
 
-  /// @brief Method GetInputStream, addr 0x382b3cc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetInputStream, addr 0x3815be4, size 0x18, virtual false, abstract: false, final false
   inline ::System::IO::Stream* GetInputStream();
 
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpCompressedData* New_ctor(::Org::BouncyCastle::Bcpg::BcpgInputStream* bcpgInput);
@@ -50,10 +50,10 @@ public:
 
   constexpr void __cordl_internal_set_data(::Org::BouncyCastle::Bcpg::CompressedDataPacket* value);
 
-  /// @brief Method .ctor, addr 0x382b298, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3815ab0, size 0x11c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::BcpgInputStream* bcpgInput);
 
-  /// @brief Method get_Algorithm, addr 0x382b3b4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Algorithm, addr 0x3815bcc, size 0x18, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::CompressionAlgorithmTag get_Algorithm();
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlayerStatisticsViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PlayerStatisticsViewController)
@@ -54,25 +54,25 @@ public:
 
   __declspec(property(get = get_text, put = set_text)) ::StringW text;
 
-  /// @brief Method .ctor, addr 0x5dbbd70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5da2edc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW text, ::System::Func_1<::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData*>* playerOverallStatsDataFunc);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_playerOverallStatsDataFunc, addr 0x5dbc3d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_playerOverallStatsDataFunc, addr 0x5da3540, size 0x8, virtual false, abstract: false, final false
   inline ::System::Func_1<::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData*>* get_playerOverallStatsDataFunc();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_text, addr 0x5dbc3c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x5da3530, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
   /// [CompilerGenerated]
-  /// @brief Method set_playerOverallStatsDataFunc, addr 0x5dbc3dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_playerOverallStatsDataFunc, addr 0x5da3548, size 0x8, virtual false, abstract: false, final false
   inline void set_playerOverallStatsDataFunc(::System::Func_1<::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_text, addr 0x5dbc3cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x5da3538, size 0x8, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
   // Ctor Parameters []
@@ -85,7 +85,7 @@ public:
                                                           ::System::Func_1<::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData*>* _playerOverallStatsDataFunc_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7114 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7112 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -158,38 +158,38 @@ public:
   /// @brief Field _totalScoreText, offset 0xb8, size 0x8
   __declspec(property(get = __cordl_internal_get__totalScoreText, put = __cordl_internal_set__totalScoreText)) ::UnityW<::TMPro::TextMeshProUGUI> _totalScoreText;
 
-  /// @brief Method DidActivate, addr 0x5dbb798, size 0x5d8, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5da2904, size 0x5d8, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method DidDeactivate, addr 0x5dbc1e4, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method DidDeactivate, addr 0x5da3350, size 0xb0, virtual true, abstract: false, final false
   inline void DidDeactivate(bool removedFromHierarchy, bool screenSystemDisabling);
 
-  /// @brief Method HandleStatsScopeSegmentedControlDidSelectCell, addr 0x5dbc294, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method HandleStatsScopeSegmentedControlDidSelectCell, addr 0x5da3400, size 0x50, virtual false, abstract: false, final false
   inline void HandleStatsScopeSegmentedControlDidSelectCell(::HMUI::SegmentedControl* segmentedControl, int32_t cellIdx);
 
   static inline ::GlobalNamespace::PlayerStatisticsViewController* New_ctor();
 
-  /// @brief Method UpdateView, addr 0x5dbbd78, size 0x46c, virtual false, abstract: false, final false
+  /// @brief Method UpdateView, addr 0x5da2ee4, size 0x46c, virtual false, abstract: false, final false
   inline void UpdateView(::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* playerOverallStatsData);
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__16_0, addr 0x5dbc398, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__16_0, addr 0x5da3504, size 0x2c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* _DidActivate_b__16_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__16_1, addr 0x5dbc2e8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__16_1, addr 0x5da3454, size 0x2c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* _DidActivate_b__16_1();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__16_2, addr 0x5dbc314, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__16_2, addr 0x5da3480, size 0x2c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* _DidActivate_b__16_2();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__16_3, addr 0x5dbc340, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__16_3, addr 0x5da34ac, size 0x2c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* _DidActivate_b__16_3();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__16_4, addr 0x5dbc36c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__16_4, addr 0x5da34d8, size 0x2c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* _DidActivate_b__16_4();
 
   constexpr ::UnityW<::TMPro::TextMeshProUGUI> const& __cordl_internal_get__badCutsCountCountText() const;
@@ -270,7 +270,7 @@ public:
 
   constexpr void __cordl_internal_set__totalScoreText(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5dbc2e4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5da3450, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -288,7 +288,7 @@ public:
   PlayerStatisticsViewController(PlayerStatisticsViewController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7115 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7113 };
 
   /// @brief Field kButtonMultiplayerLocalizationKey offset 0xffffffff size 0x8
   static constexpr ::ConstString kButtonMultiplayerLocalizationKey{ u"BUTTON_MULTIPLAYER" };

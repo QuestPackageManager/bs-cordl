@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Mono/Util/MonoPInvokeCallbackAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -28,7 +28,7 @@ public:
   // Declarations
   static inline ::Mono::Util::MonoPInvokeCallbackAttribute* New_ctor(::System::Type* t);
 
-  /// @brief Method .ctor, addr 0x6429d50, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6410fc8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* t);
 
 protected:
@@ -46,7 +46,7 @@ public:
   MonoPInvokeCallbackAttribute(MonoPInvokeCallbackAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11884 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11882 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

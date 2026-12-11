@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/SingleConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__BaseNumberConverter_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SingleConverter)
 namespace System::Globalization {
@@ -34,24 +34,24 @@ public:
 
   __declspec(property(get = get_TargetType)) ::System::Type* TargetType;
 
-  /// @brief Method FromString, addr 0x682e0ac, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method FromString, addr 0x6815324, size 0x30, virtual true, abstract: false, final false
   inline ::System::Object* FromString(::StringW value, ::System::Globalization::NumberFormatInfo* formatInfo);
 
-  /// @brief Method FromString, addr 0x682dfe0, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method FromString, addr 0x6815258, size 0xcc, virtual true, abstract: false, final false
   inline ::System::Object* FromString(::StringW value, int32_t radix);
 
   static inline ::System::ComponentModel::SingleConverter* New_ctor();
 
-  /// @brief Method ToString, addr 0x682e0dc, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6815354, size 0x98, virtual true, abstract: false, final false
   inline ::StringW ToString(::System::Object* value, ::System::Globalization::NumberFormatInfo* formatInfo);
 
-  /// @brief Method .ctor, addr 0x682e174, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68153ec, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AllowHex, addr 0x682dfa8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_AllowHex, addr 0x6815220, size 0x8, virtual true, abstract: false, final false
   inline bool get_AllowHex();
 
-  /// @brief Method get_TargetType, addr 0x682dfb0, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method get_TargetType, addr 0x6815228, size 0x30, virtual true, abstract: false, final false
   inline ::System::Type* get_TargetType();
 
 protected:
@@ -69,7 +69,7 @@ public:
   SingleConverter(SingleConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12238 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12236 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

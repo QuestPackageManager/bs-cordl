@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Init/BSRuntimePlatform.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -22,10 +22,10 @@ namespace BeatSaber::Init {
 class CORDL_TYPE BSRuntimePlatform : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetPlatformType, addr 0x3543d3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetPlatformType, addr 0x3537544, size 0x8, virtual false, abstract: false, final false
   static inline ::BeatSaber::Init::RuntimePlatformType GetPlatformType();
 
-  /// @brief Method get_IsSteam, addr 0x3543d44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsSteam, addr 0x353754c, size 0x8, virtual false, abstract: false, final false
   static inline bool get_IsSteam();
 
 protected:
@@ -43,7 +43,7 @@ public:
   BSRuntimePlatform(BSRuntimePlatform const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23381 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23297 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

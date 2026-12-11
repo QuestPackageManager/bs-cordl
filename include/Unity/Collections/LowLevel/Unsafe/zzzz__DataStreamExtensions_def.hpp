@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/LowLevel/Unsafe/DataStreamExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -31,28 +31,28 @@ namespace Unity::Collections::LowLevel::Unsafe {
 class CORDL_TYPE DataStreamExtensions : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Create, addr 0x6933df8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x691b070, size 0x94, virtual false, abstract: false, final false
   static inline ::Unity::Collections::DataStreamWriter Create(uint8_t* data, int32_t length);
 
   /// [Extension]
-  /// @brief Method GetUnsafeReadOnlyPtr, addr 0x6934048, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetUnsafeReadOnlyPtr, addr 0x691b2c0, size 0x8, virtual false, abstract: false, final false
   static inline void* GetUnsafeReadOnlyPtr(::by_ref<::Unity::Collections::DataStreamReader> reader);
 
   /// [Extension]
-  /// @brief Method ReadBytesUnsafe, addr 0x6933ef0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ReadBytesUnsafe, addr 0x691b168, size 0x64, virtual false, abstract: false, final false
   static inline void ReadBytesUnsafe(::by_ref<::Unity::Collections::DataStreamReader> reader, uint8_t* data, int32_t length);
 
   /// [Extension]
-  /// @brief Method ReadFixedStringUnsafe, addr 0x6933f54, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ReadFixedStringUnsafe, addr 0x691b1cc, size 0x64, virtual false, abstract: false, final false
   static inline uint16_t ReadFixedStringUnsafe(::by_ref<::Unity::Collections::DataStreamReader> reader, uint8_t* data, int32_t maxLength);
 
   /// [Extension]
-  /// @brief Method ReadPackedFixedStringDeltaUnsafe, addr 0x6933fb8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method ReadPackedFixedStringDeltaUnsafe, addr 0x691b230, size 0x90, virtual false, abstract: false, final false
   static inline uint16_t ReadPackedFixedStringDeltaUnsafe(::by_ref<::Unity::Collections::DataStreamReader> reader, uint8_t* data, int32_t maxLength, uint8_t* baseData, uint16_t baseLength,
                                                           ::Unity::Collections::StreamCompressionModel model);
 
   /// [Extension]
-  /// @brief Method WriteBytesUnsafe, addr 0x6933e8c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method WriteBytesUnsafe, addr 0x691b104, size 0x64, virtual false, abstract: false, final false
   static inline bool WriteBytesUnsafe(::by_ref<::Unity::Collections::DataStreamWriter> writer, uint8_t* data, int32_t bytes);
 
 protected:
@@ -70,7 +70,7 @@ public:
   DataStreamExtensions(DataStreamExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16032 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16030 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

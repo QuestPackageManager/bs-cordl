@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Manager/ActionManagerForAddon.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/Manager/zzzz__SubManagerForAddon_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ActionManagerForAddon)
 namespace Meta::XR::ImmersiveDebugger::UserInterface {
 class IMember;
@@ -36,14 +36,14 @@ public:
 
   static inline ::Meta::XR::ImmersiveDebugger::Manager::ActionManagerForAddon* New_ctor();
 
-  /// @brief Method RegisterSpecialisedWidget, addr 0x5ebbd40, size 0x268, virtual true, abstract: false, final false
+  /// @brief Method RegisterSpecialisedWidget, addr 0x5ea2fac, size 0x268, virtual true, abstract: false, final false
   inline bool RegisterSpecialisedWidget(::Meta::XR::ImmersiveDebugger::UserInterface::IMember* member, ::System::Reflection::MemberInfo* memberInfo,
                                         ::Meta::XR::ImmersiveDebugger::DebugMember* memberAttribute, ::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle handle);
 
-  /// @brief Method .ctor, addr 0x5ebbfec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ea3258, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_TelemetryAnnotation, addr 0x5ebbfa8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_TelemetryAnnotation, addr 0x5ea3214, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_TelemetryAnnotation();
 
 protected:
@@ -61,7 +61,7 @@ public:
   ActionManagerForAddon(ActionManagerForAddon const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19033 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19031 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

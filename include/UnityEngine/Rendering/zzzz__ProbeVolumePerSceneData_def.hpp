@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ProbeVolumePerSceneData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ProbeVolumePerSceneData)
@@ -60,7 +60,7 @@ public:
   constexpr ProbeVolumePerSceneData_ObsoletePerScenarioData(int32_t sceneHash, ::UnityW<::UnityEngine::TextAsset> cellDataAsset, ::UnityW<::UnityEngine::TextAsset> cellOptionalDataAsset) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9024 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9022 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -102,7 +102,7 @@ public:
   constexpr ProbeVolumePerSceneData_ObsoleteSerializablePerScenarioDataItem(::StringW scenario, ::UnityEngine::Rendering::ProbeVolumePerSceneData_ObsoletePerScenarioData data) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9025 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9023 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -158,30 +158,30 @@ public:
   /// @brief Field serializedBakingSet, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_serializedBakingSet, put = __cordl_internal_set_serializedBakingSet)) ::UnityW<::UnityEngine::Rendering::ProbeVolumeBakingSet> serializedBakingSet;
 
-  /// @brief Method Clear, addr 0x6bef83c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6bd6ab4, size 0x18, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Initialize, addr 0x6befbc0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x6bd6e38, size 0xc0, virtual false, abstract: false, final false
   inline void Initialize();
 
   static inline ::UnityEngine::Rendering::ProbeVolumePerSceneData* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x6befb04, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x6bd6d7c, size 0xb8, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x6befa54, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6bd6ccc, size 0xb0, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnValidate, addr 0x6befbbc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x6bd6e34, size 0x4, virtual false, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method QueueSceneLoading, addr 0x6bef954, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method QueueSceneLoading, addr 0x6bd6bcc, size 0x100, virtual false, abstract: false, final false
   inline void QueueSceneLoading();
 
-  /// @brief Method QueueSceneRemoval, addr 0x6bef854, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method QueueSceneRemoval, addr 0x6bd6acc, size 0x100, virtual false, abstract: false, final false
   inline void QueueSceneRemoval();
 
-  /// @brief Method ResolveCellData, addr 0x6befc80, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method ResolveCellData, addr 0x6bd6ef8, size 0xa4, virtual false, abstract: false, final false
   inline bool ResolveCellData();
 
   constexpr ::UnityW<::UnityEngine::Rendering::ObsoleteProbeVolumeAsset> const& __cordl_internal_get_obsoleteAsset() const;
@@ -222,10 +222,10 @@ public:
 
   constexpr void __cordl_internal_set_serializedBakingSet(::UnityW<::UnityEngine::Rendering::ProbeVolumeBakingSet> value);
 
-  /// @brief Method .ctor, addr 0x6befd24, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bd6f9c, size 0x98, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_bakingSet, addr 0x6bef834, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bakingSet, addr 0x6bd6aac, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Rendering::ProbeVolumeBakingSet> get_bakingSet();
 
 protected:
@@ -243,7 +243,7 @@ public:
   ProbeVolumePerSceneData(ProbeVolumePerSceneData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9026 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9024 };
 
   /// [SerializeField]
   /// [FormerlySerializedAs("bakingSet")]

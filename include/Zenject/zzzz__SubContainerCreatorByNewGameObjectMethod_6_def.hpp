@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Zenject/SubContainerCreatorByNewGameObjectMethod_6.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Zenject/zzzz__SubContainerCreatorByNewGameObjectDynamicContext_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(SubContainerCreatorByNewGameObjectMethod_6)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -105,7 +105,7 @@ public:
   SubContainerCreatorByNewGameObjectMethod_6___c__DisplayClass2_0(SubContainerCreatorByNewGameObjectMethod_6___c__DisplayClass2_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15646 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15644 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::SubContainerCreatorByNewGameObjectMethod_6<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6>* _____4__this;
@@ -165,7 +165,7 @@ public:
   SubContainerCreatorByNewGameObjectMethod_6(SubContainerCreatorByNewGameObjectMethod_6 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15647 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15645 };
 
   /// @brief Field _installerMethod, offset: 0x20, size: 0x8, def value: None
   ::System::Action_7<::Zenject::DiContainer*, TParam1, TParam2, TParam3, TParam4, TParam5, TParam6>* ____installerMethod;

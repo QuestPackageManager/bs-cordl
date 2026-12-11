@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Generators/BCrypt.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BCrypt)
 // Forward declare root types
@@ -45,33 +45,33 @@ public:
   /// @brief Field S, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_S, put = __cordl_internal_set_S)) ::ArrayW<uint32_t> S;
 
-  /// @brief Method CyclicXorKey, addr 0x3684500, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method CyclicXorKey, addr 0x366ed18, size 0x84, virtual false, abstract: false, final false
   inline void CyclicXorKey(::ArrayW<uint8_t> key);
 
-  /// @brief Method DeriveRawKey, addr 0x3684abc, size 0x320, virtual false, abstract: false, final false
+  /// @brief Method DeriveRawKey, addr 0x366f2d4, size 0x320, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> DeriveRawKey(int32_t cost, ::ArrayW<uint8_t> salt, ::ArrayW<uint8_t> psw);
 
-  /// @brief Method EncryptMagicString, addr 0x3684584, size 0x2dc, virtual false, abstract: false, final false
+  /// @brief Method EncryptMagicString, addr 0x366ed9c, size 0x2dc, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> EncryptMagicString();
 
-  /// @brief Method F, addr 0x3684244, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method F, addr 0x366ea5c, size 0x84, virtual false, abstract: false, final false
   inline uint32_t F(uint32_t x);
 
-  /// @brief Method Generate, addr 0x3684e50, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x366f668, size 0x1b8, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Generate(::ArrayW<uint8_t> password, ::ArrayW<uint8_t> salt, int32_t cost);
 
-  /// @brief Method InitState, addr 0x36843fc, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method InitState, addr 0x366ec14, size 0x104, virtual false, abstract: false, final false
   inline void InitState();
 
   static inline ::Org::BouncyCastle::Crypto::Generators::BCrypt* New_ctor();
 
-  /// @brief Method PasswordToByteArray, addr 0x3684ddc, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method PasswordToByteArray, addr 0x366f5f4, size 0x74, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> PasswordToByteArray(::ArrayW<char16_t> password);
 
-  /// @brief Method ProcessTable, addr 0x36842c8, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method ProcessTable, addr 0x366eae0, size 0x134, virtual false, abstract: false, final false
   inline void ProcessTable(uint32_t xl, uint32_t xr, ::ArrayW<uint32_t> table);
 
-  /// @brief Method ProcessTableWithSalt, addr 0x3684860, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method ProcessTableWithSalt, addr 0x366f078, size 0x25c, virtual false, abstract: false, final false
   inline void ProcessTableWithSalt(::ArrayW<uint32_t> table, ::ArrayW<uint32_t> salt32Bit, uint32_t iv1, uint32_t iv2);
 
   constexpr ::ArrayW<uint32_t> const& __cordl_internal_get_P() const;
@@ -86,7 +86,7 @@ public:
 
   constexpr void __cordl_internal_set_S(::ArrayW<uint32_t> value);
 
-  /// @brief Method .ctor, addr 0x36841dc, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x366e9f4, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<uint32_t> getStaticF_KP();

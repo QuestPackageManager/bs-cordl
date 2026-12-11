@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Settings/SettingStrings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IConvertible_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(SettingStrings)
@@ -39,17 +39,17 @@ public:
   static inline void AppendProperty(::System::Text::StringBuilder* sb, ::StringW name, T value);
 
   /// [NullableContext(1)]
-  /// @brief Method Decode, addr 0x3572f50, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Decode, addr 0x355d768, size 0x4, virtual false, abstract: false, final false
   static inline bool Decode(::by_ref<::BeatSaber::Settings::Settings> settings, ::StringW text, ::by_ref<::StringW> log);
 
   /// [NullableContext(1)]
-  /// @brief Method Encode, addr 0x3572238, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x355ca50, size 0x4, virtual false, abstract: false, final false
   static inline void Encode(/* [IsReadOnly] */ ::by_ref<::BeatSaber::Settings::Settings const> settings, ::System::Text::StringBuilder* stream);
 
-  /// @brief Method IsPureWhiteSpace, addr 0x3575044, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method IsPureWhiteSpace, addr 0x355f85c, size 0xb0, virtual false, abstract: false, final false
   static inline bool IsPureWhiteSpace(::System::ReadOnlySpan_1<char16_t> property);
 
-  /// @brief Method ReadBool, addr 0x3574a18, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method ReadBool, addr 0x355f230, size 0x1bc, virtual false, abstract: false, final false
   static inline bool ReadBool(::System::ReadOnlySpan_1<char16_t> name, ::System::ReadOnlySpan_1<char16_t> text, ::by_ref<bool> value, /* [Nullable(1)] */ ::by_ref<::StringW> err);
 
   /// @brief Method ReadEnum, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -57,29 +57,29 @@ public:
     requires(::cordl_internals::value_type_constraint<T> && ::cordl_internals::default_constructor_constraint<T>)
   static inline bool ReadEnum(::System::ReadOnlySpan_1<char16_t> name, ::System::ReadOnlySpan_1<char16_t> text, ::by_ref<T> value, /* [Nullable(1)] */ ::by_ref<::StringW> err);
 
-  /// @brief Method ReadFloat, addr 0x3574838, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method ReadFloat, addr 0x355f050, size 0x1e0, virtual false, abstract: false, final false
   static inline bool ReadFloat(::System::ReadOnlySpan_1<char16_t> name, ::System::ReadOnlySpan_1<char16_t> text, ::by_ref<float_t> value, /* [Nullable(1)] */ ::by_ref<::StringW> err);
 
-  /// @brief Method ReadInt, addr 0x3574bd4, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method ReadInt, addr 0x355f3ec, size 0x1e0, virtual false, abstract: false, final false
   static inline bool ReadInt(::System::ReadOnlySpan_1<char16_t> name, ::System::ReadOnlySpan_1<char16_t> text, ::by_ref<int32_t> value, /* [Nullable(1)] */ ::by_ref<::StringW> err);
 
   /// [NullableContext(1)]
-  /// @brief Method ReadProperties, addr 0x3572f54, size 0x2e0, virtual false, abstract: false, final false
+  /// @brief Method ReadProperties, addr 0x355d76c, size 0x2e0, virtual false, abstract: false, final false
   static inline bool ReadProperties(::by_ref<::BeatSaber::Settings::Settings> settings, ::StringW text, ::by_ref<::StringW> log);
 
-  /// @brief Method ReadProperty, addr 0x3573234, size 0x15c4, virtual false, abstract: false, final false
+  /// @brief Method ReadProperty, addr 0x355da4c, size 0x15c4, virtual false, abstract: false, final false
   static inline bool ReadProperty(::by_ref<::BeatSaber::Settings::Settings> settings, ::System::ReadOnlySpan_1<char16_t> name, ::System::ReadOnlySpan_1<char16_t> value,
                                   /* [Nullable(1)] */ ::by_ref<::StringW> log);
 
-  /// @brief Method ReadPropertyLine, addr 0x3574e38, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method ReadPropertyLine, addr 0x355f650, size 0x20c, virtual false, abstract: false, final false
   static inline bool ReadPropertyLine(::by_ref<::BeatSaber::Settings::Settings> settings, ::System::ReadOnlySpan_1<char16_t> property, /* [Nullable(1)] */ ::by_ref<::StringW> log);
 
-  /// @brief Method ReadString, addr 0x3574db4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ReadString, addr 0x355f5cc, size 0x84, virtual false, abstract: false, final false
   static inline bool ReadString(::System::ReadOnlySpan_1<char16_t> _, ::System::ReadOnlySpan_1<char16_t> text, /* [Nullable(1)] */ ::by_ref<::StringW> value,
                                 /* [Nullable(1)] */ ::by_ref<::StringW> err);
 
   /// [NullableContext(1)]
-  /// @brief Method WriteProperties, addr 0x357223c, size 0xd14, virtual false, abstract: false, final false
+  /// @brief Method WriteProperties, addr 0x355ca54, size 0xd14, virtual false, abstract: false, final false
   static inline void WriteProperties(/* [IsReadOnly] */ ::by_ref<::BeatSaber::Settings::Settings const> settings, ::System::Text::StringBuilder* text);
 
 protected:
@@ -97,7 +97,7 @@ public:
   SettingStrings(SettingStrings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22939 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22855 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

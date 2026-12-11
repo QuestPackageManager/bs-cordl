@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/TryCatchFinallyHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__ExceptionHandler_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TryCatchFinallyHandler)
 namespace System::Linq::Expressions::Interpreter {
@@ -61,11 +61,11 @@ public:
   /// @brief Field _handlers, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__handlers, put = __cordl_internal_set__handlers)) ::ArrayW<::System::Linq::Expressions::Interpreter::ExceptionHandler*> _handlers;
 
-  /// @brief Method FilterPasses, addr 0x63fa214, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method FilterPasses, addr 0x63e148c, size 0x1d8, virtual false, abstract: false, final false
   static inline bool FilterPasses(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame, ::by_ref<::System::Object*> exception,
                                   ::System::Linq::Expressions::Interpreter::ExceptionFilter* filter);
 
-  /// @brief Method HasHandler, addr 0x63fa0b4, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method HasHandler, addr 0x63e132c, size 0x160, virtual false, abstract: false, final false
   inline bool HasHandler(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame, ::System::Exception* exception,
                          ::by_ref<::System::Linq::Expressions::Interpreter::ExceptionHandler*> handler, ::by_ref<::System::Object*> unwrappedException);
 
@@ -111,20 +111,20 @@ public:
 
   constexpr void __cordl_internal_set__handlers(::ArrayW<::System::Linq::Expressions::Interpreter::ExceptionHandler*> value);
 
-  /// @brief Method .ctor, addr 0x63fa0a0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63e1318, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(int32_t tryStart, int32_t tryEnd, int32_t gotoEndLabelIndex, int32_t finallyStart, int32_t finallyEnd,
                     ::ArrayW<::System::Linq::Expressions::Interpreter::ExceptionHandler*> handlers);
 
-  /// @brief Method .ctor, addr 0x63fa088, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63e1300, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(int32_t tryStart, int32_t tryEnd, int32_t gotoEndTargetIndex, ::ArrayW<::System::Linq::Expressions::Interpreter::ExceptionHandler*> handlers);
 
-  /// @brief Method get_Handlers, addr 0x63fa070, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Handlers, addr 0x63e12e8, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Linq::Expressions::Interpreter::ExceptionHandler*> get_Handlers();
 
-  /// @brief Method get_IsCatchBlockExist, addr 0x63fa078, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsCatchBlockExist, addr 0x63e12f0, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsCatchBlockExist();
 
-  /// @brief Method get_IsFinallyBlockExist, addr 0x63fa05c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_IsFinallyBlockExist, addr 0x63e12d4, size 0x14, virtual false, abstract: false, final false
   inline bool get_IsFinallyBlockExist();
 
 protected:
@@ -142,7 +142,7 @@ public:
   TryCatchFinallyHandler(TryCatchFinallyHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16996 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16994 };
 
   /// @brief Field TryStartIndex, offset: 0x10, size: 0x4, def value: None
   int32_t ___TryStartIndex;

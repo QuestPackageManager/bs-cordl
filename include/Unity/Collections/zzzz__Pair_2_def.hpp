@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/Pair_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(Pair_2)
 // Forward declare root types
@@ -36,7 +36,7 @@ public:
   constexpr Pair_2(Key key, Value value) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15851 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15849 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

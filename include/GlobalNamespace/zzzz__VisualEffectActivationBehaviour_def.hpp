@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/VisualEffectActivationBehaviour.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Playables/zzzz__PlayableBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -94,7 +94,7 @@ public:
   static ::GlobalNamespace::VisualEffectActivationBehaviour_AttributeType const Uint32;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20241 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20239 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -128,7 +128,7 @@ public:
                                                        ::ArrayW<float_t> values) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20242 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20240 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -205,7 +205,7 @@ public:
 
   constexpr void __cordl_internal_set_onClipExit(::UnityEngine::VFX::Utility::ExposedProperty* value);
 
-  /// @brief Method .ctor, addr 0x6e4c340, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e335b8, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -223,7 +223,7 @@ public:
   VisualEffectActivationBehaviour(VisualEffectActivationBehaviour const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20243 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20241 };
 
   /// [SerializeField]
   /// @brief Field onClipEnter, offset: 0x10, size: 0x8, def value: None

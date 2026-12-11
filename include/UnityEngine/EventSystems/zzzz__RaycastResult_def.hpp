@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/EventSystems/RaycastResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector2_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -40,19 +40,19 @@ public:
 
   __declspec(property(get = get_isValid)) bool isValid;
 
-  /// @brief Method Clear, addr 0x72fc158, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x72e33dc, size 0x11c, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method ToString, addr 0x72f1f80, size 0x43c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x72d9204, size 0x43c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method get_gameObject, addr 0x72fc0ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_gameObject, addr 0x72e3330, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_gameObject();
 
-  /// @brief Method get_isValid, addr 0x72fc0bc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_isValid, addr 0x72e3340, size 0x9c, virtual false, abstract: false, final false
   inline bool get_isValid();
 
-  /// @brief Method set_gameObject, addr 0x72fc0b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_gameObject, addr 0x72e3338, size 0x8, virtual false, abstract: false, final false
   inline void set_gameObject(::UnityEngine::GameObject* value);
 
   // Ctor Parameters []
@@ -75,7 +75,7 @@ public:
                           ::UnityEngine::UIElements::VisualElement* element) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18129 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18127 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x70 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/DebugUpdater.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -76,26 +76,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6bc2f7c, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6baa1f4, size 0xd0, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x6bc304c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x6baa2c4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6bc3054, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6baa2cc, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6bc308c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6baa304, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x6bc2f78, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x6baa1f0, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -117,7 +117,7 @@ public:
   constexpr void __cordl_internal_set_action(::System::Action* value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x6bc2ad8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ba9d50, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -144,7 +144,7 @@ public:
   DebugUpdater__DoAfterInputModuleUpdated_d__9(DebugUpdater__DoAfterInputModuleUpdated_d__9 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8909 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8907 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -194,26 +194,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6bc3098, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6baa310, size 0xac, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x6bc3144, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x6baa3bc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6bc314c, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6baa3c4, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6bc3184, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6baa3fc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x6bc3094, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x6baa30c, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -229,7 +229,7 @@ public:
   constexpr void __cordl_internal_set___2__current(::System::Object* value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x6bc2f6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6baa1e4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -256,7 +256,7 @@ public:
   DebugUpdater__RefreshRuntimeUINextFrame_d__15(DebugUpdater__RefreshRuntimeUINextFrame_d__15 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8910 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8908 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -294,48 +294,48 @@ public:
   /// @brief Field s_Instance, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_Instance, put = setStaticF_s_Instance)) ::UnityW<::UnityEngine::Rendering::DebugUpdater> s_Instance;
 
-  /// @brief Method AssignDefaultActions, addr 0x6bc2c1c, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method AssignDefaultActions, addr 0x6ba9e94, size 0x160, virtual false, abstract: false, final false
   inline void AssignDefaultActions();
 
-  /// @brief Method CheckInputModuleExists, addr 0x6bc2ae0, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method CheckInputModuleExists, addr 0x6ba9d58, size 0x13c, virtual false, abstract: false, final false
   inline void CheckInputModuleExists();
 
-  /// @brief Method CreateDebugEventSystem, addr 0x6bc2994, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method CreateDebugEventSystem, addr 0x6ba9c0c, size 0xf0, virtual false, abstract: false, final false
   inline void CreateDebugEventSystem();
 
-  /// @brief Method DestroyDebugEventSystem, addr 0x6bc2824, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method DestroyDebugEventSystem, addr 0x6ba9a9c, size 0x170, virtual false, abstract: false, final false
   inline void DestroyDebugEventSystem();
 
-  /// @brief Method DisableRuntime, addr 0x6bc24f8, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method DisableRuntime, addr 0x6ba9770, size 0x134, virtual false, abstract: false, final false
   static inline void DisableRuntime();
 
   /// [IteratorStateMachine(typeof(UnityEngine.Rendering.DebugUpdater::<DoAfterInputModuleUpdated>d__9))]
-  /// @brief Method DoAfterInputModuleUpdated, addr 0x6bc2a84, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method DoAfterInputModuleUpdated, addr 0x6ba9cfc, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* DoAfterInputModuleUpdated(::System::Action* action);
 
-  /// @brief Method EnableRuntime, addr 0x6bc2344, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method EnableRuntime, addr 0x6ba95bc, size 0x1b4, virtual false, abstract: false, final false
   static inline void EnableRuntime();
 
-  /// @brief Method EnsureExactlyOneEventSystem, addr 0x6bc262c, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method EnsureExactlyOneEventSystem, addr 0x6ba98a4, size 0x1f8, virtual false, abstract: false, final false
   inline void EnsureExactlyOneEventSystem();
 
-  /// @brief Method HandleInternalEventSystemComponents, addr 0x6bba0bc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method HandleInternalEventSystemComponents, addr 0x6ba1334, size 0xc0, virtual false, abstract: false, final false
   static inline void HandleInternalEventSystemComponents(bool uiEnabled);
 
   static inline ::UnityEngine::Rendering::DebugUpdater* New_ctor();
 
   /// [IteratorStateMachine(typeof(UnityEngine.Rendering.DebugUpdater::<RefreshRuntimeUINextFrame>d__15))]
-  /// @brief Method RefreshRuntimeUINextFrame, addr 0x6bc2f20, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method RefreshRuntimeUINextFrame, addr 0x6baa198, size 0x4c, virtual false, abstract: false, final false
   static inline ::System::Collections::IEnumerator* RefreshRuntimeUINextFrame();
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)0)]
-  /// @brief Method RuntimeInit, addr 0x6bc2340, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method RuntimeInit, addr 0x6ba95b8, size 0x4, virtual false, abstract: false, final false
   static inline void RuntimeInit();
 
-  /// @brief Method SetEnabled, addr 0x6bb9d84, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetEnabled, addr 0x6ba0ffc, size 0xc, virtual false, abstract: false, final false
   static inline void SetEnabled(bool enabled);
 
-  /// @brief Method Update, addr 0x6bc2d7c, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6ba9ff4, size 0x1a4, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityEngine::ScreenOrientation const& __cordl_internal_get_m_Orientation() const;
@@ -350,7 +350,7 @@ public:
 
   constexpr void __cordl_internal_set_m_RuntimeUiWasVisibleLastFrame(bool value);
 
-  /// @brief Method .ctor, addr 0x6bc2f74, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6baa1ec, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityW<::UnityEngine::Rendering::DebugUpdater> getStaticF_s_Instance();
@@ -372,7 +372,7 @@ public:
   DebugUpdater(DebugUpdater const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8911 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8909 };
 
   /// @brief Field m_Orientation, offset: 0x20, size: 0x4, def value: None
   ::UnityEngine::ScreenOrientation ___m_Orientation;

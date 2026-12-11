@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/VertexPath.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -102,26 +102,26 @@ public:
   /// @brief Field vertexCount, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_vertexCount, put = __cordl_internal_set_vertexCount)) int32_t vertexCount;
 
-  /// @brief Method AddVertex, addr 0x5d58fa8, size 0x56c, virtual false, abstract: false, final false
+  /// @brief Method AddVertex, addr 0x5d40868, size 0x56c, virtual false, abstract: false, final false
   inline void AddVertex(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Vector3 const> p0, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Vector3 const> p1,
                         /* [IsReadOnly] */ ::by_ref<::UnityEngine::Vector3 const> p2, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Vector3 const> p3, float_t t,
                         ::by_ref<::UnityEngine::Vector3> lastRotationAxis, ::by_ref<float_t> currentPathLength, ::by_ref<::GlobalNamespace::VertexPath_Vertex> lastVertex, ::by_ref<int32_t> vertCount);
 
-  /// @brief Method GetPoint, addr 0x5d58f70, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetPoint, addr 0x5d40830, size 0x38, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 GetPoint(int32_t index);
 
-  /// @brief Method GetVertex, addr 0x5d58f10, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetVertex, addr 0x5d407d0, size 0x60, virtual false, abstract: false, final false
   inline void GetVertex(int32_t index, ::by_ref<::UnityEngine::Vector3> position, ::by_ref<::UnityEngine::Vector3> tangent, ::by_ref<::UnityEngine::Vector3> normal);
 
   static inline ::GlobalNamespace::VertexPath* New_ctor(int32_t numberOfPathSegments);
 
-  /// @brief Method SplitBezierPathIntoFixNumberOfSegments, addr 0x5d58980, size 0x558, virtual false, abstract: false, final false
+  /// @brief Method SplitBezierPathIntoFixNumberOfSegments, addr 0x5d40240, size 0x558, virtual false, abstract: false, final false
   inline void SplitBezierPathIntoFixNumberOfSegments(::GlobalNamespace::BezierPath* bezierPath, int32_t numberOfVertexSegments);
 
-  /// @brief Method TimeAtPoint, addr 0x5d58ed8, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method TimeAtPoint, addr 0x5d40798, size 0x38, virtual false, abstract: false, final false
   inline float_t TimeAtPoint(int32_t pointIndex);
 
-  /// @brief Method UpdateByBezierPath, addr 0x5d584bc, size 0x4a0, virtual false, abstract: false, final false
+  /// @brief Method UpdateByBezierPath, addr 0x5d3fd7c, size 0x4a0, virtual false, abstract: false, final false
   inline void UpdateByBezierPath(::GlobalNamespace::BezierPath* bezierPath);
 
   constexpr ::ArrayW<int32_t> const& __cordl_internal_get__anchorVertexMap() const;
@@ -154,12 +154,12 @@ public:
 
   constexpr void __cordl_internal_set_vertexCount(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5d583d8, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d3fc98, size 0xe4, virtual false, abstract: false, final false
   inline void _ctor(int32_t numberOfPathSegments);
 
   static inline ::UnityEngine::Vector3 getStaticF__back();
 
-  /// @brief Method get_length, addr 0x5d58978, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_length, addr 0x5d40238, size 0x8, virtual false, abstract: false, final false
   inline float_t get_length();
 
   static inline void setStaticF__back(::UnityEngine::Vector3 value);

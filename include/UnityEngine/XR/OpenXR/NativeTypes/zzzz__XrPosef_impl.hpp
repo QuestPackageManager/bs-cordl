@@ -14,7 +14,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::*)(::UnityEngine::Vector3, ::UnityEngine::Quaternion)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::_ctor)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x6e7b920;
+  constexpr static std::size_t addrs = 0x6e62b98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -28,7 +28,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::*)(::UnityEngine::Pose)>(&::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::_ctor)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6e7b964;
+  constexpr static std::size_t addrs = 0x6e62bdc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -42,7 +42,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::XR::OpenXR::NativeTypes::XrPosef (*)(::UnityEngine::Vector3, ::UnityEngine::Quaternion)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::FromSessionSpaceCoordinates)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6e7b98c;
+  constexpr static std::size_t addrs = 0x6e62c04;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -57,7 +57,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::XR::OpenXR::NativeTypes::XrPosef (*)(::UnityEngine::Pose)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::FromSessionSpaceCoordinates)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x6e7b9a8;
+  constexpr static std::size_t addrs = 0x6e62c20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -71,7 +71,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Pose (::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::ToSessionSpacePose)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6e7b9c4;
+  constexpr static std::size_t addrs = 0x6e62c3c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::XrPosef>(), { "ToSessionSpacePose", {}, {} })));
@@ -84,7 +84,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::*)(::UnityEngine::XR::OpenXR::NativeTypes::XrPosef)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::Equals)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x6e7ba04;
+  constexpr static std::size_t addrs = 0x6e62c7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -98,7 +98,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::*)(::System::Object*)>(&::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::Equals)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x6e7bbfc;
+  constexpr static std::size_t addrs = 0x6e62e74;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -111,7 +111,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::*)()>(&::UnityEngine::XR::OpenXR::NativeTypes::XrPosef::GetHashCode)> {
   constexpr static std::size_t size = 0xbc;
-  constexpr static std::size_t addrs = 0x6e7bc90;
+  constexpr static std::size_t addrs = 0x6e62f08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

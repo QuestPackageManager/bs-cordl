@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UxmlStringAttributeDescription.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TypedUxmlAttributeDescription_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UxmlStringAttributeDescription)
 namespace System {
 template <typename T1, typename T2, typename TResult> class Func_3;
@@ -50,13 +50,13 @@ public:
 
   static inline ::UnityEngine::UIElements::UxmlStringAttributeDescription___c* New_ctor();
 
-  /// @brief Method <GetValueFromBag>b__3_0, addr 0x7182f8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetValueFromBag>b__3_0, addr 0x716a210, size 0x8, virtual false, abstract: false, final false
   inline ::StringW _GetValueFromBag_b__3_0(::StringW s, ::StringW t);
 
-  /// @brief Method <TryGetValueFromBag>b__4_0, addr 0x7182f94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <TryGetValueFromBag>b__4_0, addr 0x716a218, size 0x8, virtual false, abstract: false, final false
   inline ::StringW _TryGetValueFromBag_b__4_0(::StringW s, ::StringW t);
 
-  /// @brief Method .ctor, addr 0x7182f88, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x716a20c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::UxmlStringAttributeDescription___c* getStaticF___9();
@@ -103,15 +103,15 @@ public:
   // Declarations
   using __c = ::UnityEngine::UIElements::UxmlStringAttributeDescription___c;
 
-  /// @brief Method GetValueFromBag, addr 0x7182c30, size 0x178, virtual true, abstract: false, final false
+  /// @brief Method GetValueFromBag, addr 0x7169eb4, size 0x178, virtual true, abstract: false, final false
   inline ::StringW GetValueFromBag(::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::UxmlStringAttributeDescription* New_ctor();
 
-  /// @brief Method TryGetValueFromBag, addr 0x7182da8, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method TryGetValueFromBag, addr 0x716a02c, size 0x18c, virtual false, abstract: false, final false
   inline bool TryGetValueFromBag(::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc, ::by_ref<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x7181730, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71689b4, size 0xb8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

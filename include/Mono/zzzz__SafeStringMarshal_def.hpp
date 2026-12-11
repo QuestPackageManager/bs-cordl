@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Mono/SafeStringMarshal.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(SafeStringMarshal)
 namespace System {
@@ -32,22 +32,22 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x5f02c14, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x5ee9e80, size 0x28, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method GFree, addr 0x5f02bc8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GFree, addr 0x5ee9e34, size 0xc, virtual false, abstract: false, final false
   static inline void GFree(::System::IntPtr ptr);
 
-  /// @brief Method StringToUtf8, addr 0x5f02bb4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method StringToUtf8, addr 0x5ee9e20, size 0x14, virtual false, abstract: false, final false
   static inline ::System::IntPtr StringToUtf8(::StringW str);
 
-  /// @brief Method StringToUtf8_icall, addr 0x5f02bb0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method StringToUtf8_icall, addr 0x5ee9e1c, size 0x4, virtual false, abstract: false, final false
   static inline ::System::IntPtr StringToUtf8_icall(::by_ref<::StringW> str);
 
-  /// @brief Method .ctor, addr 0x5f029a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ee9c14, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW str);
 
-  /// @brief Method get_Value, addr 0x5f02bd4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x5ee9e40, size 0x40, virtual false, abstract: false, final false
   inline ::System::IntPtr get_Value();
 
   /// @brief Convert to "::System::IDisposable"

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/ClearTargetsPass.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -100,7 +100,7 @@ public:
 
   constexpr void __cordl_internal_set_depth(::UnityEngine::Rendering::RenderGraphModule::TextureHandle value);
 
-  /// @brief Method .ctor, addr 0x6d4fcb0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d36f28, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -118,7 +118,7 @@ public:
   ClearTargetsPass_PassData(ClearTargetsPass_PassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13291 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13289 };
 
   /// @brief Field color, offset: 0x10, size: 0x10, def value: None
   ::UnityEngine::Rendering::RenderGraphModule::TextureHandle ___color;
@@ -164,10 +164,10 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::ClearTargetsPass___c* New_ctor();
 
-  /// @brief Method <Render>b__3_0, addr 0x6d4fd0c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method <Render>b__3_0, addr 0x6d36f84, size 0x38, virtual false, abstract: false, final false
   inline void _Render_b__3_0(::UnityEngine::Rendering::Universal::ClearTargetsPass_PassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method .ctor, addr 0x6d4fd08, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d36f80, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::Universal::ClearTargetsPass___c* getStaticF___9();
@@ -196,7 +196,7 @@ public:
   ClearTargetsPass___c(ClearTargetsPass___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13292 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13290 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -220,15 +220,15 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::ClearTargetsPass* New_ctor();
 
-  /// @brief Method Render, addr 0x6d4f44c, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method Render, addr 0x6d366c4, size 0x10c, virtual false, abstract: false, final false
   static inline void Render(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* graph, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle colorHandle,
                             ::UnityEngine::Rendering::RenderGraphModule::TextureHandle depthHandle, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData);
 
-  /// @brief Method Render, addr 0x6d4f558, size 0x6c0, virtual false, abstract: false, final false
+  /// @brief Method Render, addr 0x6d367d0, size 0x6c0, virtual false, abstract: false, final false
   static inline void Render(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* graph, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle colorHandle,
                             ::UnityEngine::Rendering::RenderGraphModule::TextureHandle depthHandle, ::UnityEngine::Rendering::RTClearFlags clearFlags, ::UnityEngine::Color clearColor);
 
-  /// @brief Method .ctor, addr 0x6d4fc18, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d36e90, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::ProfilingSampler* getStaticF_s_ClearProfilingSampler();
@@ -250,7 +250,7 @@ public:
   ClearTargetsPass(ClearTargetsPass const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13293 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13291 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

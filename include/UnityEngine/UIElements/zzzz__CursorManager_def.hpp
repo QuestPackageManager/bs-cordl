@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/CursorManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,10 +35,10 @@ public:
 
   static inline ::UnityEngine::UIElements::CursorManager* New_ctor();
 
-  /// @brief Method ResetCursor, addr 0x7254678, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method ResetCursor, addr 0x723b8fc, size 0x6c, virtual true, abstract: false, final true
   inline void ResetCursor();
 
-  /// @brief Method SetCursor, addr 0x725457c, size 0xfc, virtual true, abstract: false, final true
+  /// @brief Method SetCursor, addr 0x723b800, size 0xfc, virtual true, abstract: false, final true
   inline void SetCursor(::UnityEngine::UIElements::Cursor cursor);
 
   constexpr bool const& __cordl_internal_get__isCursorOverriden_k__BackingField() const;
@@ -47,18 +47,18 @@ public:
 
   constexpr void __cordl_internal_set__isCursorOverriden_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x72546e4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x723b968, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isCursorOverriden, addr 0x725456c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isCursorOverriden, addr 0x723b7f0, size 0x8, virtual false, abstract: false, final false
   inline bool get_isCursorOverriden();
 
   /// @brief Convert to "::UnityEngine::UIElements::ICursorManager"
   constexpr ::UnityEngine::UIElements::ICursorManager* i___UnityEngine__UIElements__ICursorManager() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_isCursorOverriden, addr 0x7254574, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isCursorOverriden, addr 0x723b7f8, size 0x8, virtual false, abstract: false, final false
   inline void set_isCursorOverriden(bool value);
 
 protected:

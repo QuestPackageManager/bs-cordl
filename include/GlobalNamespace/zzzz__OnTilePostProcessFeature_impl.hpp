@@ -15,7 +15,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::OnTilePostProcessFeature::*)()>(&::GlobalNamespace::OnTilePostProcessFeature::TryLoadResources)> {
   constexpr static std::size_t size = 0x208;
-  constexpr static std::size_t addrs = 0x6caf748;
+  constexpr static std::size_t addrs = 0x6c969c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OnTilePostProcessFeature*>(), { "TryLoadResources", {}, {} })));
@@ -27,7 +27,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::OnTilePostProcessFeature::*)()>(&::GlobalNamespace::OnTilePostProcessFeature::Create)> {
   constexpr static std::size_t size = 0x128;
-  constexpr static std::size_t addrs = 0x6caf950;
+  constexpr static std::size_t addrs = 0x6c96bc8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -40,7 +40,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::OnTilePostProcessFeature::*)()>(&::GlobalNamespace::OnTilePostProcessFeature::IsRuntimePlatformUntetheredXR)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x6cafac8;
+  constexpr static std::size_t addrs = 0x6c96d40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -54,7 +54,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::OnTilePostProcessFeature::*)(
     ::UnityEngine::Rendering::Universal::ScriptableRenderer*, ::by_ref<::UnityEngine::Rendering::Universal::RenderingData>)>(&::GlobalNamespace::OnTilePostProcessFeature::AddRenderPasses)> {
   constexpr static std::size_t size = 0x2cc;
-  constexpr static std::size_t addrs = 0x6cafb40;
+  constexpr static std::size_t addrs = 0x6c96db8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -67,7 +67,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::OnTilePostProcessFeature::*)(bool)>(&::GlobalNamespace::OnTilePostProcessFeature::Dispose)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6cafe18;
+  constexpr static std::size_t addrs = 0x6c97090;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -80,7 +80,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::OnTilePostProcessFeature::*)()>(&::GlobalNamespace::OnTilePostProcessFeature::_ctor)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6cafe2c;
+  constexpr static std::size_t addrs = 0x6c970a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OnTilePostProcessFeature*>(), { ".ctor", {}, {} })));

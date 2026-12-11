@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BGLib/AppFlow/Initialization/CustomizableEnvironmentCommandLineArgsProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CustomizableEnvironmentCommandLineArgsProvider)
 // Forward declare root types
 namespace BGLib::AppFlow::Initialization {
@@ -21,7 +21,7 @@ namespace BGLib::AppFlow::Initialization {
 class CORDL_TYPE CustomizableEnvironmentCommandLineArgsProvider : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetCommandLineArgs, addr 0x35b8c98, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetCommandLineArgs, addr 0x35a34b0, size 0x10, virtual false, abstract: false, final false
   static inline ::ArrayW<::StringW> GetCommandLineArgs();
 
 protected:
@@ -39,7 +39,7 @@ public:
   CustomizableEnvironmentCommandLineArgsProvider(CustomizableEnvironmentCommandLineArgsProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22344 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22260 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

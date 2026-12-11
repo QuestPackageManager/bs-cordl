@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Bson/BsonObjectId.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BsonObjectId)
 // Forward declare root types
@@ -35,11 +35,11 @@ public:
 
   constexpr void __cordl_internal_set__Value_k__BackingField(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x6202eac, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61ea118, size 0xd4, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Value, addr 0x6202ea4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x61ea110, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Value();
 
 protected:
@@ -57,7 +57,7 @@ public:
   BsonObjectId(BsonObjectId const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13938 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13936 };
 
   /// [CompilerGenerated]
   /// @brief Field <Value>k__BackingField, offset: 0x10, size: 0x8, def value: None

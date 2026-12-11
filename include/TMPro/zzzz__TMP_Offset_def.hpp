@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_Offset.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -39,71 +39,71 @@ public:
 
   __declspec(property(get = get_vertical, put = set_vertical)) float_t vertical;
 
-  /// @brief Method Equals, addr 0x6d8ea58, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6d75cd0, size 0x70, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6d8eac8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x6d75d40, size 0xa0, virtual false, abstract: false, final false
   inline bool Equals(::TMPro::TMP_Offset other);
 
-  /// @brief Method GetHashCode, addr 0x6d8e9f4, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6d75c6c, size 0x64, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method .ctor, addr 0x6d8e8f8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d75b70, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t horizontal, float_t vertical);
 
-  /// @brief Method .ctor, addr 0x6d8e8ec, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d75b64, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t left, float_t right, float_t top, float_t bottom);
 
   static inline ::TMPro::TMP_Offset getStaticF_k_ZeroOffset();
 
-  /// @brief Method get_bottom, addr 0x6d8e85c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bottom, addr 0x6d75ad4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_bottom();
 
-  /// @brief Method get_horizontal, addr 0x6d8e86c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_horizontal, addr 0x6d75ae4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_horizontal();
 
-  /// @brief Method get_left, addr 0x6d8e82c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_left, addr 0x6d75aa4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_left();
 
-  /// @brief Method get_right, addr 0x6d8e83c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_right, addr 0x6d75ab4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_right();
 
-  /// @brief Method get_top, addr 0x6d8e84c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_top, addr 0x6d75ac4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_top();
 
-  /// @brief Method get_vertical, addr 0x6d8e87c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_vertical, addr 0x6d75af4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_vertical();
 
-  /// @brief Method get_zero, addr 0x6d8e88c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_zero, addr 0x6d75b04, size 0x60, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_Offset get_zero();
 
-  /// @brief Method op_Equality, addr 0x6d8e904, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6d75b7c, size 0x28, virtual false, abstract: false, final false
   static inline bool op_Equality(::TMPro::TMP_Offset lhs, ::TMPro::TMP_Offset rhs);
 
-  /// @brief Method op_Inequality, addr 0x6d8e92c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6d75ba4, size 0xb4, virtual false, abstract: false, final false
   static inline bool op_Inequality(::TMPro::TMP_Offset lhs, ::TMPro::TMP_Offset rhs);
 
-  /// @brief Method op_Multiply, addr 0x6d8e9e0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x6d75c58, size 0x14, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_Offset op_Multiply(::TMPro::TMP_Offset a, float_t b);
 
   static inline void setStaticF_k_ZeroOffset(::TMPro::TMP_Offset value);
 
-  /// @brief Method set_bottom, addr 0x6d8e864, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_bottom, addr 0x6d75adc, size 0x8, virtual false, abstract: false, final false
   inline void set_bottom(float_t value);
 
-  /// @brief Method set_horizontal, addr 0x6d8e874, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_horizontal, addr 0x6d75aec, size 0x8, virtual false, abstract: false, final false
   inline void set_horizontal(float_t value);
 
-  /// @brief Method set_left, addr 0x6d8e834, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_left, addr 0x6d75aac, size 0x8, virtual false, abstract: false, final false
   inline void set_left(float_t value);
 
-  /// @brief Method set_right, addr 0x6d8e844, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_right, addr 0x6d75abc, size 0x8, virtual false, abstract: false, final false
   inline void set_right(float_t value);
 
-  /// @brief Method set_top, addr 0x6d8e854, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_top, addr 0x6d75acc, size 0x8, virtual false, abstract: false, final false
   inline void set_top(float_t value);
 
-  /// @brief Method set_vertical, addr 0x6d8e884, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_vertical, addr 0x6d75afc, size 0x8, virtual false, abstract: false, final false
   inline void set_vertical(float_t value);
 
   // Ctor Parameters []
@@ -115,7 +115,7 @@ public:
   constexpr TMP_Offset(float_t m_Left, float_t m_Right, float_t m_Top, float_t m_Bottom) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16144 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16142 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

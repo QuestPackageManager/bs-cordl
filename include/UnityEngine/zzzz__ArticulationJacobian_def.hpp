@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ArticulationJacobian.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -34,31 +34,31 @@ public:
 
   __declspec(property(get = get_rows, put = set_rows)) int32_t rows;
 
-  /// @brief Method .ctor, addr 0x701bf70, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70031f4, size 0x120, virtual false, abstract: false, final false
   inline void _ctor(int32_t rows, int32_t cols);
 
-  /// @brief Method get_Item, addr 0x701c090, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x7003314, size 0xbc, virtual false, abstract: false, final false
   inline float_t get_Item(int32_t row, int32_t col);
 
-  /// @brief Method get_columns, addr 0x701c228, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_columns, addr 0x70034ac, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_columns();
 
-  /// @brief Method get_elements, addr 0x701c238, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_elements, addr 0x70034bc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<float_t>* get_elements();
 
-  /// @brief Method get_rows, addr 0x701c218, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rows, addr 0x700349c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_rows();
 
-  /// @brief Method set_Item, addr 0x701c14c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x70033d0, size 0xcc, virtual false, abstract: false, final false
   inline void set_Item(int32_t row, int32_t col, float_t value);
 
-  /// @brief Method set_columns, addr 0x701c230, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_columns, addr 0x70034b4, size 0x8, virtual false, abstract: false, final false
   inline void set_columns(int32_t value);
 
-  /// @brief Method set_elements, addr 0x701c240, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_elements, addr 0x70034c4, size 0x8, virtual false, abstract: false, final false
   inline void set_elements(::System::Collections::Generic::List_1<float_t>* value);
 
-  /// @brief Method set_rows, addr 0x701c220, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rows, addr 0x70034a4, size 0x8, virtual false, abstract: false, final false
   inline void set_rows(int32_t value);
 
   // Ctor Parameters []
@@ -70,7 +70,7 @@ public:
   constexpr ArticulationJacobian(int32_t rowsCount, int32_t colsCount, ::System::Collections::Generic::List_1<float_t>* matrixData) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19080 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19078 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

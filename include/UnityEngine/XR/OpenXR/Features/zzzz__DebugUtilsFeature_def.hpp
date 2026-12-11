@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/Features/DebugUtilsFeature.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
 #include "UnityEngine/XR/OpenXR/Features/zzzz__OpenXRFeature_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(DebugUtilsFeature)
@@ -100,7 +100,7 @@ public:
   static ::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageSeverity const Warning;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17645 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17643 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -164,7 +164,7 @@ public:
   static ::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageType const Validation;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17646 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17644 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -187,18 +187,18 @@ namespace UnityEngine::XR::OpenXR::Features {
 class CORDL_TYPE DebugUtilsFeature_DebugCallbackDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6e884bc, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x6e6f734, size 0x20, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::StringW message, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6e884dc, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x6e6f754, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x6e884a8, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6e6f720, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::StringW message);
 
   static inline ::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_DebugCallbackDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6e882d8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e6f550, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -216,7 +216,7 @@ public:
   DebugUtilsFeature_DebugCallbackDelegate(DebugUtilsFeature_DebugCallbackDelegate const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17647 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17645 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -252,30 +252,30 @@ public:
   __declspec(property(get = get_messageType, put = set_messageType)) ::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageType messageType;
 
   /// [MonoPInvokeCallback(typeof(UnityEngine.XR.OpenXR.Features.DebugUtilsFeature::DebugCallbackDelegate))]
-  /// @brief Method DebugCallback, addr 0x6e8817c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method DebugCallback, addr 0x6e6f3f4, size 0x8c, virtual false, abstract: false, final false
   static inline void DebugCallback(::StringW msg);
 
-  /// @brief Method DebugUtilsSetCallback, addr 0x6e88370, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method DebugUtilsSetCallback, addr 0x6e6f5e8, size 0x80, virtual false, abstract: false, final false
   static inline void DebugUtilsSetCallback(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_DebugCallbackDelegate* callback);
 
-  /// @brief Method DebugUtilsSetConfig, addr 0x6e883f0, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method DebugUtilsSetConfig, addr 0x6e6f668, size 0x8c, virtual false, abstract: false, final false
   static inline bool DebugUtilsSetConfig(uint64_t messageSeverity, uint64_t messageType);
 
-  /// @brief Method HookGetInstanceProcAddr, addr 0x6e88240, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method HookGetInstanceProcAddr, addr 0x6e6f4b8, size 0x98, virtual true, abstract: false, final false
   inline ::System::IntPtr HookGetInstanceProcAddr(::System::IntPtr hookGetInstanceProcAddr);
 
   static inline ::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature* New_ctor();
 
-  /// @brief Method OnInstanceCreate, addr 0x6e8847c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method OnInstanceCreate, addr 0x6e6f6f4, size 0x8, virtual true, abstract: false, final false
   inline bool OnInstanceCreate(uint64_t xrInstance);
 
-  /// @brief Method OnInstanceDestroy, addr 0x6e88484, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method OnInstanceDestroy, addr 0x6e6f6fc, size 0x10, virtual true, abstract: false, final false
   inline void OnInstanceDestroy(uint64_t xrInstance);
 
-  /// @brief Method SetCallback, addr 0x6e88354, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetCallback, addr 0x6e6f5cc, size 0x10, virtual false, abstract: false, final false
   inline void SetCallback(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_DebugCallbackDelegate* callbackDelegate);
 
-  /// @brief Method SetConfig, addr 0x6e88364, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetConfig, addr 0x6e6f5dc, size 0xc, virtual false, abstract: false, final false
   inline bool SetConfig(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageSeverity messageSeverity, ::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageType messageType);
 
   constexpr ::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_DebugCallbackDelegate* const& __cordl_internal_get_callback() const;
@@ -296,19 +296,19 @@ public:
 
   constexpr void __cordl_internal_set_m_MessageType(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageType value);
 
-  /// @brief Method .ctor, addr 0x6e88494, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e6f70c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_messageSeverity, addr 0x6e88208, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_messageSeverity, addr 0x6e6f480, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageSeverity get_messageSeverity();
 
-  /// @brief Method get_messageType, addr 0x6e88224, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_messageType, addr 0x6e6f49c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageType get_messageType();
 
-  /// @brief Method set_messageSeverity, addr 0x6e88210, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_messageSeverity, addr 0x6e6f488, size 0x14, virtual false, abstract: false, final false
   inline void set_messageSeverity(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageSeverity value);
 
-  /// @brief Method set_messageType, addr 0x6e8822c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_messageType, addr 0x6e6f4a4, size 0x14, virtual false, abstract: false, final false
   inline void set_messageType(::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageType value);
 
 protected:
@@ -326,7 +326,7 @@ public:
   DebugUtilsFeature(DebugUtilsFeature const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17648 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17646 };
 
   /// @brief Field featureId offset 0xffffffff size 0x8
   static constexpr ::ConstString featureId{ u"com.unity.openxr.feature.debugutils" };

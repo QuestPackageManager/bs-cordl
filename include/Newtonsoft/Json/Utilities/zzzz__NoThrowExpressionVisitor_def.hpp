@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/NoThrowExpressionVisitor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__ExpressionVisitor_def.hpp"
@@ -35,10 +35,10 @@ public:
 
   static inline ::Newtonsoft::Json::Utilities::NoThrowExpressionVisitor* New_ctor();
 
-  /// @brief Method VisitConditional, addr 0x617cab4, size 0x104, virtual true, abstract: false, final false
+  /// @brief Method VisitConditional, addr 0x6163d20, size 0x104, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* VisitConditional(::System::Linq::Expressions::ConditionalExpression* node);
 
-  /// @brief Method .ctor, addr 0x617c934, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6163ba0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Object* getStaticF_ErrorResult();
@@ -60,7 +60,7 @@ public:
   NoThrowExpressionVisitor(NoThrowExpressionVisitor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13660 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13658 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

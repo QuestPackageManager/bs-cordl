@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/IMGUIEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -40,10 +40,10 @@ public:
 
   static inline ::UnityEngine::UIElements::IMGUIEvent___c* New_ctor();
 
-  /// @brief Method <.cctor>b__0_0, addr 0x7273e4c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__0_0, addr 0x725b0d0, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::IMGUIEvent* __cctor_b__0_0();
 
-  /// @brief Method .ctor, addr 0x7273e48, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x725b0cc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::IMGUIEvent___c* getStaticF___9();
@@ -83,21 +83,21 @@ public:
   // Declarations
   using __c = ::UnityEngine::UIElements::IMGUIEvent___c;
 
-  /// @brief Method Dispatch, addr 0x7273df0, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Dispatch, addr 0x725b074, size 0x4, virtual true, abstract: false, final false
   inline void Dispatch(::UnityEngine::UIElements::BaseVisualElementPanel* panel);
 
-  /// @brief Method GetPooled, addr 0x7273c80, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method GetPooled, addr 0x725af04, size 0x8c, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::IMGUIEvent* GetPooled(::UnityEngine::Event* systemEvent);
 
-  /// @brief Method Init, addr 0x7273d0c, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x725af90, size 0x58, virtual true, abstract: false, final false
   inline void Init();
 
-  /// @brief Method LocalInit, addr 0x7273d64, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method LocalInit, addr 0x725afe8, size 0xc, virtual false, abstract: false, final false
   inline void LocalInit();
 
   static inline ::UnityEngine::UIElements::IMGUIEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7273d70, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x725aff4, size 0x80, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

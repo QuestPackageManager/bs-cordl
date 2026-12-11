@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MeshRendererSwitchEventEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BasicBeatmapEventType_def.hpp"
 #include "UnityEngine/zzzz__MeshRenderer_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(MeshRendererSwitchEventEffect)
 namespace GlobalNamespace {
 class BasicBeatmapEventData;
@@ -51,18 +51,18 @@ public:
   __declspec(property(get = __cordl_internal_get__deactivateOnBoostRenderers, put = __cordl_internal_set__deactivateOnBoostRenderers)) ::ArrayW<::UnityW<::UnityEngine::MeshRenderer>>
       _deactivateOnBoostRenderers;
 
-  /// @brief Method HandleBeatmapEvent, addr 0x5df678c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleBeatmapEvent, addr 0x5ddd8fc, size 0x1c, virtual false, abstract: false, final false
   inline void HandleBeatmapEvent(::GlobalNamespace::BasicBeatmapEventData* basicBeatmapEventData);
 
   static inline ::GlobalNamespace::MeshRendererSwitchEventEffect* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5df6770, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5ddd8e0, size 0x1c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5df6648, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5ddd7b8, size 0x128, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method ToggleObjects, addr 0x5df67a8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method ToggleObjects, addr 0x5ddd918, size 0xb4, virtual false, abstract: false, final false
   inline void ToggleObjects(bool isBoostOn);
 
   constexpr ::ArrayW<::UnityW<::UnityEngine::MeshRenderer>> const& __cordl_internal_get__activateOnBoostRenderers() const;
@@ -95,7 +95,7 @@ public:
 
   constexpr void __cordl_internal_set__deactivateOnBoostRenderers(::ArrayW<::UnityW<::UnityEngine::MeshRenderer>> value);
 
-  /// @brief Method .ctor, addr 0x5df685c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ddd9cc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

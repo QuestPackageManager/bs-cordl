@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEditor/Analytics/PackageManagerEmbedPackageAnalytic.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEditor/Analytics/zzzz__PackageManagerBaseAnalytic_def.hpp"
@@ -22,12 +22,12 @@ class CORDL_TYPE PackageManagerEmbedPackageAnalytic : public ::UnityEditor::Anal
 public:
   // Declarations
   /// [RequiredByNativeCode]
-  /// @brief Method CreatePackageManagerEmbedPackageAnalytic, addr 0x72fea54, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method CreatePackageManagerEmbedPackageAnalytic, addr 0x72e5cd8, size 0x54, virtual false, abstract: false, final false
   static inline ::UnityEditor::Analytics::PackageManagerEmbedPackageAnalytic* CreatePackageManagerEmbedPackageAnalytic();
 
   static inline ::UnityEditor::Analytics::PackageManagerEmbedPackageAnalytic* New_ctor();
 
-  /// @brief Method .ctor, addr 0x72fe9c0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72e5c44, size 0x94, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -45,7 +45,7 @@ public:
   PackageManagerEmbedPackageAnalytic(PackageManagerEmbedPackageAnalytic const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23440 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23356 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

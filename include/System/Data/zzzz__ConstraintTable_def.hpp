@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Data/ConstraintTable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -45,7 +45,7 @@ public:
 
   constexpr void __cordl_internal_set_table(::System::Data::DataTable* value);
 
-  /// @brief Method .ctor, addr 0x64b225c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64994d4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataTable* t, ::System::Xml::Schema::XmlSchemaIdentityConstraint* c);
 
 protected:
@@ -63,7 +63,7 @@ public:
   ConstraintTable(ConstraintTable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14113 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14111 };
 
   /// @brief Field table, offset: 0x10, size: 0x8, def value: None
   ::System::Data::DataTable* ___table;

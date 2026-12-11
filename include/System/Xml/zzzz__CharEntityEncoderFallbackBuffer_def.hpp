@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/CharEntityEncoderFallbackBuffer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Text/zzzz__EncoderFallbackBuffer_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CharEntityEncoderFallbackBuffer)
 namespace System::Xml {
@@ -35,24 +35,24 @@ public:
   /// @brief Field parent, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_parent, put = __cordl_internal_set_parent)) ::System::Xml::CharEntityEncoderFallback* parent;
 
-  /// @brief Method Fallback, addr 0x6611974, size 0x1d0, virtual true, abstract: false, final false
+  /// @brief Method Fallback, addr 0x65f8bec, size 0x1d0, virtual true, abstract: false, final false
   inline bool Fallback(char16_t charUnknown, int32_t index);
 
-  /// @brief Method Fallback, addr 0x6611b44, size 0x25c, virtual true, abstract: false, final false
+  /// @brief Method Fallback, addr 0x65f8dbc, size 0x25c, virtual true, abstract: false, final false
   inline bool Fallback(char16_t charUnknownHigh, char16_t charUnknownLow, int32_t index);
 
-  /// @brief Method GetNextChar, addr 0x6611dbc, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method GetNextChar, addr 0x65f9034, size 0x6c, virtual true, abstract: false, final false
   inline char16_t GetNextChar();
 
-  /// @brief Method MovePrevious, addr 0x6611e28, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method MovePrevious, addr 0x65f90a0, size 0x1c, virtual true, abstract: false, final false
   inline bool MovePrevious();
 
   static inline ::System::Xml::CharEntityEncoderFallbackBuffer* New_ctor(::System::Xml::CharEntityEncoderFallback* parent);
 
-  /// @brief Method Reset, addr 0x6611e74, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x65f90ec, size 0xc, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SurrogateCharToUtf32, addr 0x6611da0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method SurrogateCharToUtf32, addr 0x65f9018, size 0x1c, virtual false, abstract: false, final false
   inline int32_t SurrogateCharToUtf32(char16_t highSurrogate, char16_t lowSurrogate);
 
   constexpr ::StringW const& __cordl_internal_get_charEntity() const;
@@ -73,10 +73,10 @@ public:
 
   constexpr void __cordl_internal_set_parent(::System::Xml::CharEntityEncoderFallback* value);
 
-  /// @brief Method .ctor, addr 0x66118b8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f8b30, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::CharEntityEncoderFallback* parent);
 
-  /// @brief Method get_Remaining, addr 0x6611e44, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method get_Remaining, addr 0x65f90bc, size 0x30, virtual true, abstract: false, final false
   inline int32_t get_Remaining();
 
 protected:
@@ -94,7 +94,7 @@ public:
   CharEntityEncoderFallbackBuffer(CharEntityEncoderFallbackBuffer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11236 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11234 };
 
   /// @brief Field parent, offset: 0x30, size: 0x8, def value: None
   ::System::Xml::CharEntityEncoderFallback* ___parent;

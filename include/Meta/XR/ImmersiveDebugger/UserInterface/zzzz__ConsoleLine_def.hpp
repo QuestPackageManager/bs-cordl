@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/ConsoleLine.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/zzzz__InteractableController_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ConsoleLine)
 namespace Meta::XR::ImmersiveDebugger::UserInterface::Generic {
@@ -81,22 +81,22 @@ public:
 
   static inline ::Meta::XR::ImmersiveDebugger::UserInterface::ConsoleLine* New_ctor();
 
-  /// @brief Method OnHoverChanged, addr 0x5ea17e4, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method OnHoverChanged, addr 0x5e88a50, size 0xa0, virtual true, abstract: false, final false
   inline void OnHoverChanged();
 
-  /// @brief Method OnPointerClick, addr 0x5ea1764, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method OnPointerClick, addr 0x5e889d0, size 0x10, virtual true, abstract: false, final false
   inline void OnPointerClick();
 
-  /// @brief Method OnTransparencyChanged, addr 0x5ea1654, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method OnTransparencyChanged, addr 0x5e888c0, size 0x8c, virtual true, abstract: false, final false
   inline void OnTransparencyChanged();
 
-  /// @brief Method RefreshLogCounter, addr 0x5ea0ed8, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method RefreshLogCounter, addr 0x5e88144, size 0x1a4, virtual false, abstract: false, final false
   inline void RefreshLogCounter();
 
-  /// @brief Method Setup, addr 0x5ea1144, size 0x510, virtual true, abstract: false, final false
+  /// @brief Method Setup, addr 0x5e883b0, size 0x510, virtual true, abstract: false, final false
   inline void Setup(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller* owner);
 
-  /// @brief Method ShowCounter, addr 0x5ea16e4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ShowCounter, addr 0x5e88950, size 0x80, virtual false, abstract: false, final false
   inline void ShowCounter(bool show);
 
   constexpr ::UnityEngine::Events::UnityEvent_1<::Meta::XR::ImmersiveDebugger::UserInterface::LogEntry*>* const& __cordl_internal_get_OnClick() const;
@@ -153,25 +153,25 @@ public:
 
   constexpr void __cordl_internal_set__pill(::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Background> value);
 
-  /// @brief Method .ctor, addr 0x5ea1884, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e88af0, size 0x80, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Entry, addr 0x5ea0d54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Entry, addr 0x5e87fc0, size 0x8, virtual false, abstract: false, final false
   inline ::Meta::XR::ImmersiveDebugger::UserInterface::LogEntry* get_Entry();
 
-  /// @brief Method get_Label, addr 0x5ea107c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_Label, addr 0x5e882e8, size 0x2c, virtual false, abstract: false, final false
   inline ::StringW get_Label();
 
-  /// @brief Method set_BackgroundStyle, addr 0x5ea10a8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method set_BackgroundStyle, addr 0x5e88314, size 0x9c, virtual false, abstract: false, final false
   inline void set_BackgroundStyle(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ImageStyle* value);
 
-  /// @brief Method set_Entry, addr 0x5ea0d5c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method set_Entry, addr 0x5e87fc8, size 0x88, virtual false, abstract: false, final false
   inline void set_Entry(::Meta::XR::ImmersiveDebugger::UserInterface::LogEntry* value);
 
-  /// @brief Method set_Label, addr 0x5ea0e10, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_Label, addr 0x5e8807c, size 0x2c, virtual false, abstract: false, final false
   inline void set_Label(::StringW value);
 
-  /// @brief Method set_PillStyle, addr 0x5ea0e3c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method set_PillStyle, addr 0x5e880a8, size 0x9c, virtual false, abstract: false, final false
   inline void set_PillStyle(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ImageStyle* value);
 
 protected:
@@ -198,7 +198,7 @@ public:
   static constexpr int32_t MaxLabelCharacterSize{ static_cast<int32_t>(0x74) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18937 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18935 };
 
   /// @brief Field _label, offset: 0x80, size: 0x8, def value: None
   ::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Label> ____label;

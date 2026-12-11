@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/CallSiteOps.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CallSiteOps)
 namespace System::Runtime::CompilerServices {
@@ -54,7 +54,7 @@ public:
 
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
   /// [Obsolete("do not use this method", true)]
-  /// @brief Method ClearMatch, addr 0x641aa18, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method ClearMatch, addr 0x6401c90, size 0x18, virtual false, abstract: false, final false
   static inline void ClearMatch(::System::Runtime::CompilerServices::CallSite* site);
 
   /// [Obsolete("do not use this method", true)]
@@ -73,7 +73,7 @@ public:
 
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
   /// [Obsolete("do not use this method", true)]
-  /// @brief Method GetMatch, addr 0x641aa04, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetMatch, addr 0x6401c7c, size 0x14, virtual false, abstract: false, final false
   static inline bool GetMatch(::System::Runtime::CompilerServices::CallSite* site);
 
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
@@ -99,7 +99,7 @@ public:
 
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
   /// [Obsolete("do not use this method", true)]
-  /// @brief Method SetNotMatched, addr 0x641a9e8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method SetNotMatched, addr 0x6401c60, size 0x1c, virtual false, abstract: false, final false
   static inline bool SetNotMatched(::System::Runtime::CompilerServices::CallSite* site);
 
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
@@ -124,7 +124,7 @@ public:
   CallSiteOps(CallSiteOps const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17191 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17189 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

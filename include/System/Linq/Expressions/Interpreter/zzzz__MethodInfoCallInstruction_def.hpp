@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/MethodInfoCallInstruction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__CallInstruction_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MethodInfoCallInstruction)
 namespace System::Linq::Expressions::Interpreter {
@@ -41,15 +41,15 @@ public:
   /// @brief Field _target, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__target, put = __cordl_internal_set__target)) ::System::Reflection::MethodInfo* _target;
 
-  /// @brief Method GetArgs, addr 0x63e7be8, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method GetArgs, addr 0x63cee60, size 0x18c, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetArgs(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame, int32_t first, int32_t skip);
 
   static inline ::System::Linq::Expressions::Interpreter::MethodInfoCallInstruction* New_ctor(::System::Reflection::MethodInfo* target, int32_t argumentCount);
 
-  /// @brief Method Run, addr 0x63e78f8, size 0x2f0, virtual true, abstract: false, final false
+  /// @brief Method Run, addr 0x63ceb70, size 0x2f0, virtual true, abstract: false, final false
   inline int32_t Run(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
-  /// @brief Method ToString, addr 0x63e7d74, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x63cefec, size 0x8c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr int32_t const& __cordl_internal_get__argumentCount() const;
@@ -64,13 +64,13 @@ public:
 
   constexpr void __cordl_internal_set__target(::System::Reflection::MethodInfo* value);
 
-  /// @brief Method .ctor, addr 0x63e768c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63ce904, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::MethodInfo* target, int32_t argumentCount);
 
-  /// @brief Method get_ArgumentCount, addr 0x63e7888, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ArgumentCount, addr 0x63ceb00, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_ArgumentCount();
 
-  /// @brief Method get_ProducedStack, addr 0x63e7890, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method get_ProducedStack, addr 0x63ceb08, size 0x68, virtual true, abstract: false, final false
   inline int32_t get_ProducedStack();
 
 protected:
@@ -88,7 +88,7 @@ public:
   MethodInfoCallInstruction(MethodInfoCallInstruction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16833 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16831 };
 
   /// @brief Field _target, offset: 0x10, size: 0x8, def value: None
   ::System::Reflection::MethodInfo* ____target;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MainEffectRendererFeature.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/Universal/zzzz__ScriptableRendererFeature_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(MainEffectRendererFeature)
 namespace GlobalNamespace {
@@ -69,24 +69,24 @@ public:
   /// @brief Field _spinnerShownAtTimeSec, offset 0x50, size 0x4
   __declspec(property(get = __cordl_internal_get__spinnerShownAtTimeSec, put = __cordl_internal_set__spinnerShownAtTimeSec)) float_t _spinnerShownAtTimeSec;
 
-  /// @brief Method AddRenderPasses, addr 0x639bf84, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method AddRenderPasses, addr 0x63831fc, size 0x68, virtual true, abstract: false, final false
   inline void AddRenderPasses(::UnityEngine::Rendering::Universal::ScriptableRenderer* renderer, ::by_ref<::UnityEngine::Rendering::Universal::RenderingData> renderingData);
 
-  /// @brief Method Create, addr 0x639bce8, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method Create, addr 0x6382f60, size 0xf8, virtual true, abstract: false, final false
   inline void Create();
 
-  /// @brief Method Dispose, addr 0x639bf74, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x63831ec, size 0x10, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method EnqueueLoadingIndicatorPassIfDue, addr 0x639bff0, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method EnqueueLoadingIndicatorPassIfDue, addr 0x6383268, size 0x138, virtual false, abstract: false, final false
   inline void EnqueueLoadingIndicatorPassIfDue(::UnityEngine::Rendering::Universal::ScriptableRenderer* renderer, ::GlobalNamespace::MainEffectController* controller);
 
-  /// @brief Method GetEnabledController, addr 0x639c128, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetEnabledController, addr 0x63833a0, size 0xbc, virtual false, abstract: false, final false
   static inline ::UnityW<::GlobalNamespace::MainEffectController> GetEnabledController(::UnityEngine::Camera* camera);
 
   static inline ::GlobalNamespace::MainEffectRendererFeature* New_ctor();
 
-  /// @brief Method ResolveController, addr 0x639bfec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ResolveController, addr 0x6383264, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityW<::GlobalNamespace::MainEffectController> ResolveController(::UnityEngine::Camera* camera);
 
   constexpr float_t const& __cordl_internal_get__loadingIndicatorDelaySec() const;
@@ -131,7 +131,7 @@ public:
 
   constexpr void __cordl_internal_set__spinnerShownAtTimeSec(float_t value);
 
-  /// @brief Method .ctor, addr 0x639c1e4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x638345c, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -149,7 +149,7 @@ public:
   MainEffectRendererFeature(MainEffectRendererFeature const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21185 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21183 };
 
   /// @brief Field kFadedOutThreshold offset 0xffffffff size 0x4
   static constexpr float_t kFadedOutThreshold{ static_cast<float_t>(0.0001f) };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightmapLightsWithIds.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LightConstants_def.hpp"
 #include "GlobalNamespace/zzzz__LightWithIds_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(LightmapLightsWithIds)
@@ -69,7 +69,7 @@ public:
 
   static inline ::GlobalNamespace::LightmapLightsWithIds_LightIntensitiesWithId* New_ctor();
 
-  /// @brief Method SetDataToShaders, addr 0x5cbcbac, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method SetDataToShaders, addr 0x5ca47cc, size 0xf8, virtual false, abstract: false, final false
   inline void SetDataToShaders(::UnityEngine::Color lightmapColor, ::UnityEngine::Color probeColor);
 
   constexpr ::GlobalNamespace::LightConstants_BakeId const& __cordl_internal_get__bakeId() const;
@@ -108,22 +108,22 @@ public:
 
   constexpr void __cordl_internal_set__weight(float_t value);
 
-  /// @brief Method .ctor, addr 0x5cbcca4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca48c4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_bakeId, addr 0x5cbcb84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bakeId, addr 0x5ca47a4, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::LightConstants_BakeId get_bakeId();
 
-  /// @brief Method get_intensity, addr 0x5cbcb8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_intensity, addr 0x5ca47ac, size 0x8, virtual false, abstract: false, final false
   inline float_t get_intensity();
 
-  /// @brief Method get_weight, addr 0x5cbcb9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_weight, addr 0x5ca47bc, size 0x8, virtual false, abstract: false, final false
   inline float_t get_weight();
 
-  /// @brief Method set_intensity, addr 0x5cbcb94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_intensity, addr 0x5ca47b4, size 0x8, virtual false, abstract: false, final false
   inline void set_intensity(float_t value);
 
-  /// @brief Method set_weight, addr 0x5cbcba4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_weight, addr 0x5ca47c4, size 0x8, virtual false, abstract: false, final false
   inline void set_weight(float_t value);
 
 protected:
@@ -141,7 +141,7 @@ public:
   LightmapLightsWithIds_LightIntensitiesWithId(LightmapLightsWithIds_LightIntensitiesWithId const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19941 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19939 };
 
   /// [SerializeField]
   /// @brief Field _bakeId, offset: 0x40, size: 0x4, def value: None
@@ -200,12 +200,12 @@ public:
 
   __declspec(property(get = get_maxTotalIntensity, put = set_maxTotalIntensity)) float_t maxTotalIntensity;
 
-  /// @brief Method GetLightWithIds, addr 0x5cbc9e0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetLightWithIds, addr 0x5ca4600, size 0x8, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::LightWithIds_LightWithId*>* GetLightWithIds();
 
   static inline ::GlobalNamespace::LightmapLightsWithIds* New_ctor();
 
-  /// @brief Method ProcessNewColorData, addr 0x5cbc754, size 0x28c, virtual true, abstract: false, final false
+  /// @brief Method ProcessNewColorData, addr 0x5ca4374, size 0x28c, virtual true, abstract: false, final false
   inline void ProcessNewColorData();
 
   constexpr ::ArrayW<::GlobalNamespace::LightmapLightsWithIds_LightIntensitiesWithId*> const& __cordl_internal_get__lightIntensityData() const;
@@ -220,13 +220,13 @@ public:
 
   constexpr void __cordl_internal_set__maxTotalIntensity(float_t value);
 
-  /// @brief Method .ctor, addr 0x5cbc9e8, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca4608, size 0x19c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_maxTotalIntensity, addr 0x5cbc744, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_maxTotalIntensity, addr 0x5ca4364, size 0x8, virtual false, abstract: false, final false
   inline float_t get_maxTotalIntensity();
 
-  /// @brief Method set_maxTotalIntensity, addr 0x5cbc74c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_maxTotalIntensity, addr 0x5ca436c, size 0x8, virtual false, abstract: false, final false
   inline void set_maxTotalIntensity(float_t value);
 
 protected:
@@ -244,7 +244,7 @@ public:
   LightmapLightsWithIds(LightmapLightsWithIds const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19942 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19940 };
 
   /// [SerializeField]
   /// @brief Field _maxTotalIntensity, offset: 0x34, size: 0x4, def value: None

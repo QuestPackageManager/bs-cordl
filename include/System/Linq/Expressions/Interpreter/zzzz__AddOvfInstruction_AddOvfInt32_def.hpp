@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/AddOvfInstruction_AddOvfInt32.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__AddOvfInstruction_def.hpp"
@@ -25,10 +25,10 @@ public:
   // Declarations
   static inline ::GlobalNamespace::AddOvfInstruction_AddOvfInt32* New_ctor();
 
-  /// @brief Method Run, addr 0x63e5260, size 0x148, virtual true, abstract: false, final false
+  /// @brief Method Run, addr 0x63cc4d8, size 0x148, virtual true, abstract: false, final false
   inline int32_t Run(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
-  /// @brief Method .ctor, addr 0x63e50f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63cc36c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -46,7 +46,7 @@ public:
   AddOvfInstruction_AddOvfInt32(AddOvfInstruction_AddOvfInt32 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16807 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16805 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

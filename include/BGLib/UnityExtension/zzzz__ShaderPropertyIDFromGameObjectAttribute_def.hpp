@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/ShaderPropertyIDFromGameObjectAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/UnityExtension/zzzz__ShaderPropertyIDAttribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ShaderPropertyIDFromGameObjectAttribute)
 namespace BGLib::UnityExtension {
 struct ShaderPropertyAttributeFilter_PropType;
@@ -24,12 +24,12 @@ namespace BGLib::UnityExtension {
 class CORDL_TYPE ShaderPropertyIDFromGameObjectAttribute : public ::BGLib::UnityExtension::ShaderPropertyIDAttribute {
 public:
   // Declarations
-  /// @brief Method GetTargetName, addr 0x35daad0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method GetTargetName, addr 0x35c52e8, size 0x44, virtual true, abstract: false, final false
   inline ::StringW GetTargetName();
 
   static inline ::BGLib::UnityExtension::ShaderPropertyIDFromGameObjectAttribute* New_ctor(::StringW nameFilter, ::BGLib::UnityExtension::ShaderPropertyAttributeFilter_PropType filterPropType);
 
-  /// @brief Method .ctor, addr 0x35daacc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c52e4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::StringW nameFilter, ::BGLib::UnityExtension::ShaderPropertyAttributeFilter_PropType filterPropType);
 
 protected:
@@ -47,7 +47,7 @@ public:
   ShaderPropertyIDFromGameObjectAttribute(ShaderPropertyIDFromGameObjectAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21453 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21451 };
 
   /// @brief Field kTargetName offset 0xffffffff size 0x8
   static constexpr ::ConstString kTargetName{ u"GameObject" };

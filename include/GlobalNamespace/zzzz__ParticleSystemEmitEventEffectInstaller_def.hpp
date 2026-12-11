@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ParticleSystemEmitEventEffectInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__MonoInstaller_def.hpp"
@@ -32,7 +32,7 @@ public:
                       put = __cordl_internal_set__particleSystemEventControllerPrefab)) ::UnityW<::GlobalNamespace::ParticleSystemEventController>
       _particleSystemEventControllerPrefab;
 
-  /// @brief Method InstallBindings, addr 0x5df84bc, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x5ddf62c, size 0xa4, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::ParticleSystemEmitEventEffectInstaller* New_ctor();
@@ -49,7 +49,7 @@ public:
 
   constexpr void __cordl_internal_set__particleSystemEventControllerPrefab(::UnityW<::GlobalNamespace::ParticleSystemEventController> value);
 
-  /// @brief Method .ctor, addr 0x5df8560, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ddf6d0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

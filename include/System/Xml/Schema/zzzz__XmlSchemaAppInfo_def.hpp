@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaAppInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaObject_def.hpp"
 #include "System/Xml/zzzz__XmlNode_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSchemaAppInfo)
 namespace System::Xml {
 class XmlNode;
@@ -52,16 +52,16 @@ public:
 
   constexpr void __cordl_internal_set_source(::StringW value);
 
-  /// @brief Method .ctor, addr 0x66917a8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6678a20, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Markup, addr 0x6691798, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Markup, addr 0x6678a10, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Xml::XmlNode*> get_Markup();
 
-  /// @brief Method set_Markup, addr 0x66917a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Markup, addr 0x6678a18, size 0x8, virtual false, abstract: false, final false
   inline void set_Markup(::ArrayW<::System::Xml::XmlNode*> value);
 
-  /// @brief Method set_Source, addr 0x6691790, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Source, addr 0x6678a08, size 0x8, virtual false, abstract: false, final false
   inline void set_Source(::StringW value);
 
 protected:
@@ -79,7 +79,7 @@ public:
   XmlSchemaAppInfo(XmlSchemaAppInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11717 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11715 };
 
   /// @brief Field source, offset: 0x38, size: 0x8, def value: None
   ::StringW ___source;

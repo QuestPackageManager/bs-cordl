@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/GraphQL/GraphQLClientEvents.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GraphQLClientEvents)
 namespace OculusStudios::GraphQL::ClientInterface {
 class IGraphQLClientEvents;
@@ -42,31 +42,31 @@ public:
   /// @brief Convert operator to "::OculusStudios::GraphQL::ClientInterface::IGraphQLClientEvents"
   constexpr operator ::OculusStudios::GraphQL::ClientInterface::IGraphQLClientEvents*() noexcept;
 
-  /// @brief Method LogError, addr 0x353f518, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method LogError, addr 0x3532d20, size 0xac, virtual true, abstract: false, final true
   inline void LogError(::System::Exception* exception);
 
-  /// @brief Method LogError, addr 0x353f48c, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method LogError, addr 0x3532c94, size 0x8c, virtual true, abstract: false, final true
   inline void LogError(::StringW message);
 
-  /// @brief Method LogInfo, addr 0x353f650, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method LogInfo, addr 0x3532e58, size 0xac, virtual true, abstract: false, final true
   inline void LogInfo(::System::Exception* exception);
 
-  /// @brief Method LogInfo, addr 0x353f5c4, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method LogInfo, addr 0x3532dcc, size 0x8c, virtual true, abstract: false, final true
   inline void LogInfo(::StringW message);
 
-  /// @brief Method LogVerbose, addr 0x353f6fc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method LogVerbose, addr 0x3532f04, size 0x4, virtual true, abstract: false, final true
   inline void LogVerbose(::StringW message);
 
-  /// @brief Method LogWarning, addr 0x353f700, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method LogWarning, addr 0x3532f08, size 0x8c, virtual true, abstract: false, final true
   inline void LogWarning(::StringW message);
 
   static inline ::BeatSaber::GraphQL::GraphQLClientEvents* New_ctor(::System::Action_1<::OculusStudios::GraphQL::ClientInterface::Request*>* onRequestSucceeded,
                                                                     ::System::Action_1<::OculusStudios::GraphQL::ClientInterface::Request*>* onRequestFailed);
 
-  /// @brief Method OnRequestFailed, addr 0x353f7a8, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method OnRequestFailed, addr 0x3532fb0, size 0x1c, virtual true, abstract: false, final true
   inline void OnRequestFailed(::OculusStudios::GraphQL::ClientInterface::Request* request);
 
-  /// @brief Method OnRequestSucceeded, addr 0x353f78c, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method OnRequestSucceeded, addr 0x3532f94, size 0x1c, virtual true, abstract: false, final true
   inline void OnRequestSucceeded(::OculusStudios::GraphQL::ClientInterface::Request* request);
 
   constexpr ::System::Action_1<::OculusStudios::GraphQL::ClientInterface::Request*>* const& __cordl_internal_get_onRequestFailed() const;
@@ -81,27 +81,27 @@ public:
 
   constexpr void __cordl_internal_set_onRequestSucceeded(::System::Action_1<::OculusStudios::GraphQL::ClientInterface::Request*>* value);
 
-  /// @brief Method .ctor, addr 0x353f484, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3532c8c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Action_1<::OculusStudios::GraphQL::ClientInterface::Request*>* onRequestSucceeded,
                     ::System::Action_1<::OculusStudios::GraphQL::ClientInterface::Request*>* onRequestFailed);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onRequestFailed, addr 0x353f304, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_onRequestFailed, addr 0x3532b0c, size 0xc0, virtual false, abstract: false, final false
   inline void add_onRequestFailed(::System::Action_1<::OculusStudios::GraphQL::ClientInterface::Request*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onRequestSucceeded, addr 0x353f184, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_onRequestSucceeded, addr 0x353298c, size 0xc0, virtual false, abstract: false, final false
   inline void add_onRequestSucceeded(::System::Action_1<::OculusStudios::GraphQL::ClientInterface::Request*>* value);
 
   /// @brief Convert to "::OculusStudios::GraphQL::ClientInterface::IGraphQLClientEvents"
   constexpr ::OculusStudios::GraphQL::ClientInterface::IGraphQLClientEvents* i___OculusStudios__GraphQL__ClientInterface__IGraphQLClientEvents() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onRequestFailed, addr 0x353f3c4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_onRequestFailed, addr 0x3532bcc, size 0xc0, virtual false, abstract: false, final false
   inline void remove_onRequestFailed(::System::Action_1<::OculusStudios::GraphQL::ClientInterface::Request*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onRequestSucceeded, addr 0x353f244, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_onRequestSucceeded, addr 0x3532a4c, size 0xc0, virtual false, abstract: false, final false
   inline void remove_onRequestSucceeded(::System::Action_1<::OculusStudios::GraphQL::ClientInterface::Request*>* value);
 
 protected:
@@ -119,7 +119,7 @@ public:
   GraphQLClientEvents(GraphQLClientEvents const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23358 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23274 };
 
   /// @brief Field kPrefix offset 0xffffffff size 0x8
   static constexpr ::ConstString kPrefix{ u"[GraphQLClient] " };

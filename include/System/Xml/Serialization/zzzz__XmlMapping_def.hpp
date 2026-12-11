@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlMapping.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Serialization/zzzz__SerializationFormat_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlMapping)
 namespace System::Collections {
 class ArrayList;
@@ -68,7 +68,7 @@ public:
 
   static inline ::System::Xml::Serialization::XmlMapping* New_ctor(::StringW elementName, ::StringW ns);
 
-  /// @brief Method SetKey, addr 0x675b690, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetKey, addr 0x6742908, size 0x8, virtual false, abstract: false, final false
   inline void SetKey(::StringW key);
 
   constexpr ::StringW const& __cordl_internal_get__elementName() const;
@@ -113,34 +113,34 @@ public:
 
   constexpr void __cordl_internal_set_source(::System::Xml::Serialization::SerializationSource* value);
 
-  /// @brief Method .ctor, addr 0x675b678, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67428f0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW elementName, ::StringW ns);
 
-  /// @brief Method get_ElementName, addr 0x675b680, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ElementName, addr 0x67428f8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ElementName();
 
-  /// @brief Method get_Format, addr 0x675b6b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Format, addr 0x6742930, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::SerializationFormat get_Format();
 
-  /// @brief Method get_Namespace, addr 0x675b688, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Namespace, addr 0x6742900, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Namespace();
 
-  /// @brief Method get_ObjectMap, addr 0x675b698, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ObjectMap, addr 0x6742910, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::ObjectMap* get_ObjectMap();
 
-  /// @brief Method get_RelatedMaps, addr 0x675b6a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RelatedMaps, addr 0x6742920, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::ArrayList* get_RelatedMaps();
 
-  /// @brief Method get_Source, addr 0x675b6c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Source, addr 0x6742940, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::SerializationSource* get_Source();
 
-  /// @brief Method set_Format, addr 0x675b6c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Format, addr 0x6742938, size 0x8, virtual false, abstract: false, final false
   inline void set_Format(::System::Xml::Serialization::SerializationFormat value);
 
-  /// @brief Method set_ObjectMap, addr 0x675b6a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ObjectMap, addr 0x6742918, size 0x8, virtual false, abstract: false, final false
   inline void set_ObjectMap(::System::Xml::Serialization::ObjectMap* value);
 
-  /// @brief Method set_RelatedMaps, addr 0x675b6b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RelatedMaps, addr 0x6742928, size 0x8, virtual false, abstract: false, final false
   inline void set_RelatedMaps(::System::Collections::ArrayList* value);
 
 protected:
@@ -158,7 +158,7 @@ public:
   XmlMapping(XmlMapping const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11484 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11482 };
 
   /// @brief Field map, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::Serialization::ObjectMap* ___map;

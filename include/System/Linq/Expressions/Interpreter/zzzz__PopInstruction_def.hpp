@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/PopInstruction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__Instruction_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PopInstruction)
 namespace System::Linq::Expressions::Interpreter {
@@ -33,18 +33,18 @@ public:
 
   static inline ::System::Linq::Expressions::Interpreter::PopInstruction* New_ctor();
 
-  /// @brief Method Run, addr 0x64161b8, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Run, addr 0x63fd430, size 0x24, virtual true, abstract: false, final false
   inline int32_t Run(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
-  /// @brief Method .ctor, addr 0x6416168, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63fd3e0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Linq::Expressions::Interpreter::PopInstruction* getStaticF_Instance();
 
-  /// @brief Method get_ConsumedStack, addr 0x641616c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ConsumedStack, addr 0x63fd3e4, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_ConsumedStack();
 
-  /// @brief Method get_InstructionName, addr 0x6416174, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_InstructionName, addr 0x63fd3ec, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_InstructionName();
 
   static inline void setStaticF_Instance(::System::Linq::Expressions::Interpreter::PopInstruction* value);
@@ -64,7 +64,7 @@ public:
   PopInstruction(PopInstruction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17140 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17138 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

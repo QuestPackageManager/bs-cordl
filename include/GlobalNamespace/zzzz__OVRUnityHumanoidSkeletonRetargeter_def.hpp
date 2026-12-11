@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRUnityHumanoidSkeletonRetargeter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRSkeleton_def.hpp"
@@ -9,7 +9,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__HumanBodyBones_def.hpp"
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(OVRUnityHumanoidSkeletonRetargeter)
@@ -204,7 +204,7 @@ public:
   static ::GlobalNamespace::OVRHumanBodyBonesMappings_OVRUnityHumanoidSkeletonRetargeter_BodySection const RightLeg;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7183 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7181 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -603,7 +603,7 @@ public:
   static ::GlobalNamespace::OVRHumanBodyBonesMappings_OVRUnityHumanoidSkeletonRetargeter_FullBodyTrackingBoneId const Remove;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7184 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7182 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -946,7 +946,7 @@ public:
   static ::GlobalNamespace::OVRHumanBodyBonesMappings_OVRUnityHumanoidSkeletonRetargeter_BodyTrackingBoneId const Remove;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7185 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7183 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1025,7 +1025,7 @@ public:
 
   static inline ::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_OVRHumanBodyBonesMappings* New_ctor();
 
-  /// @brief Method .ctor, addr 0x624fef4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6237160, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Collections::Generic::Dictionary_2<::GlobalNamespace::OVRSkeleton_BoneId, ::UnityEngine::HumanBodyBones>* getStaticF_BoneIdToHumanBodyBone();
@@ -1044,24 +1044,24 @@ public:
   static inline ::System::Collections::Generic::Dictionary_2<::GlobalNamespace::OVRSkeleton_BoneId, ::System::Tuple_2<::GlobalNamespace::OVRSkeleton_BoneId, ::GlobalNamespace::OVRSkeleton_BoneId>*>*
   getStaticF_FullBoneIdToJointPair();
 
-  /// @brief Method get_GetBoneIdToHumanBodyBone, addr 0x6252d58, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method get_GetBoneIdToHumanBodyBone, addr 0x6239fc4, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::Dictionary_2<::GlobalNamespace::OVRSkeleton_BoneId, ::UnityEngine::HumanBodyBones>* get_GetBoneIdToHumanBodyBone();
 
-  /// @brief Method get_GetBoneIdToJointPair, addr 0x6252e10, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method get_GetBoneIdToJointPair, addr 0x623a07c, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::Dictionary_2<::GlobalNamespace::OVRSkeleton_BoneId, ::System::Tuple_2<::GlobalNamespace::OVRSkeleton_BoneId, ::GlobalNamespace::OVRSkeleton_BoneId>*>*
   get_GetBoneIdToJointPair();
 
-  /// @brief Method get_GetBoneToBodySection, addr 0x6252ca0, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method get_GetBoneToBodySection, addr 0x6239f0c, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::Dictionary_2<::UnityEngine::HumanBodyBones, ::GlobalNamespace::OVRHumanBodyBonesMappings_OVRUnityHumanoidSkeletonRetargeter_BodySection>*
   get_GetBoneToBodySection();
 
-  /// @brief Method get_GetBoneToJointPair, addr 0x6252c44, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method get_GetBoneToJointPair, addr 0x6239eb0, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::Dictionary_2<::UnityEngine::HumanBodyBones, ::System::Tuple_2<::UnityEngine::HumanBodyBones, ::UnityEngine::HumanBodyBones>*>* get_GetBoneToJointPair();
 
-  /// @brief Method get_GetFullBodyBoneIdToHumanBodyBone, addr 0x6252cfc, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method get_GetFullBodyBoneIdToHumanBodyBone, addr 0x6239f68, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::Dictionary_2<::GlobalNamespace::OVRSkeleton_BoneId, ::UnityEngine::HumanBodyBones>* get_GetFullBodyBoneIdToHumanBodyBone();
 
-  /// @brief Method get_GetFullBodyBoneIdToJointPair, addr 0x6252db4, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method get_GetFullBodyBoneIdToJointPair, addr 0x623a020, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::Dictionary_2<::GlobalNamespace::OVRSkeleton_BoneId, ::System::Tuple_2<::GlobalNamespace::OVRSkeleton_BoneId, ::GlobalNamespace::OVRSkeleton_BoneId>*>*
   get_GetFullBodyBoneIdToJointPair();
 
@@ -1099,7 +1099,7 @@ public:
   OVRUnityHumanoidSkeletonRetargeter_OVRHumanBodyBonesMappings(OVRUnityHumanoidSkeletonRetargeter_OVRHumanBodyBonesMappings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7186 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7184 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -1200,10 +1200,10 @@ public:
 
   constexpr void __cordl_internal_set_ToPosition(::UnityEngine::Vector3 value);
 
-  /// @brief Method .ctor, addr 0x6258758, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x623f9c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x62575cc, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x623e838, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRSkeletonMetadata_OVRUnityHumanoidSkeletonRetargeter_BoneData* otherBoneData);
 
 protected:
@@ -1221,7 +1221,7 @@ public:
   OVRSkeletonMetadata_OVRUnityHumanoidSkeletonRetargeter_BoneData(OVRSkeletonMetadata_OVRUnityHumanoidSkeletonRetargeter_BoneData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7187 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7185 };
 
   /// @brief Field OriginalJoint, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Transform> ___OriginalJoint;
@@ -1293,40 +1293,40 @@ public:
   /// @brief Field _boneEnumValues, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__boneEnumValues, put = __cordl_internal_set__boneEnumValues)) ::ArrayW<::UnityEngine::HumanBodyBones> _boneEnumValues;
 
-  /// @brief Method AssembleSkeleton, addr 0x6257f88, size 0x7d0, virtual false, abstract: false, final false
+  /// @brief Method AssembleSkeleton, addr 0x623f1f4, size 0x7d0, virtual false, abstract: false, final false
   inline void AssembleSkeleton(::GlobalNamespace::OVRSkeleton* skeleton, bool useBindPose,
                                ::System::Collections::Generic::Dictionary_2<::GlobalNamespace::OVRSkeleton_BoneId, ::UnityEngine::HumanBodyBones>* customBoneIdToHumanBodyBone,
                                ::GlobalNamespace::OVRHumanBodyBonesMappingsInterface* bodyBonesMappingInterface, bool useFullBody);
 
-  /// @brief Method BuildBoneData, addr 0x6257634, size 0x7c0, virtual false, abstract: false, final false
+  /// @brief Method BuildBoneData, addr 0x623e8a0, size 0x7c0, virtual false, abstract: false, final false
   inline void BuildBoneData(::UnityEngine::Animator* animator, ::GlobalNamespace::OVRHumanBodyBonesMappingsInterface* bodyBonesMappingInterface);
 
-  /// @brief Method BuildBoneDataSkeleton, addr 0x6252b80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method BuildBoneDataSkeleton, addr 0x6239dec, size 0x8, virtual false, abstract: false, final false
   inline void BuildBoneDataSkeleton(::GlobalNamespace::OVRSkeleton* skeleton, bool useBindPose,
                                     ::System::Collections::Generic::Dictionary_2<::GlobalNamespace::OVRSkeleton_BoneId, ::UnityEngine::HumanBodyBones>* customBoneIdToHumanBodyBone,
                                     ::GlobalNamespace::OVRHumanBodyBonesMappingsInterface* bodyBonesMappingInterface);
 
-  /// @brief Method BuildBoneDataSkeletonFullBody, addr 0x6252b78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method BuildBoneDataSkeletonFullBody, addr 0x6239de4, size 0x8, virtual false, abstract: false, final false
   inline void BuildBoneDataSkeletonFullBody(::GlobalNamespace::OVRSkeleton* skeleton, bool useBindPose,
                                             ::System::Collections::Generic::Dictionary_2<::GlobalNamespace::OVRSkeleton_BoneId, ::UnityEngine::HumanBodyBones>* customBoneIdToHumanBodyBone,
                                             ::GlobalNamespace::OVRHumanBodyBonesMappingsInterface* bodyBonesMappingInterface);
 
-  /// @brief Method BuildCoordinateAxesForAllBones, addr 0x6250470, size 0x628, virtual false, abstract: false, final false
+  /// @brief Method BuildCoordinateAxesForAllBones, addr 0x62376dc, size 0x628, virtual false, abstract: false, final false
   inline void BuildCoordinateAxesForAllBones();
 
-  /// @brief Method CreateQuaternionForBoneData, addr 0x6258e70, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method CreateQuaternionForBoneData, addr 0x62400dc, size 0x1f4, virtual false, abstract: false, final false
   static inline ::UnityEngine::Quaternion CreateQuaternionForBoneData(::UnityEngine::Vector3 fromPosition, ::UnityEngine::Vector3 toPosition);
 
-  /// @brief Method CreateQuaternionForBoneDataWithRightVec, addr 0x6259064, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method CreateQuaternionForBoneDataWithRightVec, addr 0x62402d0, size 0x1e0, virtual false, abstract: false, final false
   static inline ::UnityEngine::Quaternion CreateQuaternionForBoneDataWithRightVec(::UnityEngine::Vector3 fromPosition, ::UnityEngine::Vector3 toPosition, ::UnityEngine::Vector3 rightVector);
 
-  /// @brief Method FindBoneWithBoneId, addr 0x625875c, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method FindBoneWithBoneId, addr 0x623f9c8, size 0x1b4, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRBone* FindBoneWithBoneId(::System::Collections::Generic::IList_1<::GlobalNamespace::OVRBone*>* bones, ::GlobalNamespace::OVRSkeleton_BoneId boneId);
 
-  /// @brief Method FindFirstChild, addr 0x6258910, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method FindFirstChild, addr 0x623fb7c, size 0x104, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Transform> FindFirstChild(::UnityEngine::Transform* startTransform, ::UnityEngine::Transform* currTransform);
 
-  /// @brief Method FixJointPairEndPositionHand, addr 0x6258a14, size 0x45c, virtual false, abstract: false, final false
+  /// @brief Method FixJointPairEndPositionHand, addr 0x623fc80, size 0x45c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 FixJointPairEndPositionHand(::UnityEngine::Vector3 jointPairEndPosition, ::UnityEngine::HumanBodyBones humanBodyBone);
 
   static inline ::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_OVRSkeletonMetadata* New_ctor(::UnityEngine::Animator* animator,
@@ -1359,24 +1359,24 @@ public:
 
   constexpr void __cordl_internal_set__boneEnumValues(::ArrayW<::UnityEngine::HumanBodyBones> value);
 
-  /// @brief Method .ctor, addr 0x62502f8, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6237564, size 0x178, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Animator* animator, ::GlobalNamespace::OVRHumanBodyBonesMappingsInterface* bodyBonesMappingInterface);
 
-  /// @brief Method .ctor, addr 0x6257264, size 0x368, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x623e4d0, size 0x368, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_OVRSkeletonMetadata* otherSkeletonMetaData);
 
-  /// @brief Method .ctor, addr 0x6257df4, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x623f060, size 0x194, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRSkeleton* skeleton, bool useBindPose,
                     ::System::Collections::Generic::Dictionary_2<::GlobalNamespace::OVRSkeleton_BoneId, ::UnityEngine::HumanBodyBones>* customBoneIdToHumanBodyBone,
                     ::GlobalNamespace::OVRHumanBodyBonesMappingsInterface* bodyBonesMappingInterface);
 
-  /// @brief Method .ctor, addr 0x62529e0, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6239c4c, size 0x198, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRSkeleton* skeleton, bool useBindPose,
                     ::System::Collections::Generic::Dictionary_2<::GlobalNamespace::OVRSkeleton_BoneId, ::UnityEngine::HumanBodyBones>* customBoneIdToHumanBodyBone, bool useFullBody,
                     ::GlobalNamespace::OVRHumanBodyBonesMappingsInterface* bodyBonesMappingInterface);
 
   /// [CompilerGenerated]
-  /// @brief Method get_BodyToBoneData, addr 0x625725c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BodyToBoneData, addr 0x623e4c8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::UnityEngine::HumanBodyBones, ::GlobalNamespace::OVRSkeletonMetadata_OVRUnityHumanoidSkeletonRetargeter_BoneData*>* get_BodyToBoneData();
 
 protected:
@@ -1394,7 +1394,7 @@ public:
   OVRUnityHumanoidSkeletonRetargeter_OVRSkeletonMetadata(OVRUnityHumanoidSkeletonRetargeter_OVRSkeletonMetadata const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7188 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7186 };
 
   /// [CompilerGenerated]
   /// @brief Field <BodyToBoneData>k__BackingField, offset: 0x10, size: 0x8, def value: None
@@ -1456,7 +1456,7 @@ public:
 
   static inline ::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_JointAdjustment* New_ctor();
 
-  /// @brief Method PrecomputeRotationTweaks, addr 0x6250af8, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method PrecomputeRotationTweaks, addr 0x6237d64, size 0x16c, virtual false, abstract: false, final false
   inline void PrecomputeRotationTweaks();
 
   constexpr ::GlobalNamespace::OVRHumanBodyBonesMappings_OVRUnityHumanoidSkeletonRetargeter_BodyTrackingBoneId const& __cordl_internal_get_BoneIdOverrideValue() const;
@@ -1513,15 +1513,15 @@ public:
 
   constexpr void __cordl_internal_set__PrecomputedRotationTweaks_k__BackingField(::UnityEngine::Quaternion value);
 
-  /// @brief Method .ctor, addr 0x624fe50, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62370bc, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_PrecomputedRotationTweaks, addr 0x6259244, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_PrecomputedRotationTweaks, addr 0x62404b0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion get_PrecomputedRotationTweaks();
 
   /// [CompilerGenerated]
-  /// @brief Method set_PrecomputedRotationTweaks, addr 0x6259250, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_PrecomputedRotationTweaks, addr 0x62404bc, size 0xc, virtual false, abstract: false, final false
   inline void set_PrecomputedRotationTweaks(::UnityEngine::Quaternion value);
 
 protected:
@@ -1539,7 +1539,7 @@ public:
   OVRUnityHumanoidSkeletonRetargeter_JointAdjustment(OVRUnityHumanoidSkeletonRetargeter_JointAdjustment const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7189 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7187 };
 
   /// @brief Field Joint, offset: 0x10, size: 0x4, def value: None
   ::UnityEngine::HumanBodyBones ___Joint;
@@ -1636,7 +1636,7 @@ public:
   static ::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_UpdateType const UpdateOnly;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7190 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7188 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1759,67 +1759,67 @@ public:
   /// @brief Field _updateType, offset 0x130, size 0x4
   __declspec(property(get = __cordl_internal_get__updateType, put = __cordl_internal_set__updateType)) ::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_UpdateType _updateType;
 
-  /// @brief Method AdjustCustomBoneIdToHumanBodyBoneMapping, addr 0x62514e4, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method AdjustCustomBoneIdToHumanBodyBoneMapping, addr 0x6238750, size 0x114, virtual false, abstract: false, final false
   inline void AdjustCustomBoneIdToHumanBodyBoneMapping();
 
-  /// @brief Method AlignHierarchies, addr 0x62510ec, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method AlignHierarchies, addr 0x6238358, size 0xe0, virtual false, abstract: false, final false
   inline void AlignHierarchies(::UnityEngine::Transform* transformToAlign, ::UnityEngine::Transform* referenceTransform);
 
-  /// @brief Method AlignTargetWithSource, addr 0x625189c, size 0x814, virtual false, abstract: false, final false
+  /// @brief Method AlignTargetWithSource, addr 0x6238b08, size 0x814, virtual false, abstract: false, final false
   inline void AlignTargetWithSource();
 
-  /// @brief Method ComputeOffsetsUsingSkeletonComponent, addr 0x62521e4, size 0x7fc, virtual false, abstract: false, final false
+  /// @brief Method ComputeOffsetsUsingSkeletonComponent, addr 0x6239450, size 0x7fc, virtual false, abstract: false, final false
   inline void ComputeOffsetsUsingSkeletonComponent();
 
-  /// @brief Method CopyBoneIdToHumanBodyBoneMapping, addr 0x62511cc, size 0x318, virtual false, abstract: false, final false
+  /// @brief Method CopyBoneIdToHumanBodyBoneMapping, addr 0x6238438, size 0x318, virtual false, abstract: false, final false
   inline void CopyBoneIdToHumanBodyBoneMapping();
 
-  /// @brief Method CreateCustomBoneIdToHumanBodyBoneMapping, addr 0x6250120, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method CreateCustomBoneIdToHumanBodyBoneMapping, addr 0x623738c, size 0x18, virtual false, abstract: false, final false
   inline void CreateCustomBoneIdToHumanBodyBoneMapping();
 
-  /// @brief Method CreateDuplicateTransformHierarchy, addr 0x6250c68, size 0x3dc, virtual false, abstract: false, final false
+  /// @brief Method CreateDuplicateTransformHierarchy, addr 0x6237ed4, size 0x3dc, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> CreateDuplicateTransformHierarchy(::UnityEngine::Transform* transformFromOriginalHierarchy);
 
-  /// @brief Method FindAdjustment, addr 0x6252bf0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method FindAdjustment, addr 0x6239e5c, size 0x54, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_JointAdjustment* FindAdjustment(::UnityEngine::HumanBodyBones boneId);
 
-  /// @brief Method FindHumanBodyBoneFromTransform, addr 0x6251044, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method FindHumanBodyBoneFromTransform, addr 0x62382b0, size 0xa8, virtual false, abstract: false, final false
   inline ::UnityEngine::HumanBodyBones FindHumanBodyBoneFromTransform(::UnityEngine::Transform* candidateTransform);
 
-  /// @brief Method IsBodySectionInArray, addr 0x6252b88, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method IsBodySectionInArray, addr 0x6239df4, size 0x68, virtual false, abstract: false, final false
   static inline bool IsBodySectionInArray(::GlobalNamespace::OVRHumanBodyBonesMappings_OVRUnityHumanoidSkeletonRetargeter_BodySection bodySectionToCheck,
                                           ::ArrayW<::GlobalNamespace::OVRHumanBodyBonesMappings_OVRUnityHumanoidSkeletonRetargeter_BodySection> sectionArrayToCheck);
 
   static inline ::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter* New_ctor();
 
-  /// @brief Method OffsetComputationNeededThisFrame, addr 0x62520b0, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method OffsetComputationNeededThisFrame, addr 0x623931c, size 0x134, virtual false, abstract: false, final false
   inline bool OffsetComputationNeededThisFrame();
 
-  /// @brief Method OnValidate, addr 0x6250c64, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x6237ed0, size 0x4, virtual true, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method PrecomputeAllRotationTweaks, addr 0x6250a98, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method PrecomputeAllRotationTweaks, addr 0x6237d04, size 0x60, virtual false, abstract: false, final false
   inline void PrecomputeAllRotationTweaks();
 
-  /// @brief Method RecomputeSkeletalOffsetsIfNecessary, addr 0x6251878, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method RecomputeSkeletalOffsetsIfNecessary, addr 0x6238ae4, size 0x24, virtual false, abstract: false, final false
   inline void RecomputeSkeletalOffsetsIfNecessary();
 
-  /// @brief Method RemoveMappingCorrespondingToHumanBodyBone, addr 0x62515f8, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method RemoveMappingCorrespondingToHumanBodyBone, addr 0x6238864, size 0x19c, virtual false, abstract: false, final false
   inline void RemoveMappingCorrespondingToHumanBodyBone(::UnityEngine::HumanBodyBones boneId);
 
-  /// @brief Method ShouldRunUpdateThisFrame, addr 0x625181c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ShouldRunUpdateThisFrame, addr 0x6238a88, size 0x5c, virtual false, abstract: false, final false
   inline bool ShouldRunUpdateThisFrame();
 
-  /// @brief Method Start, addr 0x624ff30, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method Start, addr 0x623719c, size 0x10c, virtual true, abstract: false, final false
   inline void Start();
 
-  /// @brief Method StoreTTargetPoseRotations, addr 0x6250138, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method StoreTTargetPoseRotations, addr 0x62373a4, size 0x1c0, virtual false, abstract: false, final false
   inline void StoreTTargetPoseRotations();
 
-  /// @brief Method Update, addr 0x6251794, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x6238a00, size 0x88, virtual true, abstract: false, final false
   inline void Update();
 
-  /// @brief Method ValidateGameObjectForUnityHumanoidRetargeting, addr 0x625003c, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method ValidateGameObjectForUnityHumanoidRetargeting, addr 0x62372a8, size 0xe4, virtual false, abstract: false, final false
   static inline void ValidateGameObjectForUnityHumanoidRetargeting(::UnityEngine::GameObject* go);
 
   constexpr ::ArrayW<::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_JointAdjustment*> const& __cordl_internal_get__adjustments() const;
@@ -1918,46 +1918,46 @@ public:
 
   constexpr void __cordl_internal_set__updateType(::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_UpdateType value);
 
-  /// @brief Method .ctor, addr 0x624fac8, size 0x388, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6236d34, size 0x388, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Adjustments, addr 0x624fef8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Adjustments, addr 0x6237164, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_JointAdjustment*> get_Adjustments();
 
-  /// @brief Method get_AnimatorTargetSkeleton, addr 0x624fab0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AnimatorTargetSkeleton, addr 0x6236d1c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Animator> get_AnimatorTargetSkeleton();
 
-  /// @brief Method get_BodyBoneMappingsInterface, addr 0x624ff20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BodyBoneMappingsInterface, addr 0x623718c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRHumanBodyBonesMappingsInterface* get_BodyBoneMappingsInterface();
 
-  /// @brief Method get_BodySectionToPosition, addr 0x624ff18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BodySectionToPosition, addr 0x6237184, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::OVRHumanBodyBonesMappings_OVRUnityHumanoidSkeletonRetargeter_BodySection> get_BodySectionToPosition();
 
-  /// @brief Method get_BodySectionsToAlign, addr 0x624ff08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BodySectionsToAlign, addr 0x6237174, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::OVRHumanBodyBonesMappings_OVRUnityHumanoidSkeletonRetargeter_BodySection> get_BodySectionsToAlign();
 
-  /// @brief Method get_CustomBoneIdToHumanBodyBone, addr 0x624fab8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CustomBoneIdToHumanBodyBone, addr 0x6236d24, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::GlobalNamespace::OVRSkeleton_BoneId, ::UnityEngine::HumanBodyBones>* get_CustomBoneIdToHumanBodyBone();
 
-  /// @brief Method get_FullBodySectionToPosition, addr 0x624ff10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FullBodySectionToPosition, addr 0x623717c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::OVRHumanBodyBonesMappings_OVRUnityHumanoidSkeletonRetargeter_BodySection> get_FullBodySectionToPosition();
 
-  /// @brief Method get_FullBodySectionsToAlign, addr 0x624ff00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FullBodySectionsToAlign, addr 0x623716c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::OVRHumanBodyBonesMappings_OVRUnityHumanoidSkeletonRetargeter_BodySection> get_FullBodySectionsToAlign();
 
-  /// @brief Method get_SourceSkeletonData, addr 0x624fa98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SourceSkeletonData, addr 0x6236d04, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_OVRSkeletonMetadata* get_SourceSkeletonData();
 
-  /// @brief Method get_SourceSkeletonTPoseData, addr 0x624faa0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SourceSkeletonTPoseData, addr 0x6236d0c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_OVRSkeletonMetadata* get_SourceSkeletonTPoseData();
 
-  /// @brief Method get_TargetSkeletonData, addr 0x624faa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TargetSkeletonData, addr 0x6236d14, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_OVRSkeletonMetadata* get_TargetSkeletonData();
 
-  /// @brief Method get_TargetTPoseRotations, addr 0x624fac0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TargetTPoseRotations, addr 0x6236d2c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::UnityEngine::HumanBodyBones, ::UnityEngine::Quaternion>* get_TargetTPoseRotations();
 
-  /// @brief Method set_BodyBoneMappingsInterface, addr 0x624ff28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BodyBoneMappingsInterface, addr 0x6237194, size 0x8, virtual false, abstract: false, final false
   inline void set_BodyBoneMappingsInterface(::GlobalNamespace::OVRHumanBodyBonesMappingsInterface* value);
 
 protected:
@@ -1975,7 +1975,7 @@ public:
   OVRUnityHumanoidSkeletonRetargeter(OVRUnityHumanoidSkeletonRetargeter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7191 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7189 };
 
   /// @brief Field _sourceSkeletonData, offset: 0xc0, size: 0x8, def value: None
   ::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_OVRSkeletonMetadata* ____sourceSkeletonData;

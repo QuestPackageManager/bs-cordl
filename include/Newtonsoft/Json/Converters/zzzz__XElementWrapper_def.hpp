@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Converters/XElementWrapper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Converters/zzzz__XContainerWrapper_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XElementWrapper)
 namespace Newtonsoft::Json::Converters {
 class IXmlElement;
@@ -58,18 +58,18 @@ public:
   /// @brief Convert operator to "::Newtonsoft::Json::Converters::IXmlNode"
   constexpr operator ::Newtonsoft::Json::Converters::IXmlNode*() noexcept;
 
-  /// @brief Method AppendChild, addr 0x61f9144, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method AppendChild, addr 0x61e03b0, size 0x28, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Converters::IXmlNode* AppendChild(::Newtonsoft::Json::Converters::IXmlNode* newChild);
 
-  /// @brief Method GetPrefixOfNamespace, addr 0x61f90f4, size 0x50, virtual true, abstract: false, final true
+  /// @brief Method GetPrefixOfNamespace, addr 0x61e0360, size 0x50, virtual true, abstract: false, final true
   inline ::StringW GetPrefixOfNamespace(::StringW namespaceUri);
 
-  /// @brief Method HasImplicitNamespaceAttribute, addr 0x61f8c7c, size 0x478, virtual false, abstract: false, final false
+  /// @brief Method HasImplicitNamespaceAttribute, addr 0x61dfee8, size 0x478, virtual false, abstract: false, final false
   inline bool HasImplicitNamespaceAttribute(::StringW namespaceUri);
 
   static inline ::Newtonsoft::Json::Converters::XElementWrapper* New_ctor(::System::Xml::Linq::XElement* element);
 
-  /// @brief Method SetAttributeNode, addr 0x61f86b0, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method SetAttributeNode, addr 0x61df91c, size 0xb0, virtual true, abstract: false, final true
   inline void SetAttributeNode(::Newtonsoft::Json::Converters::IXmlNode* attribute);
 
   constexpr ::System::Collections::Generic::List_1<::Newtonsoft::Json::Converters::IXmlNode*>* const& __cordl_internal_get__attributes() const;
@@ -78,28 +78,28 @@ public:
 
   constexpr void __cordl_internal_set__attributes(::System::Collections::Generic::List_1<::Newtonsoft::Json::Converters::IXmlNode*>* value);
 
-  /// @brief Method .ctor, addr 0x61f77f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61dea5c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Linq::XElement* element);
 
-  /// @brief Method get_Attributes, addr 0x61f8760, size 0x51c, virtual true, abstract: false, final false
+  /// @brief Method get_Attributes, addr 0x61df9cc, size 0x51c, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::Newtonsoft::Json::Converters::IXmlNode*>* get_Attributes();
 
-  /// @brief Method get_Element, addr 0x61f8634, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_Element, addr 0x61df8a0, size 0x7c, virtual false, abstract: false, final false
   inline ::System::Xml::Linq::XElement* get_Element();
 
-  /// @brief Method get_IsEmpty, addr 0x61f9210, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method get_IsEmpty, addr 0x61e047c, size 0x24, virtual true, abstract: false, final true
   inline bool get_IsEmpty();
 
   /// [NullableContext(2)]
-  /// @brief Method get_LocalName, addr 0x61f91c0, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_LocalName, addr 0x61e042c, size 0x24, virtual true, abstract: false, final false
   inline ::StringW get_LocalName();
 
   /// [NullableContext(2)]
-  /// @brief Method get_NamespaceUri, addr 0x61f91e4, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method get_NamespaceUri, addr 0x61e0450, size 0x2c, virtual true, abstract: false, final false
   inline ::StringW get_NamespaceUri();
 
   /// [NullableContext(2)]
-  /// @brief Method get_Value, addr 0x61f916c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_Value, addr 0x61e03d8, size 0x1c, virtual true, abstract: false, final false
   inline ::StringW get_Value();
 
   /// @brief Convert to "::Newtonsoft::Json::Converters::IXmlElement"
@@ -109,7 +109,7 @@ public:
   constexpr ::Newtonsoft::Json::Converters::IXmlNode* i___Newtonsoft__Json__Converters__IXmlNode() noexcept;
 
   /// [NullableContext(2)]
-  /// @brief Method set_Value, addr 0x61f9188, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method set_Value, addr 0x61e03f4, size 0x38, virtual true, abstract: false, final false
   inline void set_Value(::StringW value);
 
 protected:
@@ -127,7 +127,7 @@ public:
   XElementWrapper(XElementWrapper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13934 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13932 };
 
   /// [Nullable(new[] { 2, 1 })]
   /// @brief Field _attributes, offset: 0x20, size: 0x8, def value: None

@@ -18,7 +18,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::WorldSpaceInput_PickResult::*)(::UnityEngine::Ray)>(
     &::UnityEngine::UIElements::WorldSpaceInput_PickResult::ComputeCollisionData)> {
   constexpr static std::size_t size = 0x204;
-  constexpr static std::size_t addrs = 0x728a70c;
+  constexpr static std::size_t addrs = 0x7271990;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -62,7 +62,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::VisualElement* (*)(::UnityEngine::UIElements::UIDocument*, ::UnityEngine::Ray, ::by_ref<float_t>)>(
     &::UnityEngine::UIElements::WorldSpaceInput::Pick3D)> {
   constexpr static std::size_t size = 0x1ac;
-  constexpr static std::size_t addrs = 0x7280ce8;
+  constexpr static std::size_t addrs = 0x7267f6c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -79,7 +79,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements
                                                                                                      ::System::Collections::Generic::List_1<::UnityEngine::UIElements::VisualElement*>*)>(
     &::UnityEngine::UIElements::WorldSpaceInput::Pick3D)> {
   constexpr static std::size_t size = 0x158;
-  constexpr static std::size_t addrs = 0x728a400;
+  constexpr static std::size_t addrs = 0x7271684;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -98,7 +98,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements
                                                                                                      ::System::Collections::Generic::List_1<::UnityEngine::UIElements::VisualElement*>*)>(
     &::UnityEngine::UIElements::WorldSpaceInput::Pick3D)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x728a558;
+  constexpr static std::size_t addrs = 0x72717dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -116,7 +116,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::WorldSpaceInput_PickResult (*)(::UnityEngine::Ray, float_t, int32_t)>(
     &::UnityEngine::UIElements::WorldSpaceInput::PickDocument3D)> {
   constexpr static std::size_t size = 0x73c;
-  constexpr static std::size_t addrs = 0x7280244;
+  constexpr static std::size_t addrs = 0x72674c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -132,7 +132,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements
                                                                                                      ::System::Collections::Generic::List_1<::UnityEngine::UIElements::VisualElement*>*)>(
     &::UnityEngine::UIElements::WorldSpaceInput::Pick_Internal)> {
   constexpr static std::size_t size = 0x8c;
-  constexpr static std::size_t addrs = 0x728a374;
+  constexpr static std::size_t addrs = 0x72715f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -151,7 +151,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements
                                                                                                      ::System::Collections::Generic::List_1<::UnityEngine::UIElements::VisualElement*>*)>(
     &::UnityEngine::UIElements::WorldSpaceInput::PerformPick)> {
   constexpr static std::size_t size = 0x58;
-  constexpr static std::size_t addrs = 0x728a5c0;
+  constexpr static std::size_t addrs = 0x7271844;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -170,7 +170,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements
                                                                                                      ::System::Collections::Generic::List_1<::UnityEngine::UIElements::VisualElement*>*)>(
     &::UnityEngine::UIElements::WorldSpaceInput::PerformPick2D)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x728a910;
+  constexpr static std::size_t addrs = 0x7271b94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -189,7 +189,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements
                                                                                                      ::System::Collections::Generic::List_1<::UnityEngine::UIElements::VisualElement*>*)>(
     &::UnityEngine::UIElements::WorldSpaceInput::PerformPick3D)> {
   constexpr static std::size_t size = 0x304;
-  constexpr static std::size_t addrs = 0x728a96c;
+  constexpr static std::size_t addrs = 0x7271bf0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -208,7 +208,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements
                                                                                                      ::System::Collections::Generic::List_1<::UnityEngine::UIElements::VisualElement*>*)>(
     &::UnityEngine::UIElements::WorldSpaceInput::PerformPick2D_LocalPoint)> {
   constexpr static std::size_t size = 0x318;
-  constexpr static std::size_t addrs = 0x728ac70;
+  constexpr static std::size_t addrs = 0x7271ef4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -225,7 +225,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Bounds (*)(::UnityEngine::UIElements::VisualElement*)>(&::UnityEngine::UIElements::WorldSpaceInput::GetPicking3DWorldBounds)> {
   constexpr static std::size_t size = 0xf8;
-  constexpr static std::size_t addrs = 0x7289240;
+  constexpr static std::size_t addrs = 0x72704c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::WorldSpaceInput*>(),
@@ -238,7 +238,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Bounds (*)(::UnityEngine::UIElements::VisualElement*)>(&::UnityEngine::UIElements::WorldSpaceInput::GetPicking3DLocalBounds)> {
   constexpr static std::size_t size = 0xf4;
-  constexpr static std::size_t addrs = 0x728a618;
+  constexpr static std::size_t addrs = 0x727189c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::WorldSpaceInput*>(),

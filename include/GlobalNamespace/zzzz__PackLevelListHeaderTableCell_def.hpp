@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PackLevelListHeaderTableCell.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__TableCell_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PackLevelListHeaderTableCell)
 namespace HMUI {
 struct SelectableCell_TransitionType;
@@ -47,15 +47,15 @@ public:
 
   __declspec(property(get = get_text, put = set_text)) ::StringW text;
 
-  /// @brief Method HighlightDidChange, addr 0x5d77ba4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method HighlightDidChange, addr 0x5d5f468, size 0x4, virtual true, abstract: false, final false
   inline void HighlightDidChange(::HMUI::SelectableCell_TransitionType transitionType);
 
   static inline ::GlobalNamespace::PackLevelListHeaderTableCell* New_ctor();
 
-  /// @brief Method RefreshVisuals, addr 0x5d77b1c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method RefreshVisuals, addr 0x5d5f3e0, size 0x88, virtual false, abstract: false, final false
   inline void RefreshVisuals();
 
-  /// @brief Method SelectionDidChange, addr 0x5d77b18, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SelectionDidChange, addr 0x5d5f3dc, size 0x4, virtual true, abstract: false, final false
   inline void SelectionDidChange(::HMUI::SelectableCell_TransitionType transitionType);
 
   constexpr ::UnityW<::UnityEngine::UI::Image> const& __cordl_internal_get__arrowImage() const;
@@ -88,13 +88,13 @@ public:
 
   constexpr void __cordl_internal_set__text(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5d77ba8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d5f46c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_text, addr 0x5d77af8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x5d5f3bc, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
-  /// @brief Method set_text, addr 0x5d77ad8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x5d5f39c, size 0x20, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
 protected:

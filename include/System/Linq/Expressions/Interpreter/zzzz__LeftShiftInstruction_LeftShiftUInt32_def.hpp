@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/LeftShiftInstruction_LeftShiftUInt32.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__LeftShiftInstruction_def.hpp"
@@ -25,10 +25,10 @@ public:
   // Declarations
   static inline ::GlobalNamespace::LeftShiftInstruction_LeftShiftUInt32* New_ctor();
 
-  /// @brief Method Run, addr 0x63f8e10, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method Run, addr 0x63e0088, size 0xbc, virtual true, abstract: false, final false
   inline int32_t Run(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
-  /// @brief Method .ctor, addr 0x63f8a10, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63dfc88, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -46,7 +46,7 @@ public:
   LeftShiftInstruction_LeftShiftUInt32(LeftShiftInstruction_LeftShiftUInt32 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16967 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16965 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

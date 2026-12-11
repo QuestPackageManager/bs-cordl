@@ -12,7 +12,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::*)()>(&::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::Clear)> {
   constexpr static std::size_t size = 0xa4;
-  constexpr static std::size_t addrs = 0x3503134;
+  constexpr static std::size_t addrs = 0x34f693c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache*>(), { "Clear", {}, {} })));
@@ -26,7 +26,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analyt
     ::StringW, ::StringW, ::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentType*, ::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentEventSettingsField*)>(
     &::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::AddSegment)> {
   constexpr static std::size_t size = 0xf4;
-  constexpr static std::size_t addrs = 0x350213c;
+  constexpr static std::size_t addrs = 0x34f5944;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::*)(::StringW, ::by_ref<::StringW>)>(
     &::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::TryGetSegmentId)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x350206c;
+  constexpr static std::size_t addrs = 0x34f5874;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache*>(),
@@ -58,7 +58,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::*)(::StringW)>(
     &::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::IsSegmentFinished)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x35020d8;
+  constexpr static std::size_t addrs = 0x34f58e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -72,7 +72,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::BeatSaber::Analytics::Gameplay::SegmentState* (::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::*)(::StringW)>(
     &::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::GetSegmentState)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x35023f8;
+  constexpr static std::size_t addrs = 0x34f5c00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -86,7 +86,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::*)(::StringW, int32_t)>(
     &::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::UpdateSeqNum)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x3502d70;
+  constexpr static std::size_t addrs = 0x34f6578;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache*>(),
@@ -100,7 +100,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::*)(
     ::StringW, ::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentEventSettingsField*)>(&::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::UpdateSettings)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x3501cbc;
+  constexpr static std::size_t addrs = 0x34f54c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -116,7 +116,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::*)(::StringW)>(
     &::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::RemoveSegment)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x3502de4;
+  constexpr static std::size_t addrs = 0x34f65ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -130,7 +130,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::*)(::StringW)>(
     &::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::MarkSegmentAsFinished)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x3502ea4;
+  constexpr static std::size_t addrs = 0x34f66ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -143,7 +143,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::*)()>(&::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache::_ctor)> {
   constexpr static std::size_t size = 0x14c;
-  constexpr static std::size_t addrs = 0x3502fe0;
+  constexpr static std::size_t addrs = 0x34f67e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache*>(), { ".ctor", {}, {} })));

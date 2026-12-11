@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Generators/BaseKdfBytesGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BaseKdfBytesGenerator)
 namespace Org::BouncyCastle::Crypto {
@@ -47,10 +47,10 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IDerivationFunction"
   constexpr operator ::Org::BouncyCastle::Crypto::IDerivationFunction*() noexcept;
 
-  /// @brief Method GenerateBytes, addr 0x3683cb0, size 0x52c, virtual true, abstract: false, final false
+  /// @brief Method GenerateBytes, addr 0x366e4c8, size 0x52c, virtual true, abstract: false, final false
   inline int32_t GenerateBytes(::ArrayW<uint8_t> output, int32_t outOff, int32_t length);
 
-  /// @brief Method Init, addr 0x3683b90, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x366e3a8, size 0x118, virtual true, abstract: false, final false
   inline void Init(::Org::BouncyCastle::Crypto::IDerivationParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Generators::BaseKdfBytesGenerator* New_ctor(int32_t counterStart, ::Org::BouncyCastle::Crypto::IDigest* digest);
@@ -79,10 +79,10 @@ public:
 
   constexpr void __cordl_internal_set_shared(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x3683b84, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x366e39c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t counterStart, ::Org::BouncyCastle::Crypto::IDigest* digest);
 
-  /// @brief Method get_Digest, addr 0x3683ca8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Digest, addr 0x366e4c0, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::IDigest* get_Digest();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IDerivationFunction"

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/KeyedHashAlgorithm.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__HashAlgorithm_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(KeyedHashAlgorithm)
 // Forward declare root types
@@ -27,7 +27,7 @@ public:
   /// @brief Field KeyValue, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_KeyValue, put = __cordl_internal_set_KeyValue)) ::ArrayW<uint8_t> KeyValue;
 
-  /// @brief Method Dispose, addr 0x5f504cc, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x5f37738, size 0x38, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
   static inline ::System::Security::Cryptography::KeyedHashAlgorithm* New_ctor();
@@ -38,13 +38,13 @@ public:
 
   constexpr void __cordl_internal_set_KeyValue(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x5f50510, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f3777c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Key, addr 0x5f50b44, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method get_Key, addr 0x5f37db0, size 0x78, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Key();
 
-  /// @brief Method set_Key, addr 0x5f50bbc, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method set_Key, addr 0x5f37e28, size 0xec, virtual true, abstract: false, final false
   inline void set_Key(::ArrayW<uint8_t> value);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BoxCuttableBySaber.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__CuttableBySaber_def.hpp"
@@ -49,18 +49,18 @@ public:
 
   __declspec(property(get = get_radius)) float_t radius;
 
-  /// @brief Method Awake, addr 0x5e47588, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e2e6f8, size 0x34, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method Cut, addr 0x5e475bc, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method Cut, addr 0x5e2e72c, size 0x34, virtual true, abstract: false, final false
   inline void Cut(::GlobalNamespace::Saber* saber, ::UnityEngine::Vector3 cutPoint, ::UnityEngine::Quaternion orientation, ::UnityEngine::Vector3 cutDirVec);
 
   static inline ::GlobalNamespace::BoxCuttableBySaber* New_ctor();
 
-  /// @brief Method RefreshRadius, addr 0x5e474e0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method RefreshRadius, addr 0x5e2e650, size 0x60, virtual false, abstract: false, final false
   inline void RefreshRadius();
 
-  /// @brief Method SetColliderCenterAndSize, addr 0x5e4761c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method SetColliderCenterAndSize, addr 0x5e2e78c, size 0x58, virtual false, abstract: false, final false
   inline void SetColliderCenterAndSize(::UnityEngine::Vector3 center, ::UnityEngine::Vector3 size);
 
   constexpr bool const& __cordl_internal_get__canBeCut() const;
@@ -81,28 +81,28 @@ public:
 
   constexpr void __cordl_internal_set__radius(float_t value);
 
-  /// @brief Method .ctor, addr 0x5e47674, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2e7e4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_canBeCut, addr 0x5e474b0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_canBeCut, addr 0x5e2e620, size 0x8, virtual true, abstract: false, final false
   inline bool get_canBeCut();
 
-  /// @brief Method get_colliderCenter, addr 0x5e47570, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_colliderCenter, addr 0x5e2e6e0, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_colliderCenter();
 
-  /// @brief Method get_colliderSize, addr 0x5e47540, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_colliderSize, addr 0x5e2e6b0, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_colliderSize();
 
-  /// @brief Method get_radius, addr 0x5e47470, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_radius, addr 0x5e2e5e0, size 0x8, virtual true, abstract: false, final false
   inline float_t get_radius();
 
-  /// @brief Method set_canBeCut, addr 0x5e47478, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method set_canBeCut, addr 0x5e2e5e8, size 0x38, virtual true, abstract: false, final false
   inline void set_canBeCut(bool value);
 
-  /// @brief Method set_colliderCenter, addr 0x5e47558, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_colliderCenter, addr 0x5e2e6c8, size 0x18, virtual false, abstract: false, final false
   inline void set_colliderCenter(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_colliderSize, addr 0x5e474b8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method set_colliderSize, addr 0x5e2e628, size 0x28, virtual false, abstract: false, final false
   inline void set_colliderSize(::UnityEngine::Vector3 value);
 
 protected:

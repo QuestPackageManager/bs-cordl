@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Sockets/SafeSocketHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Microsoft/Win32/SafeHandles/zzzz__SafeHandleMinusOneIsInvalid_def.hpp"
@@ -53,13 +53,13 @@ public:
 
   static inline ::System::Net::Sockets::SafeSocketHandle* New_ctor(::System::IntPtr preexistingHandle, bool ownsHandle);
 
-  /// @brief Method RegisterForBlockingSyscall, addr 0x67d1eec, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method RegisterForBlockingSyscall, addr 0x67b9164, size 0x168, virtual false, abstract: false, final false
   inline void RegisterForBlockingSyscall();
 
-  /// @brief Method ReleaseHandle, addr 0x67d19e0, size 0x50c, virtual true, abstract: false, final false
+  /// @brief Method ReleaseHandle, addr 0x67b8c58, size 0x50c, virtual true, abstract: false, final false
   inline bool ReleaseHandle();
 
-  /// @brief Method UnRegisterForBlockingSyscall, addr 0x67d2054, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method UnRegisterForBlockingSyscall, addr 0x67b92cc, size 0x210, virtual false, abstract: false, final false
   inline void UnRegisterForBlockingSyscall();
 
   constexpr ::System::Collections::Generic::List_1<::System::Threading::Thread*>* const& __cordl_internal_get_blocking_threads() const;
@@ -80,10 +80,10 @@ public:
 
   constexpr void __cordl_internal_set_threads_stacktraces(::System::Collections::Generic::Dictionary_2<::System::Threading::Thread*, ::System::Diagnostics::StackTrace*>* value);
 
-  /// @brief Method .ctor, addr 0x67d1988, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67b8c00, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x67d1890, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67b8b08, size 0xf8, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr preexistingHandle, bool ownsHandle);
 
   static inline bool getStaticF_THROW_ON_ABORT_RETRIES();
@@ -111,7 +111,7 @@ public:
   static constexpr int32_t SOCKET_CLOSED{ static_cast<int32_t>(0x2714) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12724 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12722 };
 
   /// @brief Field blocking_threads, offset: 0x20, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::System::Threading::Thread*>* ___blocking_threads;

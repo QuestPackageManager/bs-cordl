@@ -16,7 +16,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::TextCore::TextSpan::*)()>(&::UnityEngine::TextCore::TextSpan::ToString)> {
   constexpr static std::size_t size = 0x514;
-  constexpr static std::size_t addrs = 0x705fb5c;
+  constexpr static std::size_t addrs = 0x7046de0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

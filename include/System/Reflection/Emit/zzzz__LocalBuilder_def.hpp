@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/Emit/LocalBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Reflection/zzzz__LocalVariableInfo_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(LocalBuilder)
 namespace System::Reflection::Emit {

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/IO/DigestStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__Stream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DigestStream)
 namespace Org::BouncyCastle::Crypto {
@@ -49,37 +49,37 @@ public:
   /// @brief Field stream, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_stream, put = __cordl_internal_set_stream)) ::System::IO::Stream* stream;
 
-  /// @brief Method Close, addr 0x36966e4, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x3680efc, size 0x7c, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method Flush, addr 0x3696760, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x3680f78, size 0x20, virtual true, abstract: false, final false
   inline void Flush();
 
   static inline ::Org::BouncyCastle::Crypto::IO::DigestStream* New_ctor(::System::IO::Stream* stream, ::Org::BouncyCastle::Crypto::IDigest* readDigest,
                                                                         ::Org::BouncyCastle::Crypto::IDigest* writeDigest);
 
-  /// @brief Method Read, addr 0x3696288, size 0x108, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x3680aa0, size 0x108, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ReadByte, addr 0x3696390, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method ReadByte, addr 0x3680ba8, size 0xd4, virtual true, abstract: false, final false
   inline int32_t ReadByte();
 
-  /// @brief Method ReadDigest, addr 0x3696278, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ReadDigest, addr 0x3680a90, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::IDigest* ReadDigest();
 
-  /// @brief Method Seek, addr 0x3696780, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Seek, addr 0x3680f98, size 0x20, virtual true, abstract: false, final false
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin origin);
 
-  /// @brief Method SetLength, addr 0x36967a0, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method SetLength, addr 0x3680fb8, size 0x20, virtual true, abstract: false, final false
   inline void SetLength(int64_t length);
 
-  /// @brief Method Write, addr 0x3696464, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x3680c7c, size 0xfc, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method WriteByte, addr 0x3696560, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x3680d78, size 0xd4, virtual true, abstract: false, final false
   inline void WriteByte(uint8_t b);
 
-  /// @brief Method WriteDigest, addr 0x3696280, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method WriteDigest, addr 0x3680a98, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::IDigest* WriteDigest();
 
   constexpr ::Org::BouncyCastle::Crypto::IDigest* const& __cordl_internal_get_inDigest() const;
@@ -100,25 +100,25 @@ public:
 
   constexpr void __cordl_internal_set_stream(::System::IO::Stream* value);
 
-  /// @brief Method .ctor, addr 0x3696200, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3680a18, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::Org::BouncyCastle::Crypto::IDigest* readDigest, ::Org::BouncyCastle::Crypto::IDigest* writeDigest);
 
-  /// @brief Method get_CanRead, addr 0x3696634, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x3680e4c, size 0x1c, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x369666c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x3680e84, size 0x1c, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanWrite, addr 0x3696650, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x3680e68, size 0x1c, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_Length, addr 0x3696688, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_Length, addr 0x3680ea0, size 0x1c, virtual true, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_Position, addr 0x36966a4, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x3680ebc, size 0x20, virtual true, abstract: false, final false
   inline int64_t get_Position();
 
-  /// @brief Method set_Position, addr 0x36966c4, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method set_Position, addr 0x3680edc, size 0x20, virtual true, abstract: false, final false
   inline void set_Position(int64_t value);
 
 protected:

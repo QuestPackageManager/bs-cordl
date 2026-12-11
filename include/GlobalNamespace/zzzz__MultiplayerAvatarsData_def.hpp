@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerAvatarsData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BitMask128_def.hpp"
@@ -63,47 +63,47 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::GlobalNamespace::MultiplayerAvatarsData>"
   constexpr operator ::System::IEquatable_1<::GlobalNamespace::MultiplayerAvatarsData>*();
 
-  /// @brief Method CreateEmpty, addr 0x3a36ee8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method CreateEmpty, addr 0x3a21960, size 0x78, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::MultiplayerAvatarsData CreateEmpty();
 
-  /// @brief Method CreateFromSerializedData, addr 0x3a37100, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method CreateFromSerializedData, addr 0x3a21b78, size 0x38, virtual true, abstract: false, final true
   inline ::GlobalNamespace::MultiplayerAvatarsData CreateFromSerializedData(::LiteNetLib::Utils::NetDataReader* reader);
 
-  /// @brief Method Deserialize, addr 0x3a37138, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method Deserialize, addr 0x3a21bb0, size 0x34, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::MultiplayerAvatarsData Deserialize(::LiteNetLib::Utils::NetDataReader* reader);
 
-  /// @brief Method DeserializeAvatarsData, addr 0x3a3716c, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method DeserializeAvatarsData, addr 0x3a21be4, size 0x154, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::GlobalNamespace::MultiplayerAvatarData>* DeserializeAvatarsData(::LiteNetLib::Utils::NetDataReader* reader);
 
-  /// @brief Method Equals, addr 0x3a37460, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x3a21ed8, size 0xac, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x3a373f8, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x3a21e70, size 0x68, virtual true, abstract: false, final true
   inline bool Equals(::GlobalNamespace::MultiplayerAvatarsData other);
 
-  /// @brief Method GetHashCode, addr 0x3a3750c, size 0x170, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x3a21f84, size 0x170, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method HasSameAvatars, addr 0x3a372c0, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method HasSameAvatars, addr 0x3a21d38, size 0x138, virtual false, abstract: false, final false
   inline bool HasSameAvatars(::GlobalNamespace::MultiplayerAvatarsData other);
 
-  /// @brief Method Serialize, addr 0x3a36f60, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method Serialize, addr 0x3a219d8, size 0x28, virtual true, abstract: false, final true
   inline void Serialize(::LiteNetLib::Utils::NetDataWriter* writer);
 
-  /// @brief Method SerializeAvatarsData, addr 0x3a36f88, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method SerializeAvatarsData, addr 0x3a21a00, size 0x178, virtual false, abstract: false, final false
   inline void SerializeAvatarsData(::LiteNetLib::Utils::NetDataWriter* writer);
 
-  /// @brief Method SupportsOptionalAvatarDataType, addr 0x3a3767c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method SupportsOptionalAvatarDataType, addr 0x3a220f4, size 0x64, virtual false, abstract: false, final false
   inline bool SupportsOptionalAvatarDataType(uint32_t typeHash);
 
-  /// @brief Method .ctor, addr 0x3a36e10, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a21888, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1<::GlobalNamespace::MultiplayerAvatarData>* multiplayerAvatarsData,
                     ::System::Collections::Generic::IEnumerable_1<uint32_t>* supportedAvatarTypeIdHashes);
 
-  /// @brief Method .ctor, addr 0x3a36e80, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a218f8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1<::GlobalNamespace::MultiplayerAvatarData>* multiplayerAvatarsData, ::GlobalNamespace::BitMask128 supportedAvatarTypeIdHashesBloomFilter);
 
-  /// @brief Method get_hasAvatars, addr 0x3a36e8c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_hasAvatars, addr 0x3a21904, size 0x5c, virtual false, abstract: false, final false
   inline bool get_hasAvatars();
 
   /// @brief Convert to "::LiteNetLib::Utils::INetImmutableSerializable"
@@ -126,7 +126,7 @@ public:
                                    ::GlobalNamespace::BitMask128 supportedAvatarTypeIdHashesBloomFilter) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22042 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21958 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

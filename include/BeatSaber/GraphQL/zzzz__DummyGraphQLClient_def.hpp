@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/GraphQL/DummyGraphQLClient.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OculusStudios/GraphQL/ClientInterface/zzzz__IGraphQLModel_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -117,7 +117,7 @@ public:
                                                                                                     ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23353 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23269 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -170,7 +170,7 @@ public:
                                                                                                    ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23354 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23270 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -223,7 +223,7 @@ public:
                                                                                                    ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23355 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23271 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -276,7 +276,7 @@ public:
                                                                                                    ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23356 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23272 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -320,7 +320,7 @@ public:
   /// @brief Convert operator to "::OculusStudios::GraphQL::ClientInterface::IGraphQLClient"
   constexpr operator ::OculusStudios::GraphQL::ClientInterface::IGraphQLClient*() noexcept;
 
-  /// @brief Method Initialize, addr 0x353f0cc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Initialize, addr 0x35328d4, size 0x4, virtual true, abstract: false, final true
   inline void Initialize(::StringW endpoint, ::StringW accessToken, ::System::Collections::Generic::Dictionary_2<::StringW, ::StringW>* customAppHeaders,
                          ::OculusStudios::GraphQL::ClientInterface::IGraphQLClientEvents* logger);
 
@@ -352,31 +352,31 @@ public:
              ::cordl_internals::reference_type_constraint<TViewModel>)
   inline ::System::Threading::Tasks::Task_1<TViewModel>* OculusStudios_GraphQL_ClientInterface_IGraphQLClient_Query(::OculusStudios::GraphQL::ClientInterface::IQueryRequest* request);
 
-  /// @brief Method OnApplicationResumed, addr 0x353f0d0, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method OnApplicationResumed, addr 0x35328d8, size 0x4, virtual true, abstract: false, final true
   inline void OnApplicationResumed();
 
-  /// @brief Method OnApplicationSuspended, addr 0x353f0d4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method OnApplicationSuspended, addr 0x35328dc, size 0x4, virtual true, abstract: false, final true
   inline void OnApplicationSuspended();
 
-  /// @brief Method PauseRequestQueue, addr 0x353f0d8, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method PauseRequestQueue, addr 0x35328e0, size 0x4, virtual true, abstract: false, final true
   inline void PauseRequestQueue();
 
-  /// @brief Method ResetRequestForUserInitiatedRetryAsync, addr 0x353f0e8, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method ResetRequestForUserInitiatedRetryAsync, addr 0x35328f0, size 0x94, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task* ResetRequestForUserInitiatedRetryAsync(::OculusStudios::GraphQL::ClientInterface::Request* request);
 
-  /// @brief Method ResumeRequestQueue, addr 0x353f0dc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method ResumeRequestQueue, addr 0x35328e4, size 0x4, virtual true, abstract: false, final true
   inline void ResumeRequestQueue();
 
-  /// @brief Method SetApplicationOffline, addr 0x353f0e0, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method SetApplicationOffline, addr 0x35328e8, size 0x4, virtual true, abstract: false, final true
   inline void SetApplicationOffline();
 
-  /// @brief Method SetApplicationOnline, addr 0x353f0e4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method SetApplicationOnline, addr 0x35328ec, size 0x4, virtual true, abstract: false, final true
   inline void SetApplicationOnline();
 
-  /// @brief Method Update, addr 0x353f17c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Update, addr 0x3532984, size 0x4, virtual true, abstract: false, final true
   inline void Update(float_t deltaTime);
 
-  /// @brief Method .ctor, addr 0x353f180, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3532988, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::OculusStudios::GraphQL::ClientInterface::IGraphQLClient"
@@ -397,7 +397,7 @@ public:
   DummyGraphQLClient(DummyGraphQLClient const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23357 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23273 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

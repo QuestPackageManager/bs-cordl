@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_Style.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TMP_Style)
 // Forward declare root types
@@ -57,7 +57,7 @@ public:
 
   static inline ::TMPro::TMP_Style* New_ctor(::StringW styleName, ::StringW styleOpeningDefinition, ::StringW styleClosingDefinition);
 
-  /// @brief Method RefreshStyle, addr 0x6de758c, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method RefreshStyle, addr 0x6dce804, size 0x15c, virtual false, abstract: false, final false
   inline void RefreshStyle();
 
   constexpr ::StringW const& __cordl_internal_get_m_ClosingDefinition() const;
@@ -96,38 +96,38 @@ public:
 
   constexpr void __cordl_internal_set_m_OpeningTagArray(::ArrayW<uint32_t> value);
 
-  /// @brief Method .ctor, addr 0x6de73d4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dce64c, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::StringW styleName, ::StringW styleOpeningDefinition, ::StringW styleClosingDefinition);
 
   static inline ::TMPro::TMP_Style* getStaticF_k_NormalStyle();
 
-  /// @brief Method get_NormalStyle, addr 0x6de7328, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method get_NormalStyle, addr 0x6dce5a0, size 0xac, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_Style* get_NormalStyle();
 
-  /// @brief Method get_hashCode, addr 0x6de7498, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hashCode, addr 0x6dce710, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_hashCode();
 
-  /// @brief Method get_name, addr 0x6de745c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x6dce6d4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
-  /// @brief Method get_styleClosingDefinition, addr 0x6de74bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_styleClosingDefinition, addr 0x6dce734, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_styleClosingDefinition();
 
-  /// @brief Method get_styleClosingTagArray, addr 0x6de74cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_styleClosingTagArray, addr 0x6dce744, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint32_t> get_styleClosingTagArray();
 
-  /// @brief Method get_styleOpeningDefinition, addr 0x6de74b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_styleOpeningDefinition, addr 0x6dce72c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_styleOpeningDefinition();
 
-  /// @brief Method get_styleOpeningTagArray, addr 0x6de74c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_styleOpeningTagArray, addr 0x6dce73c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint32_t> get_styleOpeningTagArray();
 
   static inline void setStaticF_k_NormalStyle(::TMPro::TMP_Style* value);
 
-  /// @brief Method set_hashCode, addr 0x6de74a0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_hashCode, addr 0x6dce718, size 0x14, virtual false, abstract: false, final false
   inline void set_hashCode(int32_t value);
 
-  /// @brief Method set_name, addr 0x6de7464, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method set_name, addr 0x6dce6dc, size 0x34, virtual false, abstract: false, final false
   inline void set_name(::StringW value);
 
 protected:
@@ -145,7 +145,7 @@ public:
   TMP_Style(TMP_Style const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16242 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16240 };
 
   /// [SerializeField]
   /// @brief Field m_Name, offset: 0x10, size: 0x8, def value: None

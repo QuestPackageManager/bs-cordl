@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "HMUI/CurvedTextMeshPro.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "TMPro/zzzz__TextMeshProUGUI_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(CurvedTextMeshPro)
@@ -60,7 +60,7 @@ public:
   constexpr CurvedTextMeshPro_CurvedMeshInfo(::ArrayW<::UnityEngine::Vector2> uvs3) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21808 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21722 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -106,24 +106,24 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IComponentRefresher"
   constexpr operator ::GlobalNamespace::IComponentRefresher*() noexcept;
 
-  /// @brief Method FillColors, addr 0x35a76bc, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method FillColors, addr 0x3591ed4, size 0x74, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Color32> FillColors(int32_t meshIndex, ::UnityEngine::Color32 color32);
 
-  /// @brief Method FillUV3s, addr 0x35a75e4, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method FillUV3s, addr 0x3591dfc, size 0xd8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Vector2> FillUV3s(int32_t meshIndex, int32_t vertexCount, ::UnityEngine::Vector2 curve);
 
-  /// @brief Method GenerateTextMesh, addr 0x35a723c, size 0x2e8, virtual true, abstract: false, final false
+  /// @brief Method GenerateTextMesh, addr 0x3591a54, size 0x2e8, virtual true, abstract: false, final false
   inline void GenerateTextMesh();
 
   static inline ::HMUI::CurvedTextMeshPro* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x35a7208, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x3591a20, size 0x34, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method UpdateMesh, addr 0x35a7524, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method UpdateMesh, addr 0x3591d3c, size 0xb0, virtual false, abstract: false, final false
   inline void UpdateMesh(::UnityEngine::Mesh* mesh, int32_t meshIndex, ::UnityEngine::Vector2 curveUV, ::UnityEngine::Color32 color32);
 
-  /// @brief Method __Refresh, addr 0x35a75d4, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method __Refresh, addr 0x3591dec, size 0x10, virtual true, abstract: false, final true
   inline void __Refresh();
 
   constexpr ::UnityW<::GlobalNamespace::ColorSO> const& __cordl_internal_get__colorSo() const;
@@ -150,22 +150,22 @@ public:
 
   constexpr void __cordl_internal_set__useScriptableObjectColors(bool value);
 
-  /// @brief Method .ctor, addr 0x35a7730, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3591f48, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_color, addr 0x35a7168, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method get_color, addr 0x3591980, size 0x98, virtual true, abstract: false, final false
   inline ::UnityEngine::Color get_color();
 
-  /// @brief Method get_useScriptableObjectColors, addr 0x35a7158, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useScriptableObjectColors, addr 0x3591970, size 0x8, virtual false, abstract: false, final false
   inline bool get_useScriptableObjectColors();
 
   /// @brief Convert to "::GlobalNamespace::IComponentRefresher"
   constexpr ::GlobalNamespace::IComponentRefresher* i___GlobalNamespace__IComponentRefresher() noexcept;
 
-  /// @brief Method set_color, addr 0x35a7200, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_color, addr 0x3591a18, size 0x8, virtual true, abstract: false, final false
   inline void set_color(::UnityEngine::Color value);
 
-  /// @brief Method set_useScriptableObjectColors, addr 0x35a7160, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_useScriptableObjectColors, addr 0x3591978, size 0x8, virtual false, abstract: false, final false
   inline void set_useScriptableObjectColors(bool value);
 
 protected:
@@ -183,7 +183,7 @@ public:
   CurvedTextMeshPro(CurvedTextMeshPro const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21809 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21723 };
 
   /// [SerializeField]
   /// @brief Field _useScriptableObjectColors, offset: 0x7c8, size: 0x1, def value: None

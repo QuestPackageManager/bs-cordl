@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameplayAdditionalInformation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PlaymodeOptions_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GameplayAdditionalInformation)
 namespace GlobalNamespace {
 struct PlaymodeOptions;
@@ -127,7 +127,7 @@ public:
   constexpr void __cordl_internal_set_useTestNoteCutSoundEffects(bool value);
 
   /// [NullableContext(2)]
-  /// @brief Method .ctor, addr 0x39be928, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a9140, size 0xec, virtual false, abstract: false, final false
   inline void _ctor(::StringW backButtonText, bool useTestNoteCutSoundEffects, bool startPaused, ::GlobalNamespace::PlaymodeOptions playmodeOptions, ::StringW recordingRelativePath,
                     ::GlobalNamespace::RecordingPlaybackSettings* recordingPlaybackSettings, bool profileSong, /* [Nullable(1)] */ ::StringW reportDescriptor, bool fpfcEnabled,
                     bool shouldPauseOnXrStateLoss);
@@ -147,7 +147,7 @@ public:
   GameplayAdditionalInformation(GameplayAdditionalInformation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14323 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14321 };
 
   /// @brief Field backButtonText, offset: 0x10, size: 0x8, def value: None
   ::StringW ___backButtonText;

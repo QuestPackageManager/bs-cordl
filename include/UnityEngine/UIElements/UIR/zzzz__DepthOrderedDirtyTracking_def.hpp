@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/DepthOrderedDirtyTracking.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(DepthOrderedDirtyTracking)
@@ -36,17 +36,17 @@ namespace UnityEngine::UIElements::UIR {
 struct CORDL_TYPE DepthOrderedDirtyTracking {
 public:
   // Declarations
-  /// @brief Method ClearDirty, addr 0x71b9da8, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method ClearDirty, addr 0x71a102c, size 0x198, virtual false, abstract: false, final false
   inline void ClearDirty(::UnityEngine::UIElements::UIR::RenderData* renderData, ::UnityEngine::UIElements::UIR::RenderDataDirtyTypes dirtyTypesInverse);
 
-  /// @brief Method EnsureFits, addr 0x71b7424, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method EnsureFits, addr 0x719e6a8, size 0x128, virtual false, abstract: false, final false
   inline void EnsureFits(int32_t maxDepth);
 
-  /// @brief Method RegisterDirty, addr 0x71b9bbc, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method RegisterDirty, addr 0x71a0e40, size 0x1ec, virtual false, abstract: false, final false
   inline void RegisterDirty(::UnityEngine::UIElements::UIR::RenderData* renderData, ::UnityEngine::UIElements::UIR::RenderDataDirtyTypes dirtyTypes,
                             ::UnityEngine::UIElements::UIR::RenderDataDirtyTypeClasses dirtyTypeClass);
 
-  /// @brief Method Reset, addr 0x71b9f40, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x71a11c4, size 0x74, virtual false, abstract: false, final false
   inline void Reset();
 
   // Ctor Parameters []

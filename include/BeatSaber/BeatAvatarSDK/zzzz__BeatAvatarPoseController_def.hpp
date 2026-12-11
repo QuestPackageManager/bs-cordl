@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/BeatAvatarSDK/BeatAvatarPoseController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -50,10 +50,10 @@ public:
 
   static inline ::BeatSaber::BeatAvatarSDK::BeatAvatarPoseController* New_ctor();
 
-  /// @brief Method UpdateBodyPosition, addr 0x35269e8, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method UpdateBodyPosition, addr 0x351a1f0, size 0x1c4, virtual false, abstract: false, final false
   inline void UpdateBodyPosition();
 
-  /// @brief Method UpdateTransforms, addr 0x352691c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method UpdateTransforms, addr 0x351a124, size 0xcc, virtual false, abstract: false, final false
   inline void UpdateTransforms(::UnityEngine::Vector3 headPosition, ::UnityEngine::Vector3 leftHandPosition, ::UnityEngine::Vector3 rightHandPosition, ::UnityEngine::Quaternion headRotation,
                                ::UnityEngine::Quaternion leftHandRotation, ::UnityEngine::Quaternion rightHandRotation);
 
@@ -87,10 +87,10 @@ public:
 
   constexpr void __cordl_internal_set__rightHandTransform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x3526bac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351a3b4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_bodyWorldPosition, addr 0x3526904, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_bodyWorldPosition, addr 0x351a10c, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_bodyWorldPosition();
 
 protected:
@@ -108,7 +108,7 @@ public:
   BeatAvatarPoseController(BeatAvatarPoseController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23166 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23082 };
 
   /// [SerializeField]
   /// @brief Field _headTransform, offset: 0x20, size: 0x8, def value: None

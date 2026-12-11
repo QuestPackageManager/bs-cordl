@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/DebugDisplaySettingsPanel_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__DebugDisplaySettingsPanel_def.hpp"
@@ -58,7 +58,7 @@ public:
   DebugDisplaySettingsPanel_1(DebugDisplaySettingsPanel_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8824 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8822 };
 
   /// @brief Field m_Data, offset: 0x20, size: 0x8, def value: None
   T ___m_Data;

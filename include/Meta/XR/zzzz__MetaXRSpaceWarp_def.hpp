@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/MetaXRSpaceWarp.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/Features/zzzz__OpenXRFeature_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(MetaXRSpaceWarp)
 // Forward declare root types
@@ -21,27 +21,27 @@ namespace Meta::XR {
 class CORDL_TYPE MetaXRSpaceWarp : public ::UnityEngine::XR::OpenXR::Features::OpenXRFeature {
 public:
   // Declarations
-  /// @brief Method MetaSetAppSpacePosition, addr 0x62a717c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method MetaSetAppSpacePosition, addr 0x628e3e8, size 0x90, virtual false, abstract: false, final false
   static inline void MetaSetAppSpacePosition(float_t x, float_t y, float_t z);
 
-  /// @brief Method MetaSetAppSpaceRotation, addr 0x62a7210, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method MetaSetAppSpaceRotation, addr 0x628e47c, size 0x98, virtual false, abstract: false, final false
   static inline void MetaSetAppSpaceRotation(float_t x, float_t y, float_t z, float_t w);
 
-  /// @brief Method MetaSetSpaceWarp, addr 0x62a70fc, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method MetaSetSpaceWarp, addr 0x628e368, size 0x7c, virtual false, abstract: false, final false
   static inline void MetaSetSpaceWarp(bool enabled);
 
   static inline ::Meta::XR::MetaXRSpaceWarp* New_ctor();
 
-  /// @brief Method SetAppSpacePosition, addr 0x62a7178, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SetAppSpacePosition, addr 0x628e3e4, size 0x4, virtual false, abstract: false, final false
   static inline void SetAppSpacePosition(float_t x, float_t y, float_t z);
 
-  /// @brief Method SetAppSpaceRotation, addr 0x62a720c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SetAppSpaceRotation, addr 0x628e478, size 0x4, virtual false, abstract: false, final false
   static inline void SetAppSpaceRotation(float_t x, float_t y, float_t z, float_t w);
 
-  /// @brief Method SetSpaceWarp, addr 0x62a70f8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SetSpaceWarp, addr 0x628e364, size 0x4, virtual false, abstract: false, final false
   static inline void SetSpaceWarp(bool enabled);
 
-  /// @brief Method .ctor, addr 0x62a72a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x628e514, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -59,7 +59,7 @@ public:
   MetaXRSpaceWarp(MetaXRSpaceWarp const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8690 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8688 };
 
   /// @brief Field extensionList offset 0xffffffff size 0x8
   static constexpr ::ConstString extensionList{ u"XR_FB_space_warp" };

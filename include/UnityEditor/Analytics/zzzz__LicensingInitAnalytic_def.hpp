@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEditor/Analytics/LicensingInitAnalytic.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Analytics/zzzz__AnalyticsEventBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(LicensingInitAnalytic)
 // Forward declare root types
@@ -45,7 +45,7 @@ public:
   __declspec(property(get = __cordl_internal_get_sessionId, put = __cordl_internal_set_sessionId)) ::StringW sessionId;
 
   /// [RequiredByNativeCode]
-  /// @brief Method CreateLicensingInitAnalytic, addr 0x72fe234, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method CreateLicensingInitAnalytic, addr 0x72e54b8, size 0x54, virtual false, abstract: false, final false
   static inline ::UnityEditor::Analytics::LicensingInitAnalytic* CreateLicensingInitAnalytic();
 
   static inline ::UnityEditor::Analytics::LicensingInitAnalytic* New_ctor();
@@ -92,7 +92,7 @@ public:
 
   constexpr void __cordl_internal_set_sessionId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x72fe1bc, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72e5440, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -110,7 +110,7 @@ public:
   LicensingInitAnalytic(LicensingInitAnalytic const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23430 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23346 };
 
   /// @brief Field licensingProtocolVersion, offset: 0x30, size: 0x8, def value: None
   ::StringW ___licensingProtocolVersion;

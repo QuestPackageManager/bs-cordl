@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/X509Certificates/X509Chain.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -50,19 +50,19 @@ public:
   constexpr operator ::System::IDisposable*() noexcept;
 
   /// [MonoTODO("Not totally RFC3280 compliant, but neither is MS implementation...")]
-  /// @brief Method Build, addr 0x680fcf0, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method Build, addr 0x67f6f68, size 0x40, virtual false, abstract: false, final false
   inline bool Build(::System::Security::Cryptography::X509Certificates::X509Certificate2* certificate);
 
-  /// @brief Method Create, addr 0x680fc8c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x67f6f04, size 0x64, virtual false, abstract: false, final false
   static inline ::System::Security::Cryptography::X509Certificates::X509Chain* Create();
 
-  /// @brief Method Dispose, addr 0x6810f9c, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x67f8214, size 0x70, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x681100c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x67f8284, size 0x20, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method Finalize, addr 0x681109c, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x67f8314, size 0x50, virtual true, abstract: false, final false
   inline void Finalize();
 
   static inline ::System::Security::Cryptography::X509Certificates::X509Chain* New_ctor();
@@ -74,7 +74,7 @@ public:
 
   static inline ::System::Security::Cryptography::X509Certificates::X509Chain* New_ctor(bool useMachineContext);
 
-  /// @brief Method Reset, addr 0x6810f6c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x67f81e4, size 0x30, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr ::System::Security::Cryptography::X509Certificates::X509ChainImpl* const& __cordl_internal_get_impl() const;
@@ -83,26 +83,26 @@ public:
 
   constexpr void __cordl_internal_set_impl(::System::Security::Cryptography::X509Certificates::X509ChainImpl* value);
 
-  /// @brief Method .ctor, addr 0x6810e68, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67f80e0, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [MonoTODO("Mono\'s X509Chain is fully managed. All handles are invalid.")]
-  /// @brief Method .ctor, addr 0x6810ed4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67f814c, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr chainContext);
 
-  /// @brief Method .ctor, addr 0x6810ea8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67f8120, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::X509Certificates::X509ChainImpl* impl);
 
-  /// @brief Method .ctor, addr 0x6810e88, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67f8100, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(bool useMachineContext);
 
-  /// @brief Method get_ChainElements, addr 0x6810f0c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_ChainElements, addr 0x67f8184, size 0x30, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509ChainElementCollection* get_ChainElements();
 
-  /// @brief Method get_ChainPolicy, addr 0x6810f3c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_ChainPolicy, addr 0x67f81b4, size 0x30, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509ChainPolicy* get_ChainPolicy();
 
-  /// @brief Method get_Impl, addr 0x6810e48, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_Impl, addr 0x67f80c0, size 0x20, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509ChainImpl* get_Impl();
 
   /// @brief Convert to "::System::IDisposable"
@@ -123,7 +123,7 @@ public:
   X509Chain(X509Chain const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12141 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12139 };
 
   /// @brief Field impl, offset: 0x10, size: 0x8, def value: None
   ::System::Security::Cryptography::X509Certificates::X509ChainImpl* ___impl;

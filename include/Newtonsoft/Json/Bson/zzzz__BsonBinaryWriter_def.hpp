@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Bson/BsonBinaryWriter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__DateTimeKind_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BsonBinaryWriter)
 namespace Newtonsoft::Json::Bson {
@@ -53,33 +53,33 @@ public:
   /// @brief Field _writer, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__writer, put = __cordl_internal_set__writer)) ::System::IO::BinaryWriter* _writer;
 
-  /// @brief Method CalculateSize, addr 0x6202dfc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method CalculateSize, addr 0x61ea068, size 0x8, virtual false, abstract: false, final false
   inline int32_t CalculateSize(int32_t stringByteCount);
 
-  /// @brief Method CalculateSize, addr 0x6201458, size 0x820, virtual false, abstract: false, final false
+  /// @brief Method CalculateSize, addr 0x61e86c4, size 0x820, virtual false, abstract: false, final false
   inline int32_t CalculateSize(::Newtonsoft::Json::Bson::BsonToken* t);
 
-  /// @brief Method CalculateSizeWithLength, addr 0x6202e04, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method CalculateSizeWithLength, addr 0x61ea070, size 0x10, virtual false, abstract: false, final false
   inline int32_t CalculateSizeWithLength(int32_t stringByteCount, bool includeSize);
 
-  /// @brief Method Close, addr 0x6201414, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Close, addr 0x61e8680, size 0x1c, virtual false, abstract: false, final false
   inline void Close();
 
-  /// @brief Method Flush, addr 0x62013f8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Flush, addr 0x61e8664, size 0x1c, virtual false, abstract: false, final false
   inline void Flush();
 
   static inline ::Newtonsoft::Json::Bson::BsonBinaryWriter* New_ctor(::System::IO::BinaryWriter* writer);
 
-  /// @brief Method WriteString, addr 0x6202b4c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method WriteString, addr 0x61e9db8, size 0xbc, virtual false, abstract: false, final false
   inline void WriteString(::StringW s, int32_t byteCount, ::System::Nullable_1<int32_t> calculatedlengthPrefix);
 
-  /// @brief Method WriteToken, addr 0x6201430, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method WriteToken, addr 0x61e869c, size 0x28, virtual false, abstract: false, final false
   inline void WriteToken(::Newtonsoft::Json::Bson::BsonToken* t);
 
-  /// @brief Method WriteTokenInternal, addr 0x6201c78, size 0xe4c, virtual false, abstract: false, final false
+  /// @brief Method WriteTokenInternal, addr 0x61e8ee4, size 0xe4c, virtual false, abstract: false, final false
   inline void WriteTokenInternal(::Newtonsoft::Json::Bson::BsonToken* t);
 
-  /// @brief Method WriteUtf8Bytes, addr 0x6202c90, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method WriteUtf8Bytes, addr 0x61e9efc, size 0x16c, virtual false, abstract: false, final false
   inline void WriteUtf8Bytes(::StringW s, int32_t byteCount);
 
   constexpr ::System::DateTimeKind const& __cordl_internal_get__DateTimeKindHandling_k__BackingField() const;
@@ -100,19 +100,19 @@ public:
 
   constexpr void __cordl_internal_set__writer(::System::IO::BinaryWriter* value);
 
-  /// @brief Method .ctor, addr 0x62013e8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61e8654, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::BinaryWriter* writer);
 
   static inline ::System::Text::Encoding* getStaticF_Encoding();
 
   /// [CompilerGenerated]
-  /// @brief Method get_DateTimeKindHandling, addr 0x62013d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DateTimeKindHandling, addr 0x61e8644, size 0x8, virtual false, abstract: false, final false
   inline ::System::DateTimeKind get_DateTimeKindHandling();
 
   static inline void setStaticF_Encoding(::System::Text::Encoding* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_DateTimeKindHandling, addr 0x62013e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_DateTimeKindHandling, addr 0x61e864c, size 0x8, virtual false, abstract: false, final false
   inline void set_DateTimeKindHandling(::System::DateTimeKind value);
 
 protected:
@@ -130,7 +130,7 @@ public:
   BsonBinaryWriter(BsonBinaryWriter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13937 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13935 };
 
   /// @brief Field _writer, offset: 0x10, size: 0x8, def value: None
   ::System::IO::BinaryWriter* ____writer;

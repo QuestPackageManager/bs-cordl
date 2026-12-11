@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/IntegratedSubsystemDescriptor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(IntegratedSubsystemDescriptor)
 namespace UnityEngine {
 class ISubsystemDescriptor;
@@ -41,7 +41,7 @@ public:
 
   static inline ::UnityEngine::IntegratedSubsystemDescriptor* New_ctor();
 
-  /// @brief Method UnityEngine.ISubsystemDescriptor.Create, addr 0x7054ef8, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.ISubsystemDescriptor.Create, addr 0x703c17c, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::ISubsystem* UnityEngine_ISubsystemDescriptor_Create();
 
   constexpr ::System::IntPtr const& __cordl_internal_get_m_Ptr() const;
@@ -50,10 +50,10 @@ public:
 
   constexpr void __cordl_internal_set_m_Ptr(::System::IntPtr value);
 
-  /// @brief Method .ctor, addr 0x7054f04, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703c188, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_id, addr 0x7054e24, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_id, addr 0x703c0a8, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_id();
 
   /// @brief Convert to "::UnityEngine::ISubsystemDescriptor"
@@ -74,7 +74,7 @@ public:
   IntegratedSubsystemDescriptor(IntegratedSubsystemDescriptor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23405 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23321 };
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.XRModule" })]
   /// @brief Field m_Ptr, offset: 0x10, size: 0x8, def value: None

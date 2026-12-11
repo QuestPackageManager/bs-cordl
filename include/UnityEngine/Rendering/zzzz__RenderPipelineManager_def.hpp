@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderPipelineManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(RenderPipelineManager)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -102,66 +102,66 @@ public:
   /// @brief Field s_PendingRPAssignationToRaise, offset 0xffffffff, size 0x1
   __declspec(property(get = getStaticF_s_PendingRPAssignationToRaise, put = setStaticF_s_PendingRPAssignationToRaise)) bool s_PendingRPAssignationToRaise;
 
-  /// @brief Method BeginCameraRendering, addr 0x6fbe288, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method BeginCameraRendering, addr 0x6fa550c, size 0x84, virtual false, abstract: false, final false
   static inline void BeginCameraRendering(::UnityEngine::Rendering::ScriptableRenderContext context, ::UnityEngine::Camera* camera);
 
-  /// @brief Method BeginContextRendering, addr 0x6fbe1ac, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method BeginContextRendering, addr 0x6fa5430, size 0xd8, virtual false, abstract: false, final false
   static inline void BeginContextRendering(::UnityEngine::Rendering::ScriptableRenderContext context, ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Camera>>* cameras);
 
   /// [RequiredByNativeCode]
-  /// @brief Method CleanupRenderPipeline, addr 0x6fbe980, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method CleanupRenderPipeline, addr 0x6fa5c04, size 0x184, virtual false, abstract: false, final false
   static inline void CleanupRenderPipeline();
 
   /// [RequiredByNativeCode]
-  /// @brief Method DoRenderLoop_Internal, addr 0x6fbfc84, size 0x2bc, virtual false, abstract: false, final false
+  /// @brief Method DoRenderLoop_Internal, addr 0x6fa6f08, size 0x2bc, virtual false, abstract: false, final false
   static inline void DoRenderLoop_Internal(::UnityEngine::Rendering::RenderPipelineAsset* pipelineAsset, ::System::IntPtr loopPtr, ::UnityEngine::Object* renderRequest);
 
-  /// @brief Method EndCameraRendering, addr 0x6fbe3f0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method EndCameraRendering, addr 0x6fa5674, size 0x84, virtual false, abstract: false, final false
   static inline void EndCameraRendering(::UnityEngine::Rendering::ScriptableRenderContext context, ::UnityEngine::Camera* camera);
 
-  /// @brief Method EndContextRendering, addr 0x6fbe310, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method EndContextRendering, addr 0x6fa5594, size 0xdc, virtual false, abstract: false, final false
   static inline void EndContextRendering(::UnityEngine::Rendering::ScriptableRenderContext context, ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Camera>>* cameras);
 
   /// [RequiredByNativeCode]
-  /// @brief Method HandleRenderPipelineChange, addr 0x6fbfb4c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method HandleRenderPipelineChange, addr 0x6fa6dd0, size 0x74, virtual false, abstract: false, final false
   static inline void HandleRenderPipelineChange(::UnityEngine::Rendering::RenderPipelineAsset* pipelineAsset);
 
   /// [RequiredByNativeCode]
-  /// @brief Method InitializeGlobalRenderPipelineTag, addr 0x6fc01ec, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method InitializeGlobalRenderPipelineTag, addr 0x6fa7470, size 0x8c, virtual false, abstract: false, final false
   static inline void InitializeGlobalRenderPipelineTag();
 
   /// [RequiredByNativeCode]
-  /// @brief Method IsCurrentRenderPipelineValid, addr 0x6fbfbc0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method IsCurrentRenderPipelineValid, addr 0x6fa6e44, size 0x64, virtual false, abstract: false, final false
   static inline bool IsCurrentRenderPipelineValid();
 
-  /// @brief Method IsPipelineRequireCreation, addr 0x6fc0150, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method IsPipelineRequireCreation, addr 0x6fa73d4, size 0x9c, virtual false, abstract: false, final false
   static inline bool IsPipelineRequireCreation();
 
   /// [RequiredByNativeCode]
-  /// @brief Method OnActiveRenderPipelineAssetChanged, addr 0x6fbf948, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method OnActiveRenderPipelineAssetChanged, addr 0x6fa6bcc, size 0x204, virtual false, abstract: false, final false
   static inline void OnActiveRenderPipelineAssetChanged(::UnityEngine::ScriptableObject* from, ::UnityEngine::ScriptableObject* to, bool raiseTypeChanged);
 
   /// [RequiredByNativeCode]
-  /// @brief Method RecreateCurrentPipeline, addr 0x6fbe8e0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method RecreateCurrentPipeline, addr 0x6fa5b64, size 0x9c, virtual false, abstract: false, final false
   static inline void RecreateCurrentPipeline(::UnityEngine::Rendering::RenderPipelineAsset* pipelineAsset);
 
-  /// @brief Method TryPrepareRenderPipeline, addr 0x6fbff40, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method TryPrepareRenderPipeline, addr 0x6fa71c4, size 0x138, virtual false, abstract: false, final false
   static inline bool TryPrepareRenderPipeline(::UnityEngine::Rendering::RenderPipelineAsset* pipelineAsset);
 
   /// [CompilerGenerated]
-  /// @brief Method add_beginCameraRendering, addr 0x6fbf5b8, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method add_beginCameraRendering, addr 0x6fa683c, size 0xe4, virtual false, abstract: false, final false
   static inline void add_beginCameraRendering(::System::Action_2<::UnityEngine::Rendering::ScriptableRenderContext, ::UnityW<::UnityEngine::Camera>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_beginContextRendering, addr 0x6fbf228, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method add_beginContextRendering, addr 0x6fa64ac, size 0xe4, virtual false, abstract: false, final false
   static inline void add_beginContextRendering(::System::Action_2<::UnityEngine::Rendering::ScriptableRenderContext, ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Camera>>*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_endCameraRendering, addr 0x6fbf780, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method add_endCameraRendering, addr 0x6fa6a04, size 0xe4, virtual false, abstract: false, final false
   static inline void add_endCameraRendering(::System::Action_2<::UnityEngine::Rendering::ScriptableRenderContext, ::UnityW<::UnityEngine::Camera>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_endContextRendering, addr 0x6fbf3f0, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method add_endContextRendering, addr 0x6fa6674, size 0xe4, virtual false, abstract: false, final false
   static inline void add_endContextRendering(::System::Action_2<::UnityEngine::Rendering::ScriptableRenderContext, ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Camera>>*>* value);
 
   static inline ::System::Action_2<::UnityW<::UnityEngine::Rendering::RenderPipelineAsset>, ::UnityW<::UnityEngine::Rendering::RenderPipelineAsset>>* getStaticF_activeRenderPipelineAssetChanged();
@@ -192,24 +192,24 @@ public:
 
   static inline bool getStaticF_s_PendingRPAssignationToRaise();
 
-  /// @brief Method get_currentPipeline, addr 0x6fbf160, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_currentPipeline, addr 0x6fa63e4, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RenderPipeline* get_currentPipeline();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_beginCameraRendering, addr 0x6fbf69c, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method remove_beginCameraRendering, addr 0x6fa6920, size 0xe4, virtual false, abstract: false, final false
   static inline void remove_beginCameraRendering(::System::Action_2<::UnityEngine::Rendering::ScriptableRenderContext, ::UnityW<::UnityEngine::Camera>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_beginContextRendering, addr 0x6fbf30c, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method remove_beginContextRendering, addr 0x6fa6590, size 0xe4, virtual false, abstract: false, final false
   static inline void
   remove_beginContextRendering(::System::Action_2<::UnityEngine::Rendering::ScriptableRenderContext, ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Camera>>*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_endCameraRendering, addr 0x6fbf864, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method remove_endCameraRendering, addr 0x6fa6ae8, size 0xe4, virtual false, abstract: false, final false
   static inline void remove_endCameraRendering(::System::Action_2<::UnityEngine::Rendering::ScriptableRenderContext, ::UnityW<::UnityEngine::Camera>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_endContextRendering, addr 0x6fbf4d4, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method remove_endContextRendering, addr 0x6fa6758, size 0xe4, virtual false, abstract: false, final false
   static inline void remove_endContextRendering(::System::Action_2<::UnityEngine::Rendering::ScriptableRenderContext, ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Camera>>*>* value);
 
   static inline void
@@ -243,7 +243,7 @@ public:
 
   static inline void setStaticF_s_PendingRPAssignationToRaise(bool value);
 
-  /// @brief Method set_currentPipeline, addr 0x6fbf1ac, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method set_currentPipeline, addr 0x6fa6430, size 0x7c, virtual false, abstract: false, final false
   static inline void set_currentPipeline(::UnityEngine::Rendering::RenderPipeline* value);
 
 protected:
@@ -261,7 +261,7 @@ public:
   RenderPipelineManager(RenderPipelineManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10434 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10432 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

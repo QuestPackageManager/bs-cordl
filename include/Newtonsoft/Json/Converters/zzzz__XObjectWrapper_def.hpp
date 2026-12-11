@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Converters/XObjectWrapper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XObjectWrapper)
 namespace Newtonsoft::Json::Converters {
 class IXmlNode;
@@ -62,7 +62,7 @@ public:
   constexpr operator ::Newtonsoft::Json::Converters::IXmlNode*() noexcept;
 
   /// [NullableContext(1)]
-  /// @brief Method AppendChild, addr 0x61f8490, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method AppendChild, addr 0x61df6fc, size 0x38, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Converters::IXmlNode* AppendChild(::Newtonsoft::Json::Converters::IXmlNode* newChild);
 
   static inline ::Newtonsoft::Json::Converters::XObjectWrapper* New_ctor(::System::Xml::Linq::XObject* xmlObject);
@@ -73,39 +73,39 @@ public:
 
   constexpr void __cordl_internal_set__xmlObject(::System::Xml::Linq::XObject* value);
 
-  /// @brief Method .ctor, addr 0x61f6b94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61dde00, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Linq::XObject* xmlObject);
 
   /// [NullableContext(1)]
-  /// @brief Method get_Attributes, addr 0x61f83ec, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method get_Attributes, addr 0x61df658, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::Newtonsoft::Json::Converters::IXmlNode*>* get_Attributes();
 
   /// [NullableContext(1)]
-  /// @brief Method get_ChildNodes, addr 0x61f8390, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method get_ChildNodes, addr 0x61df5fc, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::Newtonsoft::Json::Converters::IXmlNode*>* get_ChildNodes();
 
-  /// @brief Method get_LocalName, addr 0x61f8388, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_LocalName, addr 0x61df5f4, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_LocalName();
 
-  /// @brief Method get_NamespaceUri, addr 0x61f84c8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NamespaceUri, addr 0x61df734, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_NamespaceUri();
 
-  /// @brief Method get_NodeType, addr 0x61f8370, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_NodeType, addr 0x61df5dc, size 0x18, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNodeType get_NodeType();
 
-  /// @brief Method get_ParentNode, addr 0x61f8448, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ParentNode, addr 0x61df6b4, size 0x8, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Converters::IXmlNode* get_ParentNode();
 
-  /// @brief Method get_Value, addr 0x61f8450, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Value, addr 0x61df6bc, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Value();
 
-  /// @brief Method get_WrappedNode, addr 0x61f8368, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_WrappedNode, addr 0x61df5d4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* get_WrappedNode();
 
   /// @brief Convert to "::Newtonsoft::Json::Converters::IXmlNode"
   constexpr ::Newtonsoft::Json::Converters::IXmlNode* i___Newtonsoft__Json__Converters__IXmlNode() noexcept;
 
-  /// @brief Method set_Value, addr 0x61f8458, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method set_Value, addr 0x61df6c4, size 0x38, virtual true, abstract: false, final false
   inline void set_Value(::StringW value);
 
 protected:
@@ -123,7 +123,7 @@ public:
   XObjectWrapper(XObjectWrapper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13932 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13930 };
 
   /// @brief Field _xmlObject, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::Linq::XObject* ____xmlObject;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/TrackMediaType.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -36,7 +36,7 @@ public:
 
   constexpr void __cordl_internal_set_m_MediaType(::UnityEngine::Timeline::TimelineAsset_MediaType value);
 
-  /// @brief Method .ctor, addr 0x6e311d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e18448, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Timeline::TimelineAsset_MediaType mt);
 
 protected:
@@ -54,7 +54,7 @@ public:
   TrackMediaType(TrackMediaType const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19390 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19388 };
 
   /// @brief Field m_MediaType, offset: 0x10, size: 0x4, def value: None
   ::UnityEngine::Timeline::TimelineAsset_MediaType ___m_MediaType;

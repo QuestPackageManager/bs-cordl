@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/StaticOverridableSpriteColor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ColorType_def.hpp"
@@ -47,10 +47,10 @@ public:
 
   static inline ::GlobalNamespace::StaticOverridableSpriteColor* New_ctor();
 
-  /// @brief Method SetColor, addr 0x5d5a864, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method SetColor, addr 0x5d42124, size 0x38, virtual false, abstract: false, final false
   inline void SetColor(::UnityEngine::Color color);
 
-  /// @brief Method Start, addr 0x5d5a838, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5d420f8, size 0x2c, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::GlobalNamespace::ColorManager* const& __cordl_internal_get__colorManager() const;
@@ -83,7 +83,7 @@ public:
 
   constexpr void __cordl_internal_set__spriteRenderer(::UnityW<::UnityEngine::SpriteRenderer> value);
 
-  /// @brief Method .ctor, addr 0x5d5a89c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4215c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

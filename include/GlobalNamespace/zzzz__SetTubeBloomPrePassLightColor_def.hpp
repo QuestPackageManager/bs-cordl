@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SetTubeBloomPrePassLightColor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__TubeBloomPrePassLight_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(SetTubeBloomPrePassLightColor)
 namespace GlobalNamespace {
 class ColorSO;
@@ -33,7 +33,7 @@ public:
 
   static inline ::GlobalNamespace::SetTubeBloomPrePassLightColor* New_ctor();
 
-  /// @brief Method Start, addr 0x5e4a468, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e315d8, size 0x64, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::GlobalNamespace::ColorSO> const& __cordl_internal_get__color() const;
@@ -48,7 +48,7 @@ public:
 
   constexpr void __cordl_internal_set__tubeLights(::ArrayW<::UnityW<::GlobalNamespace::TubeBloomPrePassLight>> value);
 
-  /// @brief Method .ctor, addr 0x5e4a4cc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e3163c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

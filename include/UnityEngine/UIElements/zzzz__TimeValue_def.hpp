@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TimeValue.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__ContainerPropertyBag_1_def.hpp"
 #include "Unity/Properties/zzzz__Property_2_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TimeUnit_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -67,46 +67,46 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::UIElements::TimeValue>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::UIElements::TimeValue>*();
 
-  /// @brief Method Equals, addr 0x71498d8, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x7130b5c, size 0x94, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x71498b4, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x7130b38, size 0x24, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::TimeValue other);
 
-  /// @brief Method GetHashCode, addr 0x714996c, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x7130bf0, size 0x24, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x7149990, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x7130c14, size 0xf8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x7149854, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7130ad8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t value);
 
-  /// @brief Method .ctor, addr 0x7149860, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7130ae4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t value, ::UnityEngine::UIElements::TimeUnit unit);
 
-  /// @brief Method get_unit, addr 0x7149844, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_unit, addr 0x7130ac8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::TimeUnit get_unit();
 
-  /// @brief Method get_value, addr 0x7149834, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x7130ab8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_value();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::TimeValue>"
   constexpr ::System::IEquatable_1<::UnityEngine::UIElements::TimeValue>* i___System__IEquatable_1___UnityEngine__UIElements__TimeValue_();
 
-  /// @brief Method op_Equality, addr 0x7149874, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x7130af8, size 0x20, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::UIElements::TimeValue lhs, ::UnityEngine::UIElements::TimeValue rhs);
 
-  /// @brief Method op_Implicit, addr 0x714986c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x7130af0, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::TimeValue op_Implicit___UnityEngine__UIElements__TimeValue(float_t value);
 
-  /// @brief Method op_Inequality, addr 0x7149894, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x7130b18, size 0x20, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::UIElements::TimeValue lhs, ::UnityEngine::UIElements::TimeValue rhs);
 
-  /// @brief Method set_unit, addr 0x714984c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_unit, addr 0x7130ad0, size 0x8, virtual false, abstract: false, final false
   inline void set_unit(::UnityEngine::UIElements::TimeUnit value);
 
-  /// @brief Method set_value, addr 0x714983c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_value, addr 0x7130ac0, size 0x8, virtual false, abstract: false, final false
   inline void set_value(float_t value);
 
   // Ctor Parameters []
@@ -158,12 +158,12 @@ public:
   /// @brief Field <Name>k__BackingField, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__Name_k__BackingField, put = __cordl_internal_set__Name_k__BackingField)) ::StringW _Name_k__BackingField;
 
-  /// @brief Method GetValue, addr 0x7149c78, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x7130efc, size 0x8, virtual true, abstract: false, final false
   inline float_t GetValue(::by_ref<::UnityEngine::UIElements::TimeValue> container);
 
   static inline ::UnityEngine::UIElements::PropertyBag_TimeValue_ValueProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7149c80, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x7130f04, size 0x8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::TimeValue> container, float_t value);
 
   constexpr bool const& __cordl_internal_get__IsReadOnly_k__BackingField() const;
@@ -178,15 +178,15 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7149ba0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7130e24, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsReadOnly, addr 0x7149c70, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x7130ef4, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x7149c68, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x7130eec, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -243,12 +243,12 @@ public:
   /// @brief Field <Name>k__BackingField, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__Name_k__BackingField, put = __cordl_internal_set__Name_k__BackingField)) ::StringW _Name_k__BackingField;
 
-  /// @brief Method GetValue, addr 0x7149c98, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x7130f1c, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::TimeUnit GetValue(::by_ref<::UnityEngine::UIElements::TimeValue> container);
 
   static inline ::UnityEngine::UIElements::PropertyBag_TimeValue_UnitProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7149ca0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x7130f24, size 0x8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::TimeValue> container, ::UnityEngine::UIElements::TimeUnit value);
 
   constexpr bool const& __cordl_internal_get__IsReadOnly_k__BackingField() const;
@@ -263,15 +263,15 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7149c04, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7130e88, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsReadOnly, addr 0x7149c90, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x7130f14, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x7149c88, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x7130f0c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -324,7 +324,7 @@ public:
 
   static inline ::UnityEngine::UIElements::TimeValue_PropertyBag* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7149a88, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7130d0c, size 0x118, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

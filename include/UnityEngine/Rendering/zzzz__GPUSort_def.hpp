@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/GPUSort.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__BufferHandle_def.hpp"
 #include "UnityEngine/Rendering/zzzz__LocalKeyword_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(GPUSort)
@@ -87,10 +87,10 @@ namespace UnityEngine::Rendering {
 struct CORDL_TYPE GPUSort_SupportResources {
 public:
   // Declarations
-  /// @brief Method Dispose, addr 0x6c1fcd0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6c06f48, size 0x38, virtual false, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method Load, addr 0x6c1fc44, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Load, addr 0x6c06ebc, size 0x8c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::GPUSort_SupportResources Load(::UnityEngine::Rendering::GPUSort_RenderGraphResources renderGraphResources);
 
   // Ctor Parameters []
@@ -102,7 +102,7 @@ public:
   constexpr GPUSort_SupportResources(::UnityEngine::GraphicsBuffer* sortBufferKeys, ::UnityEngine::GraphicsBuffer* sortBufferValues) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9176 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9174 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -142,7 +142,7 @@ public:
                          ::UnityEngine::Rendering::GPUSort_SupportResources resources, int32_t workGroupCount) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9174 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9172 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -190,12 +190,12 @@ namespace UnityEngine::Rendering {
 struct CORDL_TYPE GPUSort_RenderGraphResources {
 public:
   // Declarations
-  /// @brief Method Create, addr 0x6c1fa98, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6c06d10, size 0x1ac, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::GPUSort_RenderGraphResources Create(int32_t count, ::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph,
                                                                               ::UnityEngine::Rendering::RenderGraphModule::IBaseRenderGraphBuilder* builder);
 
   /// [Obsolete("This Create signature is deprecated and will be removed in the future. Please use Create(IBaseRenderGraphBuilder) instead. #from(6000.3)")]
-  /// @brief Method Create, addr 0x6c1f9b0, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6c06c28, size 0xe8, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::GPUSort_RenderGraphResources Create(int32_t count, ::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph,
                                                                               ::UnityEngine::Rendering::RenderGraphModule::RenderGraphBuilder builder);
 
@@ -208,7 +208,7 @@ public:
   constexpr GPUSort_RenderGraphResources(::UnityEngine::Rendering::RenderGraphModule::BufferHandle sortBufferKeys, ::UnityEngine::Rendering::RenderGraphModule::BufferHandle sortBufferValues) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9175 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9173 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -244,7 +244,7 @@ public:
   constexpr GPUSort_SystemResources(::UnityW<::UnityEngine::ComputeShader> computeAsset) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9177 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9175 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -307,7 +307,7 @@ public:
   static ::UnityEngine::Rendering::GPUSort_Stage const LocalDisperse;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9178 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9176 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -340,22 +340,22 @@ public:
 
   using SystemResources = ::UnityEngine::Rendering::GPUSort_SystemResources;
 
-  /// @brief Method CopyBuffer, addr 0x6c1f534, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method CopyBuffer, addr 0x6c067ac, size 0x1e8, virtual false, abstract: false, final false
   inline void CopyBuffer(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::GraphicsBuffer* src, ::UnityEngine::GraphicsBuffer* dst);
 
-  /// @brief Method Dispatch, addr 0x6c1f7d8, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method Dispatch, addr 0x6c06a50, size 0x1d8, virtual false, abstract: false, final false
   inline void Dispatch(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::GPUSort_Args args);
 
-  /// @brief Method Dispatch, addr 0x6c1f72c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Dispatch, addr 0x6c069a4, size 0xac, virtual false, abstract: false, final false
   inline void Dispatch(::UnityEngine::Rendering::IComputeCommandBuffer* cmd, ::UnityEngine::Rendering::GPUSort_Args args);
 
-  /// @brief Method DispatchStage, addr 0x6c1f274, size 0x2c0, virtual false, abstract: false, final false
+  /// @brief Method DispatchStage, addr 0x6c064ec, size 0x2c0, virtual false, abstract: false, final false
   inline void DispatchStage(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::GPUSort_Args args, uint32_t h, ::UnityEngine::Rendering::GPUSort_Stage stage);
 
-  /// @brief Method DivRoundUp, addr 0x6c1f71c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method DivRoundUp, addr 0x6c06994, size 0x10, virtual false, abstract: false, final false
   static inline int32_t DivRoundUp(int32_t x, int32_t y);
 
-  /// @brief Method .ctor, addr 0x6c1f0bc, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c06334, size 0x1b8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::GPUSort_SystemResources resources);
 
   // Ctor Parameters []
@@ -367,7 +367,7 @@ public:
   constexpr GPUSort(::ArrayW<::UnityEngine::Rendering::LocalKeyword> m_Keywords, ::UnityEngine::Rendering::GPUSort_SystemResources resources) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9179 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9177 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

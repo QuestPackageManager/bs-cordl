@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/CommandListManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__List_1_def.hpp"
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TextureSlotCount_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CommandListManager)
 namespace System::Collections::Generic {
@@ -96,28 +96,28 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method AdvanceFrame, addr 0x71a05fc, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method AdvanceFrame, addr 0x7187880, size 0x13c, virtual false, abstract: false, final false
   inline void AdvanceFrame();
 
-  /// @brief Method BeginSerialize, addr 0x71a08e0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method BeginSerialize, addr 0x7187b64, size 0x28, virtual false, abstract: false, final false
   inline void BeginSerialize(::UnityEngine::UIElements::TextureSlotCount textureSlotCount);
 
-  /// @brief Method Dispose, addr 0x71a0b30, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x7187db4, size 0x8, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x71a0b38, size 0x52c, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x7187dbc, size 0x52c, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method EndSerialize, addr 0x71a0908, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method EndSerialize, addr 0x7187b8c, size 0x218, virtual false, abstract: false, final false
   inline void EndSerialize();
 
-  /// @brief Method GetOrCreateCommandList, addr 0x71a049c, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method GetOrCreateCommandList, addr 0x7187720, size 0x160, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::CommandList* GetOrCreateCommandList(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::Material* material,
                                                                              ::UnityEngine::UIElements::UIR::CommandFlags commandFlags);
 
   static inline ::UnityEngine::UIElements::UIR::CommandListManager* New_ctor(::System::IntPtr vertexDecl, ::System::IntPtr defaultStencilState);
 
-  /// @brief Method ResetUIRendererDrawCallData, addr 0x71a0738, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method ResetUIRendererDrawCallData, addr 0x71879bc, size 0x1a8, virtual false, abstract: false, final false
   inline void ResetUIRendererDrawCallData();
 
   constexpr bool const& __cordl_internal_get__disposed_k__BackingField() const;
@@ -180,21 +180,21 @@ public:
 
   constexpr void __cordl_internal_set_m_VertexDecl(::System::IntPtr value);
 
-  /// @brief Method .ctor, addr 0x71a02a0, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7187524, size 0x1f4, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr vertexDecl, ::System::IntPtr defaultStencilState);
 
-  /// @brief Method get_defaultCommandList, addr 0x71a0494, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_defaultCommandList, addr 0x7187718, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::CommandList* get_defaultCommandList();
 
   /// [CompilerGenerated]
-  /// @brief Method get_disposed, addr 0x71a0b20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_disposed, addr 0x7187da4, size 0x8, virtual false, abstract: false, final false
   inline bool get_disposed();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_disposed, addr 0x71a0b28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_disposed, addr 0x7187dac, size 0x8, virtual false, abstract: false, final false
   inline void set_disposed(bool value);
 
 protected:

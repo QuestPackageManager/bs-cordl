@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/FocusInEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -37,10 +37,10 @@ public:
 
   static inline ::UnityEngine::UIElements::FocusInEvent___c* New_ctor();
 
-  /// @brief Method <.cctor>b__0_0, addr 0x7268994, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__0_0, addr 0x724fc18, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::FocusInEvent* __cctor_b__0_0();
 
-  /// @brief Method .ctor, addr 0x7268990, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x724fc14, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::FocusInEvent___c* getStaticF___9();
@@ -79,18 +79,18 @@ public:
   // Declarations
   using __c = ::UnityEngine::UIElements::FocusInEvent___c;
 
-  /// @brief Method Init, addr 0x7268810, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x724fa94, size 0x58, virtual true, abstract: false, final false
   inline void Init();
 
-  /// @brief Method LocalInit, addr 0x7268868, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method LocalInit, addr 0x724faec, size 0xc, virtual false, abstract: false, final false
   inline void LocalInit();
 
   static inline ::UnityEngine::UIElements::FocusInEvent* New_ctor();
 
-  /// @brief Method PostDispatch, addr 0x72688cc, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method PostDispatch, addr 0x724fb50, size 0x70, virtual true, abstract: false, final false
   inline void PostDispatch(::UnityEngine::UIElements::IPanel* panel);
 
-  /// @brief Method .ctor, addr 0x7268874, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x724faf8, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

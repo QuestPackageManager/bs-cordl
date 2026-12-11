@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TrackLaneRingsPositionStepEffectSpawner.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BasicBeatmapEventType_def.hpp"
@@ -57,15 +57,15 @@ public:
   /// @brief Field _trackLaneRingsManager, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__trackLaneRingsManager, put = __cordl_internal_set__trackLaneRingsManager)) ::UnityW<::GlobalNamespace::TrackLaneRingsManager> _trackLaneRingsManager;
 
-  /// @brief Method HandleBeatmapEvent, addr 0x5e0156c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method HandleBeatmapEvent, addr 0x5de86dc, size 0x80, virtual false, abstract: false, final false
   inline void HandleBeatmapEvent(::GlobalNamespace::BasicBeatmapEventData* basicBeatmapEventData);
 
   static inline ::GlobalNamespace::TrackLaneRingsPositionStepEffectSpawner* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e01550, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5de86c0, size 0x1c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5e01428, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5de8598, size 0x128, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::GlobalNamespace::BeatmapCallbacksController* const& __cordl_internal_get__beatmapCallbacksController() const;
@@ -110,7 +110,7 @@ public:
 
   constexpr void __cordl_internal_set__trackLaneRingsManager(::UnityW<::GlobalNamespace::TrackLaneRingsManager> value);
 
-  /// @brief Method .ctor, addr 0x5e015ec, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de875c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

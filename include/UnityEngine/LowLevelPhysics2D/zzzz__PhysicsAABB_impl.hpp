@@ -8,7 +8,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::LowLevelPhysics2D::PhysicsAABB::*)()>(&::UnityEngine::LowLevelPhysics2D::PhysicsAABB::get_isValid)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x7012174;
+  constexpr static std::size_t addrs = 0x6ff93f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsAABB>(), { "get_isValid", {}, {} })));
@@ -20,7 +20,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Vector2 (::UnityEngine::LowLevelPhysics2D::PhysicsAABB::*)()>(&::UnityEngine::LowLevelPhysics2D::PhysicsAABB::get_lowerBound)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7012180;
+  constexpr static std::size_t addrs = 0x6ff9404;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsAABB>(), { "get_lowerBound", {}, {} })));
@@ -33,7 +33,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::PhysicsAABB::*)(::UnityEngine::Vector2)>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsAABB::set_lowerBound)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7012188;
+  constexpr static std::size_t addrs = 0x6ff940c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -46,7 +46,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Vector2 (::UnityEngine::LowLevelPhysics2D::PhysicsAABB::*)()>(&::UnityEngine::LowLevelPhysics2D::PhysicsAABB::get_upperBound)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7012190;
+  constexpr static std::size_t addrs = 0x6ff9414;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::PhysicsAABB>(), { "get_upperBound", {}, {} })));
@@ -59,7 +59,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::PhysicsAABB::*)(::UnityEngine::Vector2)>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsAABB::set_upperBound)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7012198;
+  constexpr static std::size_t addrs = 0x6ff941c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -72,7 +72,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::LowLevelPhysics2D::PhysicsAABB::*)()>(&::UnityEngine::LowLevelPhysics2D::PhysicsAABB::ToString)> {
   constexpr static std::size_t size = 0xf4;
-  constexpr static std::size_t addrs = 0x70121a0;
+  constexpr static std::size_t addrs = 0x6ff9424;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

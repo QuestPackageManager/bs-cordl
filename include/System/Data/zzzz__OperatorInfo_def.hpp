@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Data/OperatorInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/zzzz__Nodes_def.hpp"
@@ -53,7 +53,7 @@ public:
 
   constexpr void __cordl_internal_set__type(::System::Data::Nodes value);
 
-  /// @brief Method .ctor, addr 0x649a618, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6481890, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::Nodes type, int32_t op, int32_t pri);
 
 protected:
@@ -71,7 +71,7 @@ public:
   OperatorInfo(OperatorInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14066 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14064 };
 
   /// @brief Field _type, offset: 0x10, size: 0x4, def value: None
   ::System::Data::Nodes ____type;

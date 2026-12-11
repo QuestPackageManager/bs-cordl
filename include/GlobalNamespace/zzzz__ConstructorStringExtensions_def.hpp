@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ConstructorStringExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__IConstructorStringGenerator_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ConstructorStringExtensions)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -40,15 +40,15 @@ public:
   static inline ::StringW ToConstructorString(::System::Collections::Generic::List_1<T>* list);
 
   /// [Extension]
-  /// @brief Method ToConstructorString, addr 0x35d3158, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method ToConstructorString, addr 0x35bd970, size 0x118, virtual false, abstract: false, final false
   static inline ::StringW ToConstructorString(::UnityEngine::Pose pose);
 
   /// [Extension]
-  /// @brief Method ToConstructorString, addr 0x35d2fb4, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method ToConstructorString, addr 0x35bd7cc, size 0x1a4, virtual false, abstract: false, final false
   static inline ::StringW ToConstructorString(::UnityEngine::Quaternion quaternion);
 
   /// [Extension]
-  /// @brief Method ToConstructorString, addr 0x35d2ed8, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method ToConstructorString, addr 0x35bd6f0, size 0xdc, virtual false, abstract: false, final false
   static inline ::StringW ToConstructorString(::UnityEngine::Vector3 vector);
 
 protected:
@@ -66,7 +66,7 @@ public:
   ConstructorStringExtensions(ConstructorStringExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21367 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21365 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

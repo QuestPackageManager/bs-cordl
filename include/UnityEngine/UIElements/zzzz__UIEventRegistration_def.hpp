@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIEventRegistration.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -46,25 +46,25 @@ public:
 
   static inline ::UnityEngine::UIElements::UIEventRegistration___c* New_ctor();
 
-  /// @brief Method <.cctor>b__1_0, addr 0x717e92c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__1_0, addr 0x7165bb0, size 0x50, virtual false, abstract: false, final false
   inline void __cctor_b__1_0();
 
-  /// @brief Method <.cctor>b__1_1, addr 0x717e97c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__1_1, addr 0x7165c00, size 0x50, virtual false, abstract: false, final false
   inline void __cctor_b__1_1();
 
-  /// @brief Method <.cctor>b__1_2, addr 0x717e9cc, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__1_2, addr 0x7165c50, size 0x68, virtual false, abstract: false, final false
   inline bool __cctor_b__1_2(int32_t i, ::System::IntPtr ptr);
 
-  /// @brief Method <.cctor>b__1_3, addr 0x717ea34, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__1_3, addr 0x7165cb8, size 0x50, virtual false, abstract: false, final false
   inline void __cctor_b__1_3();
 
-  /// @brief Method <.cctor>b__1_4, addr 0x717ea84, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__1_4, addr 0x7165d08, size 0x58, virtual false, abstract: false, final false
   inline bool __cctor_b__1_4(::System::Exception* exception);
 
-  /// @brief Method <.cctor>b__1_5, addr 0x717eadc, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__1_5, addr 0x7165d60, size 0x50, virtual false, abstract: false, final false
   inline void __cctor_b__1_5();
 
-  /// @brief Method .ctor, addr 0x717e928, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7165bac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::UIEventRegistration___c* getStaticF___9();
@@ -107,25 +107,25 @@ public:
   /// @brief Field s_Utilities, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_Utilities, put = setStaticF_s_Utilities)) ::System::Collections::Generic::List_1<::UnityEngine::UIElements::IUIElementsUtility*>* s_Utilities;
 
-  /// @brief Method CleanupRoots, addr 0x717e594, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method CleanupRoots, addr 0x7165818, size 0x1a0, virtual false, abstract: false, final false
   static inline void CleanupRoots();
 
-  /// @brief Method EndContainerGUIFromException, addr 0x717e1c8, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method EndContainerGUIFromException, addr 0x716544c, size 0x1f8, virtual false, abstract: false, final false
   static inline bool EndContainerGUIFromException(::System::Exception* exception);
 
-  /// @brief Method MakeCurrentIMGUIContainerDirty, addr 0x717e734, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method MakeCurrentIMGUIContainerDirty, addr 0x71659b8, size 0x1a0, virtual false, abstract: false, final false
   static inline void MakeCurrentIMGUIContainerDirty();
 
-  /// @brief Method ProcessEvent, addr 0x717e3c0, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method ProcessEvent, addr 0x7165644, size 0x1d4, virtual false, abstract: false, final false
   static inline bool ProcessEvent(int32_t instanceID, ::System::IntPtr nativeEventPtr);
 
-  /// @brief Method RegisterUIElementSystem, addr 0x717de00, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method RegisterUIElementSystem, addr 0x7165084, size 0x8c, virtual false, abstract: false, final false
   static inline void RegisterUIElementSystem(::UnityEngine::UIElements::IUIElementsUtility* utility);
 
-  /// @brief Method ReleaseCapture, addr 0x717e028, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method ReleaseCapture, addr 0x71652ac, size 0x1a0, virtual false, abstract: false, final false
   static inline void ReleaseCapture();
 
-  /// @brief Method TakeCapture, addr 0x717de8c, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method TakeCapture, addr 0x7165110, size 0x19c, virtual false, abstract: false, final false
   static inline void TakeCapture();
 
   static inline ::System::Collections::Generic::List_1<::UnityEngine::UIElements::IUIElementsUtility*>* getStaticF_s_Utilities();

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Res.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Res)
 namespace System {
 class Object;
@@ -24,10 +24,10 @@ namespace System::Xml {
 class CORDL_TYPE Res : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetString, addr 0x6740d54, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetString, addr 0x6727fcc, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW GetString(::StringW name);
 
-  /// @brief Method GetString, addr 0x67423fc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetString, addr 0x6729674, size 0x10, virtual false, abstract: false, final false
   static inline ::StringW GetString(::StringW name, /* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
 protected:
@@ -45,7 +45,7 @@ public:
   Res(Res const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11438 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11436 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

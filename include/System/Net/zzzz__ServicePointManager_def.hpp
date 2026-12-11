@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/ServicePointManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/zzzz__SecurityProtocolType_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ServicePointManager)
 namespace System::Collections::Concurrent {
@@ -68,10 +68,10 @@ public:
   /// @brief Field use_connect, offset 0x20, size 0x1
   __declspec(property(get = __cordl_internal_get_use_connect, put = __cordl_internal_set_use_connect)) bool use_connect;
 
-  /// @brief Method Equals, addr 0x67a3974, size 0x100, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x678abec, size 0x100, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x67a38b4, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x678ab2c, size 0xc0, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::Net::ServicePointManager_SPKey* New_ctor(::System::Uri* uri, ::System::Uri* proxy, bool use_connect);
@@ -94,10 +94,10 @@ public:
 
   constexpr void __cordl_internal_set_use_connect(bool value);
 
-  /// @brief Method .ctor, addr 0x67a33d4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x678a64c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Uri* uri, ::System::Uri* proxy, bool use_connect);
 
-  /// @brief Method get_UsesProxy, addr 0x67a3854, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_UsesProxy, addr 0x678aacc, size 0x60, virtual false, abstract: false, final false
   inline bool get_UsesProxy();
 
 protected:
@@ -115,7 +115,7 @@ public:
   ServicePointManager_SPKey(ServicePointManager_SPKey const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12566 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12564 };
 
   /// @brief Field uri, offset: 0x10, size: 0x8, def value: None
   ::System::Uri* ___uri;
@@ -191,19 +191,19 @@ public:
   /// @brief Field useNagle, offset 0xffffffff, size 0x1
   __declspec(property(get = getStaticF_useNagle, put = setStaticF_useNagle)) bool useNagle;
 
-  /// @brief Method CloseConnectionGroup, addr 0x67a33e0, size 0x3d8, virtual false, abstract: false, final false
+  /// @brief Method CloseConnectionGroup, addr 0x678a658, size 0x3d8, virtual false, abstract: false, final false
   static inline void CloseConnectionGroup(::StringW connectionGroupName);
 
-  /// @brief Method FindServicePoint, addr 0x67a3378, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method FindServicePoint, addr 0x678a5f0, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Net::ServicePoint* FindServicePoint(::System::Uri* address);
 
-  /// @brief Method FindServicePoint, addr 0x6796d34, size 0x678, virtual false, abstract: false, final false
+  /// @brief Method FindServicePoint, addr 0x677dfac, size 0x678, virtual false, abstract: false, final false
   static inline ::System::Net::ServicePoint* FindServicePoint(::System::Uri* address, ::System::Net::IWebProxy* proxy);
 
-  /// @brief Method GetLegacyCertificatePolicy, addr 0x67a2f60, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetLegacyCertificatePolicy, addr 0x678a1d8, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Net::ICertificatePolicy* GetLegacyCertificatePolicy();
 
-  /// @brief Method RemoveServicePoint, addr 0x67a37b8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method RemoveServicePoint, addr 0x678aa30, size 0x9c, virtual false, abstract: false, final false
   static inline void RemoveServicePoint(::System::Net::ServicePoint* sp);
 
   static inline bool getStaticF__checkCRL();
@@ -234,19 +234,19 @@ public:
 
   static inline bool getStaticF_useNagle();
 
-  /// @brief Method get_CheckCertificateRevocationList, addr 0x67a2fbc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_CheckCertificateRevocationList, addr 0x678a234, size 0x5c, virtual false, abstract: false, final false
   static inline bool get_CheckCertificateRevocationList();
 
-  /// @brief Method get_DnsRefreshTimeout, addr 0x67a30c8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_DnsRefreshTimeout, addr 0x678a340, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_DnsRefreshTimeout();
 
-  /// @brief Method get_SecurityProtocol, addr 0x67a3124, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_SecurityProtocol, addr 0x678a39c, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Net::SecurityProtocolType get_SecurityProtocol();
 
-  /// @brief Method get_ServerCertValidationCallback, addr 0x67a3180, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_ServerCertValidationCallback, addr 0x678a3f8, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Net::ServerCertValidationCallback* get_ServerCertValidationCallback();
 
-  /// @brief Method get_ServerCertificateValidationCallback, addr 0x67a31dc, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method get_ServerCertificateValidationCallback, addr 0x678a454, size 0x8c, virtual false, abstract: false, final false
   static inline ::System::Net::Security::RemoteCertificateValidationCallback* get_ServerCertificateValidationCallback();
 
   static inline void setStaticF__checkCRL(bool value);
@@ -277,13 +277,13 @@ public:
 
   static inline void setStaticF_useNagle(bool value);
 
-  /// @brief Method set_DefaultConnectionLimit, addr 0x67a3018, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method set_DefaultConnectionLimit, addr 0x678a290, size 0xb0, virtual false, abstract: false, final false
   static inline void set_DefaultConnectionLimit(int32_t value);
 
-  /// @brief Method set_Expect100Continue, addr 0x67a3314, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_Expect100Continue, addr 0x678a58c, size 0x64, virtual false, abstract: false, final false
   static inline void set_Expect100Continue(bool value);
 
-  /// @brief Method set_ServerCertificateValidationCallback, addr 0x67a3268, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method set_ServerCertificateValidationCallback, addr 0x678a4e0, size 0xac, virtual false, abstract: false, final false
   static inline void set_ServerCertificateValidationCallback(::System::Net::Security::RemoteCertificateValidationCallback* value);
 
 protected:
@@ -301,7 +301,7 @@ public:
   ServicePointManager(ServicePointManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12567 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12565 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

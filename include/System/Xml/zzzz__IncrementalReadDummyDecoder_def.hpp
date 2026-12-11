@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/IncrementalReadDummyDecoder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__IncrementalReadDecoder_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(IncrementalReadDummyDecoder)
 namespace System {
@@ -29,27 +29,27 @@ public:
 
   __declspec(property(get = get_IsFull)) bool IsFull;
 
-  /// @brief Method Decode, addr 0x661686c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Decode, addr 0x65fdae4, size 0x8, virtual true, abstract: false, final false
   inline int32_t Decode(::ArrayW<char16_t> chars, int32_t startPos, int32_t len);
 
-  /// @brief Method Decode, addr 0x6616874, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Decode, addr 0x65fdaec, size 0x8, virtual true, abstract: false, final false
   inline int32_t Decode(::StringW str, int32_t startPos, int32_t len);
 
   static inline ::System::Xml::IncrementalReadDummyDecoder* New_ctor();
 
-  /// @brief Method Reset, addr 0x661687c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x65fdaf4, size 0x4, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SetNextOutputBuffer, addr 0x6616868, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetNextOutputBuffer, addr 0x65fdae0, size 0x4, virtual true, abstract: false, final false
   inline void SetNextOutputBuffer(::System::Array* array, int32_t offset, int32_t len);
 
-  /// @brief Method .ctor, addr 0x6616880, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65fdaf8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_DecodedCount, addr 0x6616858, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_DecodedCount, addr 0x65fdad0, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_DecodedCount();
 
-  /// @brief Method get_IsFull, addr 0x6616860, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsFull, addr 0x65fdad8, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsFull();
 
 protected:
@@ -67,7 +67,7 @@ public:
   IncrementalReadDummyDecoder(IncrementalReadDummyDecoder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11257 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11255 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

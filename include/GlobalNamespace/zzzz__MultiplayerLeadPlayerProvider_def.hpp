@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLeadPlayerProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(MultiplayerLeadPlayerProvider)
 namespace GlobalNamespace {
@@ -62,27 +62,27 @@ public:
   /// @brief Field newLeaderWasSelectedEvent, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get_newLeaderWasSelectedEvent, put = __cordl_internal_set_newLeaderWasSelectedEvent)) ::System::Action_1<::StringW>* newLeaderWasSelectedEvent;
 
-  /// @brief Method HandleFirstPlayerDidChange, addr 0x5e33f84, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method HandleFirstPlayerDidChange, addr 0x5e1b0f4, size 0x110, virtual false, abstract: false, final false
   inline void HandleFirstPlayerDidChange(::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer* firstPlayer);
 
-  /// @brief Method HandleStateChanged, addr 0x5e33be0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method HandleStateChanged, addr 0x5e1ad50, size 0x10, virtual false, abstract: false, final false
   inline void HandleStateChanged(::GlobalNamespace::MultiplayerController_State state);
 
   static inline ::GlobalNamespace::MultiplayerLeadPlayerProvider* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e33bf0, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e1ad60, size 0x19c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5e33b2c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e1ac9c, size 0xb4, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method StartProviding, addr 0x5e33ee0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method StartProviding, addr 0x5e1b050, size 0xa4, virtual false, abstract: false, final false
   inline void StartProviding();
 
-  /// @brief Method StopProviding, addr 0x5e33e40, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method StopProviding, addr 0x5e1afb0, size 0xa0, virtual false, abstract: false, final false
   inline void StopProviding();
 
-  /// @brief Method Update, addr 0x5e33d8c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e1aefc, size 0xb4, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr float_t const& __cordl_internal_get__currentLeadingPlayerStartTime() const;
@@ -133,15 +133,15 @@ public:
 
   constexpr void __cordl_internal_set_newLeaderWasSelectedEvent(::System::Action_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x5e34094, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e1b204, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_newLeaderWasSelectedEvent, addr 0x5e30c6c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_newLeaderWasSelectedEvent, addr 0x5e17ddc, size 0xc0, virtual false, abstract: false, final false
   inline void add_newLeaderWasSelectedEvent(::System::Action_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_newLeaderWasSelectedEvent, addr 0x5e30a5c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_newLeaderWasSelectedEvent, addr 0x5e17bcc, size 0xc0, virtual false, abstract: false, final false
   inline void remove_newLeaderWasSelectedEvent(::System::Action_1<::StringW>* value);
 
 protected:

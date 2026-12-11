@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Utilities/CSharpCodeHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CSharpCodeHelpers)
 // Forward declare root types
 namespace UnityEngine::InputSystem::Utilities {
@@ -20,19 +20,19 @@ namespace UnityEngine::InputSystem::Utilities {
 class CORDL_TYPE CSharpCodeHelpers : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method IsEmptyOrProperIdentifier, addr 0x696796c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method IsEmptyOrProperIdentifier, addr 0x694ebe4, size 0x18, virtual false, abstract: false, final false
   static inline bool IsEmptyOrProperIdentifier(::StringW name);
 
-  /// @brief Method IsEmptyOrProperNamespaceName, addr 0x6967984, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method IsEmptyOrProperNamespaceName, addr 0x694ebfc, size 0xd4, virtual false, abstract: false, final false
   static inline bool IsEmptyOrProperNamespaceName(::StringW name);
 
-  /// @brief Method IsProperIdentifier, addr 0x6967898, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method IsProperIdentifier, addr 0x694eb10, size 0xd4, virtual false, abstract: false, final false
   static inline bool IsProperIdentifier(::StringW name);
 
-  /// @brief Method MakeIdentifier, addr 0x6967a58, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method MakeIdentifier, addr 0x694ecd0, size 0x210, virtual false, abstract: false, final false
   static inline ::StringW MakeIdentifier(::StringW name, ::StringW suffix);
 
-  /// @brief Method MakeTypeName, addr 0x6967c68, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method MakeTypeName, addr 0x694eee0, size 0xdc, virtual false, abstract: false, final false
   static inline ::StringW MakeTypeName(::StringW name, ::StringW suffix);
 
 protected:
@@ -50,7 +50,7 @@ public:
   CSharpCodeHelpers(CSharpCodeHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11126 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11124 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

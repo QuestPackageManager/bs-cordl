@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/StringReference.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StringReference)
@@ -34,22 +34,22 @@ public:
 
   __declspec(property(get = get_StartIndex)) int32_t StartIndex;
 
-  /// @brief Method ToString, addr 0x618a140, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x61713ac, size 0x10, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x618a134, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61713a0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<char16_t> chars, int32_t startIndex, int32_t length);
 
-  /// @brief Method get_Chars, addr 0x618a11c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Chars, addr 0x6171388, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<char16_t> get_Chars();
 
-  /// @brief Method get_Item, addr 0x618a0ec, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6171358, size 0x30, virtual false, abstract: false, final false
   inline char16_t get_Item(int32_t i);
 
-  /// @brief Method get_Length, addr 0x618a12c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Length, addr 0x6171398, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Length();
 
-  /// @brief Method get_StartIndex, addr 0x618a124, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_StartIndex, addr 0x6171390, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_StartIndex();
 
   // Ctor Parameters []
@@ -61,7 +61,7 @@ public:
   constexpr StringReference(::ArrayW<char16_t> _chars, int32_t _startIndex, int32_t _length) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13706 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13704 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/SceneShaderWarmup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Rendering/zzzz__PassType_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(SceneShaderWarmup)
@@ -116,7 +116,7 @@ public:
   static ::BGLib::UnityExtension::SceneShaderWarmup_LogLevel const Verbose;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21435 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21433 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -166,26 +166,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x35d95d0, size 0x142c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35c3de8, size 0x142c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::BGLib::UnityExtension::SceneShaderWarmup__WarmupShaders_d__8* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35da9fc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35c5214, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35daa04, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35c521c, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35daa3c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35c5254, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x35d95cc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x35c3de4, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -213,7 +213,7 @@ public:
   constexpr void __cordl_internal_set__shaderVariants_5__3(::UnityW<::UnityEngine::ShaderVariantCollection> value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x35d92ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c3b04, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -240,7 +240,7 @@ public:
   SceneShaderWarmup__WarmupShaders_d__8(SceneShaderWarmup__WarmupShaders_d__8 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21436 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21434 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -300,14 +300,14 @@ public:
   __declspec(property(get = getStaticF__variantsPerStep, put = setStaticF__variantsPerStep)) ::GlobalNamespace::IntCvar* _variantsPerStep;
 
   /// [RuntimeInitializeOnLoadMethod]
-  /// @brief Method Initialize, addr 0x35d91dc, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x35c39f4, size 0xc4, virtual false, abstract: false, final false
   static inline void Initialize();
 
-  /// @brief Method Log, addr 0x35d92f4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Log, addr 0x35c3b0c, size 0x8c, virtual false, abstract: false, final false
   static inline void Log(::StringW message);
 
   /// [IteratorStateMachine(typeof(BGLib.UnityExtension.SceneShaderWarmup::<WarmupShaders>d__8))]
-  /// @brief Method WarmupShaders, addr 0x35d92a0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method WarmupShaders, addr 0x35c3ab8, size 0x4c, virtual false, abstract: false, final false
   static inline ::System::Collections::IEnumerator* WarmupShaders();
 
   static inline ::GlobalNamespace::BoolCvar* getStaticF__enabled();
@@ -349,7 +349,7 @@ public:
   SceneShaderWarmup(SceneShaderWarmup const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21437 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21435 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

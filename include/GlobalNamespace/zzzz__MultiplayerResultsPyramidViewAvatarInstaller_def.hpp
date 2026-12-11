@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerResultsPyramidViewAvatarInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__MonoInstaller_def.hpp"
@@ -25,7 +25,7 @@ public:
   /// @brief Field _connectedPlayer, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__connectedPlayer, put = __cordl_internal_set__connectedPlayer)) ::GlobalNamespace::IBeatSaberConnectedPlayer* _connectedPlayer;
 
-  /// @brief Method InstallBindings, addr 0x5e3d368, size 0x2e0, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x5e244d8, size 0x2e0, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::MultiplayerResultsPyramidViewAvatarInstaller* New_ctor();
@@ -36,7 +36,7 @@ public:
 
   constexpr void __cordl_internal_set__connectedPlayer(::GlobalNamespace::IBeatSaberConnectedPlayer* value);
 
-  /// @brief Method .ctor, addr 0x5e3d648, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e247b8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

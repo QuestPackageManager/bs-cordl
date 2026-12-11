@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ShowTextOnGameEventController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(ShowTextOnGameEventController)
 namespace GlobalNamespace {
@@ -49,13 +49,13 @@ public:
   /// @brief Field _textFadeTransitions, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__textFadeTransitions, put = __cordl_internal_set__textFadeTransitions)) ::UnityW<::GlobalNamespace::TextFadeTransitions> _textFadeTransitions;
 
-  /// @brief Method Deinit, addr 0x5e45cd8, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Deinit, addr 0x5e2ce48, size 0x8c, virtual false, abstract: false, final false
   inline void Deinit();
 
-  /// @brief Method HandleGameEvent, addr 0x5e45d68, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method HandleGameEvent, addr 0x5e2ced8, size 0x3c, virtual false, abstract: false, final false
   inline void HandleGameEvent();
 
-  /// @brief Method Init, addr 0x5e45be0, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5e2cd50, size 0xa8, virtual false, abstract: false, final false
   inline void Init(::GlobalNamespace::TextFadeTransitions* textFadeTransitions);
 
   static inline ::GlobalNamespace::ShowTextOnGameEventController_EventTextBinding* New_ctor();
@@ -84,7 +84,7 @@ public:
 
   constexpr void __cordl_internal_set__textFadeTransitions(::UnityW<::GlobalNamespace::TextFadeTransitions> value);
 
-  /// @brief Method .ctor, addr 0x5e45da4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2cf14, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -151,12 +151,12 @@ public:
   /// @brief Field _textFadeTransitions, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__textFadeTransitions, put = __cordl_internal_set__textFadeTransitions)) ::UnityW<::GlobalNamespace::TextFadeTransitions> _textFadeTransitions;
 
-  /// @brief Method Awake, addr 0x5e45b80, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e2ccf0, size 0x60, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::ShowTextOnGameEventController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e45c88, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e2cdf8, size 0x50, virtual false, abstract: false, final false
   inline void OnDestroy();
 
   constexpr ::ArrayW<::GlobalNamespace::ShowTextOnGameEventController_EventTextBinding*> const& __cordl_internal_get__eventTextBindings() const;
@@ -171,7 +171,7 @@ public:
 
   constexpr void __cordl_internal_set__textFadeTransitions(::UnityW<::GlobalNamespace::TextFadeTransitions> value);
 
-  /// @brief Method .ctor, addr 0x5e45d64, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2ced4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

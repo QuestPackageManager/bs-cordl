@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Macs/VmpcMac.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(VmpcMac)
 namespace Org::BouncyCastle::Crypto {
@@ -66,24 +66,24 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IMac"
   constexpr operator ::Org::BouncyCastle::Crypto::IMac*() noexcept;
 
-  /// @brief Method BlockUpdate, addr 0x36a0500, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method BlockUpdate, addr 0x368ad18, size 0xe0, virtual true, abstract: false, final false
   inline void BlockUpdate(::ArrayW<uint8_t> input, int32_t inOff, int32_t len);
 
-  /// @brief Method DoFinal, addr 0x369f9f8, size 0x438, virtual true, abstract: false, final false
+  /// @brief Method DoFinal, addr 0x368a210, size 0x438, virtual true, abstract: false, final false
   inline int32_t DoFinal(::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method GetMacSize, addr 0x369fe74, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetMacSize, addr 0x368a68c, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetMacSize();
 
-  /// @brief Method Init, addr 0x369fe7c, size 0x1b8, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x368a694, size 0x1b8, virtual true, abstract: false, final false
   inline void Init(::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Macs::VmpcMac* New_ctor();
 
-  /// @brief Method Reset, addr 0x36a0228, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x368aa40, size 0xa0, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Update, addr 0x36a02c8, size 0x238, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x368aae0, size 0x238, virtual true, abstract: false, final false
   inline void Update(uint8_t input);
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get_P() const;
@@ -152,16 +152,16 @@ public:
 
   constexpr void __cordl_internal_set_x4(uint8_t value);
 
-  /// @brief Method .ctor, addr 0x36a05e0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x368adf8, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AlgorithmName, addr 0x369fe30, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x368a648, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IMac"
   constexpr ::Org::BouncyCastle::Crypto::IMac* i___Org__BouncyCastle__Crypto__IMac() noexcept;
 
-  /// @brief Method initKey, addr 0x36a0034, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method initKey, addr 0x368a84c, size 0x1f4, virtual false, abstract: false, final false
   inline void initKey(::ArrayW<uint8_t> keyBytes, ::ArrayW<uint8_t> ivBytes);
 
 protected:

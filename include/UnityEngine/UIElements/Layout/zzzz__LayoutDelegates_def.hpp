@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Layout/LayoutDelegates.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -60,11 +60,11 @@ public:
   __declspec(property(get = getStaticF_s_InvokeMeasureFunctionMarker, put = setStaticF_s_InvokeMeasureFunctionMarker)) ::Unity::Profiling::ProfilerMarker s_InvokeMeasureFunctionMarker;
 
   /// [MonoPInvokeCallback(typeof(UnityEngine.UIElements.Layout.InvokeBaselineFunctionDelegate))]
-  /// @brief Method InvokeBaselineFunction, addr 0x71d6150, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method InvokeBaselineFunction, addr 0x71bd3d4, size 0x1d4, virtual false, abstract: false, final false
   static inline float_t InvokeBaselineFunction(::by_ref<::UnityEngine::UIElements::Layout::LayoutNode> node, float_t width, float_t height);
 
   /// [MonoPInvokeCallback(typeof(UnityEngine.UIElements.Layout.InvokeMeasureFunctionDelegate))]
-  /// @brief Method InvokeMeasureFunction, addr 0x71d5eac, size 0x2a4, virtual false, abstract: false, final false
+  /// @brief Method InvokeMeasureFunction, addr 0x71bd130, size 0x2a4, virtual false, abstract: false, final false
   static inline void InvokeMeasureFunction(::by_ref<::UnityEngine::UIElements::Layout::LayoutNode> node, float_t width, ::UnityEngine::UIElements::Layout::LayoutMeasureMode widthMode, float_t height,
                                            ::UnityEngine::UIElements::Layout::LayoutMeasureMode heightMode, ::by_ref<::System::IntPtr> exception,
                                            ::by_ref<::UnityEngine::UIElements::Layout::LayoutSize> result);

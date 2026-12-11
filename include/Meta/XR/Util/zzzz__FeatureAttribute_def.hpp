@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/Util/FeatureAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/Util/zzzz__Feature_def.hpp"
@@ -37,11 +37,11 @@ public:
 
   constexpr void __cordl_internal_set__Feature_k__BackingField(::Meta::XR::Util::Feature value);
 
-  /// @brief Method .ctor, addr 0x62a77a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x628ea0c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Meta::XR::Util::Feature feature);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Feature, addr 0x62a77a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Feature, addr 0x628ea14, size 0x8, virtual false, abstract: false, final false
   inline ::Meta::XR::Util::Feature get_Feature();
 
 protected:
@@ -59,7 +59,7 @@ public:
   FeatureAttribute(FeatureAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8698 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8696 };
 
   /// [CompilerGenerated]
   /// @brief Field <Feature>k__BackingField, offset: 0x10, size: 0x4, def value: None

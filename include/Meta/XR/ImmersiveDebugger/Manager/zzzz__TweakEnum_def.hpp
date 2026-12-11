@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Manager/TweakEnum.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/Manager/zzzz__Tweak_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(TweakEnum)
 namespace Meta::XR::ImmersiveDebugger::Utils {
@@ -60,25 +60,25 @@ public:
 
   constexpr void __cordl_internal_set__enumType(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x5eba2ec, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ea1558, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::MemberInfo* memberInfo, ::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle instanceHandle, ::Meta::XR::ImmersiveDebugger::DebugMember* attribute,
                     ::System::Type* enumType);
 
-  /// @brief Method get_Member, addr 0x5eba2e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Member, addr 0x5ea1550, size 0x8, virtual false, abstract: false, final false
   inline ::System::Reflection::MemberInfo* get_Member();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Tween, addr 0x5eba314, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Tween, addr 0x5ea1580, size 0x8, virtual true, abstract: false, final false
   inline float_t get_Tween();
 
-  /// @brief Method get_Value, addr 0x5eaebc4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x5e95e30, size 0x2c, virtual false, abstract: false, final false
   inline ::StringW get_Value();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Tween, addr 0x5eba31c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_Tween, addr 0x5ea1588, size 0x8, virtual true, abstract: false, final false
   inline void set_Tween(float_t value);
 
-  /// @brief Method set_Value, addr 0x5eaea9c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method set_Value, addr 0x5e95d08, size 0x54, virtual false, abstract: false, final false
   inline void set_Value(::StringW value);
 
 protected:
@@ -96,7 +96,7 @@ public:
   TweakEnum(TweakEnum const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19019 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19017 };
 
   /// @brief Field _enumType, offset: 0x40, size: 0x8, def value: None
   ::System::Type* ____enumType;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/UnsafeQueueData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -41,13 +41,13 @@ public:
   static inline ::Unity::Collections::UnsafeQueueBlockHeader* AllocateWriteBlockMT(::Unity::Collections::UnsafeQueueData* data, ::Unity::Collections::AllocatorManager_AllocatorHandle allocator,
                                                                                    int32_t threadIndex);
 
-  /// @brief Method DeallocateQueue, addr 0x6930514, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method DeallocateQueue, addr 0x691778c, size 0x9c, virtual false, abstract: false, final false
   static inline void DeallocateQueue(::Unity::Collections::UnsafeQueueData* data, ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
-  /// @brief Method GetCurrentWriteBlockTLS, addr 0x69304f4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentWriteBlockTLS, addr 0x691776c, size 0x10, virtual false, abstract: false, final false
   inline ::Unity::Collections::UnsafeQueueBlockHeader* GetCurrentWriteBlockTLS(int32_t threadIndex);
 
-  /// @brief Method SetCurrentWriteBlockTLS, addr 0x6930504, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetCurrentWriteBlockTLS, addr 0x691777c, size 0x10, virtual false, abstract: false, final false
   inline void SetCurrentWriteBlockTLS(int32_t threadIndex, ::Unity::Collections::UnsafeQueueBlockHeader* currentWriteBlock);
 
   // Ctor Parameters []
@@ -60,7 +60,7 @@ public:
   constexpr UnsafeQueueData(::System::IntPtr m_FirstBlock, ::System::IntPtr m_LastBlock, int32_t m_MaxItems, int32_t m_CurrentRead, uint8_t* m_CurrentWriteBlockTLS) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16015 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16013 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

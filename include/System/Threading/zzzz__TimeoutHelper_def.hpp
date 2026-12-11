@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/TimeoutHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -20,10 +20,10 @@ namespace System::Threading {
 class CORDL_TYPE TimeoutHelper : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetTime, addr 0x61016f8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetTime, addr 0x60e8964, size 0x4, virtual false, abstract: false, final false
   static inline uint32_t GetTime();
 
-  /// @brief Method UpdateTimeOut, addr 0x61017f4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method UpdateTimeOut, addr 0x60e8a60, size 0x34, virtual false, abstract: false, final false
   static inline int32_t UpdateTimeOut(uint32_t startTime, int32_t originalWaitMillisecondsTimeout);
 
 protected:

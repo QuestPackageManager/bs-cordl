@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlCDataSection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__XmlCharacterData_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlCDataSection)
 namespace System::Xml::XPath {
 struct XPathNodeType;
@@ -49,39 +49,39 @@ public:
 
   __declspec(property(get = get_XPNodeType)) ::System::Xml::XPath::XPathNodeType XPNodeType;
 
-  /// @brief Method CloneNode, addr 0x671f7e4, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method CloneNode, addr 0x6706a5c, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* CloneNode(bool deep);
 
   static inline ::System::Xml::XmlCDataSection* New_ctor(::StringW data, ::System::Xml::XmlDocument* doc);
 
-  /// @brief Method WriteContentTo, addr 0x671f880, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method WriteContentTo, addr 0x6706af8, size 0x4, virtual true, abstract: false, final false
   inline void WriteContentTo(::System::Xml::XmlWriter* w);
 
-  /// @brief Method WriteTo, addr 0x671f840, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method WriteTo, addr 0x6706ab8, size 0x40, virtual true, abstract: false, final false
   inline void WriteTo(::System::Xml::XmlWriter* w);
 
-  /// @brief Method .ctor, addr 0x671f6b8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6706930, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::StringW data, ::System::Xml::XmlDocument* doc);
 
-  /// @brief Method get_IsText, addr 0x671f88c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsText, addr 0x6706b04, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsText();
 
-  /// @brief Method get_LocalName, addr 0x671f730, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method get_LocalName, addr 0x67069a8, size 0x28, virtual true, abstract: false, final false
   inline ::StringW get_LocalName();
 
-  /// @brief Method get_Name, addr 0x671f708, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x6706980, size 0x28, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_NodeType, addr 0x671f758, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NodeType, addr 0x67069d0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNodeType get_NodeType();
 
-  /// @brief Method get_ParentNode, addr 0x671f760, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method get_ParentNode, addr 0x67069d8, size 0x84, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* get_ParentNode();
 
-  /// @brief Method get_PreviousText, addr 0x671f894, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method get_PreviousText, addr 0x6706b0c, size 0x3c, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* get_PreviousText();
 
-  /// @brief Method get_XPNodeType, addr 0x671f884, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_XPNodeType, addr 0x6706afc, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XPath::XPathNodeType get_XPNodeType();
 
 protected:
@@ -99,7 +99,7 @@ public:
   XmlCDataSection(XmlCDataSection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11351 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11349 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

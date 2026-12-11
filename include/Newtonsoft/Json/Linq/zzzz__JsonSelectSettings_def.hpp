@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Linq/JsonSelectSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
@@ -52,23 +52,23 @@ public:
 
   constexpr void __cordl_internal_set__RegexMatchTimeout_k__BackingField(::System::Nullable_1<::System::TimeSpan> value);
 
-  /// @brief Method .ctor, addr 0x61d18d8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b8b44, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ErrorWhenNoMatch, addr 0x61d18c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ErrorWhenNoMatch, addr 0x61b8b34, size 0x8, virtual false, abstract: false, final false
   inline bool get_ErrorWhenNoMatch();
 
   /// [CompilerGenerated]
-  /// @brief Method get_RegexMatchTimeout, addr 0x61d18b4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_RegexMatchTimeout, addr 0x61b8b20, size 0xc, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::System::TimeSpan> get_RegexMatchTimeout();
 
   /// [CompilerGenerated]
-  /// @brief Method set_ErrorWhenNoMatch, addr 0x61d18d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ErrorWhenNoMatch, addr 0x61b8b3c, size 0x8, virtual false, abstract: false, final false
   inline void set_ErrorWhenNoMatch(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_RegexMatchTimeout, addr 0x61d18c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RegexMatchTimeout, addr 0x61b8b2c, size 0x8, virtual false, abstract: false, final false
   inline void set_RegexMatchTimeout(::System::Nullable_1<::System::TimeSpan> value);
 
 protected:
@@ -86,7 +86,7 @@ public:
   JsonSelectSettings(JsonSelectSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13851 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13849 };
 
   /// [CompilerGenerated]
   /// @brief Field <RegexMatchTimeout>k__BackingField, offset: 0x10, size: 0x10, def value: None

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/LockQueue.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -33,10 +33,10 @@ public:
 
   static inline ::System::Threading::LockQueue* New_ctor(::System::Threading::ReaderWriterLock* rwlock);
 
-  /// @brief Method Pulse, addr 0x610ef70, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Pulse, addr 0x60f61dc, size 0xb0, virtual false, abstract: false, final false
   inline void Pulse();
 
-  /// @brief Method Wait, addr 0x610ed30, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method Wait, addr 0x60f5f9c, size 0x184, virtual false, abstract: false, final false
   inline bool Wait(int32_t timeout);
 
   constexpr int32_t const& __cordl_internal_get_lockCount() const;
@@ -51,10 +51,10 @@ public:
 
   constexpr void __cordl_internal_set_rwlock(::System::Threading::ReaderWriterLock* value);
 
-  /// @brief Method .ctor, addr 0x610ed28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60f5f94, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Threading::ReaderWriterLock* rwlock);
 
-  /// @brief Method get_IsEmpty, addr 0x610eeb4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method get_IsEmpty, addr 0x60f6120, size 0xbc, virtual false, abstract: false, final false
   inline bool get_IsEmpty();
 
 protected:

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Net/ServicePoint.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__DateTime_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ServicePoint)
 namespace System::Net::Sockets {
@@ -148,36 +148,36 @@ public:
   /// @brief Field usesProxy, offset 0x30, size 0x1
   __declspec(property(get = __cordl_internal_get_usesProxy, put = __cordl_internal_set_usesProxy)) bool usesProxy;
 
-  /// @brief Method CallEndPointDelegate, addr 0x67a2d08, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method CallEndPointDelegate, addr 0x6789f80, size 0x1a4, virtual false, abstract: false, final false
   inline bool CallEndPointDelegate(::System::Net::Sockets::Socket* sock, ::System::Net::IPEndPoint* remote);
 
-  /// @brief Method CloseConnectionGroup, addr 0x67a2a94, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method CloseConnectionGroup, addr 0x6789d0c, size 0xe8, virtual false, abstract: false, final false
   inline bool CloseConnectionGroup(::StringW connectionGroupName);
 
-  /// @brief Method FreeServicePoint, addr 0x67a2c90, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method FreeServicePoint, addr 0x6789f08, size 0x10, virtual false, abstract: false, final false
   inline void FreeServicePoint();
 
-  /// @brief Method KeepAliveSetup, addr 0x67a2350, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method KeepAliveSetup, addr 0x67895c8, size 0xc0, virtual false, abstract: false, final false
   inline void KeepAliveSetup(::System::Net::Sockets::Socket* socket);
 
   static inline ::System::Net::ServicePoint* New_ctor(::System::Net::ServicePointManager_SPKey* key, ::System::Uri* uri, int32_t connectionLimit, int32_t maxIdleTime);
 
-  /// @brief Method PutBytes, addr 0x67a2410, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method PutBytes, addr 0x6789688, size 0x80, virtual false, abstract: false, final false
   static inline void PutBytes(::ArrayW<uint8_t> bytes, uint32_t v, int32_t offset);
 
-  /// @brief Method SendRequest, addr 0x6797604, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method SendRequest, addr 0x677e87c, size 0x178, virtual false, abstract: false, final false
   inline void SendRequest(::System::Net::WebOperation* operation, ::StringW groupName);
 
-  /// @brief Method SetTcpKeepAlive, addr 0x67a22a0, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method SetTcpKeepAlive, addr 0x6789518, size 0xb0, virtual false, abstract: false, final false
   inline void SetTcpKeepAlive(bool enabled, int32_t keepAliveTime, int32_t keepAliveInterval);
 
-  /// @brief Method SetVersion, addr 0x67a29a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetVersion, addr 0x6789c20, size 0x8, virtual false, abstract: false, final false
   inline void SetVersion(::System::Version* version);
 
-  /// @brief Method UpdateClientCertificate, addr 0x67a2cd4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method UpdateClientCertificate, addr 0x6789f4c, size 0x34, virtual false, abstract: false, final false
   inline void UpdateClientCertificate(::System::Security::Cryptography::X509Certificates::X509Certificate* certificate);
 
-  /// @brief Method UpdateServerCertificate, addr 0x67a2ca0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method UpdateServerCertificate, addr 0x6789f18, size 0x34, virtual false, abstract: false, final false
   inline void UpdateServerCertificate(::System::Security::Cryptography::X509Certificates::X509Certificate* certificate);
 
   constexpr ::System::Net::ServicePointManager_SPKey* const& __cordl_internal_get__Key_k__BackingField() const;
@@ -312,64 +312,64 @@ public:
 
   constexpr void __cordl_internal_set_usesProxy(bool value);
 
-  /// @brief Method .ctor, addr 0x67a1fe0, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6789258, size 0xc4, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::ServicePointManager_SPKey* key, ::System::Uri* uri, int32_t connectionLimit, int32_t maxIdleTime);
 
-  /// @brief Method get_Address, addr 0x67a2260, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Address, addr 0x67894d8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Uri* get_Address();
 
-  /// @brief Method get_ConnectionLimit, addr 0x67a2270, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ConnectionLimit, addr 0x67894e8, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_ConnectionLimit();
 
-  /// @brief Method get_HasTimedOut, addr 0x67a24b0, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method get_HasTimedOut, addr 0x6789728, size 0x14c, virtual false, abstract: false, final false
   inline bool get_HasTimedOut();
 
-  /// @brief Method get_HostEntry, addr 0x67a25fc, size 0x3ac, virtual false, abstract: false, final false
+  /// @brief Method get_HostEntry, addr 0x6789874, size 0x3ac, virtual false, abstract: false, final false
   inline ::System::Net::IPHostEntry* get_HostEntry();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Key, addr 0x67a2248, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Key, addr 0x67894c0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::ServicePointManager_SPKey* get_Key();
 
-  /// @brief Method get_ProtocolVersion, addr 0x67a2278, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ProtocolVersion, addr 0x67894f0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Version* get_ProtocolVersion();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Scheduler, addr 0x67a2250, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Scheduler, addr 0x67894c8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::ServicePointScheduler* get_Scheduler();
 
-  /// @brief Method get_SendContinue, addr 0x6799568, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method get_SendContinue, addr 0x67807e0, size 0x8c, virtual false, abstract: false, final false
   inline bool get_SendContinue();
 
-  /// @brief Method get_UseConnect, addr 0x67a24a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_UseConnect, addr 0x6789718, size 0x8, virtual false, abstract: false, final false
   inline bool get_UseConnect();
 
-  /// @brief Method get_UseNagleAlgorithm, addr 0x67a2288, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_UseNagleAlgorithm, addr 0x6789500, size 0x8, virtual false, abstract: false, final false
   inline bool get_UseNagleAlgorithm();
 
-  /// @brief Method get_UsesProxy, addr 0x67a2490, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_UsesProxy, addr 0x6789708, size 0x8, virtual false, abstract: false, final false
   inline bool get_UsesProxy();
 
-  /// @brief Method set_BindIPEndPointDelegate, addr 0x67a2268, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BindIPEndPointDelegate, addr 0x67894e0, size 0x8, virtual false, abstract: false, final false
   inline void set_BindIPEndPointDelegate(::System::Net::BindIPEndPoint* value);
 
-  /// @brief Method set_Expect100Continue, addr 0x67a2280, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Expect100Continue, addr 0x67894f8, size 0x8, virtual false, abstract: false, final false
   inline void set_Expect100Continue(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Scheduler, addr 0x67a2258, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Scheduler, addr 0x67894d0, size 0x8, virtual false, abstract: false, final false
   inline void set_Scheduler(::System::Net::ServicePointScheduler* value);
 
-  /// @brief Method set_SendContinue, addr 0x67a2298, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SendContinue, addr 0x6789510, size 0x8, virtual false, abstract: false, final false
   inline void set_SendContinue(bool value);
 
-  /// @brief Method set_UseConnect, addr 0x67a24a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_UseConnect, addr 0x6789720, size 0x8, virtual false, abstract: false, final false
   inline void set_UseConnect(bool value);
 
-  /// @brief Method set_UseNagleAlgorithm, addr 0x67a2290, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_UseNagleAlgorithm, addr 0x6789508, size 0x8, virtual false, abstract: false, final false
   inline void set_UseNagleAlgorithm(bool value);
 
-  /// @brief Method set_UsesProxy, addr 0x67a2498, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_UsesProxy, addr 0x6789710, size 0x8, virtual false, abstract: false, final false
   inline void set_UsesProxy(bool value);
 
 protected:
@@ -387,7 +387,7 @@ public:
   ServicePoint(ServicePoint const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12565 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12563 };
 
   /// @brief Field uri, offset: 0x10, size: 0x8, def value: None
   ::System::Uri* ___uri;

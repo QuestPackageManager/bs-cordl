@@ -1,0 +1,51 @@
+{
+  "configVersion": "2.0.0",
+  "id": "bs-cordl",
+  "version": "0.1.0",
+  "additionalData": {
+    "description": "",
+    "license": "",
+    "url": "https://github.com/QuestPackageManager/bs-cordl"
+  },
+  "workspace": {
+    "scripts": {
+      "build": [
+        "cmake -G Ninja -DCMAKE_BUILD_TYPE=RelWithDebInfo -B ./build -S .",
+        "cmake --build ./build"
+      ]
+    },
+    "env": {
+      "QMOD_GAME_ID": "com.beatgames.beatsaber",
+      "QMOD_GAME_VERSION": "1.47.0_38915"
+    },
+    "ndk": "^30.0.16248370",
+    "toolchainOut": "toolchain.json",
+    "cmake": true
+  },
+  "dependencies": {
+    "beatsaber-hook": {
+      "versionRange": "^9.5.1",
+      "qmod": "required"
+    },
+    "libil2cpp": {
+      "versionRange": "^39.0.1",
+      "qmod": "none"
+    }
+  },
+  "devDependencies": {},
+  "dependenciesDirectory": "extern",
+  "sharedDirectory": "include",
+  "compileOptions": {
+    "includePaths": [
+      ""
+    ],
+    "cppFeatures": [],
+    "cppFlags": [
+      "-fdeclspec",
+      "-DUNITY_6",
+      "-DUNITY_6_3",
+      "-DHAS_CODEGEN",
+      "-Wno-invalid-offsetof"
+    ]
+  }
+}

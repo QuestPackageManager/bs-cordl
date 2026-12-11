@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Net/IPHostEntry.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/zzzz__IPAddress_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(IPHostEntry)
 namespace System::Net {
 class IPAddress;
@@ -69,22 +69,22 @@ public:
 
   constexpr void __cordl_internal_set_isTrustedHost(bool value);
 
-  /// @brief Method .ctor, addr 0x6873090, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x685a308, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AddressList, addr 0x6873080, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AddressList, addr 0x685a2f8, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Net::IPAddress*> get_AddressList();
 
-  /// @brief Method get_HostName, addr 0x6873068, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HostName, addr 0x685a2e0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_HostName();
 
-  /// @brief Method set_AddressList, addr 0x6873088, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AddressList, addr 0x685a300, size 0x8, virtual false, abstract: false, final false
   inline void set_AddressList(::ArrayW<::System::Net::IPAddress*> value);
 
-  /// @brief Method set_Aliases, addr 0x6873078, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Aliases, addr 0x685a2f0, size 0x8, virtual false, abstract: false, final false
   inline void set_Aliases(::ArrayW<::StringW> value);
 
-  /// @brief Method set_HostName, addr 0x6873070, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_HostName, addr 0x685a2e8, size 0x8, virtual false, abstract: false, final false
   inline void set_HostName(::StringW value);
 
 protected:
@@ -102,7 +102,7 @@ public:
   IPHostEntry(IPHostEntry const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12436 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12434 };
 
   /// @brief Field hostName, offset: 0x10, size: 0x8, def value: None
   ::StringW ___hostName;

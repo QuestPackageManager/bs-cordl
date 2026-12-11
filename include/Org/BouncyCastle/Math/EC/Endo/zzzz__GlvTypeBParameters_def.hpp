@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/Endo/GlvTypeBParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(GlvTypeBParameters)
 namespace Org::BouncyCastle::Math::EC::Endo {
@@ -83,36 +83,36 @@ public:
 
   constexpr void __cordl_internal_set_m_splitParams(::Org::BouncyCastle::Math::EC::Endo::ScalarSplitParameters* value);
 
-  /// @brief Method .ctor, addr 0x37bd04c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37a7864, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Math::BigInteger* beta, ::Org::BouncyCastle::Math::BigInteger* lambda, ::Org::BouncyCastle::Math::EC::Endo::ScalarSplitParameters* splitParams);
 
   /// [Obsolete("Use constructor taking a ScalarSplitParameters instead")]
-  /// @brief Method .ctor, addr 0x37bcea8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37a76c0, size 0xac, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Math::BigInteger* beta, ::Org::BouncyCastle::Math::BigInteger* lambda, ::ArrayW<::Org::BouncyCastle::Math::BigInteger*> v1,
                     ::ArrayW<::Org::BouncyCastle::Math::BigInteger*> v2, ::Org::BouncyCastle::Math::BigInteger* g1, ::Org::BouncyCastle::Math::BigInteger* g2, int32_t bits);
 
-  /// @brief Method get_Beta, addr 0x37bd058, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Beta, addr 0x37a7870, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_Beta();
 
-  /// @brief Method get_Bits, addr 0x37bd288, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_Bits, addr 0x37a7aa0, size 0x1c, virtual true, abstract: false, final false
   inline int32_t get_Bits();
 
-  /// @brief Method get_G1, addr 0x37bd250, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_G1, addr 0x37a7a68, size 0x1c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_G1();
 
-  /// @brief Method get_G2, addr 0x37bd26c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_G2, addr 0x37a7a84, size 0x1c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_G2();
 
-  /// @brief Method get_Lambda, addr 0x37bd060, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Lambda, addr 0x37a7878, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_Lambda();
 
-  /// @brief Method get_SplitParams, addr 0x37bd068, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SplitParams, addr 0x37a7880, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::Endo::ScalarSplitParameters* get_SplitParams();
 
-  /// @brief Method get_V1, addr 0x37bd070, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method get_V1, addr 0x37a7888, size 0xf0, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Math::BigInteger*> get_V1();
 
-  /// @brief Method get_V2, addr 0x37bd160, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method get_V2, addr 0x37a7978, size 0xf0, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Math::BigInteger*> get_V2();
 
 protected:

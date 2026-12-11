@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Bindings/BlittableArrayWrapper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BlittableArrayWrapper)
@@ -77,7 +77,7 @@ public:
   static ::UnityEngine::Bindings::BlittableArrayWrapper_UpdateFlags const SizeChanged;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10068 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10066 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -110,7 +110,7 @@ public:
     requires(::cordl_internals::value_type_constraint<T> && ::cordl_internals::default_constructor_constraint<T>)
   inline void Unmarshal(::by_ref<::ArrayW<T>> array);
 
-  /// @brief Method .ctor, addr 0x6f98028, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f7f2ac, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(void* data, int32_t size);
 
   // Ctor Parameters []
@@ -122,7 +122,7 @@ public:
   constexpr BlittableArrayWrapper(void* data, int32_t size, ::UnityEngine::Bindings::BlittableArrayWrapper_UpdateFlags updateFlags) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10069 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10067 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

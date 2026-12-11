@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Burst/CompilerServices/Constant.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -24,7 +24,7 @@ public:
     requires(::cordl_internals::value_type_constraint<T> && ::cordl_internals::default_constructor_constraint<T>)
   static inline bool IsConstantExpression(T t);
 
-  /// @brief Method IsConstantExpression, addr 0x690dab8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsConstantExpression, addr 0x68f4d30, size 0x8, virtual false, abstract: false, final false
   static inline bool IsConstantExpression(void* t);
 
 protected:
@@ -42,7 +42,7 @@ public:
   Constant(Constant const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17800 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17798 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

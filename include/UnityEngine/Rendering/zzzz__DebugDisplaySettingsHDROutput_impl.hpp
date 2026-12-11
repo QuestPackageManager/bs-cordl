@@ -98,7 +98,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::*)()>(
     &::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6baf384;
+  constexpr static std::size_t addrs = 0x6b965fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -112,7 +112,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::*)()>(
     &::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::_CreateHDROuputDisplayTable_b__0)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x6baf5dc;
+  constexpr static std::size_t addrs = 0x6b96854;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -126,7 +126,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::*)()>(
     &::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::_CreateHDROuputDisplayTable_b__1)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x6baf614;
+  constexpr static std::size_t addrs = 0x6b9688c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -140,7 +140,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::*)()>(
     &::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::_CreateHDROuputDisplayTable_b__2)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x6baf64c;
+  constexpr static std::size_t addrs = 0x6b968c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -154,7 +154,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::*)()>(
     &::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::_CreateHDROuputDisplayTable_b__3)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x6baf70c;
+  constexpr static std::size_t addrs = 0x6b96984;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -168,7 +168,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::*)()>(
     &::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::_CreateHDROuputDisplayTable_b__4)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6baf7cc;
+  constexpr static std::size_t addrs = 0x6b96a44;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -182,7 +182,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::*)()>(
     &::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::_CreateHDROuputDisplayTable_b__5)> {
   constexpr static std::size_t size = 0xa8;
-  constexpr static std::size_t addrs = 0x6baf878;
+  constexpr static std::size_t addrs = 0x6b96af0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -196,7 +196,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::*)()>(
     &::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::_CreateHDROuputDisplayTable_b__6)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6baf920;
+  constexpr static std::size_t addrs = 0x6b96b98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -210,7 +210,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::*)()>(
     &::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::_CreateHDROuputDisplayTable_b__7)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6baf9cc;
+  constexpr static std::size_t addrs = 0x6b96c44;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -224,7 +224,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::*)()>(
     &::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::_CreateHDROuputDisplayTable_b__8)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6bafa78;
+  constexpr static std::size_t addrs = 0x6b96cf0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -238,7 +238,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::*)()>(
     &::UnityEngine::Rendering::DebugDisplaySettingsHDROutput___c__DisplayClass1_0::_CreateHDROuputDisplayTable_b__9)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6bafb24;
+  constexpr static std::size_t addrs = 0x6b96d9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -323,7 +323,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::DebugUI_Table* (*)()>(&::UnityEngine::Rendering::DebugDisplaySettingsHDROutput::CreateHDROuputDisplayTable)> {
   constexpr static std::size_t size = 0xc74;
-  constexpr static std::size_t addrs = 0x6bae668;
+  constexpr static std::size_t addrs = 0x6b958e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -336,7 +336,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugDisplaySettingsHDROutput::*)()>(&::UnityEngine::Rendering::DebugDisplaySettingsHDROutput::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6baf3e0;
+  constexpr static std::size_t addrs = 0x6b96658;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugDisplaySettingsHDROutput*>(), { ".ctor", {}, {} })));

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapEventDataBoxGroup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -103,22 +103,22 @@ public:
   /// @brief Field startBeat, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_startBeat, put = __cordl_internal_set_startBeat)) float_t startBeat;
 
-  /// @brief Method ConnectWithNext, addr 0x39c9970, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ConnectWithNext, addr 0x39b4188, size 0x10, virtual false, abstract: false, final false
   inline void ConnectWithNext(::GlobalNamespace::BeatmapEventDataBoxGroup_ElementData* nextElementData);
 
-  /// @brief Method ConnectWithPrevious, addr 0x39c9960, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ConnectWithPrevious, addr 0x39b4178, size 0x10, virtual false, abstract: false, final false
   inline void ConnectWithPrevious(::GlobalNamespace::BeatmapEventDataBoxGroup_ElementData* prevElementData);
 
   static inline ::GlobalNamespace::BeatmapEventDataBoxGroup_ElementData* New_ctor(::GlobalNamespace::BeatmapEventDataBoxGroup* boxGroup, ::GlobalNamespace::BeatmapEventDataBox* eventBox,
                                                                                   int32_t elementId, int32_t durationOrderIndex, int32_t distributionOrderIndex, float_t startBeat);
 
-  /// @brief Method RemoveFromBeatmapData, addr 0x39c93ec, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method RemoveFromBeatmapData, addr 0x39b3c04, size 0x168, virtual false, abstract: false, final false
   inline void RemoveFromBeatmapData(::GlobalNamespace::BeatmapData* beatmapData);
 
-  /// @brief Method ResetConnections, addr 0x39c9958, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ResetConnections, addr 0x39b4170, size 0x8, virtual false, abstract: false, final false
   inline void ResetConnections();
 
-  /// @brief Method SyncWithBeatmapData, addr 0x39c96ec, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method SyncWithBeatmapData, addr 0x39b3f04, size 0x1c8, virtual false, abstract: false, final false
   inline void SyncWithBeatmapData(float_t boxGroupBeat, int32_t groupId, ::GlobalNamespace::BeatmapData* beatmapData, ::GlobalNamespace::IBeatToTimeConverter* beatToTimeConverter,
                                   ::GlobalNamespace::IBeatmapLightEventConverter* lightEventConverter);
 
@@ -188,14 +188,14 @@ public:
 
   constexpr void __cordl_internal_set_startBeat(float_t value);
 
-  /// @brief Method .ctor, addr 0x39c9128, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39b3940, size 0xe8, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::BeatmapEventDataBoxGroup* boxGroup, ::GlobalNamespace::BeatmapEventDataBox* eventBox, int32_t elementId, int32_t durationOrderIndex,
                     int32_t distributionOrderIndex, float_t startBeat);
 
-  /// @brief Method get_next, addr 0x39c9948, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_next, addr 0x39b4160, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapEventDataBoxGroup_ElementData* get_next();
 
-  /// @brief Method get_previous, addr 0x39c9950, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_previous, addr 0x39b4168, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapEventDataBoxGroup_ElementData* get_previous();
 
 protected:
@@ -213,7 +213,7 @@ public:
   BeatmapEventDataBoxGroup_ElementData(BeatmapEventDataBoxGroup_ElementData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14372 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14370 };
 
   /// @brief Field startBeat, offset: 0x10, size: 0x4, def value: None
   float_t ___startBeat;
@@ -306,23 +306,23 @@ public:
   /// @brief Convert operator to "::System::IComparable_1<::GlobalNamespace::BeatmapEventDataBoxGroup*>"
   constexpr operator ::System::IComparable_1<::GlobalNamespace::BeatmapEventDataBoxGroup*>*() noexcept;
 
-  /// @brief Method CompareTo, addr 0x39c98dc, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x39b40f4, size 0x6c, virtual true, abstract: false, final true
   inline int32_t CompareTo(::GlobalNamespace::BeatmapEventDataBoxGroup* b);
 
-  /// @brief Method GetCopyWithNewBeat, addr 0x39c9210, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetCopyWithNewBeat, addr 0x39b3a28, size 0x70, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapEventDataBoxGroup* GetCopyWithNewBeat(float_t newBeat);
 
   static inline ::GlobalNamespace::BeatmapEventDataBoxGroup* New_ctor(float_t beat,
                                                                       ::System::Collections::Generic::IReadOnlyCollection_1<::GlobalNamespace::BeatmapEventDataBox*>* beatmapEventDataBoxList);
 
-  /// @brief Method RemoveBeatmapEventDataFromBeatmapData, addr 0x39c9280, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method RemoveBeatmapEventDataFromBeatmapData, addr 0x39b3a98, size 0x16c, virtual false, abstract: false, final false
   inline void RemoveBeatmapEventDataFromBeatmapData(::GlobalNamespace::BeatmapData* beatmapData);
 
-  /// @brief Method SyncElementWithBeatmapData, addr 0x39c98b4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SyncElementWithBeatmapData, addr 0x39b40cc, size 0x28, virtual false, abstract: false, final false
   inline void SyncElementWithBeatmapData(::GlobalNamespace::BeatmapEventDataBoxGroup_ElementData* elementData, int32_t groupId, ::GlobalNamespace::BeatmapData* beatmapData,
                                          ::GlobalNamespace::IBeatToTimeConverter* beatToTimeConverter, ::GlobalNamespace::IBeatmapLightEventConverter* lightEventConverter);
 
-  /// @brief Method SyncWithBeatmapData, addr 0x39c9554, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method SyncWithBeatmapData, addr 0x39b3d6c, size 0x198, virtual false, abstract: false, final false
   inline void SyncWithBeatmapData(int32_t groupId, ::GlobalNamespace::BeatmapData* beatmapData, ::GlobalNamespace::IBeatToTimeConverter* beatToTimeConverter,
                                   ::GlobalNamespace::IBeatmapLightEventConverter* lightEventConverter);
 
@@ -347,13 +347,13 @@ public:
   constexpr void __cordl_internal_set__elementDataDict(
       ::System::Collections::Generic::Dictionary_2<::System::ValueTuple_3<int32_t, ::System::Type*, int32_t>, ::GlobalNamespace::BeatmapEventDataBoxGroup_ElementData*>* value);
 
-  /// @brief Method .ctor, addr 0x39c8a4c, size 0x688, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39b3264, size 0x688, virtual false, abstract: false, final false
   inline void _ctor(float_t beat, ::System::Collections::Generic::IReadOnlyCollection_1<::GlobalNamespace::BeatmapEventDataBox*>* beatmapEventDataBoxList);
 
-  /// @brief Method get_beatmapEventDataBoxList, addr 0x39c8a44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_beatmapEventDataBoxList, addr 0x39b325c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyCollection_1<::GlobalNamespace::BeatmapEventDataBox*>* get_beatmapEventDataBoxList();
 
-  /// @brief Method get_elementDataDict, addr 0x39c8a3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_elementDataDict, addr 0x39b3254, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyDictionary_2<::System::ValueTuple_3<int32_t, ::System::Type*, int32_t>, ::GlobalNamespace::BeatmapEventDataBoxGroup_ElementData*>*
   get_elementDataDict();
 
@@ -375,7 +375,7 @@ public:
   BeatmapEventDataBoxGroup(BeatmapEventDataBoxGroup const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14373 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14371 };
 
   /// @brief Field _beat, offset: 0x10, size: 0x4, def value: None
   float_t ____beat;

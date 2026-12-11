@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/ParticleContentValidator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__ContentValidator_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ParticleContentValidator)
 namespace System::Collections {
@@ -81,82 +81,82 @@ public:
   /// @brief Field symbols, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_symbols, put = __cordl_internal_set_symbols)) ::System::Xml::Schema::SymbolsDictionary* symbols;
 
-  /// @brief Method AddChoice, addr 0x6785680, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method AddChoice, addr 0x676c8f8, size 0xdc, virtual false, abstract: false, final false
   inline void AddChoice();
 
-  /// @brief Method AddLeafNode, addr 0x6785508, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method AddLeafNode, addr 0x676c780, size 0xf4, virtual false, abstract: false, final false
   inline void AddLeafNode(::System::Xml::Schema::SyntaxTreeNode* node);
 
-  /// @brief Method AddLeafRange, addr 0x6785a98, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method AddLeafRange, addr 0x676cd10, size 0xe0, virtual false, abstract: false, final false
   inline void AddLeafRange(::System::Decimal min, ::System::Decimal max);
 
-  /// @brief Method AddName, addr 0x6785468, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method AddName, addr 0x676c6e0, size 0xa0, virtual false, abstract: false, final false
   inline void AddName(::System::Xml::XmlQualifiedName* name, ::System::Object* particle);
 
-  /// @brief Method AddNamespaceList, addr 0x67855fc, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method AddNamespaceList, addr 0x676c874, size 0x84, virtual false, abstract: false, final false
   inline void AddNamespaceList(::System::Xml::Schema::NamespaceList* namespaceList, ::System::Object* particle);
 
-  /// @brief Method AddPlus, addr 0x67859f0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method AddPlus, addr 0x676cc68, size 0x54, virtual false, abstract: false, final false
   inline void AddPlus();
 
-  /// @brief Method AddQMark, addr 0x6785a44, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method AddQMark, addr 0x676ccbc, size 0x54, virtual false, abstract: false, final false
   inline void AddQMark();
 
-  /// @brief Method AddSequence, addr 0x678575c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method AddSequence, addr 0x676c9d4, size 0xdc, virtual false, abstract: false, final false
   inline void AddSequence();
 
-  /// @brief Method AddStar, addr 0x6785838, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method AddStar, addr 0x676cab0, size 0x54, virtual false, abstract: false, final false
   inline void AddStar();
 
-  /// @brief Method BuildTransitionTable, addr 0x67866f0, size 0x588, virtual false, abstract: false, final false
+  /// @brief Method BuildTransitionTable, addr 0x676d968, size 0x588, virtual false, abstract: false, final false
   inline ::ArrayW<::ArrayW<int32_t>> BuildTransitionTable(::System::Xml::Schema::BitSet* firstpos, ::ArrayW<::System::Xml::Schema::BitSet*> followpos, int32_t endMarkerPos);
 
-  /// @brief Method CalculateTotalFollowposForRangeNodes, addr 0x67860d8, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method CalculateTotalFollowposForRangeNodes, addr 0x676d350, size 0x2b8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Xml::Schema::BitSet*> CalculateTotalFollowposForRangeNodes(::System::Xml::Schema::BitSet* firstpos, ::ArrayW<::System::Xml::Schema::BitSet*> followpos,
                                                                                        ::by_ref<::System::Xml::Schema::BitSet*> posWithRangeTerminals);
 
-  /// @brief Method CheckCMUPAWithLeafRangeNodes, addr 0x6786504, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method CheckCMUPAWithLeafRangeNodes, addr 0x676d77c, size 0x164, virtual false, abstract: false, final false
   inline void CheckCMUPAWithLeafRangeNodes(::System::Xml::Schema::BitSet* curpos);
 
-  /// @brief Method CheckUniqueParticleAttribution, addr 0x6786d10, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method CheckUniqueParticleAttribution, addr 0x676df88, size 0x1b0, virtual false, abstract: false, final false
   inline void CheckUniqueParticleAttribution(::System::Xml::Schema::BitSet* curpos);
 
-  /// @brief Method CheckUniqueParticleAttribution, addr 0x6786668, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method CheckUniqueParticleAttribution, addr 0x676d8e0, size 0x88, virtual false, abstract: false, final false
   inline void CheckUniqueParticleAttribution(::System::Xml::Schema::BitSet* firstpos, ::ArrayW<::System::Xml::Schema::BitSet*> followpos);
 
-  /// @brief Method CloseGroup, addr 0x67852d8, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method CloseGroup, addr 0x676c550, size 0x158, virtual false, abstract: false, final false
   inline void CloseGroup();
 
-  /// @brief Method Closure, addr 0x678588c, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method Closure, addr 0x676cb04, size 0x164, virtual false, abstract: false, final false
   inline void Closure(::System::Xml::Schema::InteriorNode* node);
 
-  /// @brief Method CompleteValidation, addr 0x67851c8, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method CompleteValidation, addr 0x676c440, size 0x38, virtual true, abstract: false, final false
   inline bool CompleteValidation(::System::Xml::Schema::ValidationState* context);
 
-  /// @brief Method Exists, addr 0x6785430, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Exists, addr 0x676c6a8, size 0x38, virtual false, abstract: false, final false
   inline bool Exists(::System::Xml::XmlQualifiedName* name);
 
-  /// @brief Method Finish, addr 0x6785b78, size 0x560, virtual false, abstract: false, final false
+  /// @brief Method Finish, addr 0x676cdf0, size 0x560, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::ContentValidator* Finish(bool useDFA);
 
-  /// @brief Method GetApplicableMinMaxFollowPos, addr 0x6786390, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method GetApplicableMinMaxFollowPos, addr 0x676d608, size 0x174, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::BitSet* GetApplicableMinMaxFollowPos(::System::Xml::Schema::BitSet* curpos, ::System::Xml::Schema::BitSet* posWithRangeTerminals,
                                                                      ::ArrayW<::System::Xml::Schema::BitSet*> minmaxFollowPos);
 
-  /// @brief Method InitValidation, addr 0x6785158, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method InitValidation, addr 0x676c3d0, size 0x38, virtual true, abstract: false, final false
   inline void InitValidation(::System::Xml::Schema::ValidationState* context);
 
   static inline ::System::Xml::Schema::ParticleContentValidator* New_ctor(::System::Xml::Schema::XmlSchemaContentType contentType);
 
   static inline ::System::Xml::Schema::ParticleContentValidator* New_ctor(::System::Xml::Schema::XmlSchemaContentType contentType, bool enableUpaCheck);
 
-  /// @brief Method OpenGroup, addr 0x67852b4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method OpenGroup, addr 0x676c52c, size 0x24, virtual false, abstract: false, final false
   inline void OpenGroup();
 
-  /// @brief Method Start, addr 0x6785200, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x676c478, size 0xb4, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method ValidateElement, addr 0x6785190, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method ValidateElement, addr 0x676c408, size 0x38, virtual true, abstract: false, final false
   inline ::System::Object* ValidateElement(::System::Xml::XmlQualifiedName* name, ::System::Xml::Schema::ValidationState* context, ::by_ref<int32_t> errorCode);
 
   constexpr ::System::Xml::Schema::SyntaxTreeNode* const& __cordl_internal_get_contentNode() const;
@@ -201,10 +201,10 @@ public:
 
   constexpr void __cordl_internal_set_symbols(::System::Xml::Schema::SymbolsDictionary* value);
 
-  /// @brief Method .ctor, addr 0x67850d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x676c350, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::XmlSchemaContentType contentType);
 
-  /// @brief Method .ctor, addr 0x67850e0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x676c358, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::XmlSchemaContentType contentType, bool enableUpaCheck);
 
 protected:
@@ -222,7 +222,7 @@ public:
   ParticleContentValidator(ParticleContentValidator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11573 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11571 };
 
   /// @brief Field symbols, offset: 0x18, size: 0x8, def value: None
   ::System::Xml::Schema::SymbolsDictionary* ___symbols;

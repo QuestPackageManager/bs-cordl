@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/SphericalHarmonicsL2Utils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -26,37 +26,37 @@ namespace UnityEngine::Rendering {
 class CORDL_TYPE SphericalHarmonicsL2Utils : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetCoefficient, addr 0x6bf2ba8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetCoefficient, addr 0x6bd9e20, size 0x70, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 GetCoefficient(::UnityEngine::Rendering::SphericalHarmonicsL2 sh, int32_t index);
 
-  /// @brief Method GetL1, addr 0x6bf2a4c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method GetL1, addr 0x6bd9cc4, size 0x34, virtual false, abstract: false, final false
   static inline void GetL1(::UnityEngine::Rendering::SphericalHarmonicsL2 sh, ::by_ref<::UnityEngine::Vector3> L1_R, ::by_ref<::UnityEngine::Vector3> L1_G, ::by_ref<::UnityEngine::Vector3> L1_B);
 
-  /// @brief Method GetL2, addr 0x6bf2a80, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method GetL2, addr 0x6bd9cf8, size 0x68, virtual false, abstract: false, final false
   static inline void GetL2(::UnityEngine::Rendering::SphericalHarmonicsL2 sh, ::by_ref<::UnityEngine::Vector3> L2_0, ::by_ref<::UnityEngine::Vector3> L2_1, ::by_ref<::UnityEngine::Vector3> L2_2,
                            ::by_ref<::UnityEngine::Vector3> L2_3, ::by_ref<::UnityEngine::Vector3> L2_4);
 
   static inline ::UnityEngine::Rendering::SphericalHarmonicsL2Utils* New_ctor();
 
-  /// @brief Method SetCoefficient, addr 0x6bf2b40, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SetCoefficient, addr 0x6bd9db8, size 0x68, virtual false, abstract: false, final false
   static inline void SetCoefficient(::by_ref<::UnityEngine::Rendering::SphericalHarmonicsL2> sh, int32_t index, ::UnityEngine::Vector3 coefficient);
 
-  /// @brief Method SetL0, addr 0x6bf2ae8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetL0, addr 0x6bd9d60, size 0x10, virtual false, abstract: false, final false
   static inline void SetL0(::by_ref<::UnityEngine::Rendering::SphericalHarmonicsL2> sh, ::UnityEngine::Vector3 L0);
 
-  /// @brief Method SetL1, addr 0x6bf2b1c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method SetL1, addr 0x6bd9d94, size 0x24, virtual false, abstract: false, final false
   static inline void SetL1(::by_ref<::UnityEngine::Rendering::SphericalHarmonicsL2> sh, ::UnityEngine::Vector3 L1_R, ::UnityEngine::Vector3 L1_G, ::UnityEngine::Vector3 L1_B);
 
-  /// @brief Method SetL1B, addr 0x6bf2b10, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetL1B, addr 0x6bd9d88, size 0xc, virtual false, abstract: false, final false
   static inline void SetL1B(::by_ref<::UnityEngine::Rendering::SphericalHarmonicsL2> sh, ::UnityEngine::Vector3 L1_B);
 
-  /// @brief Method SetL1G, addr 0x6bf2b04, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetL1G, addr 0x6bd9d7c, size 0xc, virtual false, abstract: false, final false
   static inline void SetL1G(::by_ref<::UnityEngine::Rendering::SphericalHarmonicsL2> sh, ::UnityEngine::Vector3 L1_G);
 
-  /// @brief Method SetL1R, addr 0x6bf2af8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetL1R, addr 0x6bd9d70, size 0xc, virtual false, abstract: false, final false
   static inline void SetL1R(::by_ref<::UnityEngine::Rendering::SphericalHarmonicsL2> sh, ::UnityEngine::Vector3 L1_R);
 
-  /// @brief Method .ctor, addr 0x6bf2c18, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bd9e90, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -74,7 +74,7 @@ public:
   SphericalHarmonicsL2Utils(SphericalHarmonicsL2Utils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9042 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9040 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

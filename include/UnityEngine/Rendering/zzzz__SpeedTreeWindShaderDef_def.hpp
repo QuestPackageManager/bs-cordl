@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/SpeedTreeWindShaderDef.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -36,7 +36,7 @@ public:
   SpeedTreeWindShaderDef(SpeedTreeWindShaderDef const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18303 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18301 };
 
   /// @brief Field kMaxWindParamsCount offset 0xffffffff size 0x4
   static constexpr int32_t kMaxWindParamsCount{ static_cast<int32_t>(0x10) };

@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrUuid.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(XrUuid)
@@ -32,24 +32,24 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrUuid>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrUuid>*();
 
-  /// @brief Method Equals, addr 0x6e86d80, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6e6dff8, size 0x24, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::XR::OpenXR::NativeTypes::XrUuid other);
 
-  /// @brief Method ToString, addr 0x6e86da4, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6e6e01c, size 0xb4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6e86d68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e6dfe0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(uint64_t dataPart1, uint64_t dataPart2);
 
   /// [CompilerGenerated]
-  /// @brief Method get_dataPart1, addr 0x6e86d70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dataPart1, addr 0x6e6dfe8, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_dataPart1();
 
   /// [CompilerGenerated]
-  /// @brief Method get_dataPart2, addr 0x6e86d78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dataPart2, addr 0x6e6dff0, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_dataPart2();
 
-  /// @brief Method get_empty, addr 0x6e86d5c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_empty, addr 0x6e6dfd4, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::NativeTypes::XrUuid get_empty();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrUuid>"
@@ -64,7 +64,7 @@ public:
   constexpr XrUuid(uint64_t _dataPart1_k__BackingField, uint64_t _dataPart2_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17640 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17638 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

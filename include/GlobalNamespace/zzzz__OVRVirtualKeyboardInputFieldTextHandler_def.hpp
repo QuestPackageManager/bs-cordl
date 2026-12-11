@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRVirtualKeyboardInputFieldTextHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRVirtualKeyboard_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OVRVirtualKeyboardInputFieldTextHandler)
 namespace System {
 template <typename T> class Action_1;
@@ -47,24 +47,24 @@ public:
   /// @brief Field inputField, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_inputField, put = __cordl_internal_set_inputField)) ::UnityW<::UnityEngine::UI::InputField> inputField;
 
-  /// @brief Method AppendText, addr 0x63446f0, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method AppendText, addr 0x632b95c, size 0xac, virtual true, abstract: false, final false
   inline void AppendText(::StringW s);
 
-  /// @brief Method ApplyBackspace, addr 0x634479c, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method ApplyBackspace, addr 0x632ba08, size 0xe8, virtual true, abstract: false, final false
   inline void ApplyBackspace();
 
-  /// @brief Method MoveTextEnd, addr 0x6344884, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method MoveTextEnd, addr 0x632baf0, size 0x88, virtual true, abstract: false, final false
   inline void MoveTextEnd();
 
   static inline ::GlobalNamespace::OVRVirtualKeyboardInputFieldTextHandler* New_ctor();
 
-  /// @brief Method ProxyOnValueChanged, addr 0x6344a04, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method ProxyOnValueChanged, addr 0x632bc70, size 0x44, virtual false, abstract: false, final false
   inline void ProxyOnValueChanged(::StringW arg0);
 
-  /// @brief Method Start, addr 0x634490c, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x632bb78, size 0xf8, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Submit, addr 0x6344648, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method Submit, addr 0x632b8b4, size 0xa8, virtual true, abstract: false, final false
   inline void Submit();
 
   constexpr ::System::Action_1<::StringW>* const& __cordl_internal_get__OnTextChanged_k__BackingField() const;
@@ -85,30 +85,30 @@ public:
 
   constexpr void __cordl_internal_set_inputField(::UnityW<::UnityEngine::UI::InputField> value);
 
-  /// @brief Method .ctor, addr 0x6344a48, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x632bcb4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_InputField, addr 0x6344494, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InputField, addr 0x632b700, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::InputField> get_InputField();
 
-  /// @brief Method get_IsFocused, addr 0x63445c0, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method get_IsFocused, addr 0x632b82c, size 0x88, virtual true, abstract: false, final false
   inline bool get_IsFocused();
 
   /// [CompilerGenerated]
-  /// @brief Method get_OnTextChanged, addr 0x634449c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_OnTextChanged, addr 0x632b708, size 0x8, virtual true, abstract: false, final false
   inline ::System::Action_1<::StringW>* get_OnTextChanged();
 
-  /// @brief Method get_SubmitOnEnter, addr 0x6344538, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method get_SubmitOnEnter, addr 0x632b7a4, size 0x88, virtual true, abstract: false, final false
   inline bool get_SubmitOnEnter();
 
-  /// @brief Method get_Text, addr 0x63444ac, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method get_Text, addr 0x632b718, size 0x8c, virtual true, abstract: false, final false
   inline ::StringW get_Text();
 
-  /// @brief Method set_InputField, addr 0x633d51c, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method set_InputField, addr 0x6324788, size 0x1f4, virtual false, abstract: false, final false
   inline void set_InputField(::UnityEngine::UI::InputField* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_OnTextChanged, addr 0x63444a4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_OnTextChanged, addr 0x632b710, size 0x8, virtual true, abstract: false, final false
   inline void set_OnTextChanged(::System::Action_1<::StringW>* value);
 
 protected:
@@ -126,7 +126,7 @@ public:
   OVRVirtualKeyboardInputFieldTextHandler(OVRVirtualKeyboardInputFieldTextHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7943 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7941 };
 
   /// [SerializeField]
   /// @brief Field inputField, offset: 0x20, size: 0x8, def value: None

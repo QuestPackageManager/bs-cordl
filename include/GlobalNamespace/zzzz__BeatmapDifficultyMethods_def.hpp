@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapDifficultyMethods.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BeatmapDifficultyMethods)
@@ -27,23 +27,23 @@ class CORDL_TYPE BeatmapDifficultyMethods : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method DefaultNoteJumpMovementSpeed, addr 0x39d2cc8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method DefaultNoteJumpMovementSpeed, addr 0x39bd4e0, size 0x20, virtual false, abstract: false, final false
   static inline float_t DefaultNoteJumpMovementSpeed(::GlobalNamespace::BeatmapDifficulty difficulty);
 
   /// [Extension]
-  /// @brief Method DefaultRating, addr 0x39d2c78, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method DefaultRating, addr 0x39bd490, size 0x18, virtual false, abstract: false, final false
   static inline int32_t DefaultRating(::GlobalNamespace::BeatmapDifficulty difficulty);
 
   /// [Extension]
-  /// @brief Method Name, addr 0x39d2ae0, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Name, addr 0x39bd2f8, size 0xcc, virtual false, abstract: false, final false
   static inline ::StringW Name(::GlobalNamespace::BeatmapDifficulty difficulty);
 
   /// [Extension]
-  /// @brief Method NoteJumpMovementSpeed, addr 0x39d2c90, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method NoteJumpMovementSpeed, addr 0x39bd4a8, size 0x38, virtual false, abstract: false, final false
   static inline float_t NoteJumpMovementSpeed(::GlobalNamespace::BeatmapDifficulty difficulty, float_t noteJumpMovementSpeed, bool fastNotes);
 
   /// [Extension]
-  /// @brief Method ShortName, addr 0x39d2bac, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method ShortName, addr 0x39bd3c4, size 0xcc, virtual false, abstract: false, final false
   static inline ::StringW ShortName(::GlobalNamespace::BeatmapDifficulty difficulty);
 
 protected:
@@ -61,7 +61,7 @@ public:
   BeatmapDifficultyMethods(BeatmapDifficultyMethods const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14414 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14412 };
 
   /// @brief Field kDefaultDifficultyNjs offset 0xffffffff size 0x4
   static constexpr float_t kDefaultDifficultyNjs{ static_cast<float_t>(10.0f) };

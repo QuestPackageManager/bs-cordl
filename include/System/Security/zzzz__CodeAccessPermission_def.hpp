@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/CodeAccessPermission.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CodeAccessPermission)
 namespace System::Security::Permissions {
@@ -44,19 +44,19 @@ public:
   /// @brief Convert operator to "::System::Security::ISecurityEncodable"
   constexpr operator ::System::Security::ISecurityEncodable*() noexcept;
 
-  /// @brief Method CheckPermissionState, addr 0x5f43bec, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method CheckPermissionState, addr 0x5f2ae58, size 0xa4, virtual false, abstract: false, final false
   static inline ::System::Security::Permissions::PermissionState CheckPermissionState(::System::Security::Permissions::PermissionState state, bool allowUnrestricted);
 
   /// [Conditional("MONO_FEATURE_CAS")]
-  /// @brief Method Demand, addr 0x5f43998, size 0x3c, virtual true, abstract: false, final true
+  /// @brief Method Demand, addr 0x5f2ac04, size 0x3c, virtual true, abstract: false, final true
   inline void Demand();
 
   /// [ComVisible(false)]
-  /// @brief Method Equals, addr 0x5f43aa4, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5f2ad10, size 0x10c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
   /// [ComVisible(false)]
-  /// @brief Method GetHashCode, addr 0x5f43bb0, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5f2ae1c, size 0x14, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// @brief Method IsSubsetOf, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -64,16 +64,16 @@ public:
 
   static inline ::System::Security::CodeAccessPermission* New_ctor();
 
-  /// @brief Method System.Security.IPermission.Demand, addr 0x5f43c90, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Security.IPermission.Demand, addr 0x5f2aefc, size 0x4, virtual true, abstract: false, final true
   inline void System_Security_IPermission_Demand();
 
-  /// @brief Method ToString, addr 0x5f43bc4, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5f2ae30, size 0x28, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// @brief Method ToXml, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Security::SecurityElement* ToXml();
 
-  /// @brief Method .ctor, addr 0x5f43994, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f2ac00, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::Security::IPermission"

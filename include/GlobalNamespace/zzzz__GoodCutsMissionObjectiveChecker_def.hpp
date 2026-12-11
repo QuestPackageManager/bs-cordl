@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GoodCutsMissionObjectiveChecker.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SimpleValueMissionObjectiveChecker_def.hpp"
@@ -31,15 +31,15 @@ public:
   /// @brief Field _beatmapObjectManager, offset 0x50, size 0x8
   __declspec(property(get = __cordl_internal_get__beatmapObjectManager, put = __cordl_internal_set__beatmapObjectManager)) ::GlobalNamespace::BeatmapObjectManager* _beatmapObjectManager;
 
-  /// @brief Method HandleNoteWasCut, addr 0x5d6f3b0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteWasCut, addr 0x5d56c70, size 0x9c, virtual false, abstract: false, final false
   inline void HandleNoteWasCut(::GlobalNamespace::NoteController* noteController, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::NoteCutInfo const> noteCutInfo);
 
-  /// @brief Method Init, addr 0x5d6f1cc, size 0x14c, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x5d56a8c, size 0x14c, virtual true, abstract: false, final false
   inline void Init();
 
   static inline ::GlobalNamespace::GoodCutsMissionObjectiveChecker* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d6f318, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5d56bd8, size 0x98, virtual false, abstract: false, final false
   inline void OnDestroy();
 
   constexpr ::GlobalNamespace::BeatmapObjectManager* const& __cordl_internal_get__beatmapObjectManager() const;
@@ -48,7 +48,7 @@ public:
 
   constexpr void __cordl_internal_set__beatmapObjectManager(::GlobalNamespace::BeatmapObjectManager* value);
 
-  /// @brief Method .ctor, addr 0x5d6f44c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d56d0c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

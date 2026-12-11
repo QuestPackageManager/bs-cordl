@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NetworkUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NetworkUtility)
 // Forward declare root types
@@ -28,19 +28,19 @@ public:
   /// @brief Field _nameEncryptionKey, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF__nameEncryptionKey, put = setStaticF__nameEncryptionKey)) ::ArrayW<uint8_t> _nameEncryptionKey;
 
-  /// @brief Method DecryptName, addr 0x35ebc08, size 0x38c, virtual false, abstract: false, final false
+  /// @brief Method DecryptName, addr 0x35d6420, size 0x38c, virtual false, abstract: false, final false
   static inline ::StringW DecryptName(::StringW text);
 
-  /// @brief Method EncryptName, addr 0x35eb884, size 0x384, virtual false, abstract: false, final false
+  /// @brief Method EncryptName, addr 0x35d609c, size 0x384, virtual false, abstract: false, final false
   static inline ::StringW EncryptName(::StringW text);
 
-  /// @brief Method GenerateId, addr 0x35ebf94, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method GenerateId, addr 0x35d67ac, size 0x9c, virtual false, abstract: false, final false
   static inline ::StringW GenerateId();
 
-  /// @brief Method GetHashBase64, addr 0x35ec030, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method GetHashBase64, addr 0x35d6848, size 0x1c4, virtual false, abstract: false, final false
   static inline ::StringW GetHashBase64(::StringW input);
 
-  /// @brief Method Init, addr 0x35eb79c, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x35d5fb4, size 0xe8, virtual false, abstract: false, final false
   static inline void Init();
 
   static inline ::ArrayW<uint8_t> getStaticF__nameEncryptionIv();
@@ -66,7 +66,7 @@ public:
   NetworkUtility(NetworkUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18813 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18811 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

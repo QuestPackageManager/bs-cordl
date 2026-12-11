@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Terrain.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Behaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Terrain)
 namespace System {
@@ -40,34 +40,34 @@ public:
 
   static inline ::UnityEngine::Terrain* New_ctor();
 
-  /// @brief Method SetNeighbors, addr 0x70562f4, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method SetNeighbors, addr 0x703d578, size 0x128, virtual false, abstract: false, final false
   inline void SetNeighbors(::UnityEngine::Terrain* left, ::UnityEngine::Terrain* top, ::UnityEngine::Terrain* right, ::UnityEngine::Terrain* bottom);
 
-  /// @brief Method SetNeighbors_Injected, addr 0x705641c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method SetNeighbors_Injected, addr 0x703d6a0, size 0x6c, virtual false, abstract: false, final false
   static inline void SetNeighbors_Injected(::System::IntPtr _unity_self, ::System::IntPtr left, ::System::IntPtr top, ::System::IntPtr right, ::System::IntPtr bottom);
 
-  /// @brief Method .ctor, addr 0x70564b0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703d734, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_activeTerrains, addr 0x7056488, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_activeTerrains, addr 0x703d70c, size 0x28, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityW<::UnityEngine::Terrain>> get_activeTerrains();
 
-  /// @brief Method get_allowAutoConnect, addr 0x705617c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_allowAutoConnect, addr 0x703d400, size 0x80, virtual false, abstract: false, final false
   inline bool get_allowAutoConnect();
 
-  /// @brief Method get_allowAutoConnect_Injected, addr 0x70561fc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_allowAutoConnect_Injected, addr 0x703d480, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_allowAutoConnect_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_groupingID, addr 0x7056238, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_groupingID, addr 0x703d4bc, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_groupingID();
 
-  /// @brief Method get_groupingID_Injected, addr 0x70562b8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_groupingID_Injected, addr 0x703d53c, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_groupingID_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_terrainData, addr 0x7055ff0, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method get_terrainData, addr 0x703d274, size 0x150, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::TerrainData> get_terrainData();
 
-  /// @brief Method get_terrainData_Injected, addr 0x7056140, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_terrainData_Injected, addr 0x703d3c4, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_terrainData_Injected(::System::IntPtr _unity_self);
 
 protected:
@@ -85,7 +85,7 @@ public:
   Terrain(Terrain const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23218 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23134 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

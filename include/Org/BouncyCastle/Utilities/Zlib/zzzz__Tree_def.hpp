@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/Zlib/Tree.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Tree)
 namespace Org::BouncyCastle::Utilities::Zlib {
@@ -80,22 +80,22 @@ public:
 
   constexpr void __cordl_internal_set_stat_desc(::Org::BouncyCastle::Utilities::Zlib::StaticTree* value);
 
-  /// @brief Method .ctor, addr 0x38e97ec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38d4004, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method bi_reverse, addr 0x38e954c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method bi_reverse, addr 0x38d3d64, size 0x28, virtual false, abstract: false, final false
   static inline int32_t bi_reverse(int32_t code, int32_t len);
 
-  /// @brief Method build_tree, addr 0x38e8f50, size 0x470, virtual false, abstract: false, final false
+  /// @brief Method build_tree, addr 0x38d3768, size 0x470, virtual false, abstract: false, final false
   inline void build_tree(::Org::BouncyCastle::Utilities::Zlib::Deflate* s);
 
-  /// @brief Method d_code, addr 0x38e8be4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method d_code, addr 0x38d33fc, size 0xbc, virtual false, abstract: false, final false
   static inline int32_t d_code(int32_t dist);
 
-  /// @brief Method gen_bitlen, addr 0x38e8ca0, size 0x2b0, virtual false, abstract: false, final false
+  /// @brief Method gen_bitlen, addr 0x38d34b8, size 0x2b0, virtual false, abstract: false, final false
   inline void gen_bitlen(::Org::BouncyCastle::Utilities::Zlib::Deflate* s);
 
-  /// @brief Method gen_codes, addr 0x38e93c0, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method gen_codes, addr 0x38d3bd8, size 0x18c, virtual false, abstract: false, final false
   static inline void gen_codes(::ArrayW<int16_t> tree, int32_t max_code, ::ArrayW<int16_t> bl_count);
 
   static inline ::ArrayW<uint8_t> getStaticF__dist_code();

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UI/CoroutineTween/TweenRunner_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -146,7 +146,7 @@ public:
   TweenRunner_1__Start_d__2(TweenRunner_1__Start_d__2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18074 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18072 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -226,7 +226,7 @@ public:
   TweenRunner_1(TweenRunner_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18075 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18073 };
 
   /// @brief Field m_CoroutineContainer, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::MonoBehaviour> ___m_CoroutineContainer;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/HoverHintController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -88,26 +88,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x5cc8fa8, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5cb0bc8, size 0xc0, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::HMUI::HoverHintController__HideHintAfterDelay_d__15* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5cc9068, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5cb0c88, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5cc9070, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5cb0c90, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5cc90a8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5cb0cc8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x5cc8fa4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x5cb0bc4, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -135,7 +135,7 @@ public:
   constexpr void __cordl_internal_set_delay(float_t value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x5cc8b48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cb0768, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -162,7 +162,7 @@ public:
   HoverHintController__HideHintAfterDelay_d__15(HoverHintController__HideHintAfterDelay_d__15 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19640 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19638 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -226,26 +226,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x5cc90b4, size 0xf0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5cb0cd4, size 0xf0, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::HMUI::HoverHintController__ShowHintAfterDelay_d__14* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5cc91a4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5cb0dc4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5cc91ac, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5cb0dcc, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5cc91e4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5cb0e04, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x5cc90b0, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x5cb0cd0, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -279,7 +279,7 @@ public:
   constexpr void __cordl_internal_set_hoverHint(::UnityW<::HMUI::HoverHint> value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x5cc8b40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cb0760, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -306,7 +306,7 @@ public:
   HoverHintController__ShowHintAfterDelay_d__14(HoverHintController__ShowHintAfterDelay_d__14 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19641 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19639 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -359,53 +359,53 @@ public:
   /// @brief Field _isHiding, offset 0x28, size 0x1
   __declspec(property(get = __cordl_internal_get__isHiding, put = __cordl_internal_set__isHiding)) bool _isHiding;
 
-  /// @brief Method Awake, addr 0x5cc81ac, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5cafdcc, size 0x148, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method GetScreenTransformForHoverHint, addr 0x5cc8b50, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method GetScreenTransformForHoverHint, addr 0x5cb0770, size 0x15c, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Transform> GetScreenTransformForHoverHint(::HMUI::HoverHint* hoverHint);
 
-  /// @brief Method HandleHoverHintPanelPointerDidEnter, addr 0x5cc8f0c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleHoverHintPanelPointerDidEnter, addr 0x5cb0b2c, size 0x1c, virtual false, abstract: false, final false
   inline void HandleHoverHintPanelPointerDidEnter();
 
-  /// @brief Method HandleHoverHintPanelPointerDidExit, addr 0x5cc8f28, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleHoverHintPanelPointerDidExit, addr 0x5cb0b48, size 0x4, virtual false, abstract: false, final false
   inline void HandleHoverHintPanelPointerDidExit();
 
-  /// @brief Method HideHint, addr 0x5cc8044, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method HideHint, addr 0x5cafc64, size 0x84, virtual false, abstract: false, final false
   inline void HideHint(::HMUI::HoverHint* hoverHint);
 
   /// [IteratorStateMachine(typeof(HMUI.HoverHintController::<HideHintAfterDelay>d__15))]
-  /// @brief Method HideHintAfterDelay, addr 0x5cc8adc, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method HideHintAfterDelay, addr 0x5cb06fc, size 0x64, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* HideHintAfterDelay(float_t delay);
 
-  /// @brief Method HideHintInstant, addr 0x5cc7f50, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method HideHintInstant, addr 0x5cafb70, size 0xf4, virtual false, abstract: false, final false
   inline void HideHintInstant(::HMUI::HoverHint* hoverHint);
 
   static inline ::HMUI::HoverHintController* New_ctor();
 
-  /// @brief Method OnApplicationFocus, addr 0x5cc8758, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method OnApplicationFocus, addr 0x5cb0378, size 0x24, virtual false, abstract: false, final false
   inline void OnApplicationFocus(bool hasFocus);
 
-  /// @brief Method OnDestroy, addr 0x5cc8474, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5cb0094, size 0x18c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method RetargetPanelOrHideAfterDelay, addr 0x5cc8a0c, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method RetargetPanelOrHideAfterDelay, addr 0x5cb062c, size 0xd0, virtual false, abstract: false, final false
   inline void RetargetPanelOrHideAfterDelay();
 
-  /// @brief Method SetHintPanelHoverable, addr 0x5cc877c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetHintPanelHoverable, addr 0x5cb039c, size 0x18, virtual false, abstract: false, final false
   inline void SetHintPanelHoverable(bool isHoverable);
 
-  /// @brief Method SetupAndShowHintPanel, addr 0x5cc8864, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method SetupAndShowHintPanel, addr 0x5cb0484, size 0x138, virtual false, abstract: false, final false
   inline void SetupAndShowHintPanel(::HMUI::HoverHint* hoverHint);
 
-  /// @brief Method ShowHint, addr 0x5cc7da8, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method ShowHint, addr 0x5caf9c8, size 0xdc, virtual false, abstract: false, final false
   inline void ShowHint(::HMUI::HoverHint* hoverHint);
 
   /// [IteratorStateMachine(typeof(HMUI.HoverHintController::<ShowHintAfterDelay>d__14))]
-  /// @brief Method ShowHintAfterDelay, addr 0x5cc899c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method ShowHintAfterDelay, addr 0x5cb05bc, size 0x70, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* ShowHintAfterDelay(::HMUI::HoverHint* hoverHint, float_t delay);
 
-  /// @brief Method ShowHintInternal, addr 0x5cc87f8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method ShowHintInternal, addr 0x5cb0418, size 0x6c, virtual false, abstract: false, final false
   inline void ShowHintInternal(::HMUI::HoverHint* hoverHint);
 
   constexpr ::System::Collections::Generic::List_1<::UnityW<::HMUI::HoverHint>>* const& __cordl_internal_get__activeHints() const;
@@ -426,7 +426,7 @@ public:
 
   constexpr void __cordl_internal_set__isHiding(bool value);
 
-  /// @brief Method .ctor, addr 0x5cc8f2c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cb0b4c, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -444,7 +444,7 @@ public:
   HoverHintController(HoverHintController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19642 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19640 };
 
   /// @brief Field kHideHintDelay offset 0xffffffff size 0x4
   static constexpr float_t kHideHintDelay{ static_cast<float_t>(0.3f) };

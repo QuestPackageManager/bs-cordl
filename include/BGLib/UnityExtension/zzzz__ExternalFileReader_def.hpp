@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/ExternalFileReader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Networking/zzzz__UnityWebRequest_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ExternalFileReader)
@@ -46,11 +46,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x35d855c, size 0x7c8, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35c2d74, size 0x7c8, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x35d8ec4, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x35c36dc, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -69,7 +69,7 @@ public:
                                                  ::System::Runtime::CompilerServices::TaskAwaiter_1<::UnityEngine::Networking::UnityWebRequest_Result> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21429 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21427 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -115,7 +115,7 @@ public:
   using _ExistsAsync_d__0 = ::BGLib::UnityExtension::ExternalFileReader__ExistsAsync_d__0;
 
   /// [AsyncStateMachine(typeof(BGLib.UnityExtension.ExternalFileReader::<ExistsAsync>d__0))]
-  /// @brief Method ExistsAsync, addr 0x35d847c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method ExistsAsync, addr 0x35c2c94, size 0xe0, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task_1<bool>* ExistsAsync(::StringW filePath);
 
 protected:
@@ -133,7 +133,7 @@ public:
   ExternalFileReader(ExternalFileReader const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21430 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21428 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

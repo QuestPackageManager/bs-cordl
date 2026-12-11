@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Contexts/DynamicPropertyCollection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DynamicPropertyCollection)
 namespace System::Collections {
@@ -61,7 +61,7 @@ public:
 
   constexpr void __cordl_internal_set_Sink(::System::Runtime::Remoting::Contexts::IDynamicMessageSink* value);
 
-  /// @brief Method .ctor, addr 0x5f8d2f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f74560, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -111,18 +111,18 @@ public:
   /// @brief Field _properties, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__properties, put = __cordl_internal_set__properties)) ::System::Collections::ArrayList* _properties;
 
-  /// @brief Method FindProperty, addr 0x5f8d18c, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method FindProperty, addr 0x5f743f8, size 0x168, virtual false, abstract: false, final false
   inline int32_t FindProperty(::StringW name);
 
   static inline ::System::Runtime::Remoting::Contexts::DynamicPropertyCollection* New_ctor();
 
-  /// @brief Method NotifyMessage, addr 0x5f8bd00, size 0x5e0, virtual false, abstract: false, final false
+  /// @brief Method NotifyMessage, addr 0x5f72f6c, size 0x5e0, virtual false, abstract: false, final false
   inline void NotifyMessage(bool start, ::System::Runtime::Remoting::Messaging::IMessage* msg, bool client_site, bool async);
 
-  /// @brief Method RegisterDynamicProperty, addr 0x5f8b6a8, size 0x304, virtual false, abstract: false, final false
+  /// @brief Method RegisterDynamicProperty, addr 0x5f72914, size 0x304, virtual false, abstract: false, final false
   inline bool RegisterDynamicProperty(::System::Runtime::Remoting::Contexts::IDynamicProperty* prop);
 
-  /// @brief Method UnregisterDynamicProperty, addr 0x5f8ba28, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method UnregisterDynamicProperty, addr 0x5f72c94, size 0x178, virtual false, abstract: false, final false
   inline bool UnregisterDynamicProperty(::StringW name);
 
   constexpr ::System::Collections::ArrayList* const& __cordl_internal_get__properties() const;
@@ -131,10 +131,10 @@ public:
 
   constexpr void __cordl_internal_set__properties(::System::Collections::ArrayList* value);
 
-  /// @brief Method .ctor, addr 0x5f8bba0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f72e0c, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_HasProperties, addr 0x5f8b474, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_HasProperties, addr 0x5f726e0, size 0x30, virtual false, abstract: false, final false
   inline bool get_HasProperties();
 
 protected:

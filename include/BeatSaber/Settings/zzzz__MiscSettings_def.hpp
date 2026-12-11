@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Settings/MiscSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MiscSettings)
@@ -61,7 +61,7 @@ public:
   static ::BeatSaber::Settings::MiscSettings_ResponseLevel const Long;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22947 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22863 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -96,7 +96,7 @@ public:
   constexpr MiscSettings(int32_t region, ::StringW language, ::BeatSaber::Settings::MiscSettings_ResponseLevel pauseButtonResponse) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22948 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22864 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

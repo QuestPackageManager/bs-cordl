@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/MaterialQualityUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Rendering/zzzz__ShaderKeyword_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MaterialQualityUtilities)
 namespace UnityEngine::Rendering {
@@ -40,27 +40,27 @@ public:
   /// @brief Field Keywords, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_Keywords, put = setStaticF_Keywords)) ::ArrayW<::UnityEngine::Rendering::ShaderKeyword> Keywords;
 
-  /// @brief Method FromIndex, addr 0x6c22a68, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method FromIndex, addr 0x6c09ce0, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::MaterialQuality FromIndex(int32_t index);
 
   /// [Extension]
-  /// @brief Method GetClosestQuality, addr 0x6c228a0, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method GetClosestQuality, addr 0x6c09b18, size 0x138, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::MaterialQuality GetClosestQuality(::UnityEngine::Rendering::MaterialQuality availableLevels, ::UnityEngine::Rendering::MaterialQuality requestedLevel);
 
   /// [Extension]
-  /// @brief Method GetHighestQuality, addr 0x6c22810, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetHighestQuality, addr 0x6c09a88, size 0x90, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::MaterialQuality GetHighestQuality(::UnityEngine::Rendering::MaterialQuality levels);
 
   /// [Extension]
-  /// @brief Method SetGlobalShaderKeywords, addr 0x6c22a74, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method SetGlobalShaderKeywords, addr 0x6c09cec, size 0xfc, virtual false, abstract: false, final false
   static inline void SetGlobalShaderKeywords(::UnityEngine::Rendering::MaterialQuality level);
 
   /// [Extension]
-  /// @brief Method SetGlobalShaderKeywords, addr 0x6c22b70, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method SetGlobalShaderKeywords, addr 0x6c09de8, size 0x118, virtual false, abstract: false, final false
   static inline void SetGlobalShaderKeywords(::UnityEngine::Rendering::MaterialQuality level, ::UnityEngine::Rendering::CommandBuffer* cmd);
 
   /// [Extension]
-  /// @brief Method ToFirstIndex, addr 0x6c229d8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method ToFirstIndex, addr 0x6c09c50, size 0x90, virtual false, abstract: false, final false
   static inline int32_t ToFirstIndex(::UnityEngine::Rendering::MaterialQuality level);
 
   static inline ::ArrayW<::StringW> getStaticF_EnumNames();
@@ -90,7 +90,7 @@ public:
   MaterialQualityUtilities(MaterialQualityUtilities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9195 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9193 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

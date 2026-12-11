@@ -18,7 +18,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VFXTypeAttribute::*)(::UnityEngine::VFX::VFXTypeAttribute_Usage, ::StringW)>(
     &::UnityEngine::VFX::VFXTypeAttribute::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6e4d140;
+  constexpr static std::size_t addrs = 0x6e343b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -32,7 +32,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::VFX::VFXTypeAttribute_Usage (::UnityEngine::VFX::VFXTypeAttribute::*)()>(&::UnityEngine::VFX::VFXTypeAttribute::get_usages)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e4d14c;
+  constexpr static std::size_t addrs = 0x6e343c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::VFXTypeAttribute*>(), { "get_usages", {}, {} })));
@@ -44,7 +44,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VFXTypeAttribute::*)(::UnityEngine::VFX::VFXTypeAttribute_Usage)>(&::UnityEngine::VFX::VFXTypeAttribute::set_usages)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e4d154;
+  constexpr static std::size_t addrs = 0x6e343cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -57,7 +57,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::VFX::VFXTypeAttribute::*)()>(&::UnityEngine::VFX::VFXTypeAttribute::get_name)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e4d15c;
+  constexpr static std::size_t addrs = 0x6e343d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::VFXTypeAttribute*>(), { "get_name", {}, {} })));
@@ -69,7 +69,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VFXTypeAttribute::*)(::StringW)>(&::UnityEngine::VFX::VFXTypeAttribute::set_name)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e4d164;
+  constexpr static std::size_t addrs = 0x6e343dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

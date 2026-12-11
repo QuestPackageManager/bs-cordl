@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/NamespaceListNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__SyntaxTreeNode_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(NamespaceListNode)
 namespace System::Collections {
 class ICollection;
@@ -49,13 +49,13 @@ public:
   /// @brief Field particle, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_particle, put = __cordl_internal_set_particle)) ::System::Object* particle;
 
-  /// @brief Method ConstructPos, addr 0x678404c, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method ConstructPos, addr 0x676b2c4, size 0x38, virtual true, abstract: false, final false
   inline void ConstructPos(::System::Xml::Schema::BitSet* firstpos, ::System::Xml::Schema::BitSet* lastpos, ::ArrayW<::System::Xml::Schema::BitSet*> followpos);
 
-  /// @brief Method ExpandTree, addr 0x6783c28, size 0x420, virtual true, abstract: false, final false
+  /// @brief Method ExpandTree, addr 0x676aea0, size 0x420, virtual true, abstract: false, final false
   inline void ExpandTree(::System::Xml::Schema::InteriorNode* parent, ::System::Xml::Schema::SymbolsDictionary* symbols, ::System::Xml::Schema::Positions* positions);
 
-  /// @brief Method GetResolvedSymbols, addr 0x6783c0c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method GetResolvedSymbols, addr 0x676ae84, size 0x1c, virtual true, abstract: false, final false
   inline ::System::Collections::ICollection* GetResolvedSymbols(::System::Xml::Schema::SymbolsDictionary* symbols);
 
   static inline ::System::Xml::Schema::NamespaceListNode* New_ctor(::System::Xml::Schema::NamespaceList* namespaceList, ::System::Object* particle);
@@ -72,10 +72,10 @@ public:
 
   constexpr void __cordl_internal_set_particle(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x6783c04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x676ae7c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::NamespaceList* namespaceList, ::System::Object* particle);
 
-  /// @brief Method get_IsNullable, addr 0x6784084, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_IsNullable, addr 0x676b2fc, size 0x38, virtual true, abstract: false, final false
   inline bool get_IsNullable();
 
 protected:
@@ -93,7 +93,7 @@ public:
   NamespaceListNode(NamespaceListNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11563 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11561 };
 
   /// @brief Field namespaceList, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::Schema::NamespaceList* ___namespaceList;

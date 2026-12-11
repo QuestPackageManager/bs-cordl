@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/IO/MemoryStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__Stream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MemoryStream)
 namespace System::IO {
@@ -96,43 +96,43 @@ public:
   /// @brief Field _writable, offset 0x41, size 0x1
   __declspec(property(get = __cordl_internal_get__writable, put = __cordl_internal_set__writable)) bool _writable;
 
-  /// @brief Method CopyTo, addr 0x604d7f4, size 0x128, virtual true, abstract: false, final false
+  /// @brief Method CopyTo, addr 0x6034a60, size 0x128, virtual true, abstract: false, final false
   inline void CopyTo(::System::IO::Stream* destination, int32_t bufferSize);
 
-  /// @brief Method CopyToAsync, addr 0x604db3c, size 0x388, virtual true, abstract: false, final false
+  /// @brief Method CopyToAsync, addr 0x6034da8, size 0x388, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* CopyToAsync(::System::IO::Stream* destination, int32_t bufferSize, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method Dispose, addr 0x604c5ac, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6033818, size 0x14, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method EnsureCapacity, addr 0x604c5c0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method EnsureCapacity, addr 0x603382c, size 0xb4, virtual false, abstract: false, final false
   inline bool EnsureCapacity(int32_t value);
 
-  /// @brief Method EnsureNotClosed, addr 0x604c540, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method EnsureNotClosed, addr 0x60337ac, size 0x30, virtual false, abstract: false, final false
   inline void EnsureNotClosed();
 
-  /// @brief Method EnsureWriteable, addr 0x604c570, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method EnsureWriteable, addr 0x60337dc, size 0x3c, virtual false, abstract: false, final false
   inline void EnsureWriteable();
 
-  /// @brief Method Flush, addr 0x604c674, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x60338e0, size 0x4, virtual true, abstract: false, final false
   inline void Flush();
 
-  /// @brief Method FlushAsync, addr 0x604c678, size 0x1d4, virtual true, abstract: false, final false
+  /// @brief Method FlushAsync, addr 0x60338e4, size 0x1d4, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* FlushAsync(::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method GetBuffer, addr 0x604c84c, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method GetBuffer, addr 0x6033ab8, size 0x5c, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetBuffer();
 
-  /// @brief Method InternalEmulateRead, addr 0x604c970, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method InternalEmulateRead, addr 0x6033bdc, size 0x3c, virtual false, abstract: false, final false
   inline int32_t InternalEmulateRead(int32_t count);
 
-  /// @brief Method InternalGetBuffer, addr 0x604c8a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InternalGetBuffer, addr 0x6033b14, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> InternalGetBuffer();
 
-  /// @brief Method InternalGetPosition, addr 0x604c8b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InternalGetPosition, addr 0x6033b1c, size 0x8, virtual false, abstract: false, final false
   inline int32_t InternalGetPosition();
 
-  /// @brief Method InternalReadInt32, addr 0x604c8b8, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method InternalReadInt32, addr 0x6033b24, size 0xb8, virtual false, abstract: false, final false
   inline int32_t InternalReadInt32();
 
   static inline ::System::IO::MemoryStream* New_ctor();
@@ -149,46 +149,46 @@ public:
 
   static inline ::System::IO::MemoryStream* New_ctor(int32_t capacity);
 
-  /// @brief Method Read, addr 0x604cc58, size 0x218, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x6033ec4, size 0x218, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method Read, addr 0x604ce70, size 0x1ac, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x60340dc, size 0x1ac, virtual true, abstract: false, final false
   inline int32_t Read(::System::Span_1<uint8_t> buffer);
 
-  /// @brief Method ReadAsync, addr 0x604d01c, size 0x3f4, virtual true, abstract: false, final false
+  /// @brief Method ReadAsync, addr 0x6034288, size 0x3f4, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* ReadAsync(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method ReadAsync, addr 0x604d410, size 0x38c, virtual true, abstract: false, final false
+  /// @brief Method ReadAsync, addr 0x603467c, size 0x38c, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::ValueTask_1<int32_t> ReadAsync(::System::Memory_1<uint8_t> buffer, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method ReadByte, addr 0x604d79c, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method ReadByte, addr 0x6034a08, size 0x58, virtual true, abstract: false, final false
   inline int32_t ReadByte();
 
-  /// @brief Method Seek, addr 0x604dec4, size 0x14c, virtual true, abstract: false, final false
+  /// @brief Method Seek, addr 0x6035130, size 0x14c, virtual true, abstract: false, final false
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin loc);
 
-  /// @brief Method SetLength, addr 0x604e010, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method SetLength, addr 0x603527c, size 0xd8, virtual true, abstract: false, final false
   inline void SetLength(int64_t value);
 
-  /// @brief Method ToArray, addr 0x604e0e8, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method ToArray, addr 0x6035354, size 0xfc, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> ToArray();
 
-  /// @brief Method Write, addr 0x604e1e4, size 0x298, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x6035450, size 0x298, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method Write, addr 0x604e47c, size 0x214, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x60356e8, size 0x214, virtual true, abstract: false, final false
   inline void Write(::System::ReadOnlySpan_1<uint8_t> buffer);
 
-  /// @brief Method WriteAsync, addr 0x604e690, size 0x380, virtual true, abstract: false, final false
+  /// @brief Method WriteAsync, addr 0x60358fc, size 0x380, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WriteAsync(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method WriteAsync, addr 0x604ea10, size 0x304, virtual true, abstract: false, final false
+  /// @brief Method WriteAsync, addr 0x6035c7c, size 0x304, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::ValueTask WriteAsync(::System::ReadOnlyMemory_1<uint8_t> buffer, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method WriteByte, addr 0x604ed14, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x6035f80, size 0xcc, virtual true, abstract: false, final false
   inline void WriteByte(uint8_t value);
 
-  /// @brief Method WriteTo, addr 0x604ede0, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method WriteTo, addr 0x603604c, size 0xa0, virtual true, abstract: false, final false
   inline void WriteTo(::System::IO::Stream* stream);
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get__buffer() const;
@@ -251,49 +251,49 @@ public:
 
   constexpr void __cordl_internal_set__writable(bool value);
 
-  /// @brief Method .ctor, addr 0x604c0ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6033358, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x604c268, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60334d4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> buffer);
 
-  /// @brief Method .ctor, addr 0x604c354, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60335c0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method .ctor, addr 0x604c520, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x603378c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> buffer, int32_t index, int32_t count, bool writable);
 
-  /// @brief Method .ctor, addr 0x604c360, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60335cc, size 0x1c0, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> buffer, int32_t index, int32_t count, bool writable, bool publiclyVisible);
 
-  /// @brief Method .ctor, addr 0x604c270, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60334dc, size 0xe4, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> buffer, bool writable);
 
-  /// @brief Method .ctor, addr 0x604c0f4, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6033360, size 0x174, virtual false, abstract: false, final false
   inline void _ctor(int32_t capacity);
 
-  /// @brief Method get_CanRead, addr 0x604c528, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x6033794, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x604c530, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x603379c, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanWrite, addr 0x604c538, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x60337a4, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_Capacity, addr 0x604c9ac, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_Capacity, addr 0x6033c18, size 0x20, virtual true, abstract: false, final false
   inline int32_t get_Capacity();
 
-  /// @brief Method get_Length, addr 0x604cb50, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_Length, addr 0x6033dbc, size 0x24, virtual true, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_Position, addr 0x604cb74, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x6033de0, size 0x20, virtual true, abstract: false, final false
   inline int64_t get_Position();
 
-  /// @brief Method set_Capacity, addr 0x604c9cc, size 0x184, virtual true, abstract: false, final false
+  /// @brief Method set_Capacity, addr 0x6033c38, size 0x184, virtual true, abstract: false, final false
   inline void set_Capacity(int32_t value);
 
-  /// @brief Method set_Position, addr 0x604cb94, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method set_Position, addr 0x6033e00, size 0xc4, virtual true, abstract: false, final false
   inline void set_Position(int64_t value);
 
 protected:

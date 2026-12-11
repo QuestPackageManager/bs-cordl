@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::OpenBeatmapLevelDestination::*)(::StringW)>(&::GlobalNamespace::OpenBeatmapLevelDestination::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x39b9d7c;
+  constexpr static std::size_t addrs = 0x39a4594;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

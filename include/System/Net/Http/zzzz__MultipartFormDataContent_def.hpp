@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Http/MultipartFormDataContent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/Http/zzzz__MultipartContent_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MultipartFormDataContent)
 namespace System::Net::Http {
 class HttpContent;
@@ -23,18 +23,18 @@ namespace System::Net::Http {
 class CORDL_TYPE MultipartFormDataContent : public ::System::Net::Http::MultipartContent {
 public:
   // Declarations
-  /// @brief Method Add, addr 0x653b148, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Add, addr 0x65223c0, size 0x20, virtual true, abstract: false, final false
   inline void Add(::System::Net::Http::HttpContent* content);
 
-  /// @brief Method Add, addr 0x653b24c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x65224c4, size 0xb8, virtual false, abstract: false, final false
   inline void Add(::System::Net::Http::HttpContent* content, ::StringW name, ::StringW fileName);
 
-  /// @brief Method AddContentDisposition, addr 0x653b168, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method AddContentDisposition, addr 0x65223e0, size 0xe4, virtual false, abstract: false, final false
   inline void AddContentDisposition(::System::Net::Http::HttpContent* content, ::StringW name, ::StringW fileName);
 
   static inline ::System::Net::Http::MultipartFormDataContent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x653b0fc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6522374, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -52,7 +52,7 @@ public:
   MultipartFormDataContent(MultipartFormDataContent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21007 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21005 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

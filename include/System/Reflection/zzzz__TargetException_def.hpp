@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/TargetException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__ApplicationException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TargetException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -37,16 +37,16 @@ public:
 
   static inline ::System::Reflection::TargetException* New_ctor(::StringW message, ::System::Exception* inner);
 
-  /// @brief Method .ctor, addr 0x5fd8824, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbfa90, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fd889c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbfb08, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x5fd8850, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbfabc, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x5fd8878, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbfae4, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* inner);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/RtFieldInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Reflection/zzzz__FieldInfo_def.hpp"
@@ -43,7 +43,7 @@ public:
   inline void UnsafeSetValue(::System::Object* obj, ::System::Object* value, ::System::Reflection::BindingFlags invokeAttr, ::System::Reflection::Binder* binder,
                              ::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method .ctor, addr 0x5fe0bd8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc7e44, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlConverter)
@@ -62,214 +62,214 @@ public:
   /// @brief Field whiteSpaceChars, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_whiteSpaceChars, put = setStaticF_whiteSpaceChars)) ::ArrayW<char16_t> whiteSpaceChars;
 
-  /// @brief Method IsNegativeZero, addr 0x6583600, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method IsNegativeZero, addr 0x656a878, size 0x14, virtual false, abstract: false, final false
   static inline bool IsNegativeZero(double_t value);
 
-  /// @brief Method IsNegativeZero, addr 0x65835ec, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method IsNegativeZero, addr 0x656a864, size 0x14, virtual false, abstract: false, final false
   static inline bool IsNegativeZero(float_t value);
 
-  /// @brief Method IsWhitespace, addr 0x6583f30, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method IsWhitespace, addr 0x656b1a8, size 0x20, virtual false, abstract: false, final false
   static inline bool IsWhitespace(char16_t ch);
 
-  /// @brief Method IsWhitespace, addr 0x6583e5c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method IsWhitespace, addr 0x656b0d4, size 0xd4, virtual false, abstract: false, final false
   static inline bool IsWhitespace(::StringW s);
 
-  /// @brief Method StripWhitespace, addr 0x6583f50, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method StripWhitespace, addr 0x656b1c8, size 0x1b8, virtual false, abstract: false, final false
   static inline ::StringW StripWhitespace(::StringW s);
 
-  /// @brief Method ToAsciiChars, addr 0x65838bc, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ToAsciiChars, addr 0x656ab34, size 0x64, virtual false, abstract: false, final false
   static inline int32_t ToAsciiChars(::StringW s, ::ArrayW<uint8_t> buffer, int32_t offset);
 
-  /// @brief Method ToBoolean, addr 0x657f6ec, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method ToBoolean, addr 0x6566964, size 0xc8, virtual false, abstract: false, final false
   static inline bool ToBoolean(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ToBoolean, addr 0x657f480, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method ToBoolean, addr 0x65666f8, size 0x134, virtual false, abstract: false, final false
   static inline bool ToBoolean(::StringW value);
 
-  /// @brief Method ToBytes, addr 0x6581e08, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method ToBytes, addr 0x6569080, size 0x11c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> ToBytes(::StringW value);
 
-  /// @brief Method ToChars, addr 0x6582030, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method ToChars, addr 0x65692a8, size 0x154, virtual false, abstract: false, final false
   static inline int32_t ToChars(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::ArrayW<char16_t> chars, int32_t charOffset);
 
-  /// @brief Method ToChars, addr 0x658252c, size 0x47c, virtual false, abstract: false, final false
+  /// @brief Method ToChars, addr 0x65697a4, size 0x47c, virtual false, abstract: false, final false
   static inline int32_t ToChars(::System::DateTime value, ::ArrayW<uint8_t> chars, int32_t offset);
 
-  /// @brief Method ToChars, addr 0x6583a84, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method ToChars, addr 0x656acfc, size 0xec, virtual false, abstract: false, final false
   static inline int32_t ToChars(::System::Decimal value, ::ArrayW<uint8_t> buffer, int32_t offset);
 
-  /// @brief Method ToChars, addr 0x65830f4, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method ToChars, addr 0x656a36c, size 0x114, virtual false, abstract: false, final false
   static inline int32_t ToChars(bool value, ::ArrayW<uint8_t> buffer, int32_t offset);
 
-  /// @brief Method ToChars, addr 0x658375c, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method ToChars, addr 0x656a9d4, size 0x160, virtual false, abstract: false, final false
   static inline int32_t ToChars(double_t value, ::ArrayW<uint8_t> buffer, int32_t offset);
 
-  /// @brief Method ToChars, addr 0x6583920, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method ToChars, addr 0x656ab98, size 0x164, virtual false, abstract: false, final false
   static inline int32_t ToChars(float_t value, ::ArrayW<uint8_t> buffer, int32_t offset);
 
-  /// @brief Method ToChars, addr 0x6583350, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ToChars, addr 0x656a5c8, size 0x9c, virtual false, abstract: false, final false
   static inline int32_t ToChars(int32_t value, ::ArrayW<uint8_t> chars, int32_t offset);
 
-  /// @brief Method ToChars, addr 0x6583550, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ToChars, addr 0x656a7c8, size 0x9c, virtual false, abstract: false, final false
   static inline int32_t ToChars(int64_t value, ::ArrayW<uint8_t> chars, int32_t offset);
 
-  /// @brief Method ToChars, addr 0x6583b70, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method ToChars, addr 0x656ade8, size 0x94, virtual false, abstract: false, final false
   static inline int32_t ToChars(uint64_t value, ::ArrayW<uint8_t> buffer, int32_t offset);
 
-  /// @brief Method ToCharsD2, addr 0x6583c04, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method ToCharsD2, addr 0x656ae7c, size 0xa4, virtual false, abstract: false, final false
   static inline int32_t ToCharsD2(int32_t value, ::ArrayW<uint8_t> chars, int32_t offset);
 
-  /// @brief Method ToCharsD4, addr 0x6583ca8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method ToCharsD4, addr 0x656af20, size 0xa4, virtual false, abstract: false, final false
   static inline int32_t ToCharsD4(int32_t value, ::ArrayW<uint8_t> chars, int32_t offset);
 
-  /// @brief Method ToCharsD7, addr 0x6583d4c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method ToCharsD7, addr 0x656afc4, size 0x110, virtual false, abstract: false, final false
   static inline int32_t ToCharsD7(int32_t value, ::ArrayW<uint8_t> chars, int32_t offset);
 
-  /// @brief Method ToCharsR, addr 0x6583208, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method ToCharsR, addr 0x656a480, size 0x148, virtual false, abstract: false, final false
   static inline int32_t ToCharsR(int32_t value, ::ArrayW<uint8_t> chars, int32_t offset);
 
-  /// @brief Method ToCharsR, addr 0x65833ec, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method ToCharsR, addr 0x656a664, size 0x164, virtual false, abstract: false, final false
   static inline int32_t ToCharsR(int64_t value, ::ArrayW<uint8_t> chars, int32_t offset);
 
-  /// @brief Method ToDateTime, addr 0x6580c0c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ToDateTime, addr 0x6567e84, size 0xc0, virtual false, abstract: false, final false
   static inline ::System::DateTime ToDateTime(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ToDateTime, addr 0x6580ad8, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method ToDateTime, addr 0x6567d50, size 0x134, virtual false, abstract: false, final false
   static inline ::System::DateTime ToDateTime(::StringW value);
 
-  /// @brief Method ToDateTime, addr 0x6580930, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method ToDateTime, addr 0x6567ba8, size 0x12c, virtual false, abstract: false, final false
   static inline ::System::DateTime ToDateTime(int64_t value);
 
-  /// @brief Method ToDecimal, addr 0x65808bc, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ToDecimal, addr 0x6567b34, size 0x74, virtual false, abstract: false, final false
   static inline ::System::Decimal ToDecimal(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ToDecimal, addr 0x658076c, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method ToDecimal, addr 0x65679e4, size 0x150, virtual false, abstract: false, final false
   static inline ::System::Decimal ToDecimal(::StringW value);
 
-  /// @brief Method ToDouble, addr 0x6580548, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ToDouble, addr 0x65677c0, size 0xc0, virtual false, abstract: false, final false
   static inline double_t ToDouble(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ToDouble, addr 0x65803f8, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method ToDouble, addr 0x6567670, size 0x150, virtual false, abstract: false, final false
   static inline double_t ToDouble(::StringW value);
 
-  /// @brief Method ToGuid, addr 0x6581a14, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ToGuid, addr 0x6568c8c, size 0x74, virtual false, abstract: false, final false
   static inline ::System::Guid ToGuid(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ToGuid, addr 0x65818bc, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method ToGuid, addr 0x6568b34, size 0x158, virtual false, abstract: false, final false
   static inline ::System::Guid ToGuid(::StringW value);
 
-  /// @brief Method ToInfinity, addr 0x6583614, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method ToInfinity, addr 0x656a88c, size 0xdc, virtual false, abstract: false, final false
   static inline int32_t ToInfinity(bool isNegative, ::ArrayW<uint8_t> buffer, int32_t offset);
 
-  /// @brief Method ToInt32, addr 0x657fa50, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ToInt32, addr 0x6566cc8, size 0xc0, virtual false, abstract: false, final false
   static inline int32_t ToInt32(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ToInt32, addr 0x657f8f0, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method ToInt32, addr 0x6566b68, size 0x160, virtual false, abstract: false, final false
   static inline int32_t ToInt32(::StringW value);
 
-  /// @brief Method ToInt32D2, addr 0x6582fa4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ToInt32D2, addr 0x656a21c, size 0x64, virtual false, abstract: false, final false
   static inline int32_t ToInt32D2(::ArrayW<uint8_t> chars, int32_t offset);
 
-  /// @brief Method ToInt32D4, addr 0x6583008, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method ToInt32D4, addr 0x656a280, size 0x70, virtual false, abstract: false, final false
   static inline int32_t ToInt32D4(::ArrayW<uint8_t> chars, int32_t offset, int32_t count);
 
-  /// @brief Method ToInt32D7, addr 0x6583078, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method ToInt32D7, addr 0x656a2f0, size 0x7c, virtual false, abstract: false, final false
   static inline int32_t ToInt32D7(::ArrayW<uint8_t> chars, int32_t offset, int32_t count);
 
-  /// @brief Method ToInt64, addr 0x657fdd0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ToInt64, addr 0x6567048, size 0xc0, virtual false, abstract: false, final false
   static inline int64_t ToInt64(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ToInt64, addr 0x657fc70, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method ToInt64, addr 0x6566ee8, size 0x160, virtual false, abstract: false, final false
   static inline int64_t ToInt64(::StringW value);
 
-  /// @brief Method ToSingle, addr 0x65801b4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ToSingle, addr 0x656742c, size 0xc0, virtual false, abstract: false, final false
   static inline float_t ToSingle(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ToSingle, addr 0x6580064, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method ToSingle, addr 0x65672dc, size 0x150, virtual false, abstract: false, final false
   static inline float_t ToSingle(::StringW value);
 
-  /// @brief Method ToString, addr 0x657f7b4, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x6566a2c, size 0x13c, virtual false, abstract: false, final false
   static inline ::StringW ToString(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ToString, addr 0x6582e24, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x656a09c, size 0x180, virtual false, abstract: false, final false
   static inline ::StringW ToString(::ArrayW<::System::Object*> objects);
 
-  /// @brief Method ToString, addr 0x6582490, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x6569708, size 0x9c, virtual false, abstract: false, final false
   static inline ::StringW ToString(::System::DateTime value);
 
-  /// @brief Method ToString, addr 0x6582340, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x65695b8, size 0x6c, virtual false, abstract: false, final false
   static inline ::StringW ToString(::System::Decimal value);
 
-  /// @brief Method ToString, addr 0x6582448, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x65696c0, size 0x24, virtual false, abstract: false, final false
   static inline ::StringW ToString(::System::Guid value);
 
-  /// @brief Method ToString, addr 0x65829a8, size 0x47c, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x6569c20, size 0x47c, virtual false, abstract: false, final false
   static inline ::StringW ToString(::System::Object* value);
 
-  /// @brief Method ToString, addr 0x65823ac, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x6569624, size 0x84, virtual false, abstract: false, final false
   static inline ::StringW ToString(::System::TimeSpan value);
 
-  /// @brief Method ToString, addr 0x6582430, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x65696a8, size 0x18, virtual false, abstract: false, final false
   static inline ::StringW ToString(::System::Xml::UniqueId* value);
 
-  /// @brief Method ToString, addr 0x6582184, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x65693fc, size 0x78, virtual false, abstract: false, final false
   static inline ::StringW ToString(bool value);
 
-  /// @brief Method ToString, addr 0x65822dc, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x6569554, size 0x64, virtual false, abstract: false, final false
   static inline ::StringW ToString(double_t value);
 
-  /// @brief Method ToString, addr 0x6582278, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x65694f0, size 0x64, virtual false, abstract: false, final false
   static inline ::StringW ToString(float_t value);
 
-  /// @brief Method ToString, addr 0x65821fc, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x6569474, size 0x7c, virtual false, abstract: false, final false
   static inline ::StringW ToString(int32_t value);
 
-  /// @brief Method ToString, addr 0x6580a5c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x6567cd4, size 0x7c, virtual false, abstract: false, final false
   static inline ::StringW ToString(int64_t value);
 
-  /// @brief Method ToString, addr 0x658246c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x65696e4, size 0x24, virtual false, abstract: false, final false
   static inline ::StringW ToString(uint64_t value);
 
-  /// @brief Method ToStringUnicode, addr 0x6581ccc, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method ToStringUnicode, addr 0x6568f44, size 0x13c, virtual false, abstract: false, final false
   static inline ::StringW ToStringUnicode(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ToTimeSpan, addr 0x6581848, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ToTimeSpan, addr 0x6568ac0, size 0x74, virtual false, abstract: false, final false
   static inline ::System::TimeSpan ToTimeSpan(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ToTimeSpan, addr 0x65816f8, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method ToTimeSpan, addr 0x6568970, size 0x150, virtual false, abstract: false, final false
   static inline ::System::TimeSpan ToTimeSpan(::StringW value);
 
-  /// @brief Method ToUInt64, addr 0x6581ba8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ToUInt64, addr 0x6568e20, size 0x74, virtual false, abstract: false, final false
   static inline uint64_t ToUInt64(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ToUInt64, addr 0x6581a88, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method ToUInt64, addr 0x6568d00, size 0x120, virtual false, abstract: false, final false
   static inline uint64_t ToUInt64(::StringW value);
 
-  /// @brief Method ToUniqueId, addr 0x6581684, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ToUniqueId, addr 0x65688fc, size 0x74, virtual false, abstract: false, final false
   static inline ::System::Xml::UniqueId* ToUniqueId(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ToUniqueId, addr 0x658137c, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method ToUniqueId, addr 0x65685f4, size 0x168, virtual false, abstract: false, final false
   static inline ::System::Xml::UniqueId* ToUniqueId(::StringW value);
 
-  /// @brief Method ToZero, addr 0x65836f0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method ToZero, addr 0x656a968, size 0x6c, virtual false, abstract: false, final false
   static inline int32_t ToZero(bool isNegative, ::ArrayW<uint8_t> buffer, int32_t offset);
 
-  /// @brief Method Trim, addr 0x65814e4, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method Trim, addr 0x656875c, size 0x1a0, virtual false, abstract: false, final false
   static inline ::StringW Trim(::StringW s);
 
-  /// @brief Method TryParseDateTime, addr 0x6580ccc, size 0x6b0, virtual false, abstract: false, final false
+  /// @brief Method TryParseDateTime, addr 0x6567f44, size 0x6b0, virtual false, abstract: false, final false
   static inline bool TryParseDateTime(::ArrayW<uint8_t> chars, int32_t offset, int32_t count, ::by_ref<::System::DateTime> result);
 
-  /// @brief Method TryParseDouble, addr 0x6580608, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method TryParseDouble, addr 0x6567880, size 0x164, virtual false, abstract: false, final false
   static inline bool TryParseDouble(::ArrayW<uint8_t> chars, int32_t offset, int32_t count, ::by_ref<double_t> result);
 
-  /// @brief Method TryParseInt32, addr 0x657fb10, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method TryParseInt32, addr 0x6566d88, size 0x160, virtual false, abstract: false, final false
   static inline bool TryParseInt32(::ArrayW<uint8_t> chars, int32_t offset, int32_t count, ::by_ref<int32_t> result);
 
-  /// @brief Method TryParseInt64, addr 0x657fe90, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method TryParseInt64, addr 0x6567108, size 0x1d4, virtual false, abstract: false, final false
   static inline bool TryParseInt64(::ArrayW<uint8_t> chars, int32_t offset, int32_t count, ::by_ref<int64_t> result);
 
-  /// @brief Method TryParseSingle, addr 0x6580274, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method TryParseSingle, addr 0x65674ec, size 0x184, virtual false, abstract: false, final false
   static inline bool TryParseSingle(::ArrayW<uint8_t> chars, int32_t offset, int32_t count, ::by_ref<float_t> result);
 
   static inline ::System::Text::Base64Encoding* getStaticF_base64Encoding();
@@ -280,13 +280,13 @@ public:
 
   static inline ::ArrayW<char16_t> getStaticF_whiteSpaceChars();
 
-  /// @brief Method get_Base64Encoding, addr 0x657f1bc, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method get_Base64Encoding, addr 0x6566434, size 0xd0, virtual false, abstract: false, final false
   static inline ::System::Text::Base64Encoding* get_Base64Encoding();
 
-  /// @brief Method get_UTF8Encoding, addr 0x657f2a4, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method get_UTF8Encoding, addr 0x656651c, size 0xec, virtual false, abstract: false, final false
   static inline ::System::Text::UTF8Encoding* get_UTF8Encoding();
 
-  /// @brief Method get_UnicodeEncoding, addr 0x657f390, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method get_UnicodeEncoding, addr 0x6566608, size 0xf0, virtual false, abstract: false, final false
   static inline ::System::Text::UnicodeEncoding* get_UnicodeEncoding();
 
   static inline void setStaticF_base64Encoding(::System::Text::Base64Encoding* value);
@@ -312,7 +312,7 @@ public:
   XmlConverter(XmlConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16398 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16396 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

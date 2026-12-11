@@ -127,7 +127,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<void (*)(::UnityEngine::Audio::ProcessorHeader*, ::UnityEngine::Audio::ControlHeader*, ::UnityEngine::Audio::ProcessorInstance_InitializationFlags)>(
         &::UnityEngine::Audio::IRootOutputProcessorExtensions::InitializeRootOutputHandle)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6eeabe0;
+  constexpr static std::size_t addrs = 0x6ed1e58;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -145,7 +145,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(void*, void*, ::UnityEngine::Audio::ProcessorInstance_InitializationFlags)>(
     &::UnityEngine::Audio::IRootOutputProcessorExtensions::InternalInitializeRootOutputHandle)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6eeac34;
+  constexpr static std::size_t addrs = 0x6ed1eac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

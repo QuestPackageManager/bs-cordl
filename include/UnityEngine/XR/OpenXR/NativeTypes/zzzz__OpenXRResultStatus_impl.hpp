@@ -30,7 +30,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus (*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::get_unqualifiedSuccess)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e7c1f8;
+  constexpr static std::size_t addrs = 0x6e63470;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus_StatusCode (::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::get_statusCode)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e7c208;
+  constexpr static std::size_t addrs = 0x6e63480;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -58,7 +58,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::XR::OpenXR::NativeTypes::XrResult (::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::get_nativeStatusCode)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e7c210;
+  constexpr static std::size_t addrs = 0x6e63488;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -72,7 +72,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::*)(::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus_StatusCode)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::_ctor)> {
   constexpr static std::size_t size = 0xa4;
-  constexpr static std::size_t addrs = 0x6e7c218;
+  constexpr static std::size_t addrs = 0x6e63490;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -87,7 +87,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::*)(::UnityEngine::XR::OpenXR::NativeTypes::XrResult)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::_ctor)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6e7c2bc;
+  constexpr static std::size_t addrs = 0x6e63534;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus>(),
@@ -101,7 +101,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::*)(
     ::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus_StatusCode, ::UnityEngine::XR::OpenXR::NativeTypes::XrResult)>(&::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e7c200;
+  constexpr static std::size_t addrs = 0x6e63478;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -118,7 +118,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::IsUnqualifiedSuccess)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x6e7c2d4;
+  constexpr static std::size_t addrs = 0x6e6354c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -132,7 +132,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::IsSuccess)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x6e7c2e4;
+  constexpr static std::size_t addrs = 0x6e6355c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus>(), { "IsSuccess", {}, {} })));
@@ -144,7 +144,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::*)()>(&::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::IsError)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6e7c2f4;
+  constexpr static std::size_t addrs = 0x6e6356c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus>(), { "IsError", {}, {} })));
@@ -157,7 +157,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::op_Implicit_bool)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6e7c300;
+  constexpr static std::size_t addrs = 0x6e63578;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus>(),
@@ -171,7 +171,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::*)(::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::Equals)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6e7c30c;
+  constexpr static std::size_t addrs = 0x6e63584;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus>(),
@@ -185,7 +185,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::*)(::UnityEngine::XR::OpenXR::NativeTypes::XrResult)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::Equals)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x6e7c334;
+  constexpr static std::size_t addrs = 0x6e635ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus>(),
@@ -199,7 +199,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::*)(::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::CompareTo)> {
   constexpr static std::size_t size = 0xdc;
-  constexpr static std::size_t addrs = 0x6e7c380;
+  constexpr static std::size_t addrs = 0x6e635f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus>(),
@@ -213,7 +213,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::*)()>(
     &::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus::ToString)> {
   constexpr static std::size_t size = 0x13c;
-  constexpr static std::size_t addrs = 0x6e7c45c;
+  constexpr static std::size_t addrs = 0x6e636d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::OpenXRResultStatus>(),

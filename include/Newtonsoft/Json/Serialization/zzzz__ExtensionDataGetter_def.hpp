@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Serialization/ExtensionDataGetter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -37,19 +37,19 @@ namespace Newtonsoft::Json::Serialization {
 class CORDL_TYPE ExtensionDataGetter : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6198748, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x617f9b4, size 0x20, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(/* [Nullable(1)] */ ::System::Object* o, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6198768, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x617f9d4, size 0xc, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::System::Collections::Generic::KeyValuePair_2<::System::Object*, ::System::Object*>>* EndInvoke(::System::IAsyncResult* result);
 
   /// [NullableContext(1)]
-  /// @brief Method Invoke, addr 0x6198734, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x617f9a0, size 0x14, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::System::Collections::Generic::KeyValuePair_2<::System::Object*, ::System::Object*>>* Invoke(::System::Object* o);
 
   static inline ::Newtonsoft::Json::Serialization::ExtensionDataGetter* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x618ef40, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61761ac, size 0x144, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -67,7 +67,7 @@ public:
   ExtensionDataGetter(ExtensionDataGetter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13748 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13746 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

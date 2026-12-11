@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/BinaryObjectWithMapTyped.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/Formatters/Binary/zzzz__BinaryHeaderEnum_def.hpp"
 #include "System/Runtime/Serialization/Formatters/Binary/zzzz__BinaryTypeEnum_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BinaryObjectWithMapTyped)
 namespace System::Runtime::Serialization::Formatters::Binary {
@@ -72,14 +72,14 @@ public:
 
   static inline ::System::Runtime::Serialization::Formatters::Binary::BinaryObjectWithMapTyped* New_ctor(::System::Runtime::Serialization::Formatters::Binary::BinaryHeaderEnum binaryHeaderEnum);
 
-  /// @brief Method Read, addr 0x5fadaf0, size 0x2f8, virtual true, abstract: false, final true
+  /// @brief Method Read, addr 0x5f94d5c, size 0x2f8, virtual true, abstract: false, final true
   inline void Read(::System::Runtime::Serialization::Formatters::Binary::__BinaryParser* input);
 
-  /// @brief Method Set, addr 0x5fad8ec, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Set, addr 0x5f94b58, size 0x2c, virtual false, abstract: false, final false
   inline void Set(int32_t objectId, ::StringW name, int32_t numMembers, ::ArrayW<::StringW> memberNames, ::ArrayW<::System::Runtime::Serialization::Formatters::Binary::BinaryTypeEnum> binaryTypeEnumA,
                   ::ArrayW<::System::Object*> typeInformationA, ::ArrayW<int32_t> memberAssemIds, int32_t assemId);
 
-  /// @brief Method Write, addr 0x5fad918, size 0x1d8, virtual true, abstract: false, final true
+  /// @brief Method Write, addr 0x5f94b84, size 0x1d8, virtual true, abstract: false, final true
   inline void Write(::System::Runtime::Serialization::Formatters::Binary::__BinaryWriter* sout);
 
   constexpr int32_t const& __cordl_internal_get_assemId() const;
@@ -136,10 +136,10 @@ public:
 
   constexpr void __cordl_internal_set_typeInformationA(::ArrayW<::System::Object*> value);
 
-  /// @brief Method .ctor, addr 0x5fad8e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f94b4c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fad8e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f94b50, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::Formatters::Binary::BinaryHeaderEnum binaryHeaderEnum);
 
 protected:

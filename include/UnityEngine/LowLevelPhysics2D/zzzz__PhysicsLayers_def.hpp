@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/LowLevelPhysics2D/PhysicsLayers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PhysicsLayers)
@@ -52,10 +52,10 @@ public:
 
   static inline ::UnityEngine::LowLevelPhysics2D::PhysicsLayers_LayerNames* New_ctor();
 
-  /// @brief Method OnAfterDeserialize, addr 0x7012394, size 0xe4, virtual true, abstract: false, final true
+  /// @brief Method OnAfterDeserialize, addr 0x6ff9618, size 0xe4, virtual true, abstract: false, final true
   inline void OnAfterDeserialize();
 
-  /// @brief Method OnBeforeSerialize, addr 0x7012390, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method OnBeforeSerialize, addr 0x6ff9614, size 0x4, virtual true, abstract: false, final true
   inline void OnBeforeSerialize();
 
   constexpr ::System::Collections::Generic::Dictionary_2<::StringW, int32_t>* const& __cordl_internal_get_m_NameMap() const;
@@ -70,16 +70,16 @@ public:
 
   constexpr void __cordl_internal_set_m_Names(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x7012478, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ff96fc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_DefaultLayerNames, addr 0x700fc90, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultLayerNames, addr 0x6ff6f14, size 0xd0, virtual false, abstract: false, final false
   static inline ::UnityEngine::LowLevelPhysics2D::PhysicsLayers_LayerNames* get_DefaultLayerNames();
 
-  /// @brief Method get_NameMap, addr 0x70122fc, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_NameMap, addr 0x6ff9580, size 0x94, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::StringW, int32_t>* get_NameMap();
 
-  /// @brief Method get_Names, addr 0x7012294, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_Names, addr 0x6ff9518, size 0x68, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> get_Names();
 
   /// @brief Convert to "::UnityEngine::ISerializationCallbackReceiver"
@@ -100,7 +100,7 @@ public:
   PhysicsLayers_LayerNames(PhysicsLayers_LayerNames const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21579 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21493 };
 
   /// [SerializeField]
   /// @brief Field m_Names, offset: 0x10, size: 0x8, def value: None
@@ -135,7 +135,7 @@ public:
   constexpr PhysicsLayers();
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21580 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21494 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/IO/TextReader_SyncTextReader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__TextReader_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextReader_SyncTextReader)
 namespace System::IO {
@@ -31,30 +31,30 @@ public:
   /// @brief Field _in, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__in, put = __cordl_internal_set__in)) ::System::IO::TextReader* _in;
 
-  /// @brief Method Close, addr 0x6058580, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x603f7ec, size 0x1c, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method Dispose, addr 0x605859c, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x603f808, size 0xc4, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
   static inline ::GlobalNamespace::TextReader_SyncTextReader* New_ctor(::System::IO::TextReader* t);
 
-  /// @brief Method Peek, addr 0x6058660, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method Peek, addr 0x603f8cc, size 0x1c, virtual true, abstract: false, final false
   inline int32_t Peek();
 
-  /// @brief Method Read, addr 0x605867c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x603f8e8, size 0x1c, virtual true, abstract: false, final false
   inline int32_t Read();
 
-  /// @brief Method Read, addr 0x6058698, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x603f904, size 0x1c, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<char16_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method ReadAsync, addr 0x60586f4, size 0x1cc, virtual true, abstract: false, final false
+  /// @brief Method ReadAsync, addr 0x603f960, size 0x1cc, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* ReadAsync(::ArrayW<char16_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method ReadLine, addr 0x60586b4, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method ReadLine, addr 0x603f920, size 0x20, virtual true, abstract: false, final false
   inline ::StringW ReadLine();
 
-  /// @brief Method ReadToEnd, addr 0x60586d4, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method ReadToEnd, addr 0x603f940, size 0x20, virtual true, abstract: false, final false
   inline ::StringW ReadToEnd();
 
   constexpr ::System::IO::TextReader* const& __cordl_internal_get__in() const;
@@ -63,7 +63,7 @@ public:
 
   constexpr void __cordl_internal_set__in(::System::IO::TextReader* value);
 
-  /// @brief Method .ctor, addr 0x6058440, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x603f6ac, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::TextReader* t);
 
 protected:

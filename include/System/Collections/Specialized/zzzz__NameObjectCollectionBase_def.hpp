@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/Specialized/NameObjectCollectionBase.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NameObjectCollectionBase)
 namespace System::Collections::Specialized {
@@ -99,7 +99,7 @@ public:
 
   constexpr void __cordl_internal_set_Value(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x6858950, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x683fbc8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::System::Object* value);
 
 protected:
@@ -117,7 +117,7 @@ public:
   NameObjectCollectionBase_NameObjectEntry(NameObjectCollectionBase_NameObjectEntry const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12322 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12320 };
 
   /// @brief Field Key, offset: 0x10, size: 0x8, def value: None
   ::StringW ___Key;
@@ -156,12 +156,12 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerator"
   constexpr operator ::System::Collections::IEnumerator*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6858e30, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x68400a8, size 0xd0, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   static inline ::System::Collections::Specialized::NameObjectCollectionBase_NameObjectKeysEnumerator* New_ctor(::System::Collections::Specialized::NameObjectCollectionBase* coll);
 
-  /// @brief Method Reset, addr 0x6858f00, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x6840178, size 0x80, virtual true, abstract: false, final true
   inline void Reset();
 
   constexpr ::System::Collections::Specialized::NameObjectCollectionBase* const& __cordl_internal_get__coll() const;
@@ -182,10 +182,10 @@ public:
 
   constexpr void __cordl_internal_set__version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x68589c0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x683fc38, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Specialized::NameObjectCollectionBase* coll);
 
-  /// @brief Method get_Current, addr 0x6858f80, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method get_Current, addr 0x68401f8, size 0x98, virtual true, abstract: false, final true
   inline ::System::Object* get_Current();
 
   /// @brief Convert to "::System::Collections::IEnumerator"
@@ -206,7 +206,7 @@ public:
   NameObjectCollectionBase_NameObjectKeysEnumerator(NameObjectCollectionBase_NameObjectKeysEnumerator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12323 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12321 };
 
   /// @brief Field _pos, offset: 0x10, size: 0x4, def value: None
   int32_t ____pos;
@@ -287,31 +287,31 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method BaseAdd, addr 0x6853e04, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method BaseAdd, addr 0x683b07c, size 0x144, virtual false, abstract: false, final false
   inline void BaseAdd(::StringW name, ::System::Object* value);
 
-  /// @brief Method BaseGet, addr 0x68544c4, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method BaseGet, addr 0x683b73c, size 0xa8, virtual false, abstract: false, final false
   inline ::System::Object* BaseGet(int32_t index);
 
-  /// @brief Method BaseGet, addr 0x6853dec, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method BaseGet, addr 0x683b064, size 0x18, virtual false, abstract: false, final false
   inline ::System::Object* BaseGet(::StringW name);
 
-  /// @brief Method BaseGetKey, addr 0x6854600, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method BaseGetKey, addr 0x683b878, size 0xa8, virtual false, abstract: false, final false
   inline ::StringW BaseGetKey(int32_t index);
 
-  /// @brief Method BaseRemove, addr 0x685420c, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method BaseRemove, addr 0x683b484, size 0x208, virtual false, abstract: false, final false
   inline void BaseRemove(::StringW name);
 
-  /// @brief Method BaseSet, addr 0x6854164, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method BaseSet, addr 0x683b3dc, size 0xa0, virtual false, abstract: false, final false
   inline void BaseSet(::StringW name, ::System::Object* value);
 
-  /// @brief Method FindEntry, addr 0x6858894, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method FindEntry, addr 0x683fb0c, size 0xb4, virtual false, abstract: false, final false
   inline ::System::Collections::Specialized::NameObjectCollectionBase_NameObjectEntry* FindEntry(::StringW key);
 
-  /// @brief Method GetEnumerator, addr 0x6858958, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x683fbd0, size 0x68, virtual true, abstract: false, final false
   inline ::System::Collections::IEnumerator* GetEnumerator();
 
-  /// @brief Method GetObjectData, addr 0x68579dc, size 0x5a8, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x683ec54, size 0x5a8, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::Collections::Specialized::NameObjectCollectionBase* New_ctor();
@@ -327,22 +327,22 @@ public:
   static inline ::System::Collections::Specialized::NameObjectCollectionBase* New_ctor(::System::Runtime::Serialization::SerializationInfo* info,
                                                                                        ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method OnDeserialization, addr 0x6858144, size 0x748, virtual true, abstract: false, final false
+  /// @brief Method OnDeserialization, addr 0x683f3bc, size 0x748, virtual true, abstract: false, final false
   inline void OnDeserialization(::System::Object* sender);
 
-  /// @brief Method Reset, addr 0x685786c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x683eae4, size 0xb0, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Reset, addr 0x685791c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x683eb94, size 0xc0, virtual false, abstract: false, final false
   inline void Reset(int32_t capacity);
 
-  /// @brief Method System.Collections.ICollection.CopyTo, addr 0x6858a04, size 0x300, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.CopyTo, addr 0x683fc7c, size 0x300, virtual true, abstract: false, final true
   inline void System_Collections_ICollection_CopyTo(::System::Array* array, int32_t index);
 
-  /// @brief Method System.Collections.ICollection.get_IsSynchronized, addr 0x6858d70, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_IsSynchronized, addr 0x683ffe8, size 0x8, virtual true, abstract: false, final true
   inline bool System_Collections_ICollection_get_IsSynchronized();
 
-  /// @brief Method System.Collections.ICollection.get_SyncRoot, addr 0x6858d04, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_SyncRoot, addr 0x683ff7c, size 0x6c, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_ICollection_get_SyncRoot();
 
   constexpr ::System::Collections::ArrayList* const& __cordl_internal_get__entriesArray() const;
@@ -393,30 +393,30 @@ public:
 
   constexpr void __cordl_internal_set__version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x685379c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x683aa14, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6853868, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x683aae0, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor(int32_t capacity);
 
-  /// @brief Method .ctor, addr 0x6853990, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x683ac08, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(int32_t capacity, ::System::Collections::IEqualityComparer* equalityComparer);
 
-  /// @brief Method .ctor, addr 0x6854700, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x683b978, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::DBNull* dummy);
 
-  /// @brief Method .ctor, addr 0x68577e4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x683ea5c, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IEqualityComparer* equalityComparer);
 
-  /// @brief Method .ctor, addr 0x6853a20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x683ac98, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::StringComparer* getStaticF_defaultComparer();
 
-  /// @brief Method get_Count, addr 0x68589e4, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_Count, addr 0x683fc5c, size 0x20, virtual true, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_IsReadOnly, addr 0x6858948, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x683fbc0, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsReadOnly();
 
   /// @brief Convert to "::System::Collections::ICollection"
@@ -448,7 +448,7 @@ public:
   NameObjectCollectionBase(NameObjectCollectionBase const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12324 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12322 };
 
   /// @brief Field _readOnly, offset: 0x10, size: 0x1, def value: None
   bool ____readOnly;

@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Enum.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Enum_ParseFailureKind_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__ValueType_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -81,19 +81,19 @@ namespace System {
 struct CORDL_TYPE Enum_EnumResult {
 public:
   // Declarations
-  /// @brief Method GetEnumParseException, addr 0x60d20e4, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method GetEnumParseException, addr 0x60b9350, size 0x194, virtual false, abstract: false, final false
   inline ::System::Exception* GetEnumParseException();
 
-  /// @brief Method Init, addr 0x60d1a70, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x60b8cdc, size 0x38, virtual false, abstract: false, final false
   inline void Init(bool canMethodThrow);
 
-  /// @brief Method SetFailure, addr 0x60d22b0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method SetFailure, addr 0x60b951c, size 0x3c, virtual false, abstract: false, final false
   inline void SetFailure(::GlobalNamespace::Enum_ParseFailureKind failure, ::StringW failureMessageID, ::System::Object* failureMessageFormatArgument);
 
-  /// @brief Method SetFailure, addr 0x60d2278, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method SetFailure, addr 0x60b94e4, size 0x38, virtual false, abstract: false, final false
   inline void SetFailure(::GlobalNamespace::Enum_ParseFailureKind failure, ::StringW failureParameter);
 
-  /// @brief Method SetFailure, addr 0x60d27b4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetFailure, addr 0x60b9a20, size 0x10, virtual false, abstract: false, final false
   inline void SetFailure(::System::Exception* unhandledException);
 
   // Ctor Parameters []
@@ -182,7 +182,7 @@ public:
 
   constexpr void __cordl_internal_set_Values(::ArrayW<uint64_t> value);
 
-  /// @brief Method .ctor, addr 0x60d10e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60b834c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint64_t> values, ::ArrayW<::StringW> names);
 
 protected:

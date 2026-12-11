@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Asn1TaggedObject.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Asn1TaggedObject)
 namespace Org::BouncyCastle::Asn1 {
@@ -53,38 +53,38 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Asn1::IAsn1Convertible"
   constexpr operator ::Org::BouncyCastle::Asn1::IAsn1Convertible*() noexcept;
 
-  /// @brief Method Asn1Equals, addr 0x39385ec, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method Asn1Equals, addr 0x3922e04, size 0x11c, virtual true, abstract: false, final false
   inline bool Asn1Equals(::Org::BouncyCastle::Asn1::Asn1Object* asn1Object);
 
-  /// @brief Method Asn1GetHashCode, addr 0x3938708, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method Asn1GetHashCode, addr 0x3922f20, size 0x2c, virtual true, abstract: false, final false
   inline int32_t Asn1GetHashCode();
 
-  /// @brief Method GetInstance, addr 0x39383d8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x3922bf0, size 0x74, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Asn1TaggedObject* GetInstance(::Org::BouncyCastle::Asn1::Asn1TaggedObject* obj, bool explicitly);
 
-  /// @brief Method GetInstance, addr 0x393844c, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x3922c64, size 0x100, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Asn1TaggedObject* GetInstance(::System::Object* obj);
 
-  /// @brief Method GetObject, addr 0x39284c0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetObject, addr 0x3912cd8, size 0x18, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* GetObject();
 
-  /// @brief Method GetObjectParser, addr 0x393874c, size 0x124, virtual true, abstract: false, final true
+  /// @brief Method GetObjectParser, addr 0x3922f64, size 0x124, virtual true, abstract: false, final true
   inline ::Org::BouncyCastle::Asn1::IAsn1Convertible* GetObjectParser(int32_t tag, bool isExplicit);
 
-  /// @brief Method IsConstructed, addr 0x3938278, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method IsConstructed, addr 0x3922a90, size 0x160, virtual false, abstract: false, final false
   static inline bool IsConstructed(bool isExplicit, ::Org::BouncyCastle::Asn1::Asn1Object* obj);
 
-  /// @brief Method IsEmpty, addr 0x3938744, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsEmpty, addr 0x3922f5c, size 0x8, virtual false, abstract: false, final false
   inline bool IsEmpty();
 
-  /// @brief Method IsExplicit, addr 0x393873c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsExplicit, addr 0x3922f54, size 0x8, virtual false, abstract: false, final false
   inline bool IsExplicit();
 
   static inline ::Org::BouncyCastle::Asn1::Asn1TaggedObject* New_ctor(bool explicitly, int32_t tagNo, ::Org::BouncyCastle::Asn1::Asn1Encodable* obj);
 
   static inline ::Org::BouncyCastle::Asn1::Asn1TaggedObject* New_ctor(int32_t tagNo, ::Org::BouncyCastle::Asn1::Asn1Encodable* obj);
 
-  /// @brief Method ToString, addr 0x3938870, size 0x170, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x3923088, size 0x170, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr bool const& __cordl_internal_get_explicitly() const;
@@ -105,13 +105,13 @@ public:
 
   constexpr void __cordl_internal_set_tagNo(int32_t value);
 
-  /// @brief Method .ctor, addr 0x3938560, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3922d78, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(bool explicitly, int32_t tagNo, ::Org::BouncyCastle::Asn1::Asn1Encodable* obj);
 
-  /// @brief Method .ctor, addr 0x393854c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3922d64, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(int32_t tagNo, ::Org::BouncyCastle::Asn1::Asn1Encodable* obj);
 
-  /// @brief Method get_TagNo, addr 0x3938734, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_TagNo, addr 0x3922f4c, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_TagNo();
 
   /// @brief Convert to "::Org::BouncyCastle::Asn1::Asn1TaggedObjectParser"

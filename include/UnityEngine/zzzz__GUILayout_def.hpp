@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/GUILayout.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(GUILayout)
 namespace UnityEngine {
@@ -34,43 +34,43 @@ namespace UnityEngine {
 class CORDL_TYPE GUILayout : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method BeginArea, addr 0x6fe062c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method BeginArea, addr 0x6fc78b0, size 0xc4, virtual false, abstract: false, final false
   static inline void BeginArea(::UnityEngine::Rect screenRect);
 
-  /// @brief Method BeginArea, addr 0x6fe06f0, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method BeginArea, addr 0x6fc7974, size 0x1f8, virtual false, abstract: false, final false
   static inline void BeginArea(::UnityEngine::Rect screenRect, ::UnityEngine::GUIContent* content, ::UnityEngine::GUIStyle* style);
 
-  /// @brief Method BeginHorizontal, addr 0x6fdfc08, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method BeginHorizontal, addr 0x6fc6e8c, size 0x1a4, virtual false, abstract: false, final false
   static inline void BeginHorizontal(::UnityEngine::GUIContent* content, ::UnityEngine::GUIStyle* style, /* [ParamArray] */ ::ArrayW<::UnityEngine::GUILayoutOption*> options);
 
-  /// @brief Method BeginHorizontal, addr 0x6fdfb6c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method BeginHorizontal, addr 0x6fc6df0, size 0x9c, virtual false, abstract: false, final false
   static inline void BeginHorizontal(/* [ParamArray] */ ::ArrayW<::UnityEngine::GUILayoutOption*> options);
 
-  /// @brief Method BeginVertical, addr 0x6fe0188, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method BeginVertical, addr 0x6fc740c, size 0x1a4, virtual false, abstract: false, final false
   static inline void BeginVertical(::UnityEngine::GUIContent* content, ::UnityEngine::GUIStyle* style, /* [ParamArray] */ ::ArrayW<::UnityEngine::GUILayoutOption*> options);
 
-  /// @brief Method BeginVertical, addr 0x6fe00ec, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method BeginVertical, addr 0x6fc7370, size 0x9c, virtual false, abstract: false, final false
   static inline void BeginVertical(/* [ParamArray] */ ::ArrayW<::UnityEngine::GUILayoutOption*> options);
 
-  /// @brief Method DoLabel, addr 0x6fdf6a4, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method DoLabel, addr 0x6fc6928, size 0xd4, virtual false, abstract: false, final false
   static inline void DoLabel(::UnityEngine::GUIContent* content, ::UnityEngine::GUIStyle* style, ::ArrayW<::UnityEngine::GUILayoutOption*> options);
 
-  /// @brief Method EndArea, addr 0x6fe0bf0, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method EndArea, addr 0x6fc7e74, size 0x100, virtual false, abstract: false, final false
   static inline void EndArea();
 
-  /// @brief Method EndVertical, addr 0x6fe032c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method EndVertical, addr 0x6fc75b0, size 0x50, virtual false, abstract: false, final false
   static inline void EndVertical();
 
-  /// @brief Method Height, addr 0x6fde728, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Height, addr 0x6fc59ac, size 0x84, virtual false, abstract: false, final false
   static inline ::UnityEngine::GUILayoutOption* Height(float_t height);
 
-  /// @brief Method Label, addr 0x6fdf5f4, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Label, addr 0x6fc6878, size 0xb0, virtual false, abstract: false, final false
   static inline void Label(::StringW text, /* [ParamArray] */ ::ArrayW<::UnityEngine::GUILayoutOption*> options);
 
-  /// @brief Method Space, addr 0x6fdf7e8, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method Space, addr 0x6fc6a6c, size 0x224, virtual false, abstract: false, final false
   static inline void Space(float_t pixels);
 
-  /// @brief Method Width, addr 0x6fde6a8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Width, addr 0x6fc592c, size 0x80, virtual false, abstract: false, final false
   static inline ::UnityEngine::GUILayoutOption* Width(float_t width);
 
 protected:
@@ -88,7 +88,7 @@ public:
   GUILayout(GUILayout const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20203 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20201 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

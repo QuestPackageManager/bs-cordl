@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/HingeAngle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__Sensor_def.hpp"
@@ -31,15 +31,15 @@ public:
 
   __declspec(property(get = get_angle, put = set_angle)) ::UnityEngine::InputSystem::Controls::AxisControl* angle;
 
-  /// @brief Method FinishSetup, addr 0x69d0a84, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x69b7cfc, size 0x70, virtual true, abstract: false, final false
   inline void FinishSetup();
 
-  /// @brief Method MakeCurrent, addr 0x69d09a4, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method MakeCurrent, addr 0x69b7c1c, size 0x50, virtual true, abstract: false, final false
   inline void MakeCurrent();
 
   static inline ::UnityEngine::InputSystem::HingeAngle* New_ctor();
 
-  /// @brief Method OnRemoved, addr 0x69d09f4, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method OnRemoved, addr 0x69b7c6c, size 0x90, virtual true, abstract: false, final false
   inline void OnRemoved();
 
   constexpr ::UnityEngine::InputSystem::Controls::AxisControl* const& __cordl_internal_get__angle_k__BackingField() const;
@@ -48,27 +48,27 @@ public:
 
   constexpr void __cordl_internal_set__angle_k__BackingField(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
-  /// @brief Method .ctor, addr 0x69d0af4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69b7d6c, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputSystem::HingeAngle* getStaticF__current_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_angle, addr 0x69d08f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_angle, addr 0x69b7b70, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::AxisControl* get_angle();
 
   /// [CompilerGenerated]
-  /// @brief Method get_current, addr 0x69d0908, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_current, addr 0x69b7b80, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::HingeAngle* get_current();
 
   static inline void setStaticF__current_k__BackingField(::UnityEngine::InputSystem::HingeAngle* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_angle, addr 0x69d0900, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_angle, addr 0x69b7b78, size 0x8, virtual false, abstract: false, final false
   inline void set_angle(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_current, addr 0x69d0954, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_current, addr 0x69b7bcc, size 0x50, virtual false, abstract: false, final false
   static inline void set_current(::UnityEngine::InputSystem::HingeAngle* value);
 
 protected:
@@ -86,7 +86,7 @@ public:
   HingeAngle(HingeAngle const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10741 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10739 };
 
   /// [CompilerGenerated]
   /// @brief Field <angle>k__BackingField, offset: 0x188, size: 0x8, def value: None

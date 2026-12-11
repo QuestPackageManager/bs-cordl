@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SelectSubMenuDestination.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__MenuDestination_def.hpp"
@@ -81,7 +81,7 @@ public:
   static ::GlobalNamespace::SelectSubMenuDestination_Destination const Tutorial;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14277 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14275 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -117,7 +117,7 @@ public:
 
   constexpr void __cordl_internal_set_menuDestination(::GlobalNamespace::SelectSubMenuDestination_Destination value);
 
-  /// @brief Method .ctor, addr 0x39b9d50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a4568, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::SelectSubMenuDestination_Destination menuDestination);
 
 protected:
@@ -135,7 +135,7 @@ public:
   SelectSubMenuDestination(SelectSubMenuDestination const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14278 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14276 };
 
   /// @brief Field menuDestination, offset: 0x10, size: 0x4, def value: None
   ::GlobalNamespace::SelectSubMenuDestination_Destination ___menuDestination;

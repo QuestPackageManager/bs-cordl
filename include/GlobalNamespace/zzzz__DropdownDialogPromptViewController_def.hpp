@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/DropdownDialogPromptViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__ValueTuple_2_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DropdownDialogPromptViewController)
 namespace GlobalNamespace {
@@ -90,13 +90,13 @@ public:
 
   constexpr void __cordl_internal_set__label(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5e71f9c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e59208, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_component, addr 0x5e71f8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_component, addr 0x5e591f8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Button> get_component();
 
-  /// @brief Method get_label, addr 0x5e71f94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_label, addr 0x5e59200, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::TMPro::TextMeshProUGUI> get_label();
 
 protected:
@@ -150,10 +150,10 @@ public:
 
   static inline ::GlobalNamespace::DropdownDialogPromptViewController___c* New_ctor();
 
-  /// @brief Method <Init>b__12_0, addr 0x5e71ff8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <Init>b__12_0, addr 0x5e59264, size 0x8, virtual false, abstract: false, final false
   inline ::StringW _Init_b__12_0(/* [TupleElementNames(new[] { "text", "index" })] */ ::System::ValueTuple_2<::StringW, int32_t> e);
 
-  /// @brief Method .ctor, addr 0x5e71ff4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e59260, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::DropdownDialogPromptViewController___c* getStaticF___9();
@@ -203,7 +203,7 @@ public:
 
   static inline ::GlobalNamespace::DropdownDialogPromptViewController___c__DisplayClass13_0* New_ctor();
 
-  /// @brief Method <DidActivate>b__0, addr 0x5e72000, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__0, addr 0x5e5926c, size 0x1c, virtual false, abstract: false, final false
   inline void _DidActivate_b__0();
 
   constexpr ::UnityW<::GlobalNamespace::DropdownDialogPromptViewController> const& __cordl_internal_get___4__this() const;
@@ -218,7 +218,7 @@ public:
 
   constexpr void __cordl_internal_set_buttonNum(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5e71e58, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e590c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -290,13 +290,13 @@ public:
 
   __declspec(property(get = get_selectedValue)) int32_t selectedValue;
 
-  /// @brief Method DidActivate, addr 0x5e71ce0, size 0x178, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5e58f4c, size 0x178, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method DidDeactivate, addr 0x5e71e5c, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method DidDeactivate, addr 0x5e590c8, size 0xc, virtual true, abstract: false, final false
   inline void DidDeactivate(bool removedFromHierarchy, bool screenSystemDisabling);
 
-  /// @brief Method Init, addr 0x5e67688, size 0x27c, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5e4e8f4, size 0x27c, virtual false, abstract: false, final false
   inline void Init(::StringW title, ::StringW message, ::StringW dropdownLabel,
                    /* [TupleElementNames(new[] { "text", "index" })] */ ::ArrayW<::System::ValueTuple_2<::StringW, int32_t>> dropdownValues,
                    /* [TupleElementNames(new[] { "selectedButtonIndex", "selectedDropdownIndex" })] */ ::System::Action_1<::System::ValueTuple_2<int32_t, int32_t>>* didFinishAction,
@@ -304,7 +304,7 @@ public:
 
   static inline ::GlobalNamespace::DropdownDialogPromptViewController* New_ctor();
 
-  /// @brief Method OnButtonClick, addr 0x5e71e68, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method OnButtonClick, addr 0x5e590d4, size 0x80, virtual false, abstract: false, final false
   inline void OnButtonClick(int32_t buttonNum);
 
   constexpr ::ArrayW<::GlobalNamespace::DropdownDialogPromptViewController_ButtonAndLabel*> const& __cordl_internal_get__buttons() const;
@@ -349,18 +349,18 @@ public:
 
   constexpr void __cordl_internal_set__titleText(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5e71ee8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e59154, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add__didFinishAction, addr 0x5e71b60, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add__didFinishAction, addr 0x5e58dcc, size 0xc0, virtual false, abstract: false, final false
   inline void add__didFinishAction(/* [TupleElementNames(new[] { "selectedButtonIndex", "selectedDropdownIndex" })] */ ::System::Action_1<::System::ValueTuple_2<int32_t, int32_t>>* value);
 
-  /// @brief Method get_selectedValue, addr 0x5e71b24, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_selectedValue, addr 0x5e58d90, size 0x3c, virtual false, abstract: false, final false
   inline int32_t get_selectedValue();
 
   /// [CompilerGenerated]
-  /// @brief Method remove__didFinishAction, addr 0x5e71c20, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove__didFinishAction, addr 0x5e58e8c, size 0xc0, virtual false, abstract: false, final false
   inline void remove__didFinishAction(/* [TupleElementNames(new[] { "selectedButtonIndex", "selectedDropdownIndex" })] */ ::System::Action_1<::System::ValueTuple_2<int32_t, int32_t>>* value);
 
 protected:

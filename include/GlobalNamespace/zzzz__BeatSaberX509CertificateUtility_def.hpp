@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatSaberX509CertificateUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/X509Certificates/zzzz__X509Certificate2_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BeatSaberX509CertificateUtility)
 namespace System::Security::Cryptography::X509Certificates {
 class X509Certificate2;
@@ -31,15 +31,15 @@ public:
   /// @brief Field kBeatSaberDotComRootCertificate, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_kBeatSaberDotComRootCertificate, put = setStaticF_kBeatSaberDotComRootCertificate)) ::StringW kBeatSaberDotComRootCertificate;
 
-  /// @brief Method GetRootCertificates, addr 0x35537c8, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method GetRootCertificates, addr 0x353dfe0, size 0x108, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Security::Cryptography::X509Certificates::X509Certificate2*> GetRootCertificates();
 
-  /// @brief Method GetRootCertificatesRaw, addr 0x35538d0, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetRootCertificatesRaw, addr 0x353e0e8, size 0xbc, virtual false, abstract: false, final false
   static inline ::StringW GetRootCertificatesRaw();
 
   static inline ::GlobalNamespace::BeatSaberX509CertificateUtility* New_ctor();
 
-  /// @brief Method .ctor, addr 0x355398c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x353e1a4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<::System::Security::Cryptography::X509Certificates::X509Certificate2*> getStaticF__rootCertificates();
@@ -65,7 +65,7 @@ public:
   BeatSaberX509CertificateUtility(BeatSaberX509CertificateUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19440 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19438 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

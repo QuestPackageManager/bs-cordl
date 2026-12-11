@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlTextWriterBase64Encoder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__Base64Encoder_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlTextWriterBase64Encoder)
 namespace System::Xml {
@@ -29,7 +29,7 @@ public:
 
   static inline ::System::Xml::XmlTextWriterBase64Encoder* New_ctor(::System::Xml::XmlTextEncoder* xmlTextEncoder);
 
-  /// @brief Method WriteChars, addr 0x65f792c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method WriteChars, addr 0x65deba4, size 0x18, virtual true, abstract: false, final false
   inline void WriteChars(::ArrayW<char16_t> chars, int32_t index, int32_t count);
 
   constexpr ::System::Xml::XmlTextEncoder* const& __cordl_internal_get_xmlTextEncoder() const;
@@ -38,7 +38,7 @@ public:
 
   constexpr void __cordl_internal_set_xmlTextEncoder(::System::Xml::XmlTextEncoder* value);
 
-  /// @brief Method .ctor, addr 0x65f7908, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65deb80, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlTextEncoder* xmlTextEncoder);
 
 protected:
@@ -56,7 +56,7 @@ public:
   XmlTextWriterBase64Encoder(XmlTextWriterBase64Encoder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11217 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11215 };
 
   /// @brief Field xmlTextEncoder, offset: 0x28, size: 0x8, def value: None
   ::System::Xml::XmlTextEncoder* ___xmlTextEncoder;

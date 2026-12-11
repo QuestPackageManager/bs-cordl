@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/AssignBinaryExpression.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__BinaryExpression_def.hpp"
@@ -34,13 +34,13 @@ public:
 
   static inline ::System::Linq::Expressions::AssignBinaryExpression* New_ctor(::System::Linq::Expressions::Expression* left, ::System::Linq::Expressions::Expression* right);
 
-  /// @brief Method .ctor, addr 0x63bc160, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63a33d8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Linq::Expressions::Expression* left, ::System::Linq::Expressions::Expression* right);
 
-  /// @brief Method get_NodeType, addr 0x63bc180, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_NodeType, addr 0x63a33f8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Linq::Expressions::ExpressionType get_NodeType();
 
-  /// @brief Method get_Type, addr 0x63bc164, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method get_Type, addr 0x63a33dc, size 0x1c, virtual true, abstract: false, final true
   inline ::System::Type* get_Type();
 
 protected:
@@ -58,7 +58,7 @@ public:
   AssignBinaryExpression(AssignBinaryExpression const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16668 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16666 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

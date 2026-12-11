@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/BeatAvatarSDK/AvatarSaveData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/BeatAvatarSDK/zzzz__AvatarOrigin_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AvatarSaveData)
 // Forward declare root types
 namespace BeatSaber::BeatAvatarSDK {
@@ -177,7 +177,7 @@ public:
 
   constexpr void __cordl_internal_set_skinColorId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3525664, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3518e6c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -195,7 +195,7 @@ public:
   AvatarSaveData(AvatarSaveData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23164 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23080 };
 
   /// @brief Field origin, offset: 0x10, size: 0x4, def value: None
   ::BeatSaber::BeatAvatarSDK::AvatarOrigin ___origin;

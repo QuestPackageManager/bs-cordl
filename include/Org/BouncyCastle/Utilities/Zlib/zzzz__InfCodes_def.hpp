@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/Zlib/InfCodes.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(InfCodes)
 namespace Org::BouncyCastle::Utilities::Zlib {
@@ -158,22 +158,22 @@ public:
 
   constexpr void __cordl_internal_set_tree_index(int32_t value);
 
-  /// @brief Method .ctor, addr 0x38e460c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38cee24, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method free, addr 0x38e46b4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method free, addr 0x38ceecc, size 0x4, virtual false, abstract: false, final false
   inline void free(::Org::BouncyCastle::Utilities::Zlib::ZStream* z);
 
   static inline ::ArrayW<int32_t> getStaticF_inflate_mask();
 
-  /// @brief Method inflate_fast, addr 0x38e6990, size 0x8fc, virtual false, abstract: false, final false
+  /// @brief Method inflate_fast, addr 0x38d11a8, size 0x8fc, virtual false, abstract: false, final false
   inline int32_t inflate_fast(int32_t bl, int32_t bd, ::ArrayW<int32_t> tl, int32_t tl_index, ::ArrayW<int32_t> td, int32_t td_index, ::Org::BouncyCastle::Utilities::Zlib::InfBlocks* s,
                               ::Org::BouncyCastle::Utilities::Zlib::ZStream* z);
 
-  /// @brief Method init, addr 0x38e5a1c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method init, addr 0x38d0234, size 0x24, virtual false, abstract: false, final false
   inline void init(int32_t bl, int32_t bd, ::ArrayW<int32_t> tl, int32_t tl_index, ::ArrayW<int32_t> td, int32_t td_index, ::Org::BouncyCastle::Utilities::Zlib::ZStream* z);
 
-  /// @brief Method proc, addr 0x38e5de8, size 0xa64, virtual false, abstract: false, final false
+  /// @brief Method proc, addr 0x38d0600, size 0xa64, virtual false, abstract: false, final false
   inline int32_t proc(::Org::BouncyCastle::Utilities::Zlib::InfBlocks* s, ::Org::BouncyCastle::Utilities::Zlib::ZStream* z, int32_t r);
 
   static inline void setStaticF_inflate_mask(::ArrayW<int32_t> value);

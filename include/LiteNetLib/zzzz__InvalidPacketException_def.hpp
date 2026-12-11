@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "LiteNetLib/InvalidPacketException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__ArgumentException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InvalidPacketException)
 namespace System {
 class Exception;
@@ -29,13 +29,13 @@ public:
 
   static inline ::LiteNetLib::InvalidPacketException* New_ctor(::StringW message, ::System::Exception* innerException);
 
-  /// @brief Method .ctor, addr 0x5ceccf4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cd4914, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5ceccfc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cd491c, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x5cecd20, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cd4940, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* innerException);
 
 protected:
@@ -53,7 +53,7 @@ public:
   InvalidPacketException(InvalidPacketException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20608 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20606 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

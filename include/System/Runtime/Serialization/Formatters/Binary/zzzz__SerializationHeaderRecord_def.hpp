@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/SerializationHeaderRecord.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/Formatters/Binary/zzzz__BinaryHeaderEnum_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SerializationHeaderRecord)
 namespace System::Runtime::Serialization::Formatters::Binary {
@@ -53,10 +53,10 @@ public:
   /// @brief Field topId, offset 0x1c, size 0x4
   __declspec(property(get = __cordl_internal_get_topId, put = __cordl_internal_set_topId)) int32_t topId;
 
-  /// @brief Method Dump, addr 0x5faceac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Dump, addr 0x5f94118, size 0x4, virtual false, abstract: false, final false
   inline void Dump();
 
-  /// @brief Method GetInt32, addr 0x5facce8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetInt32, addr 0x5f93f54, size 0x70, virtual false, abstract: false, final false
   static inline int32_t GetInt32(::ArrayW<uint8_t> buffer, int32_t index);
 
   static inline ::System::Runtime::Serialization::Formatters::Binary::SerializationHeaderRecord* New_ctor();
@@ -64,10 +64,10 @@ public:
   static inline ::System::Runtime::Serialization::Formatters::Binary::SerializationHeaderRecord* New_ctor(::System::Runtime::Serialization::Formatters::Binary::BinaryHeaderEnum binaryHeaderEnum,
                                                                                                           int32_t topId, int32_t headerId, int32_t majorVersion, int32_t minorVersion);
 
-  /// @brief Method Read, addr 0x5facd58, size 0x154, virtual true, abstract: false, final true
+  /// @brief Method Read, addr 0x5f93fc4, size 0x154, virtual true, abstract: false, final true
   inline void Read(::System::Runtime::Serialization::Formatters::Binary::__BinaryParser* input);
 
-  /// @brief Method Write, addr 0x5facc38, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method Write, addr 0x5f93ea4, size 0xb0, virtual true, abstract: false, final true
   inline void Write(::System::Runtime::Serialization::Formatters::Binary::__BinaryWriter* sout);
 
   constexpr int32_t const& __cordl_internal_get_binaryFormatterMajorVersion() const;
@@ -112,10 +112,10 @@ public:
 
   constexpr void __cordl_internal_set_topId(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5facc14, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f93e80, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5facc20, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f93e8c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::Formatters::Binary::BinaryHeaderEnum binaryHeaderEnum, int32_t topId, int32_t headerId, int32_t majorVersion, int32_t minorVersion);
 
 protected:

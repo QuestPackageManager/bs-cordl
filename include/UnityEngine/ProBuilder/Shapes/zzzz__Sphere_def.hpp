@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Shapes/Sphere.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/ProBuilder/Shapes/zzzz__Shape_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Sphere)
@@ -54,21 +54,21 @@ public:
   /// @brief Field m_Subdivisions, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_m_Subdivisions, put = __cordl_internal_set_m_Subdivisions)) int32_t m_Subdivisions;
 
-  /// @brief Method CopyShape, addr 0x6b5b7b4, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method CopyShape, addr 0x6b42a2c, size 0x90, virtual true, abstract: false, final false
   inline void CopyShape(::UnityEngine::ProBuilder::Shapes::Shape* shape);
 
   static inline ::UnityEngine::ProBuilder::Shapes::Sphere* New_ctor();
 
-  /// @brief Method RebuildMesh, addr 0x6b5b8a0, size 0x948, virtual true, abstract: false, final false
+  /// @brief Method RebuildMesh, addr 0x6b42b18, size 0x948, virtual true, abstract: false, final false
   inline ::UnityEngine::Bounds RebuildMesh(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Vector3 size, ::UnityEngine::Quaternion rotation);
 
-  /// @brief Method SetParametersToBuiltInShape, addr 0x6b5b7a4, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method SetParametersToBuiltInShape, addr 0x6b42a1c, size 0x10, virtual true, abstract: false, final false
   inline void SetParametersToBuiltInShape();
 
-  /// @brief Method SubdivideIcosahedron, addr 0x6b5c1e8, size 0x514, virtual false, abstract: false, final false
+  /// @brief Method SubdivideIcosahedron, addr 0x6b43460, size 0x514, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::Vector3> SubdivideIcosahedron(::ArrayW<::UnityEngine::Vector3> vertices, float_t radius);
 
-  /// @brief Method UpdateBounds, addr 0x6b5b844, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method UpdateBounds, addr 0x6b42abc, size 0x5c, virtual true, abstract: false, final false
   inline ::UnityEngine::Bounds UpdateBounds(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Vector3 size, ::UnityEngine::Quaternion rotation, ::UnityEngine::Bounds bounds);
 
   constexpr int32_t const& __cordl_internal_get_m_BottomMostVertexIndex() const;
@@ -89,7 +89,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Subdivisions(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6b5c6fc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b43974, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<int32_t> getStaticF_k_IcosphereTriangles();
@@ -115,7 +115,7 @@ public:
   Sphere(Sphere const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17411 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17409 };
 
   /// [Range(1, 5)]
   /// [SerializeField]

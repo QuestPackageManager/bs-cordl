@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaFacet.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__FacetType_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlSchemaAnnotated_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSchemaFacet)
 namespace System::Xml::Schema {
 struct FacetType;
@@ -62,25 +62,25 @@ public:
 
   constexpr void __cordl_internal_set_value(::StringW value);
 
-  /// @brief Method .ctor, addr 0x669655c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667d7d4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_FacetType, addr 0x669654c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FacetType, addr 0x667d7c4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::FacetType get_FacetType();
 
-  /// @brief Method get_IsFixed, addr 0x6696480, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsFixed, addr 0x667d6f8, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsFixed();
 
-  /// @brief Method get_Value, addr 0x6696470, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x667d6e8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Value();
 
-  /// @brief Method set_FacetType, addr 0x6696554, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_FacetType, addr 0x667d7cc, size 0x8, virtual false, abstract: false, final false
   inline void set_FacetType(::System::Xml::Schema::FacetType value);
 
-  /// @brief Method set_IsFixed, addr 0x6696488, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method set_IsFixed, addr 0x667d700, size 0xc4, virtual true, abstract: false, final false
   inline void set_IsFixed(bool value);
 
-  /// @brief Method set_Value, addr 0x6696478, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Value, addr 0x667d6f0, size 0x8, virtual false, abstract: false, final false
   inline void set_Value(::StringW value);
 
 protected:
@@ -98,7 +98,7 @@ public:
   XmlSchemaFacet(XmlSchemaFacet const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11741 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11739 };
 
   /// @brief Field value, offset: 0x50, size: 0x8, def value: None
   ::StringW ___value;

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/AvatarEditorOptions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AvatarEditorOptions)
 namespace System {
 struct IntPtr;
@@ -27,12 +27,12 @@ public:
   /// @brief Field Handle, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_Handle, put = __cordl_internal_set_Handle)) ::System::IntPtr Handle;
 
-  /// @brief Method Finalize, addr 0x620ba64, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x61f2cd0, size 0x94, virtual true, abstract: false, final false
   inline void Finalize();
 
   static inline ::Oculus::Platform::AvatarEditorOptions* New_ctor();
 
-  /// @brief Method SetSourceOverride, addr 0x620b948, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method SetSourceOverride, addr 0x61f2bb4, size 0x6c, virtual false, abstract: false, final false
   inline void SetSourceOverride(::StringW value);
 
   constexpr ::System::IntPtr const& __cordl_internal_get_Handle() const;
@@ -41,10 +41,10 @@ public:
 
   constexpr void __cordl_internal_set_Handle(::System::IntPtr value);
 
-  /// @brief Method .ctor, addr 0x620b888, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61f2af4, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method op_Explicit, addr 0x620ba58, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61f2cc4, size 0xc, virtual false, abstract: false, final false
   static inline ::System::IntPtr op_Explicit___System__IntPtr(::Oculus::Platform::AvatarEditorOptions* options);
 
 protected:
@@ -62,7 +62,7 @@ public:
   AvatarEditorOptions(AvatarEditorOptions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18399 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18397 };
 
   /// @brief Field Handle, offset: 0x10, size: 0x8, def value: None
   ::System::IntPtr ___Handle;

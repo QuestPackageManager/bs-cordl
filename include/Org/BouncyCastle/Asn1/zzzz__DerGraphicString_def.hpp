@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/DerGraphicString.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__DerStringBase_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DerGraphicString)
 namespace Org::BouncyCastle::Asn1 {
@@ -37,25 +37,25 @@ public:
   /// @brief Field mString, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_mString, put = __cordl_internal_set_mString)) ::ArrayW<uint8_t> mString;
 
-  /// @brief Method Asn1Equals, addr 0x3940538, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method Asn1Equals, addr 0x392ad50, size 0xd0, virtual true, abstract: false, final false
   inline bool Asn1Equals(::Org::BouncyCastle::Asn1::Asn1Object* asn1Object);
 
-  /// @brief Method Asn1GetHashCode, addr 0x39404d8, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method Asn1GetHashCode, addr 0x392acf0, size 0x60, virtual true, abstract: false, final false
   inline int32_t Asn1GetHashCode();
 
-  /// @brief Method Encode, addr 0x39404bc, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x392acd4, size 0x1c, virtual true, abstract: false, final false
   inline void Encode(::Org::BouncyCastle::Asn1::DerOutputStream* derOut);
 
-  /// @brief Method GetInstance, addr 0x3940330, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x392ab48, size 0x120, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::DerGraphicString* GetInstance(::Org::BouncyCastle::Asn1::Asn1TaggedObject* obj, bool isExplicit);
 
-  /// @brief Method GetInstance, addr 0x3940108, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x392a920, size 0x228, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::DerGraphicString* GetInstance(::System::Object* obj);
 
-  /// @brief Method GetOctets, addr 0x394045c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetOctets, addr 0x392ac74, size 0x60, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetOctets();
 
-  /// @brief Method GetString, addr 0x3940450, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method GetString, addr 0x392ac68, size 0xc, virtual true, abstract: false, final false
   inline ::StringW GetString();
 
   static inline ::Org::BouncyCastle::Asn1::DerGraphicString* New_ctor(::ArrayW<uint8_t> encoding);
@@ -66,7 +66,7 @@ public:
 
   constexpr void __cordl_internal_set_mString(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x39349dc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x391f1f4, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> encoding);
 
 protected:

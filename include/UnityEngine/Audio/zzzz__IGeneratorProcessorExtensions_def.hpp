@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Audio/IGeneratorProcessorExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -91,7 +91,7 @@ public:
                                                            ::UnityEngine::Audio::GeneratorInstance_Arguments GeneratorArguments, ::UnityEngine::Audio::GeneratorInstance_Result Result) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20446 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20444 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -150,7 +150,7 @@ public:
   constexpr JobStruct_1_IGeneratorProcessorExtensions_Storage(::UnityEngine::Audio::GeneratorInstance_GeneratorHeader Header, TUserProcessor UserProcessor) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20447 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20445 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };
@@ -207,7 +207,7 @@ public:
   JobStruct_1_IGeneratorProcessorExtensions_ExecuteJobFunction(JobStruct_1_IGeneratorProcessorExtensions_ExecuteJobFunction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20448 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20446 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -247,7 +247,7 @@ public:
   constexpr IGeneratorProcessorExtensions_JobStruct_1();
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20449 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20447 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };
@@ -290,7 +290,7 @@ public:
   IGeneratorProcessorExtensions(IGeneratorProcessorExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20450 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20448 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

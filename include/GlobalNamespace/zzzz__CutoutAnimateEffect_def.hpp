@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CutoutAnimateEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__CutoutEffect_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(CutoutAnimateEffect)
@@ -82,26 +82,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x5ddd078, size 0x114, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5dc41e8, size 0x114, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::CutoutAnimateEffect__AnimateToCutoutCoroutine_d__7* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5ddd18c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5dc42fc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5ddd194, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5dc4304, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5ddd1cc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5dc433c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x5ddd074, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x5dc41e4, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -147,7 +147,7 @@ public:
   constexpr void __cordl_internal_set_duration(float_t value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x5ddcfdc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dc414c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -238,22 +238,22 @@ public:
 
   __declspec(property(get = get_animating, put = set_animating)) bool animating;
 
-  /// @brief Method AnimateCutout, addr 0x5dcc44c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method AnimateCutout, addr 0x5db35bc, size 0x54, virtual false, abstract: false, final false
   inline void AnimateCutout(float_t cutoutStart, float_t cutoutEnd, float_t duration);
 
   /// [IteratorStateMachine(typeof(CutoutAnimateEffect::<AnimateToCutoutCoroutine>d__7))]
-  /// @brief Method AnimateToCutoutCoroutine, addr 0x5ddcf64, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method AnimateToCutoutCoroutine, addr 0x5dc40d4, size 0x78, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* AnimateToCutoutCoroutine(float_t cutoutStart, float_t cutoutEnd, float_t duration);
 
   static inline ::GlobalNamespace::CutoutAnimateEffect* New_ctor();
 
-  /// @brief Method ResetEffect, addr 0x5dcc408, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ResetEffect, addr 0x5db3578, size 0x24, virtual false, abstract: false, final false
   inline void ResetEffect();
 
-  /// @brief Method SetCutout, addr 0x5ddcf04, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method SetCutout, addr 0x5dc4074, size 0x60, virtual false, abstract: false, final false
   inline void SetCutout(float_t cutout);
 
-  /// @brief Method Start, addr 0x5ddcefc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5dc406c, size 0x8, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr bool const& __cordl_internal_get__animating_k__BackingField() const;
@@ -274,15 +274,15 @@ public:
 
   constexpr void __cordl_internal_set__transitionCurve(::UnityEngine::AnimationCurve* value);
 
-  /// @brief Method .ctor, addr 0x5ddd040, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dc41b0, size 0x34, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_animating, addr 0x5ddceec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_animating, addr 0x5dc405c, size 0x8, virtual false, abstract: false, final false
   inline bool get_animating();
 
   /// [CompilerGenerated]
-  /// @brief Method set_animating, addr 0x5ddcef4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_animating, addr 0x5dc4064, size 0x8, virtual false, abstract: false, final false
   inline void set_animating(bool value);
 
 protected:

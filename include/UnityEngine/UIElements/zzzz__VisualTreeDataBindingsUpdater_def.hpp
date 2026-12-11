@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/VisualTreeDataBindingsUpdater.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -91,7 +91,7 @@ namespace UnityEngine::UIElements {
 struct CORDL_TYPE VisualTreeDataBindingsUpdater_VersionInfo {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x70d019c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70b7420, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* source, int64_t version);
 
   // Ctor Parameters []
@@ -140,10 +140,10 @@ public:
 
   static inline ::UnityEngine::UIElements::VisualTreeDataBindingsUpdater___c* New_ctor();
 
-  /// @brief Method <ProcessDataSourceChangedRequests>b__29_0, addr 0x70d0644, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <ProcessDataSourceChangedRequests>b__29_0, addr 0x70b78c8, size 0x1c, virtual false, abstract: false, final false
   inline bool _ProcessDataSourceChangedRequests_b__29_0(::UnityEngine::UIElements::VisualElement* e);
 
-  /// @brief Method .ctor, addr 0x70d0640, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70b78c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::VisualTreeDataBindingsUpdater___c* getStaticF___9();
@@ -248,47 +248,47 @@ public:
   /// @brief Field s_UpdateProfilerMarker, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_UpdateProfilerMarker, put = setStaticF_s_UpdateProfilerMarker)) ::Unity::Profiling::ProfilerMarker s_UpdateProfilerMarker;
 
-  /// @brief Method CacheAndLogBindingResult, addr 0x70ce6d4, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method CacheAndLogBindingResult, addr 0x70b5958, size 0x11c, virtual false, abstract: false, final false
   inline void CacheAndLogBindingResult(bool appliedOnUiCache, /* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::DataBindingManager_BindingData* const> bindingData,
                                        /* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingResult const> result);
 
-  /// @brief Method Dispose, addr 0x70d0400, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x70b7684, size 0x3c, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method GetDataSourceVersion, addr 0x70cfff0, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method GetDataSourceVersion, addr 0x70b7274, size 0x1ac, virtual false, abstract: false, final false
   inline ::System::ValueTuple_2<bool, int64_t> GetDataSourceVersion(::System::Object* source);
 
-  /// @brief Method IsPrefix, addr 0x70d01a4, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method IsPrefix, addr 0x70b7428, size 0x16c, virtual false, abstract: false, final false
   inline bool IsPrefix(/* [IsReadOnly] */ ::by_ref<::Unity::Properties::PropertyPath const> prefix, /* [IsReadOnly] */ ::by_ref<::Unity::Properties::PropertyPath const> path);
 
-  /// @brief Method LogResult, addr 0x70ce7f0, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method LogResult, addr 0x70b5a74, size 0x144, virtual false, abstract: false, final false
   inline void LogResult(/* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingResult const> result);
 
   static inline ::UnityEngine::UIElements::VisualTreeDataBindingsUpdater* New_ctor();
 
-  /// @brief Method OnHierarchyChange, addr 0x70ce1f8, size 0x3e0, virtual false, abstract: false, final false
+  /// @brief Method OnHierarchyChange, addr 0x70b547c, size 0x3e0, virtual false, abstract: false, final false
   inline void OnHierarchyChange(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::HierarchyChangeType type,
                                 ::System::Collections::Generic::IReadOnlyList_1<::UnityEngine::UIElements::VisualElement*>* additionalContext);
 
-  /// @brief Method OnPanelChanged, addr 0x70d0310, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method OnPanelChanged, addr 0x70b7594, size 0xf0, virtual false, abstract: false, final false
   inline void OnPanelChanged(::UnityEngine::UIElements::BaseVisualElementPanel* p);
 
-  /// @brief Method OnVersionChanged, addr 0x70ce5d8, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method OnVersionChanged, addr 0x70b585c, size 0xfc, virtual true, abstract: false, final false
   inline void OnVersionChanged(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::VersionChangeType versionChangeType);
 
-  /// @brief Method ProcessAllBindingRequests, addr 0x70cf6bc, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method ProcessAllBindingRequests, addr 0x70b6940, size 0x1f0, virtual false, abstract: false, final false
   inline void ProcessAllBindingRequests();
 
-  /// @brief Method ProcessBindingRequests, addr 0x70d043c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method ProcessBindingRequests, addr 0x70b76c0, size 0x34, virtual false, abstract: false, final false
   inline void ProcessBindingRequests(::UnityEngine::UIElements::VisualElement* element);
 
-  /// @brief Method ProcessDataSourceChangedRequests, addr 0x70cf8ac, size 0x2d0, virtual false, abstract: false, final false
+  /// @brief Method ProcessDataSourceChangedRequests, addr 0x70b6b30, size 0x2d0, virtual false, abstract: false, final false
   inline void ProcessDataSourceChangedRequests();
 
-  /// @brief Method ProcessPropertyChangedEvents, addr 0x70cfb7c, size 0x474, virtual false, abstract: false, final false
+  /// @brief Method ProcessPropertyChangedEvents, addr 0x70b6e00, size 0x474, virtual false, abstract: false, final false
   inline void ProcessPropertyChangedEvents(::System::Collections::Generic::HashSet_1<::UnityEngine::UIElements::Binding*>* ranUpdate);
 
-  /// @brief Method Update, addr 0x70ce934, size 0xd88, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x70b5bb8, size 0xd88, virtual true, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityEngine::UIElements::BaseVisualElementPanel* const& __cordl_internal_get_m_AttachedPanel() const;
@@ -357,7 +357,7 @@ public:
 
   constexpr void __cordl_internal_set_m_VersionChanges(::System::Collections::Generic::List_1<::UnityEngine::UIElements::VisualTreeDataBindingsUpdater_VersionInfo>* value);
 
-  /// @brief Method .ctor, addr 0x70cdf74, size 0x284, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70b51f8, size 0x284, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_s_ProcessBindingRequestsProfilerMarker();
@@ -370,10 +370,10 @@ public:
 
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_s_UpdateProfilerMarker();
 
-  /// @brief Method get_bindingManager, addr 0x70cdef8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_bindingManager, addr 0x70b517c, size 0x20, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::DataBindingManager* get_bindingManager();
 
-  /// @brief Method get_profilerMarker, addr 0x70cdf18, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method get_profilerMarker, addr 0x70b519c, size 0x5c, virtual true, abstract: false, final false
   inline ::Unity::Profiling::ProfilerMarker get_profilerMarker();
 
   static inline void setStaticF_s_ProcessBindingRequestsProfilerMarker(::Unity::Profiling::ProfilerMarker value);

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/HelpFlowCoordinator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__FlowCoordinator_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(HelpFlowCoordinator)
 namespace GlobalNamespace {
 class HelpMenuViewController;
@@ -73,24 +73,24 @@ public:
   /// @brief Field didFinishEvent, offset 0xd8, size 0x8
   __declspec(property(get = __cordl_internal_get_didFinishEvent, put = __cordl_internal_set_didFinishEvent)) ::System::Action_1<::UnityW<::GlobalNamespace::HelpFlowCoordinator>>* didFinishEvent;
 
-  /// @brief Method BackButtonWasPressed, addr 0x5e66448, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method BackButtonWasPressed, addr 0x5e4d6b4, size 0x20, virtual true, abstract: false, final false
   inline void BackButtonWasPressed(::HMUI::ViewController* topViewController);
 
-  /// @brief Method DidActivate, addr 0x5e65ea8, size 0x200, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5e4d114, size 0x200, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method DidDeactivate, addr 0x5e66168, size 0x110, virtual true, abstract: false, final false
+  /// @brief Method DidDeactivate, addr 0x5e4d3d4, size 0x110, virtual true, abstract: false, final false
   inline void DidDeactivate(bool removedFromHierarchy, bool screenSystemDisabling);
 
-  /// @brief Method HandleDidSelectHelpSubMenu, addr 0x5e66338, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleDidSelectHelpSubMenu, addr 0x5e4d5a4, size 0x4, virtual false, abstract: false, final false
   inline void HandleDidSelectHelpSubMenu(::HMUI::ViewController* viewController);
 
-  /// @brief Method HandleHowToPlayViewControllerDidFinish, addr 0x5e66468, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method HandleHowToPlayViewControllerDidFinish, addr 0x5e4d6d4, size 0x60, virtual false, abstract: false, final false
   inline void HandleHowToPlayViewControllerDidFinish(::GlobalNamespace::HowToPlayViewController_HowToPlayOptions howToPlayOptions);
 
   static inline ::GlobalNamespace::HelpFlowCoordinator* New_ctor();
 
-  /// @brief Method ReplaceViewController, addr 0x5e6633c, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method ReplaceViewController, addr 0x5e4d5a8, size 0x10c, virtual false, abstract: false, final false
   inline void ReplaceViewController(::HMUI::ViewController* viewController);
 
   constexpr ::UnityW<::GlobalNamespace::HelpMenuViewController> const& __cordl_internal_get__helpMenuViewController() const;
@@ -135,15 +135,15 @@ public:
 
   constexpr void __cordl_internal_set_didFinishEvent(::System::Action_1<::UnityW<::GlobalNamespace::HelpFlowCoordinator>>* value);
 
-  /// @brief Method .ctor, addr 0x5e664c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e4d734, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didFinishEvent, addr 0x5e65d28, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didFinishEvent, addr 0x5e4cf94, size 0xc0, virtual false, abstract: false, final false
   inline void add_didFinishEvent(::System::Action_1<::UnityW<::GlobalNamespace::HelpFlowCoordinator>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didFinishEvent, addr 0x5e65de8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didFinishEvent, addr 0x5e4d054, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didFinishEvent(::System::Action_1<::UnityW<::GlobalNamespace::HelpFlowCoordinator>>* value);
 
 protected:

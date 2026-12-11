@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "OVRSimpleJSON/JSONNull.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OVRSimpleJSON/zzzz__JSONNode_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(JSONNull)
 namespace OVRSimpleJSON {
@@ -53,53 +53,53 @@ public:
   /// @brief Field reuseSameInstance, offset 0xffffffff, size 0x1
   __declspec(property(get = getStaticF_reuseSameInstance, put = setStaticF_reuseSameInstance)) bool reuseSameInstance;
 
-  /// @brief Method Clone, addr 0x6281410, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method Clone, addr 0x626867c, size 0x50, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* Clone();
 
-  /// @brief Method CreateOrGet, addr 0x627e2f0, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method CreateOrGet, addr 0x626555c, size 0x8c, virtual false, abstract: false, final false
   static inline ::OVRSimpleJSON::JSONNull* CreateOrGet();
 
-  /// @brief Method Equals, addr 0x6281460, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x62686cc, size 0x98, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetEnumerator, addr 0x62813a8, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x6268614, size 0x14, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode_Enumerator GetEnumerator();
 
-  /// @brief Method GetHashCode, addr 0x62814f8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6268764, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::OVRSimpleJSON::JSONNull* New_ctor();
 
-  /// @brief Method WriteToStringBuilder, addr 0x6281500, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method WriteToStringBuilder, addr 0x626876c, size 0x58, virtual true, abstract: false, final false
   inline void WriteToStringBuilder(::System::Text::StringBuilder* aSB, int32_t aIndent, int32_t aIndentInc, ::OVRSimpleJSON::JSONTextMode aMode);
 
-  /// @brief Method .ctor, addr 0x6281340, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62685ac, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::OVRSimpleJSON::JSONNull* getStaticF_m_StaticInstance();
 
   static inline bool getStaticF_reuseSameInstance();
 
-  /// @brief Method get_AsBool, addr 0x6281404, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_AsBool, addr 0x6268670, size 0x8, virtual true, abstract: false, final false
   inline bool get_AsBool();
 
-  /// @brief Method get_IsNull, addr 0x62813a0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsNull, addr 0x626860c, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsNull();
 
-  /// @brief Method get_Tag, addr 0x6281398, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Tag, addr 0x6268604, size 0x8, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNodeType get_Tag();
 
-  /// @brief Method get_Value, addr 0x62813bc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Value, addr 0x6268628, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Value();
 
   static inline void setStaticF_m_StaticInstance(::OVRSimpleJSON::JSONNull* value);
 
   static inline void setStaticF_reuseSameInstance(bool value);
 
-  /// @brief Method set_AsBool, addr 0x628140c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_AsBool, addr 0x6268678, size 0x4, virtual true, abstract: false, final false
   inline void set_AsBool(bool value);
 
-  /// @brief Method set_Value, addr 0x6281400, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_Value, addr 0x626866c, size 0x4, virtual true, abstract: false, final false
   inline void set_Value(::StringW value);
 
 protected:
@@ -117,7 +117,7 @@ public:
   JSONNull(JSONNull const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8157 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8155 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

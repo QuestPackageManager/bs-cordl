@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Linq/XHashtable_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(XHashtable_1)
@@ -79,7 +79,7 @@ public:
   XHashtable_1_ExtractKeyDelegate(XHashtable_1_ExtractKeyDelegate const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22814 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22730 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -103,7 +103,7 @@ public:
   constexpr XHashtableState_XHashtable_1_Entry(TValue Value, int32_t HashCode, int32_t Next) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22815 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22731 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -203,7 +203,7 @@ public:
   XHashtable_1_XHashtableState(XHashtable_1_XHashtableState const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22816 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22732 };
 
   /// @brief Field _buckets, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<int32_t> ____buckets;
@@ -269,7 +269,7 @@ public:
   XHashtable_1(XHashtable_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22817 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22733 };
 
   /// @brief Field _state, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::Linq::XHashtable_1_XHashtableState<TValue>* ____state;

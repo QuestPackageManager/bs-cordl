@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/LowLevelPhysics2D/PhysicsShape.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/LowLevelPhysics2D/zzzz__PhysicsMask_def.hpp"
 #include "UnityEngine/zzzz__Color32_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -125,7 +125,7 @@ public:
   static ::UnityEngine::LowLevelPhysics2D::SurfaceMaterial_PhysicsShape_MixingMode const Multiply;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21635 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21549 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -150,10 +150,10 @@ public:
   // Declarations
   using MixingMode = ::UnityEngine::LowLevelPhysics2D::SurfaceMaterial_PhysicsShape_MixingMode;
 
-  /// @brief Method .ctor, addr 0x70165c4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ffd848, size 0x28, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Default, addr 0x70165ec, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Default, addr 0x6ffd870, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::LowLevelPhysics2D::PhysicsShape_SurfaceMaterial get_Default();
 
   // Ctor Parameters []
@@ -171,7 +171,7 @@ public:
                                          float_t m_RollingResistance, float_t m_TangentSpeed, ::UnityEngine::Color32 m_CustomColor) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21636 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21550 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -294,7 +294,7 @@ public:
   static ::UnityEngine::LowLevelPhysics2D::PhysicsShape_ShapeType const Segment;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21637 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21551 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -320,10 +320,10 @@ public:
   // Declarations
   __declspec(property(get = get_isValid)) bool isValid;
 
-  /// @brief Method ToString, addr 0x7016648, size 0x108, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6ffd8cc, size 0x108, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method get_isValid, addr 0x7016750, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_isValid, addr 0x6ffd9d4, size 0x50, virtual false, abstract: false, final false
   inline bool get_isValid();
 
   // Ctor Parameters []
@@ -336,7 +336,7 @@ public:
   constexpr PhysicsShape_ContactId(int32_t m_IndexId, uint16_t m_WorldId, uint16_t m_Padding, int32_t m_GenerationId) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21638 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21552 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };
@@ -386,7 +386,7 @@ public:
   /// @brief Field defaultFilter, offset 0xffffffff, size 0x18
   __declspec(property(get = getStaticF_defaultFilter, put = setStaticF_defaultFilter)) ::UnityEngine::LowLevelPhysics2D::PhysicsShape_ContactFilter defaultFilter;
 
-  /// @brief Method .ctor, addr 0x70167a0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ffda24, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::LowLevelPhysics2D::PhysicsMask categories, ::UnityEngine::LowLevelPhysics2D::PhysicsMask contacts, int32_t groupIndex);
 
   static inline ::UnityEngine::LowLevelPhysics2D::PhysicsMask getStaticF_DefaultCategories();
@@ -414,7 +414,7 @@ public:
   constexpr PhysicsShape_ContactFilter(::UnityEngine::LowLevelPhysics2D::PhysicsMask m_Categories, ::UnityEngine::LowLevelPhysics2D::PhysicsMask m_Contacts, int32_t m_GroupIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21639 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21553 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -450,7 +450,7 @@ namespace UnityEngine::LowLevelPhysics2D {
 struct CORDL_TYPE PhysicsShape_MoverData {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x701686c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ffdaf0, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
   // Ctor Parameters []
@@ -462,7 +462,7 @@ public:
   constexpr PhysicsShape_MoverData(float_t m_PushLimit, bool m_ClipVelocity) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21640 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21554 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -513,25 +513,25 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::LowLevelPhysics2D::PhysicsShape>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::LowLevelPhysics2D::PhysicsShape>*();
 
-  /// @brief Method Equals, addr 0x701649c, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6ffd720, size 0x68, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7016504, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6ffd788, size 0x38, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::LowLevelPhysics2D::PhysicsShape other);
 
-  /// @brief Method GetHashCode, addr 0x701653c, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6ffd7c0, size 0x88, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x7016214, size 0x244, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6ffd498, size 0x244, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method get_callbackTarget, addr 0x7013820, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_callbackTarget, addr 0x6ffaaa4, size 0x44, virtual false, abstract: false, final false
   inline ::System::Object* get_callbackTarget();
 
-  /// @brief Method get_isValid, addr 0x70137d8, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method get_isValid, addr 0x6ffaa5c, size 0x48, virtual false, abstract: false, final false
   inline bool get_isValid();
 
-  /// @brief Method get_shapeType, addr 0x7016458, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_shapeType, addr 0x6ffd6dc, size 0x44, virtual false, abstract: false, final false
   inline ::UnityEngine::LowLevelPhysics2D::PhysicsShape_ShapeType get_shapeType();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::LowLevelPhysics2D::PhysicsShape>"
@@ -546,7 +546,7 @@ public:
   constexpr PhysicsShape(int32_t m_Index1, uint16_t m_World0, uint16_t m_Generation) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21641 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21555 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

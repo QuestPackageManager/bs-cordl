@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ShaderDebugPrintInputProducer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -22,7 +22,7 @@ namespace UnityEngine::Rendering {
 class CORDL_TYPE ShaderDebugPrintInputProducer : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Get, addr 0x6bdc2b8, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x6bc3530, size 0x17c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::ShaderDebugPrintInput Get();
 
 protected:
@@ -40,7 +40,7 @@ public:
   ShaderDebugPrintInputProducer(ShaderDebugPrintInputProducer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8934 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8932 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

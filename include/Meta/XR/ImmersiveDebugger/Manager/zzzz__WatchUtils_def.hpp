@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Manager/WatchUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(WatchUtils)
@@ -64,22 +64,22 @@ public:
 
   static inline ::Meta::XR::ImmersiveDebugger::Manager::WatchUtils___c* New_ctor();
 
-  /// @brief Method <.cctor>b__2_0, addr 0x5ebacac, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__2_0, addr 0x5ea1f18, size 0x84, virtual false, abstract: false, final false
   inline void __cctor_b__2_0(float_t value, ::by_ref<::ArrayW<::StringW>> valuesContainer);
 
-  /// @brief Method <.cctor>b__2_1, addr 0x5ebad30, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__2_1, addr 0x5ea1f9c, size 0x94, virtual false, abstract: false, final false
   inline void __cctor_b__2_1(bool value, ::by_ref<::ArrayW<::StringW>> valuesContainer);
 
-  /// @brief Method <.cctor>b__2_2, addr 0x5ebadc4, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__2_2, addr 0x5ea2030, size 0xd4, virtual false, abstract: false, final false
   inline void __cctor_b__2_2(::UnityEngine::Vector3 value, ::by_ref<::ArrayW<::StringW>> valuesContainer);
 
-  /// @brief Method <.cctor>b__2_3, addr 0x5ebae98, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__2_3, addr 0x5ea2104, size 0xa8, virtual false, abstract: false, final false
   inline void __cctor_b__2_3(::UnityEngine::Vector2 value, ::by_ref<::ArrayW<::StringW>> valuesContainer);
 
-  /// @brief Method <.cctor>b__2_4, addr 0x5ebaf40, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__2_4, addr 0x5ea21ac, size 0xa0, virtual false, abstract: false, final false
   inline void __cctor_b__2_4(::StringW value, ::by_ref<::ArrayW<::StringW>> valuesContainer);
 
-  /// @brief Method .ctor, addr 0x5ebaca8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ea1f14, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Meta::XR::ImmersiveDebugger::Manager::WatchUtils___c* getStaticF___9();
@@ -101,7 +101,7 @@ public:
   WatchUtils___c(WatchUtils___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19020 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19018 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -121,20 +121,20 @@ public:
   /// @brief Field Types, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_Types, put = setStaticF_Types)) ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Type*>* Types;
 
-  /// @brief Method Create, addr 0x5eba7d4, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5ea1a40, size 0x23c, virtual false, abstract: false, final false
   static inline ::Meta::XR::ImmersiveDebugger::Manager::Watch* Create(::System::Reflection::MemberInfo* memberInfo, ::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle instanceHandle,
                                                                       ::Meta::XR::ImmersiveDebugger::DebugMember* attribute);
 
-  /// @brief Method FormatFloat, addr 0x5ebab7c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method FormatFloat, addr 0x5ea1de8, size 0xd8, virtual false, abstract: false, final false
   static inline ::StringW FormatFloat(float_t value);
 
   /// @brief Method Register, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline ::System::Type* Register(::Meta::XR::ImmersiveDebugger::Manager::Watch_1_ToDisplayStringSignature<T>* toDisplayString, int32_t numberOfValues);
 
-  /// @brief Method Register, addr 0x5ebaa10, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method Register, addr 0x5ea1c7c, size 0x16c, virtual false, abstract: false, final false
   static inline ::System::Type* Register(::System::Type* type);
 
-  /// @brief Method RegisterTexture, addr 0x5eba6ec, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method RegisterTexture, addr 0x5ea1958, size 0xe8, virtual false, abstract: false, final false
   static inline ::System::Type* RegisterTexture(::System::Type* type);
 
   static inline ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Type*>* getStaticF_Types();
@@ -159,7 +159,7 @@ public:
   static constexpr int32_t MaxLetterCount{ static_cast<int32_t>(0x40) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19021 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19019 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

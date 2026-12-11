@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TabDragLocationPreview.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__VisualElement_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TabDragLocationPreview)
 namespace UnityEngine::UIElements {
 class VisualElement;
@@ -48,7 +48,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Preview(::UnityEngine::UIElements::VisualElement* value);
 
-  /// @brief Method .ctor, addr 0x7244494, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x722b718, size 0x108, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::StringW getStaticF_horizontalUssClassName();
@@ -59,7 +59,7 @@ public:
 
   static inline ::StringW getStaticF_visualUssClassName();
 
-  /// @brief Method get_preview, addr 0x724448c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_preview, addr 0x722b710, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_preview();
 
   static inline void setStaticF_horizontalUssClassName(::StringW value);

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/RefreshEventArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__EventArgs_def.hpp"
@@ -33,7 +33,7 @@ public:
 
   constexpr void __cordl_internal_set__TypeChanged_k__BackingField(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x682db18, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6814d90, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* typeChanged);
 
 protected:
@@ -51,7 +51,7 @@ public:
   RefreshEventArgs(RefreshEventArgs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12234 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12232 };
 
   /// [CompilerGenerated]
   /// @brief Field <TypeChanged>k__BackingField, offset: 0x10, size: 0x8, def value: None

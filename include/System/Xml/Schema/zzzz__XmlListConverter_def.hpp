@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlListConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlBaseConverter_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlListConverter)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -54,22 +54,22 @@ public:
   /// @brief Field atomicConverter, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_atomicConverter, put = __cordl_internal_set_atomicConverter)) ::System::Xml::Schema::XmlValueConverter* atomicConverter;
 
-  /// @brief Method ChangeListType, addr 0x66c15f8, size 0xcdc, virtual true, abstract: false, final false
+  /// @brief Method ChangeListType, addr 0x66a8870, size 0xcdc, virtual true, abstract: false, final false
   inline ::System::Object* ChangeListType(::System::Object* value, ::System::Type* destinationType, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
-  /// @brief Method ChangeType, addr 0x66c5914, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method ChangeType, addr 0x66acb8c, size 0xcc, virtual true, abstract: false, final false
   inline ::System::Object* ChangeType(::System::Object* value, ::System::Type* destinationType, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
-  /// @brief Method Create, addr 0x66c5758, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x66ac9d0, size 0x1bc, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::XmlValueConverter* Create(::System::Xml::Schema::XmlValueConverter* atomicConverter);
 
-  /// @brief Method CreateInvalidClrMappingException, addr 0x66c5b3c, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method CreateInvalidClrMappingException, addr 0x66acdb4, size 0x264, virtual false, abstract: false, final false
   inline ::System::Exception* CreateInvalidClrMappingException(::System::Type* sourceType, ::System::Type* destinationType);
 
-  /// @brief Method IsListType, addr 0x66c59e0, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method IsListType, addr 0x66acc58, size 0x15c, virtual false, abstract: false, final false
   inline bool IsListType(::System::Type* type);
 
-  /// @brief Method ListAsString, addr 0x66c5da0, size 0x384, virtual false, abstract: false, final false
+  /// @brief Method ListAsString, addr 0x66ad018, size 0x384, virtual false, abstract: false, final false
   inline ::StringW ListAsString(::System::Collections::IEnumerable* list, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
   static inline ::System::Xml::Schema::XmlListConverter* New_ctor(::System::Xml::Schema::XmlBaseConverter* atomicConverter);
@@ -78,13 +78,13 @@ public:
 
   static inline ::System::Xml::Schema::XmlListConverter* New_ctor(::System::Xml::Schema::XmlSchemaType* schemaType);
 
-  /// @brief Method StringAsList, addr 0x66c6124, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method StringAsList, addr 0x66ad39c, size 0xb4, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::StringW>* StringAsList(::StringW value);
 
   /// @brief Method ToArray, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline ::ArrayW<T> ToArray(::System::Object* list, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
-  /// @brief Method ToList, addr 0x66c61d8, size 0x640, virtual false, abstract: false, final false
+  /// @brief Method ToList, addr 0x66ad450, size 0x640, virtual false, abstract: false, final false
   inline ::System::Collections::IList* ToList(::System::Object* list, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
   constexpr ::System::Xml::Schema::XmlValueConverter* const& __cordl_internal_get_atomicConverter() const;
@@ -93,13 +93,13 @@ public:
 
   constexpr void __cordl_internal_set_atomicConverter(::System::Xml::Schema::XmlValueConverter* value);
 
-  /// @brief Method .ctor, addr 0x66c536c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66ac5e4, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::XmlBaseConverter* atomicConverter);
 
-  /// @brief Method .ctor, addr 0x66bc1cc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66a3444, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::XmlBaseConverter* atomicConverter, ::System::Type* clrTypeDefault);
 
-  /// @brief Method .ctor, addr 0x66bc0bc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66a3334, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::XmlSchemaType* schemaType);
 
 protected:
@@ -117,7 +117,7 @@ public:
   XmlListConverter(XmlListConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11815 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11813 };
 
   /// @brief Field atomicConverter, offset: 0x28, size: 0x8, def value: None
   ::System::Xml::Schema::XmlValueConverter* ___atomicConverter;

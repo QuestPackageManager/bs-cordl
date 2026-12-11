@@ -16,7 +16,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::TextAutoSizeMode (::UnityEngine::UIElements::TextAutoSize::*)()>(
     &::UnityEngine::UIElements::TextAutoSize::get_mode)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7172f54;
+  constexpr static std::size_t addrs = 0x715a1d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::TextAutoSize>(), { "get_mode", {}, {} })));
@@ -29,7 +29,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::TextAutoSize::*)(::UnityEngine::UIElements::TextAutoSizeMode)>(
     &::UnityEngine::UIElements::TextAutoSize::set_mode)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7172f5c;
+  constexpr static std::size_t addrs = 0x715a1e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -42,7 +42,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Length (::UnityEngine::UIElements::TextAutoSize::*)()>(&::UnityEngine::UIElements::TextAutoSize::get_minSize)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7172f64;
+  constexpr static std::size_t addrs = 0x715a1e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::TextAutoSize>(), { "get_minSize", {}, {} })));
@@ -54,7 +54,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::TextAutoSize::*)(::UnityEngine::UIElements::Length)>(&::UnityEngine::UIElements::TextAutoSize::set_minSize)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7172f6c;
+  constexpr static std::size_t addrs = 0x715a1f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -67,7 +67,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Length (::UnityEngine::UIElements::TextAutoSize::*)()>(&::UnityEngine::UIElements::TextAutoSize::get_maxSize)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7172f74;
+  constexpr static std::size_t addrs = 0x715a1f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::TextAutoSize>(), { "get_maxSize", {}, {} })));
@@ -79,7 +79,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::TextAutoSize::*)(::UnityEngine::UIElements::Length)>(&::UnityEngine::UIElements::TextAutoSize::set_maxSize)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7172f7c;
+  constexpr static std::size_t addrs = 0x715a200;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -92,7 +92,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::TextAutoSize (*)()>(&::UnityEngine::UIElements::TextAutoSize::None)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x7172f84;
+  constexpr static std::size_t addrs = 0x715a208;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::TextAutoSize>(), { "None", {}, {} })));
@@ -104,7 +104,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::TextAutoSize::*)(::UnityEngine::UIElements::TextAutoSize)>(&::UnityEngine::UIElements::TextAutoSize::Equals)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x7172f98;
+  constexpr static std::size_t addrs = 0x715a21c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -117,7 +117,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::TextAutoSize::*)(::System::Object*)>(&::UnityEngine::UIElements::TextAutoSize::Equals)> {
   constexpr static std::size_t size = 0xcc;
-  constexpr static std::size_t addrs = 0x7173004;
+  constexpr static std::size_t addrs = 0x715a288;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -130,7 +130,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::UIElements::TextAutoSize::*)()>(&::UnityEngine::UIElements::TextAutoSize::GetHashCode)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x71730d0;
+  constexpr static std::size_t addrs = 0x715a354;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -144,7 +144,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::UIElements::TextAutoSize, ::UnityEngine::UIElements::TextAutoSize)>(
     &::UnityEngine::UIElements::TextAutoSize::op_Equality)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x7173138;
+  constexpr static std::size_t addrs = 0x715a3bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -159,7 +159,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::UIElements::TextAutoSize, ::UnityEngine::UIElements::TextAutoSize)>(
     &::UnityEngine::UIElements::TextAutoSize::op_Inequality)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x71731a4;
+  constexpr static std::size_t addrs = 0x715a428;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -249,7 +249,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty::*)()>(
     &::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty::get_Name)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x717348c;
+  constexpr static std::size_t addrs = 0x715a710;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty*>(),
@@ -263,7 +263,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty::*)()>(
     &::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty::get_IsReadOnly)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7173494;
+  constexpr static std::size_t addrs = 0x715a718;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty*>(),
@@ -277,7 +277,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::TextAutoSizeMode (::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty::*)(
     ::by_ref<::UnityEngine::UIElements::TextAutoSize>)>(&::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty::GetValue)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x717349c;
+  constexpr static std::size_t addrs = 0x715a720;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty*>(),
@@ -291,7 +291,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty::*)(
     ::by_ref<::UnityEngine::UIElements::TextAutoSize>, ::UnityEngine::UIElements::TextAutoSizeMode)>(&::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty::SetValue)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71734a4;
+  constexpr static std::size_t addrs = 0x715a728;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty*>(),
@@ -305,7 +305,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty::*)()>(
     &::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty::_ctor)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x7173360;
+  constexpr static std::size_t addrs = 0x715a5e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty*>(), { ".ctor", {}, {} })));
@@ -371,7 +371,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty::*)()>(
     &::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty::get_Name)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71734ac;
+  constexpr static std::size_t addrs = 0x715a730;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty*>(),
@@ -385,7 +385,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty::*)()>(
     &::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty::get_IsReadOnly)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71734b4;
+  constexpr static std::size_t addrs = 0x715a738;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty*>(),
@@ -399,7 +399,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Length (::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty::*)(
     ::by_ref<::UnityEngine::UIElements::TextAutoSize>)>(&::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty::GetValue)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71734bc;
+  constexpr static std::size_t addrs = 0x715a740;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty*>(),
@@ -413,7 +413,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty::*)(
     ::by_ref<::UnityEngine::UIElements::TextAutoSize>, ::UnityEngine::UIElements::Length)>(&::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty::SetValue)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71734c4;
+  constexpr static std::size_t addrs = 0x715a748;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty*>(),
@@ -427,7 +427,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty::*)()>(
     &::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty::_ctor)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x71733c4;
+  constexpr static std::size_t addrs = 0x715a648;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -495,7 +495,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty::*)()>(
     &::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty::get_Name)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71734cc;
+  constexpr static std::size_t addrs = 0x715a750;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty*>(),
@@ -509,7 +509,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty::*)()>(
     &::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty::get_IsReadOnly)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71734d4;
+  constexpr static std::size_t addrs = 0x715a758;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty*>(),
@@ -523,7 +523,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Length (::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty::*)(
     ::by_ref<::UnityEngine::UIElements::TextAutoSize>)>(&::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty::GetValue)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71734dc;
+  constexpr static std::size_t addrs = 0x715a760;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty*>(),
@@ -537,7 +537,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty::*)(
     ::by_ref<::UnityEngine::UIElements::TextAutoSize>, ::UnityEngine::UIElements::Length)>(&::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty::SetValue)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71734e4;
+  constexpr static std::size_t addrs = 0x715a768;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty*>(),
@@ -551,7 +551,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty::*)()>(
     &::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty::_ctor)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x7173428;
+  constexpr static std::size_t addrs = 0x715a6ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -618,7 +618,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::TextAutoSize_PropertyBag::*)()>(&::UnityEngine::UIElements::TextAutoSize_PropertyBag::_ctor)> {
   constexpr static std::size_t size = 0x150;
-  constexpr static std::size_t addrs = 0x7173210;
+  constexpr static std::size_t addrs = 0x715a494;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::TextAutoSize_PropertyBag*>(), { ".ctor", {}, {} })));

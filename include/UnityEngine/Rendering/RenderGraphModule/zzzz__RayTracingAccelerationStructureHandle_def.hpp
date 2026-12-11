@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/RayTracingAccelerationStructureHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__ResourceHandle_def.hpp"
@@ -30,18 +30,18 @@ public:
   /// @brief Field s_NullHandle, offset 0xffffffff, size 0xc
   __declspec(property(get = getStaticF_s_NullHandle, put = setStaticF_s_NullHandle)) ::UnityEngine::Rendering::RenderGraphModule::RayTracingAccelerationStructureHandle s_NullHandle;
 
-  /// @brief Method IsValid, addr 0x6c4a9a0, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method IsValid, addr 0x6c31c18, size 0xe4, virtual false, abstract: false, final false
   inline bool IsValid();
 
-  /// @brief Method .ctor, addr 0x6c4a7c4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c31a3c, size 0x40, virtual false, abstract: false, final false
   inline void _ctor(int32_t handle);
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::RayTracingAccelerationStructureHandle getStaticF_s_NullHandle();
 
-  /// @brief Method get_nullHandle, addr 0x6c4a764, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_nullHandle, addr 0x6c319dc, size 0x60, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RenderGraphModule::RayTracingAccelerationStructureHandle get_nullHandle();
 
-  /// @brief Method op_Implicit, addr 0x6c4a8b0, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6c31b28, size 0xf0, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RayTracingAccelerationStructure*
   op_Implicit___UnityEngine__Rendering__RayTracingAccelerationStructure_(::UnityEngine::Rendering::RenderGraphModule::RayTracingAccelerationStructureHandle handle);
 
@@ -55,7 +55,7 @@ public:
   constexpr RayTracingAccelerationStructureHandle(::UnityEngine::Rendering::RenderGraphModule::ResourceHandle handle) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9356 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9354 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };

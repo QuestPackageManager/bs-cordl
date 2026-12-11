@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/AppContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(AppContext)
@@ -105,10 +105,10 @@ public:
   /// @brief Field s_switchMap, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_switchMap, put = setStaticF_s_switchMap)) ::System::Collections::Generic::Dictionary_2<::StringW, ::System::AppContext_SwitchValueState>* s_switchMap;
 
-  /// @brief Method InitializeDefaultSwitchValues, addr 0x60c6d5c, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method InitializeDefaultSwitchValues, addr 0x60adfc8, size 0x16c, virtual false, abstract: false, final false
   static inline void InitializeDefaultSwitchValues();
 
-  /// @brief Method TryGetSwitch, addr 0x60c6ec8, size 0x3a8, virtual false, abstract: false, final false
+  /// @brief Method TryGetSwitch, addr 0x60ae134, size 0x3a8, virtual false, abstract: false, final false
   static inline bool TryGetSwitch(::StringW switchName, ::by_ref<bool> isEnabled);
 
   static inline bool getStaticF_s_defaultsInitialized();

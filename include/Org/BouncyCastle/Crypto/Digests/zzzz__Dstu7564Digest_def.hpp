@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Digests/Dstu7564Digest.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Dstu7564Digest)
 namespace Org::BouncyCastle::Crypto {
@@ -78,59 +78,59 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Utilities::IMemoable"
   constexpr operator ::Org::BouncyCastle::Utilities::IMemoable*() noexcept;
 
-  /// @brief Method BlockUpdate, addr 0x399a018, size 0x128, virtual true, abstract: false, final false
+  /// @brief Method BlockUpdate, addr 0x3984830, size 0x128, virtual true, abstract: false, final false
   inline void BlockUpdate(::ArrayW<uint8_t> input, int32_t inOff, int32_t length);
 
-  /// @brief Method Copy, addr 0x399aec8, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method Copy, addr 0x39856e0, size 0x5c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Utilities::IMemoable* Copy();
 
-  /// @brief Method CopyIn, addr 0x3999ca0, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method CopyIn, addr 0x39844b8, size 0x140, virtual false, abstract: false, final false
   inline void CopyIn(::Org::BouncyCastle::Crypto::Digests::Dstu7564Digest* digest);
 
-  /// @brief Method DoFinal, addr 0x399a140, size 0x28c, virtual true, abstract: false, final false
+  /// @brief Method DoFinal, addr 0x3984958, size 0x28c, virtual true, abstract: false, final false
   inline int32_t DoFinal(::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method GetByteLength, addr 0x3999f94, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetByteLength, addr 0x39847ac, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetByteLength();
 
-  /// @brief Method GetDigestSize, addr 0x3999f8c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetDigestSize, addr 0x39847a4, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetDigestSize();
 
-  /// @brief Method MixColumn, addr 0x399ae04, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method MixColumn, addr 0x398561c, size 0xbc, virtual false, abstract: false, final false
   static inline uint64_t MixColumn(uint64_t c);
 
-  /// @brief Method MixColumns, addr 0x399ad44, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method MixColumns, addr 0x398555c, size 0xc0, virtual false, abstract: false, final false
   inline void MixColumns(::ArrayW<uint64_t> s);
 
   static inline ::Org::BouncyCastle::Crypto::Digests::Dstu7564Digest* New_ctor(::Org::BouncyCastle::Crypto::Digests::Dstu7564Digest* digest);
 
   static inline ::Org::BouncyCastle::Crypto::Digests::Dstu7564Digest* New_ctor(int32_t hashSizeBits);
 
-  /// @brief Method P, addr 0x399a3cc, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method P, addr 0x3984be4, size 0xb4, virtual false, abstract: false, final false
   inline void P(::ArrayW<uint64_t> s);
 
-  /// @brief Method ProcessBlock, addr 0x399a4d0, size 0x16c, virtual true, abstract: false, final false
+  /// @brief Method ProcessBlock, addr 0x3984ce8, size 0x16c, virtual true, abstract: false, final false
   inline void ProcessBlock(::ArrayW<uint8_t> input, int32_t inOff);
 
-  /// @brief Method Q, addr 0x399a63c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method Q, addr 0x3984e54, size 0xd4, virtual false, abstract: false, final false
   inline void Q(::ArrayW<uint64_t> s);
 
-  /// @brief Method Reset, addr 0x399a480, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x3984c98, size 0x50, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Reset, addr 0x399af24, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x398573c, size 0x90, virtual true, abstract: false, final false
   inline void Reset(::Org::BouncyCastle::Utilities::IMemoable* other);
 
-  /// @brief Method Rotate, addr 0x399aec0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Rotate, addr 0x39856d8, size 0x8, virtual false, abstract: false, final false
   static inline uint64_t Rotate(int32_t n, uint64_t x);
 
-  /// @brief Method ShiftRows, addr 0x399a710, size 0x47c, virtual false, abstract: false, final false
+  /// @brief Method ShiftRows, addr 0x3984f28, size 0x47c, virtual false, abstract: false, final false
   inline void ShiftRows(::ArrayW<uint64_t> s);
 
-  /// @brief Method SubBytes, addr 0x399ab8c, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method SubBytes, addr 0x39853a4, size 0x1b8, virtual false, abstract: false, final false
   inline void SubBytes(::ArrayW<uint64_t> s);
 
-  /// @brief Method Update, addr 0x3999f9c, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x39847b4, size 0x7c, virtual true, abstract: false, final false
   inline void Update(uint8_t input);
 
   constexpr int32_t const& __cordl_internal_get_blockSize() const;
@@ -193,10 +193,10 @@ public:
 
   constexpr void __cordl_internal_set_tempState2(::ArrayW<uint64_t> value);
 
-  /// @brief Method .ctor, addr 0x3999c9c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39844b4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Digests::Dstu7564Digest* digest);
 
-  /// @brief Method .ctor, addr 0x3999de0, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39845f8, size 0x168, virtual false, abstract: false, final false
   inline void _ctor(int32_t hashSizeBits);
 
   static inline ::ArrayW<uint8_t> getStaticF_S0();
@@ -207,7 +207,7 @@ public:
 
   static inline ::ArrayW<uint8_t> getStaticF_S3();
 
-  /// @brief Method get_AlgorithmName, addr 0x3999f48, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x3984760, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IDigest"

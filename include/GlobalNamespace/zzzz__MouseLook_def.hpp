@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MouseLook.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -60,36 +60,36 @@ public:
   /// @brief Field _ySensitivity, offset 0x14, size 0x4
   __declspec(property(get = __cordl_internal_get__ySensitivity, put = __cordl_internal_set__ySensitivity)) float_t _ySensitivity;
 
-  /// @brief Method ClampRotationAroundXAxis, addr 0x5d39ea0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ClampRotationAroundXAxis, addr 0x5d21760, size 0x64, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion ClampRotationAroundXAxis(::UnityEngine::Quaternion q);
 
-  /// @brief Method GetCurrentXRotation, addr 0x5d3a234, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentXRotation, addr 0x5d21af4, size 0x30, virtual false, abstract: false, final false
   inline float_t GetCurrentXRotation();
 
-  /// @brief Method GetCurrentYRotation, addr 0x5d3a264, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentYRotation, addr 0x5d21b24, size 0x38, virtual false, abstract: false, final false
   inline float_t GetCurrentYRotation();
 
-  /// @brief Method Init, addr 0x5d39b4c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d2140c, size 0x70, virtual false, abstract: false, final false
   inline void Init(::UnityEngine::Transform* character);
 
-  /// @brief Method InternalLockUpdate, addr 0x5d3a10c, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method InternalLockUpdate, addr 0x5d219cc, size 0x128, virtual false, abstract: false, final false
   inline void InternalLockUpdate();
 
-  /// @brief Method LookRotation, addr 0x5d39bd0, size 0x2d0, virtual false, abstract: false, final false
+  /// @brief Method LookRotation, addr 0x5d21490, size 0x2d0, virtual false, abstract: false, final false
   inline void LookRotation(::UnityEngine::Transform* character, ::UnityEngine::Transform* camera);
 
   static inline ::GlobalNamespace::MouseLook* New_ctor();
 
-  /// @brief Method SetCursorLock, addr 0x5d3a0a8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method SetCursorLock, addr 0x5d21968, size 0x64, virtual false, abstract: false, final false
   inline void SetCursorLock(bool value);
 
-  /// @brief Method SetRotations, addr 0x5d39bbc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SetRotations, addr 0x5d2147c, size 0x14, virtual false, abstract: false, final false
   inline void SetRotations(::UnityEngine::Quaternion characterRotation, ::UnityEngine::Quaternion cameraRotation);
 
-  /// @brief Method UpdateCursorLock, addr 0x5d3a098, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method UpdateCursorLock, addr 0x5d21958, size 0x10, virtual false, abstract: false, final false
   inline void UpdateCursorLock();
 
-  /// @brief Method UpdateRotation, addr 0x5d39f04, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method UpdateRotation, addr 0x5d217c4, size 0x194, virtual false, abstract: false, final false
   inline void UpdateRotation(::UnityEngine::Transform* character, ::UnityEngine::Transform* camera);
 
   constexpr ::UnityEngine::Quaternion const& __cordl_internal_get__cameraTargetRot() const;
@@ -158,7 +158,7 @@ public:
 
   constexpr void __cordl_internal_set__ySensitivity(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d3a29c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d21b5c, size 0x30, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

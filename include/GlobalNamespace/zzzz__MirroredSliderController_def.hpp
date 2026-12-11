@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MirroredSliderController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SliderControllerBase_def.hpp"
@@ -52,7 +52,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::MirroredSliderController_Pool* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d23148, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d0ad68, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -114,30 +114,30 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::ISliderDidStartDissolvingEvent"
   constexpr operator ::GlobalNamespace::ISliderDidStartDissolvingEvent*() noexcept;
 
-  /// @brief Method Awake, addr 0x5d22e68, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5d0aa88, size 0x1c, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method Dissolve, addr 0x5d2311c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Dissolve, addr 0x5d0ad3c, size 0x28, virtual false, abstract: false, final false
   inline void Dissolve(float_t duration);
 
-  /// @brief Method HandleSliderDidStartDissolving, addr 0x5d230f4, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method HandleSliderDidStartDissolving, addr 0x5d0ad14, size 0x28, virtual true, abstract: false, final true
   inline void HandleSliderDidStartDissolving(::GlobalNamespace::SliderController* sliderController, float_t duration);
 
-  /// @brief Method Mirror, addr 0x5d1c66c, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method Mirror, addr 0x5d0428c, size 0x1a0, virtual false, abstract: false, final false
   inline void Mirror(::GlobalNamespace::SliderController* sliderController);
 
   static inline ::GlobalNamespace::MirroredSliderController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d22ff4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5d0ac14, size 0x4, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method RemoveListeners, addr 0x5d22ff8, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method RemoveListeners, addr 0x5d0ac18, size 0xfc, virtual false, abstract: false, final false
   inline void RemoveListeners();
 
-  /// @brief Method Update, addr 0x5d22e84, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d0aaa4, size 0xb0, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateMaterialPropertyBlock, addr 0x5d22f34, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method UpdateMaterialPropertyBlock, addr 0x5d0ab54, size 0xc0, virtual false, abstract: false, final false
   inline void UpdateMaterialPropertyBlock(float_t timeSinceHeadNoteJump);
 
   constexpr ::UnityW<::GlobalNamespace::SliderController> const& __cordl_internal_get__followedSlider() const;
@@ -182,13 +182,13 @@ public:
 
   constexpr void __cordl_internal_set__variableMovementDataProvider(::GlobalNamespace::IVariableMovementDataProvider* value);
 
-  /// @brief Method .ctor, addr 0x5d23144, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d0ad64, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::GlobalNamespace::ISliderDidStartDissolvingEvent"
   constexpr ::GlobalNamespace::ISliderDidStartDissolvingEvent* i___GlobalNamespace__ISliderDidStartDissolvingEvent() noexcept;
 
-  /// @brief Method set_hide, addr 0x5d1ce30, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_hide, addr 0x5d04a50, size 0x2c, virtual false, abstract: false, final false
   inline void set_hide(bool value);
 
 protected:

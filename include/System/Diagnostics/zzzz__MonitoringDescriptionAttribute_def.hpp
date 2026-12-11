@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/MonitoringDescriptionAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__DescriptionAttribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MonitoringDescriptionAttribute)
 // Forward declare root types
 namespace System::Diagnostics {
@@ -25,10 +25,10 @@ public:
 
   static inline ::System::Diagnostics::MonitoringDescriptionAttribute* New_ctor(::StringW description);
 
-  /// @brief Method .ctor, addr 0x6805804, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67eca7c, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::StringW description);
 
-  /// @brief Method get_Description, addr 0x6805868, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Description, addr 0x67ecae0, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Description();
 
 protected:
@@ -46,7 +46,7 @@ public:
   MonitoringDescriptionAttribute(MonitoringDescriptionAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12098 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12096 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

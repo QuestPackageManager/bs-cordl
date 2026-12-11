@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AsyncComputeManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -59,13 +59,13 @@ public:
   /// @brief Method BeginOperation, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: false, final true
   template <typename T> inline ::System::Threading::Tasks::Task_1<T>* BeginOperation(::GlobalNamespace::AsyncComputeOperation_1<T>* operation);
 
-  /// @brief Method BeginOperation, addr 0x35dc950, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method BeginOperation, addr 0x35c7168, size 0x78, virtual true, abstract: false, final true
   inline void BeginOperation(::GlobalNamespace::AsyncComputeOperation* operation);
 
-  /// @brief Method ComputeThreadRun, addr 0x35dc9c8, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method ComputeThreadRun, addr 0x35c71e0, size 0x170, virtual false, abstract: false, final false
   inline void ComputeThreadRun();
 
-  /// @brief Method Dispose, addr 0x35dc8e4, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x35c70fc, size 0x6c, virtual true, abstract: false, final true
   inline void Dispose();
 
   static inline ::GlobalNamespace::AsyncComputeManager* New_ctor();
@@ -88,7 +88,7 @@ public:
 
   constexpr void __cordl_internal_set__disposed(bool value);
 
-  /// @brief Method .ctor, addr 0x35dc794, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c6fac, size 0x150, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::GlobalNamespace::IAsyncComputeManager"
@@ -112,7 +112,7 @@ public:
   AsyncComputeManager(AsyncComputeManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18687 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18685 };
 
   /// @brief Field _asyncComputeRequests, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Concurrent::BlockingCollection_1<::GlobalNamespace::AsyncComputeOperation*>* ____asyncComputeRequests;

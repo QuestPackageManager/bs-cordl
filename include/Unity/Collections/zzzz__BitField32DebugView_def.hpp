@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/BitField32DebugView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Collections/zzzz__BitField32_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(BitField32DebugView)
 namespace Unity::Collections {
 struct BitField32;
@@ -37,10 +37,10 @@ public:
 
   constexpr void __cordl_internal_set_BitField(::Unity::Collections::BitField32 value);
 
-  /// @brief Method .ctor, addr 0x6912274, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68f94ec, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Collections::BitField32 bitfield);
 
-  /// @brief Method get_Bits, addr 0x691227c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method get_Bits, addr 0x68f94f4, size 0x8c, virtual false, abstract: false, final false
   inline ::ArrayW<bool> get_Bits();
 
 protected:
@@ -58,7 +58,7 @@ public:
   BitField32DebugView(BitField32DebugView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15835 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15833 };
 
   /// @brief Field BitField, offset: 0x10, size: 0x4, def value: None
   ::Unity::Collections::BitField32 ___BitField;

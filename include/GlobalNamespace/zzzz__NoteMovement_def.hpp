@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NoteMovement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -117,34 +117,34 @@ public:
 
   __declspec(property(get = get_worldRotation)) ::UnityEngine::Quaternion worldRotation;
 
-  /// @brief Method Awake, addr 0x5d281e4, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5d0fe04, size 0x258, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method HandleNoteJumpDidFinish, addr 0x5d28728, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteJumpDidFinish, addr 0x5d10348, size 0x1c, virtual false, abstract: false, final false
   inline void HandleNoteJumpDidFinish();
 
-  /// @brief Method HandleNoteJumpDidPassMissedMark, addr 0x5d28744, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteJumpDidPassMissedMark, addr 0x5d10364, size 0x1c, virtual false, abstract: false, final false
   inline void HandleNoteJumpDidPassMissedMark();
 
-  /// @brief Method HandleNoteJumpDidPassThreeQuarters, addr 0x5d28760, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteJumpDidPassThreeQuarters, addr 0x5d10380, size 0x20, virtual false, abstract: false, final false
   inline void HandleNoteJumpDidPassThreeQuarters(::GlobalNamespace::NoteJump* noteJump);
 
-  /// @brief Method HandleNoteJumpDidStart, addr 0x5d2870c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteJumpDidStart, addr 0x5d1032c, size 0x1c, virtual false, abstract: false, final false
   inline void HandleNoteJumpDidStart();
 
-  /// @brief Method HandleNoteJumpNoteJumpDidPassHalf, addr 0x5d28780, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteJumpNoteJumpDidPassHalf, addr 0x5d103a0, size 0x1c, virtual false, abstract: false, final false
   inline void HandleNoteJumpNoteJumpDidPassHalf();
 
-  /// @brief Method Init, addr 0x5d241d4, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d0bdf4, size 0x188, virtual false, abstract: false, final false
   inline void Init(float_t noteTime, float_t worldRotation, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::NoteSpawnData const> noteSpawnData, float_t flipYSide, float_t endRotation,
                    bool rotateTowardsPlayer, bool useRandomRotation);
 
-  /// @brief Method ManualUpdate, addr 0x5d23b84, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method ManualUpdate, addr 0x5d0b7a4, size 0xec, virtual false, abstract: false, final false
   inline void ManualUpdate();
 
   static inline ::GlobalNamespace::NoteMovement* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d2843c, size 0x2d0, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5d1005c, size 0x2d0, virtual false, abstract: false, final false
   inline void OnDestroy();
 
   constexpr float_t const& __cordl_internal_get__distanceToPlayer() const;
@@ -243,96 +243,96 @@ public:
 
   constexpr void __cordl_internal_set_noteDidStartJumpEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5d2897c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1059c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didInitEvent, addr 0x5d27e50, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didInitEvent, addr 0x5d0fa70, size 0xac, virtual false, abstract: false, final false
   inline void add_didInitEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_noteDidFinishJumpEvent, addr 0x5d235ec, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_noteDidFinishJumpEvent, addr 0x5d0b20c, size 0xac, virtual false, abstract: false, final false
   inline void add_noteDidFinishJumpEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_noteDidMoveInJumpPhaseEvent, addr 0x5d28054, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_noteDidMoveInJumpPhaseEvent, addr 0x5d0fc74, size 0xac, virtual false, abstract: false, final false
   inline void add_noteDidMoveInJumpPhaseEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_noteDidPassHalfJumpEvent, addr 0x5d1f08c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_noteDidPassHalfJumpEvent, addr 0x5d06cac, size 0xac, virtual false, abstract: false, final false
   inline void add_noteDidPassHalfJumpEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_noteDidPassJumpThreeQuartersEvent, addr 0x5d23744, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_noteDidPassJumpThreeQuartersEvent, addr 0x5d0b364, size 0xc0, virtual false, abstract: false, final false
   inline void add_noteDidPassJumpThreeQuartersEvent(::System::Action_1<::UnityW<::GlobalNamespace::NoteMovement>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_noteDidPassMissedMarkerEvent, addr 0x5d23804, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_noteDidPassMissedMarkerEvent, addr 0x5d0b424, size 0xac, virtual false, abstract: false, final false
   inline void add_noteDidPassMissedMarkerEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_noteDidStartJumpEvent, addr 0x5d23698, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_noteDidStartJumpEvent, addr 0x5d0b2b8, size 0xac, virtual false, abstract: false, final false
   inline void add_noteDidStartJumpEvent(::System::Action* value);
 
-  /// @brief Method get_beatPos, addr 0x5d234ac, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method get_beatPos, addr 0x5d0b0cc, size 0x40, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_beatPos();
 
-  /// @brief Method get_distanceToPlayer, addr 0x5d281dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_distanceToPlayer, addr 0x5d0fdfc, size 0x8, virtual false, abstract: false, final false
   inline float_t get_distanceToPlayer();
 
-  /// @brief Method get_inverseWorldRotation, addr 0x5d23440, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_inverseWorldRotation, addr 0x5d0b060, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion get_inverseWorldRotation();
 
-  /// @brief Method get_jumpMoveVec, addr 0x5d2358c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method get_jumpMoveVec, addr 0x5d0b1ac, size 0x40, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_jumpMoveVec();
 
-  /// @brief Method get_localPosition, addr 0x5d281c4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_localPosition, addr 0x5d0fde4, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_localPosition();
 
-  /// @brief Method get_moveEndPos, addr 0x5d2350c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_moveEndPos, addr 0x5d0b12c, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_moveEndPos();
 
-  /// @brief Method get_noteTime, addr 0x5d23480, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_noteTime, addr 0x5d0b0a0, size 0x18, virtual false, abstract: false, final false
   inline float_t get_noteTime();
 
-  /// @brief Method get_position, addr 0x5d281ac, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_position, addr 0x5d0fdcc, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_position();
 
-  /// @brief Method get_prevLocalPosition, addr 0x5d281d0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_prevLocalPosition, addr 0x5d0fdf0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_prevLocalPosition();
 
-  /// @brief Method get_prevPosition, addr 0x5d281b8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_prevPosition, addr 0x5d0fdd8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_prevPosition();
 
-  /// @brief Method get_worldRotation, addr 0x5d23424, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_worldRotation, addr 0x5d0b044, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion get_worldRotation();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didInitEvent, addr 0x5d27efc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didInitEvent, addr 0x5d0fb1c, size 0xac, virtual false, abstract: false, final false
   inline void remove_didInitEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_noteDidFinishJumpEvent, addr 0x5d238b0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_noteDidFinishJumpEvent, addr 0x5d0b4d0, size 0xac, virtual false, abstract: false, final false
   inline void remove_noteDidFinishJumpEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_noteDidMoveInJumpPhaseEvent, addr 0x5d28100, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_noteDidMoveInJumpPhaseEvent, addr 0x5d0fd20, size 0xac, virtual false, abstract: false, final false
   inline void remove_noteDidMoveInJumpPhaseEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_noteDidPassHalfJumpEvent, addr 0x5d27fa8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_noteDidPassHalfJumpEvent, addr 0x5d0fbc8, size 0xac, virtual false, abstract: false, final false
   inline void remove_noteDidPassHalfJumpEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_noteDidPassJumpThreeQuartersEvent, addr 0x5d23a08, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_noteDidPassJumpThreeQuartersEvent, addr 0x5d0b628, size 0xc0, virtual false, abstract: false, final false
   inline void remove_noteDidPassJumpThreeQuartersEvent(::System::Action_1<::UnityW<::GlobalNamespace::NoteMovement>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_noteDidPassMissedMarkerEvent, addr 0x5d23ac8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_noteDidPassMissedMarkerEvent, addr 0x5d0b6e8, size 0xac, virtual false, abstract: false, final false
   inline void remove_noteDidPassMissedMarkerEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_noteDidStartJumpEvent, addr 0x5d2395c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_noteDidStartJumpEvent, addr 0x5d0b57c, size 0xac, virtual false, abstract: false, final false
   inline void remove_noteDidStartJumpEvent(::System::Action* value);
 
 protected:

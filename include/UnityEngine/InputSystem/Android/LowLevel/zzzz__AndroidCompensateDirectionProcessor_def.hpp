@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Android/LowLevel/AndroidCompensateDirectionProcessor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/Processors/zzzz__CompensateDirectionProcessor_def.hpp"
@@ -29,10 +29,10 @@ public:
   // Declarations
   static inline ::UnityEngine::InputSystem::Android::LowLevel::AndroidCompensateDirectionProcessor* New_ctor();
 
-  /// @brief Method Process, addr 0x6a16ddc, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method Process, addr 0x69fe054, size 0x1c, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector3 Process(::UnityEngine::Vector3 vector, ::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method .ctor, addr 0x6a16df8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69fe070, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -50,7 +50,7 @@ public:
   AndroidCompensateDirectionProcessor(AndroidCompensateDirectionProcessor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10923 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10921 };
 
   /// @brief Field kAccelerationMultiplier offset 0xffffffff size 0x4
   static constexpr float_t kAccelerationMultiplier{ static_cast<float_t>(-0.10197162f) };

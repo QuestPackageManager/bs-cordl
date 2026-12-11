@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/Internal/BoundsIntPropertyBag.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__ContainerPropertyBag_1_def.hpp"
 #include "Unity/Properties/zzzz__Property_2_def.hpp"
 #include "UnityEngine/zzzz__BoundsInt_def.hpp"
 #include "UnityEngine/zzzz__Vector3Int_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BoundsIntPropertyBag)
 namespace Unity::Properties::Internal {
 class BoundsIntPropertyBag_PositionProperty;
@@ -49,21 +49,21 @@ public:
 
   __declspec(property(get = get_Name)) ::StringW Name;
 
-  /// @brief Method GetValue, addr 0x7050dc4, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x7038048, size 0xc, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector3Int GetValue(::by_ref<::UnityEngine::BoundsInt> container);
 
   static inline ::Unity::Properties::Internal::BoundsIntPropertyBag_PositionProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7050dd0, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x7038054, size 0xc, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::BoundsInt> container, ::UnityEngine::Vector3Int value);
 
-  /// @brief Method .ctor, addr 0x7050d00, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7037f84, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7050dbc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x7038040, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7050d78, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x7037ffc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -81,7 +81,7 @@ public:
   BoundsIntPropertyBag_PositionProperty(BoundsIntPropertyBag_PositionProperty const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20896 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20894 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -100,21 +100,21 @@ public:
 
   __declspec(property(get = get_Name)) ::StringW Name;
 
-  /// @brief Method GetValue, addr 0x7050e28, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70380ac, size 0xc, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector3Int GetValue(::by_ref<::UnityEngine::BoundsInt> container);
 
   static inline ::Unity::Properties::Internal::BoundsIntPropertyBag_SizeProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7050e34, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70380b8, size 0xc, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::BoundsInt> container, ::UnityEngine::Vector3Int value);
 
-  /// @brief Method .ctor, addr 0x7050d3c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7037fc0, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7050e20, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70380a4, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7050ddc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x7038060, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -132,7 +132,7 @@ public:
   BoundsIntPropertyBag_SizeProperty(BoundsIntPropertyBag_SizeProperty const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20897 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20895 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -153,7 +153,7 @@ public:
 
   static inline ::Unity::Properties::Internal::BoundsIntPropertyBag* New_ctor();
 
-  /// @brief Method .ctor, addr 0x704f430, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70366b4, size 0x150, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -171,7 +171,7 @@ public:
   BoundsIntPropertyBag(BoundsIntPropertyBag const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20898 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20896 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

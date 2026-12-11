@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlSerializationWriter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Serialization/zzzz__XmlSerializationGeneratedCode_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlSerializationWriter)
 namespace System::Collections {
@@ -113,7 +113,7 @@ public:
 
   constexpr void __cordl_internal_set_TypeNs(::StringW value);
 
-  /// @brief Method .ctor, addr 0x676f708, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6756980, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -131,7 +131,7 @@ public:
   XmlSerializationWriter_WriteCallbackInfo(XmlSerializationWriter_WriteCallbackInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11508 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11506 };
 
   /// @brief Field Type, offset: 0x10, size: 0x8, def value: None
   ::System::Type* ___Type;
@@ -194,150 +194,150 @@ public:
   /// @brief Field writer, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_writer, put = __cordl_internal_set_writer)) ::System::Xml::XmlWriter* writer;
 
-  /// @brief Method AddWriteCallback, addr 0x676c41c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method AddWriteCallback, addr 0x6753694, size 0xd8, virtual false, abstract: false, final false
   inline void AddWriteCallback(::System::Type* type, ::StringW typeName, ::StringW typeNs, ::System::Xml::Serialization::XmlSerializationWriteCallback* callback);
 
-  /// @brief Method AlreadyQueued, addr 0x676c980, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method AlreadyQueued, addr 0x6753bf8, size 0x34, virtual false, abstract: false, final false
   inline bool AlreadyQueued(::System::Object* ob);
 
-  /// @brief Method CheckReferenceQueue, addr 0x676de54, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method CheckReferenceQueue, addr 0x67550cc, size 0x80, virtual false, abstract: false, final false
   inline void CheckReferenceQueue();
 
-  /// @brief Method CreateUnknownAnyElementException, addr 0x676c4f4, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method CreateUnknownAnyElementException, addr 0x675376c, size 0xd8, virtual false, abstract: false, final false
   inline ::System::Exception* CreateUnknownAnyElementException(::StringW name, ::StringW ns);
 
-  /// @brief Method CreateUnknownTypeException, addr 0x676c5cc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method CreateUnknownTypeException, addr 0x6753844, size 0x24, virtual false, abstract: false, final false
   inline ::System::Exception* CreateUnknownTypeException(::System::Object* o);
 
-  /// @brief Method CreateUnknownTypeException, addr 0x676c5f0, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method CreateUnknownTypeException, addr 0x6753868, size 0xc8, virtual false, abstract: false, final false
   inline ::System::Exception* CreateUnknownTypeException(::System::Type* type);
 
-  /// @brief Method FromXmlQualifiedName, addr 0x676c6b8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method FromXmlQualifiedName, addr 0x6753930, size 0xb4, virtual false, abstract: false, final false
   inline ::StringW FromXmlQualifiedName(::System::Xml::XmlQualifiedName* xmlQualifiedName);
 
-  /// @brief Method GetId, addr 0x676c848, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method GetId, addr 0x6753ac0, size 0x138, virtual false, abstract: false, final false
   inline ::StringW GetId(::System::Object* o, bool addToReferencesList);
 
-  /// @brief Method GetNamespacePrefix, addr 0x676c9b4, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method GetNamespacePrefix, addr 0x6753c2c, size 0x140, virtual false, abstract: false, final false
   inline ::StringW GetNamespacePrefix(::StringW ns);
 
-  /// @brief Method GetQualifiedName, addr 0x676c76c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method GetQualifiedName, addr 0x67539e4, size 0xdc, virtual false, abstract: false, final false
   inline ::StringW GetQualifiedName(::StringW name, ::StringW ns);
 
   /// @brief Method InitCallbacks, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void InitCallbacks();
 
-  /// @brief Method Initialize, addr 0x676c2f4, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x675356c, size 0x120, virtual false, abstract: false, final false
   inline void Initialize(::System::Xml::XmlWriter* writer, ::System::Xml::Serialization::XmlSerializerNamespaces* nss);
 
-  /// @brief Method IsPrimitiveArray, addr 0x676ded4, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method IsPrimitiveArray, addr 0x675514c, size 0xb0, virtual false, abstract: false, final false
   inline bool IsPrimitiveArray(::System::Xml::Serialization::TypeData* td);
 
   static inline ::System::Xml::Serialization::XmlSerializationWriter* New_ctor();
 
-  /// @brief Method TopLevelElement, addr 0x676cb60, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method TopLevelElement, addr 0x6753dd8, size 0xc, virtual false, abstract: false, final false
   inline void TopLevelElement();
 
-  /// @brief Method WriteArray, addr 0x676e1e4, size 0x370, virtual false, abstract: false, final false
+  /// @brief Method WriteArray, addr 0x675545c, size 0x370, virtual false, abstract: false, final false
   inline void WriteArray(::System::Object* o, ::System::Xml::Serialization::TypeData* td);
 
-  /// @brief Method WriteAttribute, addr 0x676cb6c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method WriteAttribute, addr 0x6753de4, size 0x14, virtual false, abstract: false, final false
   inline void WriteAttribute(::StringW localName, ::StringW ns, ::StringW value);
 
-  /// @brief Method WriteAttribute, addr 0x676caf4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method WriteAttribute, addr 0x6753d6c, size 0x6c, virtual false, abstract: false, final false
   inline void WriteAttribute(::StringW prefix, ::StringW localName, ::StringW ns, ::StringW value);
 
-  /// @brief Method WriteElementEncoded, addr 0x676cc2c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method WriteElementEncoded, addr 0x6753ea4, size 0xf4, virtual false, abstract: false, final false
   inline void WriteElementEncoded(::System::Xml::XmlNode* node, ::StringW name, ::StringW ns, bool isNullable, bool any);
 
-  /// @brief Method WriteElementLiteral, addr 0x676ce2c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method WriteElementLiteral, addr 0x67540a4, size 0xf4, virtual false, abstract: false, final false
   inline void WriteElementLiteral(::System::Xml::XmlNode* node, ::StringW name, ::StringW ns, bool isNullable, bool any);
 
-  /// @brief Method WriteElementQualifiedName, addr 0x676d028, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method WriteElementQualifiedName, addr 0x67542a0, size 0x8, virtual false, abstract: false, final false
   inline void WriteElementQualifiedName(::StringW localName, ::StringW ns, ::System::Xml::XmlQualifiedName* value);
 
-  /// @brief Method WriteElementQualifiedName, addr 0x676d030, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method WriteElementQualifiedName, addr 0x67542a8, size 0x124, virtual false, abstract: false, final false
   inline void WriteElementQualifiedName(::StringW localName, ::StringW ns, ::System::Xml::XmlQualifiedName* value, ::System::Xml::XmlQualifiedName* xsiType);
 
-  /// @brief Method WriteElementString, addr 0x676d234, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method WriteElementString, addr 0x67544ac, size 0x8, virtual false, abstract: false, final false
   inline void WriteElementString(::StringW localName, ::StringW ns, ::StringW value);
 
-  /// @brief Method WriteElementString, addr 0x676d23c, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method WriteElementString, addr 0x67544b4, size 0x158, virtual false, abstract: false, final false
   inline void WriteElementString(::StringW localName, ::StringW ns, ::StringW value, ::System::Xml::XmlQualifiedName* xsiType);
 
-  /// @brief Method WriteEndElement, addr 0x676d218, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method WriteEndElement, addr 0x6754490, size 0x1c, virtual false, abstract: false, final false
   inline void WriteEndElement();
 
-  /// @brief Method WriteEndElement, addr 0x676d394, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method WriteEndElement, addr 0x675460c, size 0x40, virtual false, abstract: false, final false
   inline void WriteEndElement(::System::Object* o);
 
-  /// @brief Method WriteNamespaceDeclarations, addr 0x676d3d4, size 0x3f0, virtual false, abstract: false, final false
+  /// @brief Method WriteNamespaceDeclarations, addr 0x675464c, size 0x3f0, virtual false, abstract: false, final false
   inline void WriteNamespaceDeclarations(::System::Xml::Serialization::XmlSerializerNamespaces* xmlns);
 
-  /// @brief Method WriteNullTagEncoded, addr 0x676cd20, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method WriteNullTagEncoded, addr 0x6753f98, size 0x10c, virtual false, abstract: false, final false
   inline void WriteNullTagEncoded(::StringW name, ::StringW ns);
 
-  /// @brief Method WriteNullTagLiteral, addr 0x676cf20, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method WriteNullTagLiteral, addr 0x6754198, size 0x108, virtual false, abstract: false, final false
   inline void WriteNullTagLiteral(::StringW name, ::StringW ns);
 
-  /// @brief Method WriteNullableQualifiedNameEncoded, addr 0x676d7c4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method WriteNullableQualifiedNameEncoded, addr 0x6754a3c, size 0xbc, virtual false, abstract: false, final false
   inline void WriteNullableQualifiedNameEncoded(::StringW name, ::StringW ns, ::System::Xml::XmlQualifiedName* value, ::System::Xml::XmlQualifiedName* xsiType);
 
-  /// @brief Method WriteNullableQualifiedNameLiteral, addr 0x676d880, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method WriteNullableQualifiedNameLiteral, addr 0x6754af8, size 0xb8, virtual false, abstract: false, final false
   inline void WriteNullableQualifiedNameLiteral(::StringW name, ::StringW ns, ::System::Xml::XmlQualifiedName* value);
 
-  /// @brief Method WriteNullableStringEncoded, addr 0x676d938, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method WriteNullableStringEncoded, addr 0x6754bb0, size 0xc, virtual false, abstract: false, final false
   inline void WriteNullableStringEncoded(::StringW name, ::StringW ns, ::StringW value, ::System::Xml::XmlQualifiedName* xsiType);
 
-  /// @brief Method WriteNullableStringLiteral, addr 0x676d944, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method WriteNullableStringLiteral, addr 0x6754bbc, size 0x10, virtual false, abstract: false, final false
   inline void WriteNullableStringLiteral(::StringW name, ::StringW ns, ::StringW value);
 
-  /// @brief Method WritePotentiallyReferencingElement, addr 0x676d954, size 0x4f0, virtual false, abstract: false, final false
+  /// @brief Method WritePotentiallyReferencingElement, addr 0x6754bcc, size 0x4f0, virtual false, abstract: false, final false
   inline void WritePotentiallyReferencingElement(::StringW n, ::StringW ns, ::System::Object* o, ::System::Type* ambientType, bool suppressReference, bool isNullable);
 
-  /// @brief Method WriteReferencedElements, addr 0x676df84, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method WriteReferencedElements, addr 0x67551fc, size 0x260, virtual false, abstract: false, final false
   inline void WriteReferencedElements();
 
-  /// @brief Method WriteReferencingElement, addr 0x676e554, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method WriteReferencingElement, addr 0x67557cc, size 0x1b0, virtual false, abstract: false, final false
   inline void WriteReferencingElement(::StringW n, ::StringW ns, ::System::Object* o, bool isNullable);
 
-  /// @brief Method WriteSerializable, addr 0x676e704, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method WriteSerializable, addr 0x675597c, size 0x8, virtual false, abstract: false, final false
   inline void WriteSerializable(::System::Xml::Serialization::IXmlSerializable* serializable, ::StringW name, ::StringW ns, bool isNullable);
 
-  /// @brief Method WriteSerializable, addr 0x676e70c, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method WriteSerializable, addr 0x6755984, size 0x1d0, virtual false, abstract: false, final false
   inline void WriteSerializable(::System::Xml::Serialization::IXmlSerializable* serializable, ::StringW name, ::StringW ns, bool isNullable, bool wrapped);
 
-  /// @brief Method WriteStartDocument, addr 0x676e8dc, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method WriteStartDocument, addr 0x6755b54, size 0x48, virtual false, abstract: false, final false
   inline void WriteStartDocument();
 
-  /// @brief Method WriteStartElement, addr 0x676d154, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method WriteStartElement, addr 0x67543cc, size 0x10, virtual false, abstract: false, final false
   inline void WriteStartElement(::StringW name, ::StringW ns);
 
-  /// @brief Method WriteStartElement, addr 0x676e92c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method WriteStartElement, addr 0x6755ba4, size 0xc, virtual false, abstract: false, final false
   inline void WriteStartElement(::StringW name, ::StringW ns, ::System::Object* o);
 
-  /// @brief Method WriteStartElement, addr 0x676e924, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method WriteStartElement, addr 0x6755b9c, size 0x8, virtual false, abstract: false, final false
   inline void WriteStartElement(::StringW name, ::StringW ns, ::System::Object* o, bool writePrefixed);
 
-  /// @brief Method WriteStartElement, addr 0x676e938, size 0x858, virtual false, abstract: false, final false
+  /// @brief Method WriteStartElement, addr 0x6755bb0, size 0x858, virtual false, abstract: false, final false
   inline void WriteStartElement(::StringW name, ::StringW ns, ::System::Object* o, bool writePrefixed, ::System::Collections::ICollection* namespaces);
 
-  /// @brief Method WriteStartElement, addr 0x676de44, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method WriteStartElement, addr 0x67550bc, size 0x10, virtual false, abstract: false, final false
   inline void WriteStartElement(::StringW name, ::StringW ns, bool writePrefixed);
 
-  /// @brief Method WriteTypedPrimitive, addr 0x676f190, size 0x2cc, virtual false, abstract: false, final false
+  /// @brief Method WriteTypedPrimitive, addr 0x6756408, size 0x2cc, virtual false, abstract: false, final false
   inline void WriteTypedPrimitive(::StringW name, ::StringW ns, ::System::Object* o, bool xsiType);
 
-  /// @brief Method WriteValue, addr 0x676f45c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method WriteValue, addr 0x67566d4, size 0x28, virtual false, abstract: false, final false
   inline void WriteValue(::StringW value);
 
-  /// @brief Method WriteXmlAttribute, addr 0x676f484, size 0x284, virtual false, abstract: false, final false
+  /// @brief Method WriteXmlAttribute, addr 0x67566fc, size 0x284, virtual false, abstract: false, final false
   inline void WriteXmlAttribute(::System::Xml::XmlNode* node, ::System::Object* container);
 
-  /// @brief Method WriteXmlNode, addr 0x676cb80, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method WriteXmlNode, addr 0x6753df8, size 0xac, virtual false, abstract: false, final false
   inline void WriteXmlNode(::System::Xml::XmlNode* node);
 
-  /// @brief Method WriteXsiType, addr 0x676d164, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method WriteXsiType, addr 0x67543dc, size 0xb4, virtual false, abstract: false, final false
   inline void WriteXsiType(::StringW name, ::StringW ns);
 
   constexpr ::System::Collections::Hashtable* const& __cordl_internal_get_callbacks() const;
@@ -388,10 +388,10 @@ public:
 
   constexpr void __cordl_internal_set_writer(::System::Xml::XmlWriter* value);
 
-  /// @brief Method .ctor, addr 0x676c290, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6753508, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Writer, addr 0x676c414, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Writer, addr 0x675368c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlWriter* get_Writer();
 
 protected:
@@ -409,7 +409,7 @@ public:
   XmlSerializationWriter(XmlSerializationWriter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11509 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11507 };
 
   /// @brief Field idGenerator, offset: 0x10, size: 0x8, def value: None
   ::System::Runtime::Serialization::ObjectIDGenerator* ___idGenerator;

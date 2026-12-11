@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/Deeplink.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Deeplink)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -41,7 +41,7 @@ public:
   /// @brief Field PackID, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_PackID, put = __cordl_internal_set_PackID)) ::StringW PackID;
 
-  /// @brief Method FromJson, addr 0x39b9cfc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method FromJson, addr 0x39a4514, size 0x4c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::Deeplink* FromJson(::StringW jsonDeeplink);
 
   static inline ::GlobalNamespace::Deeplink* New_ctor();
@@ -88,7 +88,7 @@ public:
 
   constexpr void __cordl_internal_set_PackID(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39b9d48, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a4560, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -106,7 +106,7 @@ public:
   Deeplink(Deeplink const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14274 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14272 };
 
   /// @brief Field Destination, offset: 0x10, size: 0x8, def value: None
   ::StringW ___Destination;

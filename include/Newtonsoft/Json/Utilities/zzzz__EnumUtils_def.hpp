@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/EnumUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EnumUtils)
 namespace Newtonsoft::Json::Serialization {
@@ -84,10 +84,10 @@ public:
   static inline ::Newtonsoft::Json::Utilities::EnumUtils___c* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <InitializeValuesAndNames>b__3_0, addr 0x617e2c4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <InitializeValuesAndNames>b__3_0, addr 0x6165530, size 0x14, virtual false, abstract: false, final false
   inline ::StringW _InitializeValuesAndNames_b__3_0(::System::Runtime::Serialization::EnumMemberAttribute* a);
 
-  /// @brief Method .ctor, addr 0x617e2c0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x616552c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Newtonsoft::Json::Utilities::EnumUtils___c* getStaticF___9();
@@ -113,7 +113,7 @@ public:
   EnumUtils___c(EnumUtils___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13662 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13660 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -168,7 +168,7 @@ public:
   EnumUtils___c__4_1(EnumUtils___c__4_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13663 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13661 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -194,10 +194,10 @@ public:
   /// @brief Field _camelCaseNamingStrategy, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF__camelCaseNamingStrategy, put = setStaticF__camelCaseNamingStrategy)) ::Newtonsoft::Json::Serialization::CamelCaseNamingStrategy* _camelCaseNamingStrategy;
 
-  /// @brief Method FindIndexByName, addr 0x617df88, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method FindIndexByName, addr 0x61651f4, size 0xe8, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<int32_t> FindIndexByName(::ArrayW<::StringW> enumNames, ::StringW value, int32_t valueIndex, int32_t valueSubstringLength, ::System::StringComparison comparison);
 
-  /// @brief Method GetEnumValuesAndNames, addr 0x617d748, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetEnumValuesAndNames, addr 0x61649b4, size 0xa0, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Utilities::EnumInfo* GetEnumValuesAndNames(::System::Type* enumType);
 
   /// [NullableContext(0)]
@@ -206,27 +206,27 @@ public:
     requires(::cordl_internals::value_type_constraint<T> && ::cordl_internals::default_constructor_constraint<T>)
   static inline ::System::Collections::Generic::IList_1<T>* GetFlagsValues(T value);
 
-  /// @brief Method InitializeValuesAndNames, addr 0x617cc34, size 0x4dc, virtual false, abstract: false, final false
+  /// @brief Method InitializeValuesAndNames, addr 0x6163ea0, size 0x4dc, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Utilities::EnumInfo*
   InitializeValuesAndNames(/* [Nullable(new[] { 0, 1, 2 })] */ ::Newtonsoft::Json::Utilities::StructMultiKey_2<::System::Type*, ::Newtonsoft::Json::Serialization::NamingStrategy*> key);
 
-  /// @brief Method InternalFlagsFormat, addr 0x617d59c, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method InternalFlagsFormat, addr 0x6164808, size 0x1ac, virtual false, abstract: false, final false
   static inline ::StringW InternalFlagsFormat(::Newtonsoft::Json::Utilities::EnumInfo* entry, uint64_t result);
 
-  /// @brief Method MatchName, addr 0x617e070, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method MatchName, addr 0x61652dc, size 0xf0, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<int32_t> MatchName(::StringW value, ::ArrayW<::StringW> enumNames, ::ArrayW<::StringW> resolvedNames, int32_t valueIndex, int32_t valueSubstringLength,
                                                         ::System::StringComparison comparison);
 
-  /// @brief Method ParseEnum, addr 0x617d7e8, size 0x7a0, virtual false, abstract: false, final false
+  /// @brief Method ParseEnum, addr 0x6164a54, size 0x7a0, virtual false, abstract: false, final false
   static inline ::System::Object* ParseEnum(::System::Type* enumType, /* [Nullable(2)] */ ::Newtonsoft::Json::Serialization::NamingStrategy* namingStrategy, ::StringW value, bool disallowNumber);
 
-  /// @brief Method ToUInt64, addr 0x617d110, size 0x280, virtual false, abstract: false, final false
+  /// @brief Method ToUInt64, addr 0x616437c, size 0x280, virtual false, abstract: false, final false
   static inline uint64_t ToUInt64(::System::Object* value);
 
-  /// @brief Method TryToString, addr 0x617d390, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method TryToString, addr 0x61645fc, size 0xa4, virtual false, abstract: false, final false
   static inline bool TryToString(::System::Type* enumType, ::System::Object* value, bool camelCase, /* [Nullable(2)] [NotNullWhen(true)] */ ::by_ref<::StringW> name);
 
-  /// @brief Method TryToString, addr 0x617d434, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method TryToString, addr 0x61646a0, size 0x168, virtual false, abstract: false, final false
   static inline bool TryToString(::System::Type* enumType, ::System::Object* value, /* [Nullable(2)] */ ::Newtonsoft::Json::Serialization::NamingStrategy* namingStrategy,
                                  /* [Nullable(2)] [NotNullWhen(true)] */ ::by_ref<::StringW> name);
 
@@ -263,7 +263,7 @@ public:
   static constexpr ::ConstString EnumSeparatorString{ u", " };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13664 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13662 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

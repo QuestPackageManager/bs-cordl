@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Resources/MissingSatelliteAssemblyException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MissingSatelliteAssemblyException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -41,13 +41,13 @@ public:
 
   constexpr void __cordl_internal_set__cultureName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5fc7b18, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5faed84, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fc7bac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5faee18, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x5fc7b78, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5faede4, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::StringW cultureName);
 
 protected:

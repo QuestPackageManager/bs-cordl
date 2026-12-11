@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BombExecutionRating.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapObjectExecutionRating_def.hpp"
@@ -62,7 +62,7 @@ public:
   static ::GlobalNamespace::BombExecutionRating_Rating const OK;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14265 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14263 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -100,11 +100,11 @@ public:
 
   constexpr void __cordl_internal_set__rating_k__BackingField(::GlobalNamespace::BombExecutionRating_Rating value);
 
-  /// @brief Method .ctor, addr 0x39b9624, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a3e3c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t time, ::GlobalNamespace::BombExecutionRating_Rating rating);
 
   /// [CompilerGenerated]
-  /// @brief Method get_rating, addr 0x39b961c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rating, addr 0x39a3e34, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BombExecutionRating_Rating get_rating();
 
 protected:
@@ -122,7 +122,7 @@ public:
   BombExecutionRating(BombExecutionRating const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14266 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14264 };
 
   /// [CompilerGenerated]
   /// @brief Field <rating>k__BackingField, offset: 0x14, size: 0x4, def value: None

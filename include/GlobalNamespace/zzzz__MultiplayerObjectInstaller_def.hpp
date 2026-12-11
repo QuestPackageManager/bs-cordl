@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerObjectInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__MonoInstaller_def.hpp"
@@ -41,7 +41,7 @@ public:
                       put = __cordl_internal_set__multiplayerResultsPyramidViewAvatarPrefab)) ::UnityW<::GlobalNamespace::MultiplayerResultsPyramidViewAvatar>
       _multiplayerResultsPyramidViewAvatarPrefab;
 
-  /// @brief Method InstallBindings, addr 0x5e3806c, size 0x168, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x5e1f1dc, size 0x168, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::MultiplayerObjectInstaller* New_ctor();
@@ -64,7 +64,7 @@ public:
 
   constexpr void __cordl_internal_set__multiplayerResultsPyramidViewAvatarPrefab(::UnityW<::GlobalNamespace::MultiplayerResultsPyramidViewAvatar> value);
 
-  /// @brief Method .ctor, addr 0x5e381d4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e1f344, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/CreationContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(CreationContext)
@@ -65,7 +65,7 @@ namespace UnityEngine::UIElements {
 struct CORDL_TYPE CreationContext_AttributeOverrideRange {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x7190b2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7177db0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::VisualTreeAsset* sourceAsset, ::System::Collections::Generic::List_1<::UnityEngine::UIElements::TemplateAsset_AttributeOverride>* attributeOverrides);
 
   // Ctor Parameters []
@@ -183,22 +183,22 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::UIElements::CreationContext>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::UIElements::CreationContext>*();
 
-  /// @brief Method Equals, addr 0x7190770, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x71779f4, size 0xc8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7190838, size 0x168, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x7177abc, size 0x168, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::CreationContext other);
 
-  /// @brief Method GetHashCode, addr 0x71909a0, size 0x138, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x7177c24, size 0x138, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method .ctor, addr 0x7190654, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71778d8, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::Dictionary_2<::StringW, ::UnityEngine::UIElements::VisualElement*>* slotInsertionPoints,
                     ::System::Collections::Generic::List_1<::UnityEngine::UIElements::CreationContext_AttributeOverrideRange>* attributeOverrides);
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method .ctor, addr 0x718aff4, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7172278, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::Dictionary_2<::StringW, ::UnityEngine::UIElements::VisualElement*>* slotInsertionPoints,
                     ::System::Collections::Generic::List_1<::UnityEngine::UIElements::CreationContext_AttributeOverrideRange>* attributeOverrides,
                     ::System::Collections::Generic::List_1<::UnityEngine::UIElements::CreationContext_SerializedDataOverrideRange>* serializedDataOverrides,
@@ -206,63 +206,63 @@ public:
                     ::System::Collections::Generic::List_1<::StringW>* namesPath, ::UnityEngine::UIElements::TemplateAsset* ta);
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method .ctor, addr 0x71906cc, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7177950, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::Dictionary_2<::StringW, ::UnityEngine::UIElements::VisualElement*>* slotInsertionPoints,
                     ::System::Collections::Generic::List_1<::UnityEngine::UIElements::CreationContext_AttributeOverrideRange>* attributeOverrides, ::UnityEngine::UIElements::VisualTreeAsset* vta,
                     ::UnityEngine::UIElements::VisualElement* target);
 
-  /// @brief Method .ctor, addr 0x71905d0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7177854, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::Dictionary_2<::StringW, ::UnityEngine::UIElements::VisualElement*>* slotInsertionPoints, ::UnityEngine::UIElements::VisualTreeAsset* vta,
                     ::UnityEngine::UIElements::VisualElement* target);
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method .ctor, addr 0x718ad50, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7171fd4, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::VisualTreeAsset* vta);
 
   static inline ::UnityEngine::UIElements::CreationContext getStaticF_Default();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_attributeOverrides, addr 0x71904dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_attributeOverrides, addr 0x7177760, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::UIElements::CreationContext_AttributeOverrideRange>* get_attributeOverrides();
 
-  /// @brief Method get_hasOverrides, addr 0x719050c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method get_hasOverrides, addr 0x7177790, size 0xc4, virtual false, abstract: false, final false
   inline bool get_hasOverrides();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_namesPath, addr 0x71904fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_namesPath, addr 0x7177780, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::StringW>* get_namesPath();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_serializedDataOverrides, addr 0x71904ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_serializedDataOverrides, addr 0x7177770, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::UIElements::CreationContext_SerializedDataOverrideRange>* get_serializedDataOverrides();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_slotInsertionPoints, addr 0x71904cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_slotInsertionPoints, addr 0x7177750, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::StringW, ::UnityEngine::UIElements::VisualElement*>* get_slotInsertionPoints();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_target, addr 0x719048c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_target, addr 0x7177710, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_target();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_templateAsset, addr 0x71904ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_templateAsset, addr 0x7177730, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::TemplateAsset* get_templateAsset();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method get_veaIdsPath, addr 0x719049c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_veaIdsPath, addr 0x7177720, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<int32_t>* get_veaIdsPath();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_visualTreeAsset, addr 0x71904bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_visualTreeAsset, addr 0x7177740, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UIElements::VisualTreeAsset> get_visualTreeAsset();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::CreationContext>"
@@ -271,35 +271,35 @@ public:
   static inline void setStaticF_Default(::UnityEngine::UIElements::CreationContext value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_attributeOverrides, addr 0x71904e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_attributeOverrides, addr 0x7177768, size 0x8, virtual false, abstract: false, final false
   inline void set_attributeOverrides(::System::Collections::Generic::List_1<::UnityEngine::UIElements::CreationContext_AttributeOverrideRange>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_namesPath, addr 0x7190504, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_namesPath, addr 0x7177788, size 0x8, virtual false, abstract: false, final false
   inline void set_namesPath(::System::Collections::Generic::List_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_serializedDataOverrides, addr 0x71904f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_serializedDataOverrides, addr 0x7177778, size 0x8, virtual false, abstract: false, final false
   inline void set_serializedDataOverrides(::System::Collections::Generic::List_1<::UnityEngine::UIElements::CreationContext_SerializedDataOverrideRange>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_slotInsertionPoints, addr 0x71904d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_slotInsertionPoints, addr 0x7177758, size 0x8, virtual false, abstract: false, final false
   inline void set_slotInsertionPoints(::System::Collections::Generic::Dictionary_2<::StringW, ::UnityEngine::UIElements::VisualElement*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_target, addr 0x7190494, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_target, addr 0x7177718, size 0x8, virtual false, abstract: false, final false
   inline void set_target(::UnityEngine::UIElements::VisualElement* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_templateAsset, addr 0x71904b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_templateAsset, addr 0x7177738, size 0x8, virtual false, abstract: false, final false
   inline void set_templateAsset(::UnityEngine::UIElements::TemplateAsset* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_veaIdsPath, addr 0x71904a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_veaIdsPath, addr 0x7177728, size 0x8, virtual false, abstract: false, final false
   inline void set_veaIdsPath(::System::Collections::Generic::List_1<int32_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_visualTreeAsset, addr 0x71904c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_visualTreeAsset, addr 0x7177748, size 0x8, virtual false, abstract: false, final false
   inline void set_visualTreeAsset(::UnityEngine::UIElements::VisualTreeAsset* value);
 
   // Ctor Parameters []

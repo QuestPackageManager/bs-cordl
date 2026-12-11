@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/BezierCurves/BaseBezierCurve.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -28,7 +28,7 @@ public:
   // Declarations
   __declspec(property(get = get_isReady)) bool isReady;
 
-  /// @brief Method Evaluate, addr 0x35db504, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Evaluate, addr 0x35c5d1c, size 0x3c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 Evaluate(float_t current);
 
   /// @brief Method GetBezierCurveData, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -39,7 +39,7 @@ public:
   /// @brief Method SetBezierCurveData, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void SetBezierCurveData(::BGLib::UnityExtension::BezierCurves::CurveData data);
 
-  /// @brief Method .ctor, addr 0x35db610, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c5e28, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_isReady, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -60,7 +60,7 @@ public:
   BaseBezierCurve(BaseBezierCurve const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21460 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21458 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

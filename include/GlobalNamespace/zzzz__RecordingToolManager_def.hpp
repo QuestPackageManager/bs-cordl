@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RecordingToolManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RecordingToolManager)
 namespace GlobalNamespace {
@@ -85,15 +85,15 @@ public:
                                                                   ::GlobalNamespace::MenuTransitionsHelper* menuTransitionsHelper, ::GlobalNamespace::EnvironmentsListModel* environmentsListModel,
                                                                   ::GlobalNamespace::PlayerDataModel* playerDataModel);
 
-  /// @brief Method Run, addr 0x5d51d18, size 0x318, virtual false, abstract: false, final false
+  /// @brief Method Run, addr 0x5d395d8, size 0x318, virtual false, abstract: false, final false
   inline void Run();
 
-  /// @brief Method SetupNextSettings, addr 0x5d52030, size 0x360, virtual false, abstract: false, final false
+  /// @brief Method SetupNextSettings, addr 0x5d398f0, size 0x360, virtual false, abstract: false, final false
   inline ::GlobalNamespace::RecordingSettings* SetupNextSettings();
 
   /// [NullableContext(1)]
   /// [CompilerGenerated]
-  /// @brief Method <Run>b__14_0, addr 0x5d52390, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <Run>b__14_0, addr 0x5d39c50, size 0x4, virtual false, abstract: false, final false
   inline void _Run_b__14_0(::GlobalNamespace::StandardLevelScenesTransitionSetupData* StandardLevelScenesTransitionSetupData, ::GlobalNamespace::LevelCompletionResults* LevelCompletionResults);
 
   constexpr ::GlobalNamespace::RecordingToolConfigurationProcessor* const& __cordl_internal_get__configurationProcessor() const;
@@ -156,11 +156,11 @@ public:
 
   constexpr void __cordl_internal_set_recordingToolSettings(::GlobalNamespace::RecordingToolSettings* value);
 
-  /// @brief Method .ctor, addr 0x5d51cfc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d395bc, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::RecordingToolConfigurationProcessor* processor, ::Zenject::DiContainer* diContainer, ::GlobalNamespace::MenuTransitionsHelper* menuTransitionsHelper,
                     ::GlobalNamespace::EnvironmentsListModel* environmentsListModel, ::GlobalNamespace::PlayerDataModel* playerDataModel);
 
-  /// @brief Method get_showRecordingToolScene, addr 0x5d51ce8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_showRecordingToolScene, addr 0x5d395a8, size 0x14, virtual false, abstract: false, final false
   inline bool get_showRecordingToolScene();
 
 protected:

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SteamLevelProductCollectionModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ProductDisplayMode_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SteamLevelProductCollectionModel)
 namespace GlobalNamespace {
@@ -96,7 +96,7 @@ public:
 
   constexpr void __cordl_internal_set_noEnvironmentKeywordsDepotId(uint32_t value);
 
-  /// @brief Method .ctor, addr 0x39fd038, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e7850, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -114,7 +114,7 @@ public:
   SteamLevelProductCollectionModel_LevelDepotData(SteamLevelProductCollectionModel_LevelDepotData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14627 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14625 };
 
   /// @brief Field checkDepots, offset: 0x10, size: 0x1, def value: None
   bool ___checkDepots;
@@ -188,19 +188,19 @@ public:
 
   constexpr void __cordl_internal_set__levelId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39fd05c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e7874, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW levelId, uint32_t appId);
 
-  /// @brief Method get_appId, addr 0x39fd03c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_appId, addr 0x39e7854, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_appId();
 
-  /// @brief Method get_displayMode, addr 0x39fd054, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_displayMode, addr 0x39e786c, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::ProductDisplayMode get_displayMode();
 
-  /// @brief Method get_levelDepotData, addr 0x39fd04c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_levelDepotData, addr 0x39e7864, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::SteamLevelProductCollectionModel_LevelDepotData* get_levelDepotData();
 
-  /// @brief Method get_levelId, addr 0x39fd044, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_levelId, addr 0x39e785c, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_levelId();
 
   /// @brief Convert to "::GlobalNamespace::ILevelProductData"
@@ -221,7 +221,7 @@ public:
   SteamLevelProductCollectionModel_LevelProductData(SteamLevelProductCollectionModel_LevelProductData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14628 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14626 };
 
   /// [SerializeField]
   /// @brief Field _levelId, offset: 0x10, size: 0x8, def value: None
@@ -311,19 +311,19 @@ public:
 
   constexpr void __cordl_internal_set__levelProductsData(::ArrayW<::GlobalNamespace::SteamLevelProductCollectionModel_LevelProductData*> value);
 
-  /// @brief Method .ctor, addr 0x39fd088, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e78a0, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::StringW levelPackId, uint32_t bundleId, ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::SteamLevelProductCollectionModel_LevelProductData*>* levelProducts);
 
-  /// @brief Method get_bundleId, addr 0x39fd068, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bundleId, addr 0x39e7880, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_bundleId();
 
-  /// @brief Method get_displayMode, addr 0x39fd078, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_displayMode, addr 0x39e7890, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::ProductDisplayMode get_displayMode();
 
-  /// @brief Method get_levelPackId, addr 0x39fd070, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_levelPackId, addr 0x39e7888, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_levelPackId();
 
-  /// @brief Method get_levelProductsData, addr 0x39fd080, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_levelProductsData, addr 0x39e7898, size 0x8, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::SteamLevelProductCollectionModel_LevelProductData*>* get_levelProductsData();
 
   /// @brief Convert to "::GlobalNamespace::ILevelPackProductData_1<::GlobalNamespace::SteamLevelProductCollectionModel_LevelProductData*>"
@@ -345,7 +345,7 @@ public:
   SteamLevelProductCollectionModel_LevelPackProductData(SteamLevelProductCollectionModel_LevelPackProductData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14629 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14627 };
 
   /// [SerializeField]
   /// @brief Field _levelPackId, offset: 0x10, size: 0x8, def value: None
@@ -430,19 +430,19 @@ public:
 
   constexpr void __cordl_internal_set__validUntilDate(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39fd120, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e7938, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_redirectedBundleId, addr 0x39fd110, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_redirectedBundleId, addr 0x39e7928, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_redirectedBundleId();
 
-  /// @brief Method get_shouldOwnLevelPackId, addr 0x39fd108, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_shouldOwnLevelPackId, addr 0x39e7920, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_shouldOwnLevelPackId();
 
-  /// @brief Method get_targetLevelPackId, addr 0x39fd100, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_targetLevelPackId, addr 0x39e7918, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_targetLevelPackId();
 
-  /// @brief Method get_validUntilDate, addr 0x39fd118, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_validUntilDate, addr 0x39e7930, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_validUntilDate();
 
 protected:
@@ -460,7 +460,7 @@ public:
   SteamLevelProductCollectionModel_LevelPackRedirectionData(SteamLevelProductCollectionModel_LevelPackRedirectionData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14630 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14628 };
 
   /// [SerializeField]
   /// @brief Field _targetLevelPackId, offset: 0x10, size: 0x8, def value: None
@@ -528,13 +528,13 @@ public:
 
   __declspec(property(get = get_levelProductsData)) ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::SteamLevelProductCollectionModel_LevelProductData*>* levelProductsData;
 
-  /// @brief Method GetLevelPackProductData, addr 0x39fcf80, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetLevelPackProductData, addr 0x39e7798, size 0x5c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::SteamLevelProductCollectionModel_LevelPackProductData* GetLevelPackProductData(::StringW levelPackId);
 
-  /// @brief Method GetLevelPackRedirectionData, addr 0x39fcfdc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetLevelPackRedirectionData, addr 0x39e77f4, size 0x5c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::SteamLevelProductCollectionModel_LevelPackRedirectionData* GetLevelPackRedirectionData(::StringW levelPackId);
 
-  /// @brief Method GetLevelProductData, addr 0x39fcf24, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetLevelProductData, addr 0x39e773c, size 0x5c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::SteamLevelProductCollectionModel_LevelProductData* GetLevelProductData(::StringW levelId);
 
   static inline ::GlobalNamespace::SteamLevelProductCollectionModel* New_ctor(::System::Collections::Generic::IEnumerable_1<::UnityW<::GlobalNamespace::SteamLevelProductPacksSO>>* levelProductsSOs);
@@ -567,13 +567,13 @@ public:
 
   constexpr void __cordl_internal_set__maxPossibleInstalledDepots(int32_t value);
 
-  /// @brief Method .ctor, addr 0x39fc5d0, size 0x900, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e6de8, size 0x900, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::IEnumerable_1<::UnityW<::GlobalNamespace::SteamLevelProductPacksSO>>* levelProductsSOs);
 
-  /// @brief Method get_levelProductDataCount, addr 0x39fc5c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_levelProductDataCount, addr 0x39e6de0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_levelProductDataCount();
 
-  /// @brief Method get_levelProductsData, addr 0x39fced0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_levelProductsData, addr 0x39e76e8, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::SteamLevelProductCollectionModel_LevelProductData*>* get_levelProductsData();
 
 protected:
@@ -591,7 +591,7 @@ public:
   SteamLevelProductCollectionModel(SteamLevelProductCollectionModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14631 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14629 };
 
   /// @brief Field _levelIdToProductData, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::Dictionary_2<::StringW, ::GlobalNamespace::SteamLevelProductCollectionModel_LevelProductData*>* ____levelIdToProductData;

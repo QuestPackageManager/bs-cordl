@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightPairRotationEventEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BasicBeatmapEventType_def.hpp"
@@ -110,7 +110,7 @@ public:
 
   constexpr void __cordl_internal_set_transform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x5df4c68, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ddbdd8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -240,21 +240,21 @@ public:
   /// @brief Field _zPositionAngleOffsetScale, offset 0x3c, size 0x4
   __declspec(property(get = __cordl_internal_get__zPositionAngleOffsetScale, put = __cordl_internal_set__zPositionAngleOffsetScale)) float_t _zPositionAngleOffsetScale;
 
-  /// @brief Method HandleBeatmapEvent, addr 0x5df45fc, size 0x3cc, virtual false, abstract: false, final false
+  /// @brief Method HandleBeatmapEvent, addr 0x5ddb76c, size 0x3cc, virtual false, abstract: false, final false
   inline void HandleBeatmapEvent(::GlobalNamespace::BasicBeatmapEventData* basicBeatmapEventData);
 
   static inline ::GlobalNamespace::LightPairRotationEventEffect* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5df45e0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5ddb750, size 0x1c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5df3f6c, size 0x3c8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5ddb0dc, size 0x3c8, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5df4334, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5ddb4a4, size 0x2ac, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateRotationData, addr 0x5df49c8, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method UpdateRotationData, addr 0x5ddbb38, size 0x224, virtual false, abstract: false, final false
   inline void UpdateRotationData(int32_t beatmapEventDataValue, ::GlobalNamespace::LightPairRotationEventEffect_RotationData* rotationData, float_t startRotationOffset, float_t direction);
 
   constexpr ::GlobalNamespace::IAudioTimeSource* const& __cordl_internal_get__audioTimeSource() const;
@@ -377,7 +377,7 @@ public:
 
   constexpr void __cordl_internal_set__zPositionAngleOffsetScale(float_t value);
 
-  /// @brief Method .ctor, addr 0x5df4bec, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ddbd5c, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

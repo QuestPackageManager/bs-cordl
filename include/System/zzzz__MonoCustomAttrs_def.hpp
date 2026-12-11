@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/MonoCustomAttrs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MonoCustomAttrs)
 namespace System::Collections::Generic {
@@ -92,13 +92,13 @@ public:
 
   constexpr void __cordl_internal_set__usage(::System::AttributeUsageAttribute* value);
 
-  /// @brief Method .ctor, addr 0x60eaefc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60d2168, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::AttributeUsageAttribute* usage, int32_t inheritanceLevel);
 
-  /// @brief Method get_InheritanceLevel, addr 0x60ed5d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InheritanceLevel, addr 0x60d483c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_InheritanceLevel();
 
-  /// @brief Method get_Usage, addr 0x60ed5c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Usage, addr 0x60d4834, size 0x8, virtual false, abstract: false, final false
   inline ::System::AttributeUsageAttribute* get_Usage();
 
 protected:
@@ -152,66 +152,66 @@ public:
   /// @brief Field usage_cache, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_usage_cache, put = setStaticF_usage_cache)) ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::AttributeUsageAttribute*>* usage_cache;
 
-  /// @brief Method GetBase, addr 0x60ea90c, size 0x3a4, virtual false, abstract: false, final false
+  /// @brief Method GetBase, addr 0x60d1b78, size 0x3a4, virtual false, abstract: false, final false
   static inline ::System::Reflection::ICustomAttributeProvider* GetBase(::System::Reflection::ICustomAttributeProvider* obj);
 
-  /// @brief Method GetBaseEventDefinition, addr 0x60ed120, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method GetBaseEventDefinition, addr 0x60d438c, size 0x208, virtual false, abstract: false, final false
   static inline ::System::Reflection::EventInfo* GetBaseEventDefinition(::System::Reflection::RuntimeEventInfo* evt);
 
-  /// @brief Method GetBasePropertyDefinition, addr 0x60ece48, size 0x2d8, virtual false, abstract: false, final false
+  /// @brief Method GetBasePropertyDefinition, addr 0x60d40b4, size 0x2d8, virtual false, abstract: false, final false
   static inline ::System::Reflection::PropertyInfo* GetBasePropertyDefinition(::System::Reflection::RuntimePropertyInfo* property);
 
-  /// @brief Method GetCustomAttributes, addr 0x60e9f64, size 0x9a8, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x60d11d0, size 0x9a8, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Object*> GetCustomAttributes(::System::Reflection::ICustomAttributeProvider* obj, ::System::Type* attributeType, bool inherit);
 
-  /// @brief Method GetCustomAttributes, addr 0x60eaf08, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x60d2174, size 0x17c, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Object*> GetCustomAttributes(::System::Reflection::ICustomAttributeProvider* obj, bool inherit);
 
-  /// @brief Method GetCustomAttributesBase, addr 0x60e9db4, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributesBase, addr 0x60d1020, size 0x1b0, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Object*> GetCustomAttributesBase(::System::Reflection::ICustomAttributeProvider* obj, ::System::Type* attributeType, bool inheritedOnly);
 
-  /// @brief Method GetCustomAttributesData, addr 0x60eb388, size 0x12ec, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributesData, addr 0x60d25f4, size 0x12ec, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeData*>* GetCustomAttributesData(::System::Reflection::ICustomAttributeProvider* obj,
                                                                                                                              ::System::Type* attributeType, bool inherit);
 
-  /// @brief Method GetCustomAttributesData, addr 0x60eb088, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributesData, addr 0x60d22f4, size 0x130, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeData*>* GetCustomAttributesData(::System::Reflection::ICustomAttributeProvider* obj, bool inherit);
 
-  /// @brief Method GetCustomAttributesDataBase, addr 0x60eb1b8, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributesDataBase, addr 0x60d2424, size 0x1d0, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeData*>* GetCustomAttributesDataBase(::System::Reflection::ICustomAttributeProvider* obj,
                                                                                                                                  ::System::Type* attributeType, bool inheritedOnly);
 
-  /// @brief Method GetCustomAttributesDataInternal, addr 0x60eb084, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributesDataInternal, addr 0x60d22f0, size 0x4, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Reflection::CustomAttributeData*> GetCustomAttributesDataInternal(::System::Reflection::ICustomAttributeProvider* obj);
 
-  /// @brief Method GetCustomAttributesInternal, addr 0x60e9934, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributesInternal, addr 0x60d0ba0, size 0x4, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Attribute*> GetCustomAttributesInternal(::System::Reflection::ICustomAttributeProvider* obj, ::System::Type* attributeType, bool pseudoAttrs);
 
-  /// @brief Method GetPseudoCustomAttributes, addr 0x60e9938, size 0x304, virtual false, abstract: false, final false
+  /// @brief Method GetPseudoCustomAttributes, addr 0x60d0ba4, size 0x304, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Object*> GetPseudoCustomAttributes(::System::Reflection::ICustomAttributeProvider* obj, ::System::Type* attributeType);
 
-  /// @brief Method GetPseudoCustomAttributes, addr 0x60e9c3c, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method GetPseudoCustomAttributes, addr 0x60d0ea8, size 0x178, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Object*> GetPseudoCustomAttributes(::System::Type* type);
 
-  /// @brief Method GetPseudoCustomAttributesData, addr 0x60ec674, size 0x30c, virtual false, abstract: false, final false
+  /// @brief Method GetPseudoCustomAttributesData, addr 0x60d38e0, size 0x30c, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Reflection::CustomAttributeData*> GetPseudoCustomAttributesData(::System::Reflection::ICustomAttributeProvider* obj, ::System::Type* attributeType);
 
-  /// @brief Method GetPseudoCustomAttributesData, addr 0x60ec980, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method GetPseudoCustomAttributesData, addr 0x60d3bec, size 0x240, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Reflection::CustomAttributeData*> GetPseudoCustomAttributesData(::System::Type* type);
 
-  /// @brief Method IsDefined, addr 0x60ecbc0, size 0x284, virtual false, abstract: false, final false
+  /// @brief Method IsDefined, addr 0x60d3e2c, size 0x284, virtual false, abstract: false, final false
   static inline bool IsDefined(::System::Reflection::ICustomAttributeProvider* obj, ::System::Type* attributeType, bool inherit);
 
-  /// @brief Method IsDefinedInternal, addr 0x60ece44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method IsDefinedInternal, addr 0x60d40b0, size 0x4, virtual false, abstract: false, final false
   static inline bool IsDefinedInternal(::System::Reflection::ICustomAttributeProvider* obj, ::System::Type* AttributeType);
 
-  /// @brief Method IsUserCattrProvider, addr 0x60e978c, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method IsUserCattrProvider, addr 0x60d09f8, size 0x1a8, virtual false, abstract: false, final false
   static inline bool IsUserCattrProvider(::System::Object* obj);
 
-  /// @brief Method RetrieveAttributeUsage, addr 0x60eacb0, size 0x24c, virtual false, abstract: false, final false
+  /// @brief Method RetrieveAttributeUsage, addr 0x60d1f1c, size 0x24c, virtual false, abstract: false, final false
   static inline ::System::AttributeUsageAttribute* RetrieveAttributeUsage(::System::Type* attributeType);
 
-  /// @brief Method RetrieveAttributeUsageNoCache, addr 0x60ed328, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method RetrieveAttributeUsageNoCache, addr 0x60d4594, size 0x224, virtual false, abstract: false, final false
   static inline ::System::AttributeUsageAttribute* RetrieveAttributeUsageNoCache(::System::Type* attributeType);
 
   static inline ::System::AttributeUsageAttribute* getStaticF_DefaultAttributeUsage();

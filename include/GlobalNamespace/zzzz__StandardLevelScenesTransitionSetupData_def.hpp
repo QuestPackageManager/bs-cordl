@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/StandardLevelScenesTransitionSetupData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapKey_def.hpp"
 #include "GlobalNamespace/zzzz__GameMode_def.hpp"
 #include "GlobalNamespace/zzzz__LevelScenesTransitionSetupData_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(StandardLevelScenesTransitionSetupData)
 namespace GlobalNamespace {
 class AudioClipAsyncLoader;
@@ -112,10 +112,10 @@ public:
 
   static inline ::GlobalNamespace::StandardLevelScenesTransitionSetupData___c* New_ctor();
 
-  /// @brief Method <Init>b__45_0, addr 0x5d66c9c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method <Init>b__45_0, addr 0x5d4e55c, size 0x28, virtual false, abstract: false, final false
   inline void _Init_b__45_0(/* [Nullable(new[] { 0, 2 })] */ ::System::Threading::Tasks::Task_1<::GlobalNamespace::IReadonlyBeatmapData*>* t);
 
-  /// @brief Method .ctor, addr 0x5d66c98, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4e558, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::StandardLevelScenesTransitionSetupData___c* getStaticF___9();
@@ -228,27 +228,27 @@ public:
   __declspec(property(get = get_usingOverrideEnvironment, put = set_usingOverrideEnvironment)) bool usingOverrideEnvironment;
 
   /// [NullableContext(1)]
-  /// @brief Method Finish, addr 0x5d66b4c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Finish, addr 0x5d4e40c, size 0x28, virtual false, abstract: false, final false
   inline void Finish(::GlobalNamespace::LevelCompletionResults* levelCompletionResults);
 
-  /// @brief Method GetColorInfo, addr 0x5d66ab0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method GetColorInfo, addr 0x5d4e370, size 0x9c, virtual false, abstract: false, final false
   static inline ::System::ValueTuple_2<bool, ::GlobalNamespace::ColorScheme*> GetColorInfo(::GlobalNamespace::ColorScheme* playerOverrideColorScheme, bool playerOverrideLightshowColors,
                                                                                            ::GlobalNamespace::ColorScheme* beatmapOverrideColorScheme,
                                                                                            /* [Nullable(1)] */ ::GlobalNamespace::EnvironmentInfoSO* targetEnvironmentInfo,
                                                                                            bool usingOverrideEnvironment);
 
   /// [NullableContext(1)]
-  /// @brief Method GetEnvironmentInfo, addr 0x5d63f24, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method GetEnvironmentInfo, addr 0x5d4b7e4, size 0x1c8, virtual false, abstract: false, final false
   static inline ::System::ValueTuple_3<::UnityW<::GlobalNamespace::EnvironmentInfoSO>, ::UnityW<::GlobalNamespace::EnvironmentInfoSO>, bool>
   GetEnvironmentInfo(::GlobalNamespace::BeatmapKey beatmapKey, ::GlobalNamespace::BeatmapLevel* beatmapLevel,
                      /* [Nullable(2)] */ ::GlobalNamespace::OverrideEnvironmentSettings* overrideEnvironmentSettings, ::GlobalNamespace::EnvironmentsListModel* environmentsListModel);
 
-  /// @brief Method GetEnvironmentOverride, addr 0x5d66b74, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetEnvironmentOverride, addr 0x5d4e434, size 0xc8, virtual false, abstract: false, final false
   static inline ::UnityW<::GlobalNamespace::EnvironmentInfoSO> GetEnvironmentOverride(/* [Nullable(1)] */ ::GlobalNamespace::EnvironmentInfoSO* targetEnvironmentInfo,
                                                                                       ::GlobalNamespace::OverrideEnvironmentSettings* overrideEnvironmentSettings);
 
   /// [NullableContext(1)]
-  /// @brief Method Init, addr 0x5d640ec, size 0x5e8, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d4b9ac, size 0x5e8, virtual false, abstract: false, final false
   inline void Init(::GlobalNamespace::GameMode gameMode, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey, ::GlobalNamespace::BeatmapLevel* beatmapLevel,
                    /* [Nullable(2)] */ ::GlobalNamespace::OverrideEnvironmentSettings* overrideEnvironmentSettings, /* [Nullable(2)] */ ::GlobalNamespace::ColorScheme* playerOverrideColorScheme,
                    bool playerOverrideLightshowColors, ::GlobalNamespace::GameplayModifiers* gameplayModifiers, ::GlobalNamespace::PlayerSpecificSettings* playerSpecificSettings,
@@ -326,100 +326,100 @@ public:
 
   constexpr void __cordl_internal_set_didFinishEvent(::System::Action_2<::GlobalNamespace::StandardLevelScenesTransitionSetupData*, ::GlobalNamespace::LevelCompletionResults*>* value);
 
-  /// @brief Method .ctor, addr 0x5d66c3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4e4fc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didFinishEvent, addr 0x5d62844, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didFinishEvent, addr 0x5d4a104, size 0xc0, virtual false, abstract: false, final false
   inline void add_didFinishEvent(/* [Nullable(new[] { 2, 1, 1 })] */ ::System::Action_2<::GlobalNamespace::StandardLevelScenesTransitionSetupData*, ::GlobalNamespace::LevelCompletionResults*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_beatmapKey, addr 0x5d66a08, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_beatmapKey, addr 0x5d4e2c8, size 0x14, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapKey get_beatmapKey();
 
   /// [CompilerGenerated]
-  /// @brief Method get_beatmapLevel, addr 0x5d66a30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_beatmapLevel, addr 0x5d4e2f0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapLevel* get_beatmapLevel();
 
   /// [CompilerGenerated]
-  /// @brief Method get_colorScheme, addr 0x5d66a60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_colorScheme, addr 0x5d4e320, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ColorScheme* get_colorScheme();
 
   /// [CompilerGenerated]
-  /// @brief Method get_gameMode, addr 0x5d6698c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_gameMode, addr 0x5d4e24c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameMode get_gameMode();
 
   /// [NullableContext(1)]
-  /// @brief Method get_gameModeName, addr 0x5d6699c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_gameModeName, addr 0x5d4e25c, size 0x6c, virtual false, abstract: false, final false
   inline ::StringW get_gameModeName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_gameplayModifiers, addr 0x5d66aa0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_gameplayModifiers, addr 0x5d4e360, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayModifiers* get_gameplayModifiers();
 
   /// [CompilerGenerated]
-  /// @brief Method get_originalEnvironmentInfo, addr 0x5d66a90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_originalEnvironmentInfo, addr 0x5d4e350, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::EnvironmentInfoSO> get_originalEnvironmentInfo();
 
   /// [CompilerGenerated]
-  /// @brief Method get_practiceSettings, addr 0x5d66a40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_practiceSettings, addr 0x5d4e300, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PracticeSettings* get_practiceSettings();
 
   /// [CompilerGenerated]
-  /// @brief Method get_targetEnvironmentInfo, addr 0x5d66a80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_targetEnvironmentInfo, addr 0x5d4e340, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::EnvironmentInfoSO> get_targetEnvironmentInfo();
 
   /// [CompilerGenerated]
-  /// @brief Method get_usingOverrideColorScheme, addr 0x5d66a50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_usingOverrideColorScheme, addr 0x5d4e310, size 0x8, virtual false, abstract: false, final false
   inline bool get_usingOverrideColorScheme();
 
   /// [CompilerGenerated]
-  /// @brief Method get_usingOverrideEnvironment, addr 0x5d66a70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_usingOverrideEnvironment, addr 0x5d4e330, size 0x8, virtual false, abstract: false, final false
   inline bool get_usingOverrideEnvironment();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didFinishEvent, addr 0x5d62c34, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didFinishEvent, addr 0x5d4a4f4, size 0xc0, virtual false, abstract: false, final false
   inline void
   remove_didFinishEvent(/* [Nullable(new[] { 2, 1, 1 })] */ ::System::Action_2<::GlobalNamespace::StandardLevelScenesTransitionSetupData*, ::GlobalNamespace::LevelCompletionResults*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_beatmapKey, addr 0x5d66a1c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_beatmapKey, addr 0x5d4e2dc, size 0x14, virtual false, abstract: false, final false
   inline void set_beatmapKey(::GlobalNamespace::BeatmapKey value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_beatmapLevel, addr 0x5d66a38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_beatmapLevel, addr 0x5d4e2f8, size 0x8, virtual false, abstract: false, final false
   inline void set_beatmapLevel(::GlobalNamespace::BeatmapLevel* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_colorScheme, addr 0x5d66a68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_colorScheme, addr 0x5d4e328, size 0x8, virtual false, abstract: false, final false
   inline void set_colorScheme(::GlobalNamespace::ColorScheme* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_gameMode, addr 0x5d66994, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_gameMode, addr 0x5d4e254, size 0x8, virtual false, abstract: false, final false
   inline void set_gameMode(::GlobalNamespace::GameMode value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_gameplayModifiers, addr 0x5d66aa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_gameplayModifiers, addr 0x5d4e368, size 0x8, virtual false, abstract: false, final false
   inline void set_gameplayModifiers(::GlobalNamespace::GameplayModifiers* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_originalEnvironmentInfo, addr 0x5d66a98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_originalEnvironmentInfo, addr 0x5d4e358, size 0x8, virtual false, abstract: false, final false
   inline void set_originalEnvironmentInfo(::GlobalNamespace::EnvironmentInfoSO* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_practiceSettings, addr 0x5d66a48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_practiceSettings, addr 0x5d4e308, size 0x8, virtual false, abstract: false, final false
   inline void set_practiceSettings(::GlobalNamespace::PracticeSettings* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_targetEnvironmentInfo, addr 0x5d66a88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_targetEnvironmentInfo, addr 0x5d4e348, size 0x8, virtual false, abstract: false, final false
   inline void set_targetEnvironmentInfo(::GlobalNamespace::EnvironmentInfoSO* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_usingOverrideColorScheme, addr 0x5d66a58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_usingOverrideColorScheme, addr 0x5d4e318, size 0x8, virtual false, abstract: false, final false
   inline void set_usingOverrideColorScheme(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_usingOverrideEnvironment, addr 0x5d66a78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_usingOverrideEnvironment, addr 0x5d4e338, size 0x8, virtual false, abstract: false, final false
   inline void set_usingOverrideEnvironment(bool value);
 
 protected:

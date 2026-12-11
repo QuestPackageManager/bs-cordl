@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/AndroidPlatform.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AndroidPlatform)
 namespace Oculus::Platform::Models {
 class PlatformInitialize;
@@ -26,15 +26,15 @@ namespace Oculus::Platform {
 class CORDL_TYPE AndroidPlatform : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method AsyncInitialize, addr 0x620aff0, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method AsyncInitialize, addr 0x61f225c, size 0xf0, virtual false, abstract: false, final false
   inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::PlatformInitialize*>* AsyncInitialize(::StringW appId);
 
-  /// @brief Method Initialize, addr 0x620aea8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x61f2114, size 0xac, virtual false, abstract: false, final false
   inline bool Initialize(::StringW appId);
 
   static inline ::Oculus::Platform::AndroidPlatform* New_ctor();
 
-  /// @brief Method .ctor, addr 0x620b178, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61f23e4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -52,7 +52,7 @@ public:
   AndroidPlatform(AndroidPlatform const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18394 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18392 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

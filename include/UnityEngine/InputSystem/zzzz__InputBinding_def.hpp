@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/InputBinding.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(InputBinding)
@@ -114,7 +114,7 @@ public:
   static ::UnityEngine::InputSystem::InputBinding_DisplayStringOptions const IgnoreBindingOverrides;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10634 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10632 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -166,7 +166,7 @@ public:
   static ::UnityEngine::InputSystem::InputBinding_MatchOptions const EmptyGroupMatchesAny;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10635 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10633 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -226,7 +226,7 @@ public:
   static ::UnityEngine::InputSystem::InputBinding_Flags const PartOfComposite;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10636 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10634 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -258,10 +258,10 @@ public:
 
   static inline ::UnityEngine::InputSystem::InputBinding___c* New_ctor();
 
-  /// @brief Method <MaskByGroups>b__45_0, addr 0x6973c64, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <MaskByGroups>b__45_0, addr 0x695aedc, size 0x1c, virtual false, abstract: false, final false
   inline bool _MaskByGroups_b__45_0(::StringW x);
 
-  /// @brief Method .ctor, addr 0x6973c60, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x695aed8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputSystem::InputBinding___c* getStaticF___9();
@@ -287,7 +287,7 @@ public:
   InputBinding___c(InputBinding___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10637 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10635 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -347,146 +347,146 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::InputSystem::InputBinding>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::InputSystem::InputBinding>*();
 
-  /// @brief Method Equals, addr 0x695d434, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x69446ac, size 0x94, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x695d368, size 0xcc, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x69445e0, size 0xcc, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::InputSystem::InputBinding other);
 
-  /// @brief Method GenerateId, addr 0x69518e0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method GenerateId, addr 0x6938b58, size 0x34, virtual false, abstract: false, final false
   inline void GenerateId();
 
-  /// @brief Method GetHashCode, addr 0x695d514, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x694478c, size 0xf0, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetNameOfComposite, addr 0x695d138, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetNameOfComposite, addr 0x69443b0, size 0x44, virtual false, abstract: false, final false
   inline ::StringW GetNameOfComposite();
 
-  /// @brief Method MaskByGroup, addr 0x695d188, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method MaskByGroup, addr 0x6944400, size 0x18, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::InputBinding MaskByGroup(::StringW group);
 
-  /// @brief Method MaskByGroups, addr 0x695d1a0, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method MaskByGroups, addr 0x6944418, size 0x150, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::InputBinding MaskByGroups(/* [ParamArray] */ ::ArrayW<::StringW> groups);
 
-  /// @brief Method Matches, addr 0x695db54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Matches, addr 0x6944dcc, size 0x8, virtual false, abstract: false, final false
   inline bool Matches(::UnityEngine::InputSystem::InputBinding binding);
 
-  /// @brief Method Matches, addr 0x695db5c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method Matches, addr 0x6944dd4, size 0x110, virtual false, abstract: false, final false
   inline bool Matches(::by_ref<::UnityEngine::InputSystem::InputBinding> binding, ::UnityEngine::InputSystem::InputBinding_MatchOptions options);
 
-  /// @brief Method RemoveOverrides, addr 0x695d17c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method RemoveOverrides, addr 0x69443f4, size 0xc, virtual false, abstract: false, final false
   inline void RemoveOverrides();
 
-  /// @brief Method ToDisplayString, addr 0x695d730, size 0x424, virtual false, abstract: false, final false
+  /// @brief Method ToDisplayString, addr 0x69449a8, size 0x424, virtual false, abstract: false, final false
   inline ::StringW ToDisplayString(::by_ref<::StringW> deviceLayoutName, ::by_ref<::StringW> controlPath, ::UnityEngine::InputSystem::InputBinding_DisplayStringOptions options,
                                    ::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method ToDisplayString, addr 0x695d704, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ToDisplayString, addr 0x694497c, size 0x2c, virtual false, abstract: false, final false
   inline ::StringW ToDisplayString(::UnityEngine::InputSystem::InputBinding_DisplayStringOptions options, ::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method ToString, addr 0x695d604, size 0x100, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x694487c, size 0x100, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method TriggersAction, addr 0x6952070, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method TriggersAction, addr 0x69392e8, size 0x54, virtual false, abstract: false, final false
   inline bool TriggersAction(::UnityEngine::InputSystem::InputAction* action);
 
-  /// @brief Method .ctor, addr 0x695d118, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6944390, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, ::StringW action, ::StringW groups, ::StringW processors, ::StringW interactions, ::StringW name);
 
-  /// @brief Method get_action, addr 0x695d0e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_action, addr 0x6944358, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_action();
 
-  /// @brief Method get_effectiveInteractions, addr 0x695d2f0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_effectiveInteractions, addr 0x6944568, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_effectiveInteractions();
 
-  /// @brief Method get_effectivePath, addr 0x69558e8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_effectivePath, addr 0x693cb60, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_effectivePath();
 
-  /// @brief Method get_effectiveProcessors, addr 0x695d308, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_effectiveProcessors, addr 0x6944580, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_effectiveProcessors();
 
-  /// @brief Method get_groups, addr 0x695d0d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_groups, addr 0x6944348, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_groups();
 
-  /// @brief Method get_hasOverrides, addr 0x695d0f0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_hasOverrides, addr 0x6944368, size 0x28, virtual false, abstract: false, final false
   inline bool get_hasOverrides();
 
-  /// @brief Method get_id, addr 0x695d02c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_id, addr 0x69442a4, size 0x44, virtual false, abstract: false, final false
   inline ::System::Guid get_id();
 
-  /// @brief Method get_interactions, addr 0x695d090, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_interactions, addr 0x6944308, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_interactions();
 
-  /// @brief Method get_isComposite, addr 0x6952064, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isComposite, addr 0x69392dc, size 0xc, virtual false, abstract: false, final false
   inline bool get_isComposite();
 
-  /// @brief Method get_isEmpty, addr 0x695d320, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method get_isEmpty, addr 0x6944598, size 0x48, virtual false, abstract: false, final false
   inline bool get_isEmpty();
 
-  /// @brief Method get_isPartOfComposite, addr 0x6954260, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isPartOfComposite, addr 0x693b4d8, size 0xc, virtual false, abstract: false, final false
   inline bool get_isPartOfComposite();
 
-  /// @brief Method get_name, addr 0x695d01c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x6944294, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
-  /// @brief Method get_overrideInteractions, addr 0x695d0a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_overrideInteractions, addr 0x6944318, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_overrideInteractions();
 
-  /// @brief Method get_overridePath, addr 0x695d080, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_overridePath, addr 0x69442f8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_overridePath();
 
-  /// @brief Method get_overrideProcessors, addr 0x695d0c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_overrideProcessors, addr 0x6944338, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_overrideProcessors();
 
-  /// @brief Method get_path, addr 0x695d070, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_path, addr 0x69442e8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_path();
 
-  /// @brief Method get_processors, addr 0x695d0b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_processors, addr 0x6944328, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_processors();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::InputSystem::InputBinding>"
   constexpr ::System::IEquatable_1<::UnityEngine::InputSystem::InputBinding>* i___System__IEquatable_1___UnityEngine__InputSystem__InputBinding_();
 
-  /// @brief Method op_Equality, addr 0x69549bc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x693bc34, size 0x34, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::InputSystem::InputBinding left, ::UnityEngine::InputSystem::InputBinding right);
 
-  /// @brief Method op_Inequality, addr 0x695d4c8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6944740, size 0x4c, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::InputSystem::InputBinding left, ::UnityEngine::InputSystem::InputBinding right);
 
-  /// @brief Method set_action, addr 0x695d0e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_action, addr 0x6944360, size 0x8, virtual false, abstract: false, final false
   inline void set_action(::StringW value);
 
-  /// @brief Method set_groups, addr 0x695d0d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_groups, addr 0x6944350, size 0x8, virtual false, abstract: false, final false
   inline void set_groups(::StringW value);
 
-  /// @brief Method set_id, addr 0x6951d64, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_id, addr 0x6938fdc, size 0x2c, virtual false, abstract: false, final false
   inline void set_id(::System::Guid value);
 
-  /// @brief Method set_interactions, addr 0x695d098, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_interactions, addr 0x6944310, size 0x8, virtual false, abstract: false, final false
   inline void set_interactions(::StringW value);
 
-  /// @brief Method set_isComposite, addr 0x69518b4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_isComposite, addr 0x6938b2c, size 0x20, virtual false, abstract: false, final false
   inline void set_isComposite(bool value);
 
-  /// @brief Method set_isPartOfComposite, addr 0x695455c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_isPartOfComposite, addr 0x693b7d4, size 0x20, virtual false, abstract: false, final false
   inline void set_isPartOfComposite(bool value);
 
-  /// @brief Method set_name, addr 0x695d024, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_name, addr 0x694429c, size 0x8, virtual false, abstract: false, final false
   inline void set_name(::StringW value);
 
-  /// @brief Method set_overrideInteractions, addr 0x695d0a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_overrideInteractions, addr 0x6944320, size 0x8, virtual false, abstract: false, final false
   inline void set_overrideInteractions(::StringW value);
 
-  /// @brief Method set_overridePath, addr 0x695d088, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_overridePath, addr 0x6944300, size 0x8, virtual false, abstract: false, final false
   inline void set_overridePath(::StringW value);
 
-  /// @brief Method set_overrideProcessors, addr 0x695d0c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_overrideProcessors, addr 0x6944340, size 0x8, virtual false, abstract: false, final false
   inline void set_overrideProcessors(::StringW value);
 
-  /// @brief Method set_path, addr 0x695d078, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_path, addr 0x69442f0, size 0x8, virtual false, abstract: false, final false
   inline void set_path(::StringW value);
 
-  /// @brief Method set_processors, addr 0x695d0b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_processors, addr 0x6944330, size 0x8, virtual false, abstract: false, final false
   inline void set_processors(::StringW value);
 
   // Ctor Parameters []
@@ -506,7 +506,7 @@ public:
   static constexpr char16_t Separator{ u';' };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10638 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10636 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x58 };

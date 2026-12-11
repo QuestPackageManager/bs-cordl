@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_TextElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -99,40 +99,40 @@ public:
 
   constexpr void __cordl_internal_set_m_Unicode(uint32_t value);
 
-  /// @brief Method .ctor, addr 0x6de7244, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dce4bc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_elementType, addr 0x6dea5e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_elementType, addr 0x6dd1860, size 0x8, virtual false, abstract: false, final false
   inline ::TMPro::TextElementType get_elementType();
 
-  /// @brief Method get_glyph, addr 0x6dea610, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_glyph, addr 0x6dd1888, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Glyph* get_glyph();
 
-  /// @brief Method get_glyphIndex, addr 0x6dea620, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_glyphIndex, addr 0x6dd1898, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_glyphIndex();
 
-  /// @brief Method get_scale, addr 0x6dea630, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_scale, addr 0x6dd18a8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_scale();
 
-  /// @brief Method get_textAsset, addr 0x6dea600, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_textAsset, addr 0x6dd1878, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::TMPro::TMP_Asset> get_textAsset();
 
-  /// @brief Method get_unicode, addr 0x6dea5f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_unicode, addr 0x6dd1868, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_unicode();
 
-  /// @brief Method set_glyph, addr 0x6dea618, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_glyph, addr 0x6dd1890, size 0x8, virtual false, abstract: false, final false
   inline void set_glyph(::UnityEngine::TextCore::Glyph* value);
 
-  /// @brief Method set_glyphIndex, addr 0x6dea628, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_glyphIndex, addr 0x6dd18a0, size 0x8, virtual false, abstract: false, final false
   inline void set_glyphIndex(uint32_t value);
 
-  /// @brief Method set_scale, addr 0x6dea638, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_scale, addr 0x6dd18b0, size 0x8, virtual false, abstract: false, final false
   inline void set_scale(float_t value);
 
-  /// @brief Method set_textAsset, addr 0x6dea608, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_textAsset, addr 0x6dd1880, size 0x8, virtual false, abstract: false, final false
   inline void set_textAsset(::TMPro::TMP_Asset* value);
 
-  /// @brief Method set_unicode, addr 0x6dea5f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_unicode, addr 0x6dd1870, size 0x8, virtual false, abstract: false, final false
   inline void set_unicode(uint32_t value);
 
 protected:
@@ -150,7 +150,7 @@ public:
   TMP_TextElement(TMP_TextElement const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16268 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16266 };
 
   /// [SerializeField]
   /// @brief Field m_ElementType, offset: 0x10, size: 0x1, def value: None

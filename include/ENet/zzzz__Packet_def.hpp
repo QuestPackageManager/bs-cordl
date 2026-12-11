@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "ENet/Packet.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Packet)
@@ -49,70 +49,70 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method CopyTo, addr 0x5ce231c, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method CopyTo, addr 0x5cc9f3c, size 0x100, virtual false, abstract: false, final false
   inline void CopyTo(::ArrayW<uint8_t> destination, int32_t startPos);
 
-  /// @brief Method Create, addr 0x5ce1d18, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5cc9938, size 0x5c, virtual false, abstract: false, final false
   inline void Create(::ArrayW<uint8_t> data);
 
-  /// @brief Method Create, addr 0x5ce1e34, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5cc9a54, size 0x18, virtual false, abstract: false, final false
   inline void Create(::ArrayW<uint8_t> data, ::ENet::PacketFlags flags);
 
-  /// @brief Method Create, addr 0x5ce1d74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5cc9994, size 0x8, virtual false, abstract: false, final false
   inline void Create(::ArrayW<uint8_t> data, int32_t length);
 
-  /// @brief Method Create, addr 0x5ce1d7c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5cc999c, size 0xb8, virtual false, abstract: false, final false
   inline void Create(::ArrayW<uint8_t> data, int32_t length, ::ENet::PacketFlags flags);
 
-  /// @brief Method Create, addr 0x5ce2028, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5cc9c48, size 0xe0, virtual false, abstract: false, final false
   inline void Create(::ArrayW<uint8_t> data, int32_t offset, int32_t length, ::ENet::PacketFlags flags);
 
-  /// @brief Method Create, addr 0x5ce1ee8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5cc9b08, size 0xac, virtual false, abstract: false, final false
   inline void Create(::System::IntPtr data, int32_t length, ::ENet::PacketFlags flags);
 
-  /// @brief Method Create, addr 0x5ce21ac, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5cc9dcc, size 0xd4, virtual false, abstract: false, final false
   inline void Create(::System::IntPtr data, int32_t offset, int32_t length, ::ENet::PacketFlags flags);
 
-  /// @brief Method Dispose, addr 0x5ce17c8, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x5cc93e8, size 0x20, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method SetFreeCallback, addr 0x5ce1c80, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method SetFreeCallback, addr 0x5cc98a0, size 0x98, virtual false, abstract: false, final false
   inline void SetFreeCallback(::ENet::PacketFreeCallback* callback);
 
-  /// @brief Method SetFreeCallback, addr 0x5ce1bd4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetFreeCallback, addr 0x5cc97f4, size 0x28, virtual false, abstract: false, final false
   inline void SetFreeCallback(::System::IntPtr callback);
 
-  /// @brief Method ThrowIfNotCreated, addr 0x5ce188c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method ThrowIfNotCreated, addr 0x5cc94ac, size 0x58, virtual false, abstract: false, final false
   inline void ThrowIfNotCreated();
 
-  /// @brief Method .ctor, addr 0x5ce17c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cc93e0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr packet);
 
-  /// @brief Method get_Data, addr 0x5ce1874, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Data, addr 0x5cc9494, size 0x18, virtual false, abstract: false, final false
   inline ::System::IntPtr get_Data();
 
-  /// @brief Method get_HasReferences, addr 0x5ce1b34, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_HasReferences, addr 0x5cc9754, size 0x24, virtual false, abstract: false, final false
   inline bool get_HasReferences();
 
-  /// @brief Method get_IsSet, addr 0x5ce1864, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsSet, addr 0x5cc9484, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsSet();
 
-  /// @brief Method get_Length, addr 0x5ce1aa0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Length, addr 0x5cc96c0, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_Length();
 
-  /// @brief Method get_NativeData, addr 0x5ce17b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NativeData, addr 0x5cc93d0, size 0x8, virtual false, abstract: false, final false
   inline ::System::IntPtr get_NativeData();
 
-  /// @brief Method get_UserData, addr 0x5ce1960, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_UserData, addr 0x5cc9580, size 0x18, virtual false, abstract: false, final false
   inline ::System::IntPtr get_UserData();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable();
 
-  /// @brief Method set_NativeData, addr 0x5ce17b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_NativeData, addr 0x5cc93d8, size 0x8, virtual false, abstract: false, final false
   inline void set_NativeData(::System::IntPtr value);
 
-  /// @brief Method set_UserData, addr 0x5ce19f4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method set_UserData, addr 0x5cc9614, size 0x28, virtual false, abstract: false, final false
   inline void set_UserData(::System::IntPtr value);
 
   // Ctor Parameters []
@@ -123,7 +123,7 @@ public:
   constexpr Packet(::System::IntPtr nativePacket) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22550 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22466 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

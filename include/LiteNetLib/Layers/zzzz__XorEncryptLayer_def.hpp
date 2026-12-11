@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "LiteNetLib/Layers/XorEncryptLayer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "LiteNetLib/Layers/zzzz__PacketLayerBase_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XorEncryptLayer)
 namespace System::Net {
@@ -34,16 +34,16 @@ public:
 
   static inline ::LiteNetLib::Layers::XorEncryptLayer* New_ctor(::StringW key);
 
-  /// @brief Method ProcessInboundPacket, addr 0x5cfd2e0, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method ProcessInboundPacket, addr 0x5ce4f00, size 0x84, virtual true, abstract: false, final false
   inline void ProcessInboundPacket(::System::Net::IPEndPoint* remoteEndPoint, ::by_ref<::ArrayW<uint8_t>> data, ::by_ref<int32_t> offset, ::by_ref<int32_t> length);
 
-  /// @brief Method ProcessOutBoundPacket, addr 0x5cfd364, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method ProcessOutBoundPacket, addr 0x5ce4f84, size 0x8c, virtual true, abstract: false, final false
   inline void ProcessOutBoundPacket(::System::Net::IPEndPoint* remoteEndPoint, ::by_ref<::ArrayW<uint8_t>> data, ::by_ref<int32_t> offset, ::by_ref<int32_t> length);
 
-  /// @brief Method SetKey, addr 0x5cfd1f0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method SetKey, addr 0x5ce4e10, size 0xa4, virtual false, abstract: false, final false
   inline void SetKey(::ArrayW<uint8_t> key);
 
-  /// @brief Method SetKey, addr 0x5cfd29c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method SetKey, addr 0x5ce4ebc, size 0x44, virtual false, abstract: false, final false
   inline void SetKey(::StringW key);
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get__byteKey() const;
@@ -52,13 +52,13 @@ public:
 
   constexpr void __cordl_internal_set__byteKey(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x5cfd1e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ce4e00, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5cfd1e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ce4e08, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> key);
 
-  /// @brief Method .ctor, addr 0x5cfd294, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ce4eb4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW key);
 
 protected:
@@ -76,7 +76,7 @@ public:
   XorEncryptLayer(XorEncryptLayer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20692 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20690 };
 
   /// @brief Field _byteKey, offset: 0x18, size: 0x8, def value: None
   ::ArrayW<uint8_t> ____byteKey;

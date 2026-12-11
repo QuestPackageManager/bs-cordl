@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cms/CmsSignedData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CmsSignedData)
 namespace Org::BouncyCastle::Asn1::Cms {
@@ -87,22 +87,22 @@ public:
   /// @brief Field signerInfoStore, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_signerInfoStore, put = __cordl_internal_set_signerInfoStore)) ::Org::BouncyCastle::Cms::SignerInformationStore* signerInfoStore;
 
-  /// @brief Method GetAttributeCertificates, addr 0x3961588, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetAttributeCertificates, addr 0x394bda0, size 0x94, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::Store::IX509Store* GetAttributeCertificates(::StringW type);
 
-  /// @brief Method GetCertificates, addr 0x3961c60, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetCertificates, addr 0x394c478, size 0x94, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::Store::IX509Store* GetCertificates(::StringW type);
 
-  /// @brief Method GetCrls, addr 0x3961ea4, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetCrls, addr 0x394c6bc, size 0x94, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::Store::IX509Store* GetCrls(::StringW type);
 
-  /// @brief Method GetEncoded, addr 0x3962148, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetEncoded, addr 0x394c960, size 0x18, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEncoded();
 
-  /// @brief Method GetEncoded, addr 0x3962160, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetEncoded, addr 0x394c978, size 0x18, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEncoded(::StringW encoding);
 
-  /// @brief Method GetSignerInfos, addr 0x3960d74, size 0x5bc, virtual false, abstract: false, final false
+  /// @brief Method GetSignerInfos, addr 0x394b58c, size 0x5bc, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Cms::SignerInformationStore* GetSignerInfos();
 
   static inline ::Org::BouncyCastle::Cms::CmsSignedData* New_ctor(::Org::BouncyCastle::Cms::CmsSignedData* c);
@@ -123,12 +123,12 @@ public:
 
   static inline ::Org::BouncyCastle::Cms::CmsSignedData* New_ctor(::Org::BouncyCastle::Cms::CmsProcessable* signedContent, ::System::IO::Stream* sigData);
 
-  /// @brief Method ReplaceCertificatesAndCrls, addr 0x3962910, size 0x328, virtual false, abstract: false, final false
+  /// @brief Method ReplaceCertificatesAndCrls, addr 0x394d128, size 0x328, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Cms::CmsSignedData* ReplaceCertificatesAndCrls(::Org::BouncyCastle::Cms::CmsSignedData* signedData, ::Org::BouncyCastle::X509::Store::IX509Store* x509Certs,
                                                                                     ::Org::BouncyCastle::X509::Store::IX509Store* x509Crls,
                                                                                     ::Org::BouncyCastle::X509::Store::IX509Store* x509AttrCerts);
 
-  /// @brief Method ReplaceSigners, addr 0x3962178, size 0x6d8, virtual false, abstract: false, final false
+  /// @brief Method ReplaceSigners, addr 0x394c990, size 0x6d8, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Cms::CmsSignedData* ReplaceSigners(::Org::BouncyCastle::Cms::CmsSignedData* signedData, ::Org::BouncyCastle::Cms::SignerInformationStore* signerInformationStore);
 
   constexpr ::Org::BouncyCastle::X509::Store::IX509Store* const& __cordl_internal_get_attrCertStore() const;
@@ -179,48 +179,48 @@ public:
 
   constexpr void __cordl_internal_set_signerInfoStore(::Org::BouncyCastle::Cms::SignerInformationStore* value);
 
-  /// @brief Method .ctor, addr 0x39608b8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x394b0d0, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Cms::CmsSignedData* c);
 
-  /// @brief Method .ctor, addr 0x3960be8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x394b400, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IDictionary* hashes, ::ArrayW<uint8_t> sigBlock);
 
-  /// @brief Method .ctor, addr 0x3960c78, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x394b490, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IDictionary* hashes, ::Org::BouncyCastle::Asn1::Cms::ContentInfo* sigData);
 
-  /// @brief Method .ctor, addr 0x39608e0, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x394b0f8, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> sigBlock);
 
-  /// @brief Method .ctor, addr 0x39609c0, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x394b1d8, size 0x11c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Cms::ContentInfo* sigData);
 
-  /// @brief Method .ctor, addr 0x3960d30, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x394b548, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* sigData);
 
-  /// @brief Method .ctor, addr 0x3960adc, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x394b2f4, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Cms::CmsProcessable* signedContent, ::ArrayW<uint8_t> sigBlock);
 
-  /// @brief Method .ctor, addr 0x3960b60, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x394b378, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Cms::CmsProcessable* signedContent, ::Org::BouncyCastle::Asn1::Cms::ContentInfo* sigData);
 
-  /// @brief Method .ctor, addr 0x3960d00, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x394b518, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Cms::CmsProcessable* signedContent, ::System::IO::Stream* sigData);
 
   static inline ::Org::BouncyCastle::Cms::CmsSignedHelper* getStaticF_Helper();
 
-  /// @brief Method get_ContentInfo, addr 0x3962140, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ContentInfo, addr 0x394c958, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Cms::ContentInfo* get_ContentInfo();
 
-  /// @brief Method get_SignedContent, addr 0x3962138, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SignedContent, addr 0x394c950, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Cms::CmsProcessable* get_SignedContent();
 
-  /// @brief Method get_SignedContentType, addr 0x3962114, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_SignedContentType, addr 0x394c92c, size 0x24, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::DerObjectIdentifier* get_SignedContentType();
 
-  /// @brief Method get_SignedContentTypeOid, addr 0x39620e8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_SignedContentTypeOid, addr 0x394c900, size 0x2c, virtual false, abstract: false, final false
   inline ::StringW get_SignedContentTypeOid();
 
-  /// @brief Method get_Version, addr 0x3960d50, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_Version, addr 0x394b568, size 0x24, virtual false, abstract: false, final false
   inline int32_t get_Version();
 
   static inline void setStaticF_Helper(::Org::BouncyCastle::Cms::CmsSignedHelper* value);

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/Models/AssetFileDownloadResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AssetFileDownloadResult)
 namespace System {
@@ -44,7 +44,7 @@ public:
 
   constexpr void __cordl_internal_set_Filepath(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6244458, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x622b6c4, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr o);
 
 protected:
@@ -62,7 +62,7 @@ public:
   AssetFileDownloadResult(AssetFileDownloadResult const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18598 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18596 };
 
   /// @brief Field AssetId, offset: 0x10, size: 0x8, def value: None
   uint64_t ___AssetId;

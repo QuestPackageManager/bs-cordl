@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Asn1Sequence.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Object_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Asn1Sequence)
 namespace Org::BouncyCastle::Asn1 {
@@ -76,10 +76,10 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::Asn1Sequence_Asn1SequenceParserImpl* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* outer);
 
-  /// @brief Method ReadObject, addr 0x39361d4, size 0x100, virtual true, abstract: false, final true
+  /// @brief Method ReadObject, addr 0x39209ec, size 0x100, virtual true, abstract: false, final true
   inline ::Org::BouncyCastle::Asn1::IAsn1Convertible* ReadObject();
 
-  /// @brief Method ToAsn1Object, addr 0x393634c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method ToAsn1Object, addr 0x3920b64, size 0x8, virtual true, abstract: false, final true
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr int32_t const& __cordl_internal_get_index() const;
@@ -100,7 +100,7 @@ public:
 
   constexpr void __cordl_internal_set_outer(::Org::BouncyCastle::Asn1::Asn1Sequence* value);
 
-  /// @brief Method .ctor, addr 0x3935ef4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x392070c, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* outer);
 
   /// @brief Convert to "::Org::BouncyCastle::Asn1::Asn1SequenceParser"
@@ -169,19 +169,19 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerable"
   constexpr operator ::System::Collections::IEnumerable*() noexcept;
 
-  /// @brief Method Asn1Equals, addr 0x393605c, size 0x16c, virtual true, abstract: false, final false
+  /// @brief Method Asn1Equals, addr 0x3920874, size 0x16c, virtual true, abstract: false, final false
   inline bool Asn1Equals(::Org::BouncyCastle::Asn1::Asn1Object* asn1Object);
 
-  /// @brief Method Asn1GetHashCode, addr 0x3935fd0, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method Asn1GetHashCode, addr 0x39207e8, size 0x8c, virtual true, abstract: false, final false
   inline int32_t Asn1GetHashCode();
 
-  /// @brief Method GetEnumerator, addr 0x3935e60, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x3920678, size 0x18, virtual true, abstract: false, final false
   inline ::System::Collections::IEnumerator* GetEnumerator();
 
-  /// @brief Method GetInstance, addr 0x39358c8, size 0x270, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x39200e0, size 0x270, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Asn1Sequence* GetInstance(::Org::BouncyCastle::Asn1::Asn1TaggedObject* obj, bool explicitly);
 
-  /// @brief Method GetInstance, addr 0x392e658, size 0x3c8, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x3918e70, size 0x3c8, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Asn1Sequence* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::Asn1Sequence* New_ctor();
@@ -192,10 +192,10 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::Asn1Sequence* New_ctor(/* [ParamArray] */ ::ArrayW<::Org::BouncyCastle::Asn1::Asn1Encodable*> elements);
 
-  /// @brief Method ToArray, addr 0x3935f74, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method ToArray, addr 0x392078c, size 0x5c, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Asn1::Asn1Encodable*> ToArray();
 
-  /// @brief Method ToString, addr 0x39361c8, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x39209e0, size 0xc, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::ArrayW<::Org::BouncyCastle::Asn1::Asn1Encodable*> const& __cordl_internal_get_elements() const;
@@ -204,25 +204,25 @@ public:
 
   constexpr void __cordl_internal_set_elements(::ArrayW<::Org::BouncyCastle::Asn1::Asn1Encodable*> value);
 
-  /// @brief Method .ctor, addr 0x3935ba4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39203bc, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x3935c08, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3920420, size 0xe8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Encodable* element);
 
-  /// @brief Method .ctor, addr 0x3935df8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3920610, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1EncodableVector* elementVector);
 
-  /// @brief Method .ctor, addr 0x3935cf0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3920508, size 0x108, virtual false, abstract: false, final false
   inline void _ctor(/* [ParamArray] */ ::ArrayW<::Org::BouncyCastle::Asn1::Asn1Encodable*> elements);
 
-  /// @brief Method get_Count, addr 0x3935f5c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_Count, addr 0x3920774, size 0x18, virtual true, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_Item, addr 0x3935f2c, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method get_Item, addr 0x3920744, size 0x30, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Encodable* get_Item(int32_t index);
 
-  /// @brief Method get_Parser, addr 0x3935e78, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method get_Parser, addr 0x3920690, size 0x7c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1SequenceParser* get_Parser();
 
   /// @brief Convert to "::System::Collections::IEnumerable"

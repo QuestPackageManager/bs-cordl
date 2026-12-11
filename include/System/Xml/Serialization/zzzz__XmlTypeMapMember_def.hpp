@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlTypeMapMember.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlTypeMapMember)
 namespace System::Reflection {
@@ -80,33 +80,33 @@ public:
   /// @brief Field _typeData, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__typeData, put = __cordl_internal_set__typeData)) ::System::Xml::Serialization::TypeData* _typeData;
 
-  /// @brief Method CheckOptionalValueType, addr 0x6777f5c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method CheckOptionalValueType, addr 0x675f1d4, size 0x70, virtual false, abstract: false, final false
   inline void CheckOptionalValueType(::System::Type* type);
 
-  /// @brief Method GetValue, addr 0x6770cc4, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method GetValue, addr 0x6757f3c, size 0x124, virtual false, abstract: false, final false
   inline ::System::Object* GetValue(::System::Object* ob);
 
-  /// @brief Method GetValue, addr 0x6777b48, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method GetValue, addr 0x675edc0, size 0x130, virtual false, abstract: false, final false
   static inline ::System::Object* GetValue(::System::Object* ob, ::StringW name);
 
-  /// @brief Method GetValueSpecified, addr 0x67740d0, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method GetValueSpecified, addr 0x675b348, size 0x228, virtual false, abstract: false, final false
   inline bool GetValueSpecified(::System::Object* ob);
 
-  /// @brief Method InitMember, addr 0x6777938, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method InitMember, addr 0x675ebb0, size 0x210, virtual false, abstract: false, final false
   inline void InitMember(::System::Type* type);
 
-  /// @brief Method IsReadOnly, addr 0x6777878, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method IsReadOnly, addr 0x675eaf0, size 0xc0, virtual false, abstract: false, final false
   inline bool IsReadOnly(::System::Type* type);
 
   static inline ::System::Xml::Serialization::XmlTypeMapMember* New_ctor();
 
-  /// @brief Method SetValue, addr 0x6777db8, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x675f030, size 0x138, virtual false, abstract: false, final false
   static inline void SetValue(::System::Object* ob, ::StringW name, ::System::Object* value);
 
-  /// @brief Method SetValue, addr 0x6777c78, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x675eef0, size 0x140, virtual false, abstract: false, final false
   inline void SetValue(::System::Object* ob, ::System::Object* value);
 
-  /// @brief Method SetValueSpecified, addr 0x6777fcc, size 0x270, virtual false, abstract: false, final false
+  /// @brief Method SetValueSpecified, addr 0x675f244, size 0x270, virtual false, abstract: false, final false
   inline void SetValueSpecified(::System::Object* ob, bool value);
 
   constexpr ::System::Object* const& __cordl_internal_get__defaultValue() const;
@@ -169,49 +169,49 @@ public:
 
   constexpr void __cordl_internal_set__typeData(::System::Xml::Serialization::TypeData* value);
 
-  /// @brief Method .ctor, addr 0x67777ec, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x675ea64, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_DefaultValue, addr 0x6777868, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultValue, addr 0x675eae0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_DefaultValue();
 
-  /// @brief Method get_GlobalIndex, addr 0x6777f10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_GlobalIndex, addr 0x675f188, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_GlobalIndex();
 
-  /// @brief Method get_Index, addr 0x6777f00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Index, addr 0x675f178, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Index();
 
-  /// @brief Method get_IsOptionalValueType, addr 0x67740c4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_IsOptionalValueType, addr 0x675b33c, size 0xc, virtual false, abstract: false, final false
   inline bool get_IsOptionalValueType();
 
-  /// @brief Method get_IsReturnValue, addr 0x6777f30, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_IsReturnValue, addr 0x675f1a8, size 0xc, virtual false, abstract: false, final false
   inline bool get_IsReturnValue();
 
-  /// @brief Method get_Name, addr 0x6777858, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x675ead0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_TypeData, addr 0x6777ef0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TypeData, addr 0x675f168, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::TypeData* get_TypeData();
 
-  /// @brief Method set_DefaultValue, addr 0x6777870, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_DefaultValue, addr 0x675eae8, size 0x8, virtual false, abstract: false, final false
   inline void set_DefaultValue(::System::Object* value);
 
-  /// @brief Method set_GlobalIndex, addr 0x6777f18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_GlobalIndex, addr 0x675f190, size 0x8, virtual false, abstract: false, final false
   inline void set_GlobalIndex(int32_t value);
 
-  /// @brief Method set_Index, addr 0x6777f08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Index, addr 0x675f180, size 0x8, virtual false, abstract: false, final false
   inline void set_Index(int32_t value);
 
-  /// @brief Method set_IsOptionalValueType, addr 0x6777f20, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_IsOptionalValueType, addr 0x675f198, size 0x10, virtual false, abstract: false, final false
   inline void set_IsOptionalValueType(bool value);
 
-  /// @brief Method set_IsReturnValue, addr 0x6777f3c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_IsReturnValue, addr 0x675f1b4, size 0x20, virtual false, abstract: false, final false
   inline void set_IsReturnValue(bool value);
 
-  /// @brief Method set_Name, addr 0x6777860, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x675ead8, size 0x8, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
-  /// @brief Method set_TypeData, addr 0x6777ef8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_TypeData, addr 0x675f170, size 0x8, virtual false, abstract: false, final false
   inline void set_TypeData(::System::Xml::Serialization::TypeData* value);
 
 protected:
@@ -229,7 +229,7 @@ public:
   XmlTypeMapMember(XmlTypeMapMember const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11520 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11518 };
 
   /// @brief Field _name, offset: 0x10, size: 0x8, def value: None
   ::StringW ____name;

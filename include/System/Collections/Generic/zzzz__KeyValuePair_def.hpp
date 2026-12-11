@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/Generic/KeyValuePair.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(KeyValuePair)
 namespace System {
 class Object;
@@ -23,7 +23,7 @@ namespace System::Collections::Generic {
 class CORDL_TYPE KeyValuePair : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method PairToString, addr 0x6048550, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method PairToString, addr 0x602f7bc, size 0xf0, virtual false, abstract: false, final false
   static inline ::StringW PairToString(::System::Object* key, ::System::Object* value);
 
 protected:

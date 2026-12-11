@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NetworkPlayerOptionsTableCell.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__TableCell_def.hpp"
 #include "TMPro/zzzz__TextMeshProUGUI_def.hpp"
 #include "UnityEngine/UI/zzzz__Button_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(NetworkPlayerOptionsTableCell)
 namespace GlobalNamespace {
 class INetworkPlayer;
@@ -42,27 +42,27 @@ public:
 
   __declspec(property(get = get_player, put = set_player)) ::GlobalNamespace::INetworkPlayer* player;
 
-  /// @brief Method Block, addr 0x5e6bf28, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Block, addr 0x5e53194, size 0xb0, virtual false, abstract: false, final false
   inline void Block();
 
-  /// @brief Method Invite, addr 0x5e6c138, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Invite, addr 0x5e533a4, size 0xb0, virtual false, abstract: false, final false
   inline void Invite();
 
-  /// @brief Method Join, addr 0x5e6c088, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Join, addr 0x5e532f4, size 0xb0, virtual false, abstract: false, final false
   inline void Join();
 
-  /// @brief Method Kick, addr 0x5e6c1e8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Kick, addr 0x5e53454, size 0xb0, virtual false, abstract: false, final false
   inline void Kick();
 
-  /// @brief Method Leave, addr 0x5e6c298, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Leave, addr 0x5e53504, size 0xb0, virtual false, abstract: false, final false
   inline void Leave();
 
   static inline ::GlobalNamespace::NetworkPlayerOptionsTableCell* New_ctor();
 
-  /// @brief Method Refresh, addr 0x5e6b254, size 0xcd4, virtual false, abstract: false, final false
+  /// @brief Method Refresh, addr 0x5e524c0, size 0xcd4, virtual false, abstract: false, final false
   inline void Refresh();
 
-  /// @brief Method Unblock, addr 0x5e6bfd8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Unblock, addr 0x5e53244, size 0xb0, virtual false, abstract: false, final false
   inline void Unblock();
 
   constexpr ::HMUI::ButtonBinder* const& __cordl_internal_get__buttonBinder() const;
@@ -89,13 +89,13 @@ public:
 
   constexpr void __cordl_internal_set__player(::GlobalNamespace::INetworkPlayer* value);
 
-  /// @brief Method .ctor, addr 0x5e6c348, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e535b4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_player, addr 0x5e6b244, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_player, addr 0x5e524b0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::INetworkPlayer* get_player();
 
-  /// @brief Method set_player, addr 0x5e6b24c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_player, addr 0x5e524b8, size 0x8, virtual false, abstract: false, final false
   inline void set_player(::GlobalNamespace::INetworkPlayer* value);
 
 protected:

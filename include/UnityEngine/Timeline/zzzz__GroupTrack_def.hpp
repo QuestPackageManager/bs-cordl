@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/GroupTrack.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Timeline/zzzz__TrackAsset_def.hpp"
@@ -30,15 +30,15 @@ public:
   // Declarations
   __declspec(property(get = get_outputs)) ::System::Collections::Generic::IEnumerable_1<::UnityEngine::Playables::PlayableBinding>* outputs;
 
-  /// @brief Method CanCompileClips, addr 0x6e2d92c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CanCompileClips, addr 0x6e14ba4, size 0x8, virtual true, abstract: false, final false
   inline bool CanCompileClips();
 
   static inline ::UnityEngine::Timeline::GroupTrack* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6e2d990, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e14c08, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_outputs, addr 0x6e2d934, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method get_outputs, addr 0x6e14bac, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::UnityEngine::Playables::PlayableBinding>* get_outputs();
 
 protected:
@@ -56,7 +56,7 @@ public:
   GroupTrack(GroupTrack const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19372 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19370 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

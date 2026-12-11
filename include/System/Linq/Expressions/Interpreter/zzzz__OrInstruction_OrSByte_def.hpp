@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/OrInstruction_OrSByte.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__OrInstruction_def.hpp"
@@ -25,10 +25,10 @@ public:
   // Declarations
   static inline ::GlobalNamespace::OrInstruction_OrSByte* New_ctor();
 
-  /// @brief Method Run, addr 0x6414cd4, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method Run, addr 0x63fbf4c, size 0xa8, virtual true, abstract: false, final false
   inline int32_t Run(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
-  /// @brief Method .ctor, addr 0x6414cb0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63fbf28, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -46,7 +46,7 @@ public:
   OrInstruction_OrSByte(OrInstruction_OrSByte const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17118 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17116 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

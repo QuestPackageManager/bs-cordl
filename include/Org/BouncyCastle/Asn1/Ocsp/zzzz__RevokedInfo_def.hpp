@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Ocsp/RevokedInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
@@ -47,10 +47,10 @@ public:
   /// @brief Field revocationTime, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_revocationTime, put = __cordl_internal_set_revocationTime)) ::Org::BouncyCastle::Asn1::DerGeneralizedTime* revocationTime;
 
-  /// @brief Method GetInstance, addr 0x370a6f4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x36f4f0c, size 0x14, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Ocsp::RevokedInfo* GetInstance(::Org::BouncyCastle::Asn1::Asn1TaggedObject* obj, bool explicitly);
 
-  /// @brief Method GetInstance, addr 0x370da70, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x36f8288, size 0x184, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Ocsp::RevokedInfo* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::Ocsp::RevokedInfo* New_ctor(::Org::BouncyCastle::Asn1::DerGeneralizedTime* revocationTime);
@@ -59,7 +59,7 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::Ocsp::RevokedInfo* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method ToAsn1Object, addr 0x370de30, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x36f8648, size 0x118, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::X509::CrlReason* const& __cordl_internal_get_revocationReason() const;
@@ -74,19 +74,19 @@ public:
 
   constexpr void __cordl_internal_set_revocationTime(::Org::BouncyCastle::Asn1::DerGeneralizedTime* value);
 
-  /// @brief Method .ctor, addr 0x370ddc0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36f85d8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::DerGeneralizedTime* revocationTime);
 
-  /// @brief Method .ctor, addr 0x370ddc8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36f85e0, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::DerGeneralizedTime* revocationTime, ::Org::BouncyCastle::Asn1::X509::CrlReason* revocationReason);
 
-  /// @brief Method .ctor, addr 0x370dbf4, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36f840c, size 0x1cc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method get_RevocationReason, addr 0x370de28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RevocationReason, addr 0x36f8640, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::CrlReason* get_RevocationReason();
 
-  /// @brief Method get_RevocationTime, addr 0x370de20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RevocationTime, addr 0x36f8638, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::DerGeneralizedTime* get_RevocationTime();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/LabelTarget.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LabelTarget)
 namespace System {
 class Type;
@@ -35,7 +35,7 @@ public:
 
   static inline ::System::Linq::Expressions::LabelTarget* New_ctor(::System::Type* type, ::StringW name);
 
-  /// @brief Method ToString, addr 0x63dfa88, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x63c6d00, size 0x58, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::StringW const& __cordl_internal_get__Name_k__BackingField() const;
@@ -50,15 +50,15 @@ public:
 
   constexpr void __cordl_internal_set__Type_k__BackingField(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x63dfa70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63c6ce8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type, ::StringW name);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x63dfa78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x63c6cf0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Type, addr 0x63dfa80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Type, addr 0x63c6cf8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_Type();
 
 protected:
@@ -76,7 +76,7 @@ public:
   LabelTarget(LabelTarget const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16743 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16741 };
 
   /// [CompilerGenerated]
   /// @brief Field <Name>k__BackingField, offset: 0x10, size: 0x8, def value: None

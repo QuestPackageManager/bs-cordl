@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/UserIdPacket.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__ContainedPacket_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(UserIdPacket)
 namespace Org::BouncyCastle::Bcpg {
@@ -31,10 +31,10 @@ public:
   /// @brief Field idData, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_idData, put = __cordl_internal_set_idData)) ::ArrayW<uint8_t> idData;
 
-  /// @brief Method Encode, addr 0x3951b10, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x393c328, size 0x20, virtual true, abstract: false, final false
   inline void Encode(::Org::BouncyCastle::Bcpg::BcpgOutputStream* bcpgOut);
 
-  /// @brief Method GetId, addr 0x3951ad4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetId, addr 0x393c2ec, size 0x3c, virtual false, abstract: false, final false
   inline ::StringW GetId();
 
   static inline ::Org::BouncyCastle::Bcpg::UserIdPacket* New_ctor(::Org::BouncyCastle::Bcpg::BcpgInputStream* bcpgIn);
@@ -47,10 +47,10 @@ public:
 
   constexpr void __cordl_internal_set_idData(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x394bb14, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x393632c, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::BcpgInputStream* bcpgIn);
 
-  /// @brief Method .ctor, addr 0x3951a90, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x393c2a8, size 0x44, virtual false, abstract: false, final false
   inline void _ctor(::StringW id);
 
 protected:

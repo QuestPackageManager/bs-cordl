@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/VolumeDebugSettings_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Rendering/zzzz__Volume_def.hpp"
 #include "UnityEngine/zzzz__Camera_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(VolumeDebugSettings_1)
@@ -166,7 +166,7 @@ public:
   VolumeDebugSettings_1___c(VolumeDebugSettings_1___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8935 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8933 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -214,7 +214,7 @@ public:
   VolumeDebugSettings_1___c__DisplayClass22_0(VolumeDebugSettings_1___c__DisplayClass22_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8936 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8934 };
 
   /// @brief Field value, offset: 0x10, size: 0x8, def value: None
   ::System::Type* ___value;
@@ -468,7 +468,7 @@ public:
   VolumeDebugSettings_1(VolumeDebugSettings_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8937 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8935 };
 
   /// [CompilerGenerated]
   /// @brief Field <selectedComponent>k__BackingField, offset: 0x10, size: 0x4, def value: None

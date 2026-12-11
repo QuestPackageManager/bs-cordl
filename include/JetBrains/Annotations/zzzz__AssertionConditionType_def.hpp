@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/AssertionConditionType.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -60,7 +60,7 @@ public:
   static ::JetBrains::Annotations::AssertionConditionType const IS_TRUE;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23535 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23451 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };

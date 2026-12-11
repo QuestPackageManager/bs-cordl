@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Util/TokenizerStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TokenizerStream)
 namespace System::Security::Util {
@@ -51,36 +51,36 @@ public:
   /// @brief Field m_lastTokens, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_m_lastTokens, put = __cordl_internal_set_m_lastTokens)) ::System::Security::Util::TokenizerShortBlock* m_lastTokens;
 
-  /// @brief Method AddString, addr 0x5f486f4, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method AddString, addr 0x5f2f960, size 0xd8, virtual false, abstract: false, final false
   inline void AddString(::StringW str);
 
-  /// @brief Method AddToken, addr 0x5f485f0, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method AddToken, addr 0x5f2f85c, size 0xf0, virtual false, abstract: false, final false
   inline void AddToken(int16_t token);
 
-  /// @brief Method GetNextFullToken, addr 0x5f4835c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetNextFullToken, addr 0x5f2f5c8, size 0x78, virtual false, abstract: false, final false
   inline int16_t GetNextFullToken();
 
-  /// @brief Method GetNextString, addr 0x5f47360, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetNextString, addr 0x5f2e5cc, size 0x78, virtual false, abstract: false, final false
   inline ::StringW GetNextString();
 
-  /// @brief Method GetNextToken, addr 0x5f472d4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetNextToken, addr 0x5f2e540, size 0x14, virtual false, abstract: false, final false
   inline int16_t GetNextToken();
 
-  /// @brief Method GetTokenCount, addr 0x5f48a70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetTokenCount, addr 0x5f2fcdc, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetTokenCount();
 
-  /// @brief Method GoToPosition, addr 0x5f47d38, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GoToPosition, addr 0x5f2efa4, size 0x60, virtual false, abstract: false, final false
   inline void GoToPosition(int32_t position);
 
   static inline ::System::Security::Util::TokenizerStream* New_ctor();
 
-  /// @brief Method Reset, addr 0x5f48340, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x5f2f5ac, size 0x1c, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method TagLastToken, addr 0x5f472ec, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method TagLastToken, addr 0x5f2e558, size 0x74, virtual false, abstract: false, final false
   inline void TagLastToken(int16_t tag);
 
-  /// @brief Method ThrowAwayNextString, addr 0x5f472e8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ThrowAwayNextString, addr 0x5f2e554, size 0x4, virtual false, abstract: false, final false
   inline void ThrowAwayNextString();
 
   constexpr int32_t const& __cordl_internal_get_m_countTokens() const;
@@ -131,7 +131,7 @@ public:
 
   constexpr void __cordl_internal_set_m_lastTokens(::System::Security::Util::TokenizerShortBlock* value);
 
-  /// @brief Method .ctor, addr 0x5f482a8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f2f514, size 0x98, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

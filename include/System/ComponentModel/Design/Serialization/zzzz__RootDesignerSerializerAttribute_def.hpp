@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/Design/Serialization/RootDesignerSerializerAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RootDesignerSerializerAttribute)
 namespace System {
 class Object;
@@ -68,14 +68,14 @@ public:
 
   constexpr void __cordl_internal_set__typeId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x68521cc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6839444, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW serializerTypeName, ::StringW baseSerializerTypeName, bool reloadable);
 
   /// [CompilerGenerated]
-  /// @brief Method get_SerializerBaseTypeName, addr 0x68521d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SerializerBaseTypeName, addr 0x6839450, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_SerializerBaseTypeName();
 
-  /// @brief Method get_TypeId, addr 0x68521e0, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method get_TypeId, addr 0x6839458, size 0x90, virtual true, abstract: false, final false
   inline ::System::Object* get_TypeId();
 
 protected:
@@ -93,7 +93,7 @@ public:
   RootDesignerSerializerAttribute(RootDesignerSerializerAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12302 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12300 };
 
   /// @brief Field _typeId, offset: 0x10, size: 0x8, def value: None
   ::StringW ____typeId;

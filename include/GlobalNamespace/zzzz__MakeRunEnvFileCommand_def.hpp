@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MakeRunEnvFileCommand.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__MakeRunsongFileBaseCommand_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MakeRunEnvFileCommand)
 namespace GlobalNamespace {
@@ -50,13 +50,13 @@ public:
 
   __declspec(property(get = get_description)) ::StringW description;
 
-  /// @brief Method GetAllEnvironmentsSongsFromPack, addr 0x358b350, size 0x478, virtual false, abstract: false, final false
+  /// @brief Method GetAllEnvironmentsSongsFromPack, addr 0x3575b68, size 0x478, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Collections::Generic::List_1<::GlobalNamespace::BeatmapLevel*>*>*
   GetAllEnvironmentsSongsFromPack(::GlobalNamespace::BeatmapLevelPack* pack, ::GlobalNamespace::BeatmapDifficulty difficulty, ::StringW characteristic);
 
   static inline ::GlobalNamespace::MakeRunEnvFileCommand* New_ctor();
 
-  /// @brief Method TryGetLevelsToPlay, addr 0x358a9b0, size 0x9a0, virtual true, abstract: false, final false
+  /// @brief Method TryGetLevelsToPlay, addr 0x35751c8, size 0x9a0, virtual true, abstract: false, final false
   inline bool TryGetLevelsToPlay(int32_t desiredNumberOfLevels, ::StringW characteristic, ::GlobalNamespace::BeatmapDifficulty difficulty,
                                  ::by_ref<::System::Collections::Generic::List_1<::GlobalNamespace::ConsoleMessage>*> messages,
                                  ::by_ref<::System::Collections::Generic::List_1<::GlobalNamespace::BeatmapLevel*>*> levelsToPlay);
@@ -67,13 +67,13 @@ public:
 
   constexpr void __cordl_internal_set__envId(::GlobalNamespace::RequiredArgument_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x358b7c8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3575fe0, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_commandName, addr 0x358a928, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_commandName, addr 0x3575140, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_commandName();
 
-  /// @brief Method get_description, addr 0x358a96c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_description, addr 0x3575184, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_description();
 
 protected:
@@ -91,7 +91,7 @@ public:
   MakeRunEnvFileCommand(MakeRunEnvFileCommand const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19790 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19788 };
 
   /// @brief Field _envId, offset: 0x70, size: 0x8, def value: None
   ::GlobalNamespace::RequiredArgument_1<::StringW>* ____envId;

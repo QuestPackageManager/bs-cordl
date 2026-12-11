@@ -10,7 +10,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::IntegerTime::RationalTime_TicksPerSecond::*)(uint32_t, uint32_t)>(&::Unity::IntegerTime::RationalTime_TicksPerSecond::_ctor)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x6eec464;
+  constexpr static std::size_t addrs = 0x6ed36dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -24,7 +24,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::Unity::IntegerTime::RationalTime_TicksPerSecond::*)(::Unity::IntegerTime::RationalTime_TicksPerSecond)>(
     &::Unity::IntegerTime::RationalTime_TicksPerSecond::Equals)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6eec588;
+  constexpr static std::size_t addrs = 0x6ed3800;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::IntegerTime::RationalTime_TicksPerSecond>(),
@@ -37,7 +37,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::Unity::IntegerTime::RationalTime_TicksPerSecond::*)(::System::Object*)>(&::Unity::IntegerTime::RationalTime_TicksPerSecond::Equals)> {
   constexpr static std::size_t size = 0x98;
-  constexpr static std::size_t addrs = 0x6eec5b0;
+  constexpr static std::size_t addrs = 0x6ed3828;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -50,7 +50,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::Unity::IntegerTime::RationalTime_TicksPerSecond::*)()>(&::Unity::IntegerTime::RationalTime_TicksPerSecond::GetHashCode)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x6eec648;
+  constexpr static std::size_t addrs = 0x6ed38c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -63,7 +63,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::by_ref<uint32_t>, ::by_ref<uint32_t>)>(&::Unity::IntegerTime::RationalTime_TicksPerSecond::Simplify)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6eec4dc;
+  constexpr static std::size_t addrs = 0x6ed3754;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::IntegerTime::RationalTime_TicksPerSecond>(),
@@ -76,7 +76,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t, uint32_t)>(&::Unity::IntegerTime::RationalTime_TicksPerSecond::Gcd)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x6eec6c4;
+  constexpr static std::size_t addrs = 0x6ed393c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -227,7 +227,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int64_t (::Unity::IntegerTime::RationalTime::*)()>(&::Unity::IntegerTime::RationalTime::get_Count)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6eec35c;
+  constexpr static std::size_t addrs = 0x6ed35d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::IntegerTime::RationalTime>(), { "get_Count", {}, {} })));
@@ -240,7 +240,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::IntegerTime::DiscreteTime (*)(::Unity::IntegerTime::RationalTime)>(
     &::Unity::IntegerTime::RationalTime::op_Explicit___Unity__IntegerTime__DiscreteTime)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6eec364;
+  constexpr static std::size_t addrs = 0x6ed35dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

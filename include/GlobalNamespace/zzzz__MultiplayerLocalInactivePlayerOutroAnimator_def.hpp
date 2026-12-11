@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLocalInactivePlayerOutroAnimator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -34,7 +34,7 @@ public:
 
   static inline ::GlobalNamespace::MultiplayerLocalInactivePlayerOutroAnimator* New_ctor();
 
-  /// @brief Method Start, addr 0x5e20d1c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e07e8c, size 0x3c, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::GlobalNamespace::MultiplayerController> const& __cordl_internal_get__multiplayerController() const;
@@ -49,7 +49,7 @@ public:
 
   constexpr void __cordl_internal_set__outroPlayableDirector(::UnityW<::UnityEngine::Playables::PlayableDirector> value);
 
-  /// @brief Method .ctor, addr 0x5e20d58, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e07ec8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/RecPlay/PlayerPoseFrames.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/RecPlay/zzzz__PoseFrame_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(PlayerPoseFrames)
 namespace BeatSaber::RecPlay {
@@ -34,7 +34,7 @@ public:
   constexpr PlayerPoseFrames(::ArrayW<::BeatSaber::RecPlay::PoseFrame> head, ::ArrayW<::BeatSaber::RecPlay::PoseFrame> leftHand, ::ArrayW<::BeatSaber::RecPlay::PoseFrame> rightHand) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24145 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24061 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

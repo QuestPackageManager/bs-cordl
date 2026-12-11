@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaDerivationMethod_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlSchemaForm_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlSchemaParticle_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSchemaElement)
 namespace System::Xml::Schema {
 class SchemaElementDecl;
@@ -189,24 +189,24 @@ public:
   /// @brief Field typeName, offset 0xb0, size 0x8
   __declspec(property(get = __cordl_internal_get_typeName, put = __cordl_internal_set_typeName)) ::System::Xml::XmlQualifiedName* typeName;
 
-  /// @brief Method Clone, addr 0x6695958, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Clone, addr 0x667cbd0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObject* Clone();
 
-  /// @brief Method Clone, addr 0x6690458, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method Clone, addr 0x66776d0, size 0x1f0, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObject* Clone(::System::Xml::Schema::XmlSchema* parentSchema);
 
   static inline ::System::Xml::Schema::XmlSchemaElement* New_ctor();
 
-  /// @brief Method SetBlockResolved, addr 0x66958bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetBlockResolved, addr 0x667cb34, size 0x8, virtual false, abstract: false, final false
   inline void SetBlockResolved(::System::Xml::Schema::XmlSchemaDerivationMethod value);
 
-  /// @brief Method SetElementType, addr 0x66958b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetElementType, addr 0x667cb2c, size 0x8, virtual false, abstract: false, final false
   inline void SetElementType(::System::Xml::Schema::XmlSchemaType* value);
 
-  /// @brief Method SetFinalResolved, addr 0x66958c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetFinalResolved, addr 0x667cb3c, size 0x8, virtual false, abstract: false, final false
   inline void SetFinalResolved(::System::Xml::Schema::XmlSchemaDerivationMethod value);
 
-  /// @brief Method SetQualifiedName, addr 0x66958ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetQualifiedName, addr 0x667cb24, size 0x8, virtual false, abstract: false, final false
   inline void SetQualifiedName(::System::Xml::XmlQualifiedName* value);
 
   constexpr ::System::Xml::Schema::XmlSchemaDerivationMethod const& __cordl_internal_get_block() const;
@@ -335,124 +335,124 @@ public:
 
   constexpr void __cordl_internal_set_typeName(::System::Xml::XmlQualifiedName* value);
 
-  /// @brief Method .ctor, addr 0x6695960, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667cbd8, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Block, addr 0x66955b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Block, addr 0x667c830, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDerivationMethod get_Block();
 
-  /// @brief Method get_BlockResolved, addr 0x669589c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BlockResolved, addr 0x667cb14, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDerivationMethod get_BlockResolved();
 
-  /// @brief Method get_Constraints, addr 0x6695824, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_Constraints, addr 0x667ca9c, size 0x68, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObjectCollection* get_Constraints();
 
-  /// @brief Method get_DefaultValue, addr 0x66955c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultValue, addr 0x667c840, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_DefaultValue();
 
-  /// @brief Method get_ElementDecl, addr 0x669591c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ElementDecl, addr 0x667cb94, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::SchemaElementDecl* get_ElementDecl();
 
-  /// @brief Method get_ElementSchemaType, addr 0x6695894, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ElementSchemaType, addr 0x667cb0c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaType* get_ElementSchemaType();
 
-  /// @brief Method get_Final, addr 0x66955d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Final, addr 0x667c850, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDerivationMethod get_Final();
 
-  /// @brief Method get_FinalResolved, addr 0x66958a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FinalResolved, addr 0x667cb1c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDerivationMethod get_FinalResolved();
 
-  /// @brief Method get_FixedValue, addr 0x66955e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FixedValue, addr 0x667c860, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_FixedValue();
 
-  /// @brief Method get_Form, addr 0x66955f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Form, addr 0x667c870, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaForm get_Form();
 
-  /// @brief Method get_HasAbstractAttribute, addr 0x6695638, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HasAbstractAttribute, addr 0x667c8b0, size 0x8, virtual false, abstract: false, final false
   inline bool get_HasAbstractAttribute();
 
-  /// @brief Method get_HasConstraints, addr 0x66958cc, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method get_HasConstraints, addr 0x667cb44, size 0x40, virtual false, abstract: false, final false
   inline bool get_HasConstraints();
 
-  /// @brief Method get_HasNillableAttribute, addr 0x6695630, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HasNillableAttribute, addr 0x667c8a8, size 0x8, virtual false, abstract: false, final false
   inline bool get_HasNillableAttribute();
 
-  /// @brief Method get_IsAbstract, addr 0x66955a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsAbstract, addr 0x667c818, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsAbstract();
 
-  /// @brief Method get_IsLocalTypeDerivationChecked, addr 0x669590c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsLocalTypeDerivationChecked, addr 0x667cb84, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsLocalTypeDerivationChecked();
 
-  /// @brief Method get_IsNillable, addr 0x6695618, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsNillable, addr 0x667c890, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsNillable();
 
-  /// @brief Method get_Name, addr 0x6695608, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x667c880, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_NameAttribute, addr 0x669592c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NameAttribute, addr 0x667cba4, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_NameAttribute();
 
-  /// @brief Method get_NameString, addr 0x669593c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_NameString, addr 0x667cbb4, size 0x1c, virtual true, abstract: false, final false
   inline ::StringW get_NameString();
 
-  /// @brief Method get_QualifiedName, addr 0x669588c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_QualifiedName, addr 0x667cb04, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* get_QualifiedName();
 
-  /// @brief Method get_RefName, addr 0x6695640, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RefName, addr 0x667c8b8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* get_RefName();
 
-  /// @brief Method get_SchemaType, addr 0x6695814, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SchemaType, addr 0x667ca8c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaType* get_SchemaType();
 
-  /// @brief Method get_SchemaTypeName, addr 0x6695778, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SchemaTypeName, addr 0x667c9f0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* get_SchemaTypeName();
 
-  /// @brief Method get_SubstitutionGroup, addr 0x66956dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SubstitutionGroup, addr 0x667c954, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* get_SubstitutionGroup();
 
-  /// @brief Method set_Block, addr 0x66955c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Block, addr 0x667c838, size 0x8, virtual false, abstract: false, final false
   inline void set_Block(::System::Xml::Schema::XmlSchemaDerivationMethod value);
 
-  /// @brief Method set_DefaultValue, addr 0x66955d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_DefaultValue, addr 0x667c848, size 0x8, virtual false, abstract: false, final false
   inline void set_DefaultValue(::StringW value);
 
-  /// @brief Method set_ElementDecl, addr 0x6695924, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ElementDecl, addr 0x667cb9c, size 0x8, virtual false, abstract: false, final false
   inline void set_ElementDecl(::System::Xml::Schema::SchemaElementDecl* value);
 
-  /// @brief Method set_Final, addr 0x66955e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Final, addr 0x667c858, size 0x8, virtual false, abstract: false, final false
   inline void set_Final(::System::Xml::Schema::XmlSchemaDerivationMethod value);
 
-  /// @brief Method set_FixedValue, addr 0x66955f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_FixedValue, addr 0x667c868, size 0x8, virtual false, abstract: false, final false
   inline void set_FixedValue(::StringW value);
 
-  /// @brief Method set_Form, addr 0x6695600, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Form, addr 0x667c878, size 0x8, virtual false, abstract: false, final false
   inline void set_Form(::System::Xml::Schema::XmlSchemaForm value);
 
-  /// @brief Method set_IsAbstract, addr 0x66955a8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_IsAbstract, addr 0x667c820, size 0x10, virtual false, abstract: false, final false
   inline void set_IsAbstract(bool value);
 
-  /// @brief Method set_IsLocalTypeDerivationChecked, addr 0x6695914, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IsLocalTypeDerivationChecked, addr 0x667cb8c, size 0x8, virtual false, abstract: false, final false
   inline void set_IsLocalTypeDerivationChecked(bool value);
 
-  /// @brief Method set_IsNillable, addr 0x6695620, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_IsNillable, addr 0x667c898, size 0x10, virtual false, abstract: false, final false
   inline void set_IsNillable(bool value);
 
-  /// @brief Method set_Name, addr 0x6695610, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x667c888, size 0x8, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
-  /// @brief Method set_NameAttribute, addr 0x6695934, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_NameAttribute, addr 0x667cbac, size 0x8, virtual true, abstract: false, final false
   inline void set_NameAttribute(::StringW value);
 
-  /// @brief Method set_RefName, addr 0x6695648, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method set_RefName, addr 0x667c8c0, size 0x94, virtual false, abstract: false, final false
   inline void set_RefName(::System::Xml::XmlQualifiedName* value);
 
-  /// @brief Method set_SchemaType, addr 0x669581c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SchemaType, addr 0x667ca94, size 0x8, virtual false, abstract: false, final false
   inline void set_SchemaType(::System::Xml::Schema::XmlSchemaType* value);
 
-  /// @brief Method set_SchemaTypeName, addr 0x6695780, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method set_SchemaTypeName, addr 0x667c9f8, size 0x94, virtual false, abstract: false, final false
   inline void set_SchemaTypeName(::System::Xml::XmlQualifiedName* value);
 
-  /// @brief Method set_SubstitutionGroup, addr 0x66956e4, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method set_SubstitutionGroup, addr 0x667c95c, size 0x94, virtual false, abstract: false, final false
   inline void set_SubstitutionGroup(::System::Xml::XmlQualifiedName* value);
 
 protected:
@@ -470,7 +470,7 @@ public:
   XmlSchemaElement(XmlSchemaElement const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11737 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11735 };
 
   /// @brief Field isAbstract, offset: 0x74, size: 0x1, def value: None
   bool ___isAbstract;

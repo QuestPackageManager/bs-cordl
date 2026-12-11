@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Schema/JsonSchemaNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(JsonSchemaNode)
 namespace Newtonsoft::Json::Schema {
 class JsonSchemaNode___c;
@@ -58,13 +58,13 @@ public:
 
   static inline ::Newtonsoft::Json::Schema::JsonSchemaNode___c* New_ctor();
 
-  /// @brief Method <GetId>b__26_0, addr 0x61bdbf8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <GetId>b__26_0, addr 0x61a4e64, size 0x14, virtual false, abstract: false, final false
   inline ::StringW _GetId_b__26_0(::Newtonsoft::Json::Schema::JsonSchema* s);
 
-  /// @brief Method <GetId>b__26_1, addr 0x61bdc0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetId>b__26_1, addr 0x61a4e78, size 0x8, virtual false, abstract: false, final false
   inline ::StringW _GetId_b__26_1(::StringW id);
 
-  /// @brief Method .ctor, addr 0x61bdbf4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61a4e60, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Newtonsoft::Json::Schema::JsonSchemaNode___c* getStaticF___9();
@@ -94,7 +94,7 @@ public:
   JsonSchemaNode___c(JsonSchemaNode___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13798 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13796 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -155,10 +155,10 @@ public:
   __declspec(property(get = __cordl_internal_get__Schemas_k__BackingField,
                       put = __cordl_internal_set__Schemas_k__BackingField)) ::System::Collections::ObjectModel::ReadOnlyCollection_1<::Newtonsoft::Json::Schema::JsonSchema*>* _Schemas_k__BackingField;
 
-  /// @brief Method Combine, addr 0x61bd1fc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Combine, addr 0x61a4468, size 0x6c, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Schema::JsonSchemaNode* Combine(::Newtonsoft::Json::Schema::JsonSchema* schema);
 
-  /// @brief Method GetId, addr 0x61bcdc0, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method GetId, addr 0x61a402c, size 0x264, virtual false, abstract: false, final false
   static inline ::StringW GetId(::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Schema::JsonSchema*>* schemata);
 
   static inline ::Newtonsoft::Json::Schema::JsonSchemaNode* New_ctor(::Newtonsoft::Json::Schema::JsonSchema* schema);
@@ -207,46 +207,46 @@ public:
 
   constexpr void __cordl_internal_set__Schemas_k__BackingField(::System::Collections::ObjectModel::ReadOnlyCollection_1<::Newtonsoft::Json::Schema::JsonSchema*>* value);
 
-  /// @brief Method .ctor, addr 0x61bd024, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61a4290, size 0x1d8, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::Schema::JsonSchema* schema);
 
-  /// @brief Method .ctor, addr 0x61bd95c, size 0x244, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61a4bc8, size 0x244, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::Schema::JsonSchemaNode* source, ::Newtonsoft::Json::Schema::JsonSchema* schema);
 
   /// [CompilerGenerated]
-  /// @brief Method get_AdditionalItems, addr 0x61bd94c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AdditionalItems, addr 0x61a4bb8, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Schema::JsonSchemaNode* get_AdditionalItems();
 
   /// [CompilerGenerated]
-  /// @brief Method get_AdditionalProperties, addr 0x61bd93c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AdditionalProperties, addr 0x61a4ba8, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Schema::JsonSchemaNode* get_AdditionalProperties();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Id, addr 0x61bd914, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Id, addr 0x61a4b80, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Id();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Items, addr 0x61bd934, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Items, addr 0x61a4ba0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::Newtonsoft::Json::Schema::JsonSchemaNode*>* get_Items();
 
   /// [CompilerGenerated]
-  /// @brief Method get_PatternProperties, addr 0x61bd92c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PatternProperties, addr 0x61a4b98, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::StringW, ::Newtonsoft::Json::Schema::JsonSchemaNode*>* get_PatternProperties();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Properties, addr 0x61bd924, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Properties, addr 0x61a4b90, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::StringW, ::Newtonsoft::Json::Schema::JsonSchemaNode*>* get_Properties();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Schemas, addr 0x61bd91c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Schemas, addr 0x61a4b88, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::ObjectModel::ReadOnlyCollection_1<::Newtonsoft::Json::Schema::JsonSchema*>* get_Schemas();
 
   /// [CompilerGenerated]
-  /// @brief Method set_AdditionalItems, addr 0x61bd954, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AdditionalItems, addr 0x61a4bc0, size 0x8, virtual false, abstract: false, final false
   inline void set_AdditionalItems(::Newtonsoft::Json::Schema::JsonSchemaNode* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_AdditionalProperties, addr 0x61bd944, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AdditionalProperties, addr 0x61a4bb0, size 0x8, virtual false, abstract: false, final false
   inline void set_AdditionalProperties(::Newtonsoft::Json::Schema::JsonSchemaNode* value);
 
 protected:
@@ -264,7 +264,7 @@ public:
   JsonSchemaNode(JsonSchemaNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13799 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13797 };
 
   /// [CompilerGenerated]
   /// @brief Field <Id>k__BackingField, offset: 0x10, size: 0x8, def value: None

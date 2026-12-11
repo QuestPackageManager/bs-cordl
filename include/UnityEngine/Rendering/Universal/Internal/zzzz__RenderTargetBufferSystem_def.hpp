@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/Internal/RenderTargetBufferSystem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__FilterMode_def.hpp"
 #include "UnityEngine/zzzz__RenderTextureDescriptor_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RenderTargetBufferSystem)
@@ -54,7 +54,7 @@ public:
   constexpr RenderTargetBufferSystem_SwapBuffer(::UnityEngine::Rendering::RTHandle* rtMSAA, ::UnityEngine::Rendering::RTHandle* rtResolve, ::StringW name, int32_t msaa) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13355 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13353 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -116,36 +116,36 @@ public:
   /// @brief Field m_FilterMode, offset 0x50, size 0x4
   __declspec(property(get = __cordl_internal_get_m_FilterMode, put = __cordl_internal_set_m_FilterMode)) ::UnityEngine::FilterMode m_FilterMode;
 
-  /// @brief Method Clear, addr 0x6d70918, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6d57b90, size 0x80, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Dispose, addr 0x6d7050c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6d57784, size 0x54, virtual false, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method EnableMSAA, addr 0x6d70a7c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method EnableMSAA, addr 0x6d57cf4, size 0x80, virtual false, abstract: false, final false
   inline void EnableMSAA(bool enable);
 
-  /// @brief Method GetBackBuffer, addr 0x6d705a8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetBackBuffer, addr 0x6d57820, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RTHandle* GetBackBuffer(::UnityEngine::Rendering::CommandBuffer* cmd);
 
-  /// @brief Method GetBufferA, addr 0x6d70afc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetBufferA, addr 0x6d57d74, size 0x28, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RTHandle* GetBufferA();
 
-  /// @brief Method GetFrontBuffer, addr 0x6d70828, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method GetFrontBuffer, addr 0x6d57aa0, size 0x8c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RTHandle* GetFrontBuffer(::UnityEngine::Rendering::CommandBuffer* cmd);
 
   static inline ::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem* New_ctor(::StringW name);
 
-  /// @brief Method PeekBackBuffer, addr 0x6d70560, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method PeekBackBuffer, addr 0x6d577d8, size 0x48, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RTHandle* PeekBackBuffer();
 
-  /// @brief Method ReAllocate, addr 0x6d705c0, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method ReAllocate, addr 0x6d57838, size 0x268, virtual false, abstract: false, final false
   inline void ReAllocate(::UnityEngine::Rendering::CommandBuffer* cmd);
 
-  /// @brief Method SetCameraSettings, addr 0x6d70998, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method SetCameraSettings, addr 0x6d57c10, size 0xe4, virtual false, abstract: false, final false
   inline void SetCameraSettings(::UnityEngine::RenderTextureDescriptor desc, ::UnityEngine::FilterMode filterMode);
 
-  /// @brief Method Swap, addr 0x6d708b4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Swap, addr 0x6d57b2c, size 0x64, virtual false, abstract: false, final false
   inline void Swap();
 
   constexpr ::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem_SwapBuffer const& __cordl_internal_get_m_A() const;
@@ -172,17 +172,17 @@ public:
 
   constexpr void __cordl_internal_set_m_FilterMode(::UnityEngine::FilterMode value);
 
-  /// @brief Method .ctor, addr 0x6d70474, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d576ec, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
   static inline bool getStaticF_m_AisBackBuffer();
 
   static inline ::UnityEngine::RenderTextureDescriptor getStaticF_m_Desc();
 
-  /// @brief Method get_backBuffer, addr 0x6d70394, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_backBuffer, addr 0x6d5760c, size 0x70, virtual false, abstract: false, final false
   inline ::by_ref<::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem_SwapBuffer> get_backBuffer();
 
-  /// @brief Method get_frontBuffer, addr 0x6d70404, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_frontBuffer, addr 0x6d5767c, size 0x70, virtual false, abstract: false, final false
   inline ::by_ref<::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem_SwapBuffer> get_frontBuffer();
 
   static inline void setStaticF_m_AisBackBuffer(bool value);
@@ -204,7 +204,7 @@ public:
   RenderTargetBufferSystem(RenderTargetBufferSystem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13356 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13354 };
 
   /// @brief Field m_A, offset: 0x10, size: 0x20, def value: None
   ::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem_SwapBuffer ___m_A;

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AudioClip.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
 #include "UnityEngine/Audio/zzzz__AudioResource_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(AudioClip)
@@ -85,12 +85,12 @@ namespace UnityEngine {
 class CORDL_TYPE AudioClip_PCMReaderCallback : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x6edb198, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6ec2410, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::ArrayW<float_t> data);
 
   static inline ::UnityEngine::AudioClip_PCMReaderCallback* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6edb11c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ec2394, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -108,7 +108,7 @@ public:
   AudioClip_PCMReaderCallback(AudioClip_PCMReaderCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20367 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20365 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -123,12 +123,12 @@ namespace UnityEngine {
 class CORDL_TYPE AudioClip_PCMSetPositionCallback : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x6edb218, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6ec2490, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(int32_t position);
 
   static inline ::UnityEngine::AudioClip_PCMSetPositionCallback* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6edb1ac, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ec2424, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -146,7 +146,7 @@ public:
   AudioClip_PCMSetPositionCallback(AudioClip_PCMSetPositionCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20368 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20366 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -211,108 +211,108 @@ public:
   /// @brief Convert operator to "::UnityEngine::Audio::IAudioGenerator"
   constexpr operator ::UnityEngine::Audio::IAudioGenerator*() noexcept;
 
-  /// @brief Method Construct_Internal, addr 0x6ed9850, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method Construct_Internal, addr 0x6ec0ac8, size 0x114, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::AudioClip> Construct_Internal();
 
-  /// @brief Method Construct_Internal_Injected, addr 0x6ed9964, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Construct_Internal_Injected, addr 0x6ec0bdc, size 0x28, virtual false, abstract: false, final false
   static inline ::System::IntPtr Construct_Internal_Injected();
 
   /// [Obsolete("The _3D argument of AudioClip is deprecated. Use the spatialBlend property of AudioSource instead to morph between 2D and 3D playback.")]
-  /// @brief Method Create, addr 0x6edaba8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6ec1e20, size 0x10, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::AudioClip> Create(::StringW name, int32_t lengthSamples, int32_t channels, int32_t frequency, bool _3D, bool stream);
 
   /// [Obsolete("The _3D argument of AudioClip is deprecated. Use the spatialBlend property of AudioSource instead to morph between 2D and 3D playback.")]
-  /// @brief Method Create, addr 0x6edabc4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6ec1e3c, size 0x10, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::AudioClip> Create(::StringW name, int32_t lengthSamples, int32_t channels, int32_t frequency, bool _3D, bool stream,
                                                           ::UnityEngine::AudioClip_PCMReaderCallback* pcmreadercallback);
 
   /// [Obsolete("The _3D argument of AudioClip is deprecated. Use the spatialBlend property of AudioSource instead to morph between 2D and 3D playback.")]
-  /// @brief Method Create, addr 0x6edad3c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6ec1fb4, size 0x10, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::AudioClip> Create(::StringW name, int32_t lengthSamples, int32_t channels, int32_t frequency, bool _3D, bool stream,
                                                           ::UnityEngine::AudioClip_PCMReaderCallback* pcmreadercallback, ::UnityEngine::AudioClip_PCMSetPositionCallback* pcmsetpositioncallback);
 
-  /// @brief Method Create, addr 0x6edabb8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6ec1e30, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::AudioClip> Create(::StringW name, int32_t lengthSamples, int32_t channels, int32_t frequency, bool stream);
 
-  /// @brief Method Create, addr 0x6edad4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6ec1fc4, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::AudioClip> Create(::StringW name, int32_t lengthSamples, int32_t channels, int32_t frequency, bool stream,
                                                           ::UnityEngine::AudioClip_PCMReaderCallback* pcmreadercallback);
 
-  /// @brief Method Create, addr 0x6edabd4, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6ec1e4c, size 0x168, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::AudioClip> Create(::StringW name, int32_t lengthSamples, int32_t channels, int32_t frequency, bool stream,
                                                           ::UnityEngine::AudioClip_PCMReaderCallback* pcmreadercallback, ::UnityEngine::AudioClip_PCMSetPositionCallback* pcmsetpositioncallback);
 
-  /// @brief Method CreateUserSound, addr 0x6ed9b04, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method CreateUserSound, addr 0x6ec0d7c, size 0x19c, virtual false, abstract: false, final false
   inline void CreateUserSound(::StringW name, int32_t lengthSamples, int32_t channels, int32_t frequency, bool stream);
 
-  /// @brief Method CreateUserSound_Injected, addr 0x6ed9ca0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method CreateUserSound_Injected, addr 0x6ec0f18, size 0x74, virtual false, abstract: false, final false
   static inline void CreateUserSound_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> name, int32_t lengthSamples, int32_t channels, int32_t frequency,
                                               bool stream);
 
-  /// @brief Method GetData, addr 0x6ed9580, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method GetData, addr 0x6ec07f8, size 0x114, virtual false, abstract: false, final false
   static inline bool GetData(/* [NotNull] */ ::UnityEngine::AudioClip* clip, ::System::Span_1<float_t> data, int32_t samplesOffset);
 
-  /// @brief Method GetData, addr 0x6eda6f0, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method GetData, addr 0x6ec1968, size 0x138, virtual false, abstract: false, final false
   inline bool GetData(::ArrayW<float_t> data, int32_t offsetSamples);
 
-  /// @brief Method GetData, addr 0x6eda5e4, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method GetData, addr 0x6ec185c, size 0x10c, virtual false, abstract: false, final false
   inline bool GetData(::System::Span_1<float_t> data, int32_t offsetSamples);
 
-  /// @brief Method GetData_Injected, addr 0x6ed9694, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetData_Injected, addr 0x6ec090c, size 0x54, virtual false, abstract: false, final false
   static inline bool GetData_Injected(::System::IntPtr clip, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> data, int32_t samplesOffset);
 
-  /// @brief Method GetName, addr 0x6ed998c, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method GetName, addr 0x6ec0c04, size 0x134, virtual false, abstract: false, final false
   inline ::StringW GetName();
 
-  /// @brief Method GetName_Injected, addr 0x6ed9ac0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetName_Injected, addr 0x6ec0d38, size 0x44, virtual false, abstract: false, final false
   static inline void GetName_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> ret);
 
   /// [RequiredByNativeCode]
-  /// @brief Method InvokePCMReaderCallback_Internal, addr 0x6edb004, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method InvokePCMReaderCallback_Internal, addr 0x6ec227c, size 0x1c, virtual false, abstract: false, final false
   inline void InvokePCMReaderCallback_Internal(::ArrayW<float_t> data);
 
   /// [RequiredByNativeCode]
-  /// @brief Method InvokePCMSetPositionCallback_Internal, addr 0x6edb020, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method InvokePCMSetPositionCallback_Internal, addr 0x6ec2298, size 0x1c, virtual false, abstract: false, final false
   inline void InvokePCMSetPositionCallback_Internal(int32_t position);
 
-  /// @brief Method LoadAudioData, addr 0x6eda17c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method LoadAudioData, addr 0x6ec13f4, size 0x80, virtual false, abstract: false, final false
   inline bool LoadAudioData();
 
-  /// @brief Method LoadAudioData_Injected, addr 0x6eda1fc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method LoadAudioData_Injected, addr 0x6ec1474, size 0x3c, virtual false, abstract: false, final false
   static inline bool LoadAudioData_Injected(::System::IntPtr _unity_self);
 
   static inline ::UnityEngine::AudioClip* New_ctor();
 
-  /// @brief Method SetData, addr 0x6ed96e8, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x6ec0960, size 0x114, virtual false, abstract: false, final false
   static inline bool SetData(/* [NotNull] */ ::UnityEngine::AudioClip* clip, ::System::ReadOnlySpan_1<float_t> data, int32_t samplesOffset);
 
-  /// @brief Method SetData, addr 0x6eda828, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x6ec1aa0, size 0x1e0, virtual false, abstract: false, final false
   inline bool SetData(::ArrayW<float_t> data, int32_t offsetSamples);
 
-  /// @brief Method SetData, addr 0x6edaa08, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x6ec1c80, size 0x1a0, virtual false, abstract: false, final false
   inline bool SetData(::System::ReadOnlySpan_1<float_t> data, int32_t offsetSamples);
 
-  /// @brief Method SetData_Injected, addr 0x6ed97fc, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method SetData_Injected, addr 0x6ec0a74, size 0x54, virtual false, abstract: false, final false
   static inline bool SetData_Injected(::System::IntPtr clip, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> data, int32_t samplesOffset);
 
-  /// @brief Method UnityEngine.Audio.GeneratorInstance.ICapabilities.get_isFinite, addr 0x6edb074, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Audio.GeneratorInstance.ICapabilities.get_isFinite, addr 0x6ec22ec, size 0x38, virtual true, abstract: false, final true
   inline bool UnityEngine_Audio_GeneratorInstance_ICapabilities_get_isFinite();
 
-  /// @brief Method UnityEngine.Audio.GeneratorInstance.ICapabilities.get_isRealtime, addr 0x6edb03c, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Audio.GeneratorInstance.ICapabilities.get_isRealtime, addr 0x6ec22b4, size 0x38, virtual true, abstract: false, final true
   inline bool UnityEngine_Audio_GeneratorInstance_ICapabilities_get_isRealtime();
 
-  /// @brief Method UnityEngine.Audio.GeneratorInstance.ICapabilities.get_length, addr 0x6edb0ac, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Audio.GeneratorInstance.ICapabilities.get_length, addr 0x6ec2324, size 0x38, virtual true, abstract: false, final true
   inline ::System::Nullable_1<::Unity::IntegerTime::DiscreteTime> UnityEngine_Audio_GeneratorInstance_ICapabilities_get_length();
 
-  /// @brief Method UnityEngine.Audio.IAudioGenerator.CreateInstance, addr 0x6edb0e4, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Audio.IAudioGenerator.CreateInstance, addr 0x6ec235c, size 0x38, virtual true, abstract: false, final true
   inline ::UnityEngine::Audio::GeneratorInstance UnityEngine_Audio_IAudioGenerator_CreateInstance(::UnityEngine::Audio::ControlContext context,
                                                                                                   ::System::Nullable_1<::UnityEngine::Audio::AudioFormat> nestedFormat,
                                                                                                   ::UnityEngine::Audio::ProcessorInstance_CreationParameters parameters);
 
-  /// @brief Method UnloadAudioData, addr 0x6eda238, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method UnloadAudioData, addr 0x6ec14b0, size 0x80, virtual false, abstract: false, final false
   inline bool UnloadAudioData();
 
-  /// @brief Method UnloadAudioData_Injected, addr 0x6eda2b8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method UnloadAudioData_Injected, addr 0x6ec1530, size 0x3c, virtual false, abstract: false, final false
   static inline bool UnloadAudioData_Injected(::System::IntPtr _unity_self);
 
   constexpr ::UnityEngine::AudioClip_PCMReaderCallback* const& __cordl_internal_get_m_PCMReaderCallback() const;
@@ -327,77 +327,77 @@ public:
 
   constexpr void __cordl_internal_set_m_PCMSetPositionCallback(::UnityEngine::AudioClip_PCMSetPositionCallback* value);
 
-  /// @brief Method .ctor, addr 0x6ed9520, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ec0798, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_m_PCMReaderCallback, addr 0x6edad54, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_m_PCMReaderCallback, addr 0x6ec1fcc, size 0xac, virtual false, abstract: false, final false
   inline void add_m_PCMReaderCallback(::UnityEngine::AudioClip_PCMReaderCallback* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_m_PCMSetPositionCallback, addr 0x6edae00, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_m_PCMSetPositionCallback, addr 0x6ec2078, size 0xac, virtual false, abstract: false, final false
   inline void add_m_PCMSetPositionCallback(::UnityEngine::AudioClip_PCMSetPositionCallback* value);
 
-  /// @brief Method get_ambisonic, addr 0x6eda3b0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_ambisonic, addr 0x6ec1628, size 0x80, virtual false, abstract: false, final false
   inline bool get_ambisonic();
 
-  /// @brief Method get_ambisonic_Injected, addr 0x6eda430, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_ambisonic_Injected, addr 0x6ec16a8, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_ambisonic_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_channels, addr 0x6ed9e8c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_channels, addr 0x6ec1104, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_channels();
 
-  /// @brief Method get_channels_Injected, addr 0x6ed9f0c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_channels_Injected, addr 0x6ec1184, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_channels_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_frequency, addr 0x6ed9f48, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_frequency, addr 0x6ec11c0, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_frequency();
 
-  /// @brief Method get_frequency_Injected, addr 0x6ed9fc8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_frequency_Injected, addr 0x6ec1240, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_frequency_Injected(::System::IntPtr _unity_self);
 
   /// [NativeName("ReadyToPlay")]
-  /// @brief Method get_isReadyToPlay, addr 0x6eda004, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_isReadyToPlay, addr 0x6ec127c, size 0x80, virtual false, abstract: false, final false
   inline bool get_isReadyToPlay();
 
-  /// @brief Method get_isReadyToPlay_Injected, addr 0x6eda084, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_isReadyToPlay_Injected, addr 0x6ec12fc, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_isReadyToPlay_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_length, addr 0x6ed9d14, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_length, addr 0x6ec0f8c, size 0x80, virtual false, abstract: false, final false
   inline float_t get_length();
 
-  /// @brief Method get_length_Injected, addr 0x6ed9d94, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_length_Injected, addr 0x6ec100c, size 0x3c, virtual false, abstract: false, final false
   static inline float_t get_length_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_loadInBackground, addr 0x6eda46c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_loadInBackground, addr 0x6ec16e4, size 0x80, virtual false, abstract: false, final false
   inline bool get_loadInBackground();
 
-  /// @brief Method get_loadInBackground_Injected, addr 0x6eda4ec, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_loadInBackground_Injected, addr 0x6ec1764, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_loadInBackground_Injected(::System::IntPtr _unity_self);
 
   /// [NativeMethod(Name = "AudioClipBindings::GetLoadState", HasExplicitThis = true)]
-  /// @brief Method get_loadState, addr 0x6eda528, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_loadState, addr 0x6ec17a0, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::AudioDataLoadState get_loadState();
 
-  /// @brief Method get_loadState_Injected, addr 0x6eda5a8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_loadState_Injected, addr 0x6ec1820, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::AudioDataLoadState get_loadState_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_loadType, addr 0x6eda0c0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_loadType, addr 0x6ec1338, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::AudioClipLoadType get_loadType();
 
-  /// @brief Method get_loadType_Injected, addr 0x6eda140, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_loadType_Injected, addr 0x6ec13b8, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::AudioClipLoadType get_loadType_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_preloadAudioData, addr 0x6eda2f4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_preloadAudioData, addr 0x6ec156c, size 0x80, virtual false, abstract: false, final false
   inline bool get_preloadAudioData();
 
-  /// @brief Method get_preloadAudioData_Injected, addr 0x6eda374, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_preloadAudioData_Injected, addr 0x6ec15ec, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_preloadAudioData_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_samples, addr 0x6ed9dd0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_samples, addr 0x6ec1048, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_samples();
 
-  /// @brief Method get_samples_Injected, addr 0x6ed9e50, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_samples_Injected, addr 0x6ec10c8, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_samples_Injected(::System::IntPtr _unity_self);
 
   /// @brief Convert to "::UnityEngine::Audio::GeneratorInstance_ICapabilities"
@@ -407,11 +407,11 @@ public:
   constexpr ::UnityEngine::Audio::IAudioGenerator* i___UnityEngine__Audio__IAudioGenerator() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_m_PCMReaderCallback, addr 0x6edaeac, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_m_PCMReaderCallback, addr 0x6ec2124, size 0xac, virtual false, abstract: false, final false
   inline void remove_m_PCMReaderCallback(::UnityEngine::AudioClip_PCMReaderCallback* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_m_PCMSetPositionCallback, addr 0x6edaf58, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_m_PCMSetPositionCallback, addr 0x6ec21d0, size 0xac, virtual false, abstract: false, final false
   inline void remove_m_PCMSetPositionCallback(::UnityEngine::AudioClip_PCMSetPositionCallback* value);
 
 protected:
@@ -429,7 +429,7 @@ public:
   AudioClip(AudioClip const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20369 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20367 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

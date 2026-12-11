@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/ChainOperationTypelessDepedency_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/ResourceManagement/AsyncOperations/zzzz__AsyncOperationBase_1_def.hpp"
 #include "UnityEngine/ResourceManagement/AsyncOperations/zzzz__AsyncOperationHandle_1_def.hpp"
 #include "UnityEngine/ResourceManagement/AsyncOperations/zzzz__AsyncOperationHandle_def.hpp"
 #include "UnityEngine/ResourceManagement/AsyncOperations/zzzz__DownloadStatus_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(ChainOperationTypelessDepedency_1)
 namespace System::Collections::Generic {
@@ -186,7 +186,7 @@ public:
   ChainOperationTypelessDepedency_1(ChainOperationTypelessDepedency_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19162 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19160 };
 
   /// @brief Field m_DepOp, offset: 0x98, size: 0x18, def value: None
   ::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle ___m_DepOp;

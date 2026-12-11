@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Expression0_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__Expression_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Expression0_1)
 namespace System::Linq::Expressions {
@@ -63,7 +63,7 @@ public:
   Expression0_1(Expression0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16747 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16745 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

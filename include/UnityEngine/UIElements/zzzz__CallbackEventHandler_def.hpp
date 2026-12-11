@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/CallbackEventHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__EventBase_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CallbackEventHandler)
 namespace UnityEngine::UIElements {
 struct BindingId;
@@ -65,61 +65,61 @@ public:
   /// [EventInterest((UnityEngine.UIElements.EventInterestOptions)0)]
   /// [Obsolete("Use HandleEventBubbleUp. Before proceeding, make sure you understand the latest changes to UIToolkit event propagation rules by visiting Unity\'s manual page
   /// https://docs.unity3d.com/Manual/UIE-Events-Dispatching.html")]
-  /// @brief Method ExecuteDefaultAction, addr 0x7267e90, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ExecuteDefaultAction, addr 0x724f114, size 0x4, virtual true, abstract: false, final false
   inline void ExecuteDefaultAction(::UnityEngine::UIElements::EventBase* evt);
 
   /// [Obsolete("Use HandleEventBubbleUp. Before proceeding, make sure you understand the latest changes to UIToolkit event propagation rules by visiting Unity\'s manual page
   /// https://docs.unity3d.com/Manual/UIE-Events-Dispatching.html")] [EventInterest((UnityEngine.UIElements.EventInterestOptions)0)]
-  /// @brief Method ExecuteDefaultActionAtTarget, addr 0x7267e64, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ExecuteDefaultActionAtTarget, addr 0x724f0e8, size 0x4, virtual true, abstract: false, final false
   inline void ExecuteDefaultActionAtTarget(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method ExecuteDefaultActionAtTargetInternal, addr 0x7267eb8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ExecuteDefaultActionAtTargetInternal, addr 0x724f13c, size 0xc, virtual false, abstract: false, final false
   inline void ExecuteDefaultActionAtTargetInternal(::UnityEngine::UIElements::EventBase* evt);
 
   /// [EventInterest((UnityEngine.UIElements.EventInterestOptions)0)]
   /// [Obsolete("Use HandleEventBubbleUpDisabled.")]
-  /// @brief Method ExecuteDefaultActionDisabled, addr 0x7267e98, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ExecuteDefaultActionDisabled, addr 0x724f11c, size 0x4, virtual true, abstract: false, final false
   inline void ExecuteDefaultActionDisabled(::UnityEngine::UIElements::EventBase* evt);
 
   /// [Obsolete("Use HandleEventBubbleUpDisabled.")]
   /// [EventInterest((UnityEngine.UIElements.EventInterestOptions)0)]
-  /// @brief Method ExecuteDefaultActionDisabledAtTarget, addr 0x7267e94, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ExecuteDefaultActionDisabledAtTarget, addr 0x724f118, size 0x4, virtual true, abstract: false, final false
   inline void ExecuteDefaultActionDisabledAtTarget(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method ExecuteDefaultActionDisabledAtTargetInternal, addr 0x7267ec4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ExecuteDefaultActionDisabledAtTargetInternal, addr 0x724f148, size 0x10, virtual false, abstract: false, final false
   inline void ExecuteDefaultActionDisabledAtTargetInternal(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method ExecuteDefaultActionDisabledInternal, addr 0x7267ea8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ExecuteDefaultActionDisabledInternal, addr 0x724f12c, size 0x10, virtual false, abstract: false, final false
   inline void ExecuteDefaultActionDisabledInternal(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method ExecuteDefaultActionInternal, addr 0x7267e9c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ExecuteDefaultActionInternal, addr 0x724f120, size 0xc, virtual false, abstract: false, final false
   inline void ExecuteDefaultActionInternal(::UnityEngine::UIElements::EventBase* evt);
 
   /// [EventInterest((UnityEngine.UIElements.EventInterestOptions)0)]
-  /// @brief Method HandleEventBubbleUp, addr 0x7267e68, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method HandleEventBubbleUp, addr 0x724f0ec, size 0x4, virtual true, abstract: false, final false
   inline void HandleEventBubbleUp(::UnityEngine::UIElements::EventBase* evt);
 
   /// [EventInterest((UnityEngine.UIElements.EventInterestOptions)0)]
-  /// @brief Method HandleEventBubbleUpDisabled, addr 0x7267e6c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method HandleEventBubbleUpDisabled, addr 0x724f0f0, size 0x4, virtual true, abstract: false, final false
   inline void HandleEventBubbleUpDisabled(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method HandleEventBubbleUpInternal, addr 0x7267e70, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method HandleEventBubbleUpInternal, addr 0x724f0f4, size 0xc, virtual false, abstract: false, final false
   inline void HandleEventBubbleUpInternal(::UnityEngine::UIElements::EventBase* evt);
 
   /// [EventInterest((UnityEngine.UIElements.EventInterestOptions)0)]
-  /// @brief Method HandleEventTrickleDown, addr 0x7267e7c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method HandleEventTrickleDown, addr 0x724f100, size 0x4, virtual true, abstract: false, final false
   inline void HandleEventTrickleDown(::UnityEngine::UIElements::EventBase* evt);
 
   /// [EventInterest((UnityEngine.UIElements.EventInterestOptions)0)]
-  /// @brief Method HandleEventTrickleDownDisabled, addr 0x7267e80, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method HandleEventTrickleDownDisabled, addr 0x724f104, size 0x4, virtual true, abstract: false, final false
   inline void HandleEventTrickleDownDisabled(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method HandleEventTrickleDownInternal, addr 0x7267e84, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method HandleEventTrickleDownInternal, addr 0x724f108, size 0xc, virtual false, abstract: false, final false
   inline void HandleEventTrickleDownInternal(::UnityEngine::UIElements::EventBase* evt);
 
   static inline ::UnityEngine::UIElements::CallbackEventHandler* New_ctor();
 
-  /// @brief Method NotifyPropertyChanged, addr 0x7267ed4, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method NotifyPropertyChanged, addr 0x724f158, size 0x1c4, virtual false, abstract: false, final false
   inline void NotifyPropertyChanged(/* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingId const> property);
 
   /// @brief Method RegisterCallback, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -171,7 +171,7 @@ public:
 
   constexpr void __cordl_internal_set_m_CallbackRegistry(::UnityEngine::UIElements::EventCallbackRegistry* value);
 
-  /// @brief Method .ctor, addr 0x7268098, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x724f31c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::UnityEngine::UIElements::IEventHandler"

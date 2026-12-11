@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/QuestSettingsApplicatorSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SettingsApplicatorSO_def.hpp"
@@ -25,12 +25,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE QuestSettingsApplicatorSO : public ::GlobalNamespace::SettingsApplicatorSO {
 public:
   // Declarations
-  /// @brief Method ApplyGraphicSettings, addr 0x5d55334, size 0x2a4, virtual true, abstract: false, final false
+  /// @brief Method ApplyGraphicSettings, addr 0x5d3cbf4, size 0x2a4, virtual true, abstract: false, final false
   inline void ApplyGraphicSettings(/* [IsReadOnly] */ ::by_ref<::BeatSaber::Settings::Settings const> settings, ::GlobalNamespace::SceneType sceneType);
 
   static inline ::GlobalNamespace::QuestSettingsApplicatorSO* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d55998, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d3d258, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

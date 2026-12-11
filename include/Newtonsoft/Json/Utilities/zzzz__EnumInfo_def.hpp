@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/EnumInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EnumInfo)
 // Forward declare root types
@@ -62,7 +62,7 @@ public:
 
   constexpr void __cordl_internal_set_Values(::ArrayW<uint64_t> value);
 
-  /// @brief Method .ctor, addr 0x617cc24, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6163e90, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(bool isFlags, ::ArrayW<uint64_t> values, ::ArrayW<::StringW> names, ::ArrayW<::StringW> resolvedNames);
 
 protected:
@@ -80,7 +80,7 @@ public:
   EnumInfo(EnumInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13661 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13659 };
 
   /// @brief Field IsFlags, offset: 0x10, size: 0x1, def value: None
   bool ___IsFlags;

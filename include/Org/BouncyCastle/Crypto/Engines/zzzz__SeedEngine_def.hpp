@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Engines/SeedEngine.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SeedEngine)
 namespace Org::BouncyCastle::Crypto {
@@ -56,24 +56,24 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IBlockCipher"
   constexpr operator ::Org::BouncyCastle::Crypto::IBlockCipher*() noexcept;
 
-  /// @brief Method F, addr 0x367138c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method F, addr 0x365bba4, size 0x64, virtual false, abstract: false, final false
   inline int64_t F(int32_t ki0, int32_t ki1, int64_t r);
 
-  /// @brief Method G, addr 0x367145c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method G, addr 0x365bc74, size 0xf0, virtual false, abstract: false, final false
   inline int32_t G(int32_t x);
 
-  /// @brief Method GetBlockSize, addr 0x3671144, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetBlockSize, addr 0x365b95c, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetBlockSize();
 
-  /// @brief Method Init, addr 0x3670ec0, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x365b6d8, size 0xb0, virtual true, abstract: false, final false
   inline void Init(bool forEncryption, ::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Engines::SeedEngine* New_ctor();
 
-  /// @brief Method ProcessBlock, addr 0x367114c, size 0x1ec, virtual true, abstract: false, final false
+  /// @brief Method ProcessBlock, addr 0x365b964, size 0x1ec, virtual true, abstract: false, final false
   inline int32_t ProcessBlock(::ArrayW<uint8_t> inBuf, int32_t inOff, ::ArrayW<uint8_t> outBuf, int32_t outOff);
 
-  /// @brief Method Reset, addr 0x3671448, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x365bc60, size 0x4, virtual true, abstract: false, final false
   inline void Reset();
 
   constexpr bool const& __cordl_internal_get_forEncryption() const;
@@ -88,19 +88,19 @@ public:
 
   constexpr void __cordl_internal_set_wKey(::ArrayW<int32_t> value);
 
-  /// @brief Method .ctor, addr 0x3671750, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x365bf68, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method bytesToLong, addr 0x3671338, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method bytesToLong, addr 0x365bb50, size 0x54, virtual false, abstract: false, final false
   inline int64_t bytesToLong(::ArrayW<uint8_t> src, int32_t srcOff);
 
-  /// @brief Method createWorkingKey, addr 0x3670f70, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method createWorkingKey, addr 0x365b788, size 0x188, virtual false, abstract: false, final false
   inline ::ArrayW<int32_t> createWorkingKey(::ArrayW<uint8_t> inKey);
 
-  /// @brief Method extractW0, addr 0x367144c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method extractW0, addr 0x365bc64, size 0x8, virtual false, abstract: false, final false
   inline int32_t extractW0(int64_t lVal);
 
-  /// @brief Method extractW1, addr 0x3671454, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method extractW1, addr 0x365bc6c, size 0x8, virtual false, abstract: false, final false
   inline int32_t extractW1(int64_t lVal);
 
   static inline ::ArrayW<uint32_t> getStaticF_KC();
@@ -113,28 +113,28 @@ public:
 
   static inline ::ArrayW<uint32_t> getStaticF_SS3();
 
-  /// @brief Method get_AlgorithmName, addr 0x36710f8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x365b910, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
-  /// @brief Method get_IsPartialBlockOkay, addr 0x367113c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsPartialBlockOkay, addr 0x365b954, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsPartialBlockOkay();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IBlockCipher"
   constexpr ::Org::BouncyCastle::Crypto::IBlockCipher* i___Org__BouncyCastle__Crypto__IBlockCipher() noexcept;
 
-  /// @brief Method longToBytes, addr 0x36713f0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method longToBytes, addr 0x365bc08, size 0x58, virtual false, abstract: false, final false
   inline void longToBytes(::ArrayW<uint8_t> dest, int32_t destOff, int64_t value);
 
-  /// @brief Method phaseCalc1, addr 0x3671598, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method phaseCalc1, addr 0x365bdb0, size 0x20, virtual false, abstract: false, final false
   inline int32_t phaseCalc1(int32_t r0, int32_t ki0, int32_t r1, int32_t ki1);
 
-  /// @brief Method phaseCalc2, addr 0x367155c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method phaseCalc2, addr 0x365bd74, size 0x3c, virtual false, abstract: false, final false
   inline int32_t phaseCalc2(int32_t r0, int32_t ki0, int32_t r1, int32_t ki1);
 
-  /// @brief Method rotateLeft8, addr 0x3671554, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method rotateLeft8, addr 0x365bd6c, size 0x8, virtual false, abstract: false, final false
   inline int64_t rotateLeft8(int64_t x);
 
-  /// @brief Method rotateRight8, addr 0x367154c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method rotateRight8, addr 0x365bd64, size 0x8, virtual false, abstract: false, final false
   inline int64_t rotateRight8(int64_t x);
 
   static inline void setStaticF_KC(::ArrayW<uint32_t> value);

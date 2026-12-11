@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AvatarMask.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(AvatarMask)
@@ -38,40 +38,40 @@ public:
   __declspec(property(get = get_transformCount)) int32_t transformCount;
 
   /// [NativeMethod("GetBodyPart")]
-  /// @brief Method GetHumanoidBodyPartActive, addr 0x6ed33b0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetHumanoidBodyPartActive, addr 0x6eba628, size 0x90, virtual false, abstract: false, final false
   inline bool GetHumanoidBodyPartActive(::UnityEngine::AvatarMaskBodyPart index);
 
-  /// @brief Method GetHumanoidBodyPartActive_Injected, addr 0x6ed3440, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetHumanoidBodyPartActive_Injected, addr 0x6eba6b8, size 0x44, virtual false, abstract: false, final false
   static inline bool GetHumanoidBodyPartActive_Injected(::System::IntPtr _unity_self, ::UnityEngine::AvatarMaskBodyPart index);
 
-  /// @brief Method GetTransformActive, addr 0x6ed37a8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetTransformActive, addr 0x6ebaa20, size 0x1c, virtual false, abstract: false, final false
   inline bool GetTransformActive(int32_t index);
 
-  /// @brief Method GetTransformPath, addr 0x6ed3540, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method GetTransformPath, addr 0x6eba7b8, size 0x140, virtual false, abstract: false, final false
   inline ::StringW GetTransformPath(int32_t index);
 
-  /// @brief Method GetTransformPath_Injected, addr 0x6ed3680, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetTransformPath_Injected, addr 0x6eba8f8, size 0x54, virtual false, abstract: false, final false
   static inline void GetTransformPath_Injected(::System::IntPtr _unity_self, int32_t index, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> ret);
 
-  /// @brief Method GetTransformWeight, addr 0x6ed36d4, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetTransformWeight, addr 0x6eba94c, size 0x90, virtual false, abstract: false, final false
   inline float_t GetTransformWeight(int32_t index);
 
-  /// @brief Method GetTransformWeight_Injected, addr 0x6ed3764, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetTransformWeight_Injected, addr 0x6eba9dc, size 0x44, virtual false, abstract: false, final false
   static inline float_t GetTransformWeight_Injected(::System::IntPtr _unity_self, int32_t index);
 
   /// [FreeFunction("AnimationBindings::CreateAvatarMask")]
-  /// @brief Method Internal_Create, addr 0x6ed3374, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Internal_Create, addr 0x6eba5ec, size 0x3c, virtual false, abstract: false, final false
   static inline void Internal_Create(/* [Writable] */ ::UnityEngine::AvatarMask* self);
 
   static inline ::UnityEngine::AvatarMask* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6ed32fc, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6eba574, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_transformCount, addr 0x6ed3484, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_transformCount, addr 0x6eba6fc, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_transformCount();
 
-  /// @brief Method get_transformCount_Injected, addr 0x6ed3504, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_transformCount_Injected, addr 0x6eba77c, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_transformCount_Injected(::System::IntPtr _unity_self);
 
 protected:
@@ -89,7 +89,7 @@ public:
   AvatarMask(AvatarMask const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20954 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20952 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

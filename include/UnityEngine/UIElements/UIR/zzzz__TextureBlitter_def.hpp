@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/TextureBlitter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__RectInt_def.hpp"
 #include "UnityEngine/zzzz__Vector2Int_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextureBlitter)
@@ -152,30 +152,30 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method BeginBlit, addr 0x71c3fe4, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method BeginBlit, addr 0x71ab268, size 0x254, virtual false, abstract: false, final false
   inline void BeginBlit(::UnityEngine::RenderTexture* dst);
 
-  /// @brief Method BlitOneNow, addr 0x71c3f6c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method BlitOneNow, addr 0x71ab1f0, size 0x78, virtual false, abstract: false, final false
   inline void BlitOneNow(::UnityEngine::RenderTexture* dst, ::UnityEngine::Texture* src, ::UnityEngine::RectInt srcRect, ::UnityEngine::Vector2Int dstPos, bool addBorder, ::UnityEngine::Color tint);
 
-  /// @brief Method Commit, addr 0x71c4968, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method Commit, addr 0x71abbec, size 0x10c, virtual false, abstract: false, final false
   inline void Commit(::UnityEngine::RenderTexture* dst);
 
-  /// @brief Method Dispose, addr 0x71c3b2c, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x71aadb0, size 0x70, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x71c3b9c, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x71aae20, size 0x88, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method DoBlit, addr 0x71c4238, size 0x688, virtual false, abstract: false, final false
+  /// @brief Method DoBlit, addr 0x71ab4bc, size 0x688, virtual false, abstract: false, final false
   inline void DoBlit(::System::Collections::Generic::IList_1<::UnityEngine::UIElements::UIR::TextureBlitter_BlitInfo>* blitInfos, int32_t startIndex);
 
-  /// @brief Method EndBlit, addr 0x71c48c0, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method EndBlit, addr 0x71abb44, size 0xa8, virtual false, abstract: false, final false
   inline void EndBlit();
 
   static inline ::UnityEngine::UIElements::UIR::TextureBlitter* New_ctor(int32_t capacity);
 
-  /// @brief Method QueueBlit, addr 0x71c3e10, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method QueueBlit, addr 0x71ab094, size 0x15c, virtual false, abstract: false, final false
   inline void QueueBlit(::UnityEngine::Texture* src, ::UnityEngine::RectInt srcRect, ::UnityEngine::Vector2Int dstPos, bool addBorder, ::UnityEngine::Color tint);
 
   constexpr bool const& __cordl_internal_get__disposed_k__BackingField() const;
@@ -220,7 +220,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Viewport(::UnityEngine::RectInt value);
 
-  /// @brief Method .ctor, addr 0x71c3d60, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71aafe4, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor(int32_t capacity);
 
   static inline ::ArrayW<int32_t> getStaticF_k_TextureIds();
@@ -228,7 +228,7 @@ public:
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_s_CommitSampler();
 
   /// [CompilerGenerated]
-  /// @brief Method get_disposed, addr 0x71c3b1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_disposed, addr 0x71aada0, size 0x8, virtual false, abstract: false, final false
   inline bool get_disposed();
 
   /// @brief Convert to "::System::IDisposable"
@@ -239,7 +239,7 @@ public:
   static inline void setStaticF_s_CommitSampler(::Unity::Profiling::ProfilerMarker value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_disposed, addr 0x71c3b24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_disposed, addr 0x71aada8, size 0x8, virtual false, abstract: false, final false
   inline void set_disposed(bool value);
 
 protected:

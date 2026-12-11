@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/GraphQL/ClientInterface/Request.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OculusStudios/GraphQL/ClientInterface/zzzz__RequestState_def.hpp"
 #include "OculusStudios/GraphQL/ClientInterface/zzzz__RequestType_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Request)
 namespace OculusStudios::GraphQL::ClientInterface {
@@ -106,48 +106,48 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Cancel, addr 0x63852c8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Cancel, addr 0x636c534, size 0x28, virtual false, abstract: false, final false
   inline void Cancel();
 
   /// @brief Method GetCodeGenInfo, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::OculusStudios::GraphQL::ClientInterface::IGraphQLOperation* GetCodeGenInfo();
 
-  /// @brief Method GetFailureHandlingMethod, addr 0x63849c0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetFailureHandlingMethod, addr 0x636bc2c, size 0x8, virtual true, abstract: false, final false
   inline ::OculusStudios::GraphQL::ClientInterface::FailureHandlingMethod GetFailureHandlingMethod();
 
-  /// @brief Method GetLastException, addr 0x63849c8, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method GetLastException, addr 0x636bc34, size 0x90, virtual true, abstract: false, final false
   inline ::System::Exception* GetLastException();
 
-  /// @brief Method GetTimeoutMs, addr 0x63849b8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetTimeoutMs, addr 0x636bc24, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetTimeoutMs();
 
   static inline ::OculusStudios::GraphQL::ClientInterface::Request* New_ctor(bool forceRequestWhenOffline, ::OculusStudios::GraphQL::ClientInterface::RequestType requestType);
 
-  /// @brief Method OnRequestStateChanged, addr 0x6384fa4, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method OnRequestStateChanged, addr 0x636c210, size 0x12c, virtual false, abstract: false, final false
   inline void OnRequestStateChanged(::OculusStudios::GraphQL::ClientInterface::RequestState requestState);
 
   /// @brief Method PerformRequest, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void PerformRequest();
 
-  /// @brief Method RegisterException, addr 0x63851a4, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method RegisterException, addr 0x636c410, size 0xd4, virtual false, abstract: false, final false
   inline void RegisterException(::System::Exception* e);
 
-  /// @brief Method RegisterRawResponseData, addr 0x63850d0, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method RegisterRawResponseData, addr 0x636c33c, size 0xd4, virtual false, abstract: false, final false
   inline void RegisterRawResponseData(::StringW json);
 
-  /// @brief Method ResetStateForUserInitiatedRetry, addr 0x6384a58, size 0x3dc, virtual false, abstract: false, final false
+  /// @brief Method ResetStateForUserInitiatedRetry, addr 0x636bcc4, size 0x3dc, virtual false, abstract: false, final false
   inline void ResetStateForUserInitiatedRetry();
 
-  /// @brief Method SetRequestId, addr 0x6384e34, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method SetRequestId, addr 0x636c0a0, size 0x64, virtual false, abstract: false, final false
   inline void SetRequestId(int64_t newRequestId);
 
-  /// @brief Method SetRequestState, addr 0x6384e98, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method SetRequestState, addr 0x636c104, size 0x10c, virtual false, abstract: false, final false
   inline void SetRequestState(::OculusStudios::GraphQL::ClientInterface::RequestState requestState);
 
   /// @brief Method SupportsClientMutationId, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline bool SupportsClientMutationId();
 
-  /// @brief Method System.IDisposable.Dispose, addr 0x6385278, size 0x50, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x636c4e4, size 0x50, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr ::System::Collections::Generic::List_1<::OculusStudios::GraphQL::ClientInterface::AttemptData*>* const& __cordl_internal_get__attempts() const;
@@ -204,33 +204,33 @@ public:
 
   constexpr void __cordl_internal_set_taskCompletionSource(::System::Threading::Tasks::TaskCompletionSource_1<::System::Object*>* value);
 
-  /// @brief Method .ctor, addr 0x6384874, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636bae0, size 0x144, virtual false, abstract: false, final false
   inline void _ctor(bool forceRequestWhenOffline, ::OculusStudios::GraphQL::ClientInterface::RequestType requestType);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onRequestStateUpdated, addr 0x638466c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_onRequestStateUpdated, addr 0x636b8d8, size 0xc0, virtual false, abstract: false, final false
   inline void add_onRequestStateUpdated(::System::Action_2<::OculusStudios::GraphQL::ClientInterface::Request*, ::OculusStudios::GraphQL::ClientInterface::RequestState>* value);
 
-  /// @brief Method get_attempts, addr 0x638486c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_attempts, addr 0x636bad8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::OculusStudios::GraphQL::ClientInterface::AttemptData*>* get_attempts();
 
-  /// @brief Method get_attemptsPerformed, addr 0x6384820, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_attemptsPerformed, addr 0x636ba8c, size 0x4c, virtual false, abstract: false, final false
   inline int32_t get_attemptsPerformed();
 
-  /// @brief Method get_cancellationToken, addr 0x63847ec, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_cancellationToken, addr 0x636ba58, size 0x24, virtual false, abstract: false, final false
   inline ::System::Threading::CancellationToken get_cancellationToken();
 
-  /// @brief Method get_requestId, addr 0x6384810, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_requestId, addr 0x636ba7c, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_requestId();
 
-  /// @brief Method get_requestState, addr 0x6384818, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_requestState, addr 0x636ba84, size 0x8, virtual false, abstract: false, final false
   inline ::OculusStudios::GraphQL::ClientInterface::RequestState get_requestState();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onRequestStateUpdated, addr 0x638472c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_onRequestStateUpdated, addr 0x636b998, size 0xc0, virtual false, abstract: false, final false
   inline void remove_onRequestStateUpdated(::System::Action_2<::OculusStudios::GraphQL::ClientInterface::Request*, ::OculusStudios::GraphQL::ClientInterface::RequestState>* value);
 
 protected:
@@ -248,7 +248,7 @@ public:
   Request(Request const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23766 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23682 };
 
   /// [CompilerGenerated]
   /// @brief Field onRequestStateUpdated, offset: 0x10, size: 0x8, def value: None

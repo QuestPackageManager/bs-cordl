@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/LowLevel/Unsafe/UnsafePtrListDebugView_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Collections/LowLevel/Unsafe/zzzz__UnsafePtrList_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(UnsafePtrListDebugView_1)
 namespace Unity::Collections::LowLevel::Unsafe {
 template <typename T> struct UnsafePtrList_1;
@@ -60,7 +60,7 @@ public:
   UnsafePtrListDebugView_1(UnsafePtrListDebugView_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16067 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16065 };
 
   /// @brief Field Data, offset: 0x10, size: 0x18, def value: None
   ::Unity::Collections::LowLevel::Unsafe::UnsafePtrList_1<T> ___Data;

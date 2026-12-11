@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/DragAndDropData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DragAndDropData)
 namespace System {
 class Object;
@@ -42,14 +42,14 @@ public:
 
   constexpr void __cordl_internal_set__paths_k__BackingField(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x7255cfc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x723cf80, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_source, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Object* get_source();
 
   /// [CompilerGenerated]
-  /// @brief Method set_paths, addr 0x7257418, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_paths, addr 0x723e69c, size 0x8, virtual true, abstract: false, final false
   inline void set_paths(::ArrayW<::StringW> value);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/ObjectProgress.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/Formatters/Binary/zzzz__BinaryTypeEnum_def.hpp"
@@ -9,8 +9,8 @@ CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/Formatters/Binary/zzzz__InternalObjectTypeE_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__Type_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ObjectProgress)
 namespace System::Runtime::Serialization::Formatters::Binary {
@@ -102,13 +102,13 @@ public:
   /// @brief Field typeInformationA, offset 0x68, size 0x8
   __declspec(property(get = __cordl_internal_get_typeInformationA, put = __cordl_internal_set_typeInformationA)) ::ArrayW<::System::Object*> typeInformationA;
 
-  /// @brief Method ArrayCountIncrement, addr 0x5faee90, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ArrayCountIncrement, addr 0x5f960fc, size 0x10, virtual false, abstract: false, final false
   inline void ArrayCountIncrement(int32_t value);
 
-  /// @brief Method GetNext, addr 0x5faeea0, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method GetNext, addr 0x5f9610c, size 0x110, virtual false, abstract: false, final false
   inline bool GetNext(::by_ref<::System::Runtime::Serialization::Formatters::Binary::BinaryTypeEnum> outBinaryTypeEnum, ::by_ref<::System::Object*> outTypeInformation);
 
-  /// @brief Method Init, addr 0x5faedfc, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5f96068, size 0x94, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::System::Runtime::Serialization::Formatters::Binary::ObjectProgress* New_ctor();
@@ -227,7 +227,7 @@ public:
 
   constexpr void __cordl_internal_set_typeInformationA(::ArrayW<::System::Object*> value);
 
-  /// @brief Method .ctor, addr 0x5faeda4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f96010, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF_opRecordIdCount();

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/XmlFormatReaderGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlFormatReaderGenerator)
 namespace System::Runtime::Serialization {
@@ -89,7 +89,7 @@ public:
 
   static inline ::System::Runtime::Serialization::CriticalHelper_XmlFormatReaderGenerator___c__DisplayClass0_0* New_ctor();
 
-  /// @brief Method <GenerateClassReader>b__0, addr 0x65c8d2c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method <GenerateClassReader>b__0, addr 0x65affa4, size 0x88, virtual false, abstract: false, final false
   inline ::System::Object* _GenerateClassReader_b__0(::System::Runtime::Serialization::XmlReaderDelegator* xr, ::System::Runtime::Serialization::XmlObjectSerializerReadContext* ctx,
                                                      ::ArrayW<::System::Xml::XmlDictionaryString*> memberNames, ::ArrayW<::System::Xml::XmlDictionaryString*> memberNamespaces);
 
@@ -99,7 +99,7 @@ public:
 
   constexpr void __cordl_internal_set_classContract(::System::Runtime::Serialization::ClassDataContract* value);
 
-  /// @brief Method .ctor, addr 0x65c8d20, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65aff98, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -117,7 +117,7 @@ public:
   CriticalHelper_XmlFormatReaderGenerator___c__DisplayClass0_0(CriticalHelper_XmlFormatReaderGenerator___c__DisplayClass0_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16544 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16542 };
 
   /// @brief Field classContract, offset: 0x10, size: 0x8, def value: None
   ::System::Runtime::Serialization::ClassDataContract* ___classContract;
@@ -143,7 +143,7 @@ public:
 
   static inline ::System::Runtime::Serialization::CriticalHelper_XmlFormatReaderGenerator___c__DisplayClass1_0* New_ctor();
 
-  /// @brief Method <GenerateCollectionReader>b__0, addr 0x65c8db4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method <GenerateCollectionReader>b__0, addr 0x65b002c, size 0x8c, virtual false, abstract: false, final false
   inline ::System::Object* _GenerateCollectionReader_b__0(::System::Runtime::Serialization::XmlReaderDelegator* xr, ::System::Runtime::Serialization::XmlObjectSerializerReadContext* ctx,
                                                           ::System::Xml::XmlDictionaryString* inm, ::System::Xml::XmlDictionaryString* ins,
                                                           ::System::Runtime::Serialization::CollectionDataContract* cc);
@@ -154,7 +154,7 @@ public:
 
   constexpr void __cordl_internal_set_collectionContract(::System::Runtime::Serialization::CollectionDataContract* value);
 
-  /// @brief Method .ctor, addr 0x65c8d24, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65aff9c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -172,7 +172,7 @@ public:
   CriticalHelper_XmlFormatReaderGenerator___c__DisplayClass1_0(CriticalHelper_XmlFormatReaderGenerator___c__DisplayClass1_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16545 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16543 };
 
   /// @brief Field collectionContract, offset: 0x10, size: 0x8, def value: None
   ::System::Runtime::Serialization::CollectionDataContract* ___collectionContract;
@@ -198,7 +198,7 @@ public:
 
   static inline ::System::Runtime::Serialization::CriticalHelper_XmlFormatReaderGenerator___c__DisplayClass2_0* New_ctor();
 
-  /// @brief Method <GenerateGetOnlyCollectionReader>b__0, addr 0x65c8e40, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method <GenerateGetOnlyCollectionReader>b__0, addr 0x65b00b8, size 0x84, virtual false, abstract: false, final false
   inline void _GenerateGetOnlyCollectionReader_b__0(::System::Runtime::Serialization::XmlReaderDelegator* xr, ::System::Runtime::Serialization::XmlObjectSerializerReadContext* ctx,
                                                     ::System::Xml::XmlDictionaryString* inm, ::System::Xml::XmlDictionaryString* ins, ::System::Runtime::Serialization::CollectionDataContract* cc);
 
@@ -208,7 +208,7 @@ public:
 
   constexpr void __cordl_internal_set_collectionContract(::System::Runtime::Serialization::CollectionDataContract* value);
 
-  /// @brief Method .ctor, addr 0x65c8d28, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65affa0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -226,7 +226,7 @@ public:
   CriticalHelper_XmlFormatReaderGenerator___c__DisplayClass2_0(CriticalHelper_XmlFormatReaderGenerator___c__DisplayClass2_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16546 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16544 };
 
   /// @brief Field collectionContract, offset: 0x10, size: 0x8, def value: None
   ::System::Runtime::Serialization::CollectionDataContract* ___collectionContract;
@@ -252,18 +252,18 @@ public:
 
   using __c__DisplayClass2_0 = ::System::Runtime::Serialization::CriticalHelper_XmlFormatReaderGenerator___c__DisplayClass2_0;
 
-  /// @brief Method GenerateClassReader, addr 0x65c877c, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GenerateClassReader, addr 0x65af9f4, size 0xa8, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::XmlFormatClassReaderDelegate* GenerateClassReader(::System::Runtime::Serialization::ClassDataContract* classContract);
 
-  /// @brief Method GenerateCollectionReader, addr 0x65c89bc, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GenerateCollectionReader, addr 0x65afc34, size 0xa8, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::XmlFormatCollectionReaderDelegate* GenerateCollectionReader(::System::Runtime::Serialization::CollectionDataContract* collectionContract);
 
-  /// @brief Method GenerateGetOnlyCollectionReader, addr 0x65c8bfc, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GenerateGetOnlyCollectionReader, addr 0x65afe74, size 0xa8, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::XmlFormatGetOnlyCollectionReaderDelegate* GenerateGetOnlyCollectionReader(::System::Runtime::Serialization::CollectionDataContract* collectionContract);
 
   static inline ::System::Runtime::Serialization::XmlFormatReaderGenerator_CriticalHelper* New_ctor();
 
-  /// @brief Method .ctor, addr 0x65c85e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65af858, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -281,7 +281,7 @@ public:
   XmlFormatReaderGenerator_CriticalHelper(XmlFormatReaderGenerator_CriticalHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16547 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16545 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -301,18 +301,18 @@ public:
   /// @brief Field helper, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_helper, put = __cordl_internal_set_helper)) ::System::Runtime::Serialization::XmlFormatReaderGenerator_CriticalHelper* helper;
 
-  /// @brief Method GenerateClassReader, addr 0x65c85e4, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method GenerateClassReader, addr 0x65af85c, size 0x198, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::XmlFormatClassReaderDelegate* GenerateClassReader(::System::Runtime::Serialization::ClassDataContract* classContract);
 
-  /// @brief Method GenerateCollectionReader, addr 0x65c8824, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method GenerateCollectionReader, addr 0x65afa9c, size 0x198, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::XmlFormatCollectionReaderDelegate* GenerateCollectionReader(::System::Runtime::Serialization::CollectionDataContract* collectionContract);
 
-  /// @brief Method GenerateGetOnlyCollectionReader, addr 0x65c8a64, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method GenerateGetOnlyCollectionReader, addr 0x65afcdc, size 0x198, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::XmlFormatGetOnlyCollectionReaderDelegate* GenerateGetOnlyCollectionReader(::System::Runtime::Serialization::CollectionDataContract* collectionContract);
 
   static inline ::System::Runtime::Serialization::XmlFormatReaderGenerator* New_ctor();
 
-  /// @brief Method UnsafeGetUninitializedObject, addr 0x65c8ca4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method UnsafeGetUninitializedObject, addr 0x65aff1c, size 0x7c, virtual false, abstract: false, final false
   static inline ::System::Object* UnsafeGetUninitializedObject(int32_t id);
 
   constexpr ::System::Runtime::Serialization::XmlFormatReaderGenerator_CriticalHelper* const& __cordl_internal_get_helper() const;
@@ -321,7 +321,7 @@ public:
 
   constexpr void __cordl_internal_set_helper(::System::Runtime::Serialization::XmlFormatReaderGenerator_CriticalHelper* value);
 
-  /// @brief Method .ctor, addr 0x65c8590, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65af808, size 0x50, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -339,7 +339,7 @@ public:
   XmlFormatReaderGenerator(XmlFormatReaderGenerator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16548 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16546 };
 
   /// @brief Field helper, offset: 0x10, size: 0x8, def value: None
   ::System::Runtime::Serialization::XmlFormatReaderGenerator_CriticalHelper* ___helper;

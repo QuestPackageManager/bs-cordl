@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/StringBuffer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StringBuffer)
@@ -33,44 +33,44 @@ public:
 
   __declspec(property(get = get_Position, put = set_Position)) int32_t Position;
 
-  /// @brief Method Append, addr 0x6189f34, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Append, addr 0x61711a0, size 0x7c, virtual false, abstract: false, final false
   inline void Append(::Newtonsoft::Json::IArrayPool_1<char16_t>* bufferPool, char16_t value);
 
   /// [NullableContext(1)]
-  /// @brief Method Append, addr 0x618a01c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Append, addr 0x6171288, size 0x80, virtual false, abstract: false, final false
   inline void Append(/* [Nullable(2)] */ ::Newtonsoft::Json::IArrayPool_1<char16_t>* bufferPool, ::ArrayW<char16_t> buffer, int32_t startIndex, int32_t count);
 
-  /// @brief Method Clear, addr 0x618a09c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6171308, size 0x30, virtual false, abstract: false, final false
   inline void Clear(::Newtonsoft::Json::IArrayPool_1<char16_t>* bufferPool);
 
-  /// @brief Method EnsureSize, addr 0x6189fb0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method EnsureSize, addr 0x617121c, size 0x6c, virtual false, abstract: false, final false
   inline void EnsureSize(::Newtonsoft::Json::IArrayPool_1<char16_t>* bufferPool, int32_t appendLength);
 
   /// [NullableContext(1)]
-  /// @brief Method ToString, addr 0x618a0cc, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6171338, size 0x10, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// [NullableContext(1)]
-  /// @brief Method ToString, addr 0x618a0dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x6171348, size 0x8, virtual false, abstract: false, final false
   inline ::StringW ToString(int32_t start, int32_t length);
 
   /// [NullableContext(1)]
-  /// @brief Method .ctor, addr 0x6189f28, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6171194, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<char16_t> buffer);
 
-  /// @brief Method .ctor, addr 0x6189f00, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x617116c, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::IArrayPool_1<char16_t>* bufferPool, int32_t initalSize);
 
-  /// @brief Method get_InternalBuffer, addr 0x618a0e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InternalBuffer, addr 0x6171350, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<char16_t> get_InternalBuffer();
 
-  /// @brief Method get_IsEmpty, addr 0x6189ef0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsEmpty, addr 0x617115c, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsEmpty();
 
-  /// @brief Method get_Position, addr 0x6189ee0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Position, addr 0x617114c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Position();
 
-  /// @brief Method set_Position, addr 0x6189ee8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Position, addr 0x6171154, size 0x8, virtual false, abstract: false, final false
   inline void set_Position(int32_t value);
 
   // Ctor Parameters []
@@ -82,7 +82,7 @@ public:
   constexpr StringBuffer(::ArrayW<char16_t> _buffer, int32_t _position) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13705 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13703 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

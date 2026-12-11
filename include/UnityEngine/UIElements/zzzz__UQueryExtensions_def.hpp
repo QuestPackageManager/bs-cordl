@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UQueryExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UQueryState_1_def.hpp"
 #include "UnityEngine/UIElements/zzzz__VisualElement_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UQueryExtensions)
 namespace UnityEngine::UIElements {
 template <typename T> struct UQueryBuilder_1;
@@ -67,11 +67,11 @@ public:
       SingleElementTypeQuery;
 
   /// [Extension]
-  /// @brief Method Q, addr 0x7180cbc, size 0x3ac, virtual false, abstract: false, final false
+  /// @brief Method Q, addr 0x7167f40, size 0x3ac, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::VisualElement* Q(::UnityEngine::UIElements::VisualElement* e, ::StringW name, ::StringW className);
 
   /// [Extension]
-  /// @brief Method Q, addr 0x7180b9c, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method Q, addr 0x7167e20, size 0x120, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::VisualElement* Q(::UnityEngine::UIElements::VisualElement* e, ::StringW name, /* [ParamArray] */ ::ArrayW<::StringW> classes);
 
   /// [Extension]

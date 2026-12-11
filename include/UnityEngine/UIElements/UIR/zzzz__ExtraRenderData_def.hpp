@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/ExtraRenderData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/UIR/zzzz__LinkedPoolItem_1_def.hpp"
@@ -36,7 +36,7 @@ public:
 
   constexpr void __cordl_internal_set_extraMesh(::UnityEngine::UIElements::UIR::BasicNode_1<::UnityEngine::UIElements::UIR::MeshHandle*>* value);
 
-  /// @brief Method .ctor, addr 0x71b4384, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x719b608, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

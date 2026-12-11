@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "HMUI/TextPageScrollView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ScrollView_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TextPageScrollView)
 namespace TMPro {
 class TextMeshProUGUI;
@@ -26,15 +26,15 @@ public:
   /// @brief Field _text, offset 0xc0, size 0x8
   __declspec(property(get = __cordl_internal_get__text, put = __cordl_internal_set__text)) ::UnityW<::TMPro::TextMeshProUGUI> _text;
 
-  /// @brief Method AddText, addr 0x5ce0404, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method AddText, addr 0x5cc8024, size 0x64, virtual false, abstract: false, final false
   inline void AddText(::StringW text);
 
   static inline ::HMUI::TextPageScrollView* New_ctor();
 
-  /// @brief Method SetText, addr 0x5ce0384, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SetText, addr 0x5cc7fa4, size 0x30, virtual false, abstract: false, final false
   inline void SetText(::StringW text);
 
-  /// @brief Method UpdateMeshes, addr 0x5ce03b4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method UpdateMeshes, addr 0x5cc7fd4, size 0x50, virtual false, abstract: false, final false
   inline void UpdateMeshes();
 
   constexpr ::UnityW<::TMPro::TextMeshProUGUI> const& __cordl_internal_get__text() const;
@@ -43,7 +43,7 @@ public:
 
   constexpr void __cordl_internal_set__text(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5ce0468, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cc8088, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -61,7 +61,7 @@ public:
   TextPageScrollView(TextPageScrollView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19735 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19733 };
 
   /// [SerializeField]
   /// @brief Field _text, offset: 0xc0, size: 0x8, def value: None

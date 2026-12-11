@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlTypeAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlTypeAttribute)
 namespace System::Text {
 class StringBuilder;
@@ -39,7 +39,7 @@ public:
   /// @brief Field typeName, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_typeName, put = __cordl_internal_set_typeName)) ::StringW typeName;
 
-  /// @brief Method AddKeyHash, addr 0x6777310, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method AddKeyHash, addr 0x675e588, size 0xac, virtual false, abstract: false, final false
   inline void AddKeyHash(::System::Text::StringBuilder* sb);
 
   constexpr bool const& __cordl_internal_get_includeInSchema() const;
@@ -60,13 +60,13 @@ public:
 
   constexpr void __cordl_internal_set_typeName(::StringW value);
 
-  /// @brief Method get_IncludeInSchema, addr 0x67772e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IncludeInSchema, addr 0x675e558, size 0x8, virtual false, abstract: false, final false
   inline bool get_IncludeInSchema();
 
-  /// @brief Method get_Namespace, addr 0x67772e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Namespace, addr 0x675e560, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Namespace();
 
-  /// @brief Method get_TypeName, addr 0x67772f0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_TypeName, addr 0x675e568, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_TypeName();
 
 protected:
@@ -84,7 +84,7 @@ public:
   XmlTypeAttribute(XmlTypeAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11517 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11515 };
 
   /// @brief Field includeInSchema, offset: 0x10, size: 0x1, def value: None
   bool ___includeInSchema;

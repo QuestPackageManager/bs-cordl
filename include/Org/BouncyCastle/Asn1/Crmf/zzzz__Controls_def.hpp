@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Crmf/Controls.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(Controls)
 namespace Org::BouncyCastle::Asn1::Crmf {
 class AttributeTypeAndValue;
@@ -35,17 +35,17 @@ public:
   /// @brief Field content, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_content, put = __cordl_internal_set_content)) ::Org::BouncyCastle::Asn1::Asn1Sequence* content;
 
-  /// @brief Method GetInstance, addr 0x3615b08, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x3600320, size 0x17c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Crmf::Controls* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::Crmf::Controls* New_ctor(/* [ParamArray] */ ::ArrayW<::Org::BouncyCastle::Asn1::Crmf::AttributeTypeAndValue*> atvs);
 
   static inline ::Org::BouncyCastle::Asn1::Crmf::Controls* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method ToAsn1Object, addr 0x3616b14, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x360132c, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
-  /// @brief Method ToAttributeTypeAndValueArray, addr 0x3616a1c, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method ToAttributeTypeAndValueArray, addr 0x3601234, size 0xf8, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Asn1::Crmf::AttributeTypeAndValue*> ToAttributeTypeAndValueArray();
 
   constexpr ::Org::BouncyCastle::Asn1::Asn1Sequence* const& __cordl_internal_get_content() const;
@@ -54,10 +54,10 @@ public:
 
   constexpr void __cordl_internal_set_content(::Org::BouncyCastle::Asn1::Asn1Sequence* value);
 
-  /// @brief Method .ctor, addr 0x36169b4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36011cc, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(/* [ParamArray] */ ::ArrayW<::Org::BouncyCastle::Asn1::Crmf::AttributeTypeAndValue*> atvs);
 
-  /// @brief Method .ctor, addr 0x36169ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36011c4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
 protected:

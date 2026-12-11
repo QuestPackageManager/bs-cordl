@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/BezierShape.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BezierShape)
@@ -65,12 +65,12 @@ public:
   /// @brief Field smooth, offset 0x38, size 0x1
   __declspec(property(get = __cordl_internal_get_smooth, put = __cordl_internal_set_smooth)) bool smooth;
 
-  /// @brief Method Init, addr 0x6afd01c, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6ae4294, size 0x268, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::UnityEngine::ProBuilder::BezierShape* New_ctor();
 
-  /// @brief Method Refresh, addr 0x6afd284, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method Refresh, addr 0x6ae44fc, size 0xd8, virtual false, abstract: false, final false
   inline void Refresh();
 
   constexpr bool const& __cordl_internal_get_closeLoop() const;
@@ -121,19 +121,19 @@ public:
 
   constexpr void __cordl_internal_set_smooth(bool value);
 
-  /// @brief Method .ctor, addr 0x6afd35c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ae45d4, size 0x94, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_isEditing, addr 0x6afcf68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isEditing, addr 0x6ae41e0, size 0x8, virtual false, abstract: false, final false
   inline bool get_isEditing();
 
-  /// @brief Method get_mesh, addr 0x6afcf78, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_mesh, addr 0x6ae41f0, size 0x9c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::ProBuilder::ProBuilderMesh> get_mesh();
 
-  /// @brief Method set_isEditing, addr 0x6afcf70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isEditing, addr 0x6ae41e8, size 0x8, virtual false, abstract: false, final false
   inline void set_isEditing(bool value);
 
-  /// @brief Method set_mesh, addr 0x6afd014, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_mesh, addr 0x6ae428c, size 0x8, virtual false, abstract: false, final false
   inline void set_mesh(::UnityEngine::ProBuilder::ProBuilderMesh* value);
 
 protected:
@@ -151,7 +151,7 @@ public:
   BezierShape(BezierShape const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17276 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17274 };
 
   /// @brief Field k_HelpUrl offset 0xffffffff size 0x8
   static constexpr ::ConstString k_HelpUrl{ u"https://docs.unity3d.com/Packages/com.unity.probuilder@latest" };

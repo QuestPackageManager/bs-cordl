@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Http/Headers/TryParseListDelegate_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TryParseListDelegate_1)
 namespace System::Collections::Generic {
@@ -55,7 +55,7 @@ public:
   TryParseListDelegate_1(TryParseListDelegate_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21020 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21018 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/LightDelegateCreator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(LightDelegateCreator)
 namespace System::Linq::Expressions::Interpreter {
 class Interpreter;
@@ -41,10 +41,10 @@ public:
   /// @brief Field _lambda, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__lambda, put = __cordl_internal_set__lambda)) ::System::Linq::Expressions::LambdaExpression* _lambda;
 
-  /// @brief Method CreateDelegate, addr 0x6408350, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method CreateDelegate, addr 0x63ef5c8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Delegate* CreateDelegate();
 
-  /// @brief Method CreateDelegate, addr 0x6408358, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method CreateDelegate, addr 0x63ef5d0, size 0x8c, virtual false, abstract: false, final false
   inline ::System::Delegate* CreateDelegate(::ArrayW<::System::Runtime::CompilerServices::IStrongBox*> closure);
 
   static inline ::System::Linq::Expressions::Interpreter::LightDelegateCreator* New_ctor(::System::Linq::Expressions::Interpreter::Interpreter* interpreter,
@@ -62,11 +62,11 @@ public:
 
   constexpr void __cordl_internal_set__lambda(::System::Linq::Expressions::LambdaExpression* value);
 
-  /// @brief Method .ctor, addr 0x6408340, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63ef5b8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Linq::Expressions::Interpreter::Interpreter* interpreter, ::System::Linq::Expressions::LambdaExpression* lambda);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Interpreter, addr 0x6408348, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Interpreter, addr 0x63ef5c0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::Interpreter::Interpreter* get_Interpreter();
 
 protected:
@@ -84,7 +84,7 @@ public:
   LightDelegateCreator(LightDelegateCreator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17011 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17009 };
 
   /// @brief Field _lambda, offset: 0x10, size: 0x8, def value: None
   ::System::Linq::Expressions::LambdaExpression* ____lambda;

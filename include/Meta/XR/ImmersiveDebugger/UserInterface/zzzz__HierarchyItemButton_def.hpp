@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/HierarchyItemButton.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/zzzz__Flex_def.hpp"
@@ -57,19 +57,19 @@ public:
 
   static inline ::Meta::XR::ImmersiveDebugger::UserInterface::HierarchyItemButton* New_ctor();
 
-  /// @brief Method OnStateChanged, addr 0x5ea4028, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method OnStateChanged, addr 0x5e8b294, size 0xfc, virtual false, abstract: false, final false
   inline void OnStateChanged(bool state);
 
-  /// @brief Method Setup, addr 0x5ea3a98, size 0x374, virtual true, abstract: false, final false
+  /// @brief Method Setup, addr 0x5e8ad04, size 0x374, virtual true, abstract: false, final false
   inline void Setup(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller* owner);
 
-  /// @brief Method Update, addr 0x5ea4124, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e8b390, size 0xbc, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateGameObjectState, addr 0x5ea397c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method UpdateGameObjectState, addr 0x5e8abe8, size 0x98, virtual false, abstract: false, final false
   inline void UpdateGameObjectState(bool force);
 
-  /// @brief Method UpdateGameObjectState, addr 0x5ea41e0, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method UpdateGameObjectState, addr 0x5e8b44c, size 0xdc, virtual false, abstract: false, final false
   inline void UpdateGameObjectState(bool state, bool force);
 
   constexpr int32_t const& __cordl_internal_get__counter() const;
@@ -102,25 +102,25 @@ public:
 
   constexpr void __cordl_internal_set__previousEnabledState(bool value);
 
-  /// @brief Method .ctor, addr 0x5ea42bc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e8b528, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Counter, addr 0x5ea3a14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Counter, addr 0x5e8ac80, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Counter();
 
-  /// @brief Method get_Foldout, addr 0x5ea3a88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Foldout, addr 0x5e8acf4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Toggle> get_Foldout();
 
-  /// @brief Method get_Item, addr 0x5ea385c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x5e8aac8, size 0x8, virtual false, abstract: false, final false
   inline ::Meta::XR::ImmersiveDebugger::Hierarchy::Item* get_Item();
 
-  /// @brief Method get_Label, addr 0x5ea3a90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Label, addr 0x5e8acfc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ToggleWithLabel> get_Label();
 
-  /// @brief Method set_Counter, addr 0x5ea3a1c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method set_Counter, addr 0x5e8ac88, size 0x6c, virtual false, abstract: false, final false
   inline void set_Counter(int32_t value);
 
-  /// @brief Method set_Item, addr 0x5ea3864, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x5e8aad0, size 0x118, virtual false, abstract: false, final false
   inline void set_Item(::Meta::XR::ImmersiveDebugger::Hierarchy::Item* value);
 
 protected:
@@ -138,7 +138,7 @@ public:
   HierarchyItemButton(HierarchyItemButton const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18942 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18940 };
 
   /// @brief Field _item, offset: 0x90, size: 0x8, def value: None
   ::Meta::XR::ImmersiveDebugger::Hierarchy::Item* ____item;

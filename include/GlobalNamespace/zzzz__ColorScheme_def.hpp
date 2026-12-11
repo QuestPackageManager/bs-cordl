@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ColorScheme.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ColorScheme)
 namespace GlobalNamespace {
 class ColorSchemeSO;
@@ -245,78 +245,78 @@ public:
 
   constexpr void __cordl_internal_set__useNonLocalizedName(bool value);
 
-  /// @brief Method .ctor, addr 0x39a6eb8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39916d0, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x39a704c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3991864, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::ColorScheme* colorScheme, ::GlobalNamespace::ColorSchemeSO* environmentColorScheme);
 
-  /// @brief Method .ctor, addr 0x39a7078, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3991890, size 0xf0, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::ColorScheme* colorScheme, ::UnityEngine::Color environmentColorW, ::UnityEngine::Color environmentColorWBoost);
 
-  /// @brief Method .ctor, addr 0x39a6f34, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x399174c, size 0x118, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::ColorScheme* colorScheme, bool overrideNotes, ::UnityEngine::Color saberAColor, ::UnityEngine::Color saberBColor, bool overrideLights,
                     ::UnityEngine::Color environmentColor0, ::UnityEngine::Color environmentColor1, ::UnityEngine::Color environmentColorW, bool supportsEnvironmentColorBoost,
                     ::UnityEngine::Color environmentColor0Boost, ::UnityEngine::Color environmentColor1Boost, ::UnityEngine::Color environmentColorWBoost, ::UnityEngine::Color obstaclesColor);
 
-  /// @brief Method .ctor, addr 0x39a7168, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3991980, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::ColorSchemeSO* colorScheme);
 
-  /// @brief Method .ctor, addr 0x39a6ec8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39916e0, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::StringW colorSchemeId, ::StringW colorSchemeNameLocalizationKey, bool useNonLocalizedName, ::StringW nonLocalizedName, bool isEditable, bool overrideNotes,
                     ::UnityEngine::Color saberAColor, ::UnityEngine::Color saberBColor, bool overrideLights, ::UnityEngine::Color environmentColor0, ::UnityEngine::Color environmentColor1,
                     ::UnityEngine::Color environmentColorW, bool supportsEnvironmentColorBoost, ::UnityEngine::Color environmentColor0Boost, ::UnityEngine::Color environmentColor1Boost,
                     ::UnityEngine::Color environmentColorWBoost, ::UnityEngine::Color obstaclesColor);
 
-  /// @brief Method get_colorSchemeId, addr 0x39a6e0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_colorSchemeId, addr 0x3991624, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_colorSchemeId();
 
-  /// @brief Method get_colorSchemeNameLocalizationKey, addr 0x39a6e14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_colorSchemeNameLocalizationKey, addr 0x399162c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_colorSchemeNameLocalizationKey();
 
-  /// @brief Method get_environmentColor0, addr 0x39a6e5c, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_environmentColor0, addr 0x3991674, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::Color get_environmentColor0();
 
-  /// @brief Method get_environmentColor0Boost, addr 0x39a6e88, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_environmentColor0Boost, addr 0x39916a0, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::Color get_environmentColor0Boost();
 
-  /// @brief Method get_environmentColor1, addr 0x39a6e68, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_environmentColor1, addr 0x3991680, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::Color get_environmentColor1();
 
-  /// @brief Method get_environmentColor1Boost, addr 0x39a6e94, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_environmentColor1Boost, addr 0x39916ac, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::Color get_environmentColor1Boost();
 
-  /// @brief Method get_environmentColorW, addr 0x39a6e74, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_environmentColorW, addr 0x399168c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_environmentColorW();
 
-  /// @brief Method get_environmentColorWBoost, addr 0x39a6ea0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_environmentColorWBoost, addr 0x39916b8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_environmentColorWBoost();
 
-  /// @brief Method get_isEditable, addr 0x39a6e2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isEditable, addr 0x3991644, size 0x8, virtual false, abstract: false, final false
   inline bool get_isEditable();
 
-  /// @brief Method get_nonLocalizedName, addr 0x39a6e1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_nonLocalizedName, addr 0x3991634, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_nonLocalizedName();
 
-  /// @brief Method get_obstaclesColor, addr 0x39a6eac, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_obstaclesColor, addr 0x39916c4, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::Color get_obstaclesColor();
 
-  /// @brief Method get_overrideLights, addr 0x39a6e54, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_overrideLights, addr 0x399166c, size 0x8, virtual true, abstract: false, final true
   inline bool get_overrideLights();
 
-  /// @brief Method get_overrideNotes, addr 0x39a6e34, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_overrideNotes, addr 0x399164c, size 0x8, virtual true, abstract: false, final true
   inline bool get_overrideNotes();
 
-  /// @brief Method get_saberAColor, addr 0x39a6e3c, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_saberAColor, addr 0x3991654, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::Color get_saberAColor();
 
-  /// @brief Method get_saberBColor, addr 0x39a6e48, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_saberBColor, addr 0x3991660, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::Color get_saberBColor();
 
-  /// @brief Method get_supportsEnvironmentColorBoost, addr 0x39a6e80, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_supportsEnvironmentColorBoost, addr 0x3991698, size 0x8, virtual true, abstract: false, final true
   inline bool get_supportsEnvironmentColorBoost();
 
-  /// @brief Method get_useNonLocalizedName, addr 0x39a6e24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useNonLocalizedName, addr 0x399163c, size 0x8, virtual false, abstract: false, final false
   inline bool get_useNonLocalizedName();
 
   /// @brief Convert to "::GlobalNamespace::IGameplayColorScheme"
@@ -340,7 +340,7 @@ public:
   ColorScheme(ColorScheme const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23988 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23904 };
 
   /// [SerializeField]
   /// @brief Field _colorSchemeId, offset: 0x10, size: 0x8, def value: None

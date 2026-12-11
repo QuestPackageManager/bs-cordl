@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/PostProcessingPass.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
 #include "UnityEngine/UIElements/zzzz__ParameterBinding_def.hpp"
 #include "UnityEngine/UIElements/zzzz__PostProcessingMargins_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PostProcessingPass)
@@ -73,12 +73,12 @@ namespace UnityEngine::UIElements {
 class CORDL_TYPE PostProcessingPass_PrepareMaterialPropertyBlockDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x7274060, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x725b2e4, size 0x58, virtual true, abstract: false, final false
   inline void Invoke(::UnityEngine::MaterialPropertyBlock* mpb, ::UnityEngine::UIElements::FilterFunction func);
 
   static inline ::UnityEngine::UIElements::PostProcessingPass_PrepareMaterialPropertyBlockDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x7273fe0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x725b264, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -111,12 +111,12 @@ namespace UnityEngine::UIElements {
 class CORDL_TYPE PostProcessingPass_ApplyFilterPassSettingsDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x7274138, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x725b3bc, size 0x58, virtual true, abstract: false, final false
   inline void Invoke(::UnityEngine::MaterialPropertyBlock* mpb, ::UnityEngine::UIElements::FilterPassContext context);
 
   static inline ::UnityEngine::UIElements::PostProcessingPass_ApplyFilterPassSettingsDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x72740b8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x725b33c, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -149,12 +149,12 @@ namespace UnityEngine::UIElements {
 class CORDL_TYPE PostProcessingPass_ComputeRequiredMarginsDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x72741fc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x725b480, size 0x44, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::PostProcessingMargins Invoke(::UnityEngine::UIElements::FilterFunction func);
 
   static inline ::UnityEngine::UIElements::PostProcessingPass_ComputeRequiredMarginsDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x7274190, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x725b414, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -217,59 +217,59 @@ public:
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_applySettingsCallback, addr 0x7273fb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_applySettingsCallback, addr 0x725b234, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::PostProcessingPass_ApplyFilterPassSettingsDelegate* get_applySettingsCallback();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_computeRequiredReadMarginsCallback, addr 0x7273fc0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_computeRequiredReadMarginsCallback, addr 0x725b244, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::PostProcessingPass_ComputeRequiredMarginsDelegate* get_computeRequiredReadMarginsCallback();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_computeRequiredWriteMarginsCallback, addr 0x7273fd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_computeRequiredWriteMarginsCallback, addr 0x725b254, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::PostProcessingPass_ComputeRequiredMarginsDelegate* get_computeRequiredWriteMarginsCallback();
 
-  /// @brief Method get_material, addr 0x7273f50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_material, addr 0x725b1d4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_material();
 
-  /// @brief Method get_parameterBindings, addr 0x7273f70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_parameterBindings, addr 0x725b1f4, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::UIElements::ParameterBinding> get_parameterBindings();
 
-  /// @brief Method get_passIndex, addr 0x7273f60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_passIndex, addr 0x725b1e4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_passIndex();
 
-  /// @brief Method get_readMargins, addr 0x7273f80, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_readMargins, addr 0x725b204, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::PostProcessingMargins get_readMargins();
 
-  /// @brief Method get_writeMargins, addr 0x7273f98, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_writeMargins, addr 0x725b21c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::PostProcessingMargins get_writeMargins();
 
   /// [CompilerGenerated]
-  /// @brief Method set_applySettingsCallback, addr 0x7273fb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_applySettingsCallback, addr 0x725b23c, size 0x8, virtual false, abstract: false, final false
   inline void set_applySettingsCallback(::UnityEngine::UIElements::PostProcessingPass_ApplyFilterPassSettingsDelegate* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_computeRequiredReadMarginsCallback, addr 0x7273fc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_computeRequiredReadMarginsCallback, addr 0x725b24c, size 0x8, virtual false, abstract: false, final false
   inline void set_computeRequiredReadMarginsCallback(::UnityEngine::UIElements::PostProcessingPass_ComputeRequiredMarginsDelegate* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_computeRequiredWriteMarginsCallback, addr 0x7273fd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_computeRequiredWriteMarginsCallback, addr 0x725b25c, size 0x8, virtual false, abstract: false, final false
   inline void set_computeRequiredWriteMarginsCallback(::UnityEngine::UIElements::PostProcessingPass_ComputeRequiredMarginsDelegate* value);
 
-  /// @brief Method set_material, addr 0x7273f58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_material, addr 0x725b1dc, size 0x8, virtual false, abstract: false, final false
   inline void set_material(::UnityEngine::Material* value);
 
-  /// @brief Method set_parameterBindings, addr 0x7273f78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_parameterBindings, addr 0x725b1fc, size 0x8, virtual false, abstract: false, final false
   inline void set_parameterBindings(::ArrayW<::UnityEngine::UIElements::ParameterBinding> value);
 
-  /// @brief Method set_passIndex, addr 0x7273f68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_passIndex, addr 0x725b1ec, size 0x8, virtual false, abstract: false, final false
   inline void set_passIndex(int32_t value);
 
-  /// @brief Method set_readMargins, addr 0x7273f8c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_readMargins, addr 0x725b210, size 0xc, virtual false, abstract: false, final false
   inline void set_readMargins(::UnityEngine::UIElements::PostProcessingMargins value);
 
-  /// @brief Method set_writeMargins, addr 0x7273fa4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_writeMargins, addr 0x725b228, size 0xc, virtual false, abstract: false, final false
   inline void set_writeMargins(::UnityEngine::UIElements::PostProcessingMargins value);
 
   // Ctor Parameters []

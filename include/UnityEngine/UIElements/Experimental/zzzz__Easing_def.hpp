@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Experimental/Easing.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -21,79 +21,79 @@ namespace UnityEngine::UIElements::Experimental {
 class CORDL_TYPE Easing : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method InBack, addr 0x720e168, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method InBack, addr 0x71f53ec, size 0x24, virtual false, abstract: false, final false
   static inline float_t InBack(float_t t);
 
-  /// @brief Method InBounce, addr 0x720de3c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method InBounce, addr 0x71f50c0, size 0x24, virtual false, abstract: false, final false
   static inline float_t InBounce(float_t t);
 
-  /// @brief Method InCirc, addr 0x720e238, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method InCirc, addr 0x71f54bc, size 0x20, virtual false, abstract: false, final false
   static inline float_t InCirc(float_t t);
 
-  /// @brief Method InCubic, addr 0x720dd28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InCubic, addr 0x71f4fac, size 0x8, virtual false, abstract: false, final false
   static inline float_t InCubic(float_t t);
 
-  /// @brief Method InElastic, addr 0x720df6c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method InElastic, addr 0x71f51f0, size 0x78, virtual false, abstract: false, final false
   static inline float_t InElastic(float_t t);
 
-  /// @brief Method InOutBack, addr 0x720e1bc, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method InOutBack, addr 0x71f5440, size 0x7c, virtual false, abstract: false, final false
   static inline float_t InOutBack(float_t t);
 
-  /// @brief Method InOutBounce, addr 0x720df18, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method InOutBounce, addr 0x71f519c, size 0x54, virtual false, abstract: false, final false
   static inline float_t InOutBounce(float_t t);
 
-  /// @brief Method InOutCirc, addr 0x720e274, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method InOutCirc, addr 0x71f54f8, size 0x48, virtual false, abstract: false, final false
   static inline float_t InOutCirc(float_t t);
 
-  /// @brief Method InOutCubic, addr 0x720dd94, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method InOutCubic, addr 0x71f5018, size 0x48, virtual false, abstract: false, final false
   static inline float_t InOutCubic(float_t t);
 
-  /// @brief Method InOutElastic, addr 0x720e05c, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method InOutElastic, addr 0x71f52e0, size 0x10c, virtual false, abstract: false, final false
   static inline float_t InOutElastic(float_t t);
 
-  /// @brief Method InOutPower, addr 0x720dddc, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method InOutPower, addr 0x71f5060, size 0x60, virtual false, abstract: false, final false
   static inline float_t InOutPower(float_t t, int32_t power);
 
-  /// @brief Method InOutQuad, addr 0x720dce8, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method InOutQuad, addr 0x71f4f6c, size 0x40, virtual false, abstract: false, final false
   static inline float_t InOutQuad(float_t t);
 
-  /// @brief Method InOutSine, addr 0x720dc9c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method InOutSine, addr 0x71f4f20, size 0x34, virtual false, abstract: false, final false
   static inline float_t InOutSine(float_t t);
 
-  /// @brief Method InPower, addr 0x720dd30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InPower, addr 0x71f4fb4, size 0x8, virtual false, abstract: false, final false
   static inline float_t InPower(float_t t, int32_t power);
 
-  /// @brief Method InQuad, addr 0x720dcd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InQuad, addr 0x71f4f54, size 0x8, virtual false, abstract: false, final false
   static inline float_t InQuad(float_t t);
 
-  /// @brief Method InSine, addr 0x720dc60, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method InSine, addr 0x71f4ee4, size 0x2c, virtual false, abstract: false, final false
   static inline float_t InSine(float_t t);
 
-  /// @brief Method Linear, addr 0x720dc5c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Linear, addr 0x71f4ee0, size 0x4, virtual false, abstract: false, final false
   static inline float_t Linear(float_t t);
 
-  /// @brief Method OutBack, addr 0x720e18c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method OutBack, addr 0x71f5410, size 0x30, virtual false, abstract: false, final false
   static inline float_t OutBack(float_t t);
 
-  /// @brief Method OutBounce, addr 0x720de60, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method OutBounce, addr 0x71f50e4, size 0xb8, virtual false, abstract: false, final false
   static inline float_t OutBounce(float_t t);
 
-  /// @brief Method OutCirc, addr 0x720e258, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method OutCirc, addr 0x71f54dc, size 0x1c, virtual false, abstract: false, final false
   static inline float_t OutCirc(float_t t);
 
-  /// @brief Method OutCubic, addr 0x720dd38, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method OutCubic, addr 0x71f4fbc, size 0x24, virtual false, abstract: false, final false
   static inline float_t OutCubic(float_t t);
 
-  /// @brief Method OutElastic, addr 0x720dfe4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method OutElastic, addr 0x71f5268, size 0x78, virtual false, abstract: false, final false
   static inline float_t OutElastic(float_t t);
 
-  /// @brief Method OutPower, addr 0x720dd5c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method OutPower, addr 0x71f4fe0, size 0x38, virtual false, abstract: false, final false
   static inline float_t OutPower(float_t t, int32_t power);
 
-  /// @brief Method OutQuad, addr 0x720dcd8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method OutQuad, addr 0x71f4f5c, size 0x10, virtual false, abstract: false, final false
   static inline float_t OutQuad(float_t t);
 
-  /// @brief Method OutSine, addr 0x720dc8c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method OutSine, addr 0x71f4f10, size 0x10, virtual false, abstract: false, final false
   static inline float_t OutSine(float_t t);
 
 protected:

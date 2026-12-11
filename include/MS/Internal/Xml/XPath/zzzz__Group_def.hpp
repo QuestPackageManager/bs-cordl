@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "MS/Internal/Xml/XPath/Group.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "MS/Internal/Xml/XPath/zzzz__AstNode_def.hpp"
@@ -43,13 +43,13 @@ public:
 
   constexpr void __cordl_internal_set__groupNode(::MS::Internal::Xml::XPath::AstNode* value);
 
-  /// @brief Method .ctor, addr 0x66dbcb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66c2f28, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::MS::Internal::Xml::XPath::AstNode* groupNode);
 
-  /// @brief Method get_ReturnType, addr 0x66dbcc0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ReturnType, addr 0x66c2f38, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XPath::XPathResultType get_ReturnType();
 
-  /// @brief Method get_Type, addr 0x66dbcb8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Type, addr 0x66c2f30, size 0x8, virtual true, abstract: false, final false
   inline ::MS::Internal::Xml::XPath::AstNode_AstType get_Type();
 
 protected:
@@ -67,7 +67,7 @@ public:
   Group(Group const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11841 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11839 };
 
   /// @brief Field _groupNode, offset: 0x10, size: 0x8, def value: None
   ::MS::Internal::Xml::XPath::AstNode* ____groupNode;

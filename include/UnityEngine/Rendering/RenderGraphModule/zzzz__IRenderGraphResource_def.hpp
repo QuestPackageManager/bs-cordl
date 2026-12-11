@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/IRenderGraphResource.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(IRenderGraphResource)
 namespace UnityEngine::Rendering::RenderGraphModule {
@@ -54,51 +54,51 @@ public:
   /// @brief Field writeCount, offset 0x14, size 0x4
   __declspec(property(get = __cordl_internal_get_writeCount, put = __cordl_internal_set_writeCount)) uint32_t writeCount;
 
-  /// @brief Method CreateGraphicsResource, addr 0x6c5322c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method CreateGraphicsResource, addr 0x6c3a4a4, size 0x4, virtual true, abstract: false, final false
   inline void CreateGraphicsResource();
 
-  /// @brief Method CreatePooledGraphicsResource, addr 0x6c53228, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method CreatePooledGraphicsResource, addr 0x6c3a4a0, size 0x4, virtual true, abstract: false, final false
   inline void CreatePooledGraphicsResource(int32_t frameIndex, int32_t executionCount);
 
-  /// @brief Method GetDescHashCode, addr 0x6c5324c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetDescHashCode, addr 0x6c3a4c4, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetDescHashCode();
 
-  /// @brief Method GetName, addr 0x6c53198, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method GetName, addr 0x6c3a410, size 0x44, virtual true, abstract: false, final false
   inline ::StringW GetName();
 
-  /// @brief Method GetSortIndex, addr 0x6c53244, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetSortIndex, addr 0x6c3a4bc, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetSortIndex();
 
-  /// @brief Method IncrementReadCount, addr 0x6c531f8, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method IncrementReadCount, addr 0x6c3a470, size 0x10, virtual true, abstract: false, final false
   inline void IncrementReadCount();
 
-  /// @brief Method IncrementWriteCount, addr 0x6c531e4, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method IncrementWriteCount, addr 0x6c3a45c, size 0x14, virtual true, abstract: false, final false
   inline uint32_t IncrementWriteCount();
 
-  /// @brief Method IsCreated, addr 0x6c531dc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method IsCreated, addr 0x6c3a454, size 0x8, virtual true, abstract: false, final false
   inline bool IsCreated();
 
-  /// @brief Method LogCreation, addr 0x6c5323c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method LogCreation, addr 0x6c3a4b4, size 0x4, virtual true, abstract: false, final false
   inline void LogCreation(::UnityEngine::Rendering::RenderGraphModule::RenderGraphLogger* logger);
 
-  /// @brief Method LogRelease, addr 0x6c53240, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method LogRelease, addr 0x6c3a4b8, size 0x4, virtual true, abstract: false, final false
   inline void LogRelease(::UnityEngine::Rendering::RenderGraphModule::RenderGraphLogger* logger);
 
-  /// @brief Method NeedsFallBack, addr 0x6c53208, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method NeedsFallBack, addr 0x6c3a480, size 0x20, virtual true, abstract: false, final false
   inline bool NeedsFallBack();
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::IRenderGraphResource* New_ctor();
 
-  /// @brief Method ReleaseGraphicsResource, addr 0x6c53238, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ReleaseGraphicsResource, addr 0x6c3a4b0, size 0x4, virtual true, abstract: false, final false
   inline void ReleaseGraphicsResource();
 
-  /// @brief Method ReleasePooledGraphicsResource, addr 0x6c53234, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ReleasePooledGraphicsResource, addr 0x6c3a4ac, size 0x4, virtual true, abstract: false, final false
   inline void ReleasePooledGraphicsResource(int32_t frameIndex, int32_t executionCount);
 
-  /// @brief Method Reset, addr 0x6c53174, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x6c3a3ec, size 0x24, virtual true, abstract: false, final false
   inline void Reset(::UnityEngine::Rendering::RenderGraphModule::IRenderGraphResourcePool* _);
 
-  /// @brief Method UpdateGraphicsResource, addr 0x6c53230, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method UpdateGraphicsResource, addr 0x6c3a4a8, size 0x4, virtual true, abstract: false, final false
   inline void UpdateGraphicsResource();
 
   constexpr int32_t const& __cordl_internal_get_cachedHash() const;
@@ -155,7 +155,7 @@ public:
 
   constexpr void __cordl_internal_set_writeCount(uint32_t value);
 
-  /// @brief Method .ctor, addr 0x6c53254, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c3a4cc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -173,7 +173,7 @@ public:
   IRenderGraphResource(IRenderGraphResource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9389 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9387 };
 
   /// @brief Field imported, offset: 0x10, size: 0x1, def value: None
   bool ___imported;

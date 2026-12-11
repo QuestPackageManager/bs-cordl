@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/VRTextEntryController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(VRTextEntryController)
 namespace GlobalNamespace {
@@ -81,26 +81,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x5e5f95c, size 0x130, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e46bc8, size 0x130, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::VRTextEntryController__BlinkCursor_d__23* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5e5fa8c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5e46cf8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5e5fa94, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5e46d00, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5e5facc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5e46d38, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x5e5f958, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x5e46bc4, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -128,7 +128,7 @@ public:
   constexpr void __cordl_internal_set__cursorColor_5__2(::UnityEngine::Color value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x5e5f6c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e46934, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -223,33 +223,33 @@ public:
   /// @brief Field textDidChangeEvent, offset 0x40, size 0x8
   __declspec(property(get = __cordl_internal_get_textDidChangeEvent, put = __cordl_internal_set_textDidChangeEvent)) ::System::Action_1<::StringW>* textDidChangeEvent;
 
-  /// @brief Method Awake, addr 0x5e5f424, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e46690, size 0x220, virtual false, abstract: false, final false
   inline void Awake();
 
   /// [IteratorStateMachine(typeof(VRTextEntryController::<BlinkCursor>d__23))]
-  /// @brief Method BlinkCursor, addr 0x5e5f668, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method BlinkCursor, addr 0x5e468d4, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* BlinkCursor();
 
-  /// @brief Method HandleUIKeyboardDeleteButtonWasPressed, addr 0x5e5f7e0, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method HandleUIKeyboardDeleteButtonWasPressed, addr 0x5e46a4c, size 0x134, virtual false, abstract: false, final false
   inline void HandleUIKeyboardDeleteButtonWasPressed();
 
-  /// @brief Method HandleUIKeyboardTextKeyWasPressed, addr 0x5e5f6d0, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method HandleUIKeyboardTextKeyWasPressed, addr 0x5e4693c, size 0x110, virtual false, abstract: false, final false
   inline void HandleUIKeyboardTextKeyWasPressed(char16_t key);
 
   static inline ::GlobalNamespace::VRTextEntryController* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5e5f6bc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5e46928, size 0xc, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e5f644, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5e468b0, size 0x24, virtual false, abstract: false, final false
   inline void OnEnable();
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__20_0, addr 0x5e5f920, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__20_0, addr 0x5e46b8c, size 0x1c, virtual false, abstract: false, final false
   inline void _Awake_b__20_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__20_1, addr 0x5e5f93c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__20_1, addr 0x5e46ba8, size 0x1c, virtual false, abstract: false, final false
   inline void _Awake_b__20_1();
 
   constexpr bool const& __cordl_internal_get__allowBlank() const;
@@ -306,40 +306,40 @@ public:
 
   constexpr void __cordl_internal_set_textDidChangeEvent(::System::Action_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x5e5f914, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e46b80, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_cancelButtonWasPressedEvent, addr 0x5e5f1e0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_cancelButtonWasPressedEvent, addr 0x5e4644c, size 0xac, virtual false, abstract: false, final false
   inline void add_cancelButtonWasPressedEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_okButtonWasPressedEvent, addr 0x5e5f088, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_okButtonWasPressedEvent, addr 0x5e462f4, size 0xac, virtual false, abstract: false, final false
   inline void add_okButtonWasPressedEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_textDidChangeEvent, addr 0x5e5ef08, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_textDidChangeEvent, addr 0x5e46174, size 0xc0, virtual false, abstract: false, final false
   inline void add_textDidChangeEvent(::System::Action_1<::StringW>* value);
 
-  /// @brief Method get_text, addr 0x5e5f350, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x5e465bc, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_cancelButtonWasPressedEvent, addr 0x5e5f28c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_cancelButtonWasPressedEvent, addr 0x5e464f8, size 0xac, virtual false, abstract: false, final false
   inline void remove_cancelButtonWasPressedEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_okButtonWasPressedEvent, addr 0x5e5f134, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_okButtonWasPressedEvent, addr 0x5e463a0, size 0xac, virtual false, abstract: false, final false
   inline void remove_okButtonWasPressedEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_textDidChangeEvent, addr 0x5e5efc8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_textDidChangeEvent, addr 0x5e46234, size 0xc0, virtual false, abstract: false, final false
   inline void remove_textDidChangeEvent(::System::Action_1<::StringW>* value);
 
-  /// @brief Method set_hideCancelButton, addr 0x5e5f338, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_hideCancelButton, addr 0x5e465a4, size 0x18, virtual false, abstract: false, final false
   inline void set_hideCancelButton(bool value);
 
-  /// @brief Method set_text, addr 0x5e5f370, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x5e465dc, size 0xb4, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
 protected:

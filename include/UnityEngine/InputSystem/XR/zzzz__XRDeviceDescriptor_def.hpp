@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/XR/XRDeviceDescriptor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/XR/zzzz__InputDeviceCharacteristics_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XRDeviceDescriptor)
 namespace System::Collections::Generic {
@@ -47,12 +47,12 @@ public:
   /// @brief Field serialNumber, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_serialNumber, put = __cordl_internal_set_serialNumber)) ::StringW serialNumber;
 
-  /// @brief Method FromJson, addr 0x69f12bc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method FromJson, addr 0x69d8534, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::XR::XRDeviceDescriptor* FromJson(::StringW json);
 
   static inline ::UnityEngine::InputSystem::XR::XRDeviceDescriptor* New_ctor();
 
-  /// @brief Method ToJson, addr 0x69f4514, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ToJson, addr 0x69db78c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW ToJson();
 
   constexpr ::UnityEngine::XR::InputDeviceCharacteristics const& __cordl_internal_get_characteristics() const;
@@ -91,7 +91,7 @@ public:
 
   constexpr void __cordl_internal_set_serialNumber(::StringW value);
 
-  /// @brief Method .ctor, addr 0x69f451c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69db794, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -109,7 +109,7 @@ public:
   XRDeviceDescriptor(XRDeviceDescriptor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10794 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10792 };
 
   /// @brief Field deviceName, offset: 0x10, size: 0x8, def value: None
   ::StringW ___deviceName;

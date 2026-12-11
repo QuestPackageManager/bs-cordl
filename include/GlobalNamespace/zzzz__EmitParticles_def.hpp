@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/EmitParticles.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -27,7 +27,7 @@ public:
   /// @brief Field _particleSystem, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__particleSystem, put = __cordl_internal_set__particleSystem)) ::UnityW<::UnityEngine::ParticleSystem> _particleSystem;
 
-  /// @brief Method Emit, addr 0x5ddd878, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Emit, addr 0x5dc49e8, size 0x14, virtual false, abstract: false, final false
   inline void Emit(int32_t count);
 
   static inline ::GlobalNamespace::EmitParticles* New_ctor();
@@ -38,7 +38,7 @@ public:
 
   constexpr void __cordl_internal_set__particleSystem(::UnityW<::UnityEngine::ParticleSystem> value);
 
-  /// @brief Method .ctor, addr 0x5ddd88c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dc49fc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

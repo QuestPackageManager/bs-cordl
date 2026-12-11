@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Haptics/OculusAdvancedHapticFeedbackPlayer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
@@ -91,7 +91,7 @@ public:
 
   constexpr void __cordl_internal_set_player(::Oculus::Haptics::HapticClipPlayer* value);
 
-  /// @brief Method .ctor, addr 0x3542758, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3535f60, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -109,7 +109,7 @@ public:
   OculusAdvancedHapticFeedbackPlayer_HapticPlayerState(OculusAdvancedHapticFeedbackPlayer_HapticPlayerState const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24057 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23973 };
 
   /// @brief Field player, offset: 0x10, size: 0x8, def value: None
   ::Oculus::Haptics::HapticClipPlayer* ___player;
@@ -170,30 +170,30 @@ public:
   /// @brief Convert operator to "::Zenject::ITickable"
   constexpr operator ::Zenject::ITickable*() noexcept;
 
-  /// @brief Method CanPlayHapticPreset, addr 0x3542794, size 0x1d4, virtual true, abstract: false, final true
+  /// @brief Method CanPlayHapticPreset, addr 0x3535f9c, size 0x1d4, virtual true, abstract: false, final true
   inline bool CanPlayHapticPreset(::BeatSaber::Haptics::HapticPresetSO* hapticPreset, ::UnityEngine::XR::XRNode node);
 
-  /// @brief Method Dispose, addr 0x3542af4, size 0x1ec, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x35362fc, size 0x1ec, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method GetHapticClip, addr 0x354275c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetHapticClip, addr 0x3535f64, size 0x38, virtual false, abstract: false, final false
   static inline ::UnityW<::Oculus::Haptics::HapticClip> GetHapticClip(::UnityEngine::XR::XRNode node, ::BeatSaber::Haptics::HapticPresetSO* hapticPreset);
 
-  /// @brief Method HandleApplicationQuitting, addr 0x3542f1c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method HandleApplicationQuitting, addr 0x3536724, size 0x70, virtual false, abstract: false, final false
   inline void HandleApplicationQuitting();
 
-  /// @brief Method Initialize, addr 0x3542a4c, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method Initialize, addr 0x3536254, size 0xa8, virtual true, abstract: false, final true
   inline void Initialize();
 
-  /// @brief Method IsOculusTouchController, addr 0x3542e94, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method IsOculusTouchController, addr 0x353669c, size 0x88, virtual false, abstract: false, final false
   static inline bool IsOculusTouchController(::UnityEngine::XR::XRNode node);
 
   static inline ::BeatSaber::Haptics::OculusAdvancedHapticFeedbackPlayer* New_ctor();
 
-  /// @brief Method PlayHapticFeedback, addr 0x354247c, size 0x2dc, virtual true, abstract: false, final true
+  /// @brief Method PlayHapticFeedback, addr 0x3535c84, size 0x2dc, virtual true, abstract: false, final true
   inline void PlayHapticFeedback(::UnityEngine::XR::XRNode node, ::BeatSaber::Haptics::HapticPresetSO* hapticPreset);
 
-  /// @brief Method Tick, addr 0x3542ce0, size 0x1b4, virtual true, abstract: false, final true
+  /// @brief Method Tick, addr 0x35364e8, size 0x1b4, virtual true, abstract: false, final true
   inline void Tick();
 
   constexpr ::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::UnityW<::BeatSaber::Haptics::HapticPresetSO>, ::UnityEngine::XR::XRNode>,
@@ -232,7 +232,7 @@ public:
 
   constexpr void __cordl_internal_set__vrPlatformHelper(::GlobalNamespace::IVRPlatformHelper* value);
 
-  /// @brief Method .ctor, addr 0x3542f8c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3536794, size 0x98, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::BeatSaber::Haptics::IHapticFeedbackPlayer"
@@ -262,7 +262,7 @@ public:
   OculusAdvancedHapticFeedbackPlayer(OculusAdvancedHapticFeedbackPlayer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24058 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23974 };
 
   /// [Inject]
   /// @brief Field _vrPlatformHelper, offset: 0x10, size: 0x8, def value: None

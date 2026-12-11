@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/Text/HighlightState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/TextCore/Text/zzzz__Offset_def.hpp"
@@ -31,19 +31,19 @@ namespace UnityEngine::TextCore::Text {
 struct CORDL_TYPE HighlightState {
 public:
   // Declarations
-  /// @brief Method Equals, addr 0x70989d4, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x707fc58, size 0x78, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x7098968, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x707fbec, size 0x6c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method .ctor, addr 0x7098814, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x707fa98, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Color32 color, ::UnityEngine::TextCore::Text::Offset padding);
 
-  /// @brief Method op_Equality, addr 0x7098824, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x707faa8, size 0xfc, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::TextCore::Text::HighlightState lhs, ::UnityEngine::TextCore::Text::HighlightState rhs);
 
-  /// @brief Method op_Inequality, addr 0x7098920, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x707fba4, size 0x48, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::TextCore::Text::HighlightState lhs, ::UnityEngine::TextCore::Text::HighlightState rhs);
 
   // Ctor Parameters []
@@ -55,7 +55,7 @@ public:
   constexpr HighlightState(::UnityEngine::Color32 color, ::UnityEngine::TextCore::Text::Offset padding) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17899 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17897 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x14 };

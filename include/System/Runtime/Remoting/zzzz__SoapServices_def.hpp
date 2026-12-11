@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/SoapServices.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SoapServices)
 namespace System::Collections {
 class Hashtable;
@@ -60,7 +60,7 @@ public:
 
   constexpr void __cordl_internal_set_Elements(::System::Collections::Hashtable* value);
 
-  /// @brief Method .ctor, addr 0x5f8556c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f6c7d8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -121,40 +121,40 @@ public:
   /// @brief Field _xmlTypes, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF__xmlTypes, put = setStaticF__xmlTypes)) ::System::Collections::Hashtable* _xmlTypes;
 
-  /// @brief Method CodeXmlNamespaceForClrTypeNamespace, addr 0x5f845e4, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method CodeXmlNamespaceForClrTypeNamespace, addr 0x5f6b850, size 0x198, virtual false, abstract: false, final false
   static inline ::StringW CodeXmlNamespaceForClrTypeNamespace(::StringW typeNamespace, ::StringW assemblyName);
 
-  /// @brief Method EncodeNs, addr 0x5f8477c, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method EncodeNs, addr 0x5f6b9e8, size 0xfc, virtual false, abstract: false, final false
   static inline ::StringW EncodeNs(::StringW ns);
 
-  /// @brief Method GetAssemblyName, addr 0x5f848f0, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method GetAssemblyName, addr 0x5f6bb5c, size 0xec, virtual false, abstract: false, final false
   static inline ::StringW GetAssemblyName(::System::Reflection::MethodBase* mb);
 
-  /// @brief Method GetNameKey, addr 0x5f84878, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetNameKey, addr 0x5f6bae4, size 0x78, virtual false, abstract: false, final false
   static inline ::StringW GetNameKey(::StringW name, ::StringW namspace);
 
-  /// @brief Method GetXmlElementForInteropType, addr 0x5f849dc, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method GetXmlElementForInteropType, addr 0x5f6bc48, size 0xdc, virtual false, abstract: false, final false
   static inline bool GetXmlElementForInteropType(::System::Type* type, ::by_ref<::StringW> xmlElement, ::by_ref<::StringW> xmlNamespace);
 
-  /// @brief Method GetXmlNamespaceForMethodCall, addr 0x5f84ab8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetXmlNamespaceForMethodCall, addr 0x5f6bd24, size 0x98, virtual false, abstract: false, final false
   static inline ::StringW GetXmlNamespaceForMethodCall(::System::Reflection::MethodBase* mb);
 
-  /// @brief Method GetXmlNamespaceForMethodResponse, addr 0x5f84b50, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetXmlNamespaceForMethodResponse, addr 0x5f6bdbc, size 0x98, virtual false, abstract: false, final false
   static inline ::StringW GetXmlNamespaceForMethodResponse(::System::Reflection::MethodBase* mb);
 
-  /// @brief Method GetXmlTypeForInteropType, addr 0x5f84be8, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method GetXmlTypeForInteropType, addr 0x5f6be54, size 0xd0, virtual false, abstract: false, final false
   static inline bool GetXmlTypeForInteropType(::System::Type* type, ::by_ref<::StringW> xmlType, ::by_ref<::StringW> xmlTypeNamespace);
 
-  /// @brief Method PreLoad, addr 0x5f84cb8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method PreLoad, addr 0x5f6bf24, size 0xc0, virtual false, abstract: false, final false
   static inline void PreLoad(::System::Reflection::Assembly* assembly);
 
-  /// @brief Method PreLoad, addr 0x5f84d78, size 0x4d4, virtual false, abstract: false, final false
+  /// @brief Method PreLoad, addr 0x5f6bfe4, size 0x4d4, virtual false, abstract: false, final false
   static inline void PreLoad(::System::Type* type);
 
-  /// @brief Method RegisterInteropXmlElement, addr 0x5f853dc, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method RegisterInteropXmlElement, addr 0x5f6c648, size 0x190, virtual false, abstract: false, final false
   static inline void RegisterInteropXmlElement(::StringW xmlElement, ::StringW xmlNamespace, ::System::Type* type);
 
-  /// @brief Method RegisterInteropXmlType, addr 0x5f8524c, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method RegisterInteropXmlType, addr 0x5f6c4b8, size 0x190, virtual false, abstract: false, final false
   static inline void RegisterInteropXmlType(::StringW xmlType, ::StringW xmlTypeNamespace, ::System::Type* type);
 
   static inline ::System::Collections::Hashtable* getStaticF__soapActions();
@@ -167,13 +167,13 @@ public:
 
   static inline ::System::Collections::Hashtable* getStaticF__xmlTypes();
 
-  /// @brief Method get_XmlNsForClrTypeWithAssembly, addr 0x5f84518, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_XmlNsForClrTypeWithAssembly, addr 0x5f6b784, size 0x44, virtual false, abstract: false, final false
   static inline ::StringW get_XmlNsForClrTypeWithAssembly();
 
-  /// @brief Method get_XmlNsForClrTypeWithNs, addr 0x5f8455c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_XmlNsForClrTypeWithNs, addr 0x5f6b7c8, size 0x44, virtual false, abstract: false, final false
   static inline ::StringW get_XmlNsForClrTypeWithNs();
 
-  /// @brief Method get_XmlNsForClrTypeWithNsAndAssembly, addr 0x5f845a0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_XmlNsForClrTypeWithNsAndAssembly, addr 0x5f6b80c, size 0x44, virtual false, abstract: false, final false
   static inline ::StringW get_XmlNsForClrTypeWithNsAndAssembly();
 
   static inline void setStaticF__soapActions(::System::Collections::Hashtable* value);

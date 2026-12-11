@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Assets/OVR/Scripts/FixRecord.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Assets/OVR/Scripts/zzzz__Record_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FixRecord)
 namespace Assets::OVR::Scripts {
@@ -76,7 +76,7 @@ public:
 
   constexpr void __cordl_internal_set_targetObject(::UnityW<::UnityEngine::Object> value);
 
-  /// @brief Method .ctor, addr 0x62a0908, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6287b74, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(int32_t order, ::StringW cat, ::StringW msg, ::Assets::OVR::Scripts::FixMethodDelegate* fix, ::UnityEngine::Object* target, bool editRequired, ::ArrayW<::StringW> buttons);
 
 protected:
@@ -94,7 +94,7 @@ public:
   FixRecord(FixRecord const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8678 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8676 };
 
   /// @brief Field fixMethod, offset: 0x28, size: 0x8, def value: None
   ::Assets::OVR::Scripts::FixMethodDelegate* ___fixMethod;

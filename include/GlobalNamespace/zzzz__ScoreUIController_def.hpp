@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ScoreUIController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -113,7 +113,7 @@ public:
 
   constexpr void __cordl_internal_set_scoreDisplayType(::GlobalNamespace::ScoreUIController_ScoreDisplayType value);
 
-  /// @brief Method .ctor, addr 0x5e050fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dec26c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::ScoreUIController_ScoreDisplayType scoreDisplayType);
 
 protected:
@@ -168,33 +168,33 @@ public:
   /// @brief Field _stringBuilder, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get__stringBuilder, put = __cordl_internal_set__stringBuilder)) ::System::Text::StringBuilder* _stringBuilder;
 
-  /// @brief Method Append000Number, addr 0x5e05050, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Append000Number, addr 0x5dec1c0, size 0x4c, virtual false, abstract: false, final false
   static inline void Append000Number(::System::Text::StringBuilder* stringBuilder, int32_t number);
 
-  /// @brief Method HandleScoreDidChangeRealtime, addr 0x5e04ed4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleScoreDidChangeRealtime, addr 0x5dec044, size 0x4, virtual false, abstract: false, final false
   inline void HandleScoreDidChangeRealtime(int32_t multipliedScore, int32_t modifiedScore);
 
   static inline ::GlobalNamespace::ScoreUIController* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5e04d94, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5debf04, size 0x4, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e04d90, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5debf00, size 0x4, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method RegisterForEvents, addr 0x5e04b98, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method RegisterForEvents, addr 0x5debd08, size 0x1d8, virtual false, abstract: false, final false
   inline void RegisterForEvents();
 
-  /// @brief Method Start, addr 0x5e04b24, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5debc94, size 0x74, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method UnregisterFromEvents, addr 0x5e04d98, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method UnregisterFromEvents, addr 0x5debf08, size 0x13c, virtual false, abstract: false, final false
   inline void UnregisterFromEvents();
 
-  /// @brief Method UpdateScore, addr 0x5e04ed8, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method UpdateScore, addr 0x5dec048, size 0x178, virtual false, abstract: false, final false
   inline void UpdateScore(int32_t displayScore);
 
-  /// @brief Method UpdateScore, addr 0x5e04d70, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method UpdateScore, addr 0x5debee0, size 0x20, virtual false, abstract: false, final false
   inline void UpdateScore(int32_t multipliedScore, int32_t modifiedScore);
 
   constexpr ::GlobalNamespace::ScoreUIController_InitData* const& __cordl_internal_get__initData() const;
@@ -221,7 +221,7 @@ public:
 
   constexpr void __cordl_internal_set__stringBuilder(::System::Text::StringBuilder* value);
 
-  /// @brief Method .ctor, addr 0x5e0509c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dec20c, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

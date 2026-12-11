@@ -21,7 +21,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::UIElements::UIR::BMPAlloc)>(&::UnityEngine::UIElements::UIR::RenderData::AllocatesID)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x71b43c0;
+  constexpr static std::size_t addrs = 0x719b644;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -35,7 +35,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::UIElements::UIR::BMPAlloc)>(&::UnityEngine::UIElements::UIR::RenderData::InheritsID)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x71b4430;
+  constexpr static std::size_t addrs = 0x719b6b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -48,7 +48,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::RenderData::*)()>(&::UnityEngine::UIElements::UIR::RenderData::Init)> {
   constexpr static std::size_t size = 0x288;
-  constexpr static std::size_t addrs = 0x71b449c;
+  constexpr static std::size_t addrs = 0x719b720;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::RenderData*>(), { "Init", {}, {} })));
@@ -60,7 +60,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::RenderData::*)()>(&::UnityEngine::UIElements::UIR::RenderData::Reset)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x71b4754;
+  constexpr static std::size_t addrs = 0x719b9d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::RenderData*>(), { "Reset", {}, {} })));
@@ -72,7 +72,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::UIR::RenderData::*)()>(&::UnityEngine::UIElements::UIR::RenderData::get_isGroupTransform)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x71b477c;
+  constexpr static std::size_t addrs = 0x719ba00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::RenderData*>(), { "get_isGroupTransform", {}, {} })));
@@ -84,7 +84,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::UIR::RenderData::*)()>(&::UnityEngine::UIElements::UIR::RenderData::get_isIgnoringDynamicColorHint)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x71b4788;
+  constexpr static std::size_t addrs = 0x719ba0c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -97,7 +97,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::UIR::RenderData::*)()>(&::UnityEngine::UIElements::UIR::RenderData::get_hasExtraData)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x71b4794;
+  constexpr static std::size_t addrs = 0x719ba18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::RenderData*>(), { "get_hasExtraData", {}, {} })));
@@ -109,7 +109,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::UIR::RenderData::*)()>(&::UnityEngine::UIElements::UIR::RenderData::get_hasExtraMeshes)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x71b47a0;
+  constexpr static std::size_t addrs = 0x719ba24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::RenderData*>(), { "get_hasExtraMeshes", {}, {} })));
@@ -121,7 +121,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::UIR::RenderData::*)()>(&::UnityEngine::UIElements::UIR::RenderData::get_isSubTreeQuad)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x71b47ac;
+  constexpr static std::size_t addrs = 0x719ba30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::RenderData*>(), { "get_isSubTreeQuad", {}, {} })));
@@ -133,7 +133,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::UIR::RenderData::*)()>(&::UnityEngine::UIElements::UIR::RenderData::get_isNestedRenderTreeRoot)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x71b47b8;
+  constexpr static std::size_t addrs = 0x719ba3c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::RenderData*>(), { "get_isNestedRenderTreeRoot", {}, {} })));
@@ -145,7 +145,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::UIR::RenderData::*)()>(&::UnityEngine::UIElements::UIR::RenderData::get_isClippingRectDirty)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x71b47c4;
+  constexpr static std::size_t addrs = 0x719ba48;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::RenderData*>(), { "get_isClippingRectDirty", {}, {} })));
@@ -157,7 +157,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rect (::UnityEngine::UIElements::UIR::RenderData::*)()>(&::UnityEngine::UIElements::UIR::RenderData::get_clippingRect)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x71b47d0;
+  constexpr static std::size_t addrs = 0x719ba54;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::RenderData*>(), { "get_clippingRect", {}, {} })));
@@ -169,7 +169,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::RenderData::*)(::UnityEngine::Rect)>(&::UnityEngine::UIElements::UIR::RenderData::set_clippingRect)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x71b4724;
+  constexpr static std::size_t addrs = 0x719b9a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -183,7 +183,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rect (::UnityEngine::UIElements::UIR::RenderData::*)()>(
     &::UnityEngine::UIElements::UIR::RenderData::get_clippingRectMinusGroup)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x71b4e8c;
+  constexpr static std::size_t addrs = 0x719c110;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::RenderData*>(), { "get_clippingRectMinusGroup", {}, {} })));
@@ -196,7 +196,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::RenderData::*)(::UnityEngine::Rect)>(
     &::UnityEngine::UIElements::UIR::RenderData::set_clippingRectMinusGroup)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x71b4738;
+  constexpr static std::size_t addrs = 0x719b9bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -209,7 +209,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::UIR::RenderData::*)()>(&::UnityEngine::UIElements::UIR::RenderData::get_clippingRectIsInfinite)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x71b4ec8;
+  constexpr static std::size_t addrs = 0x719c14c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::RenderData*>(), { "get_clippingRectIsInfinite", {}, {} })));
@@ -221,7 +221,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::RenderData::*)(bool)>(&::UnityEngine::UIElements::UIR::RenderData::set_clippingRectIsInfinite)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71b474c;
+  constexpr static std::size_t addrs = 0x719b9d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -234,7 +234,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::RenderData::*)()>(&::UnityEngine::UIElements::UIR::RenderData::UpdateClippingRect)> {
   constexpr static std::size_t size = 0x680;
-  constexpr static std::size_t addrs = 0x71b480c;
+  constexpr static std::size_t addrs = 0x719ba90;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::RenderData*>(), { "UpdateClippingRect", {}, {} })));
@@ -246,7 +246,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rect (*)(::UnityEngine::Rect, ::UnityEngine::Rect)>(&::UnityEngine::UIElements::UIR::RenderData::IntersectClipRects)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x71b5524;
+  constexpr static std::size_t addrs = 0x719c7a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -261,7 +261,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::UIElements::VisualElement*, ::by_ref<::UnityEngine::Rect>)>(
     &::UnityEngine::UIElements::UIR::RenderData::GetLocalClippingRect)> {
   constexpr static std::size_t size = 0x62c;
-  constexpr static std::size_t addrs = 0x71b4ef8;
+  constexpr static std::size_t addrs = 0x719c17c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -275,7 +275,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::RenderData::*)()>(&::UnityEngine::UIElements::UIR::RenderData::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x71b55f8;
+  constexpr static std::size_t addrs = 0x719c87c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::RenderData*>(), { ".ctor", {}, {} })));

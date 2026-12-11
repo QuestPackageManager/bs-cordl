@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/CompiledIdentityConstraint.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__Asttree_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(CompiledIdentityConstraint)
@@ -79,7 +79,7 @@ public:
   static ::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole const Unique;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11548 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11546 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -162,21 +162,21 @@ public:
 
   constexpr void __cordl_internal_set_selector(::System::Xml::Schema::Asttree* value);
 
-  /// @brief Method .ctor, addr 0x6780864, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6767adc, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x67808cc, size 0x4b0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6767b44, size 0x4b0, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::XmlSchemaIdentityConstraint* constraint, ::System::Xml::XmlNamespaceManager* nsmgr);
 
   static inline ::System::Xml::Schema::CompiledIdentityConstraint* getStaticF_Empty();
 
-  /// @brief Method get_Fields, addr 0x678085c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Fields, addr 0x6767ad4, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Xml::Schema::Asttree*> get_Fields();
 
-  /// @brief Method get_Role, addr 0x678084c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Role, addr 0x6767ac4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole get_Role();
 
-  /// @brief Method get_Selector, addr 0x6780854, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Selector, addr 0x6767acc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::Asttree* get_Selector();
 
   static inline void setStaticF_Empty(::System::Xml::Schema::CompiledIdentityConstraint* value);
@@ -196,7 +196,7 @@ public:
   CompiledIdentityConstraint(CompiledIdentityConstraint const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11549 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11547 };
 
   /// @brief Field name, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::XmlQualifiedName* ___name;

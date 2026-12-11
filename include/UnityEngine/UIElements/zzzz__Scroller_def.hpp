@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Scroller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BindingId_def.hpp"
 #include "UnityEngine/UIElements/zzzz__Slider_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
 #include "UnityEngine/UIElements/zzzz__VisualElement_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(Scroller)
 namespace System {
@@ -80,10 +80,10 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::Scroller_ScrollerSlider* New_ctor(float_t start, float_t end, ::UnityEngine::UIElements::SliderDirection direction, float_t pageSize);
 
-  /// @brief Method SliderNormalizeValue, addr 0x723fc8c, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method SliderNormalizeValue, addr 0x7226f10, size 0x28, virtual true, abstract: false, final false
   inline float_t SliderNormalizeValue(float_t currentValue, float_t lowerValue, float_t higherValue);
 
-  /// @brief Method .ctor, addr 0x723f5d0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7226854, size 0x94, virtual false, abstract: false, final false
   inline void _ctor(float_t start, float_t end, ::UnityEngine::UIElements::SliderDirection direction, float_t pageSize);
 
 protected:
@@ -119,7 +119,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::Scroller_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x723fd5c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7226fe0, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -166,7 +166,7 @@ public:
   /// @brief Field m_Value, offset 0xa0, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Value, put = __cordl_internal_set_m_Value)) ::UnityEngine::UIElements::UxmlFloatAttributeDescription* m_Value;
 
-  /// @brief Method Init, addr 0x723fdc4, size 0x1f8, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x7227048, size 0x1f8, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::Scroller_UxmlTraits* New_ctor();
@@ -195,7 +195,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Value(::UnityEngine::UIElements::UxmlFloatAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x723ffbc, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7227240, size 0x240, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -316,26 +316,26 @@ public:
   /// @brief Field verticalVariantUssClassName, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_verticalVariantUssClassName, put = setStaticF_verticalVariantUssClassName)) ::StringW verticalVariantUssClassName;
 
-  /// @brief Method Adjust, addr 0x723cfd8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Adjust, addr 0x722425c, size 0x78, virtual false, abstract: false, final false
   inline void Adjust(float_t factor);
 
   static inline ::UnityEngine::UIElements::Scroller* New_ctor();
 
   static inline ::UnityEngine::UIElements::Scroller* New_ctor(float_t lowValue, float_t highValue, ::System::Action_1<float_t>* valueChanged, ::UnityEngine::UIElements::SliderDirection direction);
 
-  /// @brief Method OnSliderValueChange, addr 0x723f664, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method OnSliderValueChange, addr 0x72268e8, size 0xbc, virtual false, abstract: false, final false
   inline void OnSliderValueChange(::UnityEngine::UIElements::ChangeEvent_1<float_t>* evt);
 
-  /// @brief Method ScrollPageDown, addr 0x723f7e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ScrollPageDown, addr 0x7226a6c, size 0x8, virtual false, abstract: false, final false
   inline void ScrollPageDown();
 
-  /// @brief Method ScrollPageDown, addr 0x723f7f0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ScrollPageDown, addr 0x7226a74, size 0xc0, virtual false, abstract: false, final false
   inline void ScrollPageDown(float_t factor);
 
-  /// @brief Method ScrollPageUp, addr 0x723f720, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ScrollPageUp, addr 0x72269a4, size 0x8, virtual false, abstract: false, final false
   inline void ScrollPageUp();
 
-  /// @brief Method ScrollPageUp, addr 0x723f728, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ScrollPageUp, addr 0x72269ac, size 0xc0, virtual false, abstract: false, final false
   inline void ScrollPageUp(float_t factor);
 
   constexpr ::UnityEngine::UIElements::RepeatButton* const& __cordl_internal_get__highButton_k__BackingField() const;
@@ -362,14 +362,14 @@ public:
 
   constexpr void __cordl_internal_set_valueChanged(::System::Action_1<float_t>* value);
 
-  /// @brief Method .ctor, addr 0x723f5bc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7226840, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x7239d30, size 0x3dc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7220fb4, size 0x3dc, virtual false, abstract: false, final false
   inline void _ctor(float_t lowValue, float_t highValue, ::System::Action_1<float_t>* valueChanged, ::UnityEngine::UIElements::SliderDirection direction);
 
   /// [CompilerGenerated]
-  /// @brief Method add_valueChanged, addr 0x723f0ac, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_valueChanged, addr 0x7226330, size 0xc0, virtual false, abstract: false, final false
   inline void add_valueChanged(::System::Action_1<float_t>* value);
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_directionProperty();
@@ -392,32 +392,32 @@ public:
 
   static inline ::StringW getStaticF_verticalVariantUssClassName();
 
-  /// @brief Method get_direction, addr 0x723f244, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method get_direction, addr 0x72264c8, size 0xc0, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::SliderDirection get_direction();
 
   /// [CompilerGenerated]
-  /// @brief Method get_highButton, addr 0x723f23c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_highButton, addr 0x72264c0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::RepeatButton* get_highButton();
 
-  /// @brief Method get_highValue, addr 0x7238958, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_highValue, addr 0x721fbdc, size 0x50, virtual false, abstract: false, final false
   inline float_t get_highValue();
 
   /// [CompilerGenerated]
-  /// @brief Method get_lowButton, addr 0x723f234, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lowButton, addr 0x72264b8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::RepeatButton* get_lowButton();
 
-  /// @brief Method get_lowValue, addr 0x723c98c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_lowValue, addr 0x7223c10, size 0x50, virtual false, abstract: false, final false
   inline float_t get_lowValue();
 
   /// [CompilerGenerated]
-  /// @brief Method get_slider, addr 0x723f22c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_slider, addr 0x72264b0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Slider* get_slider();
 
-  /// @brief Method get_value, addr 0x7236e24, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x721e0a8, size 0x20, virtual false, abstract: false, final false
   inline float_t get_value();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_valueChanged, addr 0x723f16c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_valueChanged, addr 0x72263f0, size 0xc0, virtual false, abstract: false, final false
   inline void remove_valueChanged(::System::Action_1<float_t>* value);
 
   static inline void setStaticF_directionProperty(::UnityEngine::UIElements::BindingId value);
@@ -440,16 +440,16 @@ public:
 
   static inline void setStaticF_verticalVariantUssClassName(::StringW value);
 
-  /// @brief Method set_direction, addr 0x723f304, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method set_direction, addr 0x7226588, size 0x2b8, virtual false, abstract: false, final false
   inline void set_direction(::UnityEngine::UIElements::SliderDirection value);
 
-  /// @brief Method set_highValue, addr 0x723b4a8, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method set_highValue, addr 0x722272c, size 0x148, virtual false, abstract: false, final false
   inline void set_highValue(float_t value);
 
-  /// @brief Method set_lowValue, addr 0x723d050, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method set_lowValue, addr 0x72242d4, size 0x148, virtual false, abstract: false, final false
   inline void set_lowValue(float_t value);
 
-  /// @brief Method set_value, addr 0x7236cdc, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method set_value, addr 0x721df60, size 0x148, virtual false, abstract: false, final false
   inline void set_value(float_t value);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRSceneVolume.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -73,21 +73,21 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IOVRSceneComponent"
   constexpr operator ::GlobalNamespace::IOVRSceneComponent*() noexcept;
 
-  /// @brief Method Awake, addr 0x63271e0, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x630e44c, size 0xdc, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method IOVRSceneComponent.Initialize, addr 0x63272bc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method IOVRSceneComponent.Initialize, addr 0x630e528, size 0x4, virtual true, abstract: false, final true
   inline void IOVRSceneComponent_Initialize();
 
   static inline ::GlobalNamespace::OVRSceneVolume* New_ctor();
 
-  /// @brief Method SetChildOffset, addr 0x63270fc, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method SetChildOffset, addr 0x630e368, size 0xe4, virtual false, abstract: false, final false
   inline void SetChildOffset();
 
-  /// @brief Method SetChildScale, addr 0x6326fe8, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method SetChildScale, addr 0x630e254, size 0xe4, virtual false, abstract: false, final false
   inline void SetChildScale();
 
-  /// @brief Method UpdateTransform, addr 0x631c220, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method UpdateTransform, addr 0x630348c, size 0x17c, virtual false, abstract: false, final false
   inline void UpdateTransform();
 
   constexpr float_t const& __cordl_internal_get__Depth_k__BackingField() const;
@@ -132,57 +132,57 @@ public:
 
   constexpr void __cordl_internal_set__sceneAnchor(::UnityW<::GlobalNamespace::OVRSceneAnchor> value);
 
-  /// @brief Method .ctor, addr 0x63272c0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x630e52c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Depth, addr 0x6326f84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Depth, addr 0x630e1f0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_Depth();
 
-  /// @brief Method get_Dimensions, addr 0x6326f94, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Dimensions, addr 0x630e200, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_Dimensions();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Height, addr 0x6326f74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Height, addr 0x630e1e0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_Height();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Offset, addr 0x6326fa0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Offset, addr 0x630e20c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_Offset();
 
-  /// @brief Method get_OffsetChildren, addr 0x63270cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_OffsetChildren, addr 0x630e338, size 0x8, virtual false, abstract: false, final false
   inline bool get_OffsetChildren();
 
-  /// @brief Method get_ScaleChildren, addr 0x6326fb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ScaleChildren, addr 0x630e224, size 0x8, virtual false, abstract: false, final false
   inline bool get_ScaleChildren();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Width, addr 0x6326f64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Width, addr 0x630e1d0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_Width();
 
   /// @brief Convert to "::GlobalNamespace::IOVRSceneComponent"
   constexpr ::GlobalNamespace::IOVRSceneComponent* i___GlobalNamespace__IOVRSceneComponent() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_Depth, addr 0x6326f8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Depth, addr 0x630e1f8, size 0x8, virtual false, abstract: false, final false
   inline void set_Depth(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Height, addr 0x6326f7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Height, addr 0x630e1e8, size 0x8, virtual false, abstract: false, final false
   inline void set_Height(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Offset, addr 0x6326fac, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_Offset, addr 0x630e218, size 0xc, virtual false, abstract: false, final false
   inline void set_Offset(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_OffsetChildren, addr 0x63270d4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method set_OffsetChildren, addr 0x630e340, size 0x28, virtual false, abstract: false, final false
   inline void set_OffsetChildren(bool value);
 
-  /// @brief Method set_ScaleChildren, addr 0x6326fc0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method set_ScaleChildren, addr 0x630e22c, size 0x28, virtual false, abstract: false, final false
   inline void set_ScaleChildren(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Width, addr 0x6326f6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Width, addr 0x630e1d8, size 0x8, virtual false, abstract: false, final false
   inline void set_Width(float_t value);
 
 protected:
@@ -200,7 +200,7 @@ public:
   OVRSceneVolume(OVRSceneVolume const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7820 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7818 };
 
   /// [CompilerGenerated]
   /// @brief Field <Width>k__BackingField, offset: 0x20, size: 0x4, def value: None

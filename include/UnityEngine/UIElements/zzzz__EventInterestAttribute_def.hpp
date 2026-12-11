@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/EventInterestAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
 #include "System/zzzz__Type_def.hpp"
 #include "UnityEngine/UIElements/zzzz__EventCategoryFlags_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(EventInterestAttribute)
 namespace System {
 class Type;
@@ -56,13 +56,13 @@ public:
 
   constexpr void __cordl_internal_set_eventTypes(::ArrayW<::System::Type*> value);
 
-  /// @brief Method .ctor, addr 0x7193b78, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x717adfc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(/* [ParamArray] */ ::ArrayW<::System::Type*> eventTypes);
 
-  /// @brief Method .ctor, addr 0x7193b84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x717ae08, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::EventInterestOptions interests);
 
-  /// @brief Method .ctor, addr 0x7193b8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x717ae10, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::EventInterestOptionsInternal interests);
 
 protected:

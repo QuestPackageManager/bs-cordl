@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/DeclareSignalIdRequireHandlerAsyncTickPriorityCopyBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__DeclareSignalRequireHandlerAsyncTickPriorityCopyBinder_def.hpp"
@@ -31,10 +31,10 @@ public:
   // Declarations
   static inline ::Zenject::DeclareSignalIdRequireHandlerAsyncTickPriorityCopyBinder* New_ctor(::Zenject::SignalDeclarationBindInfo* signalBindInfo);
 
-  /// @brief Method WithId, addr 0x7320fbc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method WithId, addr 0x7308244, size 0x18, virtual false, abstract: false, final false
   inline ::Zenject::DeclareSignalRequireHandlerAsyncTickPriorityCopyBinder* WithId(::System::Object* identifier);
 
-  /// @brief Method .ctor, addr 0x7320f74, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x73081fc, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::Zenject::SignalDeclarationBindInfo* signalBindInfo);
 
 protected:
@@ -52,7 +52,7 @@ public:
   DeclareSignalIdRequireHandlerAsyncTickPriorityCopyBinder(DeclareSignalIdRequireHandlerAsyncTickPriorityCopyBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15027 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15025 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

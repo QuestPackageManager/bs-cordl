@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "HMUI/HoverHintPanel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(HoverHintPanel)
 namespace System {
@@ -95,27 +95,27 @@ public:
   /// @brief Convert operator to "::UnityEngine::EventSystems::IPointerExitHandler"
   constexpr operator ::UnityEngine::EventSystems::IPointerExitHandler*() noexcept;
 
-  /// @brief Method Awake, addr 0x5cc920c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5cb0e2c, size 0xac, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method CalculatePanelPosition, addr 0x5cc92b8, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method CalculatePanelPosition, addr 0x5cb0ed8, size 0x134, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 CalculatePanelPosition(::UnityEngine::Vector2 containerSize, ::UnityEngine::Rect spawnRect, ::UnityEngine::Vector2 panelSize);
 
-  /// @brief Method Hide, addr 0x5cc82f4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Hide, addr 0x5caff14, size 0x28, virtual false, abstract: false, final false
   inline void Hide();
 
   static inline ::HMUI::HoverHintPanel* New_ctor();
 
-  /// @brief Method OnPointerEnter, addr 0x5cc93ec, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method OnPointerEnter, addr 0x5cb100c, size 0x24, virtual true, abstract: false, final true
   inline void OnPointerEnter(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnPointerExit, addr 0x5cc9410, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method OnPointerExit, addr 0x5cb1030, size 0x20, virtual true, abstract: false, final true
   inline void OnPointerExit(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method SetHoverable, addr 0x5cc8794, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method SetHoverable, addr 0x5cb03b4, size 0x64, virtual false, abstract: false, final false
   inline void SetHoverable(bool isHoverable);
 
-  /// @brief Method Show, addr 0x5cc8cac, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method Show, addr 0x5cb08cc, size 0x260, virtual false, abstract: false, final false
   inline void Show(::StringW text, ::UnityEngine::Transform* parent, ::UnityEngine::Vector2 containerSize, ::UnityEngine::Rect spawnRect);
 
   constexpr ::UnityEngine::Vector2 const& __cordl_internal_get__containerPadding() const;
@@ -178,23 +178,23 @@ public:
 
   constexpr void __cordl_internal_set_pointerDidExitEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5cc9430, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cb1050, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_pointerDidEnterEvent, addr 0x5cc831c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_pointerDidEnterEvent, addr 0x5caff3c, size 0xac, virtual false, abstract: false, final false
   inline void add_pointerDidEnterEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_pointerDidExitEvent, addr 0x5cc83c8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_pointerDidExitEvent, addr 0x5caffe8, size 0xac, virtual false, abstract: false, final false
   inline void add_pointerDidExitEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_isPointerOver, addr 0x5cc91fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isPointerOver, addr 0x5cb0e1c, size 0x8, virtual false, abstract: false, final false
   inline bool get_isPointerOver();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isShown, addr 0x5cc91ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isShown, addr 0x5cb0e0c, size 0x8, virtual false, abstract: false, final false
   inline bool get_isShown();
 
   /// @brief Convert to "::UnityEngine::EventSystems::IEventSystemHandler"
@@ -207,19 +207,19 @@ public:
   constexpr ::UnityEngine::EventSystems::IPointerExitHandler* i___UnityEngine__EventSystems__IPointerExitHandler() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_pointerDidEnterEvent, addr 0x5cc8600, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_pointerDidEnterEvent, addr 0x5cb0220, size 0xac, virtual false, abstract: false, final false
   inline void remove_pointerDidEnterEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_pointerDidExitEvent, addr 0x5cc86ac, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_pointerDidExitEvent, addr 0x5cb02cc, size 0xac, virtual false, abstract: false, final false
   inline void remove_pointerDidExitEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isPointerOver, addr 0x5cc9204, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isPointerOver, addr 0x5cb0e24, size 0x8, virtual false, abstract: false, final false
   inline void set_isPointerOver(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isShown, addr 0x5cc91f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isShown, addr 0x5cb0e14, size 0x8, virtual false, abstract: false, final false
   inline void set_isShown(bool value);
 
 protected:
@@ -237,7 +237,7 @@ public:
   HoverHintPanel(HoverHintPanel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19643 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19641 };
 
   /// [SerializeField]
   /// @brief Field _text, offset: 0x20, size: 0x8, def value: None

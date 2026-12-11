@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "OVRSimpleJSON/JSONBool.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OVRSimpleJSON/zzzz__JSONNode_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(JSONBool)
 namespace OVRSimpleJSON {
@@ -50,26 +50,26 @@ public:
   /// @brief Field m_Data, offset 0x10, size 0x1
   __declspec(property(get = __cordl_internal_get_m_Data, put = __cordl_internal_set_m_Data)) bool m_Data;
 
-  /// @brief Method Clear, addr 0x6281338, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Clear, addr 0x62685a4, size 0x8, virtual true, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Clone, addr 0x62811e0, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method Clone, addr 0x626844c, size 0x60, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode* Clone();
 
-  /// @brief Method Equals, addr 0x62812d0, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x626853c, size 0x34, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetEnumerator, addr 0x6281064, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x62682d0, size 0x14, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNode_Enumerator GetEnumerator();
 
-  /// @brief Method GetHashCode, addr 0x6281304, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6268570, size 0x34, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::OVRSimpleJSON::JSONBool* New_ctor(::StringW aData);
 
   static inline ::OVRSimpleJSON::JSONBool* New_ctor(bool aData);
 
-  /// @brief Method WriteToStringBuilder, addr 0x6281240, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method WriteToStringBuilder, addr 0x62684ac, size 0x90, virtual true, abstract: false, final false
   inline void WriteToStringBuilder(::System::Text::StringBuilder* aSB, int32_t aIndent, int32_t aIndentInc, ::OVRSimpleJSON::JSONTextMode aMode);
 
   constexpr bool const& __cordl_internal_get_m_Data() const;
@@ -78,28 +78,28 @@ public:
 
   constexpr void __cordl_internal_set_m_Data(bool value);
 
-  /// @brief Method .ctor, addr 0x6281170, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62683dc, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::StringW aData);
 
-  /// @brief Method .ctor, addr 0x6281108, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6268374, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(bool aData);
 
-  /// @brief Method get_AsBool, addr 0x62810f8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_AsBool, addr 0x6268364, size 0x8, virtual true, abstract: false, final false
   inline bool get_AsBool();
 
-  /// @brief Method get_IsBoolean, addr 0x628105c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsBoolean, addr 0x62682c8, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsBoolean();
 
-  /// @brief Method get_Tag, addr 0x6281054, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Tag, addr 0x62682c0, size 0x8, virtual true, abstract: false, final false
   inline ::OVRSimpleJSON::JSONNodeType get_Tag();
 
-  /// @brief Method get_Value, addr 0x6281078, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method get_Value, addr 0x62682e4, size 0x30, virtual true, abstract: false, final false
   inline ::StringW get_Value();
 
-  /// @brief Method set_AsBool, addr 0x6281100, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_AsBool, addr 0x626836c, size 0x8, virtual true, abstract: false, final false
   inline void set_AsBool(bool value);
 
-  /// @brief Method set_Value, addr 0x62810a8, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method set_Value, addr 0x6268314, size 0x50, virtual true, abstract: false, final false
   inline void set_Value(::StringW value);
 
 protected:
@@ -117,7 +117,7 @@ public:
   JSONBool(JSONBool const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8156 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8154 };
 
   /// @brief Field m_Data, offset: 0x10, size: 0x1, def value: None
   bool ___m_Data;

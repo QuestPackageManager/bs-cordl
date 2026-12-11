@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "MS/Internal/Xml/Cache/XPathNodeRef.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "MS/Internal/Xml/Cache/zzzz__XPathNode_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(XPathNodeRef)
@@ -29,16 +29,16 @@ public:
 
   __declspec(property(get = get_Page)) ::ArrayW<::MS::Internal::Xml::Cache::XPathNode> Page;
 
-  /// @brief Method GetHashCode, addr 0x66e043c, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x66c76b4, size 0x10, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method .ctor, addr 0x66e0420, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66c7698, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::MS::Internal::Xml::Cache::XPathNode> page, int32_t idx);
 
-  /// @brief Method get_Index, addr 0x66e0434, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Index, addr 0x66c76ac, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Index();
 
-  /// @brief Method get_Page, addr 0x66e042c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Page, addr 0x66c76a4, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::MS::Internal::Xml::Cache::XPathNode> get_Page();
 
   // Ctor Parameters []
@@ -50,7 +50,7 @@ public:
   constexpr XPathNodeRef(::ArrayW<::MS::Internal::Xml::Cache::XPathNode> _page, int32_t _idx) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11853 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11851 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

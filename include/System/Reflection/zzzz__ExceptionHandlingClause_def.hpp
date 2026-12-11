@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/ExceptionHandlingClause.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Reflection/zzzz__ExceptionHandlingClauseOptions_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ExceptionHandlingClause)
 namespace System {
@@ -49,7 +49,7 @@ public:
 
   static inline ::System::Reflection::ExceptionHandlingClause* New_ctor();
 
-  /// @brief Method ToString, addr 0x5fdf434, size 0x2ec, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5fc66a0, size 0x2ec, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::System::Type* const& __cordl_internal_get_catch_type() const;
@@ -94,7 +94,7 @@ public:
 
   constexpr void __cordl_internal_set_try_offset(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5fdf430, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc669c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

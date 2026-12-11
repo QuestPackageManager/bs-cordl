@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/LODRenderingUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -30,34 +30,34 @@ namespace UnityEngine::Rendering {
 class CORDL_TYPE LODRenderingUtils : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CalculateFOVHalfAngle, addr 0x6ca6be4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method CalculateFOVHalfAngle, addr 0x6c8de5c, size 0x18, virtual false, abstract: false, final false
   static inline float_t CalculateFOVHalfAngle(float_t fieldOfView);
 
-  /// @brief Method CalculateLODDistance, addr 0x6ca5374, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method CalculateLODDistance, addr 0x6c8c5ec, size 0x8, virtual false, abstract: false, final false
   static inline float_t CalculateLODDistance(float_t relativeScreenHeight, float_t size);
 
-  /// @brief Method CalculateMeshLodConstant, addr 0x6ca6c40, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method CalculateMeshLodConstant, addr 0x6c8deb8, size 0x14, virtual false, abstract: false, final false
   static inline float_t CalculateMeshLodConstant(::UnityEngine::Rendering::LODParameters lodParams, float_t screenRelativeMetric, float_t meshLodThreshold);
 
-  /// @brief Method CalculatePerspectiveDistance, addr 0x6ca6c54, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method CalculatePerspectiveDistance, addr 0x6c8decc, size 0x2c, virtual false, abstract: false, final false
   static inline float_t CalculatePerspectiveDistance(::UnityEngine::Vector3 objPosition, ::UnityEngine::Vector3 camPosition, float_t sqrScreenRelativeMetric);
 
-  /// @brief Method CalculateScreenRelativeMetricNoBias, addr 0x6ca6bfc, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method CalculateScreenRelativeMetricNoBias, addr 0x6c8de74, size 0x44, virtual false, abstract: false, final false
   static inline float_t CalculateScreenRelativeMetricNoBias(::UnityEngine::Rendering::LODParameters lodParams);
 
-  /// @brief Method CalculateSqrPerspectiveDistance, addr 0x6ca6c80, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method CalculateSqrPerspectiveDistance, addr 0x6c8def8, size 0x28, virtual false, abstract: false, final false
   static inline float_t CalculateSqrPerspectiveDistance(::UnityEngine::Vector3 objPosition, ::UnityEngine::Vector3 camPosition, float_t sqrScreenRelativeMetric);
 
   /// [Extension]
-  /// @brief Method GetWorldReferencePoint, addr 0x6ca6ca8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetWorldReferencePoint, addr 0x6c8df20, size 0x44, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 GetWorldReferencePoint(::UnityEngine::LODGroup* lodGroup);
 
   /// [Extension]
-  /// @brief Method GetWorldSpaceScale, addr 0x6ca6cec, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetWorldSpaceScale, addr 0x6c8df64, size 0x44, virtual false, abstract: false, final false
   static inline float_t GetWorldSpaceScale(::UnityEngine::LODGroup* lodGroup);
 
   /// [Extension]
-  /// @brief Method GetWorldSpaceSize, addr 0x6ca6d30, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetWorldSpaceSize, addr 0x6c8dfa8, size 0x38, virtual false, abstract: false, final false
   static inline float_t GetWorldSpaceSize(::UnityEngine::LODGroup* lodGroup);
 
 protected:
@@ -75,7 +75,7 @@ public:
   LODRenderingUtils(LODRenderingUtils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18337 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18335 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

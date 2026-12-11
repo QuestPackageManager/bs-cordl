@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/NetworkInformation/MacOsNetworkInterfaceAPI.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/NetworkInformation/zzzz__UnixNetworkInterfaceAPI_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MacOsNetworkInterfaceAPI)
 namespace System::Net::NetworkInformation {
@@ -27,7 +27,7 @@ public:
   /// @brief Field AF_INET6, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_AF_INET6, put = __cordl_internal_set_AF_INET6)) int32_t AF_INET6;
 
-  /// @brief Method GetAllNetworkInterfaces, addr 0x67bb138, size 0x994, virtual true, abstract: false, final false
+  /// @brief Method GetAllNetworkInterfaces, addr 0x67a23b0, size 0x994, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Net::NetworkInformation::NetworkInterface*> GetAllNetworkInterfaces();
 
   static inline ::System::Net::NetworkInformation::MacOsNetworkInterfaceAPI* New_ctor();
@@ -40,10 +40,10 @@ public:
 
   constexpr void __cordl_internal_set_AF_INET6(int32_t value);
 
-  /// @brief Method .ctor, addr 0x67bb12c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67a23a4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x67b9740, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67a09b8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t AF_INET6);
 
 protected:
@@ -61,7 +61,7 @@ public:
   MacOsNetworkInterfaceAPI(MacOsNetworkInterfaceAPI const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12644 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12642 };
 
   /// @brief Field AF_INET6, offset: 0x10, size: 0x4, def value: None
   int32_t ___AF_INET6;

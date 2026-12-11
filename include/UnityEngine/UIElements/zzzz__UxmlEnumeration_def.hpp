@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UxmlEnumeration.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__UxmlTypeRestriction_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UxmlEnumeration)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -34,7 +34,7 @@ public:
 
   __declspec(property(get = get_values, put = set_values)) ::System::Collections::Generic::IEnumerable_1<::StringW>* values;
 
-  /// @brief Method Equals, addr 0x7186cc8, size 0x148, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x716df4c, size 0x148, virtual true, abstract: false, final false
   inline bool Equals(::UnityEngine::UIElements::UxmlTypeRestriction* other);
 
   static inline ::UnityEngine::UIElements::UxmlEnumeration* New_ctor();
@@ -45,13 +45,13 @@ public:
 
   constexpr void __cordl_internal_set_m_Values(::System::Collections::Generic::List_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x7186e10, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x716e094, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_values, addr 0x7186c60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_values, addr 0x716dee4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::StringW>* get_values();
 
-  /// @brief Method set_values, addr 0x7186c68, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_values, addr 0x716deec, size 0x60, virtual false, abstract: false, final false
   inline void set_values(::System::Collections::Generic::IEnumerable_1<::StringW>* value);
 
 protected:

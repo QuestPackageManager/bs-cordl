@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PerformanceRecorder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapDataItem_def.hpp"
 #include "GlobalNamespace/zzzz__GameplayModifierMask_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PerformanceRecorder)
@@ -179,30 +179,30 @@ public:
   /// @brief Field _songTimes, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get__songTimes, put = __cordl_internal_set__songTimes)) ::System::Collections::Generic::List_1<float_t>* _songTimes;
 
-  /// @brief Method Awake, addr 0x5d48ec4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5d30784, size 0xc, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method ClearRecordingData, addr 0x5d48ed4, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method ClearRecordingData, addr 0x5d30794, size 0x124, virtual false, abstract: false, final false
   inline void ClearRecordingData();
 
-  /// @brief Method CollectFrameData, addr 0x5d49854, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method CollectFrameData, addr 0x5d31114, size 0x2ac, virtual false, abstract: false, final false
   inline void CollectFrameData();
 
-  /// @brief Method GenerateReports, addr 0x5d48ffc, size 0x854, virtual false, abstract: false, final false
+  /// @brief Method GenerateReports, addr 0x5d308bc, size 0x854, virtual false, abstract: false, final false
   inline void GenerateReports();
 
   static inline ::GlobalNamespace::PerformanceRecorder* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5d48ff8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5d308b8, size 0x4, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5d48ed0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5d30790, size 0x4, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method Update, addr 0x5d49850, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d31110, size 0x4, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method WriteFileReport, addr 0x5d4a790, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method WriteFileReport, addr 0x5d32050, size 0x34, virtual false, abstract: false, final false
   static inline void WriteFileReport(::StringW path, ::StringW contents);
 
   constexpr ::GlobalNamespace::BeatmapCallbacksController* const& __cordl_internal_get__CallbackController_k__BackingField() const;
@@ -343,95 +343,95 @@ public:
 
   constexpr void __cordl_internal_set__songTimes(::System::Collections::Generic::List_1<float_t>* value);
 
-  /// @brief Method .ctor, addr 0x5d4ada4, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d32664, size 0x120, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CallbackController, addr 0x5d48ea4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CallbackController, addr 0x5d30764, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapCallbacksController* get_CallbackController();
 
   /// [CompilerGenerated]
-  /// @brief Method get_GamePause, addr 0x5d48e74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_GamePause, addr 0x5d30734, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::IGamePause* get_GamePause();
 
   /// [CompilerGenerated]
-  /// @brief Method get_GameplayModifiers, addr 0x5d48e54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_GameplayModifiers, addr 0x5d30714, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayModifierMask get_GameplayModifiers();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ObjectManager, addr 0x5d48e94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ObjectManager, addr 0x5d30754, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapObjectManager* get_ObjectManager();
 
   /// [CompilerGenerated]
-  /// @brief Method get_PlayerSpecificSettings, addr 0x5d48e44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PlayerSpecificSettings, addr 0x5d30704, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerSpecificSettings* get_PlayerSpecificSettings();
 
   /// [CompilerGenerated]
-  /// @brief Method get_RecPlayState, addr 0x5d48e64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RecPlayState, addr 0x5d30724, size 0x8, virtual false, abstract: false, final false
   inline ::BeatSaber::Automation::RecPlayBehaviourState* get_RecPlayState();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ReportDescriptor, addr 0x5d48e14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ReportDescriptor, addr 0x5d306d4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ReportDescriptor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SceneSetupData, addr 0x5d48e84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SceneSetupData, addr 0x5d30744, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayCoreSceneSetupData* get_SceneSetupData();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SettingsManager, addr 0x5d48e34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SettingsManager, addr 0x5d306f4, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::SettingsManager* get_SettingsManager();
 
   /// [CompilerGenerated]
-  /// @brief Method get_StartEnabled, addr 0x5d48e24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_StartEnabled, addr 0x5d306e4, size 0x8, virtual false, abstract: false, final false
   inline bool get_StartEnabled();
 
   /// [CompilerGenerated]
-  /// @brief Method get_TimeSync, addr 0x5d48eb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TimeSync, addr 0x5d30774, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::AudioTimeSyncController> get_TimeSync();
 
   /// [CompilerGenerated]
-  /// @brief Method set_CallbackController, addr 0x5d48eac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CallbackController, addr 0x5d3076c, size 0x8, virtual false, abstract: false, final false
   inline void set_CallbackController(::GlobalNamespace::BeatmapCallbacksController* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_GamePause, addr 0x5d48e7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_GamePause, addr 0x5d3073c, size 0x8, virtual false, abstract: false, final false
   inline void set_GamePause(::GlobalNamespace::IGamePause* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_GameplayModifiers, addr 0x5d48e5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_GameplayModifiers, addr 0x5d3071c, size 0x8, virtual false, abstract: false, final false
   inline void set_GameplayModifiers(::GlobalNamespace::GameplayModifierMask value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ObjectManager, addr 0x5d48e9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ObjectManager, addr 0x5d3075c, size 0x8, virtual false, abstract: false, final false
   inline void set_ObjectManager(::GlobalNamespace::BeatmapObjectManager* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_PlayerSpecificSettings, addr 0x5d48e4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_PlayerSpecificSettings, addr 0x5d3070c, size 0x8, virtual false, abstract: false, final false
   inline void set_PlayerSpecificSettings(::GlobalNamespace::PlayerSpecificSettings* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_RecPlayState, addr 0x5d48e6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RecPlayState, addr 0x5d3072c, size 0x8, virtual false, abstract: false, final false
   inline void set_RecPlayState(::BeatSaber::Automation::RecPlayBehaviourState* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ReportDescriptor, addr 0x5d48e1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ReportDescriptor, addr 0x5d306dc, size 0x8, virtual false, abstract: false, final false
   inline void set_ReportDescriptor(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_SceneSetupData, addr 0x5d48e8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SceneSetupData, addr 0x5d3074c, size 0x8, virtual false, abstract: false, final false
   inline void set_SceneSetupData(::GlobalNamespace::GameplayCoreSceneSetupData* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_SettingsManager, addr 0x5d48e3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SettingsManager, addr 0x5d306fc, size 0x8, virtual false, abstract: false, final false
   inline void set_SettingsManager(::GlobalNamespace::SettingsManager* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_StartEnabled, addr 0x5d48e2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_StartEnabled, addr 0x5d306ec, size 0x8, virtual false, abstract: false, final false
   inline void set_StartEnabled(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_TimeSync, addr 0x5d48ebc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_TimeSync, addr 0x5d3077c, size 0x8, virtual false, abstract: false, final false
   inline void set_TimeSync(::GlobalNamespace::AudioTimeSyncController* value);
 
 protected:

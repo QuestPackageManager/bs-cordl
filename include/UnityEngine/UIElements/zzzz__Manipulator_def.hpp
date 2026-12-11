@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Manipulator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -47,16 +47,16 @@ public:
 
   constexpr void __cordl_internal_set_m_Target(::UnityEngine::UIElements::VisualElement* value);
 
-  /// @brief Method .ctor, addr 0x72a6df0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x728e074, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_target, addr 0x72a7020, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_target, addr 0x728e2a4, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::VisualElement* get_target();
 
   /// @brief Convert to "::UnityEngine::UIElements::IManipulator"
   constexpr ::UnityEngine::UIElements::IManipulator* i___UnityEngine__UIElements__IManipulator() noexcept;
 
-  /// @brief Method set_target, addr 0x72a794c, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method set_target, addr 0x728ebd0, size 0x54, virtual true, abstract: false, final true
   inline void set_target(::UnityEngine::UIElements::VisualElement* value);
 
 protected:

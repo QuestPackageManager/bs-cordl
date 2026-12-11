@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BakedReflectionProbe.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -74,10 +74,10 @@ public:
 
   static inline ::GlobalNamespace::BakedReflectionProbe* New_ctor();
 
-  /// @brief Method SendDataToShaders, addr 0x5d3671c, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method SendDataToShaders, addr 0x5d1dfdc, size 0x224, virtual false, abstract: false, final false
   inline void SendDataToShaders();
 
-  /// @brief Method Start, addr 0x5d36658, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5d1df18, size 0xc4, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::UnityEngine::Cubemap> const& __cordl_internal_get__blackCubemap() const;
@@ -116,7 +116,7 @@ public:
 
   constexpr void __cordl_internal_set__size(::UnityEngine::Vector3 value);
 
-  /// @brief Method .ctor, addr 0x5d36940, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1e200, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__reflectionProbeBoundsMaxPropertyId();
@@ -129,16 +129,16 @@ public:
 
   static inline int32_t getStaticF__reflectionProbeTexture2PropertyId();
 
-  /// @brief Method get_downsampleByHalfCount, addr 0x5d36650, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_downsampleByHalfCount, addr 0x5d1df10, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_downsampleByHalfCount();
 
-  /// @brief Method get_position, addr 0x5d36628, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_position, addr 0x5d1dee8, size 0x20, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_position();
 
-  /// @brief Method get_reflectionProbeData, addr 0x5d36618, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_reflectionProbeData, addr 0x5d1ded8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::ReflectionProbeDataSO> get_reflectionProbeData();
 
-  /// @brief Method get_resolutionBeforeDownsample, addr 0x5d36648, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_resolutionBeforeDownsample, addr 0x5d1df08, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_resolutionBeforeDownsample();
 
   static inline void setStaticF__reflectionProbeBoundsMaxPropertyId(int32_t value);
@@ -151,7 +151,7 @@ public:
 
   static inline void setStaticF__reflectionProbeTexture2PropertyId(int32_t value);
 
-  /// @brief Method set_reflectionProbeData, addr 0x5d36620, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_reflectionProbeData, addr 0x5d1dee0, size 0x8, virtual false, abstract: false, final false
   inline void set_reflectionProbeData(::GlobalNamespace::ReflectionProbeDataSO* value);
 
 protected:

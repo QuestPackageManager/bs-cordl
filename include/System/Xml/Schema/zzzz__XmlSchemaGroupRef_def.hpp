@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaGroupRef.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaParticle_def.hpp"
@@ -48,7 +48,7 @@ public:
 
   static inline ::System::Xml::Schema::XmlSchemaGroupRef* New_ctor();
 
-  /// @brief Method SetParticle, addr 0x66966e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetParticle, addr 0x667d958, size 0x8, virtual false, abstract: false, final false
   inline void SetParticle(::System::Xml::Schema::XmlSchemaGroupBase* value);
 
   constexpr ::System::Xml::Schema::XmlSchemaGroupBase* const& __cordl_internal_get_particle() const;
@@ -69,22 +69,22 @@ public:
 
   constexpr void __cordl_internal_set_refined(::System::Xml::Schema::XmlSchemaGroup* value);
 
-  /// @brief Method .ctor, addr 0x66966f8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667d970, size 0x94, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Particle, addr 0x66966d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Particle, addr 0x667d950, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaGroupBase* get_Particle();
 
-  /// @brief Method get_Redefined, addr 0x66966e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Redefined, addr 0x667d960, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaGroup* get_Redefined();
 
-  /// @brief Method get_RefName, addr 0x66966d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RefName, addr 0x667d948, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* get_RefName();
 
-  /// @brief Method set_Redefined, addr 0x66966f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Redefined, addr 0x667d968, size 0x8, virtual false, abstract: false, final false
   inline void set_Redefined(::System::Xml::Schema::XmlSchemaGroup* value);
 
-  /// @brief Method set_RefName, addr 0x6694460, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method set_RefName, addr 0x667b6d8, size 0x94, virtual false, abstract: false, final false
   inline void set_RefName(::System::Xml::XmlQualifiedName* value);
 
 protected:
@@ -102,7 +102,7 @@ public:
   XmlSchemaGroupRef(XmlSchemaGroupRef const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11758 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11756 };
 
   /// @brief Field refName, offset: 0x78, size: 0x8, def value: None
   ::System::Xml::XmlQualifiedName* ___refName;

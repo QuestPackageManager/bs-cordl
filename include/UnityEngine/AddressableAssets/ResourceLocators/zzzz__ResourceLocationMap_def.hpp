@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AddressableAssets/ResourceLocators/ResourceLocationMap.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ResourceLocationMap)
 namespace System::Collections::Generic {
@@ -63,13 +63,13 @@ public:
   /// @brief Convert operator to "::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator"
   constexpr operator ::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator*() noexcept;
 
-  /// @brief Method Add, addr 0x68d14fc, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x68b8774, size 0x188, virtual false, abstract: false, final false
   inline void Add(::System::Object* key, ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* location);
 
-  /// @brief Method Add, addr 0x68cedf4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x68b606c, size 0x7c, virtual false, abstract: false, final false
   inline void Add(::System::Object* key, ::System::Collections::Generic::IList_1<::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation*>* locations);
 
-  /// @brief Method Locate, addr 0x68cfd60, size 0x7c8, virtual true, abstract: false, final true
+  /// @brief Method Locate, addr 0x68b6fd8, size 0x7c8, virtual true, abstract: false, final true
   inline bool Locate(::System::Object* key, ::System::Type* type,
                      ::by_ref<::System::Collections::Generic::IList_1<::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation*>*> locations);
 
@@ -93,28 +93,28 @@ public:
   constexpr void __cordl_internal_set_locations(
       ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Collections::Generic::IList_1<::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation*>*>* value);
 
-  /// @brief Method .ctor, addr 0x68cebac, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68b5e24, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor(::StringW id, int32_t capacity);
 
-  /// @brief Method .ctor, addr 0x68d09f8, size 0xb04, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68b7c70, size 0xb04, virtual false, abstract: false, final false
   inline void _ctor(::StringW id, ::System::Collections::Generic::IList_1<::UnityEngine::AddressableAssets::ResourceLocators::ResourceLocationData*>* locations);
 
-  /// @brief Method get_Keys, addr 0x68cfd0c, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method get_Keys, addr 0x68b6f84, size 0x54, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerable_1<::System::Object*>* get_Keys();
 
-  /// @brief Method get_Locations, addr 0x68d1684, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Locations, addr 0x68b88fc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Collections::Generic::IList_1<::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation*>*>*
   get_Locations();
 
   /// [CompilerGenerated]
-  /// @brief Method get_LocatorId, addr 0x68d09e8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_LocatorId, addr 0x68b7c60, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_LocatorId();
 
   /// @brief Convert to "::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator"
   constexpr ::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator* i___UnityEngine__AddressableAssets__ResourceLocators__IResourceLocator() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_LocatorId, addr 0x68d09f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_LocatorId, addr 0x68b7c68, size 0x8, virtual false, abstract: false, final false
   inline void set_LocatorId(::StringW value);
 
 protected:
@@ -132,7 +132,7 @@ public:
   ResourceLocationMap(ResourceLocationMap const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20175 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20173 };
 
   /// [CompilerGenerated]
   /// @brief Field <LocatorId>k__BackingField, offset: 0x10, size: 0x8, def value: None

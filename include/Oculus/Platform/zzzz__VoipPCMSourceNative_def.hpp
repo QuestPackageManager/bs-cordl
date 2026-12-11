@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/VoipPCMSourceNative.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(VoipPCMSourceNative)
@@ -31,18 +31,18 @@ public:
   /// @brief Convert operator to "::Oculus::Platform::IVoipPCMSource"
   constexpr operator ::Oculus::Platform::IVoipPCMSource*() noexcept;
 
-  /// @brief Method GetPCM, addr 0x6243ad4, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method GetPCM, addr 0x622ad40, size 0x78, virtual true, abstract: false, final true
   inline int32_t GetPCM(::ArrayW<float_t> dest, int32_t length);
 
   static inline ::Oculus::Platform::VoipPCMSourceNative* New_ctor();
 
-  /// @brief Method PeekSizeElements, addr 0x6243b54, size 0x60, virtual true, abstract: false, final true
+  /// @brief Method PeekSizeElements, addr 0x622adc0, size 0x60, virtual true, abstract: false, final true
   inline int32_t PeekSizeElements();
 
-  /// @brief Method SetSenderID, addr 0x6243b4c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetSenderID, addr 0x622adb8, size 0x8, virtual true, abstract: false, final true
   inline void SetSenderID(uint64_t senderID);
 
-  /// @brief Method Update, addr 0x6243bb4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Update, addr 0x622ae20, size 0x4, virtual true, abstract: false, final true
   inline void Update();
 
   constexpr uint64_t const& __cordl_internal_get_senderID() const;
@@ -51,7 +51,7 @@ public:
 
   constexpr void __cordl_internal_set_senderID(uint64_t value);
 
-  /// @brief Method .ctor, addr 0x624304c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x622a2b8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::Oculus::Platform::IVoipPCMSource"
@@ -72,7 +72,7 @@ public:
   VoipPCMSourceNative(VoipPCMSourceNative const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18575 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18573 };
 
   /// @brief Field senderID, offset: 0x10, size: 0x8, def value: None
   uint64_t ___senderID;

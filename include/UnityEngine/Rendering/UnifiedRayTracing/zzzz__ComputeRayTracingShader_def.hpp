@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UnifiedRayTracing/ComputeRayTracingShader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Mathematics/zzzz__uint3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ComputeRayTracingShader)
@@ -72,55 +72,55 @@ public:
   /// @brief Convert operator to "::UnityEngine::Rendering::UnifiedRayTracing::IRayTracingShader"
   constexpr operator ::UnityEngine::Rendering::UnifiedRayTracing::IRayTracingShader*() noexcept;
 
-  /// @brief Method Dispatch, addr 0x6e4a220, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method Dispatch, addr 0x6e31498, size 0x44, virtual true, abstract: false, final true
   inline void Dispatch(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::GraphicsBuffer* scratchBuffer, ::UnityEngine::GraphicsBuffer* argsBuffer);
 
-  /// @brief Method Dispatch, addr 0x6e4a09c, size 0x170, virtual true, abstract: false, final true
+  /// @brief Method Dispatch, addr 0x6e31314, size 0x170, virtual true, abstract: false, final true
   inline void Dispatch(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::GraphicsBuffer* scratchBuffer, uint32_t width, uint32_t height, uint32_t depth);
 
-  /// @brief Method DispatchIndirect, addr 0x6e4a338, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method DispatchIndirect, addr 0x6e315b0, size 0xd8, virtual false, abstract: false, final false
   inline void DispatchIndirect(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::GraphicsBuffer* scratchBuffer, ::UnityEngine::GraphicsBuffer* argsBuffer);
 
-  /// @brief Method GetThreadGroupSizes, addr 0x6e49e64, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method GetThreadGroupSizes, addr 0x6e310dc, size 0x10, virtual true, abstract: false, final true
   inline ::Unity::Mathematics::uint3 GetThreadGroupSizes();
 
-  /// @brief Method GetTraceScratchBufferRequiredSizeInBytes, addr 0x6e4a20c, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method GetTraceScratchBufferRequiredSizeInBytes, addr 0x6e31484, size 0x14, virtual true, abstract: false, final true
   inline uint64_t GetTraceScratchBufferRequiredSizeInBytes(uint32_t width, uint32_t height, uint32_t depth);
 
   static inline ::UnityEngine::Rendering::UnifiedRayTracing::ComputeRayTracingShader* New_ctor(::UnityEngine::ComputeShader* shader, ::StringW dispatchFuncName,
                                                                                                ::UnityEngine::GraphicsBuffer* dispatchBuffer);
 
-  /// @brief Method SetAccelerationStructure, addr 0x6e49e74, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method SetAccelerationStructure, addr 0x6e310ec, size 0xa8, virtual true, abstract: false, final true
   inline void SetAccelerationStructure(::UnityEngine::Rendering::CommandBuffer* cmd, ::StringW name, ::UnityEngine::Rendering::UnifiedRayTracing::IRayTracingAccelStruct* accelStruct);
 
-  /// @brief Method SetBufferParam, addr 0x6e4a03c, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method SetBufferParam, addr 0x6e312b4, size 0x28, virtual true, abstract: false, final true
   inline void SetBufferParam(::UnityEngine::Rendering::CommandBuffer* cmd, int32_t nameID, ::UnityEngine::ComputeBuffer* buffer);
 
-  /// @brief Method SetBufferParam, addr 0x6e4a014, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method SetBufferParam, addr 0x6e3128c, size 0x28, virtual true, abstract: false, final true
   inline void SetBufferParam(::UnityEngine::Rendering::CommandBuffer* cmd, int32_t nameID, ::UnityEngine::GraphicsBuffer* buffer);
 
-  /// @brief Method SetConstantBufferParam, addr 0x6e4a080, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method SetConstantBufferParam, addr 0x6e312f8, size 0x1c, virtual true, abstract: false, final true
   inline void SetConstantBufferParam(::UnityEngine::Rendering::CommandBuffer* cmd, int32_t nameID, ::UnityEngine::ComputeBuffer* buffer, int32_t offset, int32_t size);
 
-  /// @brief Method SetConstantBufferParam, addr 0x6e4a064, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method SetConstantBufferParam, addr 0x6e312dc, size 0x1c, virtual true, abstract: false, final true
   inline void SetConstantBufferParam(::UnityEngine::Rendering::CommandBuffer* cmd, int32_t nameID, ::UnityEngine::GraphicsBuffer* buffer, int32_t offset, int32_t size);
 
-  /// @brief Method SetFloatParam, addr 0x6e49f3c, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method SetFloatParam, addr 0x6e311b4, size 0x20, virtual true, abstract: false, final true
   inline void SetFloatParam(::UnityEngine::Rendering::CommandBuffer* cmd, int32_t nameID, float_t val);
 
-  /// @brief Method SetIndirectDispatchDimensions, addr 0x6e4a264, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method SetIndirectDispatchDimensions, addr 0x6e314dc, size 0xd4, virtual false, abstract: false, final false
   inline void SetIndirectDispatchDimensions(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::GraphicsBuffer* argsBuffer);
 
-  /// @brief Method SetIntParam, addr 0x6e49f1c, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method SetIntParam, addr 0x6e31194, size 0x20, virtual true, abstract: false, final true
   inline void SetIntParam(::UnityEngine::Rendering::CommandBuffer* cmd, int32_t nameID, int32_t val);
 
-  /// @brief Method SetMatrixParam, addr 0x6e49f7c, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method SetMatrixParam, addr 0x6e311f4, size 0x44, virtual true, abstract: false, final true
   inline void SetMatrixParam(::UnityEngine::Rendering::CommandBuffer* cmd, int32_t nameID, ::UnityEngine::Matrix4x4 val);
 
-  /// @brief Method SetTextureParam, addr 0x6e49fc0, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method SetTextureParam, addr 0x6e31238, size 0x54, virtual true, abstract: false, final true
   inline void SetTextureParam(::UnityEngine::Rendering::CommandBuffer* cmd, int32_t nameID, ::UnityEngine::Rendering::RenderTargetIdentifier rt);
 
-  /// @brief Method SetVectorParam, addr 0x6e49f5c, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method SetVectorParam, addr 0x6e311d4, size 0x20, virtual true, abstract: false, final true
   inline void SetVectorParam(::UnityEngine::Rendering::CommandBuffer* cmd, int32_t nameID, ::UnityEngine::Vector4 val);
 
   constexpr int32_t const& __cordl_internal_get_m_ComputeIndirectDispatchDimsKernelIndex() const;
@@ -153,7 +153,7 @@ public:
 
   constexpr void __cordl_internal_set_m_ThreadGroupSizes(::Unity::Mathematics::uint3 value);
 
-  /// @brief Method .ctor, addr 0x6e49d04, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e30f7c, size 0xc4, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ComputeShader* shader, ::StringW dispatchFuncName, ::UnityEngine::GraphicsBuffer* dispatchBuffer);
 
   /// @brief Convert to "::UnityEngine::Rendering::UnifiedRayTracing::IRayTracingShader"
@@ -174,7 +174,7 @@ public:
   ComputeRayTracingShader(ComputeRayTracingShader const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20549 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20547 };
 
   /// @brief Field m_Shader, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::ComputeShader> ___m_Shader;

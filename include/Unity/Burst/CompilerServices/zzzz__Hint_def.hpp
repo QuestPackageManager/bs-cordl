@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Burst/CompilerServices/Hint.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -19,13 +19,13 @@ namespace Unity::Burst::CompilerServices {
 class CORDL_TYPE Hint : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Assume, addr 0x690dad0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Assume, addr 0x68f4d48, size 0x4, virtual false, abstract: false, final false
   static inline void Assume(bool condition);
 
-  /// @brief Method Likely, addr 0x690dac0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Likely, addr 0x68f4d38, size 0x8, virtual false, abstract: false, final false
   static inline bool Likely(bool condition);
 
-  /// @brief Method Unlikely, addr 0x690dac8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Unlikely, addr 0x68f4d40, size 0x8, virtual false, abstract: false, final false
   static inline bool Unlikely(bool condition);
 
 protected:
@@ -43,7 +43,7 @@ public:
   Hint(Hint const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17801 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17799 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

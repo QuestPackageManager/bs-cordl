@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Parameters/X25519PublicKeyParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Crypto/zzzz__AsymmetricKeyParameter_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X25519PublicKeyParameters)
 namespace System::IO {
@@ -30,10 +30,10 @@ public:
   /// @brief Field data, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_data, put = __cordl_internal_set_data)) ::ArrayW<uint8_t> data;
 
-  /// @brief Method Encode, addr 0x36c7e90, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x36b26a8, size 0x88, virtual false, abstract: false, final false
   inline void Encode(::ArrayW<uint8_t> buf, int32_t off);
 
-  /// @brief Method GetEncoded, addr 0x36c8068, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetEncoded, addr 0x36b2880, size 0x60, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEncoded();
 
   static inline ::Org::BouncyCastle::Crypto::Parameters::X25519PublicKeyParameters* New_ctor(::ArrayW<uint8_t> buf, int32_t off);
@@ -46,10 +46,10 @@ public:
 
   constexpr void __cordl_internal_set_data(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x36c7ce4, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36b24fc, size 0xb8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> buf, int32_t off);
 
-  /// @brief Method .ctor, addr 0x36c7f68, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36b2780, size 0x100, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* input);
 
   static inline int32_t getStaticF_KeySize();

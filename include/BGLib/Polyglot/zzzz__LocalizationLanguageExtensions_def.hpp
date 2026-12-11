@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/Polyglot/LocalizationLanguageExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LocalizationLanguageExtensions)
 namespace BGLib::Polyglot {
 struct LanguageDirection;
@@ -36,24 +36,24 @@ class CORDL_TYPE LocalizationLanguageExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method GetLanguageDirection, addr 0x35cf7b8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetLanguageDirection, addr 0x35b9fd0, size 0x10, virtual false, abstract: false, final false
   static inline ::BGLib::Polyglot::LanguageDirection GetLanguageDirection(::BGLib::Polyglot::LocalizationLanguage language);
 
   /// [Extension]
-  /// @brief Method ToCultureInfoName, addr 0x35ce194, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method ToCultureInfoName, addr 0x35b89ac, size 0xe8, virtual false, abstract: false, final false
   static inline ::StringW ToCultureInfoName(::BGLib::Polyglot::LocalizationLanguage language);
 
   /// [Extension]
-  /// @brief Method ToLocalizationLanguage, addr 0x35ce27c, size 0x1458, virtual false, abstract: false, final false
+  /// @brief Method ToLocalizationLanguage, addr 0x35b8a94, size 0x1458, virtual false, abstract: false, final false
   static inline ::BGLib::Polyglot::LocalizationLanguage ToLocalizationLanguage(::StringW serializedName);
 
   /// [NullableContext(0)]
   /// [Extension]
-  /// @brief Method ToLocalizationLanguage, addr 0x35cf714, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method ToLocalizationLanguage, addr 0x35b9f2c, size 0x8c, virtual false, abstract: false, final false
   static inline ::System::ValueTuple_2<bool, ::BGLib::Polyglot::LocalizationLanguage> ToLocalizationLanguage(::UnityEngine::SystemLanguage systemLanguage);
 
   /// [Extension]
-  /// @brief Method ToSerializedName, addr 0x35cded4, size 0x2c0, virtual false, abstract: false, final false
+  /// @brief Method ToSerializedName, addr 0x35b86ec, size 0x2c0, virtual false, abstract: false, final false
   static inline ::StringW ToSerializedName(::BGLib::Polyglot::LocalizationLanguage language);
 
 protected:
@@ -71,7 +71,7 @@ public:
   LocalizationLanguageExtensions(LocalizationLanguageExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23137 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23053 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

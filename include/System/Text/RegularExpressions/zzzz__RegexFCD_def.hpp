@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Text/RegularExpressions/RegexFCD.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__ValueListBuilder_1_def.hpp"
@@ -44,52 +44,52 @@ namespace System::Text::RegularExpressions {
 struct CORDL_TYPE RegexFCD {
 public:
   // Declarations
-  /// @brief Method AnchorFromType, addr 0x67efc70, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method AnchorFromType, addr 0x67d6ee8, size 0xa0, virtual false, abstract: false, final false
   static inline int32_t AnchorFromType(int32_t type);
 
-  /// @brief Method Anchors, addr 0x67efaf4, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method Anchors, addr 0x67d6d6c, size 0x17c, virtual false, abstract: false, final false
   static inline int32_t Anchors(::System::Text::RegularExpressions::RegexTree* tree);
 
-  /// @brief Method CalculateFC, addr 0x67f0080, size 0x424, virtual false, abstract: false, final false
+  /// @brief Method CalculateFC, addr 0x67d72f8, size 0x424, virtual false, abstract: false, final false
   inline void CalculateFC(int32_t NodeType, ::System::Text::RegularExpressions::RegexNode* node, int32_t CurIndex);
 
-  /// @brief Method Dispose, addr 0x67ef730, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x67d69a8, size 0x4c, virtual false, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method FCIsEmpty, addr 0x67eff30, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method FCIsEmpty, addr 0x67d71a8, size 0x58, virtual false, abstract: false, final false
   inline bool FCIsEmpty();
 
-  /// @brief Method FirstChars, addr 0x67ef408, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method FirstChars, addr 0x67d6680, size 0x17c, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::System::Text::RegularExpressions::RegexPrefix> FirstChars(::System::Text::RegularExpressions::RegexTree* t);
 
-  /// @brief Method IntIsEmpty, addr 0x67efdcc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method IntIsEmpty, addr 0x67d7044, size 0x4c, virtual false, abstract: false, final false
   inline bool IntIsEmpty();
 
-  /// @brief Method PopFC, addr 0x67eff88, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method PopFC, addr 0x67d7200, size 0x88, virtual false, abstract: false, final false
   inline ::System::Text::RegularExpressions::RegexFC* PopFC();
 
-  /// @brief Method PopInt, addr 0x67efe18, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method PopInt, addr 0x67d7090, size 0x64, virtual false, abstract: false, final false
   inline int32_t PopInt();
 
-  /// @brief Method Prefix, addr 0x67ef7c0, size 0x27c, virtual false, abstract: false, final false
+  /// @brief Method Prefix, addr 0x67d6a38, size 0x27c, virtual false, abstract: false, final false
   static inline ::System::Text::RegularExpressions::RegexPrefix Prefix(::System::Text::RegularExpressions::RegexTree* tree);
 
-  /// @brief Method PushFC, addr 0x67efe7c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method PushFC, addr 0x67d70f4, size 0xb4, virtual false, abstract: false, final false
   inline void PushFC(::System::Text::RegularExpressions::RegexFC* fc);
 
-  /// @brief Method PushInt, addr 0x67efd10, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method PushInt, addr 0x67d6f88, size 0xbc, virtual false, abstract: false, final false
   inline void PushInt(int32_t i);
 
-  /// @brief Method RegexFCFromRegexTree, addr 0x67ef584, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method RegexFCFromRegexTree, addr 0x67d67fc, size 0x1ac, virtual false, abstract: false, final false
   inline ::System::Text::RegularExpressions::RegexFC* RegexFCFromRegexTree(::System::Text::RegularExpressions::RegexTree* tree);
 
-  /// @brief Method SkipChild, addr 0x67f04a4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SkipChild, addr 0x67d771c, size 0xc, virtual false, abstract: false, final false
   inline void SkipChild();
 
-  /// @brief Method TopFC, addr 0x67f0010, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method TopFC, addr 0x67d7288, size 0x70, virtual false, abstract: false, final false
   inline ::System::Text::RegularExpressions::RegexFC* TopFC();
 
-  /// @brief Method .ctor, addr 0x67ef360, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67d65d8, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor(::System::Span_1<int32_t> intStack);
 
   // Ctor Parameters []
@@ -104,7 +104,7 @@ public:
                      bool _skipAllChildren, bool _skipchild, bool _failed) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12055 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12053 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

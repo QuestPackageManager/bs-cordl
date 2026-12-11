@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/SHA512.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__HashAlgorithm_def.hpp"
@@ -20,12 +20,12 @@ namespace System::Security::Cryptography {
 class CORDL_TYPE SHA512 : public ::System::Security::Cryptography::HashAlgorithm {
 public:
   // Declarations
-  /// @brief Method Create, addr 0x5f5a950, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5f41bbc, size 0x54, virtual false, abstract: false, final false
   static inline ::System::Security::Cryptography::SHA512* Create();
 
   static inline ::System::Security::Cryptography::SHA512* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5f5a944, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f41bb0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

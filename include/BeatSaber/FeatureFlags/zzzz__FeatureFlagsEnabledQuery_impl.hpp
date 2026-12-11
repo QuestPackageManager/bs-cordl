@@ -11,7 +11,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::FeatureFlags::FeatureFlagsEnabledQuery::*)(::System::Collections::Generic::List_1<::StringW>*)>(
     &::BeatSaber::FeatureFlags::FeatureFlagsEnabledQuery::_ctor)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x3536db0;
+  constexpr static std::size_t addrs = 0x352a5b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BeatSaber::FeatureFlags::FeatureFlagsEnabledQuery*>(),
@@ -25,7 +25,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::OculusStudios::GraphQL::ClientInterface::FailureHandlingMethod (::BeatSaber::FeatureFlags::FeatureFlagsEnabledQuery::*)()>(
     &::BeatSaber::FeatureFlags::FeatureFlagsEnabledQuery::GetFailureHandlingMethod)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x3537574;
+  constexpr static std::size_t addrs = 0x352ad7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::BeatSaber::FeatureFlags::FeatureFlagsEnabledQuery*>(),
@@ -39,7 +39,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Main::GraphQL::Queries::FeatureFlagsEnabled* (*)(::System::Collections::Generic::List_1<::StringW>*)>(
     &::BeatSaber::FeatureFlags::FeatureFlagsEnabledQuery::CreateQuery)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x3537508;
+  constexpr static std::size_t addrs = 0x352ad10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BeatSaber::FeatureFlags::FeatureFlagsEnabledQuery*>(),

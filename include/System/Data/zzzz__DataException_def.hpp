@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Data/DataException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DataException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -37,16 +37,16 @@ public:
 
   static inline ::System::Data::DataException* New_ctor(::StringW s, ::System::Exception* innerException);
 
-  /// @brief Method .ctor, addr 0x645e58c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6445804, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x645e584, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64457fc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x645e5ec, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6445864, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW s);
 
-  /// @brief Method .ctor, addr 0x645e610, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6445888, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW s, ::System::Exception* innerException);
 
 protected:
@@ -64,7 +64,7 @@ public:
   DataException(DataException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13977 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13975 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

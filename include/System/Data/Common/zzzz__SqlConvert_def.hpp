@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Data/Common/SqlConvert.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SqlConvert)
 namespace System::Data::Common {
 struct StorageType;
@@ -80,61 +80,61 @@ namespace System::Data::Common {
 class CORDL_TYPE SqlConvert : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ChangeType2, addr 0x650db48, size 0x10c4, virtual false, abstract: false, final false
+  /// @brief Method ChangeType2, addr 0x64f4dc0, size 0x10c4, virtual false, abstract: false, final false
   static inline ::System::Object* ChangeType2(::System::Object* value, ::System::Data::Common::StorageType stype, ::System::Type* type, ::System::IFormatProvider* formatProvider);
 
-  /// @brief Method ChangeTypeForDefaultValue, addr 0x650d998, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method ChangeTypeForDefaultValue, addr 0x64f4c10, size 0x1b0, virtual false, abstract: false, final false
   static inline ::System::Object* ChangeTypeForDefaultValue(::System::Object* value, ::System::Type* type, ::System::IFormatProvider* formatProvider);
 
-  /// @brief Method ChangeTypeForXML, addr 0x650ec0c, size 0x1d70, virtual false, abstract: false, final false
+  /// @brief Method ChangeTypeForXML, addr 0x64f5e84, size 0x1d70, virtual false, abstract: false, final false
   static inline ::System::Object* ChangeTypeForXML(::System::Object* value, ::System::Type* type);
 
-  /// @brief Method ConvertStringToDateTimeOffset, addr 0x650d92c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method ConvertStringToDateTimeOffset, addr 0x64f4ba4, size 0x6c, virtual false, abstract: false, final false
   static inline ::System::DateTimeOffset ConvertStringToDateTimeOffset(::StringW value, ::System::IFormatProvider* formatProvider);
 
-  /// @brief Method ConvertToSqlBinary, addr 0x650d2c0, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlBinary, addr 0x64f4538, size 0x1e8, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlBinary ConvertToSqlBinary(::System::Object* value);
 
-  /// @brief Method ConvertToSqlBoolean, addr 0x650cf1c, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlBoolean, addr 0x64f4194, size 0x1c4, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlBoolean ConvertToSqlBoolean(::System::Object* value);
 
-  /// @brief Method ConvertToSqlByte, addr 0x650aa74, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlByte, addr 0x64f1cec, size 0x1bc, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlByte ConvertToSqlByte(::System::Object* value);
 
-  /// @brief Method ConvertToSqlBytes, addr 0x650d7d8, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlBytes, addr 0x64f4a50, size 0x154, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlBytes* ConvertToSqlBytes(::System::Object* value);
 
-  /// @brief Method ConvertToSqlChars, addr 0x650d684, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlChars, addr 0x64f48fc, size 0x154, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlChars* ConvertToSqlChars(::System::Object* value);
 
-  /// @brief Method ConvertToSqlDateTime, addr 0x650cd28, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlDateTime, addr 0x64f3fa0, size 0x1f4, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlDateTime ConvertToSqlDateTime(::System::Object* value);
 
-  /// @brief Method ConvertToSqlDecimal, addr 0x650bc2c, size 0x5c4, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlDecimal, addr 0x64f2ea4, size 0x5c4, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlDecimal ConvertToSqlDecimal(::System::Object* value);
 
-  /// @brief Method ConvertToSqlDouble, addr 0x650b620, size 0x60c, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlDouble, addr 0x64f2898, size 0x60c, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlDouble ConvertToSqlDouble(::System::Object* value);
 
-  /// @brief Method ConvertToSqlGuid, addr 0x650d0e0, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlGuid, addr 0x64f4358, size 0x1e0, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlGuid ConvertToSqlGuid(::System::Object* value);
 
-  /// @brief Method ConvertToSqlInt16, addr 0x650ac30, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlInt16, addr 0x64f1ea8, size 0x264, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlInt16 ConvertToSqlInt16(::System::Object* value);
 
-  /// @brief Method ConvertToSqlInt32, addr 0x650ae94, size 0x34c, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlInt32, addr 0x64f210c, size 0x34c, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlInt32 ConvertToSqlInt32(::System::Object* value);
 
-  /// @brief Method ConvertToSqlInt64, addr 0x650b1e0, size 0x440, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlInt64, addr 0x64f2458, size 0x440, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlInt64 ConvertToSqlInt64(::System::Object* value);
 
-  /// @brief Method ConvertToSqlMoney, addr 0x650c7a0, size 0x588, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlMoney, addr 0x64f3a18, size 0x588, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlMoney ConvertToSqlMoney(::System::Object* value);
 
-  /// @brief Method ConvertToSqlSingle, addr 0x650c1f0, size 0x5b0, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlSingle, addr 0x64f3468, size 0x5b0, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlSingle ConvertToSqlSingle(::System::Object* value);
 
-  /// @brief Method ConvertToSqlString, addr 0x650d4a8, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method ConvertToSqlString, addr 0x64f4720, size 0x1dc, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlString ConvertToSqlString(::System::Object* value);
 
 protected:
@@ -152,7 +152,7 @@ public:
   SqlConvert(SqlConvert const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14174 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14172 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

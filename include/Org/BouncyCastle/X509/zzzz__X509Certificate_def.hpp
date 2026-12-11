@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/X509/X509Certificate.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/X509/zzzz__X509ExtensionBase_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509Certificate)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -115,74 +115,74 @@ public:
   /// @brief Field sigAlgParams, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_sigAlgParams, put = __cordl_internal_set_sigAlgParams)) ::ArrayW<uint8_t> sigAlgParams;
 
-  /// @brief Method CheckSignature, addr 0x38f9ac8, size 0x3f8, virtual true, abstract: false, final false
+  /// @brief Method CheckSignature, addr 0x38e42e0, size 0x3f8, virtual true, abstract: false, final false
   inline void CheckSignature(::Org::BouncyCastle::Crypto::IVerifierFactory* verifier);
 
-  /// @brief Method CheckValidity, addr 0x38f7c28, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method CheckValidity, addr 0x38e2440, size 0x70, virtual true, abstract: false, final false
   inline void CheckValidity();
 
-  /// @brief Method CheckValidity, addr 0x38f7c98, size 0x1f0, virtual true, abstract: false, final false
+  /// @brief Method CheckValidity, addr 0x38e24b0, size 0x1f0, virtual true, abstract: false, final false
   inline void CheckValidity(::System::DateTime time);
 
-  /// @brief Method Equals, addr 0x38f8a8c, size 0x114, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x38e32a4, size 0x114, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
-  /// @brief Method GetAlternativeNames, addr 0x38f86c4, size 0x2dc, virtual true, abstract: false, final false
+  /// @brief Method GetAlternativeNames, addr 0x38e2edc, size 0x2dc, virtual true, abstract: false, final false
   inline ::System::Collections::ICollection* GetAlternativeNames(::StringW oid);
 
-  /// @brief Method GetBasicConstraints, addr 0x38f85a0, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method GetBasicConstraints, addr 0x38e2db8, size 0x74, virtual true, abstract: false, final false
   inline int32_t GetBasicConstraints();
 
-  /// @brief Method GetEncoded, addr 0x38f8a74, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetEncoded, addr 0x38e328c, size 0x18, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEncoded();
 
-  /// @brief Method GetExtendedKeyUsage, addr 0x38f8104, size 0x49c, virtual true, abstract: false, final false
+  /// @brief Method GetExtendedKeyUsage, addr 0x38e291c, size 0x49c, virtual true, abstract: false, final false
   inline ::System::Collections::IList* GetExtendedKeyUsage();
 
-  /// @brief Method GetHashCode, addr 0x38f8ba0, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x38e33b8, size 0x4c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetIssuerAlternativeNames, addr 0x38f866c, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetIssuerAlternativeNames, addr 0x38e2e84, size 0x58, virtual true, abstract: false, final false
   inline ::System::Collections::ICollection* GetIssuerAlternativeNames();
 
-  /// @brief Method GetKeyUsage, addr 0x38f80a4, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method GetKeyUsage, addr 0x38e28bc, size 0x60, virtual true, abstract: false, final false
   inline ::ArrayW<bool> GetKeyUsage();
 
-  /// @brief Method GetPublicKey, addr 0x38f89ec, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method GetPublicKey, addr 0x38e3204, size 0x88, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* GetPublicKey();
 
-  /// @brief Method GetSigAlgParams, addr 0x38f7ffc, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method GetSigAlgParams, addr 0x38e2814, size 0x60, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetSigAlgParams();
 
-  /// @brief Method GetSignature, addr 0x38f7f98, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method GetSignature, addr 0x38e27b0, size 0x28, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetSignature();
 
-  /// @brief Method GetSubjectAlternativeNames, addr 0x38f8614, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetSubjectAlternativeNames, addr 0x38e2e2c, size 0x58, virtual true, abstract: false, final false
   inline ::System::Collections::ICollection* GetSubjectAlternativeNames();
 
-  /// @brief Method GetTbsCertificate, addr 0x38f7f74, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method GetTbsCertificate, addr 0x38e278c, size 0x24, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetTbsCertificate();
 
-  /// @brief Method GetX509Extensions, addr 0x38f89a0, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method GetX509Extensions, addr 0x38e31b8, size 0x4c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Extensions* GetX509Extensions();
 
-  /// @brief Method IsAlgIDEqual, addr 0x38f9ec0, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method IsAlgIDEqual, addr 0x38e46d8, size 0x17c, virtual false, abstract: false, final false
   static inline bool IsAlgIDEqual(::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* id1, ::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* id2);
 
-  /// @brief Method IsValid, addr 0x38f7b24, size 0x104, virtual true, abstract: false, final false
+  /// @brief Method IsValid, addr 0x38e233c, size 0x104, virtual true, abstract: false, final false
   inline bool IsValid(::System::DateTime time);
 
   static inline ::Org::BouncyCastle::X509::X509Certificate* New_ctor();
 
   static inline ::Org::BouncyCastle::X509::X509Certificate* New_ctor(::Org::BouncyCastle::Asn1::X509::X509CertificateStructure* c);
 
-  /// @brief Method ToString, addr 0x38f8bec, size 0xd88, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x38e3404, size 0xd88, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method Verify, addr 0x38f9974, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method Verify, addr 0x38e418c, size 0x80, virtual true, abstract: false, final false
   inline void Verify(::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* key);
 
-  /// @brief Method Verify, addr 0x38f99f4, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method Verify, addr 0x38e420c, size 0xd4, virtual true, abstract: false, final false
   inline void Verify(::Org::BouncyCastle::Crypto::IVerifierFactoryProvider* verifierProvider);
 
   constexpr ::Org::BouncyCastle::Asn1::X509::BasicConstraints* const& __cordl_internal_get_basicConstraints() const;
@@ -239,46 +239,46 @@ public:
 
   constexpr void __cordl_internal_set_sigAlgParams(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x38f7220, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38e1a38, size 0x50, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x38f7270, size 0x52c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38e1a88, size 0x52c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::X509::X509CertificateStructure* c);
 
-  /// @brief Method get_CertificateStructure, addr 0x38f7aac, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CertificateStructure, addr 0x38e22c4, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509CertificateStructure* get_CertificateStructure();
 
-  /// @brief Method get_IsValidNow, addr 0x38f7ab4, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method get_IsValidNow, addr 0x38e22cc, size 0x70, virtual true, abstract: false, final false
   inline bool get_IsValidNow();
 
-  /// @brief Method get_IssuerDN, addr 0x38f7ed4, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_IssuerDN, addr 0x38e26ec, size 0x24, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Name* get_IssuerDN();
 
-  /// @brief Method get_IssuerUniqueID, addr 0x38f805c, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_IssuerUniqueID, addr 0x38e2874, size 0x24, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::DerBitString* get_IssuerUniqueID();
 
-  /// @brief Method get_NotAfter, addr 0x38f7f48, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method get_NotAfter, addr 0x38e2760, size 0x2c, virtual true, abstract: false, final false
   inline ::System::DateTime get_NotAfter();
 
-  /// @brief Method get_NotBefore, addr 0x38f7f1c, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method get_NotBefore, addr 0x38e2734, size 0x2c, virtual true, abstract: false, final false
   inline ::System::DateTime get_NotBefore();
 
-  /// @brief Method get_SerialNumber, addr 0x38f7ea8, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method get_SerialNumber, addr 0x38e26c0, size 0x2c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_SerialNumber();
 
-  /// @brief Method get_SigAlgName, addr 0x38f7fc0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SigAlgName, addr 0x38e27d8, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_SigAlgName();
 
-  /// @brief Method get_SigAlgOid, addr 0x38f7fc8, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method get_SigAlgOid, addr 0x38e27e0, size 0x34, virtual true, abstract: false, final false
   inline ::StringW get_SigAlgOid();
 
-  /// @brief Method get_SubjectDN, addr 0x38f7ef8, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_SubjectDN, addr 0x38e2710, size 0x24, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Name* get_SubjectDN();
 
-  /// @brief Method get_SubjectUniqueID, addr 0x38f8080, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_SubjectUniqueID, addr 0x38e2898, size 0x24, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::DerBitString* get_SubjectUniqueID();
 
-  /// @brief Method get_Version, addr 0x38f7e88, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_Version, addr 0x38e26a0, size 0x20, virtual true, abstract: false, final false
   inline int32_t get_Version();
 
 protected:

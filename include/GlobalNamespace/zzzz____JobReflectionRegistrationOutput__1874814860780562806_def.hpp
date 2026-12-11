@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/__JobReflectionRegistrationOutput__1874814860780562806.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -20,11 +20,11 @@ namespace GlobalNamespace {
 class CORDL_TYPE __JobReflectionRegistrationOutput__1874814860780562806 : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CreateJobReflectionData, addr 0x6e4c250, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method CreateJobReflectionData, addr 0x6e334c8, size 0xec, virtual false, abstract: false, final false
   static inline void CreateJobReflectionData();
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)2)]
-  /// @brief Method EarlyInit, addr 0x6e4c33c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method EarlyInit, addr 0x6e335b4, size 0x4, virtual false, abstract: false, final false
   static inline void EarlyInit();
 
 protected:
@@ -42,7 +42,7 @@ public:
   __JobReflectionRegistrationOutput__1874814860780562806(__JobReflectionRegistrationOutput__1874814860780562806 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20571 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20569 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

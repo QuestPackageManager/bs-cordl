@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NoteFloorMovement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -84,18 +84,18 @@ public:
 
   __declspec(property(get = get_worldRotation)) ::UnityEngine::Quaternion worldRotation;
 
-  /// @brief Method Init, addr 0x5d2596c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d0d58c, size 0x8c, virtual false, abstract: false, final false
   inline void Init(float_t worldRotation, float_t beatTime, ::UnityEngine::Vector3 moveStartOffset, ::UnityEngine::Vector3 moveEndOffset);
 
-  /// @brief Method ManualUpdate, addr 0x5d25da4, size 0x3b8, virtual false, abstract: false, final false
+  /// @brief Method ManualUpdate, addr 0x5d0d9c4, size 0x3b8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 ManualUpdate();
 
   static inline ::GlobalNamespace::NoteFloorMovement* New_ctor();
 
-  /// @brief Method SetToStart, addr 0x5d25c18, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method SetToStart, addr 0x5d0d838, size 0x18c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 SetToStart();
 
-  /// @brief Method ShouldMove, addr 0x5d259f8, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method ShouldMove, addr 0x5d0d618, size 0x220, virtual false, abstract: false, final false
   inline bool ShouldMove();
 
   constexpr ::GlobalNamespace::IAudioTimeSource* const& __cordl_internal_get__audioTimeSyncController() const;
@@ -158,25 +158,25 @@ public:
 
   constexpr void __cordl_internal_set__worldRotation(::UnityEngine::Quaternion value);
 
-  /// @brief Method .ctor, addr 0x5d2615c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d0dd7c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_distanceToPlayer, addr 0x5d25840, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method get_distanceToPlayer, addr 0x5d0d460, size 0x40, virtual false, abstract: false, final false
   inline float_t get_distanceToPlayer();
 
-  /// @brief Method get_endPos, addr 0x5d25880, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method get_endPos, addr 0x5d0d4a0, size 0xc0, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_endPos();
 
-  /// @brief Method get_inverseWorldRotation, addr 0x5d25954, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_inverseWorldRotation, addr 0x5d0d574, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion get_inverseWorldRotation();
 
-  /// @brief Method get_localPosition, addr 0x5d25960, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_localPosition, addr 0x5d0d580, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_localPosition();
 
-  /// @brief Method get_noteTime, addr 0x5d25940, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_noteTime, addr 0x5d0d560, size 0x8, virtual false, abstract: false, final false
   inline float_t get_noteTime();
 
-  /// @brief Method get_worldRotation, addr 0x5d25948, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_worldRotation, addr 0x5d0d568, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion get_worldRotation();
 
 protected:

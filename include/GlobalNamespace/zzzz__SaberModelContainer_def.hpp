@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SaberModelContainer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -54,10 +54,10 @@ public:
 
   constexpr void __cordl_internal_set_trailTintColor(::UnityEngine::Color value);
 
-  /// @brief Method .ctor, addr 0x5e49ba8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e30d18, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5e49bb4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e30d24, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Color trailTintColor);
 
 protected:
@@ -115,7 +115,7 @@ public:
 
   static inline ::GlobalNamespace::SaberModelContainer* New_ctor();
 
-  /// @brief Method Start, addr 0x5e49830, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e309a0, size 0x12c, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::Zenject::DiContainer* const& __cordl_internal_get__container() const;
@@ -142,10 +142,10 @@ public:
 
   constexpr void __cordl_internal_set__saberModelControllerPrefab(::UnityW<::GlobalNamespace::SaberModelController> value);
 
-  /// @brief Method .ctor, addr 0x5e49ba4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e30d14, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_saber, addr 0x5e49828, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_saber, addr 0x5e30998, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::Saber> get_saber();
 
 protected:

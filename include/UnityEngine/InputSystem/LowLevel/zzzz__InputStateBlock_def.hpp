@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/LowLevel/InputStateBlock.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/Utilities/zzzz__FourCC_def.hpp"
@@ -108,37 +108,37 @@ public:
 
   __declspec(property(get = get_sizeInBits, put = set_sizeInBits)) uint32_t sizeInBits;
 
-  /// @brief Method CopyToFrom, addr 0x6a24984, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method CopyToFrom, addr 0x6a0bbfc, size 0x11c, virtual false, abstract: false, final false
   inline void CopyToFrom(void* toStatePtr, void* fromStatePtr);
 
-  /// @brief Method FloatToPrimitiveValue, addr 0x6a23760, size 0x564, virtual false, abstract: false, final false
+  /// @brief Method FloatToPrimitiveValue, addr 0x6a0a9d8, size 0x564, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::PrimitiveValue FloatToPrimitiveValue(float_t value);
 
-  /// @brief Method GetPrimitiveFormatFromType, addr 0x6a22238, size 0x4c0, virtual false, abstract: false, final false
+  /// @brief Method GetPrimitiveFormatFromType, addr 0x6a094b0, size 0x4c0, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Utilities::FourCC GetPrimitiveFormatFromType(::System::Type* type);
 
-  /// @brief Method GetSizeOfPrimitiveFormatInBits, addr 0x6a21f4c, size 0x2ec, virtual false, abstract: false, final false
+  /// @brief Method GetSizeOfPrimitiveFormatInBits, addr 0x6a091c4, size 0x2ec, virtual false, abstract: false, final false
   static inline int32_t GetSizeOfPrimitiveFormatInBits(::UnityEngine::InputSystem::Utilities::FourCC type);
 
-  /// @brief Method ReadDouble, addr 0x6a23cc4, size 0x420, virtual false, abstract: false, final false
+  /// @brief Method ReadDouble, addr 0x6a0af3c, size 0x420, virtual false, abstract: false, final false
   inline double_t ReadDouble(void* statePtr);
 
-  /// @brief Method ReadFloat, addr 0x6a22e0c, size 0x424, virtual false, abstract: false, final false
+  /// @brief Method ReadFloat, addr 0x6a0a084, size 0x424, virtual false, abstract: false, final false
   inline float_t ReadFloat(void* statePtr);
 
-  /// @brief Method ReadInt, addr 0x6a22850, size 0x2d4, virtual false, abstract: false, final false
+  /// @brief Method ReadInt, addr 0x6a09ac8, size 0x2d4, virtual false, abstract: false, final false
   inline int32_t ReadInt(void* statePtr);
 
-  /// @brief Method Write, addr 0x6a24628, size 0x35c, virtual false, abstract: false, final false
+  /// @brief Method Write, addr 0x6a0b8a0, size 0x35c, virtual false, abstract: false, final false
   inline void Write(void* statePtr, ::UnityEngine::InputSystem::Utilities::PrimitiveValue value);
 
-  /// @brief Method WriteDouble, addr 0x6a240e4, size 0x544, virtual false, abstract: false, final false
+  /// @brief Method WriteDouble, addr 0x6a0b35c, size 0x544, virtual false, abstract: false, final false
   inline void WriteDouble(void* statePtr, double_t value);
 
-  /// @brief Method WriteFloat, addr 0x6a23230, size 0x530, virtual false, abstract: false, final false
+  /// @brief Method WriteFloat, addr 0x6a0a4a8, size 0x530, virtual false, abstract: false, final false
   inline void WriteFloat(void* statePtr, float_t value);
 
-  /// @brief Method WriteInt, addr 0x6a22b24, size 0x2e8, virtual false, abstract: false, final false
+  /// @brief Method WriteInt, addr 0x6a09d9c, size 0x2e8, virtual false, abstract: false, final false
   inline void WriteInt(void* statePtr, int32_t value);
 
   static inline ::UnityEngine::InputSystem::Utilities::FourCC getStaticF_FormatBit();
@@ -183,31 +183,31 @@ public:
 
   static inline ::UnityEngine::InputSystem::Utilities::FourCC getStaticF_FormatVector3Short();
 
-  /// @brief Method get_alignedSizeInBytes, addr 0x6a22738, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_alignedSizeInBytes, addr 0x6a099b0, size 0x60, virtual false, abstract: false, final false
   inline uint32_t get_alignedSizeInBytes();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_bitOffset, addr 0x6a22718, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bitOffset, addr 0x6a09990, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_bitOffset();
 
-  /// @brief Method get_byteOffset, addr 0x6a22708, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_byteOffset, addr 0x6a09980, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_byteOffset();
 
-  /// @brief Method get_effectiveBitOffset, addr 0x6a227f4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_effectiveBitOffset, addr 0x6a09a6c, size 0x5c, virtual false, abstract: false, final false
   inline uint32_t get_effectiveBitOffset();
 
-  /// @brief Method get_effectiveByteOffset, addr 0x6a22798, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_effectiveByteOffset, addr 0x6a09a10, size 0x5c, virtual false, abstract: false, final false
   inline uint32_t get_effectiveByteOffset();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_format, addr 0x6a226f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_format, addr 0x6a09970, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::FourCC get_format();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_sizeInBits, addr 0x6a22728, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sizeInBits, addr 0x6a099a0, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_sizeInBits();
 
   static inline void setStaticF_FormatBit(::UnityEngine::InputSystem::Utilities::FourCC value);
@@ -253,18 +253,18 @@ public:
   static inline void setStaticF_FormatVector3Short(::UnityEngine::InputSystem::Utilities::FourCC value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_bitOffset, addr 0x6a22720, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_bitOffset, addr 0x6a09998, size 0x8, virtual false, abstract: false, final false
   inline void set_bitOffset(uint32_t value);
 
-  /// @brief Method set_byteOffset, addr 0x6a22710, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_byteOffset, addr 0x6a09988, size 0x8, virtual false, abstract: false, final false
   inline void set_byteOffset(uint32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_format, addr 0x6a22700, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_format, addr 0x6a09978, size 0x8, virtual false, abstract: false, final false
   inline void set_format(::UnityEngine::InputSystem::Utilities::FourCC value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_sizeInBits, addr 0x6a22730, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_sizeInBits, addr 0x6a099a8, size 0x8, virtual false, abstract: false, final false
   inline void set_sizeInBits(uint32_t value);
 
   // Ctor Parameters []
@@ -284,7 +284,7 @@ public:
   static constexpr uint32_t InvalidOffset{ static_cast<uint32_t>(0xffffffffu) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11032 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11030 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

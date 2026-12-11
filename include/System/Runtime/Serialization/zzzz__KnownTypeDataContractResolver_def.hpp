@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/KnownTypeDataContractResolver.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/zzzz__DataContractResolver_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(KnownTypeDataContractResolver)
 namespace System::Runtime::Serialization {
 class DataContractResolver;
@@ -37,10 +37,10 @@ public:
 
   static inline ::System::Runtime::Serialization::KnownTypeDataContractResolver* New_ctor(::System::Runtime::Serialization::XmlObjectSerializerContext* context);
 
-  /// @brief Method ResolveName, addr 0x65bce14, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method ResolveName, addr 0x65a408c, size 0x94, virtual true, abstract: false, final false
   inline ::System::Type* ResolveName(::StringW typeName, ::StringW typeNamespace, ::System::Type* declaredType, ::System::Runtime::Serialization::DataContractResolver* knownTypeResolver);
 
-  /// @brief Method TryResolveType, addr 0x65bcc90, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method TryResolveType, addr 0x65a3f08, size 0x11c, virtual true, abstract: false, final false
   inline bool TryResolveType(::System::Type* type, ::System::Type* declaredType, ::System::Runtime::Serialization::DataContractResolver* knownTypeResolver,
                              ::by_ref<::System::Xml::XmlDictionaryString*> typeName, ::by_ref<::System::Xml::XmlDictionaryString*> typeNamespace);
 
@@ -50,7 +50,7 @@ public:
 
   constexpr void __cordl_internal_set_context(::System::Runtime::Serialization::XmlObjectSerializerContext* value);
 
-  /// @brief Method .ctor, addr 0x65bcc88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65a3f00, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::XmlObjectSerializerContext* context);
 
 protected:
@@ -68,7 +68,7 @@ public:
   KnownTypeDataContractResolver(KnownTypeDataContractResolver const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16475 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16473 };
 
   /// @brief Field context, offset: 0x10, size: 0x8, def value: None
   ::System::Runtime::Serialization::XmlObjectSerializerContext* ___context;

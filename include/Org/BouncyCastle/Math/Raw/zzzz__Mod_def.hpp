@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/Raw/Mod.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Mod)
 namespace Org::BouncyCastle::Security {
@@ -27,27 +27,27 @@ public:
   /// @brief Field RandomSource, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_RandomSource, put = setStaticF_RandomSource)) ::Org::BouncyCastle::Security::SecureRandom* RandomSource;
 
-  /// @brief Method Add, addr 0x37e40dc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x37ce8f4, size 0x4c, virtual false, abstract: false, final false
   static inline void Add(::ArrayW<uint32_t> p, ::ArrayW<uint32_t> x, ::ArrayW<uint32_t> y, ::ArrayW<uint32_t> z);
 
-  /// @brief Method InversionResult, addr 0x37e3e44, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method InversionResult, addr 0x37ce65c, size 0x4c, virtual false, abstract: false, final false
   static inline void InversionResult(::ArrayW<uint32_t> p, int32_t ac, ::ArrayW<uint32_t> a, ::ArrayW<uint32_t> z);
 
-  /// @brief Method InversionStep, addr 0x37e3d08, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method InversionStep, addr 0x37ce520, size 0x13c, virtual false, abstract: false, final false
   static inline void InversionStep(::ArrayW<uint32_t> p, ::ArrayW<uint32_t> u, int32_t uLen, ::ArrayW<uint32_t> x, ::by_ref<int32_t> xc);
 
-  /// @brief Method Invert, addr 0x37e379c, size 0x3b4, virtual false, abstract: false, final false
+  /// @brief Method Invert, addr 0x37cdfb4, size 0x3b4, virtual false, abstract: false, final false
   static inline void Invert(::ArrayW<uint32_t> p, ::ArrayW<uint32_t> x, ::ArrayW<uint32_t> z);
 
   static inline ::Org::BouncyCastle::Math::Raw::Mod* New_ctor();
 
-  /// @brief Method Random, addr 0x37e3f84, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method Random, addr 0x37ce79c, size 0x158, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> Random(::ArrayW<uint32_t> p);
 
-  /// @brief Method Subtract, addr 0x37e41bc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Subtract, addr 0x37ce9d4, size 0x4c, virtual false, abstract: false, final false
   static inline void Subtract(::ArrayW<uint32_t> p, ::ArrayW<uint32_t> x, ::ArrayW<uint32_t> y, ::ArrayW<uint32_t> z);
 
-  /// @brief Method .ctor, addr 0x37e44b8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37cecd0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Org::BouncyCastle::Security::SecureRandom* getStaticF_RandomSource();

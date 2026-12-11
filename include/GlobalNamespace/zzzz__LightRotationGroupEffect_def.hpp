@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightRotationGroupEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LightAxis_def.hpp"
@@ -99,7 +99,7 @@ public:
 
   constexpr void __cordl_internal_set_transform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x5df2cf0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd9e60, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(int32_t groupId, int32_t elementId, ::GlobalNamespace::LightAxis axis, bool mirrored, ::UnityEngine::Transform* transform);
 
 protected:
@@ -170,10 +170,10 @@ public:
   __declspec(property(get = __cordl_internal_get__lightRotationBeatmapEventCallbackWrapper,
                       put = __cordl_internal_set__lightRotationBeatmapEventCallbackWrapper)) ::GlobalNamespace::BeatmapDataCallbackWrapper* _lightRotationBeatmapEventCallbackWrapper;
 
-  /// @brief Method Cleanup, addr 0x5df2cb4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Cleanup, addr 0x5dd9e24, size 0x38, virtual false, abstract: false, final false
   inline void Cleanup();
 
-  /// @brief Method ComputeTargetAngle, addr 0x5df2cec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ComputeTargetAngle, addr 0x5dd9e5c, size 0x4, virtual false, abstract: false, final false
   static inline float_t ComputeTargetAngle(float_t startAngle, float_t targetAngle, int32_t loopCount, ::GlobalNamespace::LightRotationDirection rotationOrientation);
 
   /// @brief [Inject]
@@ -199,7 +199,7 @@ public:
   constexpr void __cordl_internal_set__lightRotationBeatmapEventCallbackWrapper(::GlobalNamespace::BeatmapDataCallbackWrapper* value);
 
   /// [Inject]
-  /// @brief Method .ctor, addr 0x5df2a94, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd9c04, size 0x220, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::LightRotationGroupEffect_InitData* initData, ::Tweening::SongTimeTweeningManager* tweeningManager,
                     ::GlobalNamespace::BeatmapCallbacksController* beatmapCallbacksController);
 

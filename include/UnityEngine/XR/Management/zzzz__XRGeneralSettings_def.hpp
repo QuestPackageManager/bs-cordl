@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/Management/XRGeneralSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XRGeneralSettings)
 namespace UnityEngine::XR::Management {
 class XRManagerSettings;
@@ -52,37 +52,37 @@ public:
   __declspec(property(get = getStaticF_s_RuntimeSettingsInstance, put = setStaticF_s_RuntimeSettingsInstance)) ::UnityW<::UnityEngine::XR::Management::XRGeneralSettings> s_RuntimeSettingsInstance;
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)2)]
-  /// @brief Method AttemptInitializeXRSDKOnLoad, addr 0x6e6513c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method AttemptInitializeXRSDKOnLoad, addr 0x6e4c3b4, size 0xf4, virtual false, abstract: false, final false
   static inline void AttemptInitializeXRSDKOnLoad();
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)3)]
-  /// @brief Method AttemptStartXRSDKOnBeforeSplashScreen, addr 0x6e654d8, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method AttemptStartXRSDKOnBeforeSplashScreen, addr 0x6e4c750, size 0xf4, virtual false, abstract: false, final false
   static inline void AttemptStartXRSDKOnBeforeSplashScreen();
 
-  /// @brief Method Awake, addr 0x6e64d78, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x6e4bff0, size 0x168, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method DeInitXRSDK, addr 0x6e64fcc, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method DeInitXRSDK, addr 0x6e4c244, size 0xb4, virtual false, abstract: false, final false
   inline void DeInitXRSDK();
 
-  /// @brief Method InitXRSDK, addr 0x6e65230, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method InitXRSDK, addr 0x6e4c4a8, size 0x2a8, virtual false, abstract: false, final false
   inline void InitXRSDK();
 
   static inline ::UnityEngine::XR::Management::XRGeneralSettings* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x6e65138, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x6e4c3b0, size 0x4, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Quit, addr 0x6e64ee0, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method Quit, addr 0x6e4c158, size 0xec, virtual false, abstract: false, final false
   static inline void Quit();
 
-  /// @brief Method Start, addr 0x6e65080, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x6e4c2f8, size 0x4, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method StartXRSDK, addr 0x6e65084, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method StartXRSDK, addr 0x6e4c2fc, size 0xb4, virtual false, abstract: false, final false
   inline void StartXRSDK();
 
-  /// @brief Method StopXRSDK, addr 0x6e658b8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method StopXRSDK, addr 0x6e4cb30, size 0xb0, virtual false, abstract: false, final false
   inline void StopXRSDK();
 
   constexpr bool const& __cordl_internal_get_m_InitManagerOnStart() const;
@@ -115,30 +115,30 @@ public:
 
   constexpr void __cordl_internal_set_m_XRManager(::UnityW<::UnityEngine::XR::Management::XRManagerSettings> value);
 
-  /// @brief Method .ctor, addr 0x6e65b40, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e4cdb8, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::StringW getStaticF_k_SettingsKey();
 
   static inline ::UnityW<::UnityEngine::XR::Management::XRGeneralSettings> getStaticF_s_RuntimeSettingsInstance();
 
-  /// @brief Method get_AssignedSettings, addr 0x6e64d68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AssignedSettings, addr 0x6e4bfe0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::XR::Management::XRManagerSettings> get_AssignedSettings();
 
-  /// @brief Method get_InitManagerOnStart, addr 0x6e64d70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InitManagerOnStart, addr 0x6e4bfe8, size 0x8, virtual false, abstract: false, final false
   inline bool get_InitManagerOnStart();
 
-  /// @brief Method get_Instance, addr 0x6e64d0c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Instance, addr 0x6e4bf84, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::XR::Management::XRGeneralSettings> get_Instance();
 
-  /// @brief Method get_Manager, addr 0x6e64cfc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Manager, addr 0x6e4bf74, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::XR::Management::XRManagerSettings> get_Manager();
 
   static inline void setStaticF_k_SettingsKey(::StringW value);
 
   static inline void setStaticF_s_RuntimeSettingsInstance(::UnityW<::UnityEngine::XR::Management::XRGeneralSettings> value);
 
-  /// @brief Method set_Manager, addr 0x6e64d04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Manager, addr 0x6e4bf7c, size 0x8, virtual false, abstract: false, final false
   inline void set_Manager(::UnityEngine::XR::Management::XRManagerSettings* value);
 
 protected:
@@ -156,7 +156,7 @@ public:
   XRGeneralSettings(XRGeneralSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23898 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23814 };
 
   /// [SerializeField]
   /// @brief Field m_LoaderManagerInstance, offset: 0x18, size: 0x8, def value: None

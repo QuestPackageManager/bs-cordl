@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Hierarchy/ComponentItem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/Hierarchy/zzzz__Item_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ComponentItem)
 namespace Meta::XR::ImmersiveDebugger::Manager {
 struct Category;
@@ -35,21 +35,21 @@ public:
 
   __declspec(property(get = get_Valid)) bool Valid;
 
-  /// @brief Method BuildHandle, addr 0x5ebee04, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method BuildHandle, addr 0x5ea6070, size 0x4c, virtual true, abstract: false, final false
   inline ::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle BuildHandle();
 
   static inline ::Meta::XR::ImmersiveDebugger::Hierarchy::ComponentItem* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5ebeb20, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ea5d8c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Category, addr 0x5ebedf4, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method get_Category, addr 0x5ea6060, size 0x10, virtual true, abstract: false, final false
   inline ::Meta::XR::ImmersiveDebugger::Manager::Category get_Category();
 
-  /// @brief Method get_Label, addr 0x5ebed74, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_Label, addr 0x5ea5fe0, size 0x1c, virtual true, abstract: false, final false
   inline ::StringW get_Label();
 
-  /// @brief Method get_Valid, addr 0x5ebed90, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method get_Valid, addr 0x5ea5ffc, size 0x64, virtual true, abstract: false, final false
   inline bool get_Valid();
 
 protected:
@@ -67,7 +67,7 @@ public:
   ComponentItem(ComponentItem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19045 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19043 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

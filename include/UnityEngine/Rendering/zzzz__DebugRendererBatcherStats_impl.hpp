@@ -13,7 +13,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugRendererBatcherStats::*)()>(&::UnityEngine::Rendering::DebugRendererBatcherStats::_ctor)> {
   constexpr static std::size_t size = 0xd0;
-  constexpr static std::size_t addrs = 0x6c8515c;
+  constexpr static std::size_t addrs = 0x6c6c3d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugRendererBatcherStats*>(), { ".ctor", {}, {} })));
@@ -26,7 +26,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugRendererBatcherStats::*)()>(
     &::UnityEngine::Rendering::DebugRendererBatcherStats::FinalizeInstanceCullerViewStats)> {
   constexpr static std::size_t size = 0x1bc;
-  constexpr static std::size_t addrs = 0x6c8522c;
+  constexpr static std::size_t addrs = 0x6c6c4a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -40,7 +40,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::InstanceOcclusionEventStats (::UnityEngine::Rendering::DebugRendererBatcherStats::*)(int32_t)>(
     &::UnityEngine::Rendering::DebugRendererBatcherStats::GetLastInstanceOcclusionEventStatsForView)> {
   constexpr static std::size_t size = 0x1a0;
-  constexpr static std::size_t addrs = 0x6c853e8;
+  constexpr static std::size_t addrs = 0x6c6c660;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -54,7 +54,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugRendererBatcherStats::*)()>(&::UnityEngine::Rendering::DebugRendererBatcherStats::Dispose)> {
   constexpr static std::size_t size = 0xf4;
-  constexpr static std::size_t addrs = 0x6c85588;
+  constexpr static std::size_t addrs = 0x6c6c800;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugRendererBatcherStats*>(), { "Dispose", {}, {} })));

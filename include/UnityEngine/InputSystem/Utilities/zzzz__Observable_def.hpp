@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Utilities/Observable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -85,7 +85,7 @@ public:
   Observable___c__DisplayClass6_0_1(Observable___c__DisplayClass6_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11153 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11151 };
 
   /// @brief Field subscription, offset: 0x10, size: 0x8, def value: None
   ::System::IDisposable* ___subscription;
@@ -119,7 +119,7 @@ public:
   static inline ::System::IObservable_1<::UnityEngine::InputSystem::LowLevel::InputEventPtr>* ForDevice(::System::IObservable_1<::UnityEngine::InputSystem::LowLevel::InputEventPtr>* source);
 
   /// [Extension]
-  /// @brief Method ForDevice, addr 0x696dcf4, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method ForDevice, addr 0x6954f6c, size 0xac, virtual false, abstract: false, final false
   static inline ::System::IObservable_1<::UnityEngine::InputSystem::LowLevel::InputEventPtr>* ForDevice(::System::IObservable_1<::UnityEngine::InputSystem::LowLevel::InputEventPtr>* source,
                                                                                                         ::UnityEngine::InputSystem::InputDevice* device);
 
@@ -155,7 +155,7 @@ public:
   Observable(Observable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11154 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11152 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

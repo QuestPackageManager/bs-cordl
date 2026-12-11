@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaParticle_EmptyParticle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaParticle_def.hpp"
@@ -23,10 +23,10 @@ public:
 
   static inline ::GlobalNamespace::XmlSchemaParticle_EmptyParticle* New_ctor();
 
-  /// @brief Method .ctor, addr 0x66990a4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x668031c, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsEmpty, addr 0x66990fc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsEmpty, addr 0x6680374, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsEmpty();
 
 protected:
@@ -44,7 +44,7 @@ public:
   XmlSchemaParticle_EmptyParticle(XmlSchemaParticle_EmptyParticle const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11778 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11776 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cms/CmsTypedStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Utilities/IO/zzzz__FilterStream_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CmsTypedStream)
 namespace Org::BouncyCastle::Cms {
@@ -36,10 +36,10 @@ public:
   // Declarations
   static inline ::Org::BouncyCastle::Cms::CmsTypedStream_FullReaderStream* New_ctor(::System::IO::Stream* input);
 
-  /// @brief Method Read, addr 0x397b198, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x39659b0, size 0xc, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buf, int32_t off, int32_t len);
 
-  /// @brief Method .ctor, addr 0x397b180, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3965998, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* input);
 
 protected:
@@ -84,7 +84,7 @@ public:
   /// @brief Field _oid, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__oid, put = __cordl_internal_set__oid)) ::StringW _oid;
 
-  /// @brief Method Drain, addr 0x396944c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Drain, addr 0x3953c64, size 0x7c, virtual false, abstract: false, final false
   inline void Drain();
 
   static inline ::Org::BouncyCastle::Cms::CmsTypedStream* New_ctor(::System::IO::Stream* inStream);
@@ -105,19 +105,19 @@ public:
 
   constexpr void __cordl_internal_set__oid(::StringW value);
 
-  /// @brief Method .ctor, addr 0x397b048, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3965860, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* inStream);
 
-  /// @brief Method .ctor, addr 0x3969444, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3953c5c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW oid, ::System::IO::Stream* inStream);
 
-  /// @brief Method .ctor, addr 0x397b0cc, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39658e4, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor(::StringW oid, ::System::IO::Stream* inStream, int32_t bufSize);
 
-  /// @brief Method get_ContentStream, addr 0x397b190, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ContentStream, addr 0x39659a8, size 0x8, virtual false, abstract: false, final false
   inline ::System::IO::Stream* get_ContentStream();
 
-  /// @brief Method get_ContentType, addr 0x397b188, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ContentType, addr 0x39659a0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ContentType();
 
 protected:

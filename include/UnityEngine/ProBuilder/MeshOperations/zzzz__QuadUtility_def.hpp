@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/MeshOperations/QuadUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -42,17 +42,17 @@ namespace UnityEngine::ProBuilder::MeshOperations {
 class CORDL_TYPE QuadUtility : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetBestQuadConnection, addr 0x6b8bb5c, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method GetBestQuadConnection, addr 0x6b72dd4, size 0x238, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Face* GetBestQuadConnection(::UnityEngine::ProBuilder::WingedEdge* wing,
                                                                        ::System::Collections::Generic::Dictionary_2<::UnityEngine::ProBuilder::EdgeLookup, float_t>* connections);
 
   /// [Extension]
-  /// @brief Method GetQuadScore, addr 0x6b8b58c, size 0x5d0, virtual false, abstract: false, final false
+  /// @brief Method GetQuadScore, addr 0x6b72804, size 0x5d0, virtual false, abstract: false, final false
   static inline float_t GetQuadScore(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::ProBuilder::WingedEdge* left, ::UnityEngine::ProBuilder::WingedEdge* right,
                                      float_t normalThreshold);
 
   /// [Extension]
-  /// @brief Method ToQuads, addr 0x6b87868, size 0x800, virtual false, abstract: false, final false
+  /// @brief Method ToQuads, addr 0x6b6eae0, size 0x800, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Face*>* ToQuads(::UnityEngine::ProBuilder::ProBuilderMesh* mesh,
                                                                                                   ::System::Collections::Generic::IList_1<::UnityEngine::ProBuilder::Face*>* faces, bool smoothing);
 
@@ -71,7 +71,7 @@ public:
   QuadUtility(QuadUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17455 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17453 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

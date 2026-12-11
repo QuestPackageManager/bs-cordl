@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/AppDomain.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__MarshalByRefObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AppDomain)
 namespace System::Collections::Generic {
@@ -151,96 +151,96 @@ public:
   __declspec(property(get = getStaticF_type_resolve_in_progress,
                       put = setStaticF_type_resolve_in_progress)) ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Object*>* type_resolve_in_progress;
 
-  /// @brief Method DoAssemblyLoad, addr 0x60e2f9c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method DoAssemblyLoad, addr 0x60ca208, size 0x94, virtual false, abstract: false, final false
   inline void DoAssemblyLoad(::System::Reflection::Assembly* assembly);
 
-  /// @brief Method DoAssemblyResolve, addr 0x60e3030, size 0x410, virtual false, abstract: false, final false
+  /// @brief Method DoAssemblyResolve, addr 0x60ca29c, size 0x410, virtual false, abstract: false, final false
   inline ::System::Reflection::Assembly* DoAssemblyResolve(::StringW name, ::System::Reflection::Assembly* requestingAssembly, bool refonly);
 
-  /// @brief Method DoDomainUnload, addr 0x60e38fc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method DoDomainUnload, addr 0x60cab68, size 0x24, virtual false, abstract: false, final false
   inline void DoDomainUnload();
 
-  /// @brief Method DoResourceResolve, addr 0x60e37c4, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method DoResourceResolve, addr 0x60caa30, size 0x138, virtual false, abstract: false, final false
   inline ::System::Reflection::Assembly* DoResourceResolve(::StringW name, ::System::Reflection::Assembly* requesting);
 
-  /// @brief Method DoTypeResolve, addr 0x60e3440, size 0x384, virtual false, abstract: false, final false
+  /// @brief Method DoTypeResolve, addr 0x60ca6ac, size 0x384, virtual false, abstract: false, final false
   inline ::System::Reflection::Assembly* DoTypeResolve(::StringW name);
 
-  /// @brief Method GetAssemblies, addr 0x60e2bcc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetAssemblies, addr 0x60c9e38, size 0x8, virtual true, abstract: false, final true
   inline ::ArrayW<::System::Reflection::Assembly*> GetAssemblies();
 
-  /// @brief Method GetAssemblies, addr 0x60e2bc8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetAssemblies, addr 0x60c9e34, size 0x4, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Reflection::Assembly*> GetAssemblies(bool refOnly);
 
-  /// @brief Method GetData, addr 0x60e2bd4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method GetData, addr 0x60c9e40, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* GetData(::StringW name);
 
-  /// @brief Method GetMarshalledDomainObjRef, addr 0x60e3920, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GetMarshalledDomainObjRef, addr 0x60cab8c, size 0xa8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetMarshalledDomainObjRef();
 
-  /// @brief Method GetProcessGuid, addr 0x60e2ed8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetProcessGuid, addr 0x60ca144, size 0x70, virtual false, abstract: false, final false
   static inline ::StringW GetProcessGuid();
 
-  /// @brief Method InitializeLifetimeService, addr 0x60e2bd8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method InitializeLifetimeService, addr 0x60c9e44, size 0x8, virtual true, abstract: false, final false
   inline ::System::Object* InitializeLifetimeService();
 
-  /// @brief Method InternalGetContext, addr 0x60e2e20, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method InternalGetContext, addr 0x60ca08c, size 0x24, virtual false, abstract: false, final false
   static inline ::System::Runtime::Remoting::Contexts::Context* InternalGetContext();
 
-  /// @brief Method InternalGetDefaultContext, addr 0x60e2e44, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method InternalGetDefaultContext, addr 0x60ca0b0, size 0x24, virtual false, abstract: false, final false
   static inline ::System::Runtime::Remoting::Contexts::Context* InternalGetDefaultContext();
 
-  /// @brief Method InternalGetProcessGuid, addr 0x60e2e68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InternalGetProcessGuid, addr 0x60ca0d4, size 0x8, virtual false, abstract: false, final false
   static inline ::StringW InternalGetProcessGuid(::StringW newguid);
 
-  /// @brief Method InternalIsFinalizingForUnload, addr 0x60e2f48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InternalIsFinalizingForUnload, addr 0x60ca1b4, size 0x8, virtual false, abstract: false, final false
   static inline bool InternalIsFinalizingForUnload(int32_t domain_id);
 
-  /// @brief Method InternalPopDomainRef, addr 0x60e2e10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InternalPopDomainRef, addr 0x60ca07c, size 0x8, virtual false, abstract: false, final false
   static inline void InternalPopDomainRef();
 
-  /// @brief Method InternalPushDomainRefByID, addr 0x60e2e08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InternalPushDomainRefByID, addr 0x60ca074, size 0x8, virtual false, abstract: false, final false
   static inline void InternalPushDomainRefByID(int32_t domain_id);
 
-  /// @brief Method InternalSetContext, addr 0x60e2e18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InternalSetContext, addr 0x60ca084, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Runtime::Remoting::Contexts::Context* InternalSetContext(::System::Runtime::Remoting::Contexts::Context* context);
 
-  /// @brief Method InternalSetDomain, addr 0x60e2e00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InternalSetDomain, addr 0x60ca06c, size 0x8, virtual false, abstract: false, final false
   static inline ::System::AppDomain* InternalSetDomain(::System::AppDomain* context);
 
-  /// @brief Method InternalSetDomainByID, addr 0x60e2df8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InternalSetDomainByID, addr 0x60ca064, size 0x8, virtual false, abstract: false, final false
   static inline ::System::AppDomain* InternalSetDomainByID(int32_t domain_id);
 
-  /// @brief Method InvokeInDomainByID, addr 0x60e2e70, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method InvokeInDomainByID, addr 0x60ca0dc, size 0x68, virtual false, abstract: false, final false
   static inline ::System::Object* InvokeInDomainByID(int32_t domain_id, ::System::Reflection::MethodInfo* method, ::System::Object* obj, ::ArrayW<::System::Object*> args);
 
   /// [Intrinsic]
-  /// @brief Method IsAppXModel, addr 0x60e2b68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsAppXModel, addr 0x60c9dd4, size 0x8, virtual false, abstract: false, final false
   static inline bool IsAppXModel();
 
-  /// @brief Method IsFinalizingForUnload, addr 0x60e2f50, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method IsFinalizingForUnload, addr 0x60ca1bc, size 0x14, virtual false, abstract: false, final false
   inline bool IsFinalizingForUnload();
 
-  /// @brief Method Load, addr 0x60e2cdc, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method Load, addr 0x60c9f48, size 0x1c, virtual true, abstract: false, final true
   inline ::System::Reflection::Assembly* Load(::StringW assemblyString);
 
-  /// @brief Method Load, addr 0x60e2cf8, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method Load, addr 0x60c9f64, size 0x100, virtual false, abstract: false, final false
   inline ::System::Reflection::Assembly* Load(::StringW assemblyString, ::System::Security::Policy::Evidence* assemblySecurity, bool refonly, ::by_ref<::System::Threading::StackCrawlMark> stackMark);
 
-  /// @brief Method LoadAssembly, addr 0x60e2be0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method LoadAssembly, addr 0x60c9e4c, size 0x4, virtual false, abstract: false, final false
   inline ::System::Reflection::Assembly* LoadAssembly(::StringW assemblyRef, ::System::Security::Policy::Evidence* securityEvidence, bool refOnly,
                                                       ::by_ref<::System::Threading::StackCrawlMark> stackMark);
 
-  /// @brief Method LoadSatellite, addr 0x60e2be4, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method LoadSatellite, addr 0x60c9e50, size 0xf8, virtual false, abstract: false, final false
   inline ::System::Reflection::Assembly* LoadSatellite(::System::Reflection::AssemblyName* assemblyRef, bool throwOnError, ::by_ref<::System::Threading::StackCrawlMark> stackMark);
 
   static inline ::System::AppDomain* New_ctor();
 
-  /// @brief Method ProcessMessageInDomain, addr 0x60e39c8, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method ProcessMessageInDomain, addr 0x60cac34, size 0x134, virtual false, abstract: false, final false
   inline void ProcessMessageInDomain(::ArrayW<uint8_t> arrRequest, ::System::Runtime::Remoting::Messaging::CADMethodCallMessage* cadMsg, ::by_ref<::ArrayW<uint8_t>> arrResponse,
                                      ::by_ref<::System::Runtime::Remoting::Messaging::CADMethodReturnMessage*> cadMrm);
 
-  /// @brief Method ToString, addr 0x60e2f78, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x60ca1e4, size 0x24, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::System::AssemblyLoadEventHandler* const& __cordl_internal_get_AssemblyLoad() const;
@@ -345,28 +345,28 @@ public:
 
   constexpr void __cordl_internal_set_compatibility_switch(::System::Collections::Generic::List_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x60e2b70, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60c9ddc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_DomainUnload, addr 0x60e3afc, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method add_DomainUnload, addr 0x60cad68, size 0xa8, virtual true, abstract: false, final true
   inline void add_DomainUnload(::System::EventHandler* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_ProcessExit, addr 0x60e3ec0, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method add_ProcessExit, addr 0x60cb12c, size 0xa8, virtual true, abstract: false, final true
   inline void add_ProcessExit(::System::EventHandler* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_UnhandledException, addr 0x60e4010, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method add_UnhandledException, addr 0x60cb27c, size 0xa8, virtual true, abstract: false, final true
   inline void add_UnhandledException(::System::UnhandledExceptionEventHandler* value);
 
-  /// @brief Method getCurDomain, addr 0x60e2bc0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method getCurDomain, addr 0x60c9e2c, size 0x4, virtual false, abstract: false, final false
   static inline ::System::AppDomain* getCurDomain();
 
-  /// @brief Method getDomainID, addr 0x60e2f64, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method getDomainID, addr 0x60ca1d0, size 0x14, virtual false, abstract: false, final false
   inline int32_t getDomainID();
 
-  /// @brief Method getFriendlyName, addr 0x60e2b78, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method getFriendlyName, addr 0x60c9de4, size 0x24, virtual false, abstract: false, final false
   inline ::StringW getFriendlyName();
 
   static inline ::StringW getStaticF__process_guid();
@@ -377,28 +377,28 @@ public:
 
   static inline ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Object*>* getStaticF_type_resolve_in_progress();
 
-  /// @brief Method get_CurrentDomain, addr 0x60e2bc4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_CurrentDomain, addr 0x60c9e30, size 0x4, virtual false, abstract: false, final false
   static inline ::System::AppDomain* get_CurrentDomain();
 
-  /// @brief Method get_FriendlyName, addr 0x60e2b9c, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method get_FriendlyName, addr 0x60c9e08, size 0x24, virtual true, abstract: false, final true
   inline ::StringW get_FriendlyName();
 
-  /// @brief Method get_IsFullyTrusted, addr 0x60e4168, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsFullyTrusted, addr 0x60cb3d4, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsFullyTrusted();
 
-  /// @brief Method get_IsHomogenous, addr 0x60e4160, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsHomogenous, addr 0x60cb3cc, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsHomogenous();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_DomainUnload, addr 0x60e3ce0, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method remove_DomainUnload, addr 0x60caf4c, size 0xa8, virtual true, abstract: false, final true
   inline void remove_DomainUnload(::System::EventHandler* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_ProcessExit, addr 0x60e3f68, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method remove_ProcessExit, addr 0x60cb1d4, size 0xa8, virtual true, abstract: false, final true
   inline void remove_ProcessExit(::System::EventHandler* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_UnhandledException, addr 0x60e40b8, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method remove_UnhandledException, addr 0x60cb324, size 0xa8, virtual true, abstract: false, final true
   inline void remove_UnhandledException(::System::UnhandledExceptionEventHandler* value);
 
   static inline void setStaticF__process_guid(::StringW value);

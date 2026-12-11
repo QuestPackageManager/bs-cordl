@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_SubMeshUI.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UI/zzzz__MaskableGraphic_def.hpp"
@@ -122,84 +122,84 @@ public:
 
   __declspec(property(get = get_textComponent)) ::UnityW<::TMPro::TMP_Text> textComponent;
 
-  /// @brief Method AddSubTextObject, addr 0x6de94ac, size 0x34c, virtual false, abstract: false, final false
+  /// @brief Method AddSubTextObject, addr 0x6dd0724, size 0x34c, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_SubMeshUI> AddSubTextObject(::TMPro::TextMeshProUGUI* textComponent, ::TMPro::MaterialReference materialReference);
 
-  /// @brief Method CreateMaterialInstance, addr 0x6dea0f0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method CreateMaterialInstance, addr 0x6dd1368, size 0xb8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> CreateMaterialInstance(::UnityEngine::Material* source);
 
-  /// @brief Method Cull, addr 0x6de9e94, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Cull, addr 0x6dd110c, size 0x4, virtual true, abstract: false, final false
   inline void Cull(::UnityEngine::Rect clipRect, bool validRect);
 
-  /// @brief Method GetMaterial, addr 0x6dea0e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetMaterial, addr 0x6dd1360, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> GetMaterial();
 
-  /// @brief Method GetMaterial, addr 0x6de8ea4, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method GetMaterial, addr 0x6dd011c, size 0xf8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> GetMaterial(::UnityEngine::Material* mat);
 
-  /// @brief Method GetModifiedMaterial, addr 0x6de9b34, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method GetModifiedMaterial, addr 0x6dd0dac, size 0x10c, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> GetModifiedMaterial(::UnityEngine::Material* baseMaterial);
 
-  /// @brief Method GetPaddingForMaterial, addr 0x6de9088, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetPaddingForMaterial, addr 0x6dd0300, size 0x78, virtual false, abstract: false, final false
   inline float_t GetPaddingForMaterial();
 
-  /// @brief Method GetPaddingForMaterial, addr 0x6de9c40, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetPaddingForMaterial, addr 0x6dd0eb8, size 0x80, virtual false, abstract: false, final false
   inline float_t GetPaddingForMaterial(::UnityEngine::Material* mat);
 
-  /// @brief Method GetRootCanvasTransform, addr 0x6de9df0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method GetRootCanvasTransform, addr 0x6dd1068, size 0xa4, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> GetRootCanvasTransform();
 
-  /// @brief Method GetSharedMaterial, addr 0x6dea1a8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetSharedMaterial, addr 0x6dd1420, size 0x20, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> GetSharedMaterial();
 
   static inline ::TMPro::TMP_SubMeshUI* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x6de9918, size 0x1c8, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x6dd0b90, size 0x1c8, virtual true, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnDisable, addr 0x6de9868, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x6dd0ae0, size 0xb0, virtual true, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x6de97f8, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6dd0a70, size 0x70, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnTransformParentChanged, addr 0x6de9ae0, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method OnTransformParentChanged, addr 0x6dd0d58, size 0x54, virtual true, abstract: false, final false
   inline void OnTransformParentChanged();
 
-  /// @brief Method Rebuild, addr 0x6de9e9c, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Rebuild, addr 0x6dd1114, size 0x38, virtual true, abstract: false, final false
   inline void Rebuild(::UnityEngine::UI::CanvasUpdate update);
 
-  /// @brief Method RecalculateClipping, addr 0x6dea0e4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method RecalculateClipping, addr 0x6dd135c, size 0x4, virtual true, abstract: false, final false
   inline void RecalculateClipping();
 
-  /// @brief Method RefreshMaterial, addr 0x6de9ed4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method RefreshMaterial, addr 0x6dd114c, size 0x10, virtual false, abstract: false, final false
   inline void RefreshMaterial();
 
-  /// @brief Method SetAllDirty, addr 0x6de9d38, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetAllDirty, addr 0x6dd0fb0, size 0x4, virtual true, abstract: false, final false
   inline void SetAllDirty();
 
-  /// @brief Method SetLayoutDirty, addr 0x6de9d40, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetLayoutDirty, addr 0x6dd0fb8, size 0x4, virtual true, abstract: false, final false
   inline void SetLayoutDirty();
 
-  /// @brief Method SetMaterialDirty, addr 0x6de9d44, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method SetMaterialDirty, addr 0x6dd0fbc, size 0x44, virtual true, abstract: false, final false
   inline void SetMaterialDirty();
 
-  /// @brief Method SetPivotDirty, addr 0x6de9d88, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SetPivotDirty, addr 0x6dd1000, size 0x68, virtual false, abstract: false, final false
   inline void SetPivotDirty();
 
-  /// @brief Method SetSharedMaterial, addr 0x6de9138, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SetSharedMaterial, addr 0x6dd03b0, size 0x30, virtual false, abstract: false, final false
   inline void SetSharedMaterial(::UnityEngine::Material* mat);
 
-  /// @brief Method SetVerticesDirty, addr 0x6de9d3c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetVerticesDirty, addr 0x6dd0fb4, size 0x4, virtual true, abstract: false, final false
   inline void SetVerticesDirty();
 
-  /// @brief Method UpdateGeometry, addr 0x6de9e98, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method UpdateGeometry, addr 0x6dd1110, size 0x4, virtual true, abstract: false, final false
   inline void UpdateGeometry();
 
-  /// @brief Method UpdateMaterial, addr 0x6de9ee4, size 0x200, virtual true, abstract: false, final false
+  /// @brief Method UpdateMaterial, addr 0x6dd115c, size 0x200, virtual true, abstract: false, final false
   inline void UpdateMaterial();
 
-  /// @brief Method UpdateMeshPadding, addr 0x6de9cc0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method UpdateMeshPadding, addr 0x6dd0f38, size 0x78, virtual false, abstract: false, final false
   inline void UpdateMeshPadding(bool isExtraPadding, bool isUsingBold);
 
   constexpr ::UnityW<::UnityEngine::Transform> const& __cordl_internal_get_m_RootCanvasTransform() const;
@@ -286,70 +286,70 @@ public:
 
   constexpr void __cordl_internal_set_m_spriteAsset(::UnityW<::TMPro::TMP_SpriteAsset> value);
 
-  /// @brief Method .ctor, addr 0x6dea1c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dd1440, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_fallbackMaterial, addr 0x6de9168, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fallbackMaterial, addr 0x6dd03e0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_fallbackMaterial();
 
-  /// @brief Method get_fallbackSourceMaterial, addr 0x6de92c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fallbackSourceMaterial, addr 0x6dd0538, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_fallbackSourceMaterial();
 
-  /// @brief Method get_fontAsset, addr 0x6de8dbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fontAsset, addr 0x6dd0034, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::TMPro::TMP_FontAsset> get_fontAsset();
 
-  /// @brief Method get_isDefaultMaterial, addr 0x6de9330, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isDefaultMaterial, addr 0x6dd05a8, size 0x8, virtual false, abstract: false, final false
   inline bool get_isDefaultMaterial();
 
-  /// @brief Method get_mainTexture, addr 0x6de8ddc, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method get_mainTexture, addr 0x6dd0054, size 0xc0, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Texture> get_mainTexture();
 
-  /// @brief Method get_material, addr 0x6de8e9c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_material, addr 0x6dd0114, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_material();
 
-  /// @brief Method get_materialForRendering, addr 0x6de92d0, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method get_materialForRendering, addr 0x6dd0548, size 0x60, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_materialForRendering();
 
-  /// @brief Method get_mesh, addr 0x6de9350, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method get_mesh, addr 0x6dd05c8, size 0xb8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Mesh> get_mesh();
 
-  /// @brief Method get_padding, addr 0x6de9340, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_padding, addr 0x6dd05b8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_padding();
 
-  /// @brief Method get_sharedMaterial, addr 0x6de9100, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sharedMaterial, addr 0x6dd0378, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_sharedMaterial();
 
-  /// @brief Method get_spriteAsset, addr 0x6de8dcc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_spriteAsset, addr 0x6dd0044, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::TMPro::TMP_SpriteAsset> get_spriteAsset();
 
-  /// @brief Method get_textComponent, addr 0x6de9410, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_textComponent, addr 0x6dd0688, size 0x9c, virtual false, abstract: false, final false
   inline ::UnityW<::TMPro::TMP_Text> get_textComponent();
 
-  /// @brief Method set_fallbackMaterial, addr 0x6de9170, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method set_fallbackMaterial, addr 0x6dd03e8, size 0x150, virtual false, abstract: false, final false
   inline void set_fallbackMaterial(::UnityEngine::Material* value);
 
-  /// @brief Method set_fallbackSourceMaterial, addr 0x6de92c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_fallbackSourceMaterial, addr 0x6dd0540, size 0x8, virtual false, abstract: false, final false
   inline void set_fallbackSourceMaterial(::UnityEngine::Material* value);
 
-  /// @brief Method set_fontAsset, addr 0x6de8dc4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_fontAsset, addr 0x6dd003c, size 0x8, virtual false, abstract: false, final false
   inline void set_fontAsset(::TMPro::TMP_FontAsset* value);
 
-  /// @brief Method set_isDefaultMaterial, addr 0x6de9338, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isDefaultMaterial, addr 0x6dd05b0, size 0x8, virtual false, abstract: false, final false
   inline void set_isDefaultMaterial(bool value);
 
-  /// @brief Method set_material, addr 0x6de8f9c, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method set_material, addr 0x6dd0214, size 0xec, virtual true, abstract: false, final false
   inline void set_material(::UnityEngine::Material* value);
 
-  /// @brief Method set_mesh, addr 0x6de9408, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_mesh, addr 0x6dd0680, size 0x8, virtual false, abstract: false, final false
   inline void set_mesh(::UnityEngine::Mesh* value);
 
-  /// @brief Method set_padding, addr 0x6de9348, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_padding, addr 0x6dd05c0, size 0x8, virtual false, abstract: false, final false
   inline void set_padding(float_t value);
 
-  /// @brief Method set_sharedMaterial, addr 0x6de9108, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method set_sharedMaterial, addr 0x6dd0380, size 0x30, virtual false, abstract: false, final false
   inline void set_sharedMaterial(::UnityEngine::Material* value);
 
-  /// @brief Method set_spriteAsset, addr 0x6de8dd4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_spriteAsset, addr 0x6dd004c, size 0x8, virtual false, abstract: false, final false
   inline void set_spriteAsset(::TMPro::TMP_SpriteAsset* value);
 
 protected:
@@ -367,7 +367,7 @@ public:
   TMP_SubMeshUI(TMP_SubMeshUI const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16245 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16243 };
 
   /// [SerializeField]
   /// @brief Field m_fontAsset, offset: 0xd8, size: 0x8, def value: None

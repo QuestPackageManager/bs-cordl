@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapObjectRecorder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BeatmapObjectRecorder)
@@ -128,48 +128,48 @@ public:
   __declspec(property(get = __cordl_internal_get__samples,
                       put = __cordl_internal_set__samples)) ::System::Collections::Generic::List_1<::GlobalNamespace::BeatmapObjectRecorder_ObjectCounts>* _samples;
 
-  /// @brief Method Begin, addr 0x5d41614, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Begin, addr 0x5d28ed4, size 0x4, virtual false, abstract: false, final false
   inline void Begin(::GlobalNamespace::BeatmapObjectManager* objectManager);
 
-  /// @brief Method CaptureFrame, addr 0x5d41860, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method CaptureFrame, addr 0x5d29120, size 0xdc, virtual false, abstract: false, final false
   inline void CaptureFrame();
 
-  /// @brief Method ChangeNoteTypeCount, addr 0x5d42120, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ChangeNoteTypeCount, addr 0x5d299e0, size 0x64, virtual false, abstract: false, final false
   static inline bool ChangeNoteTypeCount(::by_ref<::GlobalNamespace::BeatmapObjectRecorder_ObjectCounts> counts, ::GlobalNamespace::NoteData* data, int32_t delta);
 
-  /// @brief Method ChangeSliderTypeCount, addr 0x5d42200, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ChangeSliderTypeCount, addr 0x5d29ac0, size 0x3c, virtual false, abstract: false, final false
   static inline bool ChangeSliderTypeCount(::by_ref<::GlobalNamespace::BeatmapObjectRecorder_ObjectCounts> counts, ::GlobalNamespace::SliderData* data, int32_t delta);
 
-  /// @brief Method ClearCallbacks, addr 0x5d419d8, size 0x24c, virtual false, abstract: false, final false
+  /// @brief Method ClearCallbacks, addr 0x5d29298, size 0x24c, virtual false, abstract: false, final false
   inline void ClearCallbacks();
 
-  /// @brief Method Finish, addr 0x5d4193c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method Finish, addr 0x5d291fc, size 0x9c, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::BeatmapObjectRecorder_ObjectCounts> Finish();
 
-  /// @brief Method GenerateTableReport, addr 0x5d41c24, size 0x4c4, virtual false, abstract: false, final false
+  /// @brief Method GenerateTableReport, addr 0x5d294e4, size 0x4c4, virtual false, abstract: false, final false
   static inline ::StringW GenerateTableReport(::ArrayW<::GlobalNamespace::BeatmapObjectRecorder_ObjectCounts> samples);
 
   static inline ::GlobalNamespace::BeatmapObjectRecorder* New_ctor(int32_t initialFrameCapacity);
 
-  /// @brief Method OnDepawnObstacle, addr 0x5d42290, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method OnDepawnObstacle, addr 0x5d29b50, size 0x10, virtual false, abstract: false, final false
   inline void OnDepawnObstacle(::GlobalNamespace::ObstacleController* obstacle);
 
-  /// @brief Method OnDespawnNote, addr 0x5d42184, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method OnDespawnNote, addr 0x5d29a44, size 0x38, virtual false, abstract: false, final false
   inline void OnDespawnNote(::GlobalNamespace::NoteController* note);
 
-  /// @brief Method OnDespawnSlider, addr 0x5d4223c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method OnDespawnSlider, addr 0x5d29afc, size 0x44, virtual false, abstract: false, final false
   inline void OnDespawnSlider(::GlobalNamespace::SliderController* slider);
 
-  /// @brief Method OnSpawnNote, addr 0x5d420e8, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method OnSpawnNote, addr 0x5d299a8, size 0x38, virtual false, abstract: false, final false
   inline void OnSpawnNote(::GlobalNamespace::NoteController* note);
 
-  /// @brief Method OnSpawnObstacle, addr 0x5d42280, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method OnSpawnObstacle, addr 0x5d29b40, size 0x10, virtual false, abstract: false, final false
   inline void OnSpawnObstacle(::GlobalNamespace::ObstacleController* obstacle);
 
-  /// @brief Method OnSpawnSlider, addr 0x5d421bc, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method OnSpawnSlider, addr 0x5d29a7c, size 0x44, virtual false, abstract: false, final false
   inline void OnSpawnSlider(::GlobalNamespace::SliderController* slider);
 
-  /// @brief Method SetupCallbacks, addr 0x5d41618, size 0x248, virtual false, abstract: false, final false
+  /// @brief Method SetupCallbacks, addr 0x5d28ed8, size 0x248, virtual false, abstract: false, final false
   inline void SetupCallbacks(::GlobalNamespace::BeatmapObjectManager* objectManager);
 
   constexpr ::GlobalNamespace::BeatmapObjectRecorder_ObjectCounts const& __cordl_internal_get__objectCounts() const;
@@ -190,7 +190,7 @@ public:
 
   constexpr void __cordl_internal_set__samples(::System::Collections::Generic::List_1<::GlobalNamespace::BeatmapObjectRecorder_ObjectCounts>* value);
 
-  /// @brief Method .ctor, addr 0x5d41590, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d28e50, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(int32_t initialFrameCapacity);
 
 protected:

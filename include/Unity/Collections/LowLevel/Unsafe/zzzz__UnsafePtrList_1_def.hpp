@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/LowLevel/Unsafe/UnsafePtrList_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Collections/zzzz__AllocatorManager_def.hpp"
@@ -110,7 +110,7 @@ public:
   constexpr UnsafePtrList_1_ReadOnly(T* Ptr, int32_t Length) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16062 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16060 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -153,7 +153,7 @@ public:
   constexpr UnsafePtrList_1_ParallelReader(T* Ptr, int32_t Length) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16063 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16061 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -200,7 +200,7 @@ public:
   constexpr UnsafePtrList_1_ParallelWriter(T* Ptr, ::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<::System::IntPtr>* ListData) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16064 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16062 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -402,7 +402,7 @@ public:
   constexpr UnsafePtrList_1(T* Ptr, int32_t m_length, int32_t m_capacity, ::Unity::Collections::AllocatorManager_AllocatorHandle Allocator, int32_t padding) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16065 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16063 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

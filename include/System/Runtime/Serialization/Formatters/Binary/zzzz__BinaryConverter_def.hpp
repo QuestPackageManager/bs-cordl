@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/BinaryConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BinaryConverter)
 namespace System::Runtime::Serialization::Formatters::Binary {
@@ -51,26 +51,26 @@ namespace System::Runtime::Serialization::Formatters::Binary {
 class CORDL_TYPE BinaryConverter : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetBinaryTypeInfo, addr 0x5faaf8c, size 0x2f0, virtual false, abstract: false, final false
+  /// @brief Method GetBinaryTypeInfo, addr 0x5f921f8, size 0x2f0, virtual false, abstract: false, final false
   static inline ::System::Runtime::Serialization::Formatters::Binary::BinaryTypeEnum
   GetBinaryTypeInfo(::System::Type* type, ::System::Runtime::Serialization::Formatters::Binary::WriteObjectInfo* objectInfo, ::StringW typeName,
                     ::System::Runtime::Serialization::Formatters::Binary::ObjectWriter* objectWriter, ::by_ref<::System::Object*> typeInformation, ::by_ref<int32_t> assemId);
 
-  /// @brief Method GetParserBinaryTypeInfo, addr 0x5fab528, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method GetParserBinaryTypeInfo, addr 0x5f92794, size 0x1d8, virtual false, abstract: false, final false
   static inline ::System::Runtime::Serialization::Formatters::Binary::BinaryTypeEnum GetParserBinaryTypeInfo(::System::Type* type, ::by_ref<::System::Object*> typeInformation);
 
-  /// @brief Method ReadTypeInfo, addr 0x5fabab4, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method ReadTypeInfo, addr 0x5f92d20, size 0x1f4, virtual false, abstract: false, final false
   static inline ::System::Object* ReadTypeInfo(::System::Runtime::Serialization::Formatters::Binary::BinaryTypeEnum binaryTypeEnum,
                                                ::System::Runtime::Serialization::Formatters::Binary::__BinaryParser* input, ::by_ref<int32_t> assemId);
 
-  /// @brief Method TypeFromInfo, addr 0x5fabca8, size 0x350, virtual false, abstract: false, final false
+  /// @brief Method TypeFromInfo, addr 0x5f92f14, size 0x350, virtual false, abstract: false, final false
   static inline void TypeFromInfo(::System::Runtime::Serialization::Formatters::Binary::BinaryTypeEnum binaryTypeEnum, ::System::Object* typeInformation,
                                   ::System::Runtime::Serialization::Formatters::Binary::ObjectReader* objectReader,
                                   ::System::Runtime::Serialization::Formatters::Binary::BinaryAssemblyInfo* assemblyInfo,
                                   ::by_ref<::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE> primitiveTypeEnum, ::by_ref<::StringW> typeString,
                                   ::by_ref<::System::Type*> type, ::by_ref<bool> isVariant);
 
-  /// @brief Method WriteTypeInfo, addr 0x5fab824, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method WriteTypeInfo, addr 0x5f92a90, size 0x234, virtual false, abstract: false, final false
   static inline void WriteTypeInfo(::System::Runtime::Serialization::Formatters::Binary::BinaryTypeEnum binaryTypeEnum, ::System::Object* typeInformation, int32_t assemId,
                                    ::System::Runtime::Serialization::Formatters::Binary::__BinaryWriter* sout);
 

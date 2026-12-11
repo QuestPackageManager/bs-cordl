@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Signers/SM2Signer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SM2Signer)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -81,28 +81,28 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::ISigner"
   constexpr operator ::Org::BouncyCastle::Crypto::ISigner*() noexcept;
 
-  /// @brief Method AddFieldElement, addr 0x36e3e4c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method AddFieldElement, addr 0x36ce664, size 0xe0, virtual false, abstract: false, final false
   inline void AddFieldElement(::Org::BouncyCastle::Crypto::IDigest* digest, ::Org::BouncyCastle::Math::EC::ECFieldElement* v);
 
-  /// @brief Method AddUserID, addr 0x36e3cc0, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method AddUserID, addr 0x36ce4d8, size 0x18c, virtual false, abstract: false, final false
   inline void AddUserID(::Org::BouncyCastle::Crypto::IDigest* digest, ::ArrayW<uint8_t> userID);
 
-  /// @brief Method BlockUpdate, addr 0x36e31b0, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method BlockUpdate, addr 0x36cd9c8, size 0xd0, virtual true, abstract: false, final false
   inline void BlockUpdate(::ArrayW<uint8_t> buf, int32_t off, int32_t len);
 
-  /// @brief Method CalculateE, addr 0x36e3f2c, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method CalculateE, addr 0x36ce744, size 0x64, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* CalculateE(::Org::BouncyCastle::Math::BigInteger* n, ::ArrayW<uint8_t> message);
 
-  /// @brief Method CreateBasePointMultiplier, addr 0x36e3f90, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method CreateBasePointMultiplier, addr 0x36ce7a8, size 0x44, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::Multiplier::ECMultiplier* CreateBasePointMultiplier();
 
-  /// @brief Method GenerateSignature, addr 0x36e37b0, size 0x510, virtual true, abstract: false, final false
+  /// @brief Method GenerateSignature, addr 0x36cdfc8, size 0x510, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GenerateSignature();
 
-  /// @brief Method GetZ, addr 0x36e2f7c, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method GetZ, addr 0x36cd794, size 0x17c, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetZ(::ArrayW<uint8_t> userID);
 
-  /// @brief Method Init, addr 0x36e2920, size 0x65c, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x36cd138, size 0x65c, virtual true, abstract: false, final false
   inline void Init(bool forSigning, ::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Signers::SM2Signer* New_ctor();
@@ -113,16 +113,16 @@ public:
 
   static inline ::Org::BouncyCastle::Crypto::Signers::SM2Signer* New_ctor(::Org::BouncyCastle::Crypto::Signers::IDsaEncoding* encoding, ::Org::BouncyCastle::Crypto::IDigest* digest);
 
-  /// @brief Method Reset, addr 0x36e3678, size 0x138, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x36cde90, size 0x138, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Update, addr 0x36e30f8, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x36cd910, size 0xb8, virtual true, abstract: false, final false
   inline void Update(uint8_t b);
 
-  /// @brief Method VerifySignature, addr 0x36e340c, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method VerifySignature, addr 0x36cdc24, size 0x26c, virtual false, abstract: false, final false
   inline bool VerifySignature(::Org::BouncyCastle::Math::BigInteger* r, ::Org::BouncyCastle::Math::BigInteger* s);
 
-  /// @brief Method VerifySignature, addr 0x36e3280, size 0x18c, virtual true, abstract: false, final false
+  /// @brief Method VerifySignature, addr 0x36cda98, size 0x18c, virtual true, abstract: false, final false
   inline bool VerifySignature(::ArrayW<uint8_t> signature);
 
   constexpr ::Org::BouncyCastle::Crypto::IDigest* const& __cordl_internal_get_digest() const;
@@ -167,19 +167,19 @@ public:
 
   constexpr void __cordl_internal_set_z(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x36e26fc, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36ccf14, size 0x98, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x36e27f8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36cd010, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IDigest* digest);
 
-  /// @brief Method .ctor, addr 0x36e286c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36cd084, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Signers::IDsaEncoding* encoding);
 
-  /// @brief Method .ctor, addr 0x36e2794, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36ccfac, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Signers::IDsaEncoding* encoding, ::Org::BouncyCastle::Crypto::IDigest* digest);
 
-  /// @brief Method get_AlgorithmName, addr 0x36e28dc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x36cd0f4, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::ISigner"

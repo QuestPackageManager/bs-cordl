@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/UndoRedoBuffer_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -84,7 +84,7 @@ public:
   UndoRedoBuffer_1(UndoRedoBuffer_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22205 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22121 };
 
   /// @brief Field _data, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<T>* ____data;

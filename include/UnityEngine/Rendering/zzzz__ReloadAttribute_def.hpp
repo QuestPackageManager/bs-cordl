@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ReloadAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ReloadAttribute)
@@ -67,7 +67,7 @@ public:
   static ::UnityEngine::Rendering::ReloadAttribute_Package const Root;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8808 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8806 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -99,13 +99,13 @@ public:
 
   static inline ::UnityEngine::Rendering::ReloadAttribute* New_ctor(::ArrayW<::StringW> paths, ::UnityEngine::Rendering::ReloadAttribute_Package package);
 
-  /// @brief Method .ctor, addr 0x6bae41c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b95694, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, ::UnityEngine::Rendering::ReloadAttribute_Package package);
 
-  /// @brief Method .ctor, addr 0x6bae484, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b956fc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::StringW pathFormat, int32_t rangeMin, int32_t rangeMax, ::UnityEngine::Rendering::ReloadAttribute_Package package);
 
-  /// @brief Method .ctor, addr 0x6bae418, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b95690, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::StringW> paths, ::UnityEngine::Rendering::ReloadAttribute_Package package);
 
 protected:
@@ -123,7 +123,7 @@ public:
   ReloadAttribute(ReloadAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8809 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8807 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

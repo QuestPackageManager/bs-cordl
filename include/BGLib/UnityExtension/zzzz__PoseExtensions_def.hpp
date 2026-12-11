@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/PoseExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -25,19 +25,19 @@ class CORDL_TYPE PoseExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method InterpolateTo, addr 0x35d901c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method InterpolateTo, addr 0x35c3834, size 0x8c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Pose InterpolateTo(::UnityEngine::Pose a, ::UnityEngine::Pose b, float_t t);
 
   /// [Extension]
-  /// @brief Method Invert, addr 0x35d90a8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Invert, addr 0x35c38c0, size 0x74, virtual false, abstract: false, final false
   static inline ::UnityEngine::Pose Invert(::UnityEngine::Pose pose);
 
   /// [Extension]
-  /// @brief Method LerpTo, addr 0x35d911c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method LerpTo, addr 0x35c3934, size 0x8c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Pose LerpTo(::UnityEngine::Pose a, ::UnityEngine::Pose b, float_t t);
 
   /// [Extension]
-  /// @brief Method MirrorController, addr 0x35d91a8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method MirrorController, addr 0x35c39c0, size 0x34, virtual false, abstract: false, final false
   static inline ::UnityEngine::Pose MirrorController(::UnityEngine::Pose pose);
 
 protected:
@@ -55,7 +55,7 @@ public:
   PoseExtensions(PoseExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21434 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21432 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "StyledUITemplates/OverridableBool.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "StyledUITemplates/zzzz__OverridableData_1_def.hpp"
@@ -21,7 +21,7 @@ public:
   // Declarations
   static inline ::StyledUITemplates::OverridableBool* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6397ea8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x637f120, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -39,7 +39,7 @@ public:
   OverridableBool(OverridableBool const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24467 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24383 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

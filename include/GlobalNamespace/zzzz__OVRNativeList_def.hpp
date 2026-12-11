@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRNativeList.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
@@ -51,7 +51,7 @@ public:
     requires(::cordl_internals::value_type_constraint<T> && ::cordl_internals::default_constructor_constraint<T>)
   inline ::GlobalNamespace::OVRNativeList_1<T> AllocateEmpty(::Unity::Collections::Allocator allocator);
 
-  /// @brief Method .ctor, addr 0x635bf8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63431f8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Nullable_1<int32_t> count);
 
   // Ctor Parameters []
@@ -62,7 +62,7 @@ public:
   constexpr OVRNativeList_CapacityHelper(::System::Nullable_1<int32_t> _count) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8072 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8070 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -117,7 +117,7 @@ public:
   OVRNativeList(OVRNativeList const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8073 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8071 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

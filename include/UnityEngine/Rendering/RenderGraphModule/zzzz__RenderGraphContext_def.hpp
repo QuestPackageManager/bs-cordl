@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/RenderGraphContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -56,27 +56,27 @@ public:
   /// @brief Convert operator to "::UnityEngine::Rendering::RenderGraphModule::IDerivedRendergraphContext"
   constexpr operator ::UnityEngine::Rendering::RenderGraphModule::IDerivedRendergraphContext*();
 
-  /// @brief Method FromInternalContext, addr 0x6c40bb0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method FromInternalContext, addr 0x6c27e28, size 0x8, virtual true, abstract: false, final true
   inline void FromInternalContext(::UnityEngine::Rendering::RenderGraphModule::InternalRenderGraphContext* context);
 
   /// [IsReadOnly]
-  /// @brief Method GetTextureUVOrigin, addr 0x6c40bb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetTextureUVOrigin, addr 0x6c27e30, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureUVOrigin GetTextureUVOrigin(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureHandle const> textureHandle);
 
-  /// @brief Method UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin, addr 0x6c40c20, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin, addr 0x6c27e98, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureUVOrigin
   UnityEngine_Rendering_RenderGraphModule_IDerivedRendergraphContext_GetTextureUVOrigin(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureHandle const> textureHandle);
 
-  /// @brief Method get_cmd, addr 0x6c40bd8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_cmd, addr 0x6c27e50, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::CommandBuffer* get_cmd();
 
-  /// @brief Method get_defaultResources, addr 0x6c40c08, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_defaultResources, addr 0x6c27e80, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraphDefaultResources* get_defaultResources();
 
-  /// @brief Method get_renderContext, addr 0x6c40bc0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_renderContext, addr 0x6c27e38, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::ScriptableRenderContext get_renderContext();
 
-  /// @brief Method get_renderGraphPool, addr 0x6c40bf0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_renderGraphPool, addr 0x6c27e68, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraphObjectPool* get_renderGraphPool();
 
   /// @brief Convert to "::UnityEngine::Rendering::RenderGraphModule::IDerivedRendergraphContext"
@@ -90,7 +90,7 @@ public:
   constexpr RenderGraphContext(::UnityEngine::Rendering::RenderGraphModule::InternalRenderGraphContext* wrappedContext) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9333 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9331 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

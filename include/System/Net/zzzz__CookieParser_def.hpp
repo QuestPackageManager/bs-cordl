@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/CookieParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CookieParser)
 namespace System::Net {
 class CookieTokenizer;
@@ -29,10 +29,10 @@ public:
   /// @brief Field m_tokenizer, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_m_tokenizer, put = __cordl_internal_set_m_tokenizer)) ::System::Net::CookieTokenizer* m_tokenizer;
 
-  /// @brief Method CheckQuoted, addr 0x68815f0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method CheckQuoted, addr 0x6868868, size 0x64, virtual false, abstract: false, final false
   static inline ::StringW CheckQuoted(::StringW value);
 
-  /// @brief Method Get, addr 0x6881040, size 0x5b0, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x68682b8, size 0x5b0, virtual false, abstract: false, final false
   inline ::System::Net::Cookie* Get();
 
   static inline ::System::Net::CookieParser* New_ctor(::StringW cookieString);
@@ -43,7 +43,7 @@ public:
 
   constexpr void __cordl_internal_set_m_tokenizer(::System::Net::CookieTokenizer* value);
 
-  /// @brief Method .ctor, addr 0x6880fd0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6868248, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::StringW cookieString);
 
 protected:
@@ -61,7 +61,7 @@ public:
   CookieParser(CookieParser const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12489 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12487 };
 
   /// @brief Field m_tokenizer, offset: 0x10, size: 0x8, def value: None
   ::System::Net::CookieTokenizer* ___m_tokenizer;

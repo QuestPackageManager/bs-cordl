@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/Util/AsyncOpHandlesCacheKey.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -48,16 +48,16 @@ public:
   /// @brief Convert operator to "::UnityEngine::ResourceManagement::Util::IOperationCacheKey"
   constexpr operator ::UnityEngine::ResourceManagement::Util::IOperationCacheKey*() noexcept;
 
-  /// @brief Method Equals, addr 0x6d7d488, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6d64700, size 0x70, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6d7d4f8, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x6d64770, size 0x8c, virtual false, abstract: false, final false
   inline bool Equals(::UnityEngine::ResourceManagement::Util::AsyncOpHandlesCacheKey* other);
 
-  /// @brief Method Equals, addr 0x6d7d584, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6d647fc, size 0x70, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::ResourceManagement::Util::IOperationCacheKey* other);
 
-  /// @brief Method GetHashCode, addr 0x6d7d46c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6d646e4, size 0x1c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::UnityEngine::ResourceManagement::Util::AsyncOpHandlesCacheKey*
@@ -69,7 +69,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Handles(::System::Collections::Generic::HashSet_1<::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle>* value);
 
-  /// @brief Method .ctor, addr 0x6d744a0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d5b718, size 0xac, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::IList_1<::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle>* handles);
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::ResourceManagement::Util::IOperationCacheKey*>"
@@ -93,7 +93,7 @@ public:
   AsyncOpHandlesCacheKey(AsyncOpHandlesCacheKey const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19202 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19200 };
 
   /// @brief Field m_Handles, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::HashSet_1<::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle>* ___m_Handles;

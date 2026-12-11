@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/VectorHash.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -30,16 +30,16 @@ namespace UnityEngine::ProBuilder {
 class CORDL_TYPE VectorHash : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetHashCode, addr 0x6b4df74, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6b351ec, size 0x7c, virtual false, abstract: false, final false
   static inline int32_t GetHashCode(::UnityEngine::Vector2 v);
 
-  /// @brief Method GetHashCode, addr 0x6b395f0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6b20868, size 0xac, virtual false, abstract: false, final false
   static inline int32_t GetHashCode(::UnityEngine::Vector3 v);
 
-  /// @brief Method GetHashCode, addr 0x6b4dff0, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6b35268, size 0xe0, virtual false, abstract: false, final false
   static inline int32_t GetHashCode(::UnityEngine::Vector4 v);
 
-  /// @brief Method HashFloat, addr 0x6b4df34, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method HashFloat, addr 0x6b351ac, size 0x40, virtual false, abstract: false, final false
   static inline int32_t HashFloat(float_t f);
 
 protected:
@@ -60,7 +60,7 @@ public:
   static constexpr float_t FltCompareResolution{ static_cast<float_t>(1000.0f) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17391 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17389 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

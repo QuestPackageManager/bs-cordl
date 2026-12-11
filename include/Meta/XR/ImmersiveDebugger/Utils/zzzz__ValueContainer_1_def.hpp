@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Utils/ValueContainer_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/Utils/zzzz__ValueStruct_1_def.hpp"
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ValueContainer_1)
 // Forward declare root types
 namespace Meta::XR::ImmersiveDebugger::Utils {
@@ -68,7 +68,7 @@ public:
   ValueContainer_1(ValueContainer_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18933 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18931 };
 
   /// @brief Field Values, offset: 0x18, size: 0x8, def value: None
   ::ArrayW<::Meta::XR::ImmersiveDebugger::Utils::ValueStruct_1<T>> ___Values;

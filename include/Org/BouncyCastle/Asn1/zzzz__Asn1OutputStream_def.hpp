@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Asn1OutputStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__DerOutputStream_def.hpp"
@@ -28,10 +28,10 @@ public:
   static inline ::Org::BouncyCastle::Asn1::Asn1OutputStream* New_ctor(::System::IO::Stream* os);
 
   /// [Obsolete("Use version taking an Asn1Encodable arg instead")]
-  /// @brief Method WriteObject, addr 0x393570c, size 0x16c, virtual true, abstract: false, final false
+  /// @brief Method WriteObject, addr 0x391ff24, size 0x16c, virtual true, abstract: false, final false
   inline void WriteObject(::System::Object* obj);
 
-  /// @brief Method .ctor, addr 0x3935708, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x391ff20, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* os);
 
 protected:

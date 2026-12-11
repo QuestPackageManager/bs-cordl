@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/PropertyNameUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PropertyNameUtils)
 namespace UnityEngine::Bindings {
 struct ManagedSpanWrapper;
@@ -28,10 +28,10 @@ class CORDL_TYPE PropertyNameUtils : public ::System::Object {
 public:
   // Declarations
   /// [FreeFunction("PropertyNameFromStringICall", IsThreadSafe = true)]
-  /// @brief Method PropertyNameFromString, addr 0x6f70034, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method PropertyNameFromString, addr 0x6f572ac, size 0x134, virtual false, abstract: false, final false
   static inline ::UnityEngine::PropertyName PropertyNameFromString(::StringW name);
 
-  /// @brief Method PropertyNameFromString_Injected, addr 0x6f70168, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method PropertyNameFromString_Injected, addr 0x6f573e0, size 0x44, virtual false, abstract: false, final false
   static inline void PropertyNameFromString_Injected(::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> name, ::by_ref<::UnityEngine::PropertyName> ret);
 
 protected:
@@ -49,7 +49,7 @@ public:
   PropertyNameUtils(PropertyNameUtils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9880 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9878 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

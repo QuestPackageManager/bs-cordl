@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/StreamingContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/zzzz__StreamingContextStates_def.hpp"
@@ -33,22 +33,22 @@ public:
 
   __declspec(property(get = get_State)) ::System::Runtime::Serialization::StreamingContextStates State;
 
-  /// @brief Method Equals, addr 0x5faaeec, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5f92158, size 0x90, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x5faaf7c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5f921e8, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method .ctor, addr 0x5faaecc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f92138, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::StreamingContextStates state);
 
-  /// @brief Method .ctor, addr 0x5faaed8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f92144, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::StreamingContextStates state, ::System::Object* additional);
 
-  /// @brief Method get_Context, addr 0x5faaee4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Context, addr 0x5f92150, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Context();
 
-  /// @brief Method get_State, addr 0x5faaf84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_State, addr 0x5f921f0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::StreamingContextStates get_State();
 
   // Ctor Parameters []

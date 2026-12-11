@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerVerticalPlayerMovementManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -90,18 +90,18 @@ public:
   /// @brief Field _scoreProvider, offset 0x40, size 0x8
   __declspec(property(get = __cordl_internal_get__scoreProvider, put = __cordl_internal_set__scoreProvider)) ::UnityW<::GlobalNamespace::MultiplayerScoreProvider> _scoreProvider;
 
-  /// @brief Method HandleStateChanged, addr 0x5e40948, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method HandleStateChanged, addr 0x5e27ab8, size 0x10, virtual false, abstract: false, final false
   inline void HandleStateChanged(::GlobalNamespace::MultiplayerController_State state);
 
   static inline ::GlobalNamespace::MultiplayerVerticalPlayerMovementManager* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e40958, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e27ac8, size 0x114, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5e40898, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e27a08, size 0xb0, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5e40a6c, size 0x8a0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e27bdc, size 0x8a0, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr float_t const& __cordl_internal_get__accelerationMetersPerSecondSquared() const;
@@ -182,7 +182,7 @@ public:
 
   constexpr void __cordl_internal_set__scoreProvider(::UnityW<::GlobalNamespace::MultiplayerScoreProvider> value);
 
-  /// @brief Method .ctor, addr 0x5e4130c, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2847c, size 0xfc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/LogHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LogHelper)
 namespace UnityEngine {
 class Object;
@@ -23,10 +23,10 @@ namespace BGLib::UnityExtension {
 class CORDL_TYPE LogHelper : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method LogBuildOnly, addr 0x35d8f54, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method LogBuildOnly, addr 0x35c376c, size 0x5c, virtual false, abstract: false, final false
   static inline void LogBuildOnly(::StringW message);
 
-  /// @brief Method LogBuildOnly, addr 0x35d8fb0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method LogBuildOnly, addr 0x35c37c8, size 0x6c, virtual false, abstract: false, final false
   static inline void LogBuildOnly(::StringW message, ::UnityEngine::Object* context);
 
 protected:
@@ -44,7 +44,7 @@ public:
   LogHelper(LogHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21433 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21431 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

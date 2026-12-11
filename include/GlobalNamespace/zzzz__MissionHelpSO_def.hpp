@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MissionHelpSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MissionHelpSO)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -33,10 +33,10 @@ public:
 
   constexpr void __cordl_internal_set__missionHelpId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3a0e1a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f89b8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_missionHelpId, addr 0x3a0e198, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_missionHelpId, addr 0x39f89b0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_missionHelpId();
 
 protected:
@@ -54,7 +54,7 @@ public:
   MissionHelpSO(MissionHelpSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14746 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14744 };
 
   /// [SerializeField]
   /// @brief Field _missionHelpId, offset: 0x18, size: 0x8, def value: None

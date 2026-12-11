@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGNet/Core/GameLift/GetMultiplayerInstanceResponse.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__MultiplayerPlacementErrorCode_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(GetMultiplayerInstanceResponse)
@@ -30,7 +30,7 @@ struct CORDL_TYPE GetMultiplayerInstanceResponse {
 public:
   // Declarations
   /// [JsonConstructor]
-  /// @brief Method .ctor, addr 0x356e7fc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3559014, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::MultiplayerPlacementErrorCode errorCode, ::BGNet::Core::GameLift::PlayerSessionInfo* playerSessionInfo, int32_t pollIntervalMs, ::StringW ticketId,
                     ::StringW ticketStatus, ::StringW placementId, ::StringW placementStatus);
 
@@ -47,7 +47,7 @@ public:
                                            ::StringW ticketId, ::StringW ticketStatus, ::StringW placementId, ::StringW placementStatus) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19593 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19591 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };

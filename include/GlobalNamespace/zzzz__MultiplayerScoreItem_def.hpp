@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerScoreItem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(MultiplayerScoreItem)
 namespace GlobalNamespace {
@@ -57,32 +57,32 @@ public:
   /// @brief Field _tweeningManager, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__tweeningManager, put = __cordl_internal_set__tweeningManager)) ::UnityW<::Tweening::TimeTweeningManager> _tweeningManager;
 
-  /// @brief Method AnimateColors, addr 0x5e3d904, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method AnimateColors, addr 0x5e24a74, size 0x114, virtual false, abstract: false, final false
   inline void AnimateColors(::UnityEngine::Color nameColor, ::UnityEngine::Color scoreColor, float_t duration, ::GlobalNamespace::EaseType easeType);
 
-  /// @brief Method Awake, addr 0x5e3d64c, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e247bc, size 0x1b4, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::MultiplayerScoreItem* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e3d800, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e24970, size 0x8c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method SetName, addr 0x5e3da18, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetName, addr 0x5e24b88, size 0x20, virtual false, abstract: false, final false
   inline void SetName(::StringW text);
 
-  /// @brief Method SetPositionAndRotation, addr 0x5e3d88c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SetPositionAndRotation, addr 0x5e249fc, size 0x78, virtual false, abstract: false, final false
   inline void SetPositionAndRotation(::UnityEngine::Vector3 position, ::UnityEngine::Quaternion rotation);
 
-  /// @brief Method SetScore, addr 0x5e3da38, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetScore, addr 0x5e24ba8, size 0x20, virtual false, abstract: false, final false
   inline void SetScore(::StringW text);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__5_0, addr 0x5e3da5c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__5_0, addr 0x5e24bcc, size 0x20, virtual false, abstract: false, final false
   inline void _Awake_b__5_0(::UnityEngine::Color val);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__5_1, addr 0x5e3da7c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__5_1, addr 0x5e24bec, size 0x20, virtual false, abstract: false, final false
   inline void _Awake_b__5_1(::UnityEngine::Color val);
 
   constexpr ::Tweening::Tween_1<::UnityEngine::Color>* const& __cordl_internal_get__nameColorTween() const;
@@ -115,7 +115,7 @@ public:
 
   constexpr void __cordl_internal_set__tweeningManager(::UnityW<::Tweening::TimeTweeningManager> value);
 
-  /// @brief Method .ctor, addr 0x5e3da58, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e24bc8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

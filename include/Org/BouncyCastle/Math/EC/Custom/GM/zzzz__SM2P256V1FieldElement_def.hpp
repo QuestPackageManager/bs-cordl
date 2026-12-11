@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/Custom/GM/SM2P256V1FieldElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Math/EC/zzzz__AbstractFpFieldElement_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SM2P256V1FieldElement)
 namespace Org::BouncyCastle::Math::EC {
@@ -45,34 +45,34 @@ public:
   /// @brief Field x, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_x, put = __cordl_internal_set_x)) ::ArrayW<uint32_t> x;
 
-  /// @brief Method Add, addr 0x375dc28, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method Add, addr 0x3748440, size 0xe4, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECFieldElement* Add(::Org::BouncyCastle::Math::EC::ECFieldElement* b);
 
-  /// @brief Method AddOne, addr 0x375dd0c, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method AddOne, addr 0x3748524, size 0x98, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECFieldElement* AddOne();
 
-  /// @brief Method Divide, addr 0x375df6c, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method Divide, addr 0x3748784, size 0xec, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECFieldElement* Divide(::Org::BouncyCastle::Math::EC::ECFieldElement* b);
 
-  /// @brief Method Equals, addr 0x375e4ac, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x3748cc4, size 0x98, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x375e5dc, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x3748df4, size 0x2c, virtual true, abstract: false, final false
   inline bool Equals(::Org::BouncyCastle::Math::EC::Custom::GM::SM2P256V1FieldElement* other);
 
-  /// @brief Method Equals, addr 0x375e544, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x3748d5c, size 0x98, virtual true, abstract: false, final false
   inline bool Equals(::Org::BouncyCastle::Math::EC::ECFieldElement* other);
 
-  /// @brief Method GetHashCode, addr 0x375e608, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x3748e20, size 0xec, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method Invert, addr 0x375e188, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method Invert, addr 0x37489a0, size 0x98, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECFieldElement* Invert();
 
-  /// @brief Method Multiply, addr 0x375de88, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method Multiply, addr 0x37486a0, size 0xe4, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECFieldElement* Multiply(::Org::BouncyCastle::Math::EC::ECFieldElement* b);
 
-  /// @brief Method Negate, addr 0x375e058, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method Negate, addr 0x3748870, size 0x98, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECFieldElement* Negate();
 
   static inline ::Org::BouncyCastle::Math::EC::Custom::GM::SM2P256V1FieldElement* New_ctor();
@@ -81,19 +81,19 @@ public:
 
   static inline ::Org::BouncyCastle::Math::EC::Custom::GM::SM2P256V1FieldElement* New_ctor(::Org::BouncyCastle::Math::BigInteger* x);
 
-  /// @brief Method Sqrt, addr 0x375e220, size 0x28c, virtual true, abstract: false, final false
+  /// @brief Method Sqrt, addr 0x3748a38, size 0x28c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECFieldElement* Sqrt();
 
-  /// @brief Method Square, addr 0x375e0f0, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method Square, addr 0x3748908, size 0x98, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECFieldElement* Square();
 
-  /// @brief Method Subtract, addr 0x375dda4, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method Subtract, addr 0x37485bc, size 0xe4, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECFieldElement* Subtract(::Org::BouncyCastle::Math::EC::ECFieldElement* b);
 
-  /// @brief Method TestBitZero, addr 0x375db4c, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method TestBitZero, addr 0x3748364, size 0x24, virtual true, abstract: false, final false
   inline bool TestBitZero();
 
-  /// @brief Method ToBigInteger, addr 0x375db70, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method ToBigInteger, addr 0x3748388, size 0xc, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* ToBigInteger();
 
   constexpr ::ArrayW<uint32_t> const& __cordl_internal_get_x() const;
@@ -102,27 +102,27 @@ public:
 
   constexpr void __cordl_internal_set_x(::ArrayW<uint32_t> value);
 
-  /// @brief Method .ctor, addr 0x375db18, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3748330, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x375c28c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3746aa4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint32_t> x);
 
-  /// @brief Method .ctor, addr 0x375bcb0, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37464c8, size 0x118, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Math::BigInteger* x);
 
   static inline ::Org::BouncyCastle::Math::BigInteger* getStaticF_Q();
 
-  /// @brief Method get_FieldName, addr 0x375db7c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_FieldName, addr 0x3748394, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_FieldName();
 
-  /// @brief Method get_FieldSize, addr 0x375dbc0, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method get_FieldSize, addr 0x37483d8, size 0x68, virtual true, abstract: false, final false
   inline int32_t get_FieldSize();
 
-  /// @brief Method get_IsOne, addr 0x375db40, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method get_IsOne, addr 0x3748358, size 0xc, virtual true, abstract: false, final false
   inline bool get_IsOne();
 
-  /// @brief Method get_IsZero, addr 0x375db34, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method get_IsZero, addr 0x374834c, size 0xc, virtual true, abstract: false, final false
   inline bool get_IsZero();
 
   static inline void setStaticF_Q(::Org::BouncyCastle::Math::BigInteger* value);

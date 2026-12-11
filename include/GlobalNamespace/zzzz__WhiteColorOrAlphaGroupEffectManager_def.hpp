@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/WhiteColorOrAlphaGroupEffectManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LightGroup_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(WhiteColorOrAlphaGroupEffectManager)
 namespace GlobalNamespace {
 class WhiteColorOrAlphaGroupEffect;
@@ -46,10 +46,10 @@ public:
 
   static inline ::GlobalNamespace::WhiteColorOrAlphaGroupEffectManager* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5df26d4, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5dd9844, size 0x104, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5df2464, size 0x270, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5dd95d4, size 0x270, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityEngine::Color const& __cordl_internal_get__color() const;
@@ -76,7 +76,7 @@ public:
 
   constexpr void __cordl_internal_set__whiteColorOrAlphaEffects(::System::Collections::Generic::List_1<::GlobalNamespace::WhiteColorOrAlphaGroupEffect*>* value);
 
-  /// @brief Method .ctor, addr 0x5df27d8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd9948, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

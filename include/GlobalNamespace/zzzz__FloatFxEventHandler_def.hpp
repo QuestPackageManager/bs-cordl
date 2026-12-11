@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FloatFxEventHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -60,7 +60,7 @@ public:
 
   constexpr void __cordl_internal_set_tweeningManager(::UnityW<::Tweening::SongTimeTweeningManager> value);
 
-  /// @brief Method .ctor, addr 0x5de9840, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd09b0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Tweening::SongTimeTweeningManager* tweeningManager, ::System::Action_1<float_t>* setValue);
 
 protected:
@@ -114,10 +114,10 @@ public:
   /// @brief Field _tweeningManager, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__tweeningManager, put = __cordl_internal_set__tweeningManager)) ::UnityW<::Tweening::SongTimeTweeningManager> _tweeningManager;
 
-  /// @brief Method Cleanup, addr 0x5de7814, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Cleanup, addr 0x5dce984, size 0x8c, virtual false, abstract: false, final false
   inline void Cleanup();
 
-  /// @brief Method HandleFloatFxEvent, addr 0x5dea520, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method HandleFloatFxEvent, addr 0x5dd1690, size 0xb8, virtual false, abstract: false, final false
   inline void HandleFloatFxEvent(::GlobalNamespace::FloatFxBeatmapEventData* currentEventData);
 
   static inline ::GlobalNamespace::FloatFxEventHandler* New_ctor(::GlobalNamespace::FloatFxEventHandler_InitData* initData);
@@ -140,7 +140,7 @@ public:
 
   constexpr void __cordl_internal_set__tweeningManager(::UnityW<::Tweening::SongTimeTweeningManager> value);
 
-  /// @brief Method .ctor, addr 0x5de9848, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd09b8, size 0xdc, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::FloatFxEventHandler_InitData* initData);
 
 protected:

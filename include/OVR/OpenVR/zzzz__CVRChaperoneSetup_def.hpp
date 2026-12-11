@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "OVR/OpenVR/CVRChaperoneSetup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OVR/OpenVR/zzzz__IVRChaperoneSetup_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(CVRChaperoneSetup)
@@ -42,66 +42,66 @@ public:
   /// @brief Field FnTable, offset 0x10, size 0xa0
   __declspec(property(get = __cordl_internal_get_FnTable, put = __cordl_internal_set_FnTable)) ::OVR::OpenVR::IVRChaperoneSetup FnTable;
 
-  /// @brief Method CommitWorkingCopy, addr 0x629b584, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method CommitWorkingCopy, addr 0x62827f0, size 0x20, virtual false, abstract: false, final false
   inline bool CommitWorkingCopy(::OVR::OpenVR::EChaperoneConfigFile configFile);
 
-  /// @brief Method ExportLiveToBuffer, addr 0x629ba20, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ExportLiveToBuffer, addr 0x6282c8c, size 0x24, virtual false, abstract: false, final false
   inline bool ExportLiveToBuffer(::System::Text::StringBuilder* pBuffer, ::by_ref<uint32_t> pnBufferLength);
 
-  /// @brief Method GetLiveCollisionBoundsInfo, addr 0x629b6b8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method GetLiveCollisionBoundsInfo, addr 0x6282924, size 0xac, virtual false, abstract: false, final false
   inline bool GetLiveCollisionBoundsInfo(::by_ref<::ArrayW<::OVR::OpenVR::HmdQuad_t>> pQuadsBuffer);
 
-  /// @brief Method GetLiveCollisionBoundsTagsInfo, addr 0x629b89c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method GetLiveCollisionBoundsTagsInfo, addr 0x6282b08, size 0xac, virtual false, abstract: false, final false
   inline bool GetLiveCollisionBoundsTagsInfo(::by_ref<::ArrayW<uint8_t>> pTagsBuffer);
 
-  /// @brief Method GetLivePhysicalBoundsInfo, addr 0x629b974, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method GetLivePhysicalBoundsInfo, addr 0x6282be0, size 0xac, virtual false, abstract: false, final false
   inline bool GetLivePhysicalBoundsInfo(::by_ref<::ArrayW<::OVR::OpenVR::HmdQuad_t>> pQuadsBuffer);
 
-  /// @brief Method GetLiveSeatedZeroPoseToRawTrackingPose, addr 0x629b850, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetLiveSeatedZeroPoseToRawTrackingPose, addr 0x6282abc, size 0x20, virtual false, abstract: false, final false
   inline bool GetLiveSeatedZeroPoseToRawTrackingPose(::by_ref<::OVR::OpenVR::HmdMatrix34_t> pmatSeatedZeroPoseToRawTrackingPose);
 
-  /// @brief Method GetWorkingCollisionBoundsInfo, addr 0x629b60c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method GetWorkingCollisionBoundsInfo, addr 0x6282878, size 0xac, virtual false, abstract: false, final false
   inline bool GetWorkingCollisionBoundsInfo(::by_ref<::ArrayW<::OVR::OpenVR::HmdQuad_t>> pQuadsBuffer);
 
-  /// @brief Method GetWorkingPlayAreaRect, addr 0x629b5ec, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetWorkingPlayAreaRect, addr 0x6282858, size 0x20, virtual false, abstract: false, final false
   inline bool GetWorkingPlayAreaRect(::by_ref<::OVR::OpenVR::HmdQuad_t> rect);
 
-  /// @brief Method GetWorkingPlayAreaSize, addr 0x629b5c4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetWorkingPlayAreaSize, addr 0x6282830, size 0x28, virtual false, abstract: false, final false
   inline bool GetWorkingPlayAreaSize(::by_ref<float_t> pSizeX, ::by_ref<float_t> pSizeZ);
 
-  /// @brief Method GetWorkingSeatedZeroPoseToRawTrackingPose, addr 0x629b764, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetWorkingSeatedZeroPoseToRawTrackingPose, addr 0x62829d0, size 0x20, virtual false, abstract: false, final false
   inline bool GetWorkingSeatedZeroPoseToRawTrackingPose(::by_ref<::OVR::OpenVR::HmdMatrix34_t> pmatSeatedZeroPoseToRawTrackingPose);
 
-  /// @brief Method GetWorkingStandingZeroPoseToRawTrackingPose, addr 0x629b784, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetWorkingStandingZeroPoseToRawTrackingPose, addr 0x62829f0, size 0x20, virtual false, abstract: false, final false
   inline bool GetWorkingStandingZeroPoseToRawTrackingPose(::by_ref<::OVR::OpenVR::HmdMatrix34_t> pmatStandingZeroPoseToRawTrackingPose);
 
-  /// @brief Method ImportFromBufferToWorking, addr 0x629ba44, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ImportFromBufferToWorking, addr 0x6282cb0, size 0x20, virtual false, abstract: false, final false
   inline bool ImportFromBufferToWorking(::StringW pBuffer, uint32_t nImportFlags);
 
   static inline ::OVR::OpenVR::CVRChaperoneSetup* New_ctor(::System::IntPtr pInterface);
 
-  /// @brief Method ReloadFromDisk, addr 0x629b830, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ReloadFromDisk, addr 0x6282a9c, size 0x20, virtual false, abstract: false, final false
   inline void ReloadFromDisk(::OVR::OpenVR::EChaperoneConfigFile configFile);
 
-  /// @brief Method RevertWorkingCopy, addr 0x629b5a4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method RevertWorkingCopy, addr 0x6282810, size 0x20, virtual false, abstract: false, final false
   inline void RevertWorkingCopy();
 
-  /// @brief Method SetWorkingCollisionBoundsInfo, addr 0x629b7c4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method SetWorkingCollisionBoundsInfo, addr 0x6282a30, size 0x2c, virtual false, abstract: false, final false
   inline void SetWorkingCollisionBoundsInfo(::ArrayW<::OVR::OpenVR::HmdQuad_t> pQuadsBuffer);
 
-  /// @brief Method SetWorkingCollisionBoundsTagsInfo, addr 0x629b870, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method SetWorkingCollisionBoundsTagsInfo, addr 0x6282adc, size 0x2c, virtual false, abstract: false, final false
   inline void SetWorkingCollisionBoundsTagsInfo(::ArrayW<uint8_t> pTagsBuffer);
 
-  /// @brief Method SetWorkingPhysicalBoundsInfo, addr 0x629b948, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method SetWorkingPhysicalBoundsInfo, addr 0x6282bb4, size 0x2c, virtual false, abstract: false, final false
   inline bool SetWorkingPhysicalBoundsInfo(::ArrayW<::OVR::OpenVR::HmdQuad_t> pQuadsBuffer);
 
-  /// @brief Method SetWorkingPlayAreaSize, addr 0x629b7a4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetWorkingPlayAreaSize, addr 0x6282a10, size 0x20, virtual false, abstract: false, final false
   inline void SetWorkingPlayAreaSize(float_t sizeX, float_t sizeZ);
 
-  /// @brief Method SetWorkingSeatedZeroPoseToRawTrackingPose, addr 0x629b7f0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetWorkingSeatedZeroPoseToRawTrackingPose, addr 0x6282a5c, size 0x20, virtual false, abstract: false, final false
   inline void SetWorkingSeatedZeroPoseToRawTrackingPose(::by_ref<::OVR::OpenVR::HmdMatrix34_t> pMatSeatedZeroPoseToRawTrackingPose);
 
-  /// @brief Method SetWorkingStandingZeroPoseToRawTrackingPose, addr 0x629b810, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetWorkingStandingZeroPoseToRawTrackingPose, addr 0x6282a7c, size 0x20, virtual false, abstract: false, final false
   inline void SetWorkingStandingZeroPoseToRawTrackingPose(::by_ref<::OVR::OpenVR::HmdMatrix34_t> pMatStandingZeroPoseToRawTrackingPose);
 
   constexpr ::OVR::OpenVR::IVRChaperoneSetup const& __cordl_internal_get_FnTable() const;
@@ -110,7 +110,7 @@ public:
 
   constexpr void __cordl_internal_set_FnTable(::OVR::OpenVR::IVRChaperoneSetup value);
 
-  /// @brief Method .ctor, addr 0x629b484, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62826f0, size 0x100, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr pInterface);
 
 protected:
@@ -128,7 +128,7 @@ public:
   CVRChaperoneSetup(CVRChaperoneSetup const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8507 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8505 };
 
   /// @brief Field FnTable, offset: 0x10, size: 0xa0, def value: None
   ::OVR::OpenVR::IVRChaperoneSetup ___FnTable;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AutomaticSFXVolumeParamsSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
@@ -110,31 +110,31 @@ public:
 
   constexpr void __cordl_internal_set__volumeSmooth(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d055a4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ced1c4, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_attackTime, addr 0x5d0557c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_attackTime, addr 0x5ced19c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_attackTime();
 
-  /// @brief Method get_impact, addr 0x5d05574, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_impact, addr 0x5ced194, size 0x8, virtual false, abstract: false, final false
   inline float_t get_impact();
 
-  /// @brief Method get_maxVolume, addr 0x5d05594, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_maxVolume, addr 0x5ced1b4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_maxVolume();
 
-  /// @brief Method get_minVolume, addr 0x5d0558c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_minVolume, addr 0x5ced1ac, size 0x8, virtual false, abstract: false, final false
   inline float_t get_minVolume();
 
-  /// @brief Method get_musicVolumeMultiplier, addr 0x5d05564, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_musicVolumeMultiplier, addr 0x5ced184, size 0x8, virtual false, abstract: false, final false
   inline float_t get_musicVolumeMultiplier();
 
-  /// @brief Method get_releaseTime, addr 0x5d05584, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_releaseTime, addr 0x5ced1a4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_releaseTime();
 
-  /// @brief Method get_threshold, addr 0x5d0556c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_threshold, addr 0x5ced18c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_threshold();
 
-  /// @brief Method get_volumeSmooth, addr 0x5d0559c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_volumeSmooth, addr 0x5ced1bc, size 0x8, virtual false, abstract: false, final false
   inline float_t get_volumeSmooth();
 
 protected:

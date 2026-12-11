@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Editor/SampleFrequencyCalculator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -28,34 +28,34 @@ public:
 
   __declspec(property(get = get_targetFrequency, put = set_targetFrequency)) float_t targetFrequency;
 
-  /// @brief Method ProcessSample, addr 0x6a16ed8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ProcessSample, addr 0x69fe150, size 0x14, virtual false, abstract: false, final false
   inline void ProcessSample(::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr);
 
-  /// @brief Method Update, addr 0x6a16efc, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x69fe174, size 0x74, virtual false, abstract: false, final false
   inline bool Update();
 
-  /// @brief Method Update, addr 0x6a16f70, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x69fe1e8, size 0x3c, virtual false, abstract: false, final false
   inline bool Update(double_t realtimeSinceStartup);
 
-  /// @brief Method .ctor, addr 0x6a16ea4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69fe11c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(float_t targetFrequency, double_t realtimeSinceStartup);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_frequency, addr 0x6a16ec8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_frequency, addr 0x69fe140, size 0x8, virtual false, abstract: false, final false
   inline float_t get_frequency();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_targetFrequency, addr 0x6a16eb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_targetFrequency, addr 0x69fe130, size 0x8, virtual false, abstract: false, final false
   inline float_t get_targetFrequency();
 
   /// [CompilerGenerated]
-  /// @brief Method set_frequency, addr 0x6a16ed0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_frequency, addr 0x69fe148, size 0x8, virtual false, abstract: false, final false
   inline void set_frequency(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_targetFrequency, addr 0x6a16ec0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_targetFrequency, addr 0x69fe138, size 0x8, virtual false, abstract: false, final false
   inline void set_targetFrequency(float_t value);
 
   // Ctor Parameters []
@@ -68,7 +68,7 @@ public:
   constexpr SampleFrequencyCalculator(double_t m_LastUpdateTime, int32_t m_SampleCount, float_t _targetFrequency_k__BackingField, float_t _frequency_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10925 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10923 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

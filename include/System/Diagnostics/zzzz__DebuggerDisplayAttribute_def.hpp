@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/DebuggerDisplayAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DebuggerDisplayAttribute)
 // Forward declare root types
 namespace System::Diagnostics {
@@ -55,13 +55,13 @@ public:
 
   constexpr void __cordl_internal_set_value(::StringW value);
 
-  /// @brief Method .ctor, addr 0x60359f0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x601cc5c, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::StringW value);
 
-  /// @brief Method set_Name, addr 0x6035a54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x601ccc0, size 0x8, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
-  /// @brief Method set_Type, addr 0x6035a5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Type, addr 0x601ccc8, size 0x8, virtual false, abstract: false, final false
   inline void set_Type(::StringW value);
 
 protected:

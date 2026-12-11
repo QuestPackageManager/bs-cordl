@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ParticleSystemContinuousEventEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BasicBeatmapEventType_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__ParticleSystem_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ParticleSystemContinuousEventEffect)
 namespace GlobalNamespace {
 class BasicBeatmapEventData;
@@ -46,18 +46,18 @@ public:
   /// @brief Field _particleSystems, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__particleSystems, put = __cordl_internal_set__particleSystems)) ::ArrayW<::UnityW<::UnityEngine::ParticleSystem>> _particleSystems;
 
-  /// @brief Method HandleBeatmapEvent, addr 0x5df704c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleBeatmapEvent, addr 0x5dde1bc, size 0x1c, virtual false, abstract: false, final false
   inline void HandleBeatmapEvent(::GlobalNamespace::BasicBeatmapEventData* basicBeatmapEventData);
 
   static inline ::GlobalNamespace::ParticleSystemContinuousEventEffect* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5df7030, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5dde1a0, size 0x1c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5df6f08, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5dde078, size 0x128, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method ToggleEmitting, addr 0x5df7068, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method ToggleEmitting, addr 0x5dde1d8, size 0xa0, virtual false, abstract: false, final false
   inline void ToggleEmitting(bool shouldPlay);
 
   constexpr ::GlobalNamespace::BeatmapCallbacksController* const& __cordl_internal_get__beatmapCallbacksController() const;
@@ -84,7 +84,7 @@ public:
 
   constexpr void __cordl_internal_set__particleSystems(::ArrayW<::UnityW<::UnityEngine::ParticleSystem>> value);
 
-  /// @brief Method .ctor, addr 0x5df7108, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dde278, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

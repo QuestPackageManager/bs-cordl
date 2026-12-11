@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleSelectorPart.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__StyleSelectorType_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(StyleSelectorPart)
 namespace System {
@@ -32,30 +32,30 @@ public:
 
   __declspec(property(get = get_value, put = set_value)) ::StringW value;
 
-  /// @brief Method CreateClass, addr 0x7153bf0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method CreateClass, addr 0x713ae74, size 0x18, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::StyleSelectorPart CreateClass(::StringW className);
 
-  /// @brief Method CreateId, addr 0x7153c08, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method CreateId, addr 0x713ae8c, size 0x18, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::StyleSelectorPart CreateId(::StringW Id);
 
-  /// @brief Method CreatePredicate, addr 0x7153c20, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method CreatePredicate, addr 0x713aea4, size 0x18, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::StyleSelectorPart CreatePredicate(::System::Object* predicate);
 
-  /// @brief Method ToString, addr 0x7153b2c, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x713adb0, size 0xb4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method get_type, addr 0x7151668, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x71388ec, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleSelectorType get_type();
 
-  /// @brief Method get_value, addr 0x7151da4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x7139028, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_value();
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method set_type, addr 0x7153be8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_type, addr 0x713ae6c, size 0x8, virtual false, abstract: false, final false
   inline void set_type(::UnityEngine::UIElements::StyleSelectorType value);
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method set_value, addr 0x7153be0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_value, addr 0x713ae64, size 0x8, virtual false, abstract: false, final false
   inline void set_value(::StringW value);
 
   // Ctor Parameters []

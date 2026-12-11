@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Init/GameVersionProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/Init/zzzz__GameVersion_def.hpp"
@@ -33,25 +33,25 @@ public:
   /// @brief Field _contentVersion, offset 0xffffffff, size 0x10
   __declspec(property(get = getStaticF__contentVersion, put = setStaticF__contentVersion)) ::System::Nullable_1<::BeatSaber::Init::GameVersion_Content> _contentVersion;
 
-  /// @brief Method GetBuildId, addr 0x35471b4, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetBuildId, addr 0x353a9bc, size 0x98, virtual false, abstract: false, final false
   static inline uint64_t GetBuildId();
 
-  /// @brief Method GetBuildTimeGameVersion, addr 0x3544034, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method GetBuildTimeGameVersion, addr 0x353783c, size 0x19c, virtual false, abstract: false, final false
   static inline ::BeatSaber::Init::GameVersion* GetBuildTimeGameVersion();
 
-  /// @brief Method GetContentVersion, addr 0x35470ac, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method GetContentVersion, addr 0x353a8b4, size 0x108, virtual false, abstract: false, final false
   static inline ::BeatSaber::Init::GameVersion_Content GetContentVersion();
 
-  /// @brief Method GetVersion, addr 0x354724c, size 0x7d8, virtual false, abstract: false, final false
+  /// @brief Method GetVersion, addr 0x353aa54, size 0x7d8, virtual false, abstract: false, final false
   inline ::BeatSaber::Init::GameVersion* GetVersion();
 
   static inline ::BeatSaber::Init::GameVersionProvider* New_ctor();
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)4)]
-  /// @brief Method NoDomainReloadInit, addr 0x3547060, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method NoDomainReloadInit, addr 0x353a868, size 0x4c, virtual false, abstract: false, final false
   static inline void NoDomainReloadInit();
 
-  /// @brief Method .ctor, addr 0x3547a24, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x353b22c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Nullable_1<::BeatSaber::Init::GameVersion_Content> getStaticF__contentVersion();
@@ -73,7 +73,7 @@ public:
   GameVersionProvider(GameVersionProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23392 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23308 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

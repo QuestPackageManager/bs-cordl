@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OvrToolMetrics.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(OvrToolMetrics)
 namespace GlobalNamespace {
@@ -46,21 +46,21 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method CaptureFrame, addr 0x5d43788, size 0x6a0, virtual false, abstract: false, final false
+  /// @brief Method CaptureFrame, addr 0x5d2b048, size 0x6a0, virtual false, abstract: false, final false
   inline void CaptureFrame();
 
-  /// @brief Method Dispose, addr 0x5d43784, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x5d2b044, size 0x4, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method GenerateListReport, addr 0x5d43e28, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method GenerateListReport, addr 0x5d2b6e8, size 0x1fc, virtual false, abstract: false, final false
   inline ::StringW GenerateListReport();
 
-  /// @brief Method GenerateTableReport, addr 0x5d44024, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method GenerateTableReport, addr 0x5d2b8e4, size 0x25c, virtual false, abstract: false, final false
   inline ::StringW GenerateTableReport();
 
   static inline ::GlobalNamespace::OvrToolMetrics* New_ctor(::GlobalNamespace::OVRMetricsToolSDK* metricsTool, int32_t initialFrameCapacity);
 
-  /// @brief Method RecordMetrics, addr 0x5d42b3c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method RecordMetrics, addr 0x5d2a3fc, size 0xb0, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OvrToolMetrics* RecordMetrics(int32_t initialFrameCapacity);
 
   constexpr ::ArrayW<::StringW> const& __cordl_internal_get__metrics() const;
@@ -87,7 +87,7 @@ public:
 
   constexpr void __cordl_internal_set__samples(::System::Collections::Generic::List_1<int64_t>* value);
 
-  /// @brief Method .ctor, addr 0x5d42bec, size 0xb98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d2a4ac, size 0xb98, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRMetricsToolSDK* metricsTool, int32_t initialFrameCapacity);
 
   /// @brief Convert to "::System::IDisposable"

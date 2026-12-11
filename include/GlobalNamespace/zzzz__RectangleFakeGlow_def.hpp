@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RectangleFakeGlow.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Color_def.hpp"
@@ -53,18 +53,18 @@ public:
 
   __declspec(property(get = get_color, put = set_color)) ::UnityEngine::Color color;
 
-  /// @brief Method Awake, addr 0x5dfe3a0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5de5510, size 0x60, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::RectangleFakeGlow* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5dfe578, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5de56e8, size 0x60, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5dfe400, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5de5570, size 0x68, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method Refresh, addr 0x5dfe468, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method Refresh, addr 0x5de55d8, size 0x110, virtual false, abstract: false, final false
   inline void Refresh();
 
   constexpr ::UnityEngine::Color const& __cordl_internal_get__color() const;
@@ -91,21 +91,21 @@ public:
 
   constexpr void __cordl_internal_set__size(::UnityEngine::Vector2 value);
 
-  /// @brief Method .ctor, addr 0x5dfe5d8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de5748, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__colorID();
 
   static inline int32_t getStaticF__sizeParamsID();
 
-  /// @brief Method get_color, addr 0x5dfe394, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_color, addr 0x5de5504, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_color();
 
   static inline void setStaticF__colorID(int32_t value);
 
   static inline void setStaticF__sizeParamsID(int32_t value);
 
-  /// @brief Method set_color, addr 0x5dfe2d0, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method set_color, addr 0x5de5440, size 0xc4, virtual false, abstract: false, final false
   inline void set_color(::UnityEngine::Color value);
 
 protected:

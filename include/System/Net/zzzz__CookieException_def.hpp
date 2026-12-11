@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/CookieException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__FormatException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CookieException)
 namespace System::Runtime::Serialization {
 class ISerializable;
@@ -35,7 +35,7 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method GetObjectData, addr 0x6886b28, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x686dda0, size 0x8, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
   static inline ::System::Net::CookieException* New_ctor();
@@ -46,20 +46,20 @@ public:
 
   static inline ::System::Net::CookieException* New_ctor(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x6886b20, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x686dd98, size 0x8, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_ISerializable_GetObjectData(::System::Runtime::Serialization::SerializationInfo* serializationInfo,
                                                                        ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method .ctor, addr 0x6886b10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x686dd88, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x68831d0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x686a448, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x6884b64, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x686bddc, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* inner);
 
-  /// @brief Method .ctor, addr 0x6886b18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x686dd90, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"
@@ -80,7 +80,7 @@ public:
   CookieException(CookieException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12498 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12496 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

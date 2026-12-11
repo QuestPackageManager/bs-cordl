@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Haptics/HapticSource.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Oculus/Haptics/zzzz__Controller_def.hpp"
@@ -76,39 +76,39 @@ public:
   /// @brief Convert operator to "::UnityEngine::ISerializationCallbackReceiver"
   constexpr operator ::UnityEngine::ISerializationCallbackReceiver*() noexcept;
 
-  /// @brief Method Awake, addr 0x6207e5c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x61ef0c8, size 0x70, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::Oculus::Haptics::HapticSource* New_ctor();
 
-  /// @brief Method OnAfterDeserialize, addr 0x6208078, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method OnAfterDeserialize, addr 0x61ef2e4, size 0x10, virtual true, abstract: false, final true
   inline void OnAfterDeserialize();
 
-  /// @brief Method OnBeforeSerialize, addr 0x6208074, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method OnBeforeSerialize, addr 0x61ef2e0, size 0x4, virtual true, abstract: false, final true
   inline void OnBeforeSerialize();
 
-  /// @brief Method OnDestroy, addr 0x6208088, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x61ef2f4, size 0x14, virtual true, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Pause, addr 0x6207f5c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Pause, addr 0x61ef1c8, size 0x14, virtual false, abstract: false, final false
   inline void Pause();
 
-  /// @brief Method Play, addr 0x6207f24, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Play, addr 0x61ef190, size 0x1c, virtual false, abstract: false, final false
   inline void Play();
 
-  /// @brief Method Play, addr 0x6207f40, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Play, addr 0x61ef1ac, size 0x1c, virtual false, abstract: false, final false
   inline void Play(::Oculus::Haptics::Controller controller);
 
-  /// @brief Method Resume, addr 0x6207f70, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Resume, addr 0x61ef1dc, size 0x14, virtual false, abstract: false, final false
   inline void Resume();
 
-  /// @brief Method Seek, addr 0x6207f98, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Seek, addr 0x61ef204, size 0x14, virtual false, abstract: false, final false
   inline void Seek(float_t time);
 
-  /// @brief Method Stop, addr 0x6207f84, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Stop, addr 0x61ef1f0, size 0x14, virtual false, abstract: false, final false
   inline void Stop();
 
-  /// @brief Method SyncSerializedFieldsToPlayer, addr 0x6207ecc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method SyncSerializedFieldsToPlayer, addr 0x61ef138, size 0x58, virtual false, abstract: false, final false
   inline void SyncSerializedFieldsToPlayer();
 
   constexpr float_t const& __cordl_internal_get__amplitude() const;
@@ -153,43 +153,43 @@ public:
 
   constexpr void __cordl_internal_set__priority(uint32_t value);
 
-  /// @brief Method .ctor, addr 0x620809c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61ef308, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_amplitude, addr 0x6208008, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_amplitude, addr 0x61ef274, size 0x8, virtual false, abstract: false, final false
   inline float_t get_amplitude();
 
-  /// @brief Method get_clipDuration, addr 0x6207fc4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_clipDuration, addr 0x61ef230, size 0x14, virtual false, abstract: false, final false
   inline float_t get_clipDuration();
 
-  /// @brief Method get_frequencyShift, addr 0x620802c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_frequencyShift, addr 0x61ef298, size 0x8, virtual false, abstract: false, final false
   inline float_t get_frequencyShift();
 
-  /// @brief Method get_loop, addr 0x6207fe0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_loop, addr 0x61ef24c, size 0x8, virtual false, abstract: false, final false
   inline bool get_loop();
 
-  /// @brief Method get_priority, addr 0x6208050, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_priority, addr 0x61ef2bc, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_priority();
 
   /// @brief Convert to "::UnityEngine::ISerializationCallbackReceiver"
   constexpr ::UnityEngine::ISerializationCallbackReceiver* i___UnityEngine__ISerializationCallbackReceiver() noexcept;
 
-  /// @brief Method set_amplitude, addr 0x6208010, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_amplitude, addr 0x61ef27c, size 0x1c, virtual false, abstract: false, final false
   inline void set_amplitude(float_t value);
 
-  /// @brief Method set_clip, addr 0x6207fac, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_clip, addr 0x61ef218, size 0x18, virtual false, abstract: false, final false
   inline void set_clip(::Oculus::Haptics::HapticClip* value);
 
-  /// @brief Method set_controller, addr 0x6207fd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_controller, addr 0x61ef244, size 0x8, virtual false, abstract: false, final false
   inline void set_controller(::Oculus::Haptics::Controller value);
 
-  /// @brief Method set_frequencyShift, addr 0x6208034, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_frequencyShift, addr 0x61ef2a0, size 0x1c, virtual false, abstract: false, final false
   inline void set_frequencyShift(float_t value);
 
-  /// @brief Method set_loop, addr 0x6207fe8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_loop, addr 0x61ef254, size 0x20, virtual false, abstract: false, final false
   inline void set_loop(bool value);
 
-  /// @brief Method set_priority, addr 0x6208058, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_priority, addr 0x61ef2c4, size 0x1c, virtual false, abstract: false, final false
   inline void set_priority(uint32_t value);
 
 protected:
@@ -207,7 +207,7 @@ public:
   HapticSource(HapticSource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23727 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23643 };
 
   /// @brief Field _player, offset: 0x20, size: 0x8, def value: None
   ::Oculus::Haptics::HapticClipPlayer* ____player;

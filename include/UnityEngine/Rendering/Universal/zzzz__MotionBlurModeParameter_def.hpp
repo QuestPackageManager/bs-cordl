@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/MotionBlurModeParameter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/Universal/zzzz__MotionBlurMode_def.hpp"
@@ -25,7 +25,7 @@ public:
   // Declarations
   static inline ::UnityEngine::Rendering::Universal::MotionBlurModeParameter* New_ctor(::UnityEngine::Rendering::Universal::MotionBlurMode value, bool overrideState);
 
-  /// @brief Method .ctor, addr 0x6cfc3e8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ce3660, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::MotionBlurMode value, bool overrideState);
 
 protected:
@@ -43,7 +43,7 @@ public:
   MotionBlurModeParameter(MotionBlurModeParameter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13050 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13048 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

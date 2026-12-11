@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/HandsMovementMissionObjectiveChecker.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SimpleValueMissionObjectiveChecker_def.hpp"
@@ -26,15 +26,15 @@ public:
   /// @brief Field _saberActivityCounter, offset 0x50, size 0x8
   __declspec(property(get = __cordl_internal_get__saberActivityCounter, put = __cordl_internal_set__saberActivityCounter)) ::UnityW<::GlobalNamespace::SaberActivityCounter> _saberActivityCounter;
 
-  /// @brief Method HandleTotalDistanceDidChange, addr 0x5d6f564, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method HandleTotalDistanceDidChange, addr 0x5d56e24, size 0x60, virtual false, abstract: false, final false
   inline void HandleTotalDistanceDidChange(float_t distance);
 
-  /// @brief Method Init, addr 0x5d6f5c4, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x5d56e84, size 0x10c, virtual true, abstract: false, final false
   inline void Init();
 
   static inline ::GlobalNamespace::HandsMovementMissionObjectiveChecker* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d6f450, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5d56d10, size 0x114, virtual false, abstract: false, final false
   inline void OnDestroy();
 
   constexpr ::UnityW<::GlobalNamespace::SaberActivityCounter> const& __cordl_internal_get__saberActivityCounter() const;
@@ -43,7 +43,7 @@ public:
 
   constexpr void __cordl_internal_set__saberActivityCounter(::UnityW<::GlobalNamespace::SaberActivityCounter> value);
 
-  /// @brief Method .ctor, addr 0x5d6f6d0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d56f90, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/SignalBindingBindInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -50,23 +50,23 @@ public:
 
   constexpr void __cordl_internal_set__SignalType_k__BackingField(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x7321024, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x73082ac, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* signalType);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Identifier, addr 0x732102c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Identifier, addr 0x73082b4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Identifier();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SignalType, addr 0x732103c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SignalType, addr 0x73082c4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_SignalType();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Identifier, addr 0x7321034, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Identifier, addr 0x73082bc, size 0x8, virtual false, abstract: false, final false
   inline void set_Identifier(::System::Object* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_SignalType, addr 0x7321044, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SignalType, addr 0x73082cc, size 0x8, virtual false, abstract: false, final false
   inline void set_SignalType(::System::Type* value);
 
 protected:
@@ -84,7 +84,7 @@ public:
   SignalBindingBindInfo(SignalBindingBindInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15029 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15027 };
 
   /// [CompilerGenerated]
   /// @brief Field <Identifier>k__BackingField, offset: 0x10, size: 0x8, def value: None

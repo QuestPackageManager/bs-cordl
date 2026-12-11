@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Linq/JObject.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Linq/zzzz__JContainer_def.hpp"
@@ -13,8 +13,8 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__ConfiguredTaskAwaitable_def.hpp"
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(JObject)
@@ -225,10 +225,10 @@ public:
   static inline ::Newtonsoft::Json::Linq::JObjectDynamicProxy_JObject___c* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <GetDynamicMemberNames>b__2_0, addr 0x61cd278, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <GetDynamicMemberNames>b__2_0, addr 0x61b44e4, size 0x14, virtual false, abstract: false, final false
   inline ::StringW _GetDynamicMemberNames_b__2_0(::Newtonsoft::Json::Linq::JProperty* p);
 
-  /// @brief Method .ctor, addr 0x61cd274, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b44e0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Newtonsoft::Json::Linq::JObjectDynamicProxy_JObject___c* getStaticF___9();
@@ -254,7 +254,7 @@ public:
   JObjectDynamicProxy_JObject___c(JObjectDynamicProxy_JObject___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13832 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13830 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -272,18 +272,18 @@ public:
   // Declarations
   using __c = ::Newtonsoft::Json::Linq::JObjectDynamicProxy_JObject___c;
 
-  /// @brief Method GetDynamicMemberNames, addr 0x61cd104, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method GetDynamicMemberNames, addr 0x61b4370, size 0x11c, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::StringW>* GetDynamicMemberNames(::Newtonsoft::Json::Linq::JObject* instance);
 
   static inline ::Newtonsoft::Json::Linq::JObject_JObjectDynamicProxy* New_ctor();
 
-  /// @brief Method TryGetMember, addr 0x61ccfe4, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method TryGetMember, addr 0x61b4250, size 0x38, virtual true, abstract: false, final false
   inline bool TryGetMember(::Newtonsoft::Json::Linq::JObject* instance, ::System::Dynamic::GetMemberBinder* binder, /* [Nullable(2)] */ ::by_ref<::System::Object*> result);
 
-  /// @brief Method TrySetMember, addr 0x61cd01c, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method TrySetMember, addr 0x61b4288, size 0xe8, virtual true, abstract: false, final false
   inline bool TrySetMember(::Newtonsoft::Json::Linq::JObject* instance, ::System::Dynamic::SetMemberBinder* binder, ::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x61ccfa8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b4214, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -301,7 +301,7 @@ public:
   JObject_JObjectDynamicProxy(JObject_JObjectDynamicProxy const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13833 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13831 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -321,11 +321,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x61cd28c, size 0x3d0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x61b44f8, size 0x3d0, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x61cd65c, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x61b48c8, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(/* [Nullable(0)] */ ::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -348,7 +348,7 @@ public:
                                                             ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13834 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13832 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };
@@ -425,10 +425,10 @@ public:
   static inline ::Newtonsoft::Json::Linq::JObject___c* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <PropertyValues>b__31_0, addr 0x61cd720, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <PropertyValues>b__31_0, addr 0x61b498c, size 0x20, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* _PropertyValues_b__31_0(::Newtonsoft::Json::Linq::JProperty* p);
 
-  /// @brief Method .ctor, addr 0x61cd71c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b4988, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Newtonsoft::Json::Linq::JObject___c* getStaticF___9();
@@ -454,7 +454,7 @@ public:
   JObject___c(JObject___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13835 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13833 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -498,28 +498,28 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x61cd75c, size 0x2cc, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x61b49c8, size 0x2cc, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::Newtonsoft::Json::Linq::JObject__GetEnumerator_d__64* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.get_Current, addr 0x61cdadc, size 0xc, virtual true,
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.get_Current, addr 0x61b4d48, size 0xc, virtual true,
   /// abstract: false, final true
   inline ::System::Collections::Generic::KeyValuePair_2<::StringW, ::Newtonsoft::Json::Linq::JToken*>
   System_Collections_Generic_IEnumerator_System_Collections_Generic_KeyValuePair_System_String_Newtonsoft_Json_Linq_JToken___get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x61cdae8, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x61b4d54, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x61cdb20, size 0x60, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x61b4d8c, size 0x60, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x61cd740, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x61b49ac, size 0x1c, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -546,11 +546,11 @@ public:
 
   constexpr void __cordl_internal_set___7__wrap1(::System::Collections::Generic::IEnumerator_1<::Newtonsoft::Json::Linq::JToken*>* value);
 
-  /// @brief Method <>m__Finally1, addr 0x61cda28, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally1, addr 0x61b4c94, size 0xb4, virtual false, abstract: false, final false
   inline void __m__Finally1();
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x61cc794, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b3a00, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Collections::Generic::KeyValuePair_2<::StringW,::Newtonsoft::Json::Linq::JToken*>>"
@@ -578,7 +578,7 @@ public:
   JObject__GetEnumerator_d__64(JObject__GetEnumerator_d__64 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13836 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13834 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -621,11 +621,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x61cdb80, size 0x67c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x61b4dec, size 0x67c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x61ce1fc, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x61b5468, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(/* [Nullable(0)] */ ::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -648,7 +648,7 @@ public:
                                     ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13837 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13835 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };
@@ -775,74 +775,74 @@ public:
   /// @brief Convert operator to "::System::ComponentModel::INotifyPropertyChanging"
   constexpr operator ::System::ComponentModel::INotifyPropertyChanging*() noexcept;
 
-  /// @brief Method Add, addr 0x61cac80, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method Add, addr 0x61b1eec, size 0x80, virtual true, abstract: false, final true
   inline void Add(::StringW propertyName, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method CloneToken, addr 0x61cafa0, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method CloneToken, addr 0x61b220c, size 0x6c, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* CloneToken(/* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonCloneSettings* settings);
 
-  /// @brief Method ContainsKey, addr 0x61cbe20, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method ContainsKey, addr 0x61b308c, size 0x70, virtual true, abstract: false, final true
   inline bool ContainsKey(::StringW propertyName);
 
-  /// @brief Method DeepEquals, addr 0x61c9fc8, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method DeepEquals, addr 0x61b1234, size 0xa4, virtual true, abstract: false, final false
   inline bool DeepEquals(::Newtonsoft::Json::Linq::JToken* node);
 
-  /// @brief Method FromObject, addr 0x61cb85c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method FromObject, addr 0x61b2ac8, size 0x20, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JObject* FromObject(::System::Object* o);
 
-  /// @brief Method FromObject, addr 0x61cb87c, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method FromObject, addr 0x61b2ae8, size 0x184, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JObject* FromObject(::System::Object* o, ::Newtonsoft::Json::JsonSerializer* jsonSerializer);
 
-  /// @brief Method GetDeepHashCode, addr 0x61cc790, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method GetDeepHashCode, addr 0x61b39fc, size 0x4, virtual true, abstract: false, final false
   inline int32_t GetDeepHashCode();
 
   /// [IteratorStateMachine(typeof(Newtonsoft.Json.Linq.JObject::<GetEnumerator>d__64))]
-  /// @brief Method GetEnumerator, addr 0x61cac2c, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method GetEnumerator, addr 0x61b1e98, size 0x54, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::System::Collections::Generic::KeyValuePair_2<::StringW, ::Newtonsoft::Json::Linq::JToken*>>* GetEnumerator();
 
-  /// @brief Method GetMetaObject, addr 0x61cced0, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method GetMetaObject, addr 0x61b413c, size 0xd8, virtual true, abstract: false, final false
   inline ::System::Dynamic::DynamicMetaObject* GetMetaObject(::System::Linq::Expressions::Expression* parameter);
 
   /// [NullableContext(2)]
-  /// @brief Method GetValue, addr 0x61cbce0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetValue, addr 0x61b2f4c, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* GetValue(::StringW propertyName);
 
   /// [NullableContext(2)]
-  /// @brief Method GetValue, addr 0x61cbce8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GetValue, addr 0x61b2f54, size 0x30, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* GetValue(::StringW propertyName, ::System::StringComparison comparison);
 
   /// [NullableContext(2)]
-  /// @brief Method IndexOfItem, addr 0x61ca454, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method IndexOfItem, addr 0x61b16c0, size 0x20, virtual true, abstract: false, final false
   inline int32_t IndexOfItem(::Newtonsoft::Json::Linq::JToken* item);
 
   /// [NullableContext(2)]
-  /// @brief Method InsertItem, addr 0x61ca530, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method InsertItem, addr 0x61b179c, size 0x74, virtual true, abstract: false, final false
   inline bool InsertItem(int32_t index, ::Newtonsoft::Json::Linq::JToken* item, bool skipParentCheck, bool copyAnnotations);
 
-  /// @brief Method InternalPropertyChanged, addr 0x61cae2c, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method InternalPropertyChanged, addr 0x61b2098, size 0x154, virtual false, abstract: false, final false
   inline void InternalPropertyChanged(::Newtonsoft::Json::Linq::JProperty* childProperty);
 
-  /// @brief Method InternalPropertyChanging, addr 0x61caf80, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method InternalPropertyChanging, addr 0x61b21ec, size 0x20, virtual false, abstract: false, final false
   inline void InternalPropertyChanging(::Newtonsoft::Json::Linq::JProperty* childProperty);
 
-  /// @brief Method IsNull, addr 0x61cad00, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method IsNull, addr 0x61b1f6c, size 0xa8, virtual false, abstract: false, final false
   static inline bool IsNull(::Newtonsoft::Json::Linq::JToken* token);
 
-  /// @brief Method Load, addr 0x61cb4bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Load, addr 0x61b2728, size 0x8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JObject* Load(::Newtonsoft::Json::JsonReader* reader);
 
-  /// @brief Method Load, addr 0x61cb4c4, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method Load, addr 0x61b2730, size 0x1d8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JObject* Load(::Newtonsoft::Json::JsonReader* reader, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonLoadSettings* settings);
 
-  /// @brief Method LoadAsync, addr 0x61c9a14, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method LoadAsync, addr 0x61b0c80, size 0xc, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task_1<::Newtonsoft::Json::Linq::JObject*>* LoadAsync(::Newtonsoft::Json::JsonReader* reader, ::System::Threading::CancellationToken cancellationToken);
 
   /// [AsyncStateMachine(typeof(Newtonsoft.Json.Linq.JObject::<LoadAsync>d__2))]
-  /// @brief Method LoadAsync, addr 0x61c9a20, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method LoadAsync, addr 0x61b0c8c, size 0xf4, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task_1<::Newtonsoft::Json::Linq::JObject*>*
   LoadAsync(::Newtonsoft::Json::JsonReader* reader, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonLoadSettings* settings, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method MergeItem, addr 0x61ca82c, size 0x400, virtual true, abstract: false, final false
+  /// @brief Method MergeItem, addr 0x61b1a98, size 0x400, virtual true, abstract: false, final false
   inline void MergeItem(::System::Object* content, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonMergeSettings* settings);
 
   static inline ::Newtonsoft::Json::Linq::JObject* New_ctor();
@@ -855,127 +855,127 @@ public:
 
   static inline ::Newtonsoft::Json::Linq::JObject* New_ctor(::Newtonsoft::Json::Linq::JObject* other, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonCloneSettings* settings);
 
-  /// @brief Method OnPropertyChanged, addr 0x61cc79c, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method OnPropertyChanged, addr 0x61b3a08, size 0x94, virtual true, abstract: false, final false
   inline void OnPropertyChanged(::StringW propertyName);
 
-  /// @brief Method OnPropertyChanging, addr 0x61cc830, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method OnPropertyChanging, addr 0x61b3a9c, size 0x94, virtual true, abstract: false, final false
   inline void OnPropertyChanging(::StringW propertyName);
 
-  /// @brief Method Parse, addr 0x61cb69c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x61b2908, size 0x8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JObject* Parse(::StringW json);
 
-  /// @brief Method Parse, addr 0x61cb6a4, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x61b2910, size 0x1b8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JObject* Parse(::StringW json, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonLoadSettings* settings);
 
-  /// @brief Method Properties, addr 0x61cb014, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Properties, addr 0x61b2280, size 0x4c, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JProperty*>* Properties();
 
-  /// @brief Method Property, addr 0x61cb060, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Property, addr 0x61b22cc, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JProperty* Property(::StringW name);
 
-  /// @brief Method Property, addr 0x61c74a0, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method Property, addr 0x61ae70c, size 0x190, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JProperty* Property(::StringW name, ::System::StringComparison comparison);
 
-  /// @brief Method PropertyValues, addr 0x61cb068, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method PropertyValues, addr 0x61b22d4, size 0x148, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JEnumerable_1<::Newtonsoft::Json::Linq::JToken*> PropertyValues();
 
-  /// @brief Method Remove, addr 0x61cbfc4, size 0x2c, virtual true, abstract: false, final true
+  /// @brief Method Remove, addr 0x61b3230, size 0x2c, virtual true, abstract: false, final true
   inline bool Remove(::StringW propertyName);
 
-  /// @brief Method System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.Add, addr 0x61cc0d0, size 0xa8, virtual true, abstract:
+  /// @brief Method System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.Add, addr 0x61b333c, size 0xa8, virtual true, abstract:
   /// false, final true
   inline void System_Collections_Generic_ICollection_System_Collections_Generic_KeyValuePair_System_String_Newtonsoft_Json_Linq_JToken___Add(
       /* [Nullable(new[] { 0, 1, 2 })] */ ::System::Collections::Generic::KeyValuePair_2<::StringW, ::Newtonsoft::Json::Linq::JToken*> item);
 
-  /// @brief Method System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.Clear, addr 0x61cc178, size 0x10, virtual true, abstract:
+  /// @brief Method System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.Clear, addr 0x61b33e4, size 0x10, virtual true, abstract:
   /// false, final true
   inline void System_Collections_Generic_ICollection_System_Collections_Generic_KeyValuePair_System_String_Newtonsoft_Json_Linq_JToken___Clear();
 
-  /// @brief Method System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.Contains, addr 0x61cc188, size 0x90, virtual true,
+  /// @brief Method System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.Contains, addr 0x61b33f4, size 0x90, virtual true,
   /// abstract: false, final true
   inline bool System_Collections_Generic_ICollection_System_Collections_Generic_KeyValuePair_System_String_Newtonsoft_Json_Linq_JToken___Contains(
       /* [Nullable(new[] { 0, 1, 2 })] */ ::System::Collections::Generic::KeyValuePair_2<::StringW, ::Newtonsoft::Json::Linq::JToken*> item);
 
-  /// @brief Method System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.CopyTo, addr 0x61cc218, size 0x420, virtual true,
+  /// @brief Method System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.CopyTo, addr 0x61b3484, size 0x420, virtual true,
   /// abstract: false, final true
   inline void System_Collections_Generic_ICollection_System_Collections_Generic_KeyValuePair_System_String_Newtonsoft_Json_Linq_JToken___CopyTo(
       /* [Nullable(new[] { 1, 0, 1, 2 })] */ ::ArrayW<::System::Collections::Generic::KeyValuePair_2<::StringW, ::Newtonsoft::Json::Linq::JToken*>> array, int32_t arrayIndex);
 
-  /// @brief Method System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.Remove, addr 0x61cc640, size 0x150, virtual true,
+  /// @brief Method System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.Remove, addr 0x61b38ac, size 0x150, virtual true,
   /// abstract: false, final true
   inline bool System_Collections_Generic_ICollection_System_Collections_Generic_KeyValuePair_System_String_Newtonsoft_Json_Linq_JToken___Remove(
       /* [Nullable(new[] { 0, 1, 2 })] */ ::System::Collections::Generic::KeyValuePair_2<::StringW, ::Newtonsoft::Json::Linq::JToken*> item);
 
-  /// @brief Method System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.get_IsReadOnly, addr 0x61cc638, size 0x8, virtual true,
+  /// @brief Method System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,Newtonsoft.Json.Linq.JToken>>.get_IsReadOnly, addr 0x61b38a4, size 0x8, virtual true,
   /// abstract: false, final true
   inline bool System_Collections_Generic_ICollection_System_Collections_Generic_KeyValuePair_System_String_Newtonsoft_Json_Linq_JToken___get_IsReadOnly();
 
-  /// @brief Method System.Collections.Generic.IDictionary<System.String,Newtonsoft.Json.Linq.JToken>.get_Keys, addr 0x61cbf54, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IDictionary<System.String,Newtonsoft.Json.Linq.JToken>.get_Keys, addr 0x61b31c0, size 0x14, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::ICollection_1<::StringW>* System_Collections_Generic_IDictionary_System_String_Newtonsoft_Json_Linq_JToken__get_Keys();
 
-  /// @brief Method System.Collections.Generic.IDictionary<System.String,Newtonsoft.Json.Linq.JToken>.get_Values, addr 0x61cc098, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IDictionary<System.String,Newtonsoft.Json.Linq.JToken>.get_Values, addr 0x61b3304, size 0x38, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::ICollection_1<::Newtonsoft::Json::Linq::JToken*>* System_Collections_Generic_IDictionary_System_String_Newtonsoft_Json_Linq_JToken__get_Values();
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetAttributes, addr 0x61cccc8, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetAttributes, addr 0x61b3f34, size 0x5c, virtual true, abstract: false, final true
   inline ::System::ComponentModel::AttributeCollection* System_ComponentModel_ICustomTypeDescriptor_GetAttributes();
 
   /// [NullableContext(2)]
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetClassName, addr 0x61ccd24, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetClassName, addr 0x61b3f90, size 0x8, virtual true, abstract: false, final true
   inline ::StringW System_ComponentModel_ICustomTypeDescriptor_GetClassName();
 
   /// [NullableContext(2)]
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetComponentName, addr 0x61ccd2c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetComponentName, addr 0x61b3f98, size 0x8, virtual true, abstract: false, final true
   inline ::StringW System_ComponentModel_ICustomTypeDescriptor_GetComponentName();
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetConverter, addr 0x61ccd34, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetConverter, addr 0x61b3fa0, size 0x44, virtual true, abstract: false, final true
   inline ::System::ComponentModel::TypeConverter* System_ComponentModel_ICustomTypeDescriptor_GetConverter();
 
   /// [NullableContext(2)]
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent, addr 0x61ccd78, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent, addr 0x61b3fe4, size 0x8, virtual true, abstract: false, final true
   inline ::System::ComponentModel::EventDescriptor* System_ComponentModel_ICustomTypeDescriptor_GetDefaultEvent();
 
   /// [NullableContext(2)]
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty, addr 0x61ccd80, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty, addr 0x61b3fec, size 0x8, virtual true, abstract: false, final true
   inline ::System::ComponentModel::PropertyDescriptor* System_ComponentModel_ICustomTypeDescriptor_GetDefaultProperty();
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetEditor, addr 0x61ccd88, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetEditor, addr 0x61b3ff4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_ComponentModel_ICustomTypeDescriptor_GetEditor(::System::Type* editorBaseType);
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetEvents, addr 0x61ccdec, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetEvents, addr 0x61b4058, size 0x5c, virtual true, abstract: false, final true
   inline ::System::ComponentModel::EventDescriptorCollection* System_ComponentModel_ICustomTypeDescriptor_GetEvents();
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetEvents, addr 0x61ccd90, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetEvents, addr 0x61b3ffc, size 0x5c, virtual true, abstract: false, final true
   inline ::System::ComponentModel::EventDescriptorCollection* System_ComponentModel_ICustomTypeDescriptor_GetEvents(/* [Nullable(new[] { 2, 1 })] */ ::ArrayW<::System::Attribute*> attributes);
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetProperties, addr 0x61cc8c4, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetProperties, addr 0x61b3b30, size 0xa0, virtual true, abstract: false, final true
   inline ::System::ComponentModel::PropertyDescriptorCollection* System_ComponentModel_ICustomTypeDescriptor_GetProperties();
 
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetProperties, addr 0x61cc964, size 0x358, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetProperties, addr 0x61b3bd0, size 0x358, virtual true, abstract: false, final true
   inline ::System::ComponentModel::PropertyDescriptorCollection* System_ComponentModel_ICustomTypeDescriptor_GetProperties(/* [Nullable(new[] { 2, 1 })] */ ::ArrayW<::System::Attribute*> attributes);
 
   /// [NullableContext(2)]
-  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner, addr 0x61cce48, size 0x88, virtual true, abstract: false, final true
+  /// @brief Method System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner, addr 0x61b40b4, size 0x88, virtual true, abstract: false, final true
   inline ::System::Object* System_ComponentModel_ICustomTypeDescriptor_GetPropertyOwner(::System::ComponentModel::PropertyDescriptor* pd);
 
-  /// @brief Method TryGetValue, addr 0x61cbd18, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method TryGetValue, addr 0x61b2f84, size 0x24, virtual false, abstract: false, final false
   inline bool TryGetValue(::StringW propertyName, ::System::StringComparison comparison, /* [Nullable(2)] [NotNullWhen(true)] */ ::by_ref<::Newtonsoft::Json::Linq::JToken*> value);
 
-  /// @brief Method TryGetValue, addr 0x61cc058, size 0x40, virtual true, abstract: false, final true
+  /// @brief Method TryGetValue, addr 0x61b32c4, size 0x40, virtual true, abstract: false, final true
   inline bool TryGetValue(::StringW propertyName, /* [Nullable(2)] [NotNullWhen(true)] */ ::by_ref<::Newtonsoft::Json::Linq::JToken*> value);
 
-  /// @brief Method ValidateToken, addr 0x61ca5a4, size 0x20c, virtual true, abstract: false, final false
+  /// @brief Method ValidateToken, addr 0x61b1810, size 0x20c, virtual true, abstract: false, final false
   inline void ValidateToken(::Newtonsoft::Json::Linq::JToken* o, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JToken* existing);
 
-  /// @brief Method WriteTo, addr 0x61cbbe8, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method WriteTo, addr 0x61b2e54, size 0xf8, virtual true, abstract: false, final false
   inline void WriteTo(::Newtonsoft::Json::JsonWriter* writer, /* [ParamArray] */ ::ArrayW<::Newtonsoft::Json::JsonConverter*> converters);
 
-  /// @brief Method WriteToAsync, addr 0x61c9760, size 0x1c4, virtual true, abstract: false, final false
+  /// @brief Method WriteToAsync, addr 0x61b09cc, size 0x1c4, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WriteToAsync(::Newtonsoft::Json::JsonWriter* writer, ::System::Threading::CancellationToken cancellationToken,
                                                         /* [ParamArray] */ ::ArrayW<::Newtonsoft::Json::JsonConverter*> converters);
 
   /// [AsyncStateMachine(typeof(Newtonsoft.Json.Linq.JObject::<<WriteToAsync>g__AwaitProperties|0_0>d))]
   /// [CompilerGenerated]
-  /// @brief Method <WriteToAsync>g__AwaitProperties|0_0, addr 0x61c9924, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method <WriteToAsync>g__AwaitProperties|0_0, addr 0x61b0b90, size 0xf0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* _WriteToAsync_g__AwaitProperties_0_0(::System::Threading::Tasks::Task* task, int32_t i, ::Newtonsoft::Json::JsonWriter* Writer,
                                                                                 ::System::Threading::CancellationToken CancellationToken, ::ArrayW<::Newtonsoft::Json::JsonConverter*> Converters);
 
@@ -997,41 +997,41 @@ public:
 
   constexpr void __cordl_internal_set__properties(::Newtonsoft::Json::Linq::JPropertyKeyedCollection* value);
 
-  /// @brief Method .ctor, addr 0x61c7268, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61ae4d4, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x61c9f48, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b11b4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(/* [ParamArray] */ ::ArrayW<::System::Object*> content);
 
-  /// @brief Method .ctor, addr 0x61c9f4c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b11b8, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* content);
 
-  /// @brief Method .ctor, addr 0x61c9e64, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b10d0, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::Linq::JObject* other);
 
-  /// @brief Method .ctor, addr 0x61c9ed4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b1140, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::Linq::JObject* other, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonCloneSettings* settings);
 
   /// [NullableContext(2)]
   /// [CompilerGenerated]
-  /// @brief Method add_PropertyChanged, addr 0x61c9b1c, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method add_PropertyChanged, addr 0x61b0d88, size 0xac, virtual true, abstract: false, final true
   inline void add_PropertyChanged(::System::ComponentModel::PropertyChangedEventHandler* value);
 
   /// [NullableContext(2)]
   /// [CompilerGenerated]
-  /// @brief Method add_PropertyChanging, addr 0x61c9c74, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method add_PropertyChanging, addr 0x61b0ee0, size 0xac, virtual true, abstract: false, final true
   inline void add_PropertyChanging(::System::ComponentModel::PropertyChangingEventHandler* value);
 
-  /// @brief Method get_ChildrenTokens, addr 0x61c9b14, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ChildrenTokens, addr 0x61b0d80, size 0x8, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::Newtonsoft::Json::Linq::JToken*>* get_ChildrenTokens();
 
-  /// @brief Method get_Item, addr 0x61cb1b0, size 0x104, virtual true, abstract: false, final false
+  /// @brief Method get_Item, addr 0x61b241c, size 0x104, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* get_Item(::System::Object* key);
 
-  /// @brief Method get_Item, addr 0x61cb2b4, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method get_Item, addr 0x61b2520, size 0x84, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Linq::JToken* get_Item(::StringW propertyName);
 
-  /// @brief Method get_Type, addr 0x61cb00c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Type, addr 0x61b2278, size 0x8, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JTokenType get_Type();
 
   /// @brief Convert to "::System::Collections::Generic::ICollection_1<::System::Collections::Generic::KeyValuePair_2<::StringW,::Newtonsoft::Json::Linq::JToken*>>"
@@ -1060,18 +1060,18 @@ public:
 
   /// [NullableContext(2)]
   /// [CompilerGenerated]
-  /// @brief Method remove_PropertyChanged, addr 0x61c9bc8, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method remove_PropertyChanged, addr 0x61b0e34, size 0xac, virtual true, abstract: false, final true
   inline void remove_PropertyChanged(::System::ComponentModel::PropertyChangedEventHandler* value);
 
   /// [NullableContext(2)]
   /// [CompilerGenerated]
-  /// @brief Method remove_PropertyChanging, addr 0x61c9d20, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method remove_PropertyChanging, addr 0x61b0f8c, size 0xac, virtual true, abstract: false, final true
   inline void remove_PropertyChanging(::System::ComponentModel::PropertyChangingEventHandler* value);
 
-  /// @brief Method set_Item, addr 0x61cb338, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method set_Item, addr 0x61b25a4, size 0x10c, virtual true, abstract: false, final false
   inline void set_Item(::System::Object* key, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method set_Item, addr 0x61cb444, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method set_Item, addr 0x61b26b0, size 0x78, virtual true, abstract: false, final true
   inline void set_Item(::StringW propertyName, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JToken* value);
 
 protected:
@@ -1089,7 +1089,7 @@ public:
   JObject(JObject const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13838 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13836 };
 
   /// @brief Field _properties, offset: 0x58, size: 0x8, def value: None
   ::Newtonsoft::Json::Linq::JPropertyKeyedCollection* ____properties;

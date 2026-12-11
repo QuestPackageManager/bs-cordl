@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Mono/Net/Security/MonoTlsProviderFactory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Guid_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MonoTlsProviderFactory)
 namespace Mono::Net::Security {
 class MobileTlsProvider;
@@ -62,28 +62,28 @@ public:
   __declspec(property(get = getStaticF_providerRegistration,
                       put = setStaticF_providerRegistration)) ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Tuple_2<::System::Guid, ::StringW>*>* providerRegistration;
 
-  /// @brief Method CreateDefaultProviderImpl, addr 0x6436884, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method CreateDefaultProviderImpl, addr 0x641dafc, size 0x188, virtual false, abstract: false, final false
   static inline ::Mono::Net::Security::MobileTlsProvider* CreateDefaultProviderImpl();
 
-  /// @brief Method GetProvider, addr 0x64371d0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method GetProvider, addr 0x641e448, size 0x50, virtual false, abstract: false, final false
   static inline ::Mono::Net::Security::MobileTlsProvider* GetProvider();
 
-  /// @brief Method GetProviderInternal, addr 0x6431f14, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method GetProviderInternal, addr 0x641918c, size 0x118, virtual false, abstract: false, final false
   static inline ::Mono::Net::Security::MobileTlsProvider* GetProviderInternal();
 
-  /// @brief Method InitializeInternal, addr 0x643622c, size 0x414, virtual false, abstract: false, final false
+  /// @brief Method InitializeInternal, addr 0x641d4a4, size 0x414, virtual false, abstract: false, final false
   static inline void InitializeInternal();
 
-  /// @brief Method InitializeProviderRegistration, addr 0x6436640, size 0x244, virtual false, abstract: false, final false
+  /// @brief Method InitializeProviderRegistration, addr 0x641d8b8, size 0x244, virtual false, abstract: false, final false
   static inline void InitializeProviderRegistration();
 
-  /// @brief Method LookupProvider, addr 0x6436a0c, size 0x5e4, virtual false, abstract: false, final false
+  /// @brief Method LookupProvider, addr 0x641dc84, size 0x5e4, virtual false, abstract: false, final false
   static inline ::Mono::Net::Security::MobileTlsProvider* LookupProvider(::StringW name, bool throwOnError);
 
-  /// @brief Method PopulateProviders, addr 0x6437158, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method PopulateProviders, addr 0x641e3d0, size 0x78, virtual false, abstract: false, final false
   static inline void PopulateProviders();
 
-  /// @brief Method PopulateUnityProviders, addr 0x6436ff0, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method PopulateUnityProviders, addr 0x641e268, size 0x168, virtual false, abstract: false, final false
   static inline void PopulateUnityProviders();
 
   static inline ::System::Guid getStaticF_AppleTlsId();
@@ -133,7 +133,7 @@ public:
   MonoTlsProviderFactory(MonoTlsProviderFactory const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11974 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11972 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

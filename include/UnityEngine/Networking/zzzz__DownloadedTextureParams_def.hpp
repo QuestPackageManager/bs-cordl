@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Networking/DownloadedTextureParams.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Networking/zzzz__DownloadedTextureFlags_def.hpp"
@@ -26,13 +26,13 @@ public:
   // Declarations
   __declspec(property(put = set_readable)) bool readable;
 
-  /// @brief Method SetFlags, addr 0x7304ecc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method SetFlags, addr 0x72ec150, size 0x1c, virtual false, abstract: false, final false
   inline void SetFlags(::UnityEngine::Networking::DownloadedTextureFlags flgs, bool add);
 
-  /// @brief Method get_Default, addr 0x7304eb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Default, addr 0x72ec138, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityEngine::Networking::DownloadedTextureParams get_Default();
 
-  /// @brief Method set_readable, addr 0x7304ebc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_readable, addr 0x72ec140, size 0x10, virtual false, abstract: false, final false
   inline void set_readable(bool value);
 
   // Ctor Parameters []
@@ -44,7 +44,7 @@ public:
   constexpr DownloadedTextureParams(::UnityEngine::Networking::DownloadedTextureFlags flags, int32_t mipmapCount) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24020 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23936 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

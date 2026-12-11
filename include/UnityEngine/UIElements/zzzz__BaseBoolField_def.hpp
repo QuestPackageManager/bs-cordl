@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/BaseBoolField.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BaseField_1_def.hpp"
 #include "UnityEngine/UIElements/zzzz__BindingId_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BaseBoolField)
 namespace UnityEngine::UIElements {
 class Clickable;
@@ -75,33 +75,33 @@ public:
   /// @brief [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
   __declspec(property(get = get_toggleOnTextClick, put = set_toggleOnTextClick)) bool toggleOnTextClick;
 
-  /// @brief Method InitLabel, addr 0x70dff4c, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method InitLabel, addr 0x70c71d0, size 0xfc, virtual true, abstract: false, final false
   inline void InitLabel();
 
   static inline ::UnityEngine::UIElements::BaseBoolField* New_ctor(::StringW label);
 
-  /// @brief Method OnClickEvent, addr 0x70e00f4, size 0x380, virtual false, abstract: false, final false
+  /// @brief Method OnClickEvent, addr 0x70c7378, size 0x380, virtual false, abstract: false, final false
   inline void OnClickEvent(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method OnNavigationSubmit, addr 0x70dfef8, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method OnNavigationSubmit, addr 0x70c717c, size 0x38, virtual false, abstract: false, final false
   inline void OnNavigationSubmit(::UnityEngine::UIElements::NavigationSubmitEvent* evt);
 
-  /// @brief Method RegisterEditingCallbacks, addr 0x70e07f8, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method RegisterEditingCallbacks, addr 0x70c7a7c, size 0x118, virtual true, abstract: false, final false
   inline void RegisterEditingCallbacks();
 
-  /// @brief Method SetValueWithoutNotify, addr 0x70e0048, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method SetValueWithoutNotify, addr 0x70c72cc, size 0xac, virtual true, abstract: false, final false
   inline void SetValueWithoutNotify(bool newValue);
 
-  /// @brief Method ShouldIgnoreClick, addr 0x70e0474, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method ShouldIgnoreClick, addr 0x70c76f8, size 0x1e8, virtual false, abstract: false, final false
   inline bool ShouldIgnoreClick(::UnityEngine::Vector3 position);
 
-  /// @brief Method ToggleValue, addr 0x70e065c, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method ToggleValue, addr 0x70c78e0, size 0x38, virtual true, abstract: false, final false
   inline void ToggleValue();
 
-  /// @brief Method UnregisterEditingCallbacks, addr 0x70e0910, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method UnregisterEditingCallbacks, addr 0x70c7b94, size 0x118, virtual true, abstract: false, final false
   inline void UnregisterEditingCallbacks();
 
-  /// @brief Method UpdateMixedValueContent, addr 0x70e0694, size 0x164, virtual true, abstract: false, final false
+  /// @brief Method UpdateMixedValueContent, addr 0x70c7918, size 0x164, virtual true, abstract: false, final false
   inline void UpdateMixedValueContent();
 
   constexpr bool const& __cordl_internal_get__toggleOnLabelClick_k__BackingField() const;
@@ -140,40 +140,40 @@ public:
 
   constexpr void __cordl_internal_set_m_OriginalText(::StringW value);
 
-  /// @brief Method .ctor, addr 0x70dfb5c, size 0x2a0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70c6de0, size 0x2a0, virtual false, abstract: false, final false
   inline void _ctor(::StringW label);
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_textProperty();
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_toggleOnLabelClickProperty();
 
-  /// @brief Method get_text, addr 0x70dff30, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x70c71b4, size 0x1c, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
   /// [CompilerGenerated]
-  /// @brief Method get_toggleOnLabelClick, addr 0x70dfb3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_toggleOnLabelClick, addr 0x70c6dc0, size 0x8, virtual false, abstract: false, final false
   inline bool get_toggleOnLabelClick();
 
   /// [CompilerGenerated]
-  /// @brief Method get_toggleOnTextClick, addr 0x70dfb4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_toggleOnTextClick, addr 0x70c6dd0, size 0x8, virtual false, abstract: false, final false
   inline bool get_toggleOnTextClick();
 
   static inline void setStaticF_textProperty(::UnityEngine::UIElements::BindingId value);
 
   static inline void setStaticF_toggleOnLabelClickProperty(::UnityEngine::UIElements::BindingId value);
 
-  /// @brief Method set_acceptClicksIfDisabled, addr 0x70dfb20, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_acceptClicksIfDisabled, addr 0x70c6da4, size 0x1c, virtual false, abstract: false, final false
   inline void set_acceptClicksIfDisabled(bool value);
 
-  /// @brief Method set_text, addr 0x70dfdfc, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x70c7080, size 0xfc, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_toggleOnLabelClick, addr 0x70dfb44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_toggleOnLabelClick, addr 0x70c6dc8, size 0x8, virtual false, abstract: false, final false
   inline void set_toggleOnLabelClick(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_toggleOnTextClick, addr 0x70dfb54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_toggleOnTextClick, addr 0x70c6dd8, size 0x8, virtual false, abstract: false, final false
   inline void set_toggleOnTextClick(bool value);
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/PathList.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PathList)
 namespace System::Collections {
@@ -52,10 +52,10 @@ public:
 
   static inline ::System::Net::PathList_PathListComparer* New_ctor();
 
-  /// @brief Method System.Collections.IComparer.Compare, addr 0x6886990, size 0x128, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IComparer.Compare, addr 0x686dc08, size 0x128, virtual true, abstract: false, final true
   inline int32_t System_Collections_IComparer_Compare(::System::Object* ol, ::System::Object* _cordl_or);
 
-  /// @brief Method .ctor, addr 0x6886ab8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x686dd30, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Net::PathList_PathListComparer* getStaticF_StaticInstance();
@@ -80,7 +80,7 @@ public:
   PathList_PathListComparer(PathList_PathListComparer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12496 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12494 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -109,10 +109,10 @@ public:
   /// @brief Field m_list, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_m_list, put = __cordl_internal_set_m_list)) ::System::Collections::SortedList* m_list;
 
-  /// @brief Method GetCookiesCount, addr 0x6883294, size 0x414, virtual false, abstract: false, final false
+  /// @brief Method GetCookiesCount, addr 0x686a50c, size 0x414, virtual false, abstract: false, final false
   inline int32_t GetCookiesCount();
 
-  /// @brief Method GetEnumerator, addr 0x6886254, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x686d4cc, size 0x20, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* GetEnumerator();
 
   static inline ::System::Net::PathList* New_ctor();
@@ -123,22 +123,22 @@ public:
 
   constexpr void __cordl_internal_set_m_list(::System::Collections::SortedList* value);
 
-  /// @brief Method .ctor, addr 0x68831f4, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x686a46c, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Count, addr 0x6884d20, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_Count, addr 0x686bf98, size 0x20, virtual false, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_Item, addr 0x68836c8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x686a940, size 0x20, virtual false, abstract: false, final false
   inline ::System::Object* get_Item(::StringW s);
 
-  /// @brief Method get_SyncRoot, addr 0x68836a8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_SyncRoot, addr 0x686a920, size 0x20, virtual false, abstract: false, final false
   inline ::System::Object* get_SyncRoot();
 
-  /// @brief Method get_Values, addr 0x6884b88, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_Values, addr 0x686be00, size 0x20, virtual false, abstract: false, final false
   inline ::System::Collections::ICollection* get_Values();
 
-  /// @brief Method set_Item, addr 0x68836e8, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x686a960, size 0xf8, virtual false, abstract: false, final false
   inline void set_Item(::StringW s, ::System::Object* value);
 
 protected:
@@ -156,7 +156,7 @@ public:
   PathList(PathList const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12497 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12495 };
 
   /// @brief Field m_list, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::SortedList* ___m_list;

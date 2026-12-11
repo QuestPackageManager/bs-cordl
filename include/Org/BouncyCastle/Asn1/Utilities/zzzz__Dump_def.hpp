@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Utilities/Dump.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Dump)
 // Forward declare root types
 namespace Org::BouncyCastle::Asn1::Utilities {
@@ -21,12 +21,12 @@ namespace Org::BouncyCastle::Asn1::Utilities {
 class CORDL_TYPE Dump : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Main, addr 0x3806058, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method Main, addr 0x37f0870, size 0x168, virtual false, abstract: false, final false
   static inline void Main(::ArrayW<::StringW> args);
 
   static inline ::Org::BouncyCastle::Asn1::Utilities::Dump* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3806054, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37f086c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

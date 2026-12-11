@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Component.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Component)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -55,33 +55,33 @@ public:
   __declspec(property(get = get_transform)) ::UnityW<::UnityEngine::Transform> transform;
 
   /// [FreeFunction("BroadcastMessage", HasExplicitThis = true)]
-  /// @brief Method BroadcastMessage, addr 0x6f76550, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method BroadcastMessage, addr 0x6f5d7c8, size 0x184, virtual false, abstract: false, final false
   inline void BroadcastMessage(::StringW methodName, /* [DefaultValue("null")] */ ::System::Object* parameter,
                                /* [DefaultValue("SendMessageOptions.RequireReceiver")] */ ::UnityEngine::SendMessageOptions options);
 
-  /// @brief Method BroadcastMessage_Injected, addr 0x6f766d4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method BroadcastMessage_Injected, addr 0x6f5d94c, size 0x5c, virtual false, abstract: false, final false
   static inline void BroadcastMessage_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> methodName, /* [DefaultValue("null")] */ ::System::Object* parameter,
                                                /* [DefaultValue("SendMessageOptions.RequireReceiver")] */ ::UnityEngine::SendMessageOptions options);
 
-  /// @brief Method CompareTag, addr 0x6f7634c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method CompareTag, addr 0x6f5d5c4, size 0x20, virtual false, abstract: false, final false
   inline bool CompareTag(::StringW tag);
 
   /// [TypeInferenceRule((UnityEngineInternal.TypeInferenceRules)0)]
-  /// @brief Method GetComponent, addr 0x6f75858, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetComponent, addr 0x6f5cad0, size 0x20, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Component> GetComponent(::System::Type* type);
 
   /// @brief Method GetComponent, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline T GetComponent();
 
   /// [FreeFunction(HasExplicitThis = true, ThrowsException = true)]
-  /// @brief Method GetComponentFastPath, addr 0x6f759d0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetComponentFastPath, addr 0x6f5cc48, size 0x98, virtual false, abstract: false, final false
   inline void GetComponentFastPath(::System::Type* type, ::System::IntPtr oneFurtherThanResultValue);
 
-  /// @brief Method GetComponentFastPath_Injected, addr 0x6f75a68, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetComponentFastPath_Injected, addr 0x6f5cce0, size 0x54, virtual false, abstract: false, final false
   static inline void GetComponentFastPath_Injected(::System::IntPtr _unity_self, ::System::Type* type, ::System::IntPtr oneFurtherThanResultValue);
 
   /// [TypeInferenceRule((UnityEngineInternal.TypeInferenceRules)0)]
-  /// @brief Method GetComponentInChildren, addr 0x6f75b70, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GetComponentInChildren, addr 0x6f5cde8, size 0x30, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Component> GetComponentInChildren(::System::Type* t, bool includeInactive);
 
   /// [ExcludeFromDocs]
@@ -92,7 +92,7 @@ public:
   template <typename T> inline T GetComponentInChildren(/* [DefaultValue("false")] */ bool includeInactive);
 
   /// [TypeInferenceRule((UnityEngineInternal.TypeInferenceRules)0)]
-  /// @brief Method GetComponentInParent, addr 0x6f75dc8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GetComponentInParent, addr 0x6f5d040, size 0x30, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Component> GetComponentInParent(::System::Type* t, bool includeInactive);
 
   /// @brief Method GetComponentInParent, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -101,7 +101,7 @@ public:
   /// @brief Method GetComponentInParent, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline T GetComponentInParent(/* [DefaultValue("false")] */ bool includeInactive);
 
-  /// @brief Method GetComponents, addr 0x6f76020, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetComponents, addr 0x6f5d298, size 0x20, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Component>> GetComponents(::System::Type* type);
 
   /// @brief Method GetComponents, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -110,17 +110,17 @@ public:
   /// @brief Method GetComponents, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline void GetComponents(::System::Collections::Generic::List_1<T>* results);
 
-  /// @brief Method GetComponents, addr 0x6f761c0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetComponents, addr 0x6f5d438, size 0x4, virtual false, abstract: false, final false
   inline void GetComponents(::System::Type* type, ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Component>>* results);
 
   /// [FreeFunction(HasExplicitThis = true, ThrowsException = true)]
-  /// @brief Method GetComponentsForListInternal, addr 0x6f760d4, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetComponentsForListInternal, addr 0x6f5d34c, size 0x98, virtual false, abstract: false, final false
   inline void GetComponentsForListInternal(::System::Type* searchType, ::System::Object* resultList);
 
-  /// @brief Method GetComponentsForListInternal_Injected, addr 0x6f7616c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetComponentsForListInternal_Injected, addr 0x6f5d3e4, size 0x54, virtual false, abstract: false, final false
   static inline void GetComponentsForListInternal_Injected(::System::IntPtr _unity_self, ::System::Type* searchType, ::System::Object* resultList);
 
-  /// @brief Method GetComponentsInChildren, addr 0x6f75d00, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GetComponentsInChildren, addr 0x6f5cf78, size 0x30, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Component>> GetComponentsInChildren(::System::Type* t, bool includeInactive);
 
   /// @brief Method GetComponentsInChildren, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -135,7 +135,7 @@ public:
   /// @brief Method GetComponentsInChildren, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline void GetComponentsInChildren(::System::Collections::Generic::List_1<T>* results);
 
-  /// @brief Method GetComponentsInParent, addr 0x6f75f58, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GetComponentsInParent, addr 0x6f5d1d0, size 0x30, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Component>> GetComponentsInParent(::System::Type* t, /* [DefaultValue("false")] */ bool includeInactive);
 
   /// @brief Method GetComponentsInParent, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -150,10 +150,10 @@ public:
   static inline ::UnityEngine::Component* New_ctor();
 
   /// [FreeFunction("SendMessage", HasExplicitThis = true)]
-  /// @brief Method SendMessage, addr 0x6f76370, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method SendMessage, addr 0x6f5d5e8, size 0x184, virtual false, abstract: false, final false
   inline void SendMessage(::StringW methodName, ::System::Object* value, ::UnityEngine::SendMessageOptions options);
 
-  /// @brief Method SendMessage_Injected, addr 0x6f764f4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method SendMessage_Injected, addr 0x6f5d76c, size 0x5c, virtual false, abstract: false, final false
   static inline void SendMessage_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> methodName, ::System::Object* value,
                                           ::UnityEngine::SendMessageOptions options);
 
@@ -161,27 +161,27 @@ public:
   template <typename T> inline bool TryGetComponent(::by_ref<T> component);
 
   /// [TypeInferenceRule((UnityEngineInternal.TypeInferenceRules)0)]
-  /// @brief Method TryGetComponent, addr 0x6f75abc, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method TryGetComponent, addr 0x6f5cd34, size 0x30, virtual false, abstract: false, final false
   inline bool TryGetComponent(::System::Type* type, ::by_ref<::UnityEngine::Component*> component);
 
-  /// @brief Method .ctor, addr 0x6f74f08, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f5c180, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [FreeFunction("GetGameObject", HasExplicitThis = true)]
-  /// @brief Method get_gameObject, addr 0x6f756cc, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method get_gameObject, addr 0x6f5c944, size 0x150, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_gameObject();
 
-  /// @brief Method get_gameObject_Injected, addr 0x6f7581c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_gameObject_Injected, addr 0x6f5ca94, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_gameObject_Injected(::System::IntPtr _unity_self);
 
   /// [FreeFunction("GetTransform", HasExplicitThis = true, ThrowsException = true)]
-  /// @brief Method get_transform, addr 0x6f75540, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method get_transform, addr 0x6f5c7b8, size 0x150, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_transform();
 
-  /// @brief Method get_transform_Injected, addr 0x6f75690, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_transform_Injected, addr 0x6f5c908, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_transform_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method set_tag, addr 0x6f761c4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_tag, addr 0x6f5d43c, size 0x20, virtual false, abstract: false, final false
   inline void set_tag(::StringW value);
 
 protected:
@@ -199,7 +199,7 @@ public:
   Component(Component const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9926 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9924 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

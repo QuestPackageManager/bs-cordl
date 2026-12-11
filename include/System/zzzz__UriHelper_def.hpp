@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/UriHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(UriHelper)
 namespace System {
@@ -31,44 +31,44 @@ public:
   /// @brief Field HexUpperChars, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_HexUpperChars, put = setStaticF_HexUpperChars)) ::ArrayW<char16_t> HexUpperChars;
 
-  /// @brief Method EnsureDestinationSize, addr 0x67dc468, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method EnsureDestinationSize, addr 0x67c36e0, size 0x134, virtual false, abstract: false, final false
   static inline ::ArrayW<char16_t> EnsureDestinationSize(char16_t* pStr, ::ArrayW<char16_t> dest, int32_t currentInputPos, int16_t charsToAdd, int16_t minReallocateChars, ::by_ref<int32_t> destPos,
                                                          int32_t prevInputPos);
 
-  /// @brief Method EscapeAsciiChar, addr 0x67dbbcc, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method EscapeAsciiChar, addr 0x67c2e44, size 0x10c, virtual false, abstract: false, final false
   static inline void EscapeAsciiChar(char16_t ch, ::ArrayW<char16_t> to, ::by_ref<int32_t> pos);
 
-  /// @brief Method EscapeString, addr 0x67dbee0, size 0x588, virtual false, abstract: false, final false
+  /// @brief Method EscapeString, addr 0x67c3158, size 0x588, virtual false, abstract: false, final false
   static inline ::ArrayW<char16_t> EscapeString(::StringW input, int32_t start, int32_t end, ::ArrayW<char16_t> dest, ::by_ref<int32_t> destPos, bool isUriString, char16_t force1, char16_t force2,
                                                 char16_t rsvd);
 
-  /// @brief Method EscapedAscii, addr 0x67db5e0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method EscapedAscii, addr 0x67c2858, size 0x78, virtual false, abstract: false, final false
   static inline char16_t EscapedAscii(char16_t digit, char16_t next);
 
-  /// @brief Method Is3986Unreserved, addr 0x67dd2a8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Is3986Unreserved, addr 0x67c4520, size 0xac, virtual false, abstract: false, final false
   static inline bool Is3986Unreserved(char16_t c);
 
-  /// @brief Method IsNotSafeForUnescape, addr 0x67db658, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method IsNotSafeForUnescape, addr 0x67c28d0, size 0x88, virtual false, abstract: false, final false
   static inline bool IsNotSafeForUnescape(char16_t ch);
 
-  /// @brief Method IsReservedUnreservedOrHash, addr 0x67dc698, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method IsReservedUnreservedOrHash, addr 0x67c3910, size 0x120, virtual false, abstract: false, final false
   static inline bool IsReservedUnreservedOrHash(char16_t c);
 
-  /// @brief Method IsUnreserved, addr 0x67dc59c, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method IsUnreserved, addr 0x67c3814, size 0xfc, virtual false, abstract: false, final false
   static inline bool IsUnreserved(char16_t c);
 
-  /// @brief Method MatchUTF8Sequence, addr 0x67db6e0, size 0x4ec, virtual false, abstract: false, final false
+  /// @brief Method MatchUTF8Sequence, addr 0x67c2958, size 0x4ec, virtual false, abstract: false, final false
   static inline void MatchUTF8Sequence(char16_t* pDest, ::ArrayW<char16_t> dest, ::by_ref<int32_t> destOffset, ::ArrayW<char16_t> unescapedChars, int32_t charCount, ::ArrayW<uint8_t> bytes,
                                        int32_t byteCount, bool isQuery, bool iriParsing);
 
-  /// @brief Method TestForSubPath, addr 0x67dbd1c, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method TestForSubPath, addr 0x67c2f94, size 0x1c4, virtual false, abstract: false, final false
   static inline bool TestForSubPath(char16_t* pMe, uint16_t meLength, char16_t* pShe, uint16_t sheLength, bool ignoreCase);
 
-  /// @brief Method UnescapeString, addr 0x67dc7b8, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method UnescapeString, addr 0x67c3a30, size 0x110, virtual false, abstract: false, final false
   static inline ::ArrayW<char16_t> UnescapeString(::StringW input, int32_t start, int32_t end, ::ArrayW<char16_t> dest, ::by_ref<int32_t> destPosition, char16_t rsvd1, char16_t rsvd2, char16_t rsvd3,
                                                   ::System::UnescapeMode unescapeMode, ::System::UriParser* syntax, bool isQuery);
 
-  /// @brief Method UnescapeString, addr 0x67dc8c8, size 0x97c, virtual false, abstract: false, final false
+  /// @brief Method UnescapeString, addr 0x67c3b40, size 0x97c, virtual false, abstract: false, final false
   static inline ::ArrayW<char16_t> UnescapeString(char16_t* pStr, int32_t start, int32_t end, ::ArrayW<char16_t> dest, ::by_ref<int32_t> destPosition, char16_t rsvd1, char16_t rsvd2, char16_t rsvd3,
                                                   ::System::UnescapeMode unescapeMode, ::System::UriParser* syntax, bool isQuery);
 
@@ -91,7 +91,7 @@ public:
   UriHelper(UriHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12015 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12013 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

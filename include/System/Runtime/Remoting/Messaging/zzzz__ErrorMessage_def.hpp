@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Messaging/ErrorMessage.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ErrorMessage)
 namespace System::Collections {
@@ -73,7 +73,7 @@ public:
   /// @brief Convert operator to "::System::Runtime::Remoting::Messaging::IMethodMessage"
   constexpr operator ::System::Runtime::Remoting::Messaging::IMethodMessage*() noexcept;
 
-  /// @brief Method GetArg, addr 0x5f9a2c8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetArg, addr 0x5f81534, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* GetArg(int32_t arg_num);
 
   static inline ::System::Runtime::Remoting::Messaging::ErrorMessage* New_ctor();
@@ -84,34 +84,34 @@ public:
 
   constexpr void __cordl_internal_set__uri(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f90ad0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f77d3c, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_ArgCount, addr 0x5f9a210, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_ArgCount, addr 0x5f8147c, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_ArgCount();
 
-  /// @brief Method get_Args, addr 0x5f9a218, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_Args, addr 0x5f81484, size 0x8, virtual true, abstract: false, final true
   inline ::ArrayW<::System::Object*> get_Args();
 
-  /// @brief Method get_LogicalCallContext, addr 0x5f9a2d0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_LogicalCallContext, addr 0x5f8153c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Runtime::Remoting::Messaging::LogicalCallContext* get_LogicalCallContext();
 
-  /// @brief Method get_MethodBase, addr 0x5f9a220, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_MethodBase, addr 0x5f8148c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Reflection::MethodBase* get_MethodBase();
 
-  /// @brief Method get_MethodName, addr 0x5f9a228, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method get_MethodName, addr 0x5f81494, size 0x44, virtual true, abstract: false, final true
   inline ::StringW get_MethodName();
 
-  /// @brief Method get_MethodSignature, addr 0x5f9a26c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_MethodSignature, addr 0x5f814d8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* get_MethodSignature();
 
-  /// @brief Method get_Properties, addr 0x5f9a274, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Properties, addr 0x5f814e0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Collections::IDictionary* get_Properties();
 
-  /// @brief Method get_TypeName, addr 0x5f9a27c, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method get_TypeName, addr 0x5f814e8, size 0x44, virtual true, abstract: false, final true
   inline ::StringW get_TypeName();
 
-  /// @brief Method get_Uri, addr 0x5f9a2c0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_Uri, addr 0x5f8152c, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_Uri();
 
   /// @brief Convert to "::System::Runtime::Remoting::Messaging::IMessage"

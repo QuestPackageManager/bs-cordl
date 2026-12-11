@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Internal/Threading/Tasks/Tracing/TaskTrace.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -26,21 +26,21 @@ public:
   /// @brief Field s_callbacks, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_callbacks, put = setStaticF_s_callbacks)) ::Internal::Runtime::Augments::TaskTraceCallbacks* s_callbacks;
 
-  /// @brief Method TaskScheduled, addr 0x5f1c194, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method TaskScheduled, addr 0x5f03400, size 0xa4, virtual false, abstract: false, final false
   static inline void TaskScheduled(int32_t OriginatingTaskSchedulerID, int32_t OriginatingTaskID, int32_t TaskID, int32_t CreatingTaskID, int32_t TaskCreationOptions);
 
-  /// @brief Method TaskWaitBegin_Asynchronous, addr 0x5f1bffc, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method TaskWaitBegin_Asynchronous, addr 0x5f03268, size 0x88, virtual false, abstract: false, final false
   static inline void TaskWaitBegin_Asynchronous(int32_t OriginatingTaskSchedulerID, int32_t OriginatingTaskID, int32_t TaskID);
 
-  /// @brief Method TaskWaitBegin_Synchronous, addr 0x5f1c084, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method TaskWaitBegin_Synchronous, addr 0x5f032f0, size 0x88, virtual false, abstract: false, final false
   static inline void TaskWaitBegin_Synchronous(int32_t OriginatingTaskSchedulerID, int32_t OriginatingTaskID, int32_t TaskID);
 
-  /// @brief Method TaskWaitEnd, addr 0x5f1c10c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method TaskWaitEnd, addr 0x5f03378, size 0x88, virtual false, abstract: false, final false
   static inline void TaskWaitEnd(int32_t OriginatingTaskSchedulerID, int32_t OriginatingTaskID, int32_t TaskID);
 
   static inline ::Internal::Runtime::Augments::TaskTraceCallbacks* getStaticF_s_callbacks();
 
-  /// @brief Method get_Enabled, addr 0x5f1bf98, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_Enabled, addr 0x5f03204, size 0x64, virtual false, abstract: false, final false
   static inline bool get_Enabled();
 
   static inline void setStaticF_s_callbacks(::Internal::Runtime::Augments::TaskTraceCallbacks* value);

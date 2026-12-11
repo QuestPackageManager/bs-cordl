@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Esf/OtherHash.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(OtherHash)
 namespace Org::BouncyCastle::Asn1::Esf {
@@ -50,10 +50,10 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Asn1::IAsn1Choice"
   constexpr operator ::Org::BouncyCastle::Asn1::IAsn1Choice*() noexcept;
 
-  /// @brief Method GetHashValue, addr 0x36259ac, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GetHashValue, addr 0x36101c4, size 0x30, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetHashValue();
 
-  /// @brief Method GetInstance, addr 0x3623cc0, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x360e4d8, size 0x11c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Esf::OtherHash* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::Esf::OtherHash* New_ctor(::Org::BouncyCastle::Asn1::Esf::OtherHashAlgAndValue* otherHash);
@@ -62,7 +62,7 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::Esf::OtherHash* New_ctor(::Org::BouncyCastle::Asn1::Asn1OctetString* sha1Hash);
 
-  /// @brief Method ToAsn1Object, addr 0x36259f8, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x3610210, size 0x20, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::Esf::OtherHashAlgAndValue* const& __cordl_internal_get_otherHash() const;
@@ -77,16 +77,16 @@ public:
 
   constexpr void __cordl_internal_set_sha1Hash(::Org::BouncyCastle::Asn1::Asn1OctetString* value);
 
-  /// @brief Method .ctor, addr 0x362580c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3610024, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Esf::OtherHashAlgAndValue* otherHash);
 
-  /// @brief Method .ctor, addr 0x3625864, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x361007c, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> sha1Hash);
 
-  /// @brief Method .ctor, addr 0x3625630, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x360fe48, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1OctetString* sha1Hash);
 
-  /// @brief Method get_HashAlgorithm, addr 0x3625918, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_HashAlgorithm, addr 0x3610130, size 0x94, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* get_HashAlgorithm();
 
   /// @brief Convert to "::Org::BouncyCastle::Asn1::IAsn1Choice"

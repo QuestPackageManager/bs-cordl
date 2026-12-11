@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlComplianceUtil.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlComplianceUtil)
 // Forward declare root types
 namespace System::Xml {
@@ -20,10 +20,10 @@ namespace System::Xml {
 class CORDL_TYPE XmlComplianceUtil : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CDataNormalize, addr 0x673f5d8, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method CDataNormalize, addr 0x6726850, size 0x1f8, virtual false, abstract: false, final false
   static inline ::StringW CDataNormalize(::StringW value);
 
-  /// @brief Method NonCDataNormalize, addr 0x673f2c8, size 0x310, virtual false, abstract: false, final false
+  /// @brief Method NonCDataNormalize, addr 0x6726540, size 0x310, virtual false, abstract: false, final false
   static inline ::StringW NonCDataNormalize(::StringW value);
 
 protected:
@@ -41,7 +41,7 @@ public:
   XmlComplianceUtil(XmlComplianceUtil const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11404 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11402 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

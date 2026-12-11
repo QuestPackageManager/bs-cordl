@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Users/InputUserSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(InputUserSettings)
 namespace System {
@@ -93,7 +93,7 @@ public:
 
   __declspec(property(get = get_vibrationStrength, put = set_vibrationStrength)) float_t vibrationStrength;
 
-  /// @brief Method Apply, addr 0x69fbb28, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Apply, addr 0x69e2da0, size 0x4, virtual true, abstract: false, final false
   inline void Apply(::UnityEngine::InputSystem::IInputActionCollection* actions);
 
   static inline ::UnityEngine::InputSystem::Users::InputUserSettings* New_ctor();
@@ -176,103 +176,103 @@ public:
 
   constexpr void __cordl_internal_set_m_CustomBindings(::StringW value);
 
-  /// @brief Method .ctor, addr 0x69fbb2c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69e2da4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_customBindings, addr 0x69fba68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_customBindings, addr 0x69e2ce0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_customBindings();
 
   /// [CompilerGenerated]
-  /// @brief Method get_invertMouseX, addr 0x69fba78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_invertMouseX, addr 0x69e2cf0, size 0x8, virtual false, abstract: false, final false
   inline bool get_invertMouseX();
 
   /// [CompilerGenerated]
-  /// @brief Method get_invertMouseY, addr 0x69fba88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_invertMouseY, addr 0x69e2d00, size 0x8, virtual false, abstract: false, final false
   inline bool get_invertMouseY();
 
   /// [CompilerGenerated]
-  /// @brief Method get_invertStickX, addr 0x69fbab8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_invertStickX, addr 0x69e2d30, size 0x8, virtual false, abstract: false, final false
   inline bool get_invertStickX();
 
   /// [CompilerGenerated]
-  /// @brief Method get_invertStickY, addr 0x69fbac8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_invertStickY, addr 0x69e2d40, size 0x8, virtual false, abstract: false, final false
   inline bool get_invertStickY();
 
   /// [CompilerGenerated]
-  /// @brief Method get_mouseSensitivity, addr 0x69fbaa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mouseSensitivity, addr 0x69e2d20, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<float_t> get_mouseSensitivity();
 
   /// [CompilerGenerated]
-  /// @brief Method get_mouseSmoothing, addr 0x69fba98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mouseSmoothing, addr 0x69e2d10, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<float_t> get_mouseSmoothing();
 
   /// [CompilerGenerated]
-  /// @brief Method get_swapBumpers, addr 0x69fbae8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_swapBumpers, addr 0x69e2d60, size 0x8, virtual false, abstract: false, final false
   inline bool get_swapBumpers();
 
   /// [CompilerGenerated]
-  /// @brief Method get_swapDpadAndLeftStick, addr 0x69fbb08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_swapDpadAndLeftStick, addr 0x69e2d80, size 0x8, virtual false, abstract: false, final false
   inline bool get_swapDpadAndLeftStick();
 
   /// [CompilerGenerated]
-  /// @brief Method get_swapSticks, addr 0x69fbad8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_swapSticks, addr 0x69e2d50, size 0x8, virtual false, abstract: false, final false
   inline bool get_swapSticks();
 
   /// [CompilerGenerated]
-  /// @brief Method get_swapTriggers, addr 0x69fbaf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_swapTriggers, addr 0x69e2d70, size 0x8, virtual false, abstract: false, final false
   inline bool get_swapTriggers();
 
   /// [CompilerGenerated]
-  /// @brief Method get_vibrationStrength, addr 0x69fbb18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_vibrationStrength, addr 0x69e2d90, size 0x8, virtual false, abstract: false, final false
   inline float_t get_vibrationStrength();
 
   /// [CompilerGenerated]
-  /// @brief Method set_customBindings, addr 0x69fba70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_customBindings, addr 0x69e2ce8, size 0x8, virtual false, abstract: false, final false
   inline void set_customBindings(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_invertMouseX, addr 0x69fba80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_invertMouseX, addr 0x69e2cf8, size 0x8, virtual false, abstract: false, final false
   inline void set_invertMouseX(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_invertMouseY, addr 0x69fba90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_invertMouseY, addr 0x69e2d08, size 0x8, virtual false, abstract: false, final false
   inline void set_invertMouseY(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_invertStickX, addr 0x69fbac0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_invertStickX, addr 0x69e2d38, size 0x8, virtual false, abstract: false, final false
   inline void set_invertStickX(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_invertStickY, addr 0x69fbad0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_invertStickY, addr 0x69e2d48, size 0x8, virtual false, abstract: false, final false
   inline void set_invertStickY(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_mouseSensitivity, addr 0x69fbab0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_mouseSensitivity, addr 0x69e2d28, size 0x8, virtual false, abstract: false, final false
   inline void set_mouseSensitivity(::System::Nullable_1<float_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_mouseSmoothing, addr 0x69fbaa0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_mouseSmoothing, addr 0x69e2d18, size 0x8, virtual false, abstract: false, final false
   inline void set_mouseSmoothing(::System::Nullable_1<float_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_swapBumpers, addr 0x69fbaf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_swapBumpers, addr 0x69e2d68, size 0x8, virtual false, abstract: false, final false
   inline void set_swapBumpers(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_swapDpadAndLeftStick, addr 0x69fbb10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_swapDpadAndLeftStick, addr 0x69e2d88, size 0x8, virtual false, abstract: false, final false
   inline void set_swapDpadAndLeftStick(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_swapSticks, addr 0x69fbae0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_swapSticks, addr 0x69e2d58, size 0x8, virtual false, abstract: false, final false
   inline void set_swapSticks(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_swapTriggers, addr 0x69fbb00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_swapTriggers, addr 0x69e2d78, size 0x8, virtual false, abstract: false, final false
   inline void set_swapTriggers(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_vibrationStrength, addr 0x69fbb20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_vibrationStrength, addr 0x69e2d98, size 0x8, virtual false, abstract: false, final false
   inline void set_vibrationStrength(float_t value);
 
 protected:
@@ -290,7 +290,7 @@ public:
   InputUserSettings(InputUserSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10826 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10824 };
 
   /// [CompilerGenerated]
   /// @brief Field <customBindings>k__BackingField, offset: 0x10, size: 0x8, def value: None

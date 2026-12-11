@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRSemanticClassification.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OVRSemanticClassification)
 namespace GlobalNamespace {
 class IOVRSceneComponent;
@@ -42,18 +42,18 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IOVRSceneComponent"
   constexpr operator ::GlobalNamespace::IOVRSceneComponent*() noexcept;
 
-  /// @brief Method Awake, addr 0x6327fc0, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x630f22c, size 0xd8, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method Contains, addr 0x6327ea8, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x630f114, size 0x118, virtual false, abstract: false, final false
   inline bool Contains(::StringW label);
 
-  /// @brief Method IOVRSceneComponent.Initialize, addr 0x6328098, size 0x150, virtual true, abstract: false, final true
+  /// @brief Method IOVRSceneComponent.Initialize, addr 0x630f304, size 0x150, virtual true, abstract: false, final true
   inline void IOVRSceneComponent_Initialize();
 
   static inline ::GlobalNamespace::OVRSemanticClassification* New_ctor();
 
-  /// @brief Method ValidateAndUpgradeLabels, addr 0x63281e8, size 0x458, virtual false, abstract: false, final false
+  /// @brief Method ValidateAndUpgradeLabels, addr 0x630f454, size 0x458, virtual false, abstract: false, final false
   static inline ::StringW ValidateAndUpgradeLabels(::StringW labels);
 
   constexpr ::System::Collections::Generic::List_1<::StringW>* const& __cordl_internal_get__labels() const;
@@ -62,10 +62,10 @@ public:
 
   constexpr void __cordl_internal_set__labels(::System::Collections::Generic::List_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x6328640, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x630f8ac, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Labels, addr 0x6327ea0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Labels, addr 0x630f10c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::StringW>* get_Labels();
 
   /// @brief Convert to "::GlobalNamespace::IOVRSceneComponent"
@@ -89,7 +89,7 @@ public:
   static constexpr char16_t LabelSeparator{ u',' };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7827 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7825 };
 
   /// @brief Field _labels, offset: 0x20, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::StringW>* ____labels;

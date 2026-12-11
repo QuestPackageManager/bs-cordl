@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/DateTimeConstantAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__CustomConstantAttribute_def.hpp"
@@ -35,7 +35,7 @@ public:
 
   constexpr void __cordl_internal_set__date(::System::DateTime value);
 
-  /// @brief Method get_Value, addr 0x5fc4dcc, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method get_Value, addr 0x5fac038, size 0x60, virtual true, abstract: false, final false
   inline ::System::Object* get_Value();
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SpectrogramRow.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MeshRenderer_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SpectrogramRow)
 namespace GlobalNamespace {
@@ -43,12 +43,12 @@ public:
   /// @brief Field _spectrogramDataID, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF__spectrogramDataID, put = setStaticF__spectrogramDataID)) int32_t _spectrogramDataID;
 
-  /// @brief Method Awake, addr 0x5e002b4, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5de7424, size 0xcc, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::SpectrogramRow* New_ctor();
 
-  /// @brief Method Update, addr 0x5e00380, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5de74f0, size 0x120, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr int32_t const& __cordl_internal_get__dataIndex() const;
@@ -69,7 +69,7 @@ public:
 
   constexpr void __cordl_internal_set__spectrogramData(::UnityW<::GlobalNamespace::BasicSpectrogramData> value);
 
-  /// @brief Method .ctor, addr 0x5e004a0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de7610, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::MaterialPropertyBlock* getStaticF__materialPropertyBlock();

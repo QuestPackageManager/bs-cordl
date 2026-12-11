@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cms/SignerInfoGeneratorBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SignerInfoGeneratorBuilder)
 namespace Org::BouncyCastle::Asn1::Cms {
@@ -45,24 +45,24 @@ public:
   /// @brief Field unsignedGen, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_unsignedGen, put = __cordl_internal_set_unsignedGen)) ::Org::BouncyCastle::Cms::CmsAttributeTableGenerator* unsignedGen;
 
-  /// @brief Method Build, addr 0x3983ca8, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method Build, addr 0x396e4c0, size 0x114, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Cms::SignerInfoGenerator* Build(::Org::BouncyCastle::Crypto::ISignatureFactory* contentSigner, ::Org::BouncyCastle::X509::X509Certificate* certificate);
 
-  /// @brief Method Build, addr 0x3983ee4, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Build, addr 0x396e6fc, size 0xa4, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Cms::SignerInfoGenerator* Build(::Org::BouncyCastle::Crypto::ISignatureFactory* signerFactory, ::ArrayW<uint8_t> subjectKeyIdentifier);
 
-  /// @brief Method CreateGenerator, addr 0x3983dbc, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method CreateGenerator, addr 0x396e5d4, size 0x128, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Cms::SignerInfoGenerator* CreateGenerator(::Org::BouncyCastle::Crypto::ISignatureFactory* contentSigner, ::Org::BouncyCastle::Asn1::Cms::SignerIdentifier* sigId);
 
   static inline ::Org::BouncyCastle::Cms::SignerInfoGeneratorBuilder* New_ctor();
 
-  /// @brief Method SetDirectSignature, addr 0x3983c90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetDirectSignature, addr 0x396e4a8, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Cms::SignerInfoGeneratorBuilder* SetDirectSignature(bool hasNoSignedAttributes);
 
-  /// @brief Method WithSignedAttributeGenerator, addr 0x3983c98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method WithSignedAttributeGenerator, addr 0x396e4b0, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Cms::SignerInfoGeneratorBuilder* WithSignedAttributeGenerator(::Org::BouncyCastle::Cms::CmsAttributeTableGenerator* signedGen);
 
-  /// @brief Method WithUnsignedAttributeGenerator, addr 0x3983ca0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method WithUnsignedAttributeGenerator, addr 0x396e4b8, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Cms::SignerInfoGeneratorBuilder* WithUnsignedAttributeGenerator(::Org::BouncyCastle::Cms::CmsAttributeTableGenerator* unsignedGen);
 
   constexpr bool const& __cordl_internal_get_directSignature() const;
@@ -83,7 +83,7 @@ public:
 
   constexpr void __cordl_internal_set_unsignedGen(::Org::BouncyCastle::Cms::CmsAttributeTableGenerator* value);
 
-  /// @brief Method .ctor, addr 0x3983c8c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x396e4a4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

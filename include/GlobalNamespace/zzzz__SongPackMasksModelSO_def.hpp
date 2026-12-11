@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SongPackMasksModelSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
 #include "GlobalNamespace/zzzz__SongPackMasksModelItem_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SongPackMasksModelSO)
 namespace GlobalNamespace {
 class SongPackMasksModelItem;
@@ -57,13 +57,13 @@ public:
 
   constexpr void __cordl_internal_set__defaultSongPackMaskItems(::System::Collections::Generic::List_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x39f439c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39debb4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_customSongPackMaskItems, addr 0x39f4394, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_customSongPackMaskItems, addr 0x39debac, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::SongPackMasksModelItem*> get_customSongPackMaskItems();
 
-  /// @brief Method get_defaultSongPackMaskItems, addr 0x39f438c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_defaultSongPackMaskItems, addr 0x39deba4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::StringW>* get_defaultSongPackMaskItems();
 
 protected:
@@ -81,7 +81,7 @@ public:
   SongPackMasksModelSO(SongPackMasksModelSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14589 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14587 };
 
   /// [SerializeField]
   /// @brief Field _defaultSongPackMaskItems, offset: 0x18, size: 0x8, def value: None

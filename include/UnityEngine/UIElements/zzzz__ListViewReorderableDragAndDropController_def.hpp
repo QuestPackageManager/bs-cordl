@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ListViewReorderableDragAndDropController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BaseReorderableDragAndDropController_def.hpp"
@@ -31,12 +31,12 @@ public:
   /// @brief Field m_ListView, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_m_ListView, put = __cordl_internal_set_m_ListView)) ::UnityEngine::UIElements::BaseListView* m_ListView;
 
-  /// @brief Method HandleDragAndDrop, addr 0x725d640, size 0x154, virtual true, abstract: false, final false
+  /// @brief Method HandleDragAndDrop, addr 0x72448c4, size 0x154, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::DragVisualMode HandleDragAndDrop(::UnityEngine::UIElements::IListDragAndDropArgs* args);
 
   static inline ::UnityEngine::UIElements::ListViewReorderableDragAndDropController* New_ctor(::UnityEngine::UIElements::BaseListView* view);
 
-  /// @brief Method OnDrop, addr 0x725d794, size 0x2f4, virtual true, abstract: false, final false
+  /// @brief Method OnDrop, addr 0x7244a18, size 0x2f4, virtual true, abstract: false, final false
   inline void OnDrop(::UnityEngine::UIElements::IListDragAndDropArgs* args);
 
   constexpr ::UnityEngine::UIElements::BaseListView* const& __cordl_internal_get_m_ListView() const;
@@ -45,7 +45,7 @@ public:
 
   constexpr void __cordl_internal_set_m_ListView(::UnityEngine::UIElements::BaseListView* value);
 
-  /// @brief Method .ctor, addr 0x725d61c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72448a0, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::BaseListView* view);
 
 protected:

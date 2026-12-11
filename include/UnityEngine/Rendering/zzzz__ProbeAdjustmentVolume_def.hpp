@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ProbeAdjustmentVolume.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -90,7 +90,7 @@ public:
   static ::UnityEngine::Rendering::ProbeAdjustmentVolume_Shape const Sphere;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8950 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8948 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -169,7 +169,7 @@ public:
   static ::UnityEngine::Rendering::ProbeAdjustmentVolume_Mode const OverrideVirtualOffsetSettings;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8951 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8949 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -228,7 +228,7 @@ public:
   static ::UnityEngine::Rendering::ProbeAdjustmentVolume_RenderingLayerMaskOperation const Remove;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8952 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8950 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -287,7 +287,7 @@ public:
   static ::UnityEngine::Rendering::ProbeAdjustmentVolume_Version const Mode;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8953 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8951 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -399,10 +399,10 @@ public:
 
   static inline ::UnityEngine::Rendering::ProbeAdjustmentVolume* New_ctor();
 
-  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize, addr 0x6be0d14, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize, addr 0x6bc7f8c, size 0x44, virtual true, abstract: false, final true
   inline void UnityEngine_ISerializationCallbackReceiver_OnAfterDeserialize();
 
-  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize, addr 0x6be0cfc, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize, addr 0x6bc7f74, size 0x18, virtual true, abstract: false, final true
   inline void UnityEngine_ISerializationCallbackReceiver_OnBeforeSerialize();
 
   constexpr int32_t const& __cordl_internal_get_directSampleCount() const;
@@ -549,7 +549,7 @@ public:
 
   constexpr void __cordl_internal_set_virtualOffsetThreshold(float_t value);
 
-  /// @brief Method .ctor, addr 0x6bdc444, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bc36bc, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::UnityEngine::ISerializationCallbackReceiver"
@@ -570,7 +570,7 @@ public:
   ProbeAdjustmentVolume(ProbeAdjustmentVolume const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8954 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8952 };
 
   /// [Tooltip("Select the shape used for this Probe Adjustment Volume.")]
   /// @brief Field shape, offset: 0x20, size: 0x4, def value: None

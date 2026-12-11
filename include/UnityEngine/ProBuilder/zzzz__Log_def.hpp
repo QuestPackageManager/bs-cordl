@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Log.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/ProBuilder/zzzz__LogLevel_def.hpp"
 #include "UnityEngine/ProBuilder/zzzz__LogOutput_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Log)
 namespace System::Collections::Generic {
 template <typename T> class Stack_1;
@@ -50,64 +50,64 @@ public:
   /// @brief Field s_logStack, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_logStack, put = setStaticF_s_logStack)) ::System::Collections::Generic::Stack_1<::UnityEngine::ProBuilder::LogLevel>* s_logStack;
 
-  /// @brief Method ClearLogFile, addr 0x6b0c634, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method ClearLogFile, addr 0x6af38ac, size 0x94, virtual false, abstract: false, final false
   static inline void ClearLogFile();
 
   /// [Conditional("DEBUG")]
-  /// @brief Method Debug, addr 0x6b0bf88, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Debug, addr 0x6af3200, size 0x4, virtual false, abstract: false, final false
   static inline void Debug(::StringW format, /* [ParamArray] */ ::ArrayW<::System::Object*> values);
 
   /// [Conditional("DEBUG")]
-  /// @brief Method Debug, addr 0x6b0be58, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Debug, addr 0x6af30d0, size 0x5c, virtual false, abstract: false, final false
   static inline void Debug(::StringW message);
 
   /// [Conditional("DEBUG")]
   /// @brief Method Debug, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline void Debug(T value);
 
-  /// @brief Method DoPrint, addr 0x6b0beb4, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method DoPrint, addr 0x6af312c, size 0xd4, virtual false, abstract: false, final false
   static inline void DoPrint(::StringW message, ::UnityEngine::LogType type);
 
-  /// @brief Method Error, addr 0x6b0c18c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Error, addr 0x6af3404, size 0x7c, virtual false, abstract: false, final false
   static inline void Error(::StringW format, /* [ParamArray] */ ::ArrayW<::System::Object*> values);
 
-  /// @brief Method Error, addr 0x6affab0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Error, addr 0x6ae6d28, size 0x84, virtual false, abstract: false, final false
   static inline void Error(::StringW message);
 
-  /// @brief Method Info, addr 0x6b0bf8c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Info, addr 0x6af3204, size 0x7c, virtual false, abstract: false, final false
   static inline void Info(::StringW format, /* [ParamArray] */ ::ArrayW<::System::Object*> values);
 
-  /// @brief Method Info, addr 0x6b0c008, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Info, addr 0x6af3280, size 0x84, virtual false, abstract: false, final false
   static inline void Info(::StringW message);
 
   /// @brief Method NotNull, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline void NotNull(T obj, ::StringW message);
 
-  /// @brief Method PopLogLevel, addr 0x6b0bca8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method PopLogLevel, addr 0x6af2f20, size 0x90, virtual false, abstract: false, final false
   static inline void PopLogLevel();
 
-  /// @brief Method PrintToConsole, addr 0x6b0c208, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method PrintToConsole, addr 0x6af3480, size 0xf0, virtual false, abstract: false, final false
   static inline void PrintToConsole(::StringW message, ::UnityEngine::LogType type);
 
-  /// @brief Method PrintToFile, addr 0x6b0c2f8, size 0x33c, virtual false, abstract: false, final false
+  /// @brief Method PrintToFile, addr 0x6af3570, size 0x33c, virtual false, abstract: false, final false
   static inline void PrintToFile(::StringW message, ::StringW path);
 
-  /// @brief Method PushLogLevel, addr 0x6b0bc10, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method PushLogLevel, addr 0x6af2e88, size 0x98, virtual false, abstract: false, final false
   static inline void PushLogLevel(::UnityEngine::ProBuilder::LogLevel level);
 
-  /// @brief Method SetLogFile, addr 0x6b0bdf8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method SetLogFile, addr 0x6af3070, size 0x60, virtual false, abstract: false, final false
   static inline void SetLogFile(::StringW path);
 
-  /// @brief Method SetLogLevel, addr 0x6b0bd38, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method SetLogLevel, addr 0x6af2fb0, size 0x60, virtual false, abstract: false, final false
   static inline void SetLogLevel(::UnityEngine::ProBuilder::LogLevel level);
 
-  /// @brief Method SetOutput, addr 0x6b0bd98, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method SetOutput, addr 0x6af3010, size 0x60, virtual false, abstract: false, final false
   static inline void SetOutput(::UnityEngine::ProBuilder::LogOutput output);
 
-  /// @brief Method Warning, addr 0x6b0c08c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Warning, addr 0x6af3304, size 0x7c, virtual false, abstract: false, final false
   static inline void Warning(::StringW format, /* [ParamArray] */ ::ArrayW<::System::Object*> values);
 
-  /// @brief Method Warning, addr 0x6b0c108, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Warning, addr 0x6af3380, size 0x84, virtual false, abstract: false, final false
   static inline void Warning(::StringW message);
 
   /// [Conditional("CONSOLE_PRO_ENABLED")]
@@ -145,7 +145,7 @@ public:
   Log(Log const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17309 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17307 };
 
   /// @brief Field k_ProBuilderLogFileName offset 0xffffffff size 0x8
   static constexpr ::ConstString k_ProBuilderLogFileName{ u"ProBuilderLog.txt" };

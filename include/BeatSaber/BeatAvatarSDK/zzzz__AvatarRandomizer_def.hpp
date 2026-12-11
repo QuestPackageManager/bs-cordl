@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/BeatAvatarSDK/AvatarRandomizer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/BeatAvatarSDK/zzzz__RandomizeAvatarColorMap_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(AvatarRandomizer)
 namespace BeatSaber::BeatAvatarSDK {
 class AvatarData;
@@ -31,13 +31,13 @@ public:
   __declspec(property(get = getStaticF__randomizeColorsParamsCollection, put = setStaticF__randomizeColorsParamsCollection)) ::ArrayW<::BeatSaber::BeatAvatarSDK::RandomizeAvatarColorMap*>
       _randomizeColorsParamsCollection;
 
-  /// @brief Method RandomizeAll, addr 0x3524bbc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method RandomizeAll, addr 0x35183c4, size 0x70, virtual false, abstract: false, final false
   static inline void RandomizeAll(::BeatSaber::BeatAvatarSDK::AvatarData* avatarData, ::BeatSaber::BeatAvatarSDK::AvatarPartsModel* avatarPartsModel);
 
-  /// @brief Method RandomizeColors, addr 0x3526588, size 0x2e0, virtual false, abstract: false, final false
+  /// @brief Method RandomizeColors, addr 0x3519d90, size 0x2e0, virtual false, abstract: false, final false
   static inline void RandomizeColors(::BeatSaber::BeatAvatarSDK::AvatarData* avatarData);
 
-  /// @brief Method RandomizeModels, addr 0x35263f4, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method RandomizeModels, addr 0x3519bfc, size 0x194, virtual false, abstract: false, final false
   static inline void RandomizeModels(::BeatSaber::BeatAvatarSDK::AvatarData* avatarData, ::BeatSaber::BeatAvatarSDK::AvatarPartsModel* avatarPartsModel);
 
   static inline ::ArrayW<::BeatSaber::BeatAvatarSDK::RandomizeAvatarColorMap*> getStaticF__randomizeColorsParamsCollection();
@@ -59,7 +59,7 @@ public:
   AvatarRandomizer(AvatarRandomizer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23161 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23077 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/MacroAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MacroAttribute)
 // Forward declare root types
@@ -59,31 +59,31 @@ public:
 
   constexpr void __cordl_internal_set__Target_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7318ef8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7300180, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Editable, addr 0x7318ed8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Editable, addr 0x7300160, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Editable();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Expression, addr 0x7318ec8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Expression, addr 0x7300150, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Expression();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Target, addr 0x7318ee8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Target, addr 0x7300170, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Target();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Editable, addr 0x7318ee0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Editable, addr 0x7300168, size 0x8, virtual false, abstract: false, final false
   inline void set_Editable(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Expression, addr 0x7318ed0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Expression, addr 0x7300158, size 0x8, virtual false, abstract: false, final false
   inline void set_Expression(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Target, addr 0x7318ef0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Target, addr 0x7300178, size 0x8, virtual false, abstract: false, final false
   inline void set_Target(::StringW value);
 
 protected:
@@ -101,7 +101,7 @@ public:
   MacroAttribute(MacroAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23507 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23423 };
 
   /// [CompilerGenerated]
   /// @brief Field <Expression>k__BackingField, offset: 0x10, size: 0x8, def value: None

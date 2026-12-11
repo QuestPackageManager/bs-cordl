@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngineInternal/WebRequestUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(WebRequestUtils)
 namespace System::Text::RegularExpressions {
 class Regex;
@@ -29,17 +29,17 @@ public:
   /// @brief Field domainRegex, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_domainRegex, put = setStaticF_domainRegex)) ::System::Text::RegularExpressions::Regex* domainRegex;
 
-  /// @brief Method MakeInitialUrl, addr 0x7300488, size 0x38c, virtual false, abstract: false, final false
+  /// @brief Method MakeInitialUrl, addr 0x72e770c, size 0x38c, virtual false, abstract: false, final false
   static inline ::StringW MakeInitialUrl(::StringW targetUrl, ::StringW localUrl);
 
-  /// @brief Method MakeUriString, addr 0x7300814, size 0x434, virtual false, abstract: false, final false
+  /// @brief Method MakeUriString, addr 0x72e7a98, size 0x434, virtual false, abstract: false, final false
   static inline ::StringW MakeUriString(::System::Uri* targetUri, ::StringW targetUrl, bool prependProtocol);
 
   /// [RequiredByNativeCode]
-  /// @brief Method RedirectTo, addr 0x73003a0, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method RedirectTo, addr 0x72e7624, size 0xe8, virtual false, abstract: false, final false
   static inline ::StringW RedirectTo(::StringW baseUri, ::StringW redirectUri);
 
-  /// @brief Method URLDecode, addr 0x7300c48, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method URLDecode, addr 0x72e7ecc, size 0xa8, virtual false, abstract: false, final false
   static inline ::StringW URLDecode(::StringW encoded);
 
   static inline ::System::Text::RegularExpressions::Regex* getStaticF_domainRegex();
@@ -61,7 +61,7 @@ public:
   WebRequestUtils(WebRequestUtils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22837 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22753 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

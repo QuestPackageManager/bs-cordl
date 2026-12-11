@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlNamespaceManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlNamespaceManager)
@@ -52,7 +52,7 @@ namespace System::Xml {
 struct CORDL_TYPE XmlNamespaceManager_NamespaceDeclaration {
 public:
   // Declarations
-  /// @brief Method Set, addr 0x674ad90, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Set, addr 0x6732008, size 0xc, virtual false, abstract: false, final false
   inline void Set(::StringW prefix, ::StringW uri, int32_t scopeId, int32_t previousNsIndex);
 
   // Ctor Parameters []
@@ -65,7 +65,7 @@ public:
   constexpr XmlNamespaceManager_NamespaceDeclaration(::StringW prefix, ::StringW uri, int32_t scopeId, int32_t previousNsIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11429 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11427 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -139,35 +139,35 @@ public:
   /// @brief Convert operator to "::System::Xml::IXmlNamespaceResolver"
   constexpr operator ::System::Xml::IXmlNamespaceResolver*() noexcept;
 
-  /// @brief Method AddNamespace, addr 0x674aee0, size 0x3d8, virtual true, abstract: false, final false
+  /// @brief Method AddNamespace, addr 0x6732158, size 0x3d8, virtual true, abstract: false, final false
   inline void AddNamespace(::StringW prefix, ::StringW uri);
 
-  /// @brief Method GetEnumerator, addr 0x674b580, size 0x1a8, virtual true, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x67327f8, size 0x1a8, virtual true, abstract: false, final false
   inline ::System::Collections::IEnumerator* GetEnumerator();
 
-  /// @brief Method GetNamespacesInScope, addr 0x674b728, size 0x1ec, virtual true, abstract: false, final false
+  /// @brief Method GetNamespacesInScope, addr 0x67329a0, size 0x1ec, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IDictionary_2<::StringW, ::StringW>* GetNamespacesInScope(::System::Xml::XmlNamespaceScope scope);
 
-  /// @brief Method LookupNamespace, addr 0x674b914, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method LookupNamespace, addr 0x6732b8c, size 0x4c, virtual true, abstract: false, final false
   inline ::StringW LookupNamespace(::StringW prefix);
 
-  /// @brief Method LookupNamespaceDecl, addr 0x674b2b8, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method LookupNamespaceDecl, addr 0x6732530, size 0x190, virtual false, abstract: false, final false
   inline int32_t LookupNamespaceDecl(::StringW prefix);
 
-  /// @brief Method LookupPrefix, addr 0x674b960, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method LookupPrefix, addr 0x6732bd8, size 0xc4, virtual true, abstract: false, final false
   inline ::StringW LookupPrefix(::StringW uri);
 
   static inline ::System::Xml::XmlNamespaceManager* New_ctor();
 
   static inline ::System::Xml::XmlNamespaceManager* New_ctor(::System::Xml::XmlNameTable* nameTable);
 
-  /// @brief Method PopScope, addr 0x674adf0, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method PopScope, addr 0x6732068, size 0xf0, virtual true, abstract: false, final false
   inline bool PopScope();
 
-  /// @brief Method PushScope, addr 0x674ade0, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method PushScope, addr 0x6732058, size 0x10, virtual true, abstract: false, final false
   inline void PushScope();
 
-  /// @brief Method RemoveNamespace, addr 0x674b448, size 0x138, virtual true, abstract: false, final false
+  /// @brief Method RemoveNamespace, addr 0x67326c0, size 0x138, virtual true, abstract: false, final false
   inline void RemoveNamespace(::StringW prefix, ::StringW uri);
 
   constexpr ::System::Collections::Generic::Dictionary_2<::StringW, int32_t>* const& __cordl_internal_get_hashTable() const;
@@ -218,16 +218,16 @@ public:
 
   constexpr void __cordl_internal_set_xmlNs(::StringW value);
 
-  /// @brief Method .ctor, addr 0x674abd4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6731e4c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x674abd8, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6731e50, size 0x1b8, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlNameTable* nameTable);
 
-  /// @brief Method get_DefaultNamespace, addr 0x674ada4, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method get_DefaultNamespace, addr 0x673201c, size 0x3c, virtual true, abstract: false, final false
   inline ::StringW get_DefaultNamespace();
 
-  /// @brief Method get_NameTable, addr 0x674ad9c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NameTable, addr 0x6732014, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNameTable* get_NameTable();
 
   /// @brief Convert to "::System::Collections::IEnumerable"
@@ -251,7 +251,7 @@ public:
   XmlNamespaceManager(XmlNamespaceManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11430 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11428 };
 
   /// @brief Field nsdecls, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::System::Xml::XmlNamespaceManager_NamespaceDeclaration> ___nsdecls;

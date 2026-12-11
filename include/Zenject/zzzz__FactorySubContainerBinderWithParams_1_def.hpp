@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "Zenject/FactorySubContainerBinderWithParams_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Zenject/zzzz__FactorySubContainerBinderBase_1_def.hpp"
 #include "Zenject/zzzz__IInstaller_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FactorySubContainerBinderWithParams_1)
 namespace System {
 class Object;
@@ -138,7 +138,7 @@ public:
   FactorySubContainerBinderWithParams_1___c__DisplayClass4_0(FactorySubContainerBinderWithParams_1___c__DisplayClass4_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15214 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15212 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::FactorySubContainerBinderWithParams_1<TContract>* _____4__this;
@@ -232,7 +232,7 @@ public:
   FactorySubContainerBinderWithParams_1___c__DisplayClass8_0(FactorySubContainerBinderWithParams_1___c__DisplayClass8_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15215 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15213 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::FactorySubContainerBinderWithParams_1<TContract>* _____4__this;
@@ -320,7 +320,7 @@ public:
   FactorySubContainerBinderWithParams_1(FactorySubContainerBinderWithParams_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15216 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15214 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/Glyph.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -105,43 +105,43 @@ public:
 
   constexpr void __cordl_internal_set_m_Scale(float_t value);
 
-  /// @brief Method .ctor, addr 0x7059b18, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7040d9c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x7059b2c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7040db0, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::TextCore::LowLevel::GlyphMarshallingStruct glyphStruct);
 
-  /// @brief Method .ctor, addr 0x7059b88, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7040e0c, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(uint32_t index, ::UnityEngine::TextCore::GlyphMetrics metrics, ::UnityEngine::TextCore::GlyphRect glyphRect, float_t scale, int32_t atlasIndex);
 
-  /// @brief Method get_atlasIndex, addr 0x7059b08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_atlasIndex, addr 0x7040d8c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_atlasIndex();
 
-  /// @brief Method get_glyphRect, addr 0x7059ae4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_glyphRect, addr 0x7040d68, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::GlyphRect get_glyphRect();
 
-  /// @brief Method get_index, addr 0x7059aac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_index, addr 0x7040d30, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_index();
 
-  /// @brief Method get_metrics, addr 0x7059abc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_metrics, addr 0x7040d40, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::GlyphMetrics get_metrics();
 
-  /// @brief Method get_scale, addr 0x7059af8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_scale, addr 0x7040d7c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_scale();
 
-  /// @brief Method set_atlasIndex, addr 0x7059b10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_atlasIndex, addr 0x7040d94, size 0x8, virtual false, abstract: false, final false
   inline void set_atlasIndex(int32_t value);
 
-  /// @brief Method set_glyphRect, addr 0x7059af0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_glyphRect, addr 0x7040d74, size 0x8, virtual false, abstract: false, final false
   inline void set_glyphRect(::UnityEngine::TextCore::GlyphRect value);
 
-  /// @brief Method set_index, addr 0x7059ab4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_index, addr 0x7040d38, size 0x8, virtual false, abstract: false, final false
   inline void set_index(uint32_t value);
 
-  /// @brief Method set_metrics, addr 0x7059ad0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_metrics, addr 0x7040d54, size 0x14, virtual false, abstract: false, final false
   inline void set_metrics(::UnityEngine::TextCore::GlyphMetrics value);
 
-  /// @brief Method set_scale, addr 0x7059b00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_scale, addr 0x7040d84, size 0x8, virtual false, abstract: false, final false
   inline void set_scale(float_t value);
 
 protected:
@@ -159,7 +159,7 @@ public:
   Glyph(Glyph const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23050 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22966 };
 
   /// [SerializeField]
   /// [NativeName("index")]

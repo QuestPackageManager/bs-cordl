@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Audio/ScriptableGeneratorBindings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -38,17 +38,17 @@ namespace UnityEngine::Audio {
 class CORDL_TYPE ScriptableGeneratorBindings : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method InitializeGeneratorHandle, addr 0x6eea63c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method InitializeGeneratorHandle, addr 0x6ed18b4, size 0x5c, virtual false, abstract: false, final false
   static inline void InitializeGeneratorHandle(::UnityEngine::Audio::GeneratorInstance_GeneratorHeader* header, ::UnityEngine::Audio::ControlHeader* control,
                                                ::UnityEngine::AudioConfiguration* nestedConfiguration, ::UnityEngine::Audio::ProcessorInstance_InitializationFlags flags);
 
   /// [RequiredByNativeCode(GenerateProxy = true)]
-  /// @brief Method InstantiateGeneratorFromObject, addr 0x6ee9e9c, size 0x7a0, virtual false, abstract: false, final false
+  /// @brief Method InstantiateGeneratorFromObject, addr 0x6ed1114, size 0x7a0, virtual false, abstract: false, final false
   static inline void InstantiateGeneratorFromObject(::UnityEngine::Object* generatorObjectDefinition, ::by_ref<::UnityEngine::Audio::ControlHeader> control,
                                                     ::by_ref<::UnityEngine::Audio::GeneratorInstance> runtimeHandle);
 
   /// [NativeMethod(Name = "audio::InitializeGeneratorHandle", IsFreeFunction = true, ThrowsException = true)]
-  /// @brief Method InternalInitializeGeneratorHandle, addr 0x6eea698, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method InternalInitializeGeneratorHandle, addr 0x6ed1910, size 0x5c, virtual false, abstract: false, final false
   static inline void InternalInitializeGeneratorHandle(void* header, void* control, ::UnityEngine::AudioConfiguration* nestedConfiguration,
                                                        ::UnityEngine::Audio::ProcessorInstance_InitializationFlags flags);
 
@@ -67,7 +67,7 @@ public:
   ScriptableGeneratorBindings(ScriptableGeneratorBindings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20451 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20449 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

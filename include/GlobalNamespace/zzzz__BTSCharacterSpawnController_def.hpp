@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BTSCharacterSpawnController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -56,30 +56,30 @@ public:
 
   __declspec(property(get = get_isSpawned)) bool isSpawned;
 
-  /// @brief Method HandleAnimationFinished, addr 0x352d454, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method HandleAnimationFinished, addr 0x3520c5c, size 0x8, virtual false, abstract: false, final false
   inline void HandleAnimationFinished();
 
-  /// @brief Method HandleGamePauseDidPause, addr 0x352d390, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method HandleGamePauseDidPause, addr 0x3520b98, size 0x40, virtual false, abstract: false, final false
   inline void HandleGamePauseDidPause();
 
-  /// @brief Method HandleGamePauseDidResume, addr 0x352d414, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method HandleGamePauseDidResume, addr 0x3520c1c, size 0x20, virtual false, abstract: false, final false
   inline void HandleGamePauseDidResume();
 
-  /// @brief Method HandleGamePauseWillResume, addr 0x352d3d0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method HandleGamePauseWillResume, addr 0x3520bd8, size 0x44, virtual false, abstract: false, final false
   inline void HandleGamePauseWillResume();
 
-  /// @brief Method HandleLevelEndActionsLevelFailed, addr 0x352d434, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method HandleLevelEndActionsLevelFailed, addr 0x3520c3c, size 0x20, virtual false, abstract: false, final false
   inline void HandleLevelEndActionsLevelFailed();
 
-  /// @brief Method HandleStartCharacterAnimation, addr 0x352d2d4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method HandleStartCharacterAnimation, addr 0x3520adc, size 0xbc, virtual false, abstract: false, final false
   inline void HandleStartCharacterAnimation(::GlobalNamespace::BTSCharacter* btsCharacter);
 
   static inline ::GlobalNamespace::BTSCharacterSpawnController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x352cd68, size 0x4ac, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x3520570, size 0x4ac, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x352c8b0, size 0x3f8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x35200b8, size 0x3f8, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::GlobalNamespace::BTSCharacterSpawnEventEffect> const& __cordl_internal_get__btsCharacterSpawnEventEffect() const;
@@ -112,13 +112,13 @@ public:
 
   constexpr void __cordl_internal_set__levelEndActions(::GlobalNamespace::ILevelEndActions* value);
 
-  /// @brief Method .ctor, addr 0x352d45c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3520c64, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_isCharacterVisible, addr 0x352c894, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_isCharacterVisible, addr 0x352009c, size 0x14, virtual false, abstract: false, final false
   inline bool get_isCharacterVisible();
 
-  /// @brief Method get_isSpawned, addr 0x352c8a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isSpawned, addr 0x35200b0, size 0x8, virtual false, abstract: false, final false
   inline bool get_isSpawned();
 
 protected:
@@ -136,7 +136,7 @@ public:
   BTSCharacterSpawnController(BTSCharacterSpawnController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22989 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22905 };
 
   /// [SerializeField]
   /// @brief Field _characterSpawnAnimationController, offset: 0x20, size: 0x8, def value: None

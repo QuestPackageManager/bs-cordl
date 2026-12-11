@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/InteropServices/GCHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -35,79 +35,79 @@ public:
 
   __declspec(property(get = get_Target, put = set_Target)) ::System::Object* Target;
 
-  /// @brief Method AddrOfPinnedObject, addr 0x5fc1db0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method AddrOfPinnedObject, addr 0x5fa901c, size 0xa0, virtual false, abstract: false, final false
   inline ::System::IntPtr AddrOfPinnedObject();
 
-  /// @brief Method Alloc, addr 0x5fc1e54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Alloc, addr 0x5fa90c0, size 0xc, virtual false, abstract: false, final false
   static inline ::System::Runtime::InteropServices::GCHandle Alloc(::System::Object* value);
 
-  /// @brief Method Alloc, addr 0x5fc1e60, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Alloc, addr 0x5fa90cc, size 0x14, virtual false, abstract: false, final false
   static inline ::System::Runtime::InteropServices::GCHandle Alloc(::System::Object* value, ::System::Runtime::InteropServices::GCHandleType type);
 
-  /// @brief Method CanDereferenceHandle, addr 0x5fc1d08, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method CanDereferenceHandle, addr 0x5fa8f74, size 0xc, virtual false, abstract: false, final false
   static inline bool CanDereferenceHandle(::System::IntPtr handle);
 
-  /// @brief Method CheckCurrentDomain, addr 0x5fc1f4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method CheckCurrentDomain, addr 0x5fa91b8, size 0x8, virtual false, abstract: false, final false
   static inline bool CheckCurrentDomain(::System::IntPtr handle);
 
-  /// @brief Method Equals, addr 0x5fc1f60, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5fa91cc, size 0x7c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* o);
 
-  /// @brief Method Free, addr 0x5fc1e74, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Free, addr 0x5fa90e0, size 0x7c, virtual false, abstract: false, final false
   inline void Free();
 
-  /// @brief Method FreeHandle, addr 0x5fc1ef0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method FreeHandle, addr 0x5fa915c, size 0x4, virtual false, abstract: false, final false
   static inline void FreeHandle(::System::IntPtr handle);
 
-  /// @brief Method FromIntPtr, addr 0x5fc1fe4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method FromIntPtr, addr 0x5fa9250, size 0x4, virtual false, abstract: false, final false
   static inline ::System::Runtime::InteropServices::GCHandle FromIntPtr(::System::IntPtr value);
 
-  /// @brief Method GetAddrOfPinnedObject, addr 0x5fc1e50, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetAddrOfPinnedObject, addr 0x5fa90bc, size 0x4, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetAddrOfPinnedObject(::System::IntPtr handle);
 
-  /// @brief Method GetHashCode, addr 0x5fc1fdc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5fa9248, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetRef, addr 0x5fc1cf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetRef, addr 0x5fa8f64, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Object* GetRef(::System::IntPtr handle);
 
-  /// @brief Method GetTarget, addr 0x5fc1d78, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetTarget, addr 0x5fa8fe4, size 0x4, virtual false, abstract: false, final false
   static inline ::System::Object* GetTarget(::System::IntPtr handle);
 
-  /// @brief Method GetTargetHandle, addr 0x5fc1ce4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetTargetHandle, addr 0x5fa8f50, size 0x4, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetTargetHandle(::System::Object* obj, ::System::IntPtr handle, ::System::Runtime::InteropServices::GCHandleType type);
 
-  /// @brief Method SetRef, addr 0x5fc1d00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetRef, addr 0x5fa8f6c, size 0x8, virtual false, abstract: false, final false
   static inline void SetRef(::System::IntPtr handle, ::System::Object* value);
 
-  /// @brief Method ToIntPtr, addr 0x5fc1fe8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ToIntPtr, addr 0x5fa9254, size 0x4, virtual false, abstract: false, final false
   static inline ::System::IntPtr ToIntPtr(::System::Runtime::InteropServices::GCHandle value);
 
-  /// @brief Method .ctor, addr 0x5fc1c8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa8ef8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr h);
 
-  /// @brief Method .ctor, addr 0x5fc1c94, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa8f00, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* obj);
 
-  /// @brief Method .ctor, addr 0x5fc1cb8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa8f24, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* value, ::System::Runtime::InteropServices::GCHandleType type);
 
-  /// @brief Method get_IsAllocated, addr 0x5fc1ce8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsAllocated, addr 0x5fa8f54, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsAllocated();
 
-  /// @brief Method get_Target, addr 0x5fc1d14, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_Target, addr 0x5fa8f80, size 0x64, virtual false, abstract: false, final false
   inline ::System::Object* get_Target();
 
-  /// @brief Method op_Equality, addr 0x5fc1f54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x5fa91c0, size 0xc, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Runtime::InteropServices::GCHandle a, ::System::Runtime::InteropServices::GCHandle b);
 
-  /// @brief Method op_Explicit, addr 0x5fc1ef4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x5fa9160, size 0x4, virtual false, abstract: false, final false
   static inline ::System::IntPtr op_Explicit___System__IntPtr(::System::Runtime::InteropServices::GCHandle value);
 
-  /// @brief Method op_Explicit, addr 0x5fc1ef8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x5fa9164, size 0x54, virtual false, abstract: false, final false
   static inline ::System::Runtime::InteropServices::GCHandle op_Explicit___System__Runtime__InteropServices__GCHandle(::System::IntPtr value);
 
-  /// @brief Method set_Target, addr 0x5fc1d7c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method set_Target, addr 0x5fa8fe8, size 0x34, virtual false, abstract: false, final false
   inline void set_Target(::System::Object* value);
 
   // Ctor Parameters []

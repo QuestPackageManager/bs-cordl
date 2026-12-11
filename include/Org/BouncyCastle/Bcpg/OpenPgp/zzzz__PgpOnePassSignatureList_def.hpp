@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/OpenPgp/PgpOnePassSignatureList.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/OpenPgp/zzzz__PgpObject_def.hpp"
 #include "Org/BouncyCastle/Bcpg/OpenPgp/zzzz__PgpOnePassSignature_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PgpOnePassSignatureList)
 namespace Org::BouncyCastle::Bcpg::OpenPgp {
@@ -39,7 +39,7 @@ public:
   __declspec(property(get = __cordl_internal_get_sigs, put = __cordl_internal_set_sigs)) ::ArrayW<::Org::BouncyCastle::Bcpg::OpenPgp::PgpOnePassSignature*> sigs;
 
   /// [Obsolete("Use \'object[index]\' syntax instead")]
-  /// @brief Method Get, addr 0x38380b0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x38228c8, size 0x4, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpOnePassSignature* Get(int32_t index);
 
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpOnePassSignatureList* New_ctor(::Org::BouncyCastle::Bcpg::OpenPgp::PgpOnePassSignature* sig);
@@ -52,22 +52,22 @@ public:
 
   constexpr void __cordl_internal_set_sigs(::ArrayW<::Org::BouncyCastle::Bcpg::OpenPgp::PgpOnePassSignature*> value);
 
-  /// @brief Method .ctor, addr 0x3837fe0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38227f8, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::OpenPgp::PgpOnePassSignature* sig);
 
-  /// @brief Method .ctor, addr 0x38371f4, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3821a0c, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::Org::BouncyCastle::Bcpg::OpenPgp::PgpOnePassSignature*> sigs);
 
-  /// @brief Method get_Count, addr 0x38380cc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Count, addr 0x38228e4, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_IsEmpty, addr 0x38380e4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_IsEmpty, addr 0x38228fc, size 0x20, virtual false, abstract: false, final false
   inline bool get_IsEmpty();
 
-  /// @brief Method get_Item, addr 0x3838080, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x3822898, size 0x30, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpOnePassSignature* get_Item(int32_t index);
 
-  /// @brief Method get_Size, addr 0x38380b4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Size, addr 0x38228cc, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_Size();
 
 protected:

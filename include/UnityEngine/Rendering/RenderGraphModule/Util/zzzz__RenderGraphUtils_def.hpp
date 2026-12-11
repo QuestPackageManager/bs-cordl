@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/Util/RenderGraphUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__TextureHandle_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RenderGraphUtils)
@@ -136,7 +136,7 @@ public:
 
   constexpr void __cordl_internal_set_isMSAA(bool value);
 
-  /// @brief Method .ctor, addr 0x6c56230, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c3d4a8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -154,7 +154,7 @@ public:
   RenderGraphUtils_CopyPassData(RenderGraphUtils_CopyPassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9391 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9389 };
 
   /// @brief Field isMSAA, offset: 0x10, size: 0x1, def value: None
   bool ___isMSAA;
@@ -211,7 +211,7 @@ public:
   static ::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_BlitFilterMode const ClampNearest;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9392 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9390 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -353,7 +353,7 @@ public:
 
   constexpr void __cordl_internal_set_sourceSlice(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6c56234, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c3d4ac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -371,7 +371,7 @@ public:
   RenderGraphUtils_BlitPassData(RenderGraphUtils_BlitPassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9393 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9391 };
 
   /// @brief Field source, offset: 0x10, size: 0x10, def value: None
   ::UnityEngine::Rendering::RenderGraphModule::TextureHandle ___source;
@@ -487,7 +487,7 @@ public:
   static ::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_FullScreenGeometryType const ProceduralTriangle;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9394 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9392 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -522,32 +522,32 @@ public:
   /// @brief Field blitTextureProperty, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_blitTextureProperty, put = setStaticF_blitTextureProperty)) int32_t blitTextureProperty;
 
-  /// @brief Method .ctor, addr 0x6c56238, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c3d4b0, size 0x138, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RenderGraphModule::TextureHandle source, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle destination, ::UnityEngine::Material* material,
                     int32_t shaderPass);
 
-  /// @brief Method .ctor, addr 0x6c56460, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c3d6d8, size 0x194, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RenderGraphModule::TextureHandle source, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle destination, ::UnityEngine::Material* material,
                     int32_t shaderPass, ::UnityEngine::MaterialPropertyBlock* mpb, int32_t destinationSlice, int32_t destinationMip, int32_t numSlices, int32_t numMips, int32_t sourceSlice,
                     int32_t sourceMip, ::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_FullScreenGeometryType geometry, int32_t sourceTexturePropertyID,
                     int32_t sourceSlicePropertyID, int32_t sourceMipPropertyID);
 
-  /// @brief Method .ctor, addr 0x6c56778, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c3d9f0, size 0x174, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RenderGraphModule::TextureHandle source, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle destination, ::UnityEngine::Material* material,
                     int32_t shaderPass, ::UnityEngine::MaterialPropertyBlock* mpb, ::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_FullScreenGeometryType geometry,
                     int32_t sourceTexturePropertyID, int32_t sourceSlicePropertyID, int32_t sourceMipPropertyID);
 
-  /// @brief Method .ctor, addr 0x6c56370, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c3d5e8, size 0xf0, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RenderGraphModule::TextureHandle source, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle destination, ::UnityEngine::Vector2 scale,
                     ::UnityEngine::Vector2 offset, ::UnityEngine::Material* material, int32_t shaderPass);
 
-  /// @brief Method .ctor, addr 0x6c565f4, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c3d86c, size 0x184, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RenderGraphModule::TextureHandle source, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle destination, ::UnityEngine::Vector2 scale,
                     ::UnityEngine::Vector2 offset, ::UnityEngine::Material* material, int32_t shaderPass, ::UnityEngine::MaterialPropertyBlock* mpb, int32_t destinationSlice, int32_t destinationMip,
                     int32_t numSlices, int32_t numMips, int32_t sourceSlice, int32_t sourceMip, ::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_FullScreenGeometryType geometry,
                     int32_t sourceTexturePropertyID, int32_t sourceSlicePropertyID, int32_t sourceMipPropertyID, int32_t scaleBiasPropertyID);
 
-  /// @brief Method .ctor, addr 0x6c568ec, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c3db64, size 0x12c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RenderGraphModule::TextureHandle source, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle destination, ::UnityEngine::Vector2 scale,
                     ::UnityEngine::Vector2 offset, ::UnityEngine::Material* material, int32_t shaderPass, ::UnityEngine::MaterialPropertyBlock* mpb,
                     ::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_FullScreenGeometryType geometry, int32_t sourceTexturePropertyID, int32_t sourceSlicePropertyID,
@@ -591,7 +591,7 @@ public:
                                                     int32_t scaleBiasPropertyID, ::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_FullScreenGeometryType geometry) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9395 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9393 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x78 };
@@ -872,7 +872,7 @@ public:
 
   constexpr void __cordl_internal_set_sourceTexturePropertyID(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6c56b24, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c3dd9c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -890,7 +890,7 @@ public:
   RenderGraphUtils_BlitMaterialPassData(RenderGraphUtils_BlitMaterialPassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9396 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9394 };
 
   /// @brief Field sourceTexturePropertyID, offset: 0x10, size: 0x4, def value: None
   int32_t ___sourceTexturePropertyID;
@@ -1020,17 +1020,17 @@ public:
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils___c* New_ctor();
 
-  /// @brief Method <AddBlitPass>b__15_0, addr 0x6c56bf0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method <AddBlitPass>b__15_0, addr 0x6c3de68, size 0x68, virtual false, abstract: false, final false
   inline void _AddBlitPass_b__15_0(::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_BlitPassData* data, ::UnityEngine::Rendering::RenderGraphModule::UnsafeGraphContext* context);
 
-  /// @brief Method <AddBlitPass>b__21_0, addr 0x6c56c58, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method <AddBlitPass>b__21_0, addr 0x6c3ded0, size 0x68, virtual false, abstract: false, final false
   inline void _AddBlitPass_b__21_0(::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_BlitMaterialPassData* data,
                                    ::UnityEngine::Rendering::RenderGraphModule::UnsafeGraphContext* context);
 
-  /// @brief Method <AddCopyPass>b__9_0, addr 0x6c56b80, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method <AddCopyPass>b__9_0, addr 0x6c3ddf8, size 0x70, virtual false, abstract: false, final false
   inline void _AddCopyPass_b__9_0(::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_CopyPassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method .ctor, addr 0x6c56b7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c3ddf4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils___c* getStaticF___9();
@@ -1073,7 +1073,7 @@ public:
   RenderGraphUtils___c(RenderGraphUtils___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9397 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9395 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -1110,13 +1110,13 @@ public:
   __declspec(property(get = getStaticF_s_PropertyBlock, put = setStaticF_s_PropertyBlock)) ::UnityEngine::MaterialPropertyBlock* s_PropertyBlock;
 
   /// [Extension]
-  /// @brief Method AddBlitPass, addr 0x6c55144, size 0xa7c, virtual false, abstract: false, final false
+  /// @brief Method AddBlitPass, addr 0x6c3c3bc, size 0xa7c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RenderGraphModule::IBaseRenderGraphBuilder*
   AddBlitPass(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* graph, ::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_BlitMaterialParameters blitParameters,
               ::StringW passName, bool returnBuilder, /* [CallerFilePath] */ ::StringW file, /* [CallerLineNumber] */ int32_t line);
 
   /// [Extension]
-  /// @brief Method AddBlitPass, addr 0x6c54284, size 0xacc, virtual false, abstract: false, final false
+  /// @brief Method AddBlitPass, addr 0x6c3b4fc, size 0xacc, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RenderGraphModule::IBaseRenderGraphBuilder*
   AddBlitPass(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* graph, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle source,
               ::UnityEngine::Rendering::RenderGraphModule::TextureHandle destination, ::UnityEngine::Vector2 scale, ::UnityEngine::Vector2 offset, int32_t sourceSlice, int32_t destinationSlice,
@@ -1124,54 +1124,54 @@ public:
               ::StringW passName, bool returnBuilder, /* [CallerFilePath] */ ::StringW file, /* [CallerLineNumber] */ int32_t line);
 
   /// [Extension]
-  /// @brief Method AddCopyPass, addr 0x6c538bc, size 0x730, virtual false, abstract: false, final false
+  /// @brief Method AddCopyPass, addr 0x6c3ab34, size 0x730, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RenderGraphModule::IBaseRenderGraphBuilder* AddCopyPass(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* graph,
                                                                                                   ::UnityEngine::Rendering::RenderGraphModule::TextureHandle source,
                                                                                                   ::UnityEngine::Rendering::RenderGraphModule::TextureHandle destination, ::StringW passName,
                                                                                                   bool returnBuilder, /* [CallerFilePath] */ ::StringW file, /* [CallerLineNumber] */ int32_t line);
 
   /// [Extension]
-  /// @brief Method AddCopyPass, addr 0x6c53fec, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method AddCopyPass, addr 0x6c3b264, size 0xb0, virtual false, abstract: false, final false
   static inline void AddCopyPass(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* graph, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle source,
                                  ::UnityEngine::Rendering::RenderGraphModule::TextureHandle destination, int32_t sourceSlice, int32_t destinationSlice, int32_t sourceMip, int32_t destinationMip,
                                  ::StringW passName, /* [CallerFilePath] */ ::StringW file, /* [CallerLineNumber] */ int32_t line);
 
-  /// @brief Method BlitMaterialRenderFunc, addr 0x6c55bc0, size 0x5cc, virtual false, abstract: false, final false
+  /// @brief Method BlitMaterialRenderFunc, addr 0x6c3ce38, size 0x5cc, virtual false, abstract: false, final false
   static inline void BlitMaterialRenderFunc(::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_BlitMaterialPassData* data,
                                             ::UnityEngine::Rendering::RenderGraphModule::UnsafeGraphContext* context);
 
-  /// @brief Method BlitRenderFunc, addr 0x6c54d50, size 0x3f4, virtual false, abstract: false, final false
+  /// @brief Method BlitRenderFunc, addr 0x6c3bfc8, size 0x3f4, virtual false, abstract: false, final false
   static inline void BlitRenderFunc(::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_BlitPassData* data, ::UnityEngine::Rendering::RenderGraphModule::UnsafeGraphContext* context);
 
   /// [Extension]
-  /// @brief Method CanAddCopyPass, addr 0x6c53570, size 0x34c, virtual false, abstract: false, final false
+  /// @brief Method CanAddCopyPass, addr 0x6c3a7e8, size 0x34c, virtual false, abstract: false, final false
   static inline bool CanAddCopyPass(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* graph, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle source,
                                     ::UnityEngine::Rendering::RenderGraphModule::TextureHandle destination);
 
-  /// @brief Method CanAddCopyPassMSAA, addr 0x6c53258, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method CanAddCopyPassMSAA, addr 0x6c3a4d0, size 0x94, virtual false, abstract: false, final false
   static inline bool CanAddCopyPassMSAA();
 
-  /// @brief Method CanAddCopyPassMSAA, addr 0x6c53414, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method CanAddCopyPassMSAA, addr 0x6c3a68c, size 0x9c, virtual false, abstract: false, final false
   static inline bool CanAddCopyPassMSAA(bool bindTextureMS);
 
-  /// @brief Method CanAddCopyPassMSAA, addr 0x6c53370, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method CanAddCopyPassMSAA, addr 0x6c3a5e8, size 0xa4, virtual false, abstract: false, final false
   static inline bool CanAddCopyPassMSAA(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureDesc const> sourceDesc);
 
-  /// @brief Method CopyRenderFunc, addr 0x6c5409c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method CopyRenderFunc, addr 0x6c3b314, size 0x88, virtual false, abstract: false, final false
   static inline void CopyRenderFunc(::UnityEngine::Rendering::RenderGraphModule::Util::RenderGraphUtils_CopyPassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext rgContext);
 
-  /// @brief Method IsFramebufferFetchEmulationMSAASupportedOnCurrentPlatform, addr 0x6c532ec, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method IsFramebufferFetchEmulationMSAASupportedOnCurrentPlatform, addr 0x6c3a564, size 0x84, virtual false, abstract: false, final false
   static inline bool IsFramebufferFetchEmulationMSAASupportedOnCurrentPlatform();
 
-  /// @brief Method IsFramebufferFetchEmulationSupportedOnCurrentPlatform, addr 0x6c534b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsFramebufferFetchEmulationSupportedOnCurrentPlatform, addr 0x6c3a728, size 0x8, virtual false, abstract: false, final false
   static inline bool IsFramebufferFetchEmulationSupportedOnCurrentPlatform();
 
   /// [Extension]
-  /// @brief Method IsFramebufferFetchSupportedOnCurrentPlatform, addr 0x6c534b8, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method IsFramebufferFetchSupportedOnCurrentPlatform, addr 0x6c3a730, size 0xb8, virtual false, abstract: false, final false
   static inline bool IsFramebufferFetchSupportedOnCurrentPlatform(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* graph,
                                                                   /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureHandle const> tex);
 
-  /// @brief Method IsTextureXR, addr 0x6c54124, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method IsTextureXR, addr 0x6c3b39c, size 0x160, virtual false, abstract: false, final false
   static inline bool IsTextureXR(::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderTargetInfo> destDesc, int32_t sourceSlice, int32_t destinationSlice, int32_t numSlices, int32_t numMips);
 
   static inline ::UnityEngine::Vector4 getStaticF_s_BlitScaleBias();
@@ -1197,7 +1197,7 @@ public:
   RenderGraphUtils(RenderGraphUtils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9398 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9396 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/LimitedInputStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Utilities/IO/zzzz__BaseInputStream_def.hpp"
@@ -33,7 +33,7 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::LimitedInputStream* New_ctor(::System::IO::Stream* inStream, int32_t limit);
 
-  /// @brief Method SetParentEofDetect, addr 0x393d508, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method SetParentEofDetect, addr 0x3927d20, size 0xa0, virtual true, abstract: false, final false
   inline void SetParentEofDetect(bool on);
 
   constexpr ::System::IO::Stream* const& __cordl_internal_get__in() const;
@@ -48,10 +48,10 @@ public:
 
   constexpr void __cordl_internal_set__limit(int32_t value);
 
-  /// @brief Method .ctor, addr 0x393d4d4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3927cec, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* inStream, int32_t limit);
 
-  /// @brief Method get_Limit, addr 0x393d500, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Limit, addr 0x3927d18, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Limit();
 
 protected:

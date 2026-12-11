@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/SerializableDictionaryBase_3.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/UnityExtension/zzzz__SerializableDictionaryBase_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SerializableDictionaryBase_3)
 namespace BGLib::UnityExtension {
@@ -322,7 +322,7 @@ public:
   SerializableDictionaryBase_3(SerializableDictionaryBase_3 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21441 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21439 };
 
   /// @brief Field m_dict, offset: 0x10, size: 0x8, def value: None
   ::BGLib::UnityExtension::SerializableDictionaryBase_Dictionary_2<TKey, TValue>* ___m_dict;

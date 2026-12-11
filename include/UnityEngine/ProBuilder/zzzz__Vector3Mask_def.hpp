@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Vector3Mask.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -51,77 +51,77 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::ProBuilder::Vector3Mask>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::ProBuilder::Vector3Mask>*();
 
-  /// @brief Method Equals, addr 0x6b4e94c, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6b35bc4, size 0xb0, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6b4e93c, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6b35bb4, size 0x10, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::ProBuilder::Vector3Mask other);
 
-  /// @brief Method GetHashCode, addr 0x6b4e9fc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6b35c74, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x6b4e33c, size 0x128, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6b355b4, size 0x128, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6b4e334, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b355ac, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(uint8_t mask);
 
-  /// @brief Method .ctor, addr 0x6b4e300, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b35578, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 v, float_t epsilon);
 
   static inline ::UnityEngine::ProBuilder::Vector3Mask getStaticF_XYZ();
 
-  /// @brief Method get_Item, addr 0x6b4e880, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6b35af8, size 0x54, virtual false, abstract: false, final false
   inline float_t get_Item(int32_t i);
 
-  /// @brief Method get_active, addr 0x6b4e464, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_active, addr 0x6b356dc, size 0x1c, virtual false, abstract: false, final false
   inline int32_t get_active();
 
-  /// @brief Method get_x, addr 0x6b4e2b8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_x, addr 0x6b35530, size 0x18, virtual false, abstract: false, final false
   inline float_t get_x();
 
-  /// @brief Method get_y, addr 0x6b4e2d0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_y, addr 0x6b35548, size 0x18, virtual false, abstract: false, final false
   inline float_t get_y();
 
-  /// @brief Method get_z, addr 0x6b4e2e8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_z, addr 0x6b35560, size 0x18, virtual false, abstract: false, final false
   inline float_t get_z();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::ProBuilder::Vector3Mask>"
   constexpr ::System::IEquatable_1<::UnityEngine::ProBuilder::Vector3Mask>* i___System__IEquatable_1___UnityEngine__ProBuilder__Vector3Mask_();
 
-  /// @brief Method op_BitwiseAnd, addr 0x6b4e534, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method op_BitwiseAnd, addr 0x6b357ac, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vector3Mask op_BitwiseAnd(::UnityEngine::ProBuilder::Vector3Mask left, ::UnityEngine::ProBuilder::Vector3Mask right);
 
-  /// @brief Method op_BitwiseOr, addr 0x6b4e52c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method op_BitwiseOr, addr 0x6b357a4, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vector3Mask op_BitwiseOr(::UnityEngine::ProBuilder::Vector3Mask left, ::UnityEngine::ProBuilder::Vector3Mask right);
 
-  /// @brief Method op_Equality, addr 0x6b4e804, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6b35a7c, size 0x10, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::ProBuilder::Vector3Mask left, ::UnityEngine::ProBuilder::Vector3Mask right);
 
-  /// @brief Method op_ExclusiveOr, addr 0x6b4e53c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method op_ExclusiveOr, addr 0x6b357b4, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vector3Mask op_ExclusiveOr(::UnityEngine::ProBuilder::Vector3Mask left, ::UnityEngine::ProBuilder::Vector3Mask right);
 
-  /// @brief Method op_Explicit, addr 0x6b4e4f4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x6b3576c, size 0x38, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vector3Mask op_Explicit___UnityEngine__ProBuilder__Vector3Mask(::UnityEngine::Vector3 v);
 
-  /// @brief Method op_Implicit, addr 0x6b4e480, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6b356f8, size 0x74, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 op_Implicit___UnityEngine__Vector3(::UnityEngine::ProBuilder::Vector3Mask mask);
 
-  /// @brief Method op_Inequality, addr 0x6b4e814, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6b35a8c, size 0x6c, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::ProBuilder::Vector3Mask left, ::UnityEngine::ProBuilder::Vector3Mask right);
 
-  /// @brief Method op_Multiply, addr 0x6b4e5ec, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x6b35864, size 0x9c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 op_Multiply(::UnityEngine::ProBuilder::Vector3Mask mask, ::UnityEngine::Vector3 value);
 
-  /// @brief Method op_Multiply, addr 0x6b4e544, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x6b357bc, size 0xa8, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 op_Multiply(::UnityEngine::ProBuilder::Vector3Mask mask, float_t value);
 
-  /// @brief Method op_Multiply, addr 0x6b4e688, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x6b35900, size 0x17c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 op_Multiply(::UnityEngine::Quaternion rotation, ::UnityEngine::ProBuilder::Vector3Mask mask);
 
   static inline void setStaticF_XYZ(::UnityEngine::ProBuilder::Vector3Mask value);
 
-  /// @brief Method set_Item, addr 0x6b4e8d4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x6b35b4c, size 0x68, virtual false, abstract: false, final false
   inline void set_Item(int32_t i, float_t value);
 
   // Ctor Parameters []
@@ -141,7 +141,7 @@ public:
   static constexpr uint8_t Z{ static_cast<uint8_t>(0x4u) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17393 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17391 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };

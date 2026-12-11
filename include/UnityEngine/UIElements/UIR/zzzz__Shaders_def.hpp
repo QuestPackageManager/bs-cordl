@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/Shaders.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Shaders)
 namespace UnityEngine {
@@ -69,13 +69,13 @@ public:
   /// @brief Field s_RefCount, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_s_RefCount, put = setStaticF_s_RefCount)) int32_t s_RefCount;
 
-  /// @brief Method Acquire, addr 0x71c2ca8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Acquire, addr 0x71a9f2c, size 0x64, virtual false, abstract: false, final false
   static inline void Acquire();
 
-  /// @brief Method GetOrCreateMaterial, addr 0x71c2b20, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method GetOrCreateMaterial, addr 0x71a9da4, size 0x188, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> GetOrCreateMaterial(::by_ref<::UnityEngine::Material*> material, ::StringW shaderName);
 
-  /// @brief Method Release, addr 0x71c2d0c, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method Release, addr 0x71a9f90, size 0x128, virtual false, abstract: false, final false
   static inline void Release();
 
   static inline ::StringW getStaticF_k_AtlasBlit();
@@ -108,7 +108,7 @@ public:
 
   static inline int32_t getStaticF_s_RefCount();
 
-  /// @brief Method get_defaultMaterial, addr 0x71c2ac0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_defaultMaterial, addr 0x71a9d44, size 0x60, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> get_defaultMaterial();
 
   static inline void setStaticF_k_AtlasBlit(::StringW value);

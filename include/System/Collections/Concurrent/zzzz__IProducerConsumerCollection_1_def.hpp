@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/Concurrent/IProducerConsumerCollection_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(IProducerConsumerCollection_1)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;

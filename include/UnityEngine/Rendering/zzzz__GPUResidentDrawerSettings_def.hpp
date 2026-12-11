@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/GPUResidentDrawerSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__GPUResidentDrawerMode_def.hpp"
@@ -37,7 +37,7 @@ public:
                                       float_t smallMeshScreenPercentage, ::UnityW<::UnityEngine::Shader> errorShader, ::UnityW<::UnityEngine::Shader> loadingShader) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18194 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18192 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

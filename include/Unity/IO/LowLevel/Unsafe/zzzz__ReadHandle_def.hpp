@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/IO/LowLevel/Unsafe/ReadHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -37,58 +37,58 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Cancel, addr 0x6eeec64, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Cancel, addr 0x6ed5edc, size 0xcc, virtual false, abstract: false, final false
   inline void Cancel();
 
   /// [FreeFunction("AsyncReadManagerManaged::CancelReadRequest")]
-  /// @brief Method CancelInternal, addr 0x6eeed30, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method CancelInternal, addr 0x6ed5fa8, size 0x40, virtual false, abstract: false, final false
   static inline void CancelInternal(::Unity::IO::LowLevel::Unsafe::ReadHandle handle);
 
-  /// @brief Method CancelInternal_Injected, addr 0x6eeed70, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method CancelInternal_Injected, addr 0x6ed5fe8, size 0x3c, virtual false, abstract: false, final false
   static inline void CancelInternal_Injected(::by_ref<::Unity::IO::LowLevel::Unsafe::ReadHandle const> handle);
 
-  /// @brief Method Dispose, addr 0x6eeea5c, size 0xfc, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6ed5cd4, size 0xfc, virtual true, abstract: false, final true
   inline void Dispose();
 
   /// [FreeFunction("AsyncReadManagerManaged::GetJobHandle", IsThreadSafe = true)]
   /// [ThreadAndSerializationSafe]
-  /// @brief Method GetJobHandle, addr 0x6eeee50, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetJobHandle, addr 0x6ed60c8, size 0x4c, virtual false, abstract: false, final false
   static inline ::Unity::Jobs::JobHandle GetJobHandle(::Unity::IO::LowLevel::Unsafe::ReadHandle handle);
 
-  /// @brief Method GetJobHandle_Injected, addr 0x6eeef90, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetJobHandle_Injected, addr 0x6ed6208, size 0x44, virtual false, abstract: false, final false
   static inline void GetJobHandle_Injected(::by_ref<::Unity::IO::LowLevel::Unsafe::ReadHandle const> handle, ::by_ref<::Unity::Jobs::JobHandle> ret);
 
   /// [ThreadAndSerializationSafe]
   /// [FreeFunction("AsyncReadManagerManaged::GetReadStatus", IsThreadSafe = true)]
-  /// @brief Method GetReadStatus, addr 0x6eeee9c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method GetReadStatus, addr 0x6ed6114, size 0x40, virtual false, abstract: false, final false
   static inline ::Unity::IO::LowLevel::Unsafe::ReadStatus GetReadStatus(::Unity::IO::LowLevel::Unsafe::ReadHandle handle);
 
-  /// @brief Method GetReadStatus_Injected, addr 0x6eeeedc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetReadStatus_Injected, addr 0x6ed6154, size 0x3c, virtual false, abstract: false, final false
   static inline ::Unity::IO::LowLevel::Unsafe::ReadStatus GetReadStatus_Injected(::by_ref<::Unity::IO::LowLevel::Unsafe::ReadHandle const> handle);
 
   /// [ThreadAndSerializationSafe]
   /// [FreeFunction("AsyncReadManagerManaged::IsReadHandleValid", IsThreadSafe = true)]
-  /// @brief Method IsReadHandleValid, addr 0x6eeea18, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method IsReadHandleValid, addr 0x6ed5c90, size 0x44, virtual false, abstract: false, final false
   static inline bool IsReadHandleValid(::Unity::IO::LowLevel::Unsafe::ReadHandle handle);
 
-  /// @brief Method IsReadHandleValid_Injected, addr 0x6eeef54, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method IsReadHandleValid_Injected, addr 0x6ed61cc, size 0x3c, virtual false, abstract: false, final false
   static inline bool IsReadHandleValid_Injected(::by_ref<::Unity::IO::LowLevel::Unsafe::ReadHandle const> handle);
 
-  /// @brief Method IsValid, addr 0x6eee9d0, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method IsValid, addr 0x6ed5c48, size 0x48, virtual false, abstract: false, final false
   inline bool IsValid();
 
   /// [FreeFunction("AsyncReadManagerManaged::ReleaseReadHandle", IsThreadSafe = true)]
   /// [ThreadAndSerializationSafe]
-  /// @brief Method ReleaseReadHandle, addr 0x6eeec24, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method ReleaseReadHandle, addr 0x6ed5e9c, size 0x40, virtual false, abstract: false, final false
   static inline void ReleaseReadHandle(::Unity::IO::LowLevel::Unsafe::ReadHandle handle);
 
-  /// @brief Method ReleaseReadHandle_Injected, addr 0x6eeef18, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ReleaseReadHandle_Injected, addr 0x6ed6190, size 0x3c, virtual false, abstract: false, final false
   static inline void ReleaseReadHandle_Injected(::by_ref<::Unity::IO::LowLevel::Unsafe::ReadHandle const> handle);
 
-  /// @brief Method get_JobHandle, addr 0x6eeedac, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_JobHandle, addr 0x6ed6024, size 0xa4, virtual false, abstract: false, final false
   inline ::Unity::Jobs::JobHandle get_JobHandle();
 
-  /// @brief Method get_Status, addr 0x6eeeb58, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method get_Status, addr 0x6ed5dd0, size 0xcc, virtual false, abstract: false, final false
   inline ::Unity::IO::LowLevel::Unsafe::ReadStatus get_Status();
 
   /// @brief Convert to "::System::IDisposable"
@@ -103,7 +103,7 @@ public:
   constexpr ReadHandle(::System::IntPtr ptr, int32_t version) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9552 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9550 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

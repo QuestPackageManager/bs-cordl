@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Layout/LayoutCacheData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/Layout/zzzz__LayoutCachedMeasurement_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(LayoutCacheData)
@@ -26,18 +26,18 @@ public:
   /// @brief Field Default, offset 0xffffffff, size 0x28
   __declspec(property(get = getStaticF_Default, put = setStaticF_Default)) ::UnityEngine::UIElements::Layout::LayoutCacheData Default;
 
-  /// @brief Method ClearCachedMeasurements, addr 0x71d58ec, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method ClearCachedMeasurements, addr 0x71bcb70, size 0xb4, virtual false, abstract: false, final false
   inline void ClearCachedMeasurements();
 
-  /// @brief Method ClearCachedMeasurements, addr 0x71d6708, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ClearCachedMeasurements, addr 0x71bd98c, size 0x3c, virtual false, abstract: false, final false
   static inline void ClearCachedMeasurements(void* LayoutCacheData);
 
   /// [IsReadOnly]
-  /// @brief Method MeasurementCacheCount, addr 0x71d6678, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method MeasurementCacheCount, addr 0x71bd8fc, size 0x90, virtual false, abstract: false, final false
   inline int32_t MeasurementCacheCount();
 
   /// [IsReadOnly]
-  /// @brief Method ToString, addr 0x71d651c, size 0x15c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x71bd7a0, size 0x15c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   static inline ::UnityEngine::UIElements::Layout::LayoutCacheData getStaticF_Default();

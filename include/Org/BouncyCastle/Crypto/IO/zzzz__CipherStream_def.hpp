@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/IO/CipherStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__Stream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CipherStream)
 namespace Org::BouncyCastle::Crypto {
@@ -62,37 +62,37 @@ public:
   /// @brief Field stream, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_stream, put = __cordl_internal_set_stream)) ::System::IO::Stream* stream;
 
-  /// @brief Method Close, addr 0x3695e64, size 0x138, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x368067c, size 0x138, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method FillInBuf, addr 0x3695728, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method FillInBuf, addr 0x367ff40, size 0x44, virtual false, abstract: false, final false
   inline bool FillInBuf();
 
-  /// @brief Method Flush, addr 0x3695f9c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x36807b4, size 0x20, virtual true, abstract: false, final false
   inline void Flush();
 
   static inline ::Org::BouncyCastle::Crypto::IO::CipherStream* New_ctor(::System::IO::Stream* stream, ::Org::BouncyCastle::Crypto::IBufferedCipher* readCipher,
                                                                         ::Org::BouncyCastle::Crypto::IBufferedCipher* writeCipher);
 
-  /// @brief Method Read, addr 0x369576c, size 0x158, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x367ff84, size 0x158, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ReadAndProcessBlock, addr 0x36958c4, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method ReadAndProcessBlock, addr 0x36800dc, size 0x230, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> ReadAndProcessBlock();
 
-  /// @brief Method ReadByte, addr 0x369568c, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method ReadByte, addr 0x367fea4, size 0x9c, virtual true, abstract: false, final false
   inline int32_t ReadByte();
 
-  /// @brief Method Seek, addr 0x3695fbc, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method Seek, addr 0x36807d4, size 0x38, virtual true, abstract: false, final true
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin origin);
 
-  /// @brief Method SetLength, addr 0x3695ff4, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method SetLength, addr 0x368080c, size 0x38, virtual true, abstract: false, final true
   inline void SetLength(int64_t length);
 
-  /// @brief Method Write, addr 0x3695af4, size 0x128, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x368030c, size 0x128, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method WriteByte, addr 0x3695c1c, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x3680434, size 0x118, virtual true, abstract: false, final false
   inline void WriteByte(uint8_t b);
 
   constexpr ::Org::BouncyCastle::Crypto::IBufferedCipher* const& __cordl_internal_get_inCipher() const;
@@ -131,31 +131,31 @@ public:
 
   constexpr void __cordl_internal_set_stream(::System::IO::Stream* value);
 
-  /// @brief Method .ctor, addr 0x36955f4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x367fe0c, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::Org::BouncyCastle::Crypto::IBufferedCipher* readCipher, ::Org::BouncyCastle::Crypto::IBufferedCipher* writeCipher);
 
-  /// @brief Method get_CanRead, addr 0x3695d34, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x368054c, size 0x40, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x3695db4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x36805cc, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanWrite, addr 0x3695d74, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x368058c, size 0x40, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_Length, addr 0x3695dbc, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method get_Length, addr 0x36805d4, size 0x38, virtual true, abstract: false, final true
   inline int64_t get_Length();
 
-  /// @brief Method get_Position, addr 0x3695df4, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method get_Position, addr 0x368060c, size 0x38, virtual true, abstract: false, final true
   inline int64_t get_Position();
 
-  /// @brief Method get_ReadCipher, addr 0x369567c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ReadCipher, addr 0x367fe94, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::IBufferedCipher* get_ReadCipher();
 
-  /// @brief Method get_WriteCipher, addr 0x3695684, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_WriteCipher, addr 0x367fe9c, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::IBufferedCipher* get_WriteCipher();
 
-  /// @brief Method set_Position, addr 0x3695e2c, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method set_Position, addr 0x3680644, size 0x38, virtual true, abstract: false, final true
   inline void set_Position(int64_t value);
 
 protected:

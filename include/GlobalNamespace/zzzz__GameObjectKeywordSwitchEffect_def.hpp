@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameObjectKeywordSwitchEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GameObjectKeywordSwitchEffect)
 namespace GlobalNamespace {
 class GameObjectKeywordSwitchEffect_GameObjectKeywordItem;
@@ -56,7 +56,7 @@ public:
 
   constexpr void __cordl_internal_set_keyword(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5decb88, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd3cf8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -110,7 +110,7 @@ public:
       _gameObjectKeywordItems;
 
   /// [Inject]
-  /// @brief Method Initialize, addr 0x5deca3c, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x5dd3bac, size 0x148, virtual false, abstract: false, final false
   inline void Initialize(::GlobalNamespace::IReadonlyBeatmapData* beatmapData);
 
   static inline ::GlobalNamespace::GameObjectKeywordSwitchEffect* New_ctor();
@@ -127,7 +127,7 @@ public:
 
   constexpr void __cordl_internal_set__gameObjectKeywordItems(::ArrayW<::GlobalNamespace::GameObjectKeywordSwitchEffect_GameObjectKeywordItem*> value);
 
-  /// @brief Method .ctor, addr 0x5decb84, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd3cf4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

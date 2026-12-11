@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleSheets/StyleSheetExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(StyleSheetExtensions)
 namespace UnityEngine::UIElements {
 class StyleSheet;
@@ -29,7 +29,7 @@ class CORDL_TYPE StyleSheetExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method ReadAsString, addr 0x7201640, size 0x344, virtual false, abstract: false, final false
+  /// @brief Method ReadAsString, addr 0x71e88c4, size 0x344, virtual false, abstract: false, final false
   static inline ::StringW ReadAsString(::UnityEngine::UIElements::StyleSheet* sheet, ::UnityEngine::UIElements::StyleValueHandle handle);
 
 protected:

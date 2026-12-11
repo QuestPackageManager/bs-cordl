@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatEffectSpawner.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -68,7 +68,7 @@ public:
 
   constexpr void __cordl_internal_set_hideNoteSpawnEffect(bool value);
 
-  /// @brief Method .ctor, addr 0x5dd82e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dbf450, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(bool hideNoteSpawnEffect);
 
 protected:
@@ -138,25 +138,25 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IBeatEffectDidFinishEvent"
   constexpr operator ::GlobalNamespace::IBeatEffectDidFinishEvent*() noexcept;
 
-  /// @brief Method HandleBeatEffectDidFinish, addr 0x5dd81e0, size 0xe8, virtual true, abstract: false, final true
+  /// @brief Method HandleBeatEffectDidFinish, addr 0x5dbf350, size 0xe8, virtual true, abstract: false, final true
   inline void HandleBeatEffectDidFinish(::GlobalNamespace::BeatEffect* beatEffect);
 
-  /// @brief Method HandleNoteDidStartJump, addr 0x5dd7e48, size 0x2d4, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteDidStartJump, addr 0x5dbefb8, size 0x2d4, virtual false, abstract: false, final false
   inline void HandleNoteDidStartJump(::GlobalNamespace::NoteController* noteController);
 
   /// [Inject]
-  /// @brief Method Init, addr 0x5dd7890, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5dbea00, size 0x84, virtual false, abstract: false, final false
   inline void Init(::GlobalNamespace::BeatEffect_Pool* beatEffectPool);
 
   static inline ::GlobalNamespace::BeatEffectSpawner* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5dd79a4, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5dbeb14, size 0x98, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5dd7914, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5dbea84, size 0x90, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5dd7a3c, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5dbebac, size 0x158, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::GlobalNamespace::AudioTimeSyncController> const& __cordl_internal_get__audioTimeSyncController() const;
@@ -207,7 +207,7 @@ public:
 
   constexpr void __cordl_internal_set__initData(::GlobalNamespace::BeatEffectSpawner_InitData* value);
 
-  /// @brief Method .ctor, addr 0x5dd82c8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dbf438, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::GlobalNamespace::IBeatEffectDidFinishEvent"

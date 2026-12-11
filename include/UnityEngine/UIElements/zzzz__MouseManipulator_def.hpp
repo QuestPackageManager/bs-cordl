@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/MouseManipulator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__Manipulator_def.hpp"
@@ -40,15 +40,15 @@ public:
 
   constexpr void __cordl_internal_set__activators_k__BackingField(::System::Collections::Generic::List_1<::UnityEngine::UIElements::ManipulatorActivationFilter>* value);
 
-  /// @brief Method .ctor, addr 0x72a7c74, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x728eef8, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_activators, addr 0x72a7c64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_activators, addr 0x728eee8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::UIElements::ManipulatorActivationFilter>* get_activators();
 
   /// [CompilerGenerated]
-  /// @brief Method set_activators, addr 0x72a7c6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_activators, addr 0x728eef0, size 0x8, virtual false, abstract: false, final false
   inline void set_activators(::System::Collections::Generic::List_1<::UnityEngine::UIElements::ManipulatorActivationFilter>* value);
 
 protected:

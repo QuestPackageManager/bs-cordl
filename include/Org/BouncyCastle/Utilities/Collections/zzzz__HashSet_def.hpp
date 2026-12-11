@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/Collections/HashSet.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -65,32 +65,32 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerable"
   constexpr operator ::System::Collections::IEnumerable*() noexcept;
 
-  /// @brief Method Add, addr 0x38d7be0, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method Add, addr 0x38c23f8, size 0xbc, virtual true, abstract: false, final false
   inline void Add(::System::Object* o);
 
-  /// @brief Method AddAll, addr 0x38d7c9c, size 0x2c4, virtual true, abstract: false, final false
+  /// @brief Method AddAll, addr 0x38c24b4, size 0x2c4, virtual true, abstract: false, final false
   inline void AddAll(::System::Collections::IEnumerable* e);
 
-  /// @brief Method Clear, addr 0x38d7f60, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method Clear, addr 0x38c2778, size 0xa8, virtual true, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Contains, addr 0x38d8008, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Contains, addr 0x38c2820, size 0xb8, virtual true, abstract: false, final false
   inline bool Contains(::System::Object* o);
 
-  /// @brief Method CopyTo, addr 0x38d80c0, size 0x138, virtual true, abstract: false, final false
+  /// @brief Method CopyTo, addr 0x38c28d8, size 0x138, virtual true, abstract: false, final false
   inline void CopyTo(::System::Array* array, int32_t index);
 
-  /// @brief Method GetEnumerator, addr 0x38d82a0, size 0x120, virtual true, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x38c2ab8, size 0x120, virtual true, abstract: false, final false
   inline ::System::Collections::IEnumerator* GetEnumerator();
 
   static inline ::Org::BouncyCastle::Utilities::Collections::HashSet* New_ctor();
 
   static inline ::Org::BouncyCastle::Utilities::Collections::HashSet* New_ctor(::System::Collections::IEnumerable* s);
 
-  /// @brief Method Remove, addr 0x38d866c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Remove, addr 0x38c2e84, size 0xb8, virtual true, abstract: false, final false
   inline void Remove(::System::Object* o);
 
-  /// @brief Method RemoveAll, addr 0x38d8724, size 0x2c4, virtual true, abstract: false, final false
+  /// @brief Method RemoveAll, addr 0x38c2f3c, size 0x2c4, virtual true, abstract: false, final false
   inline void RemoveAll(::System::Collections::IEnumerable* e);
 
   constexpr ::System::Collections::IDictionary* const& __cordl_internal_get_impl() const;
@@ -99,28 +99,28 @@ public:
 
   constexpr void __cordl_internal_set_impl(::System::Collections::IDictionary* value);
 
-  /// @brief Method .ctor, addr 0x38d5e18, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38c0630, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x38d6ad4, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38c12ec, size 0x2f8, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IEnumerable* s);
 
-  /// @brief Method get_Count, addr 0x38d81f8, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method get_Count, addr 0x38c2a10, size 0xa8, virtual true, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_IsEmpty, addr 0x38d83c0, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method get_IsEmpty, addr 0x38c2bd8, size 0xb4, virtual true, abstract: false, final false
   inline bool get_IsEmpty();
 
-  /// @brief Method get_IsFixedSize, addr 0x38d8474, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method get_IsFixedSize, addr 0x38c2c8c, size 0xa8, virtual true, abstract: false, final false
   inline bool get_IsFixedSize();
 
-  /// @brief Method get_IsReadOnly, addr 0x38d851c, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x38c2d34, size 0xa8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_IsSynchronized, addr 0x38d85c4, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method get_IsSynchronized, addr 0x38c2ddc, size 0xa8, virtual true, abstract: false, final false
   inline bool get_IsSynchronized();
 
-  /// @brief Method get_SyncRoot, addr 0x38d89e8, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method get_SyncRoot, addr 0x38c3200, size 0xa8, virtual true, abstract: false, final false
   inline ::System::Object* get_SyncRoot();
 
   /// @brief Convert to "::Org::BouncyCastle::Utilities::Collections::ISet"

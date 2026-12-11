@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Util/Parser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Parser)
 namespace System::Security::Util {
@@ -39,20 +39,20 @@ public:
   /// @brief Field _t, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__t, put = __cordl_internal_set__t)) ::System::Security::Util::Tokenizer* _t;
 
-  /// @brief Method DetermineFormat, addr 0x5f473d8, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method DetermineFormat, addr 0x5f2e644, size 0x188, virtual false, abstract: false, final false
   inline int32_t DetermineFormat(::System::Security::Util::TokenizerStream* stream);
 
-  /// @brief Method GetRequiredSizes, addr 0x5f46eb0, size 0x424, virtual false, abstract: false, final false
+  /// @brief Method GetRequiredSizes, addr 0x5f2e11c, size 0x424, virtual false, abstract: false, final false
   inline void GetRequiredSizes(::System::Security::Util::TokenizerStream* stream, ::by_ref<int32_t> index);
 
-  /// @brief Method GetTopElement, addr 0x5f46e88, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetTopElement, addr 0x5f2e0f4, size 0x28, virtual false, abstract: false, final false
   inline ::System::Security::SecurityElement* GetTopElement();
 
   static inline ::System::Security::Util::Parser* New_ctor(::StringW input);
 
   static inline ::System::Security::Util::Parser* New_ctor(::System::Security::Util::Tokenizer* t);
 
-  /// @brief Method ParseContents, addr 0x5f47fa8, size 0x300, virtual false, abstract: false, final false
+  /// @brief Method ParseContents, addr 0x5f2f214, size 0x300, virtual false, abstract: false, final false
   inline void ParseContents();
 
   constexpr ::System::Security::SecurityDocument* const& __cordl_internal_get__doc() const;
@@ -67,10 +67,10 @@ public:
 
   constexpr void __cordl_internal_set__t(::System::Security::Util::Tokenizer* value);
 
-  /// @brief Method .ctor, addr 0x5f48464, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f2f6d0, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::StringW input);
 
-  /// @brief Method .ctor, addr 0x5f483d4, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f2f640, size 0x90, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Util::Tokenizer* t);
 
 protected:

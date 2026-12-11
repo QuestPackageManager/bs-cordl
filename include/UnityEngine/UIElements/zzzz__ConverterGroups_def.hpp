@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ConverterGroups.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(ConverterGroups)
 namespace System::Collections::Generic {
@@ -45,7 +45,7 @@ namespace UnityEngine::UIElements {
 struct CORDL_TYPE ConverterGroups_Unsafe {
 public:
   // Declarations
-  /// @brief Method LazyRegisterGlobal, addr 0x70c6128, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method LazyRegisterGlobal, addr 0x70ad3ac, size 0xb0, virtual false, abstract: false, final false
   static inline void LazyRegisterGlobal(::System::Type* source, ::System::Type* destination, ::System::Func_1<::System::Delegate*>* converterDelegate);
 
   // Ctor Parameters []

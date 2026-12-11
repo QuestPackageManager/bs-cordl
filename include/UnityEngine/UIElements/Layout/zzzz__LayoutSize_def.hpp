@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Layout/LayoutSize.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -20,7 +20,7 @@ namespace UnityEngine::UIElements::Layout {
 struct CORDL_TYPE LayoutSize {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x71d8050, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71bf2d4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(float_t width, float_t height);
 
   // Ctor Parameters []

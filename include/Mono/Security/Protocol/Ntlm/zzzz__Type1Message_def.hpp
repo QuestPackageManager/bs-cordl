@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Protocol/Ntlm/Type1Message.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Mono/Security/Protocol/Ntlm/zzzz__MessageBase_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Type1Message)
 // Forward declare root types
@@ -32,10 +32,10 @@ public:
   /// @brief Field _host, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__host, put = __cordl_internal_set__host)) ::StringW _host;
 
-  /// @brief Method Decode, addr 0x5ef14c8, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method Decode, addr 0x5ed8734, size 0xf0, virtual true, abstract: false, final false
   inline void Decode(::ArrayW<uint8_t> message);
 
-  /// @brief Method GetBytes, addr 0x5ef15b8, size 0x258, virtual true, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5ed8824, size 0x258, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetBytes();
 
   static inline ::Mono::Security::Protocol::Ntlm::Type1Message* New_ctor();
@@ -52,13 +52,13 @@ public:
 
   constexpr void __cordl_internal_set__host(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5ef134c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ed85b8, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method set_Domain, addr 0x5ef13c0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method set_Domain, addr 0x5ed862c, size 0x84, virtual false, abstract: false, final false
   inline void set_Domain(::StringW value);
 
-  /// @brief Method set_Host, addr 0x5ef1444, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method set_Host, addr 0x5ed86b0, size 0x84, virtual false, abstract: false, final false
   inline void set_Host(::StringW value);
 
 protected:
@@ -76,7 +76,7 @@ public:
   Type1Message(Type1Message const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20036 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20034 };
 
   /// @brief Field _host, offset: 0x18, size: 0x8, def value: None
   ::StringW ____host;

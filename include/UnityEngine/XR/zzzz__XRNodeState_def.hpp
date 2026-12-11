@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/XRNodeState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/zzzz__AvailableTrackingData_def.hpp"
@@ -43,40 +43,40 @@ public:
 
   __declspec(property(put = set_uniqueID)) uint64_t uniqueID;
 
-  /// @brief Method TryGet, addr 0x7310ac4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method TryGet, addr 0x72f7d48, size 0x7c, virtual false, abstract: false, final false
   inline bool TryGet(::UnityEngine::Quaternion inValue, ::UnityEngine::XR::AvailableTrackingData availabilityFlag, ::by_ref<::UnityEngine::Quaternion> outValue);
 
-  /// @brief Method TryGet, addr 0x7310a34, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method TryGet, addr 0x72f7cb8, size 0x7c, virtual false, abstract: false, final false
   inline bool TryGet(::UnityEngine::Vector3 inValue, ::UnityEngine::XR::AvailableTrackingData availabilityFlag, ::by_ref<::UnityEngine::Vector3> outValue);
 
-  /// @brief Method TryGetAcceleration, addr 0x7310b68, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method TryGetAcceleration, addr 0x72f7dec, size 0x14, virtual false, abstract: false, final false
   inline bool TryGetAcceleration(::by_ref<::UnityEngine::Vector3> acceleration);
 
-  /// @brief Method TryGetAngularAcceleration, addr 0x7310b7c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method TryGetAngularAcceleration, addr 0x72f7e00, size 0x14, virtual false, abstract: false, final false
   inline bool TryGetAngularAcceleration(::by_ref<::UnityEngine::Vector3> angularAcceleration);
 
-  /// @brief Method TryGetAngularVelocity, addr 0x7310b54, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method TryGetAngularVelocity, addr 0x72f7dd8, size 0x14, virtual false, abstract: false, final false
   inline bool TryGetAngularVelocity(::by_ref<::UnityEngine::Vector3> angularVelocity);
 
-  /// @brief Method TryGetPosition, addr 0x7310a20, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method TryGetPosition, addr 0x72f7ca4, size 0x14, virtual false, abstract: false, final false
   inline bool TryGetPosition(::by_ref<::UnityEngine::Vector3> position);
 
-  /// @brief Method TryGetRotation, addr 0x7310ab0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method TryGetRotation, addr 0x72f7d34, size 0x14, virtual false, abstract: false, final false
   inline bool TryGetRotation(::by_ref<::UnityEngine::Quaternion> rotation);
 
-  /// @brief Method TryGetVelocity, addr 0x7310b40, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method TryGetVelocity, addr 0x72f7dc4, size 0x14, virtual false, abstract: false, final false
   inline bool TryGetVelocity(::by_ref<::UnityEngine::Vector3> velocity);
 
-  /// @brief Method get_nodeType, addr 0x7310a18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_nodeType, addr 0x72f7c9c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::XRNode get_nodeType();
 
-  /// @brief Method set_nodeType, addr 0x731073c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_nodeType, addr 0x72f79c0, size 0x8, virtual false, abstract: false, final false
   inline void set_nodeType(::UnityEngine::XR::XRNode value);
 
-  /// @brief Method set_tracked, addr 0x7310744, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_tracked, addr 0x72f79c8, size 0xc, virtual false, abstract: false, final false
   inline void set_tracked(bool value);
 
-  /// @brief Method set_uniqueID, addr 0x7310734, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_uniqueID, addr 0x72f79b8, size 0x8, virtual false, abstract: false, final false
   inline void set_uniqueID(uint64_t value);
 
   // Ctor Parameters []
@@ -94,7 +94,7 @@ public:
                         int32_t m_Tracked, uint64_t m_UniqueID) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22465 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22381 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };

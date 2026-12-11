@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BGLib/DotnetExtension/Disposables/DisposableExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -32,11 +32,11 @@ class CORDL_TYPE DisposableExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method AddTo, addr 0x35bf928, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method AddTo, addr 0x35aa140, size 0x1c, virtual false, abstract: false, final false
   static inline void AddTo(::System::IDisposable* disposable, ::BGLib::DotnetExtension::Disposables::CompositeDisposable* compositeDisposable);
 
   /// [Extension]
-  /// @brief Method AddTo, addr 0x35bf944, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method AddTo, addr 0x35aa15c, size 0x1c, virtual false, abstract: false, final false
   static inline void AddTo(::System::IDisposable* disposable, ::BGLib::DotnetExtension::Disposables::ConcurrentCompositeDisposable* compositeDisposable);
 
 protected:
@@ -54,7 +54,7 @@ public:
   DisposableExtensions(DisposableExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21331 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21329 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

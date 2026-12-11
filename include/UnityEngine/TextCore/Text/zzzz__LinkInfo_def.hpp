@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/Text/LinkInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(LinkInfo)
@@ -26,13 +26,13 @@ namespace UnityEngine::TextCore::Text {
 struct CORDL_TYPE LinkInfo {
 public:
   // Declarations
-  /// @brief Method GetLinkId, addr 0x706c548, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method GetLinkId, addr 0x70537cc, size 0x34, virtual false, abstract: false, final false
   inline ::StringW GetLinkId();
 
-  /// @brief Method GetLinkText, addr 0x706c470, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method GetLinkText, addr 0x70536f4, size 0xd8, virtual false, abstract: false, final false
   inline ::StringW GetLinkText(::UnityEngine::TextCore::Text::TextInfo* textInfo);
 
-  /// @brief Method SetLinkId, addr 0x706c380, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method SetLinkId, addr 0x7053604, size 0xf0, virtual false, abstract: false, final false
   inline void SetLinkId(::ArrayW<char16_t> text, int32_t startIndex, int32_t length);
 
   // Ctor Parameters []
@@ -48,7 +48,7 @@ public:
                      ::StringW m_LinkIdString, ::StringW m_LinkTextString) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17849 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17847 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

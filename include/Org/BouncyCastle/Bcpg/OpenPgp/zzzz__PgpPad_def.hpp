@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/OpenPgp/PgpPad.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PgpPad)
 // Forward declare root types
@@ -23,16 +23,16 @@ public:
   // Declarations
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpPad* New_ctor();
 
-  /// @brief Method PadSessionData, addr 0x3838108, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method PadSessionData, addr 0x3822920, size 0x8, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> PadSessionData(::ArrayW<uint8_t> sessionInfo);
 
-  /// @brief Method PadSessionData, addr 0x38329c0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method PadSessionData, addr 0x381d1d8, size 0x108, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> PadSessionData(::ArrayW<uint8_t> sessionInfo, bool obfuscate);
 
-  /// @brief Method UnpadSessionData, addr 0x3838110, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method UnpadSessionData, addr 0x3822928, size 0x134, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> UnpadSessionData(::ArrayW<uint8_t> encoded);
 
-  /// @brief Method .ctor, addr 0x3838104, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x382291c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

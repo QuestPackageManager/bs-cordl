@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightRotationGroupEffectManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LightRotationGroup_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(LightRotationGroupEffectManager)
 namespace GlobalNamespace {
 class LightRotationGroupEffect;
@@ -43,10 +43,10 @@ public:
 
   static inline ::GlobalNamespace::LightRotationGroupEffectManager* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5df324c, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5dda3bc, size 0x104, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5df2d04, size 0x548, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5dd9e74, size 0x548, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::Zenject::DiContainer* const& __cordl_internal_get__container() const;
@@ -67,7 +67,7 @@ public:
 
   constexpr void __cordl_internal_set__lightRotationGroups(::ArrayW<::UnityW<::GlobalNamespace::LightRotationGroup>> value);
 
-  /// @brief Method .ctor, addr 0x5df3350, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dda4c0, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

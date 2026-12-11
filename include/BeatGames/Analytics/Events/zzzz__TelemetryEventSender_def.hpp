@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BeatGames/Analytics/Events/TelemetryEventSender.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TelemetryEventSender)
 namespace OSCE::Analytics {
@@ -30,7 +30,7 @@ public:
 
   static inline ::BeatGames::Analytics::Events::TelemetryEventSender* New_ctor(::OSCE::Analytics::AnalyticsManager* analyticsManager);
 
-  /// @brief Method SendTelemetryEvent, addr 0x34f8244, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method SendTelemetryEvent, addr 0x34eba4c, size 0xf4, virtual false, abstract: false, final false
   inline void SendTelemetryEvent(::StringW eventName, ::StringW eventFamily, ::StringW stringValue, int32_t intValue, int32_t durationMS, ::ArrayW<::StringW> tags);
 
   constexpr ::UnityW<::OSCE::Analytics::AnalyticsManager> const& __cordl_internal_get__analyticsManager() const;
@@ -39,7 +39,7 @@ public:
 
   constexpr void __cordl_internal_set__analyticsManager(::UnityW<::OSCE::Analytics::AnalyticsManager> value);
 
-  /// @brief Method .ctor, addr 0x34f788c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34eb094, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::OSCE::Analytics::AnalyticsManager* analyticsManager);
 
 protected:
@@ -57,7 +57,7 @@ public:
   TelemetryEventSender(TelemetryEventSender const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24164 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24080 };
 
   /// @brief Field _analyticsManager, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::OSCE::Analytics::AnalyticsManager> ____analyticsManager;

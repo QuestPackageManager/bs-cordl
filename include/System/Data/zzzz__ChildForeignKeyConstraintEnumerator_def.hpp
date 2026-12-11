@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Data/ChildForeignKeyConstraintEnumerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/zzzz__ForeignKeyConstraintEnumerator_def.hpp"
@@ -31,7 +31,7 @@ public:
   /// @brief Field _table, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__table, put = __cordl_internal_set__table)) ::System::Data::DataTable* _table;
 
-  /// @brief Method IsValidCandidate, addr 0x6479734, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method IsValidCandidate, addr 0x64609ac, size 0xa0, virtual true, abstract: false, final false
   inline bool IsValidCandidate(::System::Data::Constraint* constraint);
 
   static inline ::System::Data::ChildForeignKeyConstraintEnumerator* New_ctor(::System::Data::DataSet* dataSet, ::System::Data::DataTable* inTable);
@@ -42,7 +42,7 @@ public:
 
   constexpr void __cordl_internal_set__table(::System::Data::DataTable* value);
 
-  /// @brief Method .ctor, addr 0x6479710, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6460988, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataSet* dataSet, ::System::Data::DataTable* inTable);
 
 protected:
@@ -60,7 +60,7 @@ public:
   ChildForeignKeyConstraintEnumerator(ChildForeignKeyConstraintEnumerator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14009 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14007 };
 
   /// @brief Field _table, offset: 0x28, size: 0x8, def value: None
   ::System::Data::DataTable* ____table;

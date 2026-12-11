@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/SubContainerCreatorUtil.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -25,7 +25,7 @@ namespace Zenject {
 class CORDL_TYPE SubContainerCreatorUtil : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ApplyBindSettings, addr 0x7365680, size 0x320, virtual false, abstract: false, final false
+  /// @brief Method ApplyBindSettings, addr 0x734c908, size 0x320, virtual false, abstract: false, final false
   static inline void ApplyBindSettings(::Zenject::SubContainerCreatorBindInfo* subContainerBindInfo, ::Zenject::DiContainer* subContainer);
 
 protected:
@@ -43,7 +43,7 @@ public:
   SubContainerCreatorUtil(SubContainerCreatorUtil const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15673 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15671 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

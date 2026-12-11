@@ -8,7 +8,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BGLib::AppFlow::Initialization::AppInitQuitRequestedException::*)(int32_t)>(
     &::BGLib::AppFlow::Initialization::AppInitQuitRequestedException::_ctor)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x35b7244;
+  constexpr static std::size_t addrs = 0x35a1a5c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

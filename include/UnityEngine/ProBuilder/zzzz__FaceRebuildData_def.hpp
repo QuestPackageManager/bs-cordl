@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/FaceRebuildData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FaceRebuildData)
 namespace System::Collections::Generic {
@@ -54,21 +54,21 @@ public:
   /// @brief Field vertices, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_vertices, put = __cordl_internal_set_vertices)) ::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Vertex*>* vertices;
 
-  /// @brief Method Apply, addr 0x6b0659c, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method Apply, addr 0x6aed814, size 0x18c, virtual false, abstract: false, final false
   static inline void Apply(::System::Collections::Generic::IEnumerable_1<::UnityEngine::ProBuilder::FaceRebuildData*>* newFaces, ::UnityEngine::ProBuilder::ProBuilderMesh* mesh,
                            ::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Vertex*>* vertices, ::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Face*>* faces);
 
-  /// @brief Method Apply, addr 0x6b06728, size 0x580, virtual false, abstract: false, final false
+  /// @brief Method Apply, addr 0x6aed9a0, size 0x580, virtual false, abstract: false, final false
   static inline void Apply(::System::Collections::Generic::IEnumerable_1<::UnityEngine::ProBuilder::FaceRebuildData*>* newFaces,
                            ::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Vertex*>* vertices, ::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Face*>* faces,
                            ::System::Collections::Generic::Dictionary_2<int32_t, int32_t>* sharedVertexLookup, ::System::Collections::Generic::Dictionary_2<int32_t, int32_t>* sharedTextureLookup);
 
   static inline ::UnityEngine::ProBuilder::FaceRebuildData* New_ctor();
 
-  /// @brief Method Offset, addr 0x6b064a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Offset, addr 0x6aed718, size 0x8, virtual false, abstract: false, final false
   inline int32_t Offset();
 
-  /// @brief Method ToString, addr 0x6b064a8, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6aed720, size 0xf4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr int32_t const& __cordl_internal_get__appliedOffset() const;
@@ -101,7 +101,7 @@ public:
 
   constexpr void __cordl_internal_set_vertices(::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Vertex*>* value);
 
-  /// @brief Method .ctor, addr 0x6b06ca8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6aedf20, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -119,7 +119,7 @@ public:
   FaceRebuildData(FaceRebuildData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17297 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17295 };
 
   /// @brief Field face, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::ProBuilder::Face* ___face;

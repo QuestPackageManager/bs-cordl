@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SaberClashEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -73,15 +73,15 @@ public:
   __declspec(property(get = __cordl_internal_get__sparkleParticleSystemEmmisionModule,
                       put = __cordl_internal_set__sparkleParticleSystemEmmisionModule)) ::UnityEngine::ParticleSystem_EmissionModule _sparkleParticleSystemEmmisionModule;
 
-  /// @brief Method LateUpdate, addr 0x5df9f04, size 0x2a0, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x5de1074, size 0x2a0, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::GlobalNamespace::SaberClashEffect* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5df9ef4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5de1064, size 0x10, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method Start, addr 0x5df9d70, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5de0ee0, size 0x184, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::GlobalNamespace::ColorManager* const& __cordl_internal_get__colorManager() const;
@@ -144,7 +144,7 @@ public:
 
   constexpr void __cordl_internal_set__sparkleParticleSystemEmmisionModule(::UnityEngine::ParticleSystem_EmissionModule value);
 
-  /// @brief Method .ctor, addr 0x5dfa1a4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de1314, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

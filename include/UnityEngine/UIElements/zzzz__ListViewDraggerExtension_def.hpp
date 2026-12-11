@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ListViewDraggerExtension.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -28,11 +28,11 @@ class CORDL_TYPE ListViewDraggerExtension : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method GetRecycledItemFromId, addr 0x7254ed0, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method GetRecycledItemFromId, addr 0x723c154, size 0x2fc, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::ReusableCollectionItem* GetRecycledItemFromId(::UnityEngine::UIElements::BaseVerticalCollectionView* listView, int32_t id);
 
   /// [Extension]
-  /// @brief Method GetRecycledItemFromIndex, addr 0x725a14c, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method GetRecycledItemFromIndex, addr 0x72413d0, size 0x2fc, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::ReusableCollectionItem* GetRecycledItemFromIndex(::UnityEngine::UIElements::BaseVerticalCollectionView* listView, int32_t index);
 
 protected:

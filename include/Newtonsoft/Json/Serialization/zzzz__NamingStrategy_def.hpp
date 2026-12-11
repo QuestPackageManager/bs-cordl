@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Serialization/NamingStrategy.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NamingStrategy)
 namespace System {
@@ -45,23 +45,23 @@ public:
                       put = __cordl_internal_set__ProcessExtensionDataNames_k__BackingField)) bool _ProcessExtensionDataNames_k__BackingField;
 
   /// [NullableContext(2)]
-  /// @brief Method Equals, addr 0x61b0710, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x619797c, size 0x8c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
   /// [NullableContext(2)]
-  /// @brief Method Equals, addr 0x61b079c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x6197a08, size 0xd4, virtual false, abstract: false, final false
   inline bool Equals(::Newtonsoft::Json::Serialization::NamingStrategy* other);
 
-  /// @brief Method GetDictionaryKey, addr 0x61b0678, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method GetDictionaryKey, addr 0x61978e4, size 0x1c, virtual true, abstract: false, final false
   inline ::StringW GetDictionaryKey(::StringW key);
 
-  /// @brief Method GetExtensionDataName, addr 0x61b065c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method GetExtensionDataName, addr 0x61978c8, size 0x1c, virtual true, abstract: false, final false
   inline ::StringW GetExtensionDataName(::StringW name);
 
-  /// @brief Method GetHashCode, addr 0x61b0694, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6197900, size 0x7c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetPropertyName, addr 0x61b063c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method GetPropertyName, addr 0x61978a8, size 0x20, virtual true, abstract: false, final false
   inline ::StringW GetPropertyName(::StringW name, bool hasSpecifiedName);
 
   static inline ::Newtonsoft::Json::Serialization::NamingStrategy* New_ctor();
@@ -87,31 +87,31 @@ public:
 
   constexpr void __cordl_internal_set__ProcessExtensionDataNames_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x61affd8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6197244, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_OverrideSpecifiedNames, addr 0x61b062c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_OverrideSpecifiedNames, addr 0x6197898, size 0x8, virtual false, abstract: false, final false
   inline bool get_OverrideSpecifiedNames();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ProcessDictionaryKeys, addr 0x61b060c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ProcessDictionaryKeys, addr 0x6197878, size 0x8, virtual false, abstract: false, final false
   inline bool get_ProcessDictionaryKeys();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ProcessExtensionDataNames, addr 0x61b061c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ProcessExtensionDataNames, addr 0x6197888, size 0x8, virtual false, abstract: false, final false
   inline bool get_ProcessExtensionDataNames();
 
   /// [CompilerGenerated]
-  /// @brief Method set_OverrideSpecifiedNames, addr 0x61b0634, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_OverrideSpecifiedNames, addr 0x61978a0, size 0x8, virtual false, abstract: false, final false
   inline void set_OverrideSpecifiedNames(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ProcessDictionaryKeys, addr 0x61b0614, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ProcessDictionaryKeys, addr 0x6197880, size 0x8, virtual false, abstract: false, final false
   inline void set_ProcessDictionaryKeys(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ProcessExtensionDataNames, addr 0x61b0624, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ProcessExtensionDataNames, addr 0x6197890, size 0x8, virtual false, abstract: false, final false
   inline void set_ProcessExtensionDataNames(bool value);
 
 protected:
@@ -129,7 +129,7 @@ public:
   NamingStrategy(NamingStrategy const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13776 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13774 };
 
   /// [CompilerGenerated]
   /// @brief Field <ProcessDictionaryKeys>k__BackingField, offset: 0x10, size: 0x1, def value: None

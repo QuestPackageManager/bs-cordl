@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/MemoryPoolBindInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -71,39 +71,39 @@ public:
 
   constexpr void __cordl_internal_set__ShowExpandWarning_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x7325fdc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x730d264, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ExpandMethod, addr 0x7326004, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ExpandMethod, addr 0x730d28c, size 0x8, virtual false, abstract: false, final false
   inline ::Zenject::PoolExpandMethods get_ExpandMethod();
 
   /// [CompilerGenerated]
-  /// @brief Method get_InitialSize, addr 0x7326014, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InitialSize, addr 0x730d29c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_InitialSize();
 
   /// [CompilerGenerated]
-  /// @brief Method get_MaxSize, addr 0x7326024, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MaxSize, addr 0x730d2ac, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_MaxSize();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ShowExpandWarning, addr 0x7325ff4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ShowExpandWarning, addr 0x730d27c, size 0x8, virtual false, abstract: false, final false
   inline bool get_ShowExpandWarning();
 
   /// [CompilerGenerated]
-  /// @brief Method set_ExpandMethod, addr 0x732600c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ExpandMethod, addr 0x730d294, size 0x8, virtual false, abstract: false, final false
   inline void set_ExpandMethod(::Zenject::PoolExpandMethods value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_InitialSize, addr 0x732601c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_InitialSize, addr 0x730d2a4, size 0x8, virtual false, abstract: false, final false
   inline void set_InitialSize(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_MaxSize, addr 0x732602c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MaxSize, addr 0x730d2b4, size 0x8, virtual false, abstract: false, final false
   inline void set_MaxSize(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ShowExpandWarning, addr 0x7325ffc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ShowExpandWarning, addr 0x730d284, size 0x8, virtual false, abstract: false, final false
   inline void set_ShowExpandWarning(bool value);
 
 protected:
@@ -121,7 +121,7 @@ public:
   MemoryPoolBindInfo(MemoryPoolBindInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15054 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15052 };
 
   /// [CompilerGenerated]
   /// @brief Field <ShowExpandWarning>k__BackingField, offset: 0x10, size: 0x1, def value: None

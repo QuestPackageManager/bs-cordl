@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/RuntimeAnimatorController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(RuntimeAnimatorController)
 namespace System {
 struct IntPtr;
@@ -33,13 +33,13 @@ public:
 
   static inline ::UnityEngine::RuntimeAnimatorController* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6ed20d0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6eb9348, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_animationClips, addr 0x6ed3880, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_animationClips, addr 0x6ebaaf8, size 0x80, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::AnimationClip>> get_animationClips();
 
-  /// @brief Method get_animationClips_Injected, addr 0x6ed3900, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_animationClips_Injected, addr 0x6ebab78, size 0x3c, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityW<::UnityEngine::AnimationClip>> get_animationClips_Injected(::System::IntPtr _unity_self);
 
 protected:
@@ -57,7 +57,7 @@ public:
   RuntimeAnimatorController(RuntimeAnimatorController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20957 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20955 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

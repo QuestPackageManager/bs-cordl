@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/SerializationBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SerializationBinder)
 namespace System {
 class Type;
@@ -23,7 +23,7 @@ namespace System::Runtime::Serialization {
 class CORDL_TYPE SerializationBinder : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method BindToName, addr 0x5fa1088, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method BindToName, addr 0x5f882f4, size 0xc, virtual true, abstract: false, final false
   inline void BindToName(::System::Type* serializedType, ::by_ref<::StringW> assemblyName, ::by_ref<::StringW> typeName);
 
   /// @brief Method BindToType, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -31,7 +31,7 @@ public:
 
   static inline ::System::Runtime::Serialization::SerializationBinder* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5fa1094, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f88300, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

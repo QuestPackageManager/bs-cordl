@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/Util/ObjectInitializationData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/ResourceManagement/Util/zzzz__SerializedType_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(ObjectInitializationData)
 namespace UnityEngine::ResourceManagement::AsyncOperations {
@@ -39,19 +39,19 @@ public:
   /// @brief Method CreateInstance, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename TObject> inline TObject CreateInstance(::StringW idOverride);
 
-  /// @brief Method GetAsyncInitHandle, addr 0x6d7e064, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method GetAsyncInitHandle, addr 0x6d652dc, size 0x204, virtual false, abstract: false, final false
   inline ::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle GetAsyncInitHandle(::UnityEngine::ResourceManagement::ResourceManager* rm, ::StringW idOverride);
 
-  /// @brief Method ToString, addr 0x6d7dfac, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6d65224, size 0xb8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method get_Data, addr 0x6d7dfa4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Data, addr 0x6d6521c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Data();
 
-  /// @brief Method get_Id, addr 0x6d7df8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Id, addr 0x6d65204, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Id();
 
-  /// @brief Method get_ObjectType, addr 0x6d7df94, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_ObjectType, addr 0x6d6520c, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::ResourceManagement::Util::SerializedType get_ObjectType();
 
   // Ctor Parameters []
@@ -64,7 +64,7 @@ public:
   constexpr ObjectInitializationData(::StringW m_Id, ::UnityEngine::ResourceManagement::Util::SerializedType m_ObjectType, ::StringW m_Data) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19214 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19212 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

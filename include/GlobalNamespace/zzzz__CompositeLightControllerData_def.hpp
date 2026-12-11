@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CompositeLightControllerData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ColorTargetsBucket_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FloatFxTargetsBucket_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Transform_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CompositeLightControllerData)
 namespace GlobalNamespace {
@@ -132,7 +132,7 @@ public:
 
   __declspec(property(get = get_translationZMirrored)) bool translationZMirrored;
 
-  /// @brief Method IsValid, addr 0x5deb514, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method IsValid, addr 0x5dd2684, size 0x20, virtual false, abstract: false, final false
   inline bool IsValid();
 
   static inline ::GlobalNamespace::CompositeLightControllerData* New_ctor();
@@ -245,64 +245,64 @@ public:
 
   constexpr void __cordl_internal_set__translationZMirrored(bool value);
 
-  /// @brief Method .ctor, addr 0x5deb534, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd26a4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_children, addr 0x5deb484, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_children, addr 0x5dd25f4, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Transform>> get_children();
 
-  /// @brief Method get_colorTargets, addr 0x5deb4d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_colorTargets, addr 0x5dd2644, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::ColorTargetsBucket*> get_colorTargets();
 
-  /// @brief Method get_defaultTransformTarget, addr 0x5deb48c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_defaultTransformTarget, addr 0x5dd25fc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_defaultTransformTarget();
 
-  /// @brief Method get_floatFxTargets, addr 0x5deb4cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_floatFxTargets, addr 0x5dd263c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::FloatFxTargetsBucket*> get_floatFxTargets();
 
-  /// @brief Method get_groupId, addr 0x5de7cac, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_groupId, addr 0x5dcee1c, size 0x84, virtual false, abstract: false, final false
   inline int32_t get_groupId();
 
-  /// @brief Method get_lightGroupSO, addr 0x5deb494, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightGroupSO, addr 0x5dd2604, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::LightGroupSO> get_lightGroupSO();
 
-  /// @brief Method get_rotationTransformsX, addr 0x5deb4e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationTransformsX, addr 0x5dd2654, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Transform>> get_rotationTransformsX();
 
-  /// @brief Method get_rotationTransformsY, addr 0x5deb4ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationTransformsY, addr 0x5dd265c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Transform>> get_rotationTransformsY();
 
-  /// @brief Method get_rotationTransformsZ, addr 0x5deb4f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationTransformsZ, addr 0x5dd2664, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Transform>> get_rotationTransformsZ();
 
-  /// @brief Method get_rotationXMirrored, addr 0x5deb49c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationXMirrored, addr 0x5dd260c, size 0x8, virtual false, abstract: false, final false
   inline bool get_rotationXMirrored();
 
-  /// @brief Method get_rotationYMirrored, addr 0x5deb4a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationYMirrored, addr 0x5dd2614, size 0x8, virtual false, abstract: false, final false
   inline bool get_rotationYMirrored();
 
-  /// @brief Method get_rotationZMirrored, addr 0x5deb4ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationZMirrored, addr 0x5dd261c, size 0x8, virtual false, abstract: false, final false
   inline bool get_rotationZMirrored();
 
-  /// @brief Method get_transformMode, addr 0x5deb4dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_transformMode, addr 0x5dd264c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::CompositeTransformMode get_transformMode();
 
-  /// @brief Method get_translationTransformsX, addr 0x5deb4fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_translationTransformsX, addr 0x5dd266c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Transform>> get_translationTransformsX();
 
-  /// @brief Method get_translationTransformsY, addr 0x5deb504, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_translationTransformsY, addr 0x5dd2674, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Transform>> get_translationTransformsY();
 
-  /// @brief Method get_translationTransformsZ, addr 0x5deb50c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_translationTransformsZ, addr 0x5dd267c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Transform>> get_translationTransformsZ();
 
-  /// @brief Method get_translationXMirrored, addr 0x5deb4b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_translationXMirrored, addr 0x5dd2624, size 0x8, virtual false, abstract: false, final false
   inline bool get_translationXMirrored();
 
-  /// @brief Method get_translationYMirrored, addr 0x5deb4bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_translationYMirrored, addr 0x5dd262c, size 0x8, virtual false, abstract: false, final false
   inline bool get_translationYMirrored();
 
-  /// @brief Method get_translationZMirrored, addr 0x5deb4c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_translationZMirrored, addr 0x5dd2634, size 0x8, virtual false, abstract: false, final false
   inline bool get_translationZMirrored();
 
 protected:

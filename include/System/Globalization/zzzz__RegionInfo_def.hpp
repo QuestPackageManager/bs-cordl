@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Globalization/RegionInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RegionInfo)
 namespace System::Globalization {
@@ -92,16 +92,16 @@ public:
   /// @brief Field win3Name, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_win3Name, put = __cordl_internal_set_win3Name)) ::StringW win3Name;
 
-  /// @brief Method ClearCachedData, addr 0x6035890, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method ClearCachedData, addr 0x601cafc, size 0x4c, virtual false, abstract: false, final false
   static inline void ClearCachedData();
 
-  /// @brief Method Equals, addr 0x603578c, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x601c9f8, size 0xc8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* value);
 
-  /// @brief Method GetByTerritory, addr 0x60354bc, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GetByTerritory, addr 0x601c728, size 0xa8, virtual false, abstract: false, final false
   inline bool GetByTerritory(::System::Globalization::CultureInfo* ci);
 
-  /// @brief Method GetHashCode, addr 0x6035854, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x601cac0, size 0x2c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::Globalization::RegionInfo* New_ctor(::System::Globalization::CultureInfo* ci);
@@ -110,7 +110,7 @@ public:
 
   static inline ::System::Globalization::RegionInfo* New_ctor(::StringW name);
 
-  /// @brief Method ToString, addr 0x6035880, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x601caec, size 0x10, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::StringW const& __cordl_internal_get_currencyEnglishName() const;
@@ -173,60 +173,60 @@ public:
 
   constexpr void __cordl_internal_set_win3Name(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6035218, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x601c484, size 0x1a8, virtual false, abstract: false, final false
   inline void _ctor(::System::Globalization::CultureInfo* ci);
 
-  /// @brief Method .ctor, addr 0x60353c0, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x601c62c, size 0xfc, virtual false, abstract: false, final false
   inline void _ctor(int32_t culture);
 
-  /// @brief Method .ctor, addr 0x6035564, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x601c7d0, size 0x138, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
-  /// @brief Method construct_internal_region_from_name, addr 0x603569c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method construct_internal_region_from_name, addr 0x601c908, size 0x4, virtual false, abstract: false, final false
   inline bool construct_internal_region_from_name(::StringW name);
 
   static inline ::System::Globalization::RegionInfo* getStaticF_currentRegion();
 
-  /// @brief Method get_CurrencyEnglishName, addr 0x60356a0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CurrencyEnglishName, addr 0x601c90c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_CurrencyEnglishName();
 
-  /// @brief Method get_CurrencyNativeName, addr 0x6035764, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CurrencyNativeName, addr 0x601c9d0, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_CurrencyNativeName();
 
-  /// @brief Method get_CurrencySymbol, addr 0x60356a8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CurrencySymbol, addr 0x601c914, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_CurrencySymbol();
 
-  /// @brief Method get_CurrentRegion, addr 0x6035144, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method get_CurrentRegion, addr 0x601c3b0, size 0xd4, virtual false, abstract: false, final false
   static inline ::System::Globalization::RegionInfo* get_CurrentRegion();
 
-  /// @brief Method get_DisplayName, addr 0x60356b0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_DisplayName, addr 0x601c91c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_DisplayName();
 
-  /// @brief Method get_EnglishName, addr 0x60356b8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_EnglishName, addr 0x601c924, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_EnglishName();
 
-  /// @brief Method get_GeoId, addr 0x60356c0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_GeoId, addr 0x601c92c, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_GeoId();
 
-  /// @brief Method get_ISOCurrencySymbol, addr 0x6035754, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ISOCurrencySymbol, addr 0x601c9c0, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_ISOCurrencySymbol();
 
-  /// @brief Method get_IsMetric, addr 0x60356c8, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method get_IsMetric, addr 0x601c934, size 0x8c, virtual true, abstract: false, final false
   inline bool get_IsMetric();
 
-  /// @brief Method get_Name, addr 0x603576c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x601c9d8, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_NativeName, addr 0x603575c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NativeName, addr 0x601c9c8, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_NativeName();
 
-  /// @brief Method get_ThreeLetterISORegionName, addr 0x6035774, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ThreeLetterISORegionName, addr 0x601c9e0, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_ThreeLetterISORegionName();
 
-  /// @brief Method get_ThreeLetterWindowsRegionName, addr 0x603577c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ThreeLetterWindowsRegionName, addr 0x601c9e8, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_ThreeLetterWindowsRegionName();
 
-  /// @brief Method get_TwoLetterISORegionName, addr 0x6035784, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_TwoLetterISORegionName, addr 0x601c9f0, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_TwoLetterISORegionName();
 
   static inline void setStaticF_currentRegion(::System::Globalization::RegionInfo* value);

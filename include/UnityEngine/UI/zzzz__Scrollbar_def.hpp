@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UI/Scrollbar.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -152,7 +152,7 @@ public:
   static ::UnityEngine::UI::Scrollbar_Direction const TopToBottom;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18030 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18028 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -177,7 +177,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UI::Scrollbar_ScrollEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x72de74c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72c59d0, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -195,7 +195,7 @@ public:
   Scrollbar_ScrollEvent(Scrollbar_ScrollEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18031 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18029 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -242,7 +242,7 @@ public:
   static ::UnityEngine::UI::Scrollbar_Axis const Vertical;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18032 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18030 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -294,26 +294,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x72e0158, size 0x110, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x72c73dc, size 0x110, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::UI::Scrollbar__ClickRepeat_d__59* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x72e0268, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x72c74ec, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x72e0270, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x72c74f4, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x72e02a8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x72c752c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x72e0154, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x72c73d8, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -347,7 +347,7 @@ public:
   constexpr void __cordl_internal_set_screenPosition(::UnityEngine::Vector2 value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x72df888, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72c6b0c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -374,7 +374,7 @@ public:
   Scrollbar__ClickRepeat_d__59(Scrollbar__ClickRepeat_d__59 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18033 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18031 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -494,94 +494,94 @@ public:
   /// @brief Convert operator to "::UnityEngine::UI::ICanvasElement"
   constexpr operator ::UnityEngine::UI::ICanvasElement*() noexcept;
 
-  /// @brief Method ClickRepeat, addr 0x72df844, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method ClickRepeat, addr 0x72c6ac8, size 0x44, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* ClickRepeat(::UnityEngine::EventSystems::PointerEventData* eventData);
 
   /// [IteratorStateMachine(typeof(UnityEngine.UI.Scrollbar::<ClickRepeat>d__59))]
-  /// @brief Method ClickRepeat, addr 0x72df7cc, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method ClickRepeat, addr 0x72c6a50, size 0x78, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* ClickRepeat(::UnityEngine::Vector2 screenPosition, ::UnityEngine::Camera* camera);
 
-  /// @brief Method DoUpdateDrag, addr 0x72df29c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method DoUpdateDrag, addr 0x72c6520, size 0x70, virtual false, abstract: false, final false
   inline void DoUpdateDrag(::UnityEngine::Vector2 handleCorner, float_t remainingSize);
 
-  /// @brief Method FindSelectableOnDown, addr 0x72dfeb4, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method FindSelectableOnDown, addr 0x72c7138, size 0x24, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Selectable> FindSelectableOnDown();
 
-  /// @brief Method FindSelectableOnLeft, addr 0x72dfbb4, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method FindSelectableOnLeft, addr 0x72c6e38, size 0x24, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Selectable> FindSelectableOnLeft();
 
-  /// @brief Method FindSelectableOnRight, addr 0x72dfcb4, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method FindSelectableOnRight, addr 0x72c6f38, size 0x24, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Selectable> FindSelectableOnRight();
 
-  /// @brief Method FindSelectableOnUp, addr 0x72dfdb4, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method FindSelectableOnUp, addr 0x72c7038, size 0x24, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Selectable> FindSelectableOnUp();
 
-  /// @brief Method GraphicUpdateComplete, addr 0x72deb10, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method GraphicUpdateComplete, addr 0x72c5d94, size 0x4, virtual true, abstract: false, final false
   inline void GraphicUpdateComplete();
 
-  /// @brief Method LayoutComplete, addr 0x72deb0c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method LayoutComplete, addr 0x72c5d90, size 0x4, virtual true, abstract: false, final false
   inline void LayoutComplete();
 
-  /// @brief Method MayDrag, addr 0x72df30c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method MayDrag, addr 0x72c6590, size 0x64, virtual false, abstract: false, final false
   inline bool MayDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
   static inline ::UnityEngine::UI::Scrollbar* New_ctor();
 
-  /// @brief Method OnBeginDrag, addr 0x72df370, size 0x200, virtual true, abstract: false, final false
+  /// @brief Method OnBeginDrag, addr 0x72c65f4, size 0x200, virtual true, abstract: false, final false
   inline void OnBeginDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnDisable, addr 0x72dee00, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x72c6084, size 0x4, virtual true, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnDrag, addr 0x72df570, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method OnDrag, addr 0x72c67f4, size 0xa0, virtual true, abstract: false, final false
   inline void OnDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnEnable, addr 0x72deb14, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x72c5d98, size 0x30, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnInitializePotentialDrag, addr 0x72dffb4, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method OnInitializePotentialDrag, addr 0x72c7238, size 0x14, virtual true, abstract: false, final false
   inline void OnInitializePotentialDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnMove, addr 0x72df8c8, size 0x254, virtual true, abstract: false, final false
+  /// @brief Method OnMove, addr 0x72c6b4c, size 0x254, virtual true, abstract: false, final false
   inline void OnMove(::UnityEngine::EventSystems::AxisEventData* eventData);
 
-  /// @brief Method OnPointerDown, addr 0x72df610, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method OnPointerDown, addr 0x72c6894, size 0x84, virtual true, abstract: false, final false
   inline void OnPointerDown(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnPointerUp, addr 0x72df890, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method OnPointerUp, addr 0x72c6b14, size 0x18, virtual true, abstract: false, final false
   inline void OnPointerUp(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnRectTransformDimensionsChange, addr 0x72def34, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method OnRectTransformDimensionsChange, addr 0x72c61b8, size 0x2c, virtual true, abstract: false, final false
   inline void OnRectTransformDimensionsChange();
 
-  /// @brief Method Rebuild, addr 0x72deb08, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Rebuild, addr 0x72c5d8c, size 0x4, virtual true, abstract: false, final false
   inline void Rebuild(::UnityEngine::UI::CanvasUpdate executing);
 
-  /// @brief Method Set, addr 0x72de954, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method Set, addr 0x72c5bd8, size 0xd8, virtual false, abstract: false, final false
   inline void Set(float_t input, bool sendCallback);
 
-  /// @brief Method SetDirection, addr 0x72dffc8, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method SetDirection, addr 0x72c724c, size 0x184, virtual false, abstract: false, final false
   inline void SetDirection(::UnityEngine::UI::Scrollbar_Direction direction, bool includeRectLayouts);
 
-  /// @brief Method SetValueWithoutNotify, addr 0x72dea2c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetValueWithoutNotify, addr 0x72c5cb0, size 0x8, virtual true, abstract: false, final false
   inline void SetValueWithoutNotify(float_t input);
 
-  /// @brief Method UnityEngine.UI.ICanvasElement.get_transform, addr 0x72e014c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UI.ICanvasElement.get_transform, addr 0x72c73d0, size 0x8, virtual true, abstract: false, final true
   inline ::UnityW<::UnityEngine::Transform> UnityEngine_UI_ICanvasElement_get_transform();
 
-  /// @brief Method Update, addr 0x72def20, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x72c61a4, size 0x14, virtual true, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateCachedReferences, addr 0x72de360, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method UpdateCachedReferences, addr 0x72c55e4, size 0xe8, virtual false, abstract: false, final false
   inline void UpdateCachedReferences();
 
-  /// @brief Method UpdateDrag, addr 0x72df0a0, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method UpdateDrag, addr 0x72c6324, size 0x1fc, virtual false, abstract: false, final false
   inline void UpdateDrag(::UnityEngine::RectTransform* containerRect, ::UnityEngine::Vector2 position, ::UnityEngine::Camera* camera);
 
-  /// @brief Method UpdateDrag, addr 0x72def84, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method UpdateDrag, addr 0x72c6208, size 0x11c, virtual false, abstract: false, final false
   inline void UpdateDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method UpdateVisuals, addr 0x72de448, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method UpdateVisuals, addr 0x72c56cc, size 0x1b8, virtual false, abstract: false, final false
   inline void UpdateVisuals();
 
   constexpr bool const& __cordl_internal_get_isPointerDownAndNotDragging() const;
@@ -656,34 +656,34 @@ public:
 
   constexpr void __cordl_internal_set_m_Value(float_t value);
 
-  /// @brief Method .ctor, addr 0x72de680, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72c5904, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_axis, addr 0x72def60, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_axis, addr 0x72c61e4, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::Scrollbar_Axis get_axis();
 
-  /// @brief Method get_direction, addr 0x72de600, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_direction, addr 0x72c5884, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::Scrollbar_Direction get_direction();
 
-  /// @brief Method get_handleRect, addr 0x72de2c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_handleRect, addr 0x72c554c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::RectTransform> get_handleRect();
 
-  /// @brief Method get_numberOfSteps, addr 0x72dea3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numberOfSteps, addr 0x72c5cc0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_numberOfSteps();
 
-  /// @brief Method get_onValueChanged, addr 0x72deacc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_onValueChanged, addr 0x72c5d50, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::Scrollbar_ScrollEvent* get_onValueChanged();
 
-  /// @brief Method get_reverseValue, addr 0x72def70, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_reverseValue, addr 0x72c61f4, size 0x14, virtual false, abstract: false, final false
   inline bool get_reverseValue();
 
-  /// @brief Method get_size, addr 0x72dea34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_size, addr 0x72c5cb8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_size();
 
-  /// @brief Method get_stepSize, addr 0x72deadc, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_stepSize, addr 0x72c5d60, size 0x2c, virtual false, abstract: false, final false
   inline float_t get_stepSize();
 
-  /// @brief Method get_value, addr 0x72de8ac, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x72c5b30, size 0xa8, virtual false, abstract: false, final false
   inline float_t get_value();
 
   /// @brief Convert to "::UnityEngine::EventSystems::IBeginDragHandler"
@@ -701,22 +701,22 @@ public:
   /// @brief Convert to "::UnityEngine::UI::ICanvasElement"
   constexpr ::UnityEngine::UI::ICanvasElement* i___UnityEngine__UI__ICanvasElement() noexcept;
 
-  /// @brief Method set_direction, addr 0x72de608, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method set_direction, addr 0x72c588c, size 0x78, virtual false, abstract: false, final false
   inline void set_direction(::UnityEngine::UI::Scrollbar_Direction value);
 
-  /// @brief Method set_handleRect, addr 0x72de2d0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_handleRect, addr 0x72c5554, size 0x90, virtual false, abstract: false, final false
   inline void set_handleRect(::UnityEngine::RectTransform* value);
 
-  /// @brief Method set_numberOfSteps, addr 0x72dea44, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method set_numberOfSteps, addr 0x72c5cc8, size 0x88, virtual false, abstract: false, final false
   inline void set_numberOfSteps(int32_t value);
 
-  /// @brief Method set_onValueChanged, addr 0x72dead4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_onValueChanged, addr 0x72c5d58, size 0x8, virtual false, abstract: false, final false
   inline void set_onValueChanged(::UnityEngine::UI::Scrollbar_ScrollEvent* value);
 
-  /// @brief Method set_size, addr 0x72dcd3c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method set_size, addr 0x72c3fc0, size 0x8c, virtual false, abstract: false, final false
   inline void set_size(float_t value);
 
-  /// @brief Method set_value, addr 0x72dcec4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_value, addr 0x72c4148, size 0x8, virtual false, abstract: false, final false
   inline void set_value(float_t value);
 
 protected:
@@ -734,7 +734,7 @@ public:
   Scrollbar(Scrollbar const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18034 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18032 };
 
   /// [SerializeField]
   /// @brief Field m_HandleRect, offset: 0x100, size: 0x8, def value: None

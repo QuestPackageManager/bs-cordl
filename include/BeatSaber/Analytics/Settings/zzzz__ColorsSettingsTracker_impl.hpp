@@ -10,7 +10,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Settings::ColorsSettingsTracker::*)(::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender*)>(
     &::BeatSaber::Analytics::Settings::ColorsSettingsTracker::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x3508610;
+  constexpr static std::size_t addrs = 0x34fbe18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -25,7 +25,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Settings::ColorsSettingsTracker::*)(::GlobalNamespace::ColorSchemesSettings*)>(
     &::BeatSaber::Analytics::Settings::ColorsSettingsTracker::TakeSnapshot)> {
   constexpr static std::size_t size = 0xa0;
-  constexpr static std::size_t addrs = 0x3508c2c;
+  constexpr static std::size_t addrs = 0x34fc434;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BeatSaber::Analytics::Settings::ColorsSettingsTracker*>(),
@@ -39,7 +39,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Settings::ColorsSettingsTracker::*)(::GlobalNamespace::ColorSchemesSettings*)>(
     &::BeatSaber::Analytics::Settings::ColorsSettingsTracker::DiffAndSend)> {
   constexpr static std::size_t size = 0x414;
-  constexpr static std::size_t addrs = 0x3508ccc;
+  constexpr static std::size_t addrs = 0x34fc4d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BeatSaber::Analytics::Settings::ColorsSettingsTracker*>(),

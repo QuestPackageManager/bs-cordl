@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatGames/Analytics/Events/CommonFieldProviders.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CommonFieldProviders)
 // Forward declare root types
@@ -26,13 +26,13 @@ public:
 
   static inline int32_t getStaticF__cachedVROSVersion();
 
-  /// @brief Method get_DeviceType, addr 0x34f8030, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_DeviceType, addr 0x34eb838, size 0x78, virtual false, abstract: false, final false
   static inline ::StringW get_DeviceType();
 
-  /// @brief Method get_RuntimePlatform, addr 0x34f7c78, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method get_RuntimePlatform, addr 0x34eb480, size 0xd0, virtual false, abstract: false, final false
   static inline ::StringW get_RuntimePlatform();
 
-  /// @brief Method get_VROSMajorVersion, addr 0x34f7d48, size 0x2e8, virtual false, abstract: false, final false
+  /// @brief Method get_VROSMajorVersion, addr 0x34eb550, size 0x2e8, virtual false, abstract: false, final false
   static inline int32_t get_VROSMajorVersion();
 
   static inline void setStaticF__cachedVROSVersion(int32_t value);
@@ -52,7 +52,7 @@ public:
   CommonFieldProviders(CommonFieldProviders const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24162 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24078 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

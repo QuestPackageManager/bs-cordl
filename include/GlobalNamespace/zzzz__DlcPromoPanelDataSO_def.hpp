@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/DlcPromoPanelDataSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(DlcPromoPanelDataSO)
@@ -65,7 +65,7 @@ public:
   static ::GlobalNamespace::DlcPromoPanelDataSO_DlcPromoPanelType const Store;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14665 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14663 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -132,7 +132,7 @@ public:
 
   static inline ::GlobalNamespace::DlcPromoPanelDataSO* New_ctor();
 
-  /// @brief Method SetMusicPackPromo, addr 0x3a06350, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SetMusicPackPromo, addr 0x39f0b68, size 0x14, virtual false, abstract: false, final false
   inline void SetMusicPackPromo(::StringW targetPromoInfoId, int32_t priority, int32_t cutOffTest);
 
   constexpr ::UnityW<::GlobalNamespace::PromoBannerInfoSO> const& __cordl_internal_get__customDlcPromoBanner() const;
@@ -183,31 +183,31 @@ public:
 
   constexpr void __cordl_internal_set__target(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3a06364, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f0b7c, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_customDlcPromoBanner, addr 0x3a06328, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_customDlcPromoBanner, addr 0x39f0b40, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::PromoBannerInfoSO> get_customDlcPromoBanner();
 
-  /// @brief Method get_cutOffTest, addr 0x3a06310, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_cutOffTest, addr 0x39f0b28, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_cutOffTest();
 
-  /// @brief Method get_dlcPromoPanelType, addr 0x3a06320, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dlcPromoPanelType, addr 0x39f0b38, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::DlcPromoPanelDataSO_DlcPromoPanelType get_dlcPromoPanelType();
 
-  /// @brief Method get_minNumberOfNotOwnedPacks, addr 0x3a06318, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_minNumberOfNotOwnedPacks, addr 0x39f0b30, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_minNumberOfNotOwnedPacks();
 
-  /// @brief Method get_priority, addr 0x3a06340, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_priority, addr 0x39f0b58, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_priority();
 
-  /// @brief Method get_promoId, addr 0x3a06330, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_promoId, addr 0x39f0b48, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_promoId();
 
-  /// @brief Method get_skipWhenOwned, addr 0x3a06348, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_skipWhenOwned, addr 0x39f0b60, size 0x8, virtual false, abstract: false, final false
   inline bool get_skipWhenOwned();
 
-  /// @brief Method get_target, addr 0x3a06338, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_target, addr 0x39f0b50, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_target();
 
 protected:
@@ -225,7 +225,7 @@ public:
   DlcPromoPanelDataSO(DlcPromoPanelDataSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14666 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14664 };
 
   /// [SerializeField]
   /// @brief Field _cutOffTest, offset: 0x18, size: 0x4, def value: None

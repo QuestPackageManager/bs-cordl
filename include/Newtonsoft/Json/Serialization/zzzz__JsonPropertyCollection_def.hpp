@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Serialization/JsonPropertyCollection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/ObjectModel/zzzz__KeyedCollection_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(JsonPropertyCollection)
 namespace Newtonsoft::Json::Serialization {
 class JsonProperty;
@@ -40,21 +40,21 @@ public:
   /// @brief Field _type, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__type, put = __cordl_internal_set__type)) ::System::Type* _type;
 
-  /// @brief Method AddProperty, addr 0x618f4b0, size 0x284, virtual false, abstract: false, final false
+  /// @brief Method AddProperty, addr 0x617671c, size 0x284, virtual false, abstract: false, final false
   inline void AddProperty(::Newtonsoft::Json::Serialization::JsonProperty* property);
 
-  /// @brief Method GetClosestMatchProperty, addr 0x618f734, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method GetClosestMatchProperty, addr 0x61769a0, size 0x40, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Serialization::JsonProperty* GetClosestMatchProperty(::StringW propertyName);
 
-  /// @brief Method GetKeyForItem, addr 0x619b15c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetKeyForItem, addr 0x61823c8, size 0x14, virtual true, abstract: false, final false
   inline ::StringW GetKeyForItem(::Newtonsoft::Json::Serialization::JsonProperty* item);
 
-  /// @brief Method GetProperty, addr 0x619b170, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method GetProperty, addr 0x61823dc, size 0xf8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Serialization::JsonProperty* GetProperty(::StringW propertyName, ::System::StringComparison comparisonType);
 
   static inline ::Newtonsoft::Json::Serialization::JsonPropertyCollection* New_ctor(::System::Type* type);
 
-  /// @brief Method TryGetProperty, addr 0x619b268, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method TryGetProperty, addr 0x61824d4, size 0xe8, virtual false, abstract: false, final false
   inline bool TryGetProperty(::StringW key, /* [Nullable(2)] [NotNullWhen(true)] */ ::by_ref<::Newtonsoft::Json::Serialization::JsonProperty*> item);
 
   constexpr ::System::Collections::Generic::List_1<::Newtonsoft::Json::Serialization::JsonProperty*>* const& __cordl_internal_get__list() const;
@@ -69,7 +69,7 @@ public:
 
   constexpr void __cordl_internal_set__type(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x618f320, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x617658c, size 0x190, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type);
 
 protected:
@@ -87,7 +87,7 @@ public:
   JsonPropertyCollection(JsonPropertyCollection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13760 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13758 };
 
   /// @brief Field _type, offset: 0x30, size: 0x8, def value: None
   ::System::Type* ____type;

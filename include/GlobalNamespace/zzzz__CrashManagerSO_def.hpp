@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CrashManagerSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CrashManagerSO)
 namespace UnityEngine {
 struct LogType;
@@ -33,15 +33,15 @@ public:
 
   __declspec(property(get = get_stackTrace)) ::StringW stackTrace;
 
-  /// @brief Method HandleLog, addr 0x5d2eabc, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method HandleLog, addr 0x5d1637c, size 0xd0, virtual false, abstract: false, final false
   inline void HandleLog(::StringW logString, ::StringW stackTrace, ::UnityEngine::LogType type);
 
   static inline ::GlobalNamespace::CrashManagerSO* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5d2ea14, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5d162d4, size 0xa8, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method StartCatchingExceptions, addr 0x5d2e96c, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method StartCatchingExceptions, addr 0x5d1622c, size 0xa8, virtual false, abstract: false, final false
   inline void StartCatchingExceptions();
 
   constexpr ::StringW const& __cordl_internal_get__logString() const;
@@ -56,13 +56,13 @@ public:
 
   constexpr void __cordl_internal_set__stackTrace(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5d2eb8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1644c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_logString, addr 0x5d2e95c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_logString, addr 0x5d1621c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_logString();
 
-  /// @brief Method get_stackTrace, addr 0x5d2e964, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_stackTrace, addr 0x5d16224, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_stackTrace();
 
 protected:

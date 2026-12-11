@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/Times.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -23,12 +23,12 @@ public:
   /// @brief Field NanosecondsPerTick, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_NanosecondsPerTick, put = setStaticF_NanosecondsPerTick)) int64_t NanosecondsPerTick;
 
-  /// @brief Method NanoTime, addr 0x38eee7c, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method NanoTime, addr 0x38d9694, size 0xa8, virtual false, abstract: false, final false
   static inline int64_t NanoTime();
 
   static inline ::Org::BouncyCastle::Utilities::Times* New_ctor();
 
-  /// @brief Method .ctor, addr 0x38eef74, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38d978c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int64_t getStaticF_NanosecondsPerTick();

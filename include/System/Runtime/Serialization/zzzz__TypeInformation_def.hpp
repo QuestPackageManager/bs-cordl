@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/TypeInformation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TypeInformation)
 // Forward declare root types
 namespace System::Runtime::Serialization {
@@ -53,13 +53,13 @@ public:
 
   constexpr void __cordl_internal_set_hasTypeForwardedFrom(bool value);
 
-  /// @brief Method .ctor, addr 0x65be688, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65a5900, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW fullTypeName, ::StringW assemblyString, bool hasTypeForwardedFrom);
 
-  /// @brief Method get_AssemblyString, addr 0x65c6534, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AssemblyString, addr 0x65ad7ac, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_AssemblyString();
 
-  /// @brief Method get_FullTypeName, addr 0x65c652c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FullTypeName, addr 0x65ad7a4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_FullTypeName();
 
 protected:
@@ -77,7 +77,7 @@ public:
   TypeInformation(TypeInformation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16536 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16534 };
 
   /// @brief Field fullTypeName, offset: 0x10, size: 0x8, def value: None
   ::StringW ___fullTypeName;

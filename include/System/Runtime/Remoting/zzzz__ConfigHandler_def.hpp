@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/ConfigHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ConfigHandler)
 namespace Mono::Xml {
 class SmallXmlParser_IAttrList;
@@ -72,75 +72,75 @@ public:
   /// @brief Convert operator to "::Mono::Xml::SmallXmlParser_IContentHandler"
   constexpr operator ::Mono::Xml::SmallXmlParser_IContentHandler*() noexcept;
 
-  /// @brief Method CheckPath, addr 0x5f799c4, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method CheckPath, addr 0x5f60c30, size 0xe4, virtual false, abstract: false, final false
   inline bool CheckPath(::StringW path);
 
-  /// @brief Method ExtractAssembly, addr 0x5f7c9a4, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method ExtractAssembly, addr 0x5f63c10, size 0xd0, virtual false, abstract: false, final false
   inline ::StringW ExtractAssembly(::by_ref<::StringW> type);
 
-  /// @brief Method GetNotNull, addr 0x5f7c864, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method GetNotNull, addr 0x5f63ad0, size 0x140, virtual false, abstract: false, final false
   inline ::StringW GetNotNull(::Mono::Xml::SmallXmlParser_IAttrList* attrs, ::StringW name);
 
   static inline ::System::Runtime::Remoting::ConfigHandler* New_ctor(bool onlyDelayedChannels);
 
-  /// @brief Method OnChars, addr 0x5f7ca74, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method OnChars, addr 0x5f63ce0, size 0x4, virtual true, abstract: false, final true
   inline void OnChars(::StringW ch);
 
-  /// @brief Method OnEndElement, addr 0x5f7c40c, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method OnEndElement, addr 0x5f63678, size 0x80, virtual true, abstract: false, final true
   inline void OnEndElement(::StringW name);
 
-  /// @brief Method OnEndParsing, addr 0x5f7ca78, size 0x100, virtual true, abstract: false, final true
+  /// @brief Method OnEndParsing, addr 0x5f63ce4, size 0x100, virtual true, abstract: false, final true
   inline void OnEndParsing(::Mono::Xml::SmallXmlParser* parser);
 
-  /// @brief Method OnIgnorableWhitespace, addr 0x5f79ab0, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method OnIgnorableWhitespace, addr 0x5f60d1c, size 0x4, virtual true, abstract: false, final true
   inline void OnIgnorableWhitespace(::StringW s);
 
-  /// @brief Method OnProcessingInstruction, addr 0x5f79aac, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method OnProcessingInstruction, addr 0x5f60d18, size 0x4, virtual true, abstract: false, final true
   inline void OnProcessingInstruction(::StringW name, ::StringW text);
 
-  /// @brief Method OnStartElement, addr 0x5f79ab4, size 0x1c0, virtual true, abstract: false, final true
+  /// @brief Method OnStartElement, addr 0x5f60d20, size 0x1c0, virtual true, abstract: false, final true
   inline void OnStartElement(::StringW name, ::Mono::Xml::SmallXmlParser_IAttrList* attrs);
 
-  /// @brief Method OnStartParsing, addr 0x5f79aa8, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method OnStartParsing, addr 0x5f60d14, size 0x4, virtual true, abstract: false, final true
   inline void OnStartParsing(::Mono::Xml::SmallXmlParser* parser);
 
-  /// @brief Method ParseElement, addr 0x5f79c74, size 0xdb4, virtual false, abstract: false, final false
+  /// @brief Method ParseElement, addr 0x5f60ee0, size 0xdb4, virtual false, abstract: false, final false
   inline void ParseElement(::StringW name, ::Mono::Xml::SmallXmlParser_IAttrList* attrs);
 
-  /// @brief Method ParseTime, addr 0x5f7c48c, size 0x3d8, virtual false, abstract: false, final false
+  /// @brief Method ParseTime, addr 0x5f636f8, size 0x3d8, virtual false, abstract: false, final false
   inline ::System::TimeSpan ParseTime(::StringW s);
 
-  /// @brief Method ReadChannel, addr 0x5f7b310, size 0x3cc, virtual false, abstract: false, final false
+  /// @brief Method ReadChannel, addr 0x5f6257c, size 0x3cc, virtual false, abstract: false, final false
   inline void ReadChannel(::Mono::Xml::SmallXmlParser_IAttrList* attrs, bool isTemplate);
 
-  /// @brief Method ReadClientActivated, addr 0x5f7bdd0, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method ReadClientActivated, addr 0x5f6303c, size 0x148, virtual false, abstract: false, final false
   inline void ReadClientActivated(::Mono::Xml::SmallXmlParser_IAttrList* attrs);
 
-  /// @brief Method ReadClientWellKnown, addr 0x5f7bae8, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method ReadClientWellKnown, addr 0x5f62d54, size 0xfc, virtual false, abstract: false, final false
   inline void ReadClientWellKnown(::Mono::Xml::SmallXmlParser_IAttrList* attrs);
 
-  /// @brief Method ReadCustomProviderData, addr 0x5f7aa28, size 0x370, virtual false, abstract: false, final false
+  /// @brief Method ReadCustomProviderData, addr 0x5f61c94, size 0x370, virtual false, abstract: false, final false
   inline void ReadCustomProviderData(::StringW name, ::Mono::Xml::SmallXmlParser_IAttrList* attrs);
 
-  /// @brief Method ReadInteropXml, addr 0x5f7bfdc, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method ReadInteropXml, addr 0x5f63248, size 0x1ac, virtual false, abstract: false, final false
   inline void ReadInteropXml(::Mono::Xml::SmallXmlParser_IAttrList* attrs, bool isElement);
 
-  /// @brief Method ReadLifetine, addr 0x5f7ad98, size 0x578, virtual false, abstract: false, final false
+  /// @brief Method ReadLifetine, addr 0x5f62004, size 0x578, virtual false, abstract: false, final false
   inline void ReadLifetine(::Mono::Xml::SmallXmlParser_IAttrList* attrs);
 
-  /// @brief Method ReadPreload, addr 0x5f7c188, size 0x284, virtual false, abstract: false, final false
+  /// @brief Method ReadPreload, addr 0x5f633f4, size 0x284, virtual false, abstract: false, final false
   inline void ReadPreload(::Mono::Xml::SmallXmlParser_IAttrList* attrs);
 
-  /// @brief Method ReadProvider, addr 0x5f7b6dc, size 0x40c, virtual false, abstract: false, final false
+  /// @brief Method ReadProvider, addr 0x5f62948, size 0x40c, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::ProviderData* ReadProvider(::StringW name, ::Mono::Xml::SmallXmlParser_IAttrList* attrs, bool isTemplate);
 
-  /// @brief Method ReadServiceActivated, addr 0x5f7bf18, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method ReadServiceActivated, addr 0x5f63184, size 0xc4, virtual false, abstract: false, final false
   inline void ReadServiceActivated(::Mono::Xml::SmallXmlParser_IAttrList* attrs);
 
-  /// @brief Method ReadServiceWellKnown, addr 0x5f7bbe4, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method ReadServiceWellKnown, addr 0x5f62e50, size 0x1ec, virtual false, abstract: false, final false
   inline void ReadServiceWellKnown(::Mono::Xml::SmallXmlParser_IAttrList* attrs);
 
-  /// @brief Method ValidatePath, addr 0x5f798e4, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method ValidatePath, addr 0x5f60b50, size 0xe0, virtual false, abstract: false, final false
   inline void ValidatePath(::StringW element, /* [ParamArray] */ ::ArrayW<::StringW> paths);
 
   constexpr ::StringW const& __cordl_internal_get_appName() const;
@@ -191,7 +191,7 @@ public:
 
   constexpr void __cordl_internal_set_typeEntries(::System::Collections::ArrayList* value);
 
-  /// @brief Method .ctor, addr 0x5f77524, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f5e790, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor(bool onlyDelayedChannels);
 
   /// @brief Convert to "::Mono::Xml::SmallXmlParser_IContentHandler"

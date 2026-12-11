@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Assets/OVR/Scripts/RangedRecord.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Assets/OVR/Scripts/zzzz__Record_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RangedRecord)
@@ -51,7 +51,7 @@ public:
 
   constexpr void __cordl_internal_set_value(float_t value);
 
-  /// @brief Method .ctor, addr 0x62a0710, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x628797c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(int32_t order, ::StringW cat, ::StringW msg, float_t val, float_t minVal, float_t maxVal);
 
 protected:
@@ -69,7 +69,7 @@ public:
   RangedRecord(RangedRecord const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8676 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8674 };
 
   /// @brief Field value, offset: 0x28, size: 0x4, def value: None
   float_t ___value;

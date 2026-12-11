@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/Internal/Vector2IntPropertyBag.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__ContainerPropertyBag_1_def.hpp"
 #include "Unity/Properties/zzzz__Property_2_def.hpp"
 #include "UnityEngine/zzzz__Vector2Int_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Vector2IntPropertyBag)
 namespace Unity::Properties::Internal {
@@ -46,21 +46,21 @@ public:
 
   __declspec(property(get = get_Name)) ::StringW Name;
 
-  /// @brief Method GetValue, addr 0x704ff6c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70371f0, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetValue(::by_ref<::UnityEngine::Vector2Int> container);
 
   static inline ::Unity::Properties::Internal::Vector2IntPropertyBag_XProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x704ff74, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70371f8, size 0x8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::Vector2Int> container, int32_t value);
 
-  /// @brief Method .ctor, addr 0x704fea8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703712c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x704ff64, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70371e8, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x704ff20, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70371a4, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -78,7 +78,7 @@ public:
   Vector2IntPropertyBag_XProperty(Vector2IntPropertyBag_XProperty const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20876 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20874 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -97,21 +97,21 @@ public:
 
   __declspec(property(get = get_Name)) ::StringW Name;
 
-  /// @brief Method GetValue, addr 0x704ffc8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x703724c, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetValue(::by_ref<::UnityEngine::Vector2Int> container);
 
   static inline ::Unity::Properties::Internal::Vector2IntPropertyBag_YProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x704ffd0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x7037254, size 0x8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::Vector2Int> container, int32_t value);
 
-  /// @brief Method .ctor, addr 0x704fee4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7037168, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x704ffc0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x7037244, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x704ff7c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x7037200, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -129,7 +129,7 @@ public:
   Vector2IntPropertyBag_YProperty(Vector2IntPropertyBag_YProperty const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20877 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20875 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -150,7 +150,7 @@ public:
 
   static inline ::Unity::Properties::Internal::Vector2IntPropertyBag* New_ctor();
 
-  /// @brief Method .ctor, addr 0x704ebd4, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7035e58, size 0x150, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -168,7 +168,7 @@ public:
   Vector2IntPropertyBag(Vector2IntPropertyBag const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20878 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20876 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

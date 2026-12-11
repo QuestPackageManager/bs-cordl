@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Data/UnaryNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/zzzz__ExpressionNode_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(UnaryNode)
 namespace System::Collections::Generic {
@@ -48,39 +48,39 @@ public:
   /// @brief Field _right, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__right, put = __cordl_internal_set__right)) ::System::Data::ExpressionNode* _right;
 
-  /// @brief Method Bind, addr 0x649dba8, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Bind, addr 0x6484e20, size 0x24, virtual true, abstract: false, final false
   inline void Bind(::System::Data::DataTable* table, ::System::Collections::Generic::List_1<::System::Data::DataColumn*>* list);
 
-  /// @brief Method DependsOn, addr 0x649e41c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method DependsOn, addr 0x6485694, size 0x20, virtual true, abstract: false, final false
   inline bool DependsOn(::System::Data::DataColumn* column);
 
-  /// @brief Method Eval, addr 0x649dbcc, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Eval, addr 0x6484e44, size 0x14, virtual true, abstract: false, final false
   inline ::System::Object* Eval();
 
-  /// @brief Method Eval, addr 0x649e390, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method Eval, addr 0x6485608, size 0x1c, virtual true, abstract: false, final false
   inline ::System::Object* Eval(::ArrayW<int32_t> recordNos);
 
-  /// @brief Method Eval, addr 0x649dbe0, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method Eval, addr 0x6484e58, size 0x40, virtual true, abstract: false, final false
   inline ::System::Object* Eval(::System::Data::DataRow* row, ::System::Data::DataRowVersion version);
 
-  /// @brief Method EvalUnaryOp, addr 0x649dc20, size 0x770, virtual false, abstract: false, final false
+  /// @brief Method EvalUnaryOp, addr 0x6484e98, size 0x770, virtual false, abstract: false, final false
   inline ::System::Object* EvalUnaryOp(int32_t op, ::System::Object* vl);
 
-  /// @brief Method HasLocalAggregate, addr 0x649e3e4, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method HasLocalAggregate, addr 0x648565c, size 0x1c, virtual true, abstract: false, final false
   inline bool HasLocalAggregate();
 
-  /// @brief Method HasRemoteAggregate, addr 0x649e400, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method HasRemoteAggregate, addr 0x6485678, size 0x1c, virtual true, abstract: false, final false
   inline bool HasRemoteAggregate();
 
-  /// @brief Method IsConstant, addr 0x649e3ac, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method IsConstant, addr 0x6485624, size 0x1c, virtual true, abstract: false, final false
   inline bool IsConstant();
 
-  /// @brief Method IsTableConstant, addr 0x649e3c8, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method IsTableConstant, addr 0x6485640, size 0x1c, virtual true, abstract: false, final false
   inline bool IsTableConstant();
 
   static inline ::System::Data::UnaryNode* New_ctor(::System::Data::DataTable* table, int32_t op, ::System::Data::ExpressionNode* right);
 
-  /// @brief Method Optimize, addr 0x649e43c, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method Optimize, addr 0x64856b4, size 0xbc, virtual true, abstract: false, final false
   inline ::System::Data::ExpressionNode* Optimize();
 
   constexpr int32_t const& __cordl_internal_get__op() const;
@@ -95,7 +95,7 @@ public:
 
   constexpr void __cordl_internal_set__right(::System::Data::ExpressionNode* value);
 
-  /// @brief Method .ctor, addr 0x649db98, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6484e10, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataTable* table, int32_t op, ::System::Data::ExpressionNode* right);
 
 protected:
@@ -113,7 +113,7 @@ public:
   UnaryNode(UnaryNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14075 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14073 };
 
   /// @brief Field _op, offset: 0x18, size: 0x4, def value: None
   int32_t ____op;

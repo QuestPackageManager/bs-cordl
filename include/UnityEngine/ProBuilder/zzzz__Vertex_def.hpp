@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Vertex.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -9,8 +9,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector2_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Vertex)
@@ -122,76 +122,76 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::ProBuilder::Vertex*>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::ProBuilder::Vertex*>*() noexcept;
 
-  /// @brief Method Add, addr 0x6b4f448, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6b366c0, size 0x7c, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vertex* Add(::UnityEngine::ProBuilder::Vertex* a, ::UnityEngine::ProBuilder::Vertex* b);
 
-  /// @brief Method Add, addr 0x6b4f4c4, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6b3673c, size 0xf0, virtual false, abstract: false, final false
   inline void Add(::UnityEngine::ProBuilder::Vertex* b);
 
-  /// @brief Method Average, addr 0x6b50c84, size 0xbc8, virtual false, abstract: false, final false
+  /// @brief Method Average, addr 0x6b37efc, size 0xbc8, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vertex* Average(::System::Collections::Generic::IList_1<::UnityEngine::ProBuilder::Vertex*>* vertices,
                                                            ::System::Collections::Generic::IList_1<int32_t>* indexes);
 
-  /// @brief Method Divide, addr 0x6b4f7ec, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Divide, addr 0x6b36a64, size 0x7c, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vertex* Divide(::UnityEngine::ProBuilder::Vertex* a, float_t value);
 
-  /// @brief Method Divide, addr 0x6b4f868, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Divide, addr 0x6b36ae0, size 0x44, virtual false, abstract: false, final false
   inline void Divide(float_t value);
 
-  /// @brief Method Equals, addr 0x6b4ecd0, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6b35f48, size 0x80, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6b4ed50, size 0x21c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6b35fc8, size 0x21c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::ProBuilder::Vertex* other);
 
-  /// @brief Method Equals, addr 0x6b4ef6c, size 0x28c, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x6b361e4, size 0x28c, virtual false, abstract: false, final false
   inline bool Equals(::UnityEngine::ProBuilder::Vertex* other, ::UnityEngine::ProBuilder::MeshArrays mask);
 
-  /// @brief Method GetArrays, addr 0x6b4fffc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetArrays, addr 0x6b37274, size 0x28, virtual false, abstract: false, final false
   static inline void GetArrays(::System::Collections::Generic::IList_1<::UnityEngine::ProBuilder::Vertex*>* vertices, ::by_ref<::ArrayW<::UnityEngine::Vector3>> position,
                                ::by_ref<::ArrayW<::UnityEngine::Color>> color, ::by_ref<::ArrayW<::UnityEngine::Vector2>> uv0, ::by_ref<::ArrayW<::UnityEngine::Vector3>> normal,
                                ::by_ref<::ArrayW<::UnityEngine::Vector4>> tangent, ::by_ref<::ArrayW<::UnityEngine::Vector2>> uv2,
                                ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::Vector4>*> uv3, ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::Vector4>*> uv4);
 
-  /// @brief Method GetArrays, addr 0x6b50024, size 0x994, virtual false, abstract: false, final false
+  /// @brief Method GetArrays, addr 0x6b3729c, size 0x994, virtual false, abstract: false, final false
   static inline void GetArrays(::System::Collections::Generic::IList_1<::UnityEngine::ProBuilder::Vertex*>* vertices, ::by_ref<::ArrayW<::UnityEngine::Vector3>> position,
                                ::by_ref<::ArrayW<::UnityEngine::Color>> color, ::by_ref<::ArrayW<::UnityEngine::Vector2>> uv0, ::by_ref<::ArrayW<::UnityEngine::Vector3>> normal,
                                ::by_ref<::ArrayW<::UnityEngine::Vector4>> tangent, ::by_ref<::ArrayW<::UnityEngine::Vector2>> uv2,
                                ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::Vector4>*> uv3, ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::Vector4>*> uv4,
                                ::UnityEngine::ProBuilder::MeshArrays attributes);
 
-  /// @brief Method GetHashCode, addr 0x6b4f1f8, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6b36470, size 0xcc, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method HasArrays, addr 0x6b4ec5c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method HasArrays, addr 0x6b35ed4, size 0x10, virtual false, abstract: false, final false
   inline bool HasArrays(::UnityEngine::ProBuilder::MeshArrays attribute);
 
-  /// @brief Method Mix, addr 0x6b5184c, size 0x2e0, virtual false, abstract: false, final false
+  /// @brief Method Mix, addr 0x6b38ac4, size 0x2e0, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vertex* Mix(::UnityEngine::ProBuilder::Vertex* x, ::UnityEngine::ProBuilder::Vertex* y, float_t weight);
 
-  /// @brief Method Multiply, addr 0x6b4f728, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Multiply, addr 0x6b369a0, size 0x7c, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vertex* Multiply(::UnityEngine::ProBuilder::Vertex* a, float_t value);
 
-  /// @brief Method Multiply, addr 0x6b4f7a4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Multiply, addr 0x6b36a1c, size 0x44, virtual false, abstract: false, final false
   inline void Multiply(float_t value);
 
   static inline ::UnityEngine::ProBuilder::Vertex* New_ctor();
 
   static inline ::UnityEngine::ProBuilder::Vertex* New_ctor(::UnityEngine::ProBuilder::Vertex* vertex);
 
-  /// @brief Method Normalize, addr 0x6b4f8ac, size 0x3f4, virtual false, abstract: false, final false
+  /// @brief Method Normalize, addr 0x6b36b24, size 0x3f4, virtual false, abstract: false, final false
   inline void Normalize();
 
-  /// @brief Method SetMesh, addr 0x6b509b8, size 0x2cc, virtual false, abstract: false, final false
+  /// @brief Method SetMesh, addr 0x6b37c30, size 0x2cc, virtual false, abstract: false, final false
   static inline void SetMesh(::UnityEngine::Mesh* mesh, ::System::Collections::Generic::IList_1<::UnityEngine::ProBuilder::Vertex*>* vertices);
 
-  /// @brief Method Subtract, addr 0x6b4f5b8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Subtract, addr 0x6b36830, size 0x7c, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vertex* Subtract(::UnityEngine::ProBuilder::Vertex* a, ::UnityEngine::ProBuilder::Vertex* b);
 
-  /// @brief Method Subtract, addr 0x6b4f634, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method Subtract, addr 0x6b368ac, size 0xf0, virtual false, abstract: false, final false
   inline void Subtract(::UnityEngine::ProBuilder::Vertex* b);
 
-  /// @brief Method ToString, addr 0x6b4fca0, size 0x35c, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x6b36f18, size 0x35c, virtual false, abstract: false, final false
   inline ::StringW ToString(::StringW args);
 
   constexpr ::UnityEngine::ProBuilder::MeshArrays const& __cordl_internal_get_m_Attributes() const;
@@ -248,130 +248,130 @@ public:
 
   constexpr void __cordl_internal_set_m_UV4(::UnityEngine::Vector4 value);
 
-  /// @brief Method .ctor, addr 0x6b4eccc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b35f44, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6b4f2c4, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b3653c, size 0x124, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ProBuilder::Vertex* vertex);
 
-  /// @brief Method get_attributes, addr 0x6b4ec54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_attributes, addr 0x6b35ecc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::MeshArrays get_attributes();
 
-  /// @brief Method get_color, addr 0x6b4ea88, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_color, addr 0x6b35d00, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_color();
 
-  /// @brief Method get_hasColor, addr 0x6b4ec78, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_hasColor, addr 0x6b35ef0, size 0xc, virtual false, abstract: false, final false
   inline bool get_hasColor();
 
-  /// @brief Method get_hasNormal, addr 0x6b4ec84, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_hasNormal, addr 0x6b35efc, size 0xc, virtual false, abstract: false, final false
   inline bool get_hasNormal();
 
-  /// @brief Method get_hasPosition, addr 0x6b4ec6c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_hasPosition, addr 0x6b35ee4, size 0xc, virtual false, abstract: false, final false
   inline bool get_hasPosition();
 
-  /// @brief Method get_hasTangent, addr 0x6b4ec90, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_hasTangent, addr 0x6b35f08, size 0xc, virtual false, abstract: false, final false
   inline bool get_hasTangent();
 
-  /// @brief Method get_hasUV0, addr 0x6b4ec9c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_hasUV0, addr 0x6b35f14, size 0xc, virtual false, abstract: false, final false
   inline bool get_hasUV0();
 
-  /// @brief Method get_hasUV2, addr 0x6b4eca8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_hasUV2, addr 0x6b35f20, size 0xc, virtual false, abstract: false, final false
   inline bool get_hasUV2();
 
-  /// @brief Method get_hasUV3, addr 0x6b4ecb4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_hasUV3, addr 0x6b35f2c, size 0xc, virtual false, abstract: false, final false
   inline bool get_hasUV3();
 
-  /// @brief Method get_hasUV4, addr 0x6b4ecc0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_hasUV4, addr 0x6b35f38, size 0xc, virtual false, abstract: false, final false
   inline bool get_hasUV4();
 
-  /// @brief Method get_normal, addr 0x6b4eacc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_normal, addr 0x6b35d44, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_normal();
 
-  /// @brief Method get_position, addr 0x6b4ea54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_position, addr 0x6b35ccc, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_position();
 
-  /// @brief Method get_tangent, addr 0x6b4eb10, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_tangent, addr 0x6b35d88, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector4 get_tangent();
 
-  /// @brief Method get_uv0, addr 0x6b4eb54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_uv0, addr 0x6b35dcc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_uv0();
 
-  /// @brief Method get_uv2, addr 0x6b4eb90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_uv2, addr 0x6b35e08, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_uv2();
 
-  /// @brief Method get_uv3, addr 0x6b4ebcc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_uv3, addr 0x6b35e44, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector4 get_uv3();
 
-  /// @brief Method get_uv4, addr 0x6b4ec10, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_uv4, addr 0x6b35e88, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector4 get_uv4();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::ProBuilder::Vertex*>"
   constexpr ::System::IEquatable_1<::UnityEngine::ProBuilder::Vertex*>* i___System__IEquatable_1___UnityEngine__ProBuilder__Vertex__() noexcept;
 
-  /// @brief Method op_Addition, addr 0x6b4f444, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_Addition, addr 0x6b366bc, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vertex* op_Addition(::UnityEngine::ProBuilder::Vertex* a, ::UnityEngine::ProBuilder::Vertex* b);
 
-  /// @brief Method op_Division, addr 0x6b4f7e8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_Division, addr 0x6b36a60, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vertex* op_Division(::UnityEngine::ProBuilder::Vertex* a, float_t value);
 
-  /// @brief Method op_Equality, addr 0x6b4f3e8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6b36660, size 0x28, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::ProBuilder::Vertex* a, ::UnityEngine::ProBuilder::Vertex* b);
 
-  /// @brief Method op_Inequality, addr 0x6b4f410, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6b36688, size 0x34, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::ProBuilder::Vertex* a, ::UnityEngine::ProBuilder::Vertex* b);
 
-  /// @brief Method op_Multiply, addr 0x6b4f724, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x6b3699c, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vertex* op_Multiply(::UnityEngine::ProBuilder::Vertex* a, float_t value);
 
-  /// @brief Method op_Subtraction, addr 0x6b4f5b4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_Subtraction, addr 0x6b3682c, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vertex* op_Subtraction(::UnityEngine::ProBuilder::Vertex* a, ::UnityEngine::ProBuilder::Vertex* b);
 
-  /// @brief Method set_color, addr 0x6b4ea94, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_color, addr 0x6b35d0c, size 0x18, virtual false, abstract: false, final false
   inline void set_color(::UnityEngine::Color value);
 
-  /// @brief Method set_hasColor, addr 0x6b4eaac, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_hasColor, addr 0x6b35d24, size 0x20, virtual false, abstract: false, final false
   inline void set_hasColor(bool value);
 
-  /// @brief Method set_hasNormal, addr 0x6b4eaf0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_hasNormal, addr 0x6b35d68, size 0x20, virtual false, abstract: false, final false
   inline void set_hasNormal(bool value);
 
-  /// @brief Method set_hasPosition, addr 0x6b4ea78, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_hasPosition, addr 0x6b35cf0, size 0x10, virtual false, abstract: false, final false
   inline void set_hasPosition(bool value);
 
-  /// @brief Method set_hasTangent, addr 0x6b4eb34, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_hasTangent, addr 0x6b35dac, size 0x20, virtual false, abstract: false, final false
   inline void set_hasTangent(bool value);
 
-  /// @brief Method set_hasUV0, addr 0x6b4eb70, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_hasUV0, addr 0x6b35de8, size 0x20, virtual false, abstract: false, final false
   inline void set_hasUV0(bool value);
 
-  /// @brief Method set_hasUV2, addr 0x6b4ebac, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_hasUV2, addr 0x6b35e24, size 0x20, virtual false, abstract: false, final false
   inline void set_hasUV2(bool value);
 
-  /// @brief Method set_hasUV3, addr 0x6b4ebf0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_hasUV3, addr 0x6b35e68, size 0x20, virtual false, abstract: false, final false
   inline void set_hasUV3(bool value);
 
-  /// @brief Method set_hasUV4, addr 0x6b4ec34, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_hasUV4, addr 0x6b35eac, size 0x20, virtual false, abstract: false, final false
   inline void set_hasUV4(bool value);
 
-  /// @brief Method set_normal, addr 0x6b4ead8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_normal, addr 0x6b35d50, size 0x18, virtual false, abstract: false, final false
   inline void set_normal(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_position, addr 0x6b4ea60, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_position, addr 0x6b35cd8, size 0x18, virtual false, abstract: false, final false
   inline void set_position(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_tangent, addr 0x6b4eb1c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_tangent, addr 0x6b35d94, size 0x18, virtual false, abstract: false, final false
   inline void set_tangent(::UnityEngine::Vector4 value);
 
-  /// @brief Method set_uv0, addr 0x6b4eb5c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_uv0, addr 0x6b35dd4, size 0x14, virtual false, abstract: false, final false
   inline void set_uv0(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_uv2, addr 0x6b4eb98, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_uv2, addr 0x6b35e10, size 0x14, virtual false, abstract: false, final false
   inline void set_uv2(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_uv3, addr 0x6b4ebd8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_uv3, addr 0x6b35e50, size 0x18, virtual false, abstract: false, final false
   inline void set_uv3(::UnityEngine::Vector4 value);
 
-  /// @brief Method set_uv4, addr 0x6b4ec1c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_uv4, addr 0x6b35e94, size 0x18, virtual false, abstract: false, final false
   inline void set_uv4(::UnityEngine::Vector4 value);
 
 protected:
@@ -389,7 +389,7 @@ public:
   Vertex(Vertex const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17394 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17392 };
 
   /// [SerializeField]
   /// @brief Field m_Position, offset: 0x10, size: 0xc, def value: None

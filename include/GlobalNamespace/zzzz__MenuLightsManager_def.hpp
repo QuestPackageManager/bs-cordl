@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MenuLightsManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -89,26 +89,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x5de1a78, size 0x260, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5dc8be8, size 0x260, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::MenuLightsManager__Start_d__8* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5de1cd8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5dc8e48, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5de1ce0, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5dc8e50, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5de1d18, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5dc8e88, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x5de1a74, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x5dc8be4, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -130,7 +130,7 @@ public:
   constexpr void __cordl_internal_set___4__this(::UnityW<::GlobalNamespace::MenuLightsManager> value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x5de11b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dc8320, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -212,58 +212,58 @@ public:
   /// @brief Field _tweeningManager, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__tweeningManager, put = __cordl_internal_set__tweeningManager)) ::UnityW<::Tweening::TimeTweeningManager> _tweeningManager;
 
-  /// @brief Method ApplyTargetColors, addr 0x5de1748, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ApplyTargetColors, addr 0x5dc88b8, size 0x3c, virtual false, abstract: false, final false
   inline void ApplyTargetColors(bool animated, float_t duration);
 
-  /// @brief Method CurrentColorForID, addr 0x5de11d0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method CurrentColorForID, addr 0x5dc8340, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::Color CurrentColorForID(int32_t lightId);
 
-  /// @brief Method GetLightsCount, addr 0x5de12fc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method GetLightsCount, addr 0x5dc846c, size 0x24, virtual false, abstract: false, final false
   inline int32_t GetLightsCount();
 
-  /// @brief Method GetTarget, addr 0x5de13ec, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetTarget, addr 0x5dc855c, size 0x7c, virtual false, abstract: false, final false
   inline ::System::ValueTuple_2<int32_t, ::UnityEngine::Color> GetTarget(::GlobalNamespace::LightIdColorPair* lightIdColorPair);
 
-  /// @brief Method GetTargetForIndex, addr 0x5de1320, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetTargetForIndex, addr 0x5dc8490, size 0x5c, virtual false, abstract: false, final false
   inline ::System::ValueTuple_2<int32_t, ::UnityEngine::Color> GetTargetForIndex(int32_t index);
 
-  /// @brief Method HandleTweenFinished, addr 0x5de180c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method HandleTweenFinished, addr 0x5dc897c, size 0x5c, virtual false, abstract: false, final false
   inline void HandleTweenFinished();
 
   static inline ::GlobalNamespace::MenuLightsManager* New_ctor();
 
-  /// @brief Method RefreshColors, addr 0x5de1940, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method RefreshColors, addr 0x5dc8ab0, size 0x90, virtual false, abstract: false, final false
   inline void RefreshColors();
 
-  /// @brief Method ResetColorPresetToDefault, addr 0x5de16ac, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ResetColorPresetToDefault, addr 0x5dc881c, size 0x9c, virtual false, abstract: false, final false
   inline void ResetColorPresetToDefault(bool animated);
 
-  /// @brief Method SaveOriginalColors, addr 0x5de1468, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method SaveOriginalColors, addr 0x5dc85d8, size 0xf4, virtual false, abstract: false, final false
   inline void SaveOriginalColors();
 
-  /// @brief Method SetAlphaMultiplier, addr 0x5de1868, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method SetAlphaMultiplier, addr 0x5dc89d8, size 0xd8, virtual false, abstract: false, final false
   inline void SetAlphaMultiplier(float_t alphaMultiplier, bool animated, float_t duration);
 
-  /// @brief Method SetColor, addr 0x5de11b8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetColor, addr 0x5dc8328, size 0x18, virtual false, abstract: false, final false
   inline void SetColor(int32_t lightId, ::UnityEngine::Color color);
 
-  /// @brief Method SetColorPreset, addr 0x5de1600, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method SetColorPreset, addr 0x5dc8770, size 0xac, virtual false, abstract: false, final false
   inline void SetColorPreset(::GlobalNamespace::MenuLightsPresetSO* preset, bool animated, float_t duration);
 
-  /// @brief Method SetDefaultPreset, addr 0x5de155c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method SetDefaultPreset, addr 0x5dc86cc, size 0xa4, virtual false, abstract: false, final false
   inline void SetDefaultPreset(::GlobalNamespace::MenuLightsPresetSO* preset, bool animated);
 
-  /// @brief Method SetTargetColors, addr 0x5de137c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method SetTargetColors, addr 0x5dc84ec, size 0x70, virtual false, abstract: false, final false
   inline void SetTargetColors();
 
   /// [IteratorStateMachine(typeof(MenuLightsManager::<Start>d__8))]
-  /// @brief Method Start, addr 0x5de115c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5dc82cc, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* Start();
 
-  /// @brief Method StartLightAnimation, addr 0x5de1784, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method StartLightAnimation, addr 0x5dc88f4, size 0x88, virtual false, abstract: false, final false
   inline void StartLightAnimation(float_t duration);
 
-  /// @brief Method UpdateColors, addr 0x5de11ec, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method UpdateColors, addr 0x5dc835c, size 0x110, virtual false, abstract: false, final false
   inline void UpdateColors(float_t interpolationFactor);
 
   constexpr float_t const& __cordl_internal_get__alphaMultiplier() const;
@@ -308,7 +308,7 @@ public:
 
   constexpr void __cordl_internal_set__tweeningManager(::UnityW<::Tweening::TimeTweeningManager> value);
 
-  /// @brief Method .ctor, addr 0x5de19d0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dc8b40, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

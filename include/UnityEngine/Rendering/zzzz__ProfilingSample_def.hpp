@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ProfilingSample.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(ProfilingSample)
 namespace System {
@@ -38,19 +38,19 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x6bc3d04, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6baaf7c, size 0x8, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x6bc3d0c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6baaf84, size 0x94, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method .ctor, addr 0x6bc3c60, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6baaed8, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::CommandBuffer* cmd, ::StringW format, ::System::Object* arg);
 
-  /// @brief Method .ctor, addr 0x6bc3cc8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6baaf40, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::CommandBuffer* cmd, ::StringW format, /* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
-  /// @brief Method .ctor, addr 0x6bc3bd0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6baae48, size 0x90, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::CommandBuffer* cmd, ::StringW name, ::UnityEngine::Profiling::CustomSampler* sampler);
 
   /// @brief Convert to "::System::IDisposable"
@@ -66,7 +66,7 @@ public:
   constexpr ProfilingSample(::UnityEngine::Rendering::CommandBuffer* m_Cmd, ::StringW m_Name, bool m_Disposed, ::UnityEngine::Profiling::CustomSampler* m_Sampler) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8929 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8927 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

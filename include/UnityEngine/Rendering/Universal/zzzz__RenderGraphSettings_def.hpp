@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/RenderGraphSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -60,7 +60,7 @@ public:
   static ::UnityEngine::Rendering::Universal::RenderGraphSettings_Version const Initial;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13196 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13194 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -105,10 +105,10 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::RenderGraphSettings* New_ctor();
 
-  /// @brief Method SetCompatibilityModeFromUpgrade, addr 0x6d2f04c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetCompatibilityModeFromUpgrade, addr 0x6d162c4, size 0x8, virtual false, abstract: false, final false
   inline void SetCompatibilityModeFromUpgrade(bool value);
 
-  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6d2f038, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6d162b0, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_Rendering_IRenderPipelineGraphicsSettings_get_isAvailableInPlayerBuild();
 
   constexpr bool const& __cordl_internal_get_m_EnableRenderCompatibilityMode() const;
@@ -123,20 +123,20 @@ public:
 
   constexpr void __cordl_internal_set_m_Version(::UnityEngine::Rendering::Universal::RenderGraphSettings_Version value);
 
-  /// @brief Method .ctor, addr 0x6d2f054, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d162cc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_enableRenderCompatibilityMode, addr 0x6d2f040, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_enableRenderCompatibilityMode, addr 0x6d162b8, size 0x8, virtual false, abstract: false, final false
   inline bool get_enableRenderCompatibilityMode();
 
-  /// @brief Method get_version, addr 0x6d2f030, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_version, addr 0x6d162a8, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_version();
 
   /// @brief Convert to "::UnityEngine::Rendering::IRenderPipelineGraphicsSettings"
   constexpr ::UnityEngine::Rendering::IRenderPipelineGraphicsSettings* i___UnityEngine__Rendering__IRenderPipelineGraphicsSettings() noexcept;
 
   /// [Obsolete("Compatibility Mode is being removed. This setter is not accessible without the define URP_COMPATIBILITY_MODE. #from(6000.3) #breakingFrom(6000.3)", true)]
-  /// @brief Method set_enableRenderCompatibilityMode, addr 0x6d2f048, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method set_enableRenderCompatibilityMode, addr 0x6d162c0, size 0x4, virtual false, abstract: false, final false
   inline void set_enableRenderCompatibilityMode(bool value);
 
 protected:
@@ -154,7 +154,7 @@ public:
   RenderGraphSettings(RenderGraphSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13197 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13195 };
 
   /// [SerializeField]
   /// [HideInInspector]

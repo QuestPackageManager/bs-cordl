@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/Enums.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Enums)
 namespace System {
 class Array;
@@ -29,21 +29,21 @@ namespace Org::BouncyCastle::Utilities {
 class CORDL_TYPE Enums : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetArbitraryValue, addr 0x38edcc4, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method GetArbitraryValue, addr 0x38d84dc, size 0xd4, virtual false, abstract: false, final false
   static inline ::System::Enum* GetArbitraryValue(::System::Type* enumType);
 
-  /// @brief Method GetEnumValue, addr 0x38eda44, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method GetEnumValue, addr 0x38d825c, size 0x19c, virtual false, abstract: false, final false
   static inline ::System::Enum* GetEnumValue(::System::Type* enumType, ::StringW s);
 
-  /// @brief Method GetEnumValues, addr 0x38edbfc, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetEnumValues, addr 0x38d8414, size 0xc8, virtual false, abstract: false, final false
   static inline ::System::Array* GetEnumValues(::System::Type* enumType);
 
-  /// @brief Method IsEnumType, addr 0x38edbe0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsEnumType, addr 0x38d83f8, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsEnumType(::System::Type* t);
 
   static inline ::Org::BouncyCastle::Utilities::Enums* New_ctor();
 
-  /// @brief Method .ctor, addr 0x38edd98, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38d85b0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

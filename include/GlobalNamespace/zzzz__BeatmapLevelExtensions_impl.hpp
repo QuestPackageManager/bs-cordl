@@ -24,7 +24,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::BeatmapLevelExtensions___c::*)()>(&::GlobalNamespace::BeatmapLevelExtensions___c::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x39d98bc;
+  constexpr static std::size_t addrs = 0x39c40d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::BeatmapLevelExtensions___c*>(), { ".ctor", {}, {} })));
@@ -36,7 +36,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::GlobalNamespace::BeatmapLevelExtensions___c::*)(::StringW)>(&::GlobalNamespace::BeatmapLevelExtensions___c::_ToRuntime_b__5_0)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x39d98c0;
+  constexpr static std::size_t addrs = 0x39c40d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -77,7 +77,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::*)(int32_t)>(
     &::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::_ctor)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x39d7a7c;
+  constexpr static std::size_t addrs = 0x39c2294;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -91,7 +91,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::*)()>(
     &::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::System_IDisposable_Dispose)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x39d98d8;
+  constexpr static std::size_t addrs = 0x39c40f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -105,7 +105,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::*)()>(
     &::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::MoveNext)> {
   constexpr static std::size_t size = 0x298;
-  constexpr static std::size_t addrs = 0x39d98f4;
+  constexpr static std::size_t addrs = 0x39c410c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -119,7 +119,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::*)()>(
     &::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::__m__Finally1)> {
   constexpr static std::size_t size = 0xb4;
-  constexpr static std::size_t addrs = 0x39d9b8c;
+  constexpr static std::size_t addrs = 0x39c43a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -133,7 +133,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::GlobalNamespace::BeatmapLevel* (::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::*)()>(
     &::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::System_Collections_Generic_IEnumerator_BeatmapLevel__get_Current)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x39d9c40;
+  constexpr static std::size_t addrs = 0x39c4458;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1*>(),
@@ -147,7 +147,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::*)()>(
     &::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::System_Collections_IEnumerator_Reset)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x39d9c48;
+  constexpr static std::size_t addrs = 0x39c4460;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -161,7 +161,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::*)()>(
     &::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::System_Collections_IEnumerator_get_Current)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x39d9c80;
+  constexpr static std::size_t addrs = 0x39c4498;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -176,7 +176,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Collections::Generic::IEnumerator_1<::GlobalNamespace::BeatmapLevel*>* (::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::*)()>(
         &::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::System_Collections_Generic_IEnumerable_BeatmapLevel__GetEnumerator)> {
   constexpr static std::size_t size = 0x98;
-  constexpr static std::size_t addrs = 0x39d9c88;
+  constexpr static std::size_t addrs = 0x39c44a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1*>(),
@@ -190,7 +190,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::IEnumerator* (::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::*)()>(
     &::GlobalNamespace::BeatmapLevelExtensions__WithBeatSaberContent_d__1::System_Collections_IEnumerable_GetEnumerator)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x39d9d20;
+  constexpr static std::size_t addrs = 0x39c4538;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -376,7 +376,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::GlobalNamespace::BeatmapLevel*)>(&::GlobalNamespace::BeatmapLevelExtensions::HasBeatSaberContent)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x39d79e0;
+  constexpr static std::size_t addrs = 0x39c21f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -391,7 +391,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::BeatmapLevel*>* (*)(::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::BeatmapLevel*>*)>(
         &::GlobalNamespace::BeatmapLevelExtensions::WithBeatSaberContent)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x39d7a0c;
+  constexpr static std::size_t addrs = 0x39c2224;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -405,7 +405,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::GlobalNamespace::BeatmapLevelPack*)>(&::GlobalNamespace::BeatmapLevelExtensions::HasBeatSaberContent)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x39d7a9c;
+  constexpr static std::size_t addrs = 0x39c22b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -420,7 +420,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)(::GlobalNamespace::BeatmapLevelSO*, ::GlobalNamespace::BeatmapLevelSO*)>(
     &::GlobalNamespace::BeatmapLevelExtensions::CompareLevelNames)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x39d7b48;
+  constexpr static std::size_t addrs = 0x39c2360;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -435,7 +435,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::GlobalNamespace::BeatmapLevel* (*)(::GlobalNamespace::BeatmapLevelSO*, ::UnityEngine::Sprite*, ::StringW)>(
     &::GlobalNamespace::BeatmapLevelExtensions::ToCensoredRuntime)> {
   constexpr static std::size_t size = 0x7e0;
-  constexpr static std::size_t addrs = 0x39d7ba4;
+  constexpr static std::size_t addrs = 0x39c23bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -450,7 +450,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::GlobalNamespace::BeatmapLevel* (*)(::GlobalNamespace::BeatmapLevelSO*)>(&::GlobalNamespace::BeatmapLevelExtensions::ToRuntime)> {
   constexpr static std::size_t size = 0xb20;
-  constexpr static std::size_t addrs = 0x39d861c;
+  constexpr static std::size_t addrs = 0x39c2e34;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -464,7 +464,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::GlobalNamespace::BeatmapBasicData* (*)(::GlobalNamespace::BeatmapLevelSO_PreviewDifficultyBeatmap*)>(
     &::GlobalNamespace::BeatmapLevelExtensions::CreateCensoredBeatmapBasicData)> {
   constexpr static std::size_t size = 0x194;
-  constexpr static std::size_t addrs = 0x39d8488;
+  constexpr static std::size_t addrs = 0x39c2ca0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -481,7 +481,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
                                                          ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::EnvironmentName>*, bool)>(
         &::GlobalNamespace::BeatmapLevelExtensions::CreateBeatmapBasicData)> {
   constexpr static std::size_t size = 0x1b0;
-  constexpr static std::size_t addrs = 0x39d91e0;
+  constexpr static std::size_t addrs = 0x39c39f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -501,7 +501,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::GlobalNamespace::EnvironmentName (*)(int32_t, ::GlobalNamespace::BeatmapCharacteristic, ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::EnvironmentName>*, bool)>(
         &::GlobalNamespace::BeatmapLevelExtensions::ResolveEnvironmentName)> {
   constexpr static std::size_t size = 0x1a4;
-  constexpr static std::size_t addrs = 0x39d9398;
+  constexpr static std::size_t addrs = 0x39c3bb0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -519,7 +519,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::GlobalNamespace::ColorScheme* (*)(int32_t, ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::BeatmapLevelSO_ColorScheme*>*)>(
     &::GlobalNamespace::BeatmapLevelExtensions::CreateColorScheme)> {
   constexpr static std::size_t size = 0x288;
-  constexpr static std::size_t addrs = 0x39d95e0;
+  constexpr static std::size_t addrs = 0x39c3df8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

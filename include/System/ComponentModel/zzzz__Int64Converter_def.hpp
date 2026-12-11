@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/Int64Converter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__BaseNumberConverter_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Int64Converter)
 namespace System::Globalization {
@@ -32,21 +32,21 @@ public:
   // Declarations
   __declspec(property(get = get_TargetType)) ::System::Type* TargetType;
 
-  /// @brief Method FromString, addr 0x6827fec, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method FromString, addr 0x680f264, size 0x34, virtual true, abstract: false, final false
   inline ::System::Object* FromString(::StringW value, ::System::Globalization::NumberFormatInfo* formatInfo);
 
-  /// @brief Method FromString, addr 0x6827f64, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method FromString, addr 0x680f1dc, size 0x88, virtual true, abstract: false, final false
   inline ::System::Object* FromString(::StringW value, int32_t radix);
 
   static inline ::System::ComponentModel::Int64Converter* New_ctor();
 
-  /// @brief Method ToString, addr 0x6828020, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x680f298, size 0x98, virtual true, abstract: false, final false
   inline ::StringW ToString(::System::Object* value, ::System::Globalization::NumberFormatInfo* formatInfo);
 
-  /// @brief Method .ctor, addr 0x68280b8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x680f330, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_TargetType, addr 0x6827f34, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method get_TargetType, addr 0x680f1ac, size 0x30, virtual true, abstract: false, final false
   inline ::System::Type* get_TargetType();
 
 protected:
@@ -64,7 +64,7 @@ public:
   Int64Converter(Int64Converter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12218 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12216 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

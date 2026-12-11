@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Animations/AnimationPlayableGraphExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AnimationPlayableGraphExtensions)
 namespace UnityEngine::Bindings {
 struct ManagedSpanWrapper;
@@ -36,10 +36,10 @@ class CORDL_TYPE AnimationPlayableGraphExtensions : public ::System::Object {
 public:
   // Declarations
   /// [NativeThrows]
-  /// @brief Method InternalCreateAnimationOutput, addr 0x6ed5bf4, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method InternalCreateAnimationOutput, addr 0x6ebce6c, size 0x148, virtual false, abstract: false, final false
   static inline bool InternalCreateAnimationOutput(::by_ref<::UnityEngine::Playables::PlayableGraph> graph, ::StringW name, ::by_ref<::UnityEngine::Playables::PlayableOutputHandle> handle);
 
-  /// @brief Method InternalCreateAnimationOutput_Injected, addr 0x6ed5d3c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method InternalCreateAnimationOutput_Injected, addr 0x6ebcfb4, size 0x54, virtual false, abstract: false, final false
   static inline bool InternalCreateAnimationOutput_Injected(::by_ref<::UnityEngine::Playables::PlayableGraph> graph, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> name,
                                                             ::by_ref<::UnityEngine::Playables::PlayableOutputHandle> handle);
 
@@ -58,7 +58,7 @@ public:
   AnimationPlayableGraphExtensions(AnimationPlayableGraphExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20969 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20967 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

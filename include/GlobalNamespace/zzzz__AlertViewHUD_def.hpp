@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AlertViewHUD.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -84,7 +84,7 @@ public:
   static ::GlobalNamespace::AlertViewHUD_MessageType const Warning;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22118 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22034 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -160,33 +160,33 @@ public:
   /// @brief Field _warningIcon, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__warningIcon, put = __cordl_internal_set__warningIcon)) ::UnityW<::UnityEngine::Sprite> _warningIcon;
 
-  /// @brief Method Awake, addr 0x5e85490, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e6c6fc, size 0x134, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method CalculateHideAfterMessage, addr 0x5e85910, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method CalculateHideAfterMessage, addr 0x5e6cb7c, size 0x74, virtual false, abstract: false, final false
   inline void CalculateHideAfterMessage();
 
-  /// @brief Method ClearMessage, addr 0x5e85898, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method ClearMessage, addr 0x5e6cb04, size 0x60, virtual false, abstract: false, final false
   inline void ClearMessage();
 
-  /// @brief Method FollowCamera, addr 0x5e85984, size 0x2b0, virtual false, abstract: false, final false
+  /// @brief Method FollowCamera, addr 0x5e6cbf0, size 0x2b0, virtual false, abstract: false, final false
   inline void FollowCamera();
 
-  /// @brief Method Hide, addr 0x5e855c4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Hide, addr 0x5e6c830, size 0x1c, virtual false, abstract: false, final false
   inline void Hide();
 
   static inline ::GlobalNamespace::AlertViewHUD* New_ctor();
 
-  /// @brief Method Post, addr 0x5e856dc, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method Post, addr 0x5e6c948, size 0x168, virtual false, abstract: false, final false
   inline void Post(::StringW message, ::GlobalNamespace::AlertViewHUD_MessageType type);
 
-  /// @brief Method PostMessage, addr 0x5e855e0, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method PostMessage, addr 0x5e6c84c, size 0xfc, virtual false, abstract: false, final false
   static inline void PostMessage(::StringW message, ::GlobalNamespace::AlertViewHUD_MessageType messageType);
 
-  /// @brief Method Reset, addr 0x5e85844, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x5e6cab0, size 0x54, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Update, addr 0x5e858f8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e6cb64, size 0x18, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::UnityEngine::Transform> const& __cordl_internal_get__centerEyeTransform() const;
@@ -273,34 +273,34 @@ public:
 
   constexpr void __cordl_internal_set__warningIcon(::UnityW<::UnityEngine::Sprite> value);
 
-  /// @brief Method .ctor, addr 0x5e85c34, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e6cea0, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityW<::GlobalNamespace::AlertViewHUD> getStaticF__Instance_k__BackingField();
 
-  /// @brief Method get_CenterInCamera, addr 0x5e85458, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CenterInCamera, addr 0x5e6c6c4, size 0x8, virtual false, abstract: false, final false
   inline bool get_CenterInCamera();
 
-  /// @brief Method get_Hidden, addr 0x5e85468, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_Hidden, addr 0x5e6c6d4, size 0x28, virtual false, abstract: false, final false
   inline bool get_Hidden();
 
-  /// @brief Method get_HideAfterSec, addr 0x5e85448, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HideAfterSec, addr 0x5e6c6b4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_HideAfterSec();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Instance, addr 0x5e853ac, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_Instance, addr 0x5e6c618, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityW<::GlobalNamespace::AlertViewHUD> get_Instance();
 
   static inline void setStaticF__Instance_k__BackingField(::UnityW<::GlobalNamespace::AlertViewHUD> value);
 
-  /// @brief Method set_CenterInCamera, addr 0x5e85460, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CenterInCamera, addr 0x5e6c6cc, size 0x8, virtual false, abstract: false, final false
   inline void set_CenterInCamera(bool value);
 
-  /// @brief Method set_HideAfterSec, addr 0x5e85450, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_HideAfterSec, addr 0x5e6c6bc, size 0x8, virtual false, abstract: false, final false
   inline void set_HideAfterSec(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Instance, addr 0x5e853f8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_Instance, addr 0x5e6c664, size 0x50, virtual false, abstract: false, final false
   static inline void set_Instance(::GlobalNamespace::AlertViewHUD* value);
 
 protected:
@@ -318,7 +318,7 @@ public:
   AlertViewHUD(AlertViewHUD const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22119 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22035 };
 
   /// [Tooltip("Set -1 to show always.")]
   /// [SerializeField]

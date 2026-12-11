@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/RectField.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -8,8 +8,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BaseField_1_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
 #include "UnityEngine/zzzz__Rect_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(RectField)
 namespace System {
@@ -80,7 +80,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::RectField_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71ead58, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d1fdc, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -126,7 +126,7 @@ public:
   /// @brief Field m_YValue, offset 0xa0, size 0x8
   __declspec(property(get = __cordl_internal_get_m_YValue, put = __cordl_internal_set_m_YValue)) ::UnityEngine::UIElements::UxmlFloatAttributeDescription* m_YValue;
 
-  /// @brief Method Init, addr 0x71eadc0, size 0x1e8, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x71d2044, size 0x1e8, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::RectField_UxmlTraits* New_ctor();
@@ -155,7 +155,7 @@ public:
 
   constexpr void __cordl_internal_set_m_YValue(::UnityEngine::UIElements::UxmlFloatAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x71eafa8, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d222c, size 0x158, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -246,31 +246,31 @@ public:
 
   static inline ::UnityEngine::UIElements::RectField___c* New_ctor();
 
-  /// @brief Method <DescribeFields>b__0_0, addr 0x71eb158, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method <DescribeFields>b__0_0, addr 0x71d23dc, size 0x60, virtual false, abstract: false, final false
   inline float_t _DescribeFields_b__0_0(::UnityEngine::Rect r);
 
-  /// @brief Method <DescribeFields>b__0_1, addr 0x71eb1b8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <DescribeFields>b__0_1, addr 0x71d243c, size 0x64, virtual false, abstract: false, final false
   inline void _DescribeFields_b__0_1(::by_ref<::UnityEngine::Rect> r, float_t v);
 
-  /// @brief Method <DescribeFields>b__0_2, addr 0x71eb21c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method <DescribeFields>b__0_2, addr 0x71d24a0, size 0x60, virtual false, abstract: false, final false
   inline float_t _DescribeFields_b__0_2(::UnityEngine::Rect r);
 
-  /// @brief Method <DescribeFields>b__0_3, addr 0x71eb27c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <DescribeFields>b__0_3, addr 0x71d2500, size 0x64, virtual false, abstract: false, final false
   inline void _DescribeFields_b__0_3(::by_ref<::UnityEngine::Rect> r, float_t v);
 
-  /// @brief Method <DescribeFields>b__0_4, addr 0x71eb2e0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method <DescribeFields>b__0_4, addr 0x71d2564, size 0x60, virtual false, abstract: false, final false
   inline float_t _DescribeFields_b__0_4(::UnityEngine::Rect r);
 
-  /// @brief Method <DescribeFields>b__0_5, addr 0x71eb340, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <DescribeFields>b__0_5, addr 0x71d25c4, size 0x64, virtual false, abstract: false, final false
   inline void _DescribeFields_b__0_5(::by_ref<::UnityEngine::Rect> r, float_t v);
 
-  /// @brief Method <DescribeFields>b__0_6, addr 0x71eb3a4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method <DescribeFields>b__0_6, addr 0x71d2628, size 0x60, virtual false, abstract: false, final false
   inline float_t _DescribeFields_b__0_6(::UnityEngine::Rect r);
 
-  /// @brief Method <DescribeFields>b__0_7, addr 0x71eb404, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <DescribeFields>b__0_7, addr 0x71d2688, size 0x64, virtual false, abstract: false, final false
   inline void _DescribeFields_b__0_7(::by_ref<::UnityEngine::Rect> r, float_t v);
 
-  /// @brief Method .ctor, addr 0x71eb154, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d23d8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::RectField___c* getStaticF___9();
@@ -355,17 +355,17 @@ public:
   /// @brief Field ussClassName, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_ussClassName, put = setStaticF_ussClassName)) ::StringW ussClassName;
 
-  /// @brief Method DescribeFields, addr 0x71ea560, size 0x5d0, virtual true, abstract: false, final false
+  /// @brief Method DescribeFields, addr 0x71d17e4, size 0x5d0, virtual true, abstract: false, final false
   inline ::ArrayW<::UnityEngine::UIElements::BaseCompositeField_3_FieldDescription<::UnityEngine::Rect, ::UnityEngine::UIElements::FloatField*, float_t>> DescribeFields();
 
   static inline ::UnityEngine::UIElements::RectField* New_ctor();
 
   static inline ::UnityEngine::UIElements::RectField* New_ctor(::StringW label);
 
-  /// @brief Method .ctor, addr 0x71eab30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d1db4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x71eab38, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d1dbc, size 0x144, virtual false, abstract: false, final false
   inline void _ctor(::StringW label);
 
   static inline ::StringW getStaticF_inputUssClassName();

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/DSASignatureFormatter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__AsymmetricSignatureFormatter_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DSASignatureFormatter)
 // Forward declare root types
 namespace System::Security::Cryptography {
@@ -32,7 +32,7 @@ public:
 
   constexpr void __cordl_internal_set__oid(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f4fc7c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f36ee8, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

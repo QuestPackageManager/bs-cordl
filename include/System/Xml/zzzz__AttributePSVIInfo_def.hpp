@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/AttributePSVIInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AttributePSVIInfo)
 namespace System::Xml::Schema {
 class XmlSchemaInfo;
@@ -40,7 +40,7 @@ public:
 
   static inline ::System::Xml::AttributePSVIInfo* New_ctor();
 
-  /// @brief Method Reset, addr 0x6711e08, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x66f9080, size 0x44, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr ::System::Xml::Schema::XmlSchemaInfo* const& __cordl_internal_get_attributeSchemaInfo() const;
@@ -67,7 +67,7 @@ public:
 
   constexpr void __cordl_internal_set_typedAttributeValue(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x6711da0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66f9018, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -85,7 +85,7 @@ public:
   AttributePSVIInfo(AttributePSVIInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11344 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11342 };
 
   /// @brief Field localName, offset: 0x10, size: 0x8, def value: None
   ::StringW ___localName;

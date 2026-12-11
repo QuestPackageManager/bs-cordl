@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Animations/AnimationMotionXToDeltaPlayable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Playables/zzzz__PlayableHandle_def.hpp"
@@ -47,33 +47,33 @@ public:
   /// @brief Convert operator to "::UnityEngine::Playables::IPlayable"
   constexpr operator ::UnityEngine::Playables::IPlayable*();
 
-  /// @brief Method Create, addr 0x6ed4ecc, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6ebc144, size 0x94, virtual false, abstract: false, final false
   static inline ::UnityEngine::Animations::AnimationMotionXToDeltaPlayable Create(::UnityEngine::Playables::PlayableGraph graph);
 
-  /// @brief Method CreateHandle, addr 0x6ed4f60, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method CreateHandle, addr 0x6ebc1d8, size 0x10c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Playables::PlayableHandle CreateHandle(::UnityEngine::Playables::PlayableGraph graph);
 
   /// [NativeThrows]
-  /// @brief Method CreateHandleInternal, addr 0x6ed5180, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method CreateHandleInternal, addr 0x6ebc3f8, size 0x90, virtual false, abstract: false, final false
   static inline bool CreateHandleInternal(::UnityEngine::Playables::PlayableGraph graph, ::by_ref<::UnityEngine::Playables::PlayableHandle> handle);
 
-  /// @brief Method CreateHandleInternal_Injected, addr 0x6ed53f4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method CreateHandleInternal_Injected, addr 0x6ebc66c, size 0x44, virtual false, abstract: false, final false
   static inline bool CreateHandleInternal_Injected(::by_ref<::UnityEngine::Playables::PlayableGraph const> graph, ::by_ref<::UnityEngine::Playables::PlayableHandle> handle);
 
-  /// @brief Method Equals, addr 0x6ed5284, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6ebc4fc, size 0xa4, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::Animations::AnimationMotionXToDeltaPlayable other);
 
-  /// @brief Method GetHandle, addr 0x6ed5210, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method GetHandle, addr 0x6ebc488, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::Playables::PlayableHandle GetHandle();
 
-  /// @brief Method SetAbsoluteMotion, addr 0x6ed5328, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method SetAbsoluteMotion, addr 0x6ebc5a0, size 0x88, virtual false, abstract: false, final false
   inline void SetAbsoluteMotion(bool value);
 
   /// [NativeThrows]
-  /// @brief Method SetAbsoluteMotionInternal, addr 0x6ed53b0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method SetAbsoluteMotionInternal, addr 0x6ebc628, size 0x44, virtual false, abstract: false, final false
   static inline void SetAbsoluteMotionInternal(::by_ref<::UnityEngine::Playables::PlayableHandle> handle, bool value);
 
-  /// @brief Method .ctor, addr 0x6ed506c, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ebc2e4, size 0x114, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Playables::PlayableHandle handle);
 
   static inline ::UnityEngine::Animations::AnimationMotionXToDeltaPlayable getStaticF_m_NullPlayable();
@@ -84,7 +84,7 @@ public:
   /// @brief Convert to "::UnityEngine::Playables::IPlayable"
   constexpr ::UnityEngine::Playables::IPlayable* i___UnityEngine__Playables__IPlayable();
 
-  /// @brief Method op_Implicit, addr 0x6ed521c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6ebc494, size 0x68, virtual false, abstract: false, final false
   static inline ::UnityEngine::Playables::Playable op_Implicit___UnityEngine__Playables__Playable(::UnityEngine::Animations::AnimationMotionXToDeltaPlayable playable);
 
   static inline void setStaticF_m_NullPlayable(::UnityEngine::Animations::AnimationMotionXToDeltaPlayable value);
@@ -97,7 +97,7 @@ public:
   constexpr AnimationMotionXToDeltaPlayable(::UnityEngine::Playables::PlayableHandle m_Handle) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20966 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20964 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

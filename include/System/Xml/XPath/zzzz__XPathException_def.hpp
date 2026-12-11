@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XPath/XPathException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XPathException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -41,19 +41,19 @@ public:
   /// @brief Field res, offset 0x90, size 0x8
   __declspec(property(get = __cordl_internal_get_res, put = __cordl_internal_set_res)) ::StringW res;
 
-  /// @brief Method Create, addr 0x674d594, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x673480c, size 0x84, virtual false, abstract: false, final false
   static inline ::System::Xml::XPath::XPathException* Create(::StringW res);
 
-  /// @brief Method Create, addr 0x674d668, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x67348e0, size 0xd0, virtual false, abstract: false, final false
   static inline ::System::Xml::XPath::XPathException* Create(::StringW res, ::StringW arg);
 
-  /// @brief Method Create, addr 0x674d738, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x67349b0, size 0xe0, virtual false, abstract: false, final false
   static inline ::System::Xml::XPath::XPathException* Create(::StringW res, ::StringW arg, ::StringW arg2);
 
-  /// @brief Method CreateMessage, addr 0x674d208, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method CreateMessage, addr 0x6734480, size 0x150, virtual false, abstract: false, final false
   static inline ::StringW CreateMessage(::StringW res, ::ArrayW<::StringW> args);
 
-  /// @brief Method GetObjectData, addr 0x674d358, size 0x100, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x67345d0, size 0x100, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::Xml::XPath::XPathException* New_ctor();
@@ -84,22 +84,22 @@ public:
 
   constexpr void __cordl_internal_set_res(::StringW value);
 
-  /// @brief Method .ctor, addr 0x674d458, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67346d0, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x674cfa4, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x673421c, size 0x264, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x674d470, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67346e8, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* innerException);
 
-  /// @brief Method .ctor, addr 0x674d618, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6734890, size 0x50, virtual false, abstract: false, final false
   inline void _ctor(::StringW res, ::ArrayW<::StringW> args);
 
-  /// @brief Method .ctor, addr 0x674d538, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67347b0, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::StringW res, ::ArrayW<::StringW> args, ::System::Exception* inner);
 
-  /// @brief Method get_Message, addr 0x674d818, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_Message, addr 0x6734a90, size 0x18, virtual true, abstract: false, final false
   inline ::StringW get_Message();
 
 protected:
@@ -117,7 +117,7 @@ public:
   XPathException(XPathException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11440 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11438 };
 
   /// @brief Field res, offset: 0x90, size: 0x8, def value: None
   ::StringW ___res;

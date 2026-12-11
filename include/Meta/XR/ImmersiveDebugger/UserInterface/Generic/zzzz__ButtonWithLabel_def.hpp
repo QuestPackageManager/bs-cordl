@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/ButtonWithLabel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/zzzz__Button_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ButtonWithLabel)
 namespace Meta::XR::ImmersiveDebugger::UserInterface::Generic {
 class Background;
@@ -60,19 +60,19 @@ public:
 
   static inline ::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ButtonWithLabel* New_ctor();
 
-  /// @brief Method OnHoverChanged, addr 0x5eae784, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method OnHoverChanged, addr 0x5e959f0, size 0x20, virtual true, abstract: false, final false
   inline void OnHoverChanged();
 
-  /// @brief Method OnTransparencyChanged, addr 0x5eae7a4, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method OnTransparencyChanged, addr 0x5e95a10, size 0x8c, virtual true, abstract: false, final false
   inline void OnTransparencyChanged();
 
-  /// @brief Method RefreshStyle, addr 0x5eae4f0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method RefreshStyle, addr 0x5e9575c, size 0xc, virtual false, abstract: false, final false
   inline void RefreshStyle();
 
-  /// @brief Method Setup, addr 0x5eae640, size 0x144, virtual true, abstract: false, final false
+  /// @brief Method Setup, addr 0x5e958ac, size 0x144, virtual true, abstract: false, final false
   inline void Setup(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller* owner);
 
-  /// @brief Method UpdateBackground, addr 0x5eae830, size 0x17c, virtual true, abstract: false, final false
+  /// @brief Method UpdateBackground, addr 0x5e95a9c, size 0x17c, virtual true, abstract: false, final false
   inline void UpdateBackground();
 
   constexpr ::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Background> const& __cordl_internal_get__background() const;
@@ -93,25 +93,25 @@ public:
 
   constexpr void __cordl_internal_set__label(::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Label> value);
 
-  /// @brief Method .ctor, addr 0x5eae9ac, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e95c18, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Background, addr 0x5eae460, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Background, addr 0x5e956cc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Background> get_Background();
 
-  /// @brief Method get_Label, addr 0x5eae5a8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_Label, addr 0x5e95814, size 0x2c, virtual false, abstract: false, final false
   inline ::StringW get_Label();
 
-  /// @brief Method set_BackgroundStyle, addr 0x5eae468, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method set_BackgroundStyle, addr 0x5e956d4, size 0x88, virtual false, abstract: false, final false
   inline void set_BackgroundStyle(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ImageStyle* value);
 
-  /// @brief Method set_Label, addr 0x5eae5f4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_Label, addr 0x5e95860, size 0x2c, virtual false, abstract: false, final false
   inline void set_Label(::StringW value);
 
-  /// @brief Method set_LabelLayoutStyle, addr 0x5eae590, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_LabelLayoutStyle, addr 0x5e957fc, size 0x18, virtual false, abstract: false, final false
   inline void set_LabelLayoutStyle(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle* value);
 
-  /// @brief Method set_TextStyle, addr 0x5eae4fc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_TextStyle, addr 0x5e95768, size 0x14, virtual false, abstract: false, final false
   inline void set_TextStyle(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::TextStyle* value);
 
 protected:
@@ -129,7 +129,7 @@ public:
   ButtonWithLabel(ButtonWithLabel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18969 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18967 };
 
   /// @brief Field _label, offset: 0x88, size: 0x8, def value: None
   ::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Label> ____label;

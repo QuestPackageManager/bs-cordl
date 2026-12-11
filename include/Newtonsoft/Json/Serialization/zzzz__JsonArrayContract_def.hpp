@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Serialization/JsonArrayContract.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Serialization/zzzz__JsonContainerContract_def.hpp"
@@ -109,18 +109,18 @@ public:
                       put = __cordl_internal_set__parameterizedCreator)) ::Newtonsoft::Json::Serialization::ObjectConstructor_1<::System::Object*>* _parameterizedCreator;
 
   /// [NullableContext(1)]
-  /// @brief Method CreateTemporaryCollection, addr 0x6198004, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method CreateTemporaryCollection, addr 0x617f270, size 0x234, virtual false, abstract: false, final false
   inline ::System::Collections::IList* CreateTemporaryCollection();
 
   /// [NullableContext(1)]
-  /// @brief Method CreateWrapper, addr 0x6197c28, size 0x3dc, virtual false, abstract: false, final false
+  /// @brief Method CreateWrapper, addr 0x617ee94, size 0x3dc, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Utilities::IWrappedCollection* CreateWrapper(::System::Object* list);
 
   /// @brief [NullableContext(1)]
   static inline ::Newtonsoft::Json::Serialization::JsonArrayContract* New_ctor(::System::Type* underlyingType);
 
   /// [NullableContext(1)]
-  /// @brief Method StoreFSharpListCreatorIfNecessary, addr 0x6197b00, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method StoreFSharpListCreatorIfNecessary, addr 0x617ed6c, size 0x128, virtual false, abstract: false, final false
   inline void StoreFSharpListCreatorIfNecessary(::System::Type* underlyingType);
 
   constexpr bool const& __cordl_internal_get__CanDeserialize_k__BackingField() const;
@@ -202,51 +202,51 @@ public:
   constexpr void __cordl_internal_set__parameterizedCreator(::Newtonsoft::Json::Serialization::ObjectConstructor_1<::System::Object*>* value);
 
   /// [NullableContext(1)]
-  /// @brief Method .ctor, addr 0x6192a34, size 0xd84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6179ca0, size 0xd84, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* underlyingType);
 
   /// [CompilerGenerated]
-  /// @brief Method get_CanDeserialize, addr 0x61977d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CanDeserialize, addr 0x617ea3c, size 0x8, virtual false, abstract: false, final false
   inline bool get_CanDeserialize();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CollectionItemType, addr 0x61977b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CollectionItemType, addr 0x617ea1c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_CollectionItemType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_HasParameterizedCreator, addr 0x61978b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HasParameterizedCreator, addr 0x617eb1c, size 0x8, virtual false, abstract: false, final false
   inline bool get_HasParameterizedCreator();
 
-  /// @brief Method get_HasParameterizedCreatorInternal, addr 0x61978c0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_HasParameterizedCreatorInternal, addr 0x617eb2c, size 0x84, virtual false, abstract: false, final false
   inline bool get_HasParameterizedCreatorInternal();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsArray, addr 0x61977c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsArray, addr 0x617ea2c, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsArray();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsMultidimensionalArray, addr 0x61977b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsMultidimensionalArray, addr 0x617ea24, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsMultidimensionalArray();
 
-  /// @brief Method get_OverrideCreator, addr 0x61978a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_OverrideCreator, addr 0x617eb14, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Serialization::ObjectConstructor_1<::System::Object*>* get_OverrideCreator();
 
-  /// @brief Method get_ParameterizedCreator, addr 0x61977e0, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_ParameterizedCreator, addr 0x617ea4c, size 0xc8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Serialization::ObjectConstructor_1<::System::Object*>* get_ParameterizedCreator();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ShouldCreateWrapper, addr 0x61977c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ShouldCreateWrapper, addr 0x617ea34, size 0x8, virtual false, abstract: false, final false
   inline bool get_ShouldCreateWrapper();
 
   /// [CompilerGenerated]
-  /// @brief Method set_CanDeserialize, addr 0x61977d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CanDeserialize, addr 0x617ea44, size 0x8, virtual false, abstract: false, final false
   inline void set_CanDeserialize(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_HasParameterizedCreator, addr 0x61978b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_HasParameterizedCreator, addr 0x617eb24, size 0x8, virtual false, abstract: false, final false
   inline void set_HasParameterizedCreator(bool value);
 
-  /// @brief Method set_OverrideCreator, addr 0x61937b8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_OverrideCreator, addr 0x617aa24, size 0x10, virtual false, abstract: false, final false
   inline void set_OverrideCreator(/* [Nullable(new[] { 2, 1 })] */ ::Newtonsoft::Json::Serialization::ObjectConstructor_1<::System::Object*>* value);
 
 protected:
@@ -264,7 +264,7 @@ public:
   JsonArrayContract(JsonArrayContract const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13742 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13740 };
 
   /// [CompilerGenerated]
   /// @brief Field <CollectionItemType>k__BackingField, offset: 0xc0, size: 0x8, def value: None

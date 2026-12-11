@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BlocksBlade.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Matrix4x4_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BlocksBlade)
@@ -72,7 +72,7 @@ public:
 
   constexpr void __cordl_internal_set_velocity(float_t value);
 
-  /// @brief Method .ctor, addr 0x5e46d44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2deb4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -188,16 +188,16 @@ public:
 
   static inline ::GlobalNamespace::BlocksBlade* New_ctor();
 
-  /// @brief Method RandomPointOnCircle, addr 0x5e472dc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method RandomPointOnCircle, addr 0x5e2e44c, size 0x5c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 RandomPointOnCircle(float_t radius);
 
-  /// @brief Method SetUpElement, addr 0x5e46d48, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method SetUpElement, addr 0x5e2deb8, size 0x1a4, virtual false, abstract: false, final false
   inline void SetUpElement(::GlobalNamespace::BlocksBlade_Element* element, float_t velocity, ::UnityEngine::Color color);
 
-  /// @brief Method Start, addr 0x5e46a9c, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e2dc0c, size 0x2a8, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5e46eec, size 0x3f0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e2e05c, size 0x3f0, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityEngine::Color const& __cordl_internal_get__color_k__BackingField() const;
@@ -308,7 +308,7 @@ public:
 
   constexpr void __cordl_internal_set__sizes(::ArrayW<::UnityEngine::Vector4> value);
 
-  /// @brief Method .ctor, addr 0x5e47338, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2e4a8, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__colorPropertyID();
@@ -320,7 +320,7 @@ public:
   static inline int32_t getStaticF__zClipPropertyID();
 
   /// [CompilerGenerated]
-  /// @brief Method get_color, addr 0x5e46a84, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_color, addr 0x5e2dbf4, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_color();
 
   static inline void setStaticF__colorPropertyID(int32_t value);
@@ -332,7 +332,7 @@ public:
   static inline void setStaticF__zClipPropertyID(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_color, addr 0x5e46a90, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_color, addr 0x5e2dc00, size 0xc, virtual false, abstract: false, final false
   inline void set_color(::UnityEngine::Color value);
 
 protected:

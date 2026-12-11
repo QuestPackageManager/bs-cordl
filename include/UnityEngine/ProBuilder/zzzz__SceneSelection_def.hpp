@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/SceneSelection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/ProBuilder/zzzz__Edge_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SceneSelection)
 namespace System::Collections::Generic {
@@ -77,19 +77,19 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::ProBuilder::SceneSelection*>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::ProBuilder::SceneSelection*>*() noexcept;
 
-  /// @brief Method Clear, addr 0x6b3a0e0, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6b21358, size 0xc4, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method CopyTo, addr 0x6b3a1a4, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method CopyTo, addr 0x6b2141c, size 0x188, virtual false, abstract: false, final false
   inline void CopyTo(::UnityEngine::ProBuilder::SceneSelection* dst);
 
-  /// @brief Method Equals, addr 0x6b3a6f0, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6b21968, size 0xf4, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6b3a5b4, size 0x13c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6b2182c, size 0x13c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::ProBuilder::SceneSelection* other);
 
-  /// @brief Method GetHashCode, addr 0x6b3a7e4, size 0x158, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6b21a5c, size 0x158, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::UnityEngine::ProBuilder::SceneSelection* New_ctor(::UnityEngine::GameObject* gameObject);
@@ -106,16 +106,16 @@ public:
 
   static inline ::UnityEngine::ProBuilder::SceneSelection* New_ctor(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::System::Collections::Generic::List_1<int32_t>* vertexes);
 
-  /// @brief Method SetSingleEdge, addr 0x6b3a024, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method SetSingleEdge, addr 0x6b2129c, size 0xbc, virtual false, abstract: false, final false
   inline void SetSingleEdge(::UnityEngine::ProBuilder::Edge edge);
 
-  /// @brief Method SetSingleFace, addr 0x6b39e70, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method SetSingleFace, addr 0x6b210e8, size 0xf8, virtual false, abstract: false, final false
   inline void SetSingleFace(::UnityEngine::ProBuilder::Face* face);
 
-  /// @brief Method SetSingleVertex, addr 0x6b39f68, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method SetSingleVertex, addr 0x6b211e0, size 0xbc, virtual false, abstract: false, final false
   inline void SetSingleVertex(int32_t vertex);
 
-  /// @brief Method ToString, addr 0x6b3a32c, size 0x288, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6b215a4, size 0x288, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::UnityEngine::ProBuilder::Edge const& __cordl_internal_get_edge() const;
@@ -166,52 +166,52 @@ public:
 
   constexpr void __cordl_internal_set_vertex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6b396cc, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b20944, size 0x114, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::GameObject* gameObject);
 
-  /// @brief Method .ctor, addr 0x6b39a10, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b20c88, size 0x100, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::ProBuilder::Edge edge);
 
-  /// @brief Method .ctor, addr 0x6b39b10, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b20d88, size 0x130, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Edge>* edges);
 
-  /// @brief Method .ctor, addr 0x6b39c40, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b20eb8, size 0x100, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::ProBuilder::Face* face);
 
-  /// @brief Method .ctor, addr 0x6b39d40, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b20fb8, size 0x130, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Face*>* faces);
 
-  /// @brief Method .ctor, addr 0x6b397e0, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b20a58, size 0x100, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, int32_t vertex);
 
-  /// @brief Method .ctor, addr 0x6b398e0, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b20b58, size 0x130, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::System::Collections::Generic::List_1<int32_t>* vertexes);
 
-  /// @brief Method get_edges, addr 0x6b396ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_edges, addr 0x6b20924, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Edge>* get_edges();
 
-  /// @brief Method get_faces, addr 0x6b396bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_faces, addr 0x6b20934, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Face*>* get_faces();
 
-  /// @brief Method get_vertexes, addr 0x6b3969c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_vertexes, addr 0x6b20914, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<int32_t>* get_vertexes();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::ProBuilder::SceneSelection*>"
   constexpr ::System::IEquatable_1<::UnityEngine::ProBuilder::SceneSelection*>* i___System__IEquatable_1___UnityEngine__ProBuilder__SceneSelection__() noexcept;
 
-  /// @brief Method op_Equality, addr 0x6b3a93c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6b21bb4, size 0x2c, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::ProBuilder::SceneSelection* left, ::UnityEngine::ProBuilder::SceneSelection* right);
 
-  /// @brief Method op_Inequality, addr 0x6b3a968, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6b21be0, size 0x3c, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::ProBuilder::SceneSelection* left, ::UnityEngine::ProBuilder::SceneSelection* right);
 
-  /// @brief Method set_edges, addr 0x6b396b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_edges, addr 0x6b2092c, size 0x8, virtual false, abstract: false, final false
   inline void set_edges(::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Edge>* value);
 
-  /// @brief Method set_faces, addr 0x6b396c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_faces, addr 0x6b2093c, size 0x8, virtual false, abstract: false, final false
   inline void set_faces(::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::Face*>* value);
 
-  /// @brief Method set_vertexes, addr 0x6b396a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_vertexes, addr 0x6b2091c, size 0x8, virtual false, abstract: false, final false
   inline void set_vertexes(::System::Collections::Generic::List_1<int32_t>* value);
 
 protected:
@@ -229,7 +229,7 @@ public:
   SceneSelection(SceneSelection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17365 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17363 };
 
   /// @brief Field gameObject, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::GameObject> ___gameObject;

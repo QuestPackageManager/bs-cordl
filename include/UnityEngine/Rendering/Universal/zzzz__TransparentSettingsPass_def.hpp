@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/TransparentSettingsPass.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/Universal/zzzz__ScriptableRenderPass_def.hpp"
@@ -28,12 +28,12 @@ public:
   /// @brief Field m_shouldReceiveShadows, offset 0x5c, size 0x1
   __declspec(property(get = __cordl_internal_get_m_shouldReceiveShadows, put = __cordl_internal_set_m_shouldReceiveShadows)) bool m_shouldReceiveShadows;
 
-  /// @brief Method ExecutePass, addr 0x6d1c9f8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method ExecutePass, addr 0x6d03c70, size 0x90, virtual false, abstract: false, final false
   static inline void ExecutePass(::UnityEngine::Rendering::RasterCommandBuffer* rasterCommandBuffer);
 
   static inline ::UnityEngine::Rendering::Universal::TransparentSettingsPass* New_ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt, bool shadowReceiveSupported);
 
-  /// @brief Method Setup, addr 0x6d1c9e8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x6d03c60, size 0x10, virtual false, abstract: false, final false
   inline bool Setup();
 
   constexpr bool const& __cordl_internal_get_m_shouldReceiveShadows() const;
@@ -42,7 +42,7 @@ public:
 
   constexpr void __cordl_internal_set_m_shouldReceiveShadows(bool value);
 
-  /// @brief Method .ctor, addr 0x6d1c93c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d03bb4, size 0xac, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt, bool shadowReceiveSupported);
 
 protected:
@@ -60,7 +60,7 @@ public:
   TransparentSettingsPass(TransparentSettingsPass const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13131 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13129 };
 
   /// @brief Field m_shouldReceiveShadows, offset: 0x5c, size: 0x1, def value: None
   bool ___m_shouldReceiveShadows;

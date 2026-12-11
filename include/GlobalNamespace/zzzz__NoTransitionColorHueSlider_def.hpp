@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NoTransitionColorHueSlider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__NoTransitionCircleSlider_def.hpp"
@@ -44,21 +44,21 @@ public:
                       put = __cordl_internal_set_colorHueDidChangeEvent)) ::System::Action_3<::UnityW<::GlobalNamespace::NoTransitionColorHueSlider>, float_t,
                                                                                              ::GlobalNamespace::ColorChangeUIEventType>* colorHueDidChangeEvent;
 
-  /// @brief Method Awake, addr 0x5e81f28, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e69194, size 0x90, virtual true, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method HandleNormalizedValueDidChange, addr 0x5e820e4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method HandleNormalizedValueDidChange, addr 0x5e69350, size 0x28, virtual false, abstract: false, final false
   inline void HandleNormalizedValueDidChange(::HMUI::CircleSlider* slider, float_t normalizedValue);
 
   static inline ::GlobalNamespace::NoTransitionColorHueSlider* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e81fb8, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e69224, size 0x84, virtual true, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnPointerUp, addr 0x5e8210c, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method OnPointerUp, addr 0x5e69378, size 0x40, virtual true, abstract: false, final false
   inline void OnPointerUp(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method UpdateVisuals, addr 0x5e8203c, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method UpdateVisuals, addr 0x5e692a8, size 0xa8, virtual true, abstract: false, final false
   inline void UpdateVisuals();
 
   constexpr ::UnityEngine::Color const& __cordl_internal_get__darkColor() const;
@@ -79,15 +79,15 @@ public:
 
   constexpr void __cordl_internal_set_colorHueDidChangeEvent(::System::Action_3<::UnityW<::GlobalNamespace::NoTransitionColorHueSlider>, float_t, ::GlobalNamespace::ColorChangeUIEventType>* value);
 
-  /// @brief Method .ctor, addr 0x5e8214c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e693b8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_colorHueDidChangeEvent, addr 0x5e81da8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_colorHueDidChangeEvent, addr 0x5e69014, size 0xc0, virtual false, abstract: false, final false
   inline void add_colorHueDidChangeEvent(::System::Action_3<::UnityW<::GlobalNamespace::NoTransitionColorHueSlider>, float_t, ::GlobalNamespace::ColorChangeUIEventType>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_colorHueDidChangeEvent, addr 0x5e81e68, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_colorHueDidChangeEvent, addr 0x5e690d4, size 0xc0, virtual false, abstract: false, final false
   inline void remove_colorHueDidChangeEvent(::System::Action_3<::UnityW<::GlobalNamespace::NoTransitionColorHueSlider>, float_t, ::GlobalNamespace::ColorChangeUIEventType>* value);
 
 protected:
@@ -105,7 +105,7 @@ public:
   NoTransitionColorHueSlider(NoTransitionColorHueSlider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24029 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23945 };
 
   /// [SerializeField]
   /// @brief Field _darkColor, offset: 0x13c, size: 0x10, def value: None

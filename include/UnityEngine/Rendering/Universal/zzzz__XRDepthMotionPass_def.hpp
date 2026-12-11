@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/XRDepthMotionPass.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -9,8 +9,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/Universal/zzzz__ScriptableRenderPass_def.hpp"
 #include "UnityEngine/Rendering/zzzz__ShaderTagId_def.hpp"
 #include "UnityEngine/zzzz__Matrix4x4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XRDepthMotionPass)
 namespace UnityEngine::Rendering::RenderGraphModule {
@@ -116,7 +116,7 @@ public:
 
   constexpr void __cordl_internal_set_xrMotionVector(::UnityW<::UnityEngine::Material> value);
 
-  /// @brief Method .ctor, addr 0x6d1e430, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d056a8, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -134,7 +134,7 @@ public:
   XRDepthMotionPass_PassData(XRDepthMotionPass_PassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13132 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13130 };
 
   /// @brief Field objMotionRendererList, offset: 0x10, size: 0xc, def value: None
   ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle ___objMotionRendererList;
@@ -178,7 +178,7 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::XRDepthMotionPass___c__DisplayClass22_0* New_ctor();
 
-  /// @brief Method <Render>b__0, addr 0x6d1e498, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method <Render>b__0, addr 0x6d05710, size 0x1b0, virtual false, abstract: false, final false
   inline void _Render_b__0(::UnityEngine::Rendering::Universal::XRDepthMotionPass_PassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
   constexpr ::UnityEngine::Rendering::Universal::XRDepthMotionPass* const& __cordl_internal_get___4__this() const;
@@ -193,7 +193,7 @@ public:
 
   constexpr void __cordl_internal_set_passData(::UnityEngine::Rendering::Universal::XRDepthMotionPass_PassData* value);
 
-  /// @brief Method .ctor, addr 0x6d1df18, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d05190, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -211,7 +211,7 @@ public:
   XRDepthMotionPass___c__DisplayClass22_0(XRDepthMotionPass___c__DisplayClass22_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13133 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13131 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::Universal::XRDepthMotionPass* _____4__this;
@@ -280,31 +280,31 @@ public:
   /// @brief Field xrMotionVectorDepth, offset 0x80, size 0x10
   __declspec(property(get = __cordl_internal_get_xrMotionVectorDepth, put = __cordl_internal_set_xrMotionVectorDepth)) ::UnityEngine::Rendering::RenderGraphModule::TextureHandle xrMotionVectorDepth;
 
-  /// @brief Method Dispose, addr 0x6d1e30c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6d05584, size 0x80, virtual false, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method GetObjectMotionDrawingSettings, addr 0x6d1cd98, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method GetObjectMotionDrawingSettings, addr 0x6d04010, size 0x178, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::DrawingSettings GetObjectMotionDrawingSettings(::UnityEngine::Camera* camera);
 
-  /// @brief Method ImportXRMotionColorAndDepth, addr 0x6d1d4dc, size 0x2c0, virtual false, abstract: false, final false
+  /// @brief Method ImportXRMotionColorAndDepth, addr 0x6d04754, size 0x2c0, virtual false, abstract: false, final false
   inline void ImportXRMotionColorAndDepth(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData);
 
-  /// @brief Method InitObjectMotionRendererLists, addr 0x6d1cf10, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method InitObjectMotionRendererLists, addr 0x6d04188, size 0x1f4, virtual false, abstract: false, final false
   inline void InitObjectMotionRendererLists(::by_ref<::UnityEngine::Rendering::Universal::XRDepthMotionPass_PassData*> passData, ::by_ref<::UnityEngine::Rendering::CullingResults> cullResults,
                                             ::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Camera* camera);
 
-  /// @brief Method InitPassData, addr 0x6d1d400, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method InitPassData, addr 0x6d04678, size 0xdc, virtual false, abstract: false, final false
   inline void InitPassData(::by_ref<::UnityEngine::Rendering::Universal::XRDepthMotionPass_PassData*> passData, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData);
 
   static inline ::UnityEngine::Rendering::Universal::XRDepthMotionPass* New_ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt, ::UnityEngine::Shader* xrMotionVector);
 
-  /// @brief Method Render, addr 0x6d1d79c, size 0x77c, virtual false, abstract: false, final false
+  /// @brief Method Render, addr 0x6d04a14, size 0x77c, virtual false, abstract: false, final false
   inline void Render(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::ContextContainer* frameData);
 
-  /// @brief Method ResetMotionData, addr 0x6d1cca8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method ResetMotionData, addr 0x6d03f20, size 0xf0, virtual false, abstract: false, final false
   inline void ResetMotionData();
 
-  /// @brief Method Update, addr 0x6d1df1c, size 0x3f0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6d05194, size 0x3f0, virtual false, abstract: false, final false
   inline void Update(::by_ref<::UnityEngine::Rendering::Universal::UniversalCameraData*> cameraData);
 
   constexpr int32_t const& __cordl_internal_get_m_LastFrameIndex() const;
@@ -373,7 +373,7 @@ public:
 
   constexpr void __cordl_internal_set_xrMotionVectorDepth(::UnityEngine::Rendering::RenderGraphModule::TextureHandle value);
 
-  /// @brief Method .ctor, addr 0x6d1ca88, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d03d00, size 0x220, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt, ::UnityEngine::Shader* xrMotionVector);
 
   static inline ::UnityEngine::Rendering::ShaderTagId getStaticF_k_MotionOnlyShaderTagId();
@@ -399,7 +399,7 @@ public:
   XRDepthMotionPass(XRDepthMotionPass const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13134 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13132 };
 
   /// @brief Field k_MotionOnlyShaderTagIdName offset 0xffffffff size 0x8
   static constexpr ::ConstString k_MotionOnlyShaderTagIdName{ u"XRMotionVectors" };

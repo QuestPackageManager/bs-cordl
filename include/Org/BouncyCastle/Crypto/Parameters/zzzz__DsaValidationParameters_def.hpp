@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Parameters/DsaValidationParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DsaValidationParameters)
 namespace System {
@@ -37,16 +37,16 @@ public:
   /// @brief Field usageIndex, offset 0x1c, size 0x4
   __declspec(property(get = __cordl_internal_get_usageIndex, put = __cordl_internal_set_usageIndex)) int32_t usageIndex;
 
-  /// @brief Method Equals, addr 0x36bf8bc, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x36aa0d4, size 0xb4, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x36bf970, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x36aa188, size 0xa0, virtual true, abstract: false, final false
   inline bool Equals(::Org::BouncyCastle::Crypto::Parameters::DsaValidationParameters* other);
 
-  /// @brief Method GetHashCode, addr 0x36bfa10, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x36aa228, size 0x6c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetSeed, addr 0x36bf834, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method GetSeed, addr 0x36aa04c, size 0x78, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetSeed();
 
   static inline ::Org::BouncyCastle::Crypto::Parameters::DsaValidationParameters* New_ctor(::ArrayW<uint8_t> seed, int32_t counter);
@@ -71,16 +71,16 @@ public:
 
   constexpr void __cordl_internal_set_usageIndex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x36bf734, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36a9f4c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> seed, int32_t counter);
 
-  /// @brief Method .ctor, addr 0x36bf73c, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36a9f54, size 0xf8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> seed, int32_t counter, int32_t usageIndex);
 
-  /// @brief Method get_Counter, addr 0x36bf8ac, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Counter, addr 0x36aa0c4, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Counter();
 
-  /// @brief Method get_UsageIndex, addr 0x36bf8b4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_UsageIndex, addr 0x36aa0cc, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_UsageIndex();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/CustomAttributeNamedArgument.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Reflection/zzzz__CustomAttributeTypedArgument_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(CustomAttributeNamedArgument)
@@ -42,46 +42,46 @@ public:
 
   __declspec(property(get = get_TypedValue)) ::System::Reflection::CustomAttributeTypedArgument TypedValue;
 
-  /// @brief Method Equals, addr 0x5fd94d0, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5fc073c, size 0x7c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x5fd954c, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5fc07b8, size 0x6c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x5fd96bc, size 0x330, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5fc0928, size 0x330, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x5fd9054, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc02c0, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* attributeType, ::StringW memberName, bool isField, ::System::Reflection::CustomAttributeTypedArgument typedValue);
 
-  /// @brief Method .ctor, addr 0x5fd92a8, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc0514, size 0x12c, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::MemberInfo* memberInfo, ::System::Reflection::CustomAttributeTypedArgument typedArgument);
 
-  /// @brief Method .ctor, addr 0x5fd906c, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc02d8, size 0x23c, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::MemberInfo* memberInfo, ::System::Object* value);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_IsField, addr 0x5fd93e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsField, addr 0x5fc064c, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsField();
 
-  /// @brief Method get_MemberInfo, addr 0x5fd93f0, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method get_MemberInfo, addr 0x5fc065c, size 0xe0, virtual false, abstract: false, final false
   inline ::System::Reflection::MemberInfo* get_MemberInfo();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_MemberName, addr 0x5fd93e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MemberName, addr 0x5fc0654, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_MemberName();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_TypedValue, addr 0x5fd93d4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_TypedValue, addr 0x5fc0640, size 0xc, virtual false, abstract: false, final false
   inline ::System::Reflection::CustomAttributeTypedArgument get_TypedValue();
 
-  /// @brief Method op_Equality, addr 0x5fd95b8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x5fc0824, size 0x7c, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Reflection::CustomAttributeNamedArgument left, ::System::Reflection::CustomAttributeNamedArgument right);
 
-  /// @brief Method op_Inequality, addr 0x5fd9634, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x5fc08a0, size 0x88, virtual false, abstract: false, final false
   static inline bool op_Inequality(::System::Reflection::CustomAttributeNamedArgument left, ::System::Reflection::CustomAttributeNamedArgument right);
 
   // Ctor Parameters []

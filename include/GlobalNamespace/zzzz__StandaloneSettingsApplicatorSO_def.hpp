@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/StandaloneSettingsApplicatorSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SettingsApplicatorSO_def.hpp"
@@ -22,12 +22,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE StandaloneSettingsApplicatorSO : public ::GlobalNamespace::SettingsApplicatorSO {
 public:
   // Declarations
-  /// @brief Method ApplyWindowSettings, addr 0x5d55c9c, size 0x15c, virtual true, abstract: false, final false
+  /// @brief Method ApplyWindowSettings, addr 0x5d3d55c, size 0x15c, virtual true, abstract: false, final false
   inline void ApplyWindowSettings(/* [IsReadOnly] */ ::by_ref<::BeatSaber::Settings::WindowSettings const> settings);
 
   static inline ::GlobalNamespace::StandaloneSettingsApplicatorSO* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d55df8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d3d6b8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

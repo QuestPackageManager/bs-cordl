@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/IMEEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__EventBase_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(IMEEvent)
 namespace UnityEngine::UIElements {
 class IMEEvent___c;
@@ -35,10 +35,10 @@ public:
 
   static inline ::UnityEngine::UIElements::IMEEvent___c* New_ctor();
 
-  /// @brief Method <.cctor>b__4_0, addr 0x7268e90, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__4_0, addr 0x7250114, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::IMEEvent* __cctor_b__4_0();
 
-  /// @brief Method .ctor, addr 0x7268e8c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7250110, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::IMEEvent___c* getStaticF___9();
@@ -83,13 +83,13 @@ public:
 
   __declspec(property(put = set_compositionString)) ::StringW compositionString;
 
-  /// @brief Method GetPooled, addr 0x7268cc8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetPooled, addr 0x724ff4c, size 0x80, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::IMEEvent* GetPooled(::StringW compositionString);
 
-  /// @brief Method Init, addr 0x7268d48, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x724ffcc, size 0x5c, virtual true, abstract: false, final false
   inline void Init();
 
-  /// @brief Method LocalInit, addr 0x7268da4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method LocalInit, addr 0x7250028, size 0x10, virtual false, abstract: false, final false
   inline void LocalInit();
 
   static inline ::UnityEngine::UIElements::IMEEvent* New_ctor();
@@ -100,11 +100,11 @@ public:
 
   constexpr void __cordl_internal_set__compositionString_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7268db4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7250038, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method set_compositionString, addr 0x7268bd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_compositionString, addr 0x724fe54, size 0x8, virtual false, abstract: false, final false
   inline void set_compositionString(::StringW value);
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Text/DecoderReplacementFallback.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Text/zzzz__DecoderFallback_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DecoderReplacementFallback)
 namespace System::Runtime::Serialization {
@@ -46,13 +46,13 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method CreateFallbackBuffer, addr 0x5f273f4, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method CreateFallbackBuffer, addr 0x5f0e660, size 0x64, virtual true, abstract: false, final false
   inline ::System::Text::DecoderFallbackBuffer* CreateFallbackBuffer();
 
-  /// @brief Method Equals, addr 0x5f27490, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5f0e6fc, size 0x80, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* value);
 
-  /// @brief Method GetHashCode, addr 0x5f27510, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5f0e77c, size 0x1c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::Text::DecoderReplacementFallback* New_ctor();
@@ -61,7 +61,7 @@ public:
 
   static inline ::System::Text::DecoderReplacementFallback* New_ctor(::StringW replacement);
 
-  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x5f27384, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x5f0e5f0, size 0x68, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_ISerializable_GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   constexpr ::StringW const& __cordl_internal_get__strDefault() const;
@@ -70,19 +70,19 @@ public:
 
   constexpr void __cordl_internal_set__strDefault(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f270bc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f0e328, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5f27280, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f0e4ec, size 0x104, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x5f27108, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f0e374, size 0x178, virtual false, abstract: false, final false
   inline void _ctor(::StringW replacement);
 
-  /// @brief Method get_DefaultString, addr 0x5f273ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultString, addr 0x5f0e658, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_DefaultString();
 
-  /// @brief Method get_MaxCharCount, addr 0x5f27478, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_MaxCharCount, addr 0x5f0e6e4, size 0x18, virtual true, abstract: false, final false
   inline int32_t get_MaxCharCount();
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"

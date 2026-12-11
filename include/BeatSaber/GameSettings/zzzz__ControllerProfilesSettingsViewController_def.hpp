@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/GameSettings/ControllerProfilesSettingsViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/GameSettings/zzzz__ControllersTransformSettings_def.hpp"
 #include "HMUI/zzzz__ViewController_def.hpp"
 #include "UnityEngine/zzzz__CanvasGroup_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ControllerProfilesSettingsViewController)
 namespace BeatSaber::GameSettings {
@@ -93,42 +93,42 @@ public:
   __declspec(property(get = __cordl_internal_get_onRequestSelectProfileToCopyFrom,
                       put = __cordl_internal_set_onRequestSelectProfileToCopyFrom)) ::System::Action_1<::ArrayW<::System::ValueTuple_2<::StringW, int32_t>>>* onRequestSelectProfileToCopyFrom;
 
-  /// @brief Method CopyFormLeftToRight, addr 0x353e80c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method CopyFormLeftToRight, addr 0x3532014, size 0x3c, virtual false, abstract: false, final false
   inline void CopyFormLeftToRight();
 
-  /// @brief Method CopyFromRightToLeft, addr 0x353e848, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method CopyFromRightToLeft, addr 0x3532050, size 0x3c, virtual false, abstract: false, final false
   inline void CopyFromRightToLeft();
 
-  /// @brief Method CopyProfileResponse, addr 0x353dcb8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method CopyProfileResponse, addr 0x35314c0, size 0x10, virtual false, abstract: false, final false
   inline void CopyProfileResponse(bool wasCanceled, int32_t selectedDropdownIndex);
 
-  /// @brief Method CopyValuesFromOtherProfile, addr 0x353dcc8, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method CopyValuesFromOtherProfile, addr 0x35314d0, size 0xdc, virtual false, abstract: false, final false
   inline void CopyValuesFromOtherProfile(int32_t otherProfileIndex);
 
-  /// @brief Method DidActivate, addr 0x353dda4, size 0x430, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x35315ac, size 0x430, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method DidDeactivate, addr 0x353e728, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method DidDeactivate, addr 0x3531f30, size 0x70, virtual true, abstract: false, final false
   inline void DidDeactivate(bool removedFromHierarchy, bool screenSystemDisabling);
 
-  /// @brief Method GetControllerProfileDisplayName, addr 0x353eaf4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetControllerProfileDisplayName, addr 0x35322fc, size 0x84, virtual false, abstract: false, final false
   static inline ::StringW GetControllerProfileDisplayName(::BeatSaber::GameSettings::ControllerProfile* profile);
 
-  /// @brief Method GetSelectedProfile, addr 0x353e7a0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetSelectedProfile, addr 0x3531fa8, size 0x14, virtual false, abstract: false, final false
   inline ::BeatSaber::GameSettings::ControllerProfile* GetSelectedProfile();
 
-  /// @brief Method HandlingToggleChanged, addr 0x353e7b4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method HandlingToggleChanged, addr 0x3531fbc, size 0x2c, virtual false, abstract: false, final false
   inline void HandlingToggleChanged(bool value);
 
   static inline ::BeatSaber::GameSettings::ControllerProfilesSettingsViewController* New_ctor();
 
-  /// @brief Method ProfileSelected, addr 0x353e7e0, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ProfileSelected, addr 0x3531fe8, size 0x2c, virtual false, abstract: false, final false
   inline void ProfileSelected(::HMUI::DropdownWithTableView* view, int32_t index);
 
-  /// @brief Method RefreshView, addr 0x353e628, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method RefreshView, addr 0x3531e30, size 0x100, virtual false, abstract: false, final false
   inline void RefreshView();
 
-  /// @brief Method ShowCopyFromProfile, addr 0x353e884, size 0x270, virtual false, abstract: false, final false
+  /// @brief Method ShowCopyFromProfile, addr 0x353208c, size 0x270, virtual false, abstract: false, final false
   inline void ShowCopyFromProfile();
 
   constexpr ::UnityW<::UnityEngine::GameObject> const& __cordl_internal_get__buttonsContainer() const;
@@ -197,16 +197,16 @@ public:
 
   constexpr void __cordl_internal_set_onRequestSelectProfileToCopyFrom(::System::Action_1<::ArrayW<::System::ValueTuple_2<::StringW, int32_t>>>* value);
 
-  /// @brief Method .ctor, addr 0x353ed14, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x353251c, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_onRequestSelectProfileToCopyFrom, addr 0x353db38, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_onRequestSelectProfileToCopyFrom, addr 0x3531340, size 0xc0, virtual false, abstract: false, final false
   inline void add_onRequestSelectProfileToCopyFrom(
       /* [TupleElementNames(new[] { "text", "index" })] [Nullable(new[] { 2, 1, 0, 1 })] */ ::System::Action_1<::ArrayW<::System::ValueTuple_2<::StringW, int32_t>>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onRequestSelectProfileToCopyFrom, addr 0x353dbf8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_onRequestSelectProfileToCopyFrom, addr 0x3531400, size 0xc0, virtual false, abstract: false, final false
   inline void remove_onRequestSelectProfileToCopyFrom(
       /* [TupleElementNames(new[] { "text", "index" })] [Nullable(new[] { 2, 1, 0, 1 })] */ ::System::Action_1<::ArrayW<::System::ValueTuple_2<::StringW, int32_t>>>* value);
 
@@ -225,7 +225,7 @@ public:
   ControllerProfilesSettingsViewController(ControllerProfilesSettingsViewController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22881 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22797 };
 
   /// [SerializeField]
   /// @brief Field _profilesDropdown, offset: 0x78, size: 0x8, def value: None

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/TraceListener.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Diagnostics/zzzz__TraceOptions_def.hpp"
 #include "System/zzzz__MarshalByRefObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TraceListener)
 namespace System::Diagnostics {
@@ -74,34 +74,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x67fe2ac, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x67e5524, size 0x70, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x67fe31c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x67e5594, size 0x4, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method Flush, addr 0x67fe320, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x67e5598, size 0x4, virtual true, abstract: false, final false
   inline void Flush();
 
-  /// @brief Method IsEnabled, addr 0x67febdc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsEnabled, addr 0x67e5e54, size 0x10, virtual false, abstract: false, final false
   inline bool IsEnabled(::System::Diagnostics::TraceOptions opts);
 
   static inline ::System::Diagnostics::TraceListener* New_ctor(::StringW name);
 
   /// [ComVisible(false)]
-  /// @brief Method TraceEvent, addr 0x67fe420, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method TraceEvent, addr 0x67e5698, size 0xc8, virtual true, abstract: false, final false
   inline void TraceEvent(::System::Diagnostics::TraceEventCache* eventCache, ::StringW source, ::System::Diagnostics::TraceEventType eventType, int32_t id, ::StringW message);
 
   /// @brief Method Write, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void Write(::StringW message);
 
-  /// @brief Method WriteFooter, addr 0x67fe61c, size 0x5c0, virtual false, abstract: false, final false
+  /// @brief Method WriteFooter, addr 0x67e5894, size 0x5c0, virtual false, abstract: false, final false
   inline void WriteFooter(::System::Diagnostics::TraceEventCache* eventCache);
 
-  /// @brief Method WriteHeader, addr 0x67fe4e8, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method WriteHeader, addr 0x67e5760, size 0x134, virtual false, abstract: false, final false
   inline void WriteHeader(::StringW source, ::System::Diagnostics::TraceEventType eventType, int32_t id);
 
-  /// @brief Method WriteIndent, addr 0x67fe344, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method WriteIndent, addr 0x67e55bc, size 0xdc, virtual true, abstract: false, final false
   inline void WriteIndent();
 
   /// @brief Method WriteLine, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -143,34 +143,34 @@ public:
 
   constexpr void __cordl_internal_set_traceOptions(::System::Diagnostics::TraceOptions value);
 
-  /// @brief Method .ctor, addr 0x67fe238, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67e54b0, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
-  /// @brief Method get_Filter, addr 0x67fe324, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Filter, addr 0x67e559c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Diagnostics::TraceFilter* get_Filter();
 
-  /// @brief Method get_IsThreadSafe, addr 0x67fe2a4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsThreadSafe, addr 0x67e551c, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsThreadSafe();
 
-  /// @brief Method get_Name, addr 0x67fe250, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x67e54c8, size 0x54, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_NeedIndent, addr 0x67fe32c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NeedIndent, addr 0x67e55a4, size 0x8, virtual false, abstract: false, final false
   inline bool get_NeedIndent();
 
-  /// @brief Method get_TraceOutputOptions, addr 0x67fe33c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TraceOutputOptions, addr 0x67e55b4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Diagnostics::TraceOptions get_TraceOutputOptions();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
-  /// @brief Method set_IndentLevel, addr 0x67fde98, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_IndentLevel, addr 0x67e5110, size 0x18, virtual false, abstract: false, final false
   inline void set_IndentLevel(int32_t value);
 
-  /// @brief Method set_IndentSize, addr 0x67fdeb0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_IndentSize, addr 0x67e5128, size 0x90, virtual false, abstract: false, final false
   inline void set_IndentSize(int32_t value);
 
-  /// @brief Method set_NeedIndent, addr 0x67fe334, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_NeedIndent, addr 0x67e55ac, size 0x8, virtual false, abstract: false, final false
   inline void set_NeedIndent(bool value);
 
 protected:
@@ -188,7 +188,7 @@ public:
   TraceListener(TraceListener const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12081 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12079 };
 
   /// @brief Field indentLevel, offset: 0x18, size: 0x4, def value: None
   int32_t ___indentLevel;

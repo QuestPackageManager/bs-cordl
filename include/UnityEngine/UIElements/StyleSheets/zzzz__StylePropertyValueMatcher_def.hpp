@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleSheets/StylePropertyValueMatcher.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/StyleSheets/zzzz__BaseStyleMatcher_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(StylePropertyValueMatcher)
 namespace System::Collections::Generic {
@@ -45,47 +45,47 @@ public:
 
   __declspec(property(get = get_valueCount)) int32_t valueCount;
 
-  /// @brief Method Match, addr 0x720a710, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method Match, addr 0x71f1994, size 0x148, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleSheets::MatchResult Match(::UnityEngine::UIElements::StyleSheets::Syntax::Expression* exp,
                                                                    ::System::Collections::Generic::List_1<::UnityEngine::UIElements::StyleSheets::StylePropertyValue>* values);
 
-  /// @brief Method MatchAngle, addr 0x720ade8, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method MatchAngle, addr 0x71f206c, size 0xc8, virtual true, abstract: false, final false
   inline bool MatchAngle();
 
-  /// @brief Method MatchColor, addr 0x720aaac, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method MatchColor, addr 0x71f1d30, size 0x9c, virtual true, abstract: false, final false
   inline bool MatchColor();
 
-  /// @brief Method MatchCustomIdent, addr 0x720ad30, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method MatchCustomIdent, addr 0x71f1fb4, size 0xb8, virtual true, abstract: false, final false
   inline bool MatchCustomIdent();
 
-  /// @brief Method MatchFilterFunction, addr 0x720abb8, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method MatchFilterFunction, addr 0x71f1e3c, size 0xbc, virtual true, abstract: false, final false
   inline bool MatchFilterFunction();
 
-  /// @brief Method MatchInteger, addr 0x720a90c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method MatchInteger, addr 0x71f1b90, size 0x18, virtual true, abstract: false, final false
   inline bool MatchInteger();
 
-  /// @brief Method MatchKeyword, addr 0x720a858, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method MatchKeyword, addr 0x71f1adc, size 0x64, virtual true, abstract: false, final false
   inline bool MatchKeyword(::StringW keyword);
 
-  /// @brief Method MatchLength, addr 0x720a924, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method MatchLength, addr 0x71f1ba8, size 0xc4, virtual true, abstract: false, final false
   inline bool MatchLength();
 
-  /// @brief Method MatchMaterialPropertyValue, addr 0x720ac74, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method MatchMaterialPropertyValue, addr 0x71f1ef8, size 0xbc, virtual true, abstract: false, final false
   inline bool MatchMaterialPropertyValue();
 
-  /// @brief Method MatchNumber, addr 0x720a8bc, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method MatchNumber, addr 0x71f1b40, size 0x50, virtual true, abstract: false, final false
   inline bool MatchNumber(::UnityEngine::UIElements::StyleSheets::Syntax::Expression* exp);
 
-  /// @brief Method MatchPercentage, addr 0x720a9e8, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method MatchPercentage, addr 0x71f1c6c, size 0xc4, virtual true, abstract: false, final false
   inline bool MatchPercentage();
 
-  /// @brief Method MatchResource, addr 0x720ab48, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method MatchResource, addr 0x71f1dcc, size 0x18, virtual true, abstract: false, final false
   inline bool MatchResource();
 
-  /// @brief Method MatchTime, addr 0x720ab7c, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method MatchTime, addr 0x71f1e00, size 0x3c, virtual true, abstract: false, final false
   inline bool MatchTime();
 
-  /// @brief Method MatchUrl, addr 0x720ab60, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method MatchUrl, addr 0x71f1de4, size 0x1c, virtual true, abstract: false, final false
   inline bool MatchUrl();
 
   static inline ::UnityEngine::UIElements::StyleSheets::StylePropertyValueMatcher* New_ctor();
@@ -96,19 +96,19 @@ public:
 
   constexpr void __cordl_internal_set_m_Values(::System::Collections::Generic::List_1<::UnityEngine::UIElements::StyleSheets::StylePropertyValue>* value);
 
-  /// @brief Method .ctor, addr 0x720aeb0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71f2134, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_current, addr 0x720a5a4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method get_current, addr 0x71f1828, size 0x88, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleSheets::StylePropertyValue get_current();
 
-  /// @brief Method get_isCurrentComma, addr 0x720a684, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method get_isCurrentComma, addr 0x71f1908, size 0x8c, virtual true, abstract: false, final false
   inline bool get_isCurrentComma();
 
-  /// @brief Method get_isCurrentVariable, addr 0x720a67c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_isCurrentVariable, addr 0x71f1900, size 0x8, virtual true, abstract: false, final false
   inline bool get_isCurrentVariable();
 
-  /// @brief Method get_valueCount, addr 0x720a62c, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method get_valueCount, addr 0x71f18b0, size 0x50, virtual true, abstract: false, final false
   inline int32_t get_valueCount();
 
 protected:

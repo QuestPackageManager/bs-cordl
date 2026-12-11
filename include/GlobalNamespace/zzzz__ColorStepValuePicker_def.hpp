@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ColorStepValuePicker.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -52,18 +52,18 @@ public:
   /// @brief Field incButtonWasPressedEvent, offset 0x40, size 0x8
   __declspec(property(get = __cordl_internal_get_incButtonWasPressedEvent, put = __cordl_internal_set_incButtonWasPressedEvent)) ::System::Action* incButtonWasPressedEvent;
 
-  /// @brief Method DecButtonPressed, addr 0x5e835e4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method DecButtonPressed, addr 0x5e6a850, size 0x1c, virtual false, abstract: false, final false
   inline void DecButtonPressed();
 
-  /// @brief Method IncButtonPressed, addr 0x5e835c8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IncButtonPressed, addr 0x5e6a834, size 0x1c, virtual false, abstract: false, final false
   inline void IncButtonPressed();
 
   static inline ::GlobalNamespace::ColorStepValuePicker* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5e83474, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5e6a6e0, size 0x154, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e83320, size 0x154, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5e6a58c, size 0x154, virtual true, abstract: false, final false
   inline void OnEnable();
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__decButton() const;
@@ -96,35 +96,35 @@ public:
 
   constexpr void __cordl_internal_set_incButtonWasPressedEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e83600, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e6a86c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_decButtonWasPressedEvent, addr 0x5e82ff8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_decButtonWasPressedEvent, addr 0x5e6a264, size 0xac, virtual false, abstract: false, final false
   inline void add_decButtonWasPressedEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_incButtonWasPressedEvent, addr 0x5e83150, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_incButtonWasPressedEvent, addr 0x5e6a3bc, size 0xac, virtual false, abstract: false, final false
   inline void add_incButtonWasPressedEvent(::System::Action* value);
 
-  /// @brief Method get_color, addr 0x5e832a8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_color, addr 0x5e6a514, size 0x20, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_color();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_decButtonWasPressedEvent, addr 0x5e830a4, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_decButtonWasPressedEvent, addr 0x5e6a310, size 0xac, virtual false, abstract: false, final false
   inline void remove_decButtonWasPressedEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_incButtonWasPressedEvent, addr 0x5e831fc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_incButtonWasPressedEvent, addr 0x5e6a468, size 0xac, virtual false, abstract: false, final false
   inline void remove_incButtonWasPressedEvent(::System::Action* value);
 
-  /// @brief Method set_color, addr 0x5e832c8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_color, addr 0x5e6a534, size 0x20, virtual false, abstract: false, final false
   inline void set_color(::UnityEngine::Color value);
 
-  /// @brief Method set_decButtonInteractable, addr 0x5e832e8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_decButtonInteractable, addr 0x5e6a554, size 0x1c, virtual false, abstract: false, final false
   inline void set_decButtonInteractable(bool value);
 
-  /// @brief Method set_incButtonInteractable, addr 0x5e83304, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_incButtonInteractable, addr 0x5e6a570, size 0x1c, virtual false, abstract: false, final false
   inline void set_incButtonInteractable(bool value);
 
 protected:
@@ -142,7 +142,7 @@ public:
   ColorStepValuePicker(ColorStepValuePicker const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24175 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24091 };
 
   /// [SerializeField]
   /// @brief Field _decButton, offset: 0x20, size: 0x8, def value: None

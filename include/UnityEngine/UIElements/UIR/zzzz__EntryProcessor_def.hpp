@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/EntryProcessor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -255,44 +255,44 @@ public:
   /// @brief Field m_VertsFilled, offset 0xec, size 0x4
   __declspec(property(get = __cordl_internal_get_m_VertsFilled, put = __cordl_internal_set_m_VertsFilled)) int32_t m_VertsFilled;
 
-  /// @brief Method AppendCommand, addr 0x71a8d38, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method AppendCommand, addr 0x718ffbc, size 0x40, virtual false, abstract: false, final false
   inline void AppendCommand(::UnityEngine::UIElements::UIR::RenderChainCommand* next);
 
-  /// @brief Method ClearReferences, addr 0x71a7300, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method ClearReferences, addr 0x718e584, size 0x38, virtual false, abstract: false, final false
   inline void ClearReferences();
 
-  /// @brief Method CreateMeshDrawCommand, addr 0x71a8b04, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method CreateMeshDrawCommand, addr 0x718fd88, size 0x1d0, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderChainCommand* CreateMeshDrawCommand(::UnityEngine::UIElements::UIR::MeshHandle* mesh, int32_t indexCount, int32_t indexOffset,
                                                                                    ::UnityEngine::Material* material, ::UnityEngine::UIElements::TextureId texture);
 
-  /// @brief Method DrawReverseMask, addr 0x71a86a8, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method DrawReverseMask, addr 0x718f92c, size 0x2ac, virtual false, abstract: false, final false
   inline void DrawReverseMask();
 
-  /// @brief Method Init, addr 0x71a70c8, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x718e34c, size 0x238, virtual false, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::UIR::Entry* root, ::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::UIR::RenderData* renderData);
 
   static inline ::UnityEngine::UIElements::UIR::EntryProcessor* New_ctor();
 
-  /// @brief Method ProcessFirstAlloc, addr 0x71a7398, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method ProcessFirstAlloc, addr 0x718e61c, size 0x130, virtual false, abstract: false, final false
   inline void ProcessFirstAlloc(::System::Collections::Generic::List_1<::UnityEngine::UIElements::UIR::EntryPreProcessor_AllocSize>* allocList,
                                 ::by_ref<::UnityEngine::UIElements::UIR::MeshHandle*> mesh);
 
-  /// @brief Method ProcessHead, addr 0x71a7338, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method ProcessHead, addr 0x718e5bc, size 0x60, virtual false, abstract: false, final false
   inline void ProcessHead();
 
-  /// @brief Method ProcessMeshEntry, addr 0x71a7e8c, size 0x81c, virtual false, abstract: false, final false
+  /// @brief Method ProcessMeshEntry, addr 0x718f110, size 0x81c, virtual false, abstract: false, final false
   inline void ProcessMeshEntry(::UnityEngine::UIElements::UIR::Entry* entry, ::UnityEngine::UIElements::TextureId textureId);
 
-  /// @brief Method ProcessNextAlloc, addr 0x71a8954, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method ProcessNextAlloc, addr 0x718fbd8, size 0x14c, virtual false, abstract: false, final false
   inline void ProcessNextAlloc();
 
-  /// @brief Method ProcessRange, addr 0x71a74c8, size 0x8a8, virtual false, abstract: false, final false
+  /// @brief Method ProcessRange, addr 0x718e74c, size 0x8a8, virtual false, abstract: false, final false
   inline void ProcessRange(int32_t first, int32_t last);
 
-  /// @brief Method ProcessTail, addr 0x71a7d70, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method ProcessTail, addr 0x718eff4, size 0x11c, virtual false, abstract: false, final false
   inline void ProcessTail();
 
-  /// @brief Method UpdateOrAllocate, addr 0x71a8d78, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method UpdateOrAllocate, addr 0x718fffc, size 0xf0, virtual false, abstract: false, final false
   static inline void UpdateOrAllocate(::by_ref<::UnityEngine::UIElements::UIR::MeshHandle*> data, int32_t vertexCount, int32_t indexCount, ::UnityEngine::UIElements::UIR::UIRenderDevice* device,
                                       ::by_ref<::Unity::Collections::NativeSlice_1<::UnityEngine::UIElements::Vertex>> verts, ::by_ref<::Unity::Collections::NativeSlice_1<uint16_t>> indices,
                                       ::by_ref<uint16_t> indexOffset, ::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> stats);
@@ -525,39 +525,39 @@ public:
 
   constexpr void __cordl_internal_set_m_VertsFilled(int32_t value);
 
-  /// @brief Method .ctor, addr 0x71a8e68, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71900ec, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_firstHeadCommand, addr 0x71a7088, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_firstHeadCommand, addr 0x718e30c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderChainCommand* get_firstHeadCommand();
 
   /// [CompilerGenerated]
-  /// @brief Method get_firstTailCommand, addr 0x71a70a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_firstTailCommand, addr 0x718e32c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderChainCommand* get_firstTailCommand();
 
   /// [CompilerGenerated]
-  /// @brief Method get_lastHeadCommand, addr 0x71a7098, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lastHeadCommand, addr 0x718e31c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderChainCommand* get_lastHeadCommand();
 
   /// [CompilerGenerated]
-  /// @brief Method get_lastTailCommand, addr 0x71a70b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lastTailCommand, addr 0x718e33c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderChainCommand* get_lastTailCommand();
 
   /// [CompilerGenerated]
-  /// @brief Method set_firstHeadCommand, addr 0x71a7090, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_firstHeadCommand, addr 0x718e314, size 0x8, virtual false, abstract: false, final false
   inline void set_firstHeadCommand(::UnityEngine::UIElements::UIR::RenderChainCommand* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_firstTailCommand, addr 0x71a70b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_firstTailCommand, addr 0x718e334, size 0x8, virtual false, abstract: false, final false
   inline void set_firstTailCommand(::UnityEngine::UIElements::UIR::RenderChainCommand* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_lastHeadCommand, addr 0x71a70a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lastHeadCommand, addr 0x718e324, size 0x8, virtual false, abstract: false, final false
   inline void set_lastHeadCommand(::UnityEngine::UIElements::UIR::RenderChainCommand* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_lastTailCommand, addr 0x71a70c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lastTailCommand, addr 0x718e344, size 0x8, virtual false, abstract: false, final false
   inline void set_lastTailCommand(::UnityEngine::UIElements::UIR::RenderChainCommand* value);
 
 protected:

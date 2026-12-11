@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Data/DataRowCreatedEventHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -28,12 +28,12 @@ namespace System::Data {
 class CORDL_TYPE DataRowCreatedEventHandler : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x64877a4, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x646ea1c, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::System::Object* sender, ::System::Data::DataRow* r);
 
   static inline ::System::Data::DataRowCreatedEventHandler* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x648765c, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x646e8d4, size 0x148, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -51,7 +51,7 @@ public:
   DataRowCreatedEventHandler(DataRowCreatedEventHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14030 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14028 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

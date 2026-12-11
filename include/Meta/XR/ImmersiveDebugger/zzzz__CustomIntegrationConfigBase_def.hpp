@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/CustomIntegrationConfigBase.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -28,18 +28,18 @@ public:
   /// @brief Convert operator to "::Meta::XR::ImmersiveDebugger::ICustomIntegrationConfig"
   constexpr operator ::Meta::XR::ImmersiveDebugger::ICustomIntegrationConfig*() noexcept;
 
-  /// @brief Method Awake, addr 0x5ead56c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e947d8, size 0x4, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method GetCamera, addr 0x5ead574, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetCamera, addr 0x5e947e0, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Camera> GetCamera();
 
   static inline ::Meta::XR::ImmersiveDebugger::CustomIntegrationConfigBase* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5ead570, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e947dc, size 0x4, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method .ctor, addr 0x5ead57c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e947e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::Meta::XR::ImmersiveDebugger::ICustomIntegrationConfig"
@@ -60,7 +60,7 @@ public:
   CustomIntegrationConfigBase(CustomIntegrationConfigBase const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24394 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24310 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

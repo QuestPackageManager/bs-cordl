@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaObjectCollection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/zzzz__CollectionBase_def.hpp"
@@ -35,36 +35,36 @@ public:
   /// @brief Field parent, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_parent, put = __cordl_internal_set_parent)) ::System::Xml::Schema::XmlSchemaObject* parent;
 
-  /// @brief Method Add, addr 0x66907d4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6677a4c, size 0xb4, virtual false, abstract: false, final false
   inline int32_t Add(::System::Xml::Schema::XmlSchemaObject* item);
 
-  /// @brief Method Add, addr 0x669714c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x667e3c4, size 0x28, virtual false, abstract: false, final false
   inline void Add(::System::Xml::Schema::XmlSchemaObjectCollection* collToAdd);
 
-  /// @brief Method Clone, addr 0x6694294, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Clone, addr 0x667b50c, size 0x84, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObjectCollection* Clone();
 
-  /// @brief Method GetEnumerator, addr 0x6696eb8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x667e130, size 0x74, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObjectEnumerator* GetEnumerator();
 
-  /// @brief Method Insert, addr 0x6696f2c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method Insert, addr 0x667e1a4, size 0xbc, virtual false, abstract: false, final false
   inline void Insert(int32_t index, ::System::Xml::Schema::XmlSchemaObject* item);
 
   static inline ::System::Xml::Schema::XmlSchemaObjectCollection* New_ctor();
 
-  /// @brief Method OnClear, addr 0x6697114, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method OnClear, addr 0x667e38c, size 0x1c, virtual true, abstract: false, final false
   inline void OnClear();
 
-  /// @brief Method OnInsert, addr 0x669709c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method OnInsert, addr 0x667e314, size 0x1c, virtual true, abstract: false, final false
   inline void OnInsert(int32_t index, ::System::Object* item);
 
-  /// @brief Method OnRemove, addr 0x6697130, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method OnRemove, addr 0x667e3a8, size 0x1c, virtual true, abstract: false, final false
   inline void OnRemove(int32_t index, ::System::Object* item);
 
-  /// @brief Method OnSet, addr 0x66970b8, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method OnSet, addr 0x667e330, size 0x5c, virtual true, abstract: false, final false
   inline void OnSet(int32_t index, ::System::Object* oldValue, ::System::Object* newValue);
 
-  /// @brief Method Remove, addr 0x6696fe8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x667e260, size 0xb4, virtual false, abstract: false, final false
   inline void Remove(::System::Xml::Schema::XmlSchemaObject* item);
 
   constexpr ::System::Xml::Schema::XmlSchemaObject* const& __cordl_internal_get_parent() const;
@@ -73,13 +73,13 @@ public:
 
   constexpr void __cordl_internal_set_parent(::System::Xml::Schema::XmlSchemaObject* value);
 
-  /// @brief Method .ctor, addr 0x668f19c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6676414, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Item, addr 0x6696cfc, size 0x100, virtual true, abstract: false, final false
+  /// @brief Method get_Item, addr 0x667df74, size 0x100, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObject* get_Item(int32_t index);
 
-  /// @brief Method set_Item, addr 0x6696dfc, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method set_Item, addr 0x667e074, size 0xbc, virtual true, abstract: false, final false
   inline void set_Item(int32_t index, ::System::Xml::Schema::XmlSchemaObject* value);
 
 protected:
@@ -97,7 +97,7 @@ public:
   XmlSchemaObjectCollection(XmlSchemaObjectCollection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11769 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11767 };
 
   /// @brief Field parent, offset: 0x18, size: 0x8, def value: None
   ::System::Xml::Schema::XmlSchemaObject* ___parent;

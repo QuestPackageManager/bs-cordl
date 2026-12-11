@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SliderMeshConstructorCrossedStrips.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SliderMeshConstructor_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(SliderMeshConstructorCrossedStrips)
@@ -31,13 +31,13 @@ public:
   /// @brief Field _triangleMap, offset 0x50, size 0x8
   __declspec(property(get = __cordl_internal_get__triangleMap, put = __cordl_internal_set__triangleMap)) ::ArrayW<int32_t> _triangleMap;
 
-  /// @brief Method CreateSliderMeshInternal, addr 0x5dd3a5c, size 0x430, virtual true, abstract: false, final false
+  /// @brief Method CreateSliderMeshInternal, addr 0x5dbabcc, size 0x430, virtual true, abstract: false, final false
   inline void CreateSliderMeshInternal(::GlobalNamespace::VertexPath* path, float_t zDistanceBetweenNotes, ::by_ref<::UnityEngine::Bounds> bounds);
 
-  /// @brief Method GetTrianglesCount, addr 0x5dd3ea4, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method GetTrianglesCount, addr 0x5dbb014, size 0x20, virtual true, abstract: false, final false
   inline int32_t GetTrianglesCount(::GlobalNamespace::VertexPath* path);
 
-  /// @brief Method GetVertexCount, addr 0x5dd3e8c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetVertexCount, addr 0x5dbaffc, size 0x18, virtual true, abstract: false, final false
   inline int32_t GetVertexCount(::GlobalNamespace::VertexPath* path);
 
   static inline ::GlobalNamespace::SliderMeshConstructorCrossedStrips* New_ctor();
@@ -48,7 +48,7 @@ public:
 
   constexpr void __cordl_internal_set__triangleMap(::ArrayW<int32_t> value);
 
-  /// @brief Method .ctor, addr 0x5dd3ec4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dbb034, size 0x80, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Android/PermissionCallbacks.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__AndroidJavaProxy_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PermissionCallbacks)
@@ -76,7 +76,7 @@ public:
   static ::UnityEngine::Android::PermissionCallbacks_Result const Granted;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20727 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20725 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -114,7 +114,7 @@ public:
   /// @brief Field PermissionRequestDismissed, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get_PermissionRequestDismissed, put = __cordl_internal_set_PermissionRequestDismissed)) ::System::Action_1<::StringW>* PermissionRequestDismissed;
 
-  /// @brief Method Invoke, addr 0x6ec0d3c, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6ea7fb4, size 0x90, virtual true, abstract: false, final false
   inline ::System::IntPtr Invoke(::StringW methodName, ::System::IntPtr javaArgs);
 
   static inline ::UnityEngine::Android::PermissionCallbacks* New_ctor();
@@ -143,42 +143,42 @@ public:
 
   constexpr void __cordl_internal_set_PermissionRequestDismissed(::System::Action_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x6ec0cc8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ea7f40, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_PermissionDenied, addr 0x6ec0848, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_PermissionDenied, addr 0x6ea7ac0, size 0xc0, virtual false, abstract: false, final false
   inline void add_PermissionDenied(::System::Action_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_PermissionDeniedAndDontAskAgain, addr 0x6ec09c8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_PermissionDeniedAndDontAskAgain, addr 0x6ea7c40, size 0xc0, virtual false, abstract: false, final false
   inline void add_PermissionDeniedAndDontAskAgain(::System::Action_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_PermissionGranted, addr 0x6ec06c8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_PermissionGranted, addr 0x6ea7940, size 0xc0, virtual false, abstract: false, final false
   inline void add_PermissionGranted(::System::Action_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_PermissionRequestDismissed, addr 0x6ec0b48, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_PermissionRequestDismissed, addr 0x6ea7dc0, size 0xc0, virtual false, abstract: false, final false
   inline void add_PermissionRequestDismissed(::System::Action_1<::StringW>* value);
 
-  /// @brief Method onPermissionResult, addr 0x6ec0dcc, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method onPermissionResult, addr 0x6ea8044, size 0xf8, virtual false, abstract: false, final false
   inline void onPermissionResult(::System::IntPtr javaArgs);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_PermissionDenied, addr 0x6ec0908, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_PermissionDenied, addr 0x6ea7b80, size 0xc0, virtual false, abstract: false, final false
   inline void remove_PermissionDenied(::System::Action_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_PermissionDeniedAndDontAskAgain, addr 0x6ec0a88, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_PermissionDeniedAndDontAskAgain, addr 0x6ea7d00, size 0xc0, virtual false, abstract: false, final false
   inline void remove_PermissionDeniedAndDontAskAgain(::System::Action_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_PermissionGranted, addr 0x6ec0788, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_PermissionGranted, addr 0x6ea7a00, size 0xc0, virtual false, abstract: false, final false
   inline void remove_PermissionGranted(::System::Action_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_PermissionRequestDismissed, addr 0x6ec0c08, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_PermissionRequestDismissed, addr 0x6ea7e80, size 0xc0, virtual false, abstract: false, final false
   inline void remove_PermissionRequestDismissed(::System::Action_1<::StringW>* value);
 
 protected:
@@ -196,7 +196,7 @@ public:
   PermissionCallbacks(PermissionCallbacks const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20728 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20726 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

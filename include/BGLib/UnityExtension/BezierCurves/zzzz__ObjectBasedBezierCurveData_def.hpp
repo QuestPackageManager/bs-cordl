@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/BezierCurves/ObjectBasedBezierCurveData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/UnityExtension/BezierCurves/zzzz__BaseBezierCurveData_def.hpp"
@@ -51,16 +51,16 @@ public:
 
   constexpr void __cordl_internal_set__startPointTransform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x35dc734, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c6f4c, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_endPoint, addr 0x35dc71c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_endPoint, addr 0x35c6f34, size 0x18, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector3 get_endPoint();
 
-  /// @brief Method get_hasReferences, addr 0x35dc4a0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_hasReferences, addr 0x35c6cb8, size 0x9c, virtual false, abstract: false, final false
   inline bool get_hasReferences();
 
-  /// @brief Method get_startPoint, addr 0x35dc704, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_startPoint, addr 0x35c6f1c, size 0x18, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector3 get_startPoint();
 
 protected:
@@ -78,7 +78,7 @@ public:
   ObjectBasedBezierCurveData(ObjectBasedBezierCurveData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21470 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21468 };
 
   /// [SerializeField]
   /// @brief Field _startPointTransform, offset: 0x28, size: 0x8, def value: None

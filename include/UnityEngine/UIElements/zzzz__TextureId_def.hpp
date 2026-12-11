@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TextureId.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -29,30 +29,30 @@ public:
   /// @brief Field invalid, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_invalid, put = setStaticF_invalid)) ::UnityEngine::UIElements::TextureId invalid;
 
-  /// @brief Method ConvertToGpu, addr 0x72b503c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method ConvertToGpu, addr 0x729c2c0, size 0x60, virtual false, abstract: false, final false
   inline float_t ConvertToGpu();
 
-  /// @brief Method Equals, addr 0x72b509c, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x729c320, size 0xb0, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x72b514c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x729c3d0, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method IsValid, addr 0x72b502c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsValid, addr 0x729c2b0, size 0x10, virtual false, abstract: false, final false
   inline bool IsValid();
 
-  /// @brief Method .ctor, addr 0x72b5014, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x729c298, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t index);
 
   static inline ::UnityEngine::UIElements::TextureId getStaticF_invalid();
 
-  /// @brief Method get_index, addr 0x72b5020, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_index, addr 0x729c2a4, size 0xc, virtual false, abstract: false, final false
   inline int32_t get_index();
 
-  /// @brief Method op_Equality, addr 0x72b5154, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x729c3d8, size 0xc, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::UIElements::TextureId left, ::UnityEngine::UIElements::TextureId right);
 
-  /// @brief Method op_Inequality, addr 0x72b5160, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x729c3e4, size 0x68, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::UIElements::TextureId left, ::UnityEngine::UIElements::TextureId right);
 
   static inline void setStaticF_invalid(::UnityEngine::UIElements::TextureId value);

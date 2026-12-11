@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/SphereCollider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Collider_def.hpp"
@@ -34,31 +34,31 @@ public:
 
   static inline ::UnityEngine::SphereCollider* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7047288, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x702e50c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_center, addr 0x7046f30, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method get_center, addr 0x702e1b4, size 0xa0, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_center();
 
-  /// @brief Method get_center_Injected, addr 0x7046fd0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_center_Injected, addr 0x702e254, size 0x44, virtual false, abstract: false, final false
   static inline void get_center_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector3> ret);
 
-  /// @brief Method get_radius, addr 0x70470f0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_radius, addr 0x702e374, size 0x80, virtual false, abstract: false, final false
   inline float_t get_radius();
 
-  /// @brief Method get_radius_Injected, addr 0x7047170, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_radius_Injected, addr 0x702e3f4, size 0x3c, virtual false, abstract: false, final false
   static inline float_t get_radius_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method set_center, addr 0x7047014, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method set_center, addr 0x702e298, size 0x98, virtual false, abstract: false, final false
   inline void set_center(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_center_Injected, addr 0x70470ac, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_center_Injected, addr 0x702e330, size 0x44, virtual false, abstract: false, final false
   static inline void set_center_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector3 const> value);
 
-  /// @brief Method set_radius, addr 0x70471ac, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_radius, addr 0x702e430, size 0x90, virtual false, abstract: false, final false
   inline void set_radius(float_t value);
 
-  /// @brief Method set_radius_Injected, addr 0x704723c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method set_radius_Injected, addr 0x702e4c0, size 0x4c, virtual false, abstract: false, final false
   static inline void set_radius_Injected(::System::IntPtr _unity_self, float_t value);
 
 protected:
@@ -76,7 +76,7 @@ public:
   SphereCollider(SphereCollider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19146 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19144 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

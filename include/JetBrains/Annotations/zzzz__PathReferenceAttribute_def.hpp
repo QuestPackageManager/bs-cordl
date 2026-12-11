@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/PathReferenceAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PathReferenceAttribute)
 // Forward declare root types
 namespace JetBrains::Annotations {
@@ -37,18 +37,18 @@ public:
 
   constexpr void __cordl_internal_set__BasePath_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7318ea8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7300130, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x7318eac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7300134, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(/* [NotNull] [PathReference] */ ::StringW basePath);
 
   /// [CompilerGenerated]
-  /// @brief Method get_BasePath, addr 0x7318eb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BasePath, addr 0x730013c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_BasePath();
 
   /// [CompilerGenerated]
-  /// @brief Method set_BasePath, addr 0x7318ebc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BasePath, addr 0x7300144, size 0x8, virtual false, abstract: false, final false
   inline void set_BasePath(::StringW value);
 
 protected:
@@ -66,7 +66,7 @@ public:
   PathReferenceAttribute(PathReferenceAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23505 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23421 };
 
   /// [CompilerGenerated]
   /// @brief Field <BasePath>k__BackingField, offset: 0x10, size: 0x8, def value: None

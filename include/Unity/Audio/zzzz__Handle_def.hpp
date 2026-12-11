@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Audio/Handle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -44,7 +44,7 @@ public:
   constexpr Handle_Node(void* Next, int32_t Id, int32_t Version, int32_t AllocationFlags) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20472 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20470 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -96,31 +96,31 @@ public:
   constexpr operator ::System::IEquatable_1<::Unity::Audio::Handle>*();
 
   /// [IsReadOnly]
-  /// @brief Method CheckValidOrThrow, addr 0x6ee851c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method CheckValidOrThrow, addr 0x6ecf794, size 0x70, virtual false, abstract: false, final false
   inline void CheckValidOrThrow();
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6eeac90, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6ed1f08, size 0x8c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6ee8d64, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6ecffdc, size 0x24, virtual true, abstract: false, final true
   inline bool Equals(::Unity::Audio::Handle other);
 
   /// [IsReadOnly]
-  /// @brief Method GetHashCode, addr 0x6ee9634, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6ed08ac, size 0x18, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// [IsReadOnly]
-  /// @brief Method get_AtomicNode, addr 0x6eeac88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AtomicNode, addr 0x6ed1f00, size 0x8, virtual false, abstract: false, final false
   inline ::Unity::Audio::Handle_Node* get_AtomicNode();
 
   /// [IsReadOnly]
-  /// @brief Method get_Valid, addr 0x6ee8bf8, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method get_Valid, addr 0x6ecfe70, size 0x24, virtual true, abstract: false, final true
   inline bool get_Valid();
 
   /// [IsReadOnly]
-  /// @brief Method get_ValidAndNotDisposed, addr 0x6eead1c, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method get_ValidAndNotDisposed, addr 0x6ed1f94, size 0x19c, virtual false, abstract: false, final false
   inline bool get_ValidAndNotDisposed();
 
   /// @brief Convert to "::System::IEquatable_1<::Unity::Audio::Handle>"
@@ -135,7 +135,7 @@ public:
   constexpr Handle(::System::IntPtr m_Node, int32_t Version) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20473 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20471 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/BeatAvatarAdapter/AvatarEditor/AvatarEditHistory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -50,18 +50,18 @@ public:
 
   __declspec(property(get = get_undoAvailable)) bool undoAvailable;
 
-  /// @brief Method Clear, addr 0x351ee90, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x3512698, size 0x74, virtual false, abstract: false, final false
   inline void Clear();
 
   static inline ::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarEditHistory* New_ctor();
 
-  /// @brief Method Redo, addr 0x351ef20, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Redo, addr 0x3512728, size 0x70, virtual false, abstract: false, final false
   inline void Redo();
 
-  /// @brief Method Undo, addr 0x351ef04, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Undo, addr 0x351270c, size 0x1c, virtual false, abstract: false, final false
   inline void Undo();
 
-  /// @brief Method UpdateEditHistory, addr 0x351ef90, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method UpdateEditHistory, addr 0x3512798, size 0x1d4, virtual false, abstract: false, final false
   inline void UpdateEditHistory(::BeatSaber::BeatAvatarSDK::AvatarData* avatarData, ::BeatSaber::BeatAvatarSDK::AvatarPart avatarEditPart);
 
   constexpr int32_t const& __cordl_internal_get__currentDataId() const;
@@ -82,19 +82,19 @@ public:
 
   constexpr void __cordl_internal_set_disableNextSnapshotOverride(bool value);
 
-  /// @brief Method .ctor, addr 0x351f170, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3512978, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_currentSnapShot, addr 0x351ee28, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_currentSnapShot, addr 0x3512630, size 0x58, virtual false, abstract: false, final false
   inline ::BeatSaber::BeatAvatarAdapter::AvatarEditor::EditAvatarHistorySnapshot get_currentSnapShot();
 
-  /// @brief Method get_lastEditedPart, addr 0x351ee80, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_lastEditedPart, addr 0x3512688, size 0x10, virtual false, abstract: false, final false
   inline ::BeatSaber::BeatAvatarSDK::AvatarPart get_lastEditedPart();
 
-  /// @brief Method get_redoAvailable, addr 0x351edc8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_redoAvailable, addr 0x35125d0, size 0x60, virtual false, abstract: false, final false
   inline bool get_redoAvailable();
 
-  /// @brief Method get_undoAvailable, addr 0x351edb8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_undoAvailable, addr 0x35125c0, size 0x10, virtual false, abstract: false, final false
   inline bool get_undoAvailable();
 
 protected:
@@ -112,7 +112,7 @@ public:
   AvatarEditHistory(AvatarEditHistory const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22510 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22426 };
 
   /// @brief Field disableNextSnapshotOverride, offset: 0x10, size: 0x1, def value: None
   bool ___disableNextSnapshotOverride;

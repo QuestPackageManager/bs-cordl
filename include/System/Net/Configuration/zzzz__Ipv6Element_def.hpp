@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Configuration/Ipv6Element.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Configuration/zzzz__ConfigurationElement_def.hpp"
@@ -26,10 +26,10 @@ public:
 
   static inline ::System::Net::Configuration::Ipv6Element* New_ctor();
 
-  /// @brief Method .ctor, addr 0x67d72d8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67be550, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Properties, addr 0x67d7314, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method get_Properties, addr 0x67be58c, size 0x3c, virtual true, abstract: false, final false
   inline ::System::Configuration::ConfigurationPropertyCollection* get_Properties();
 
 protected:
@@ -47,7 +47,7 @@ public:
   Ipv6Element(Ipv6Element const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12770 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12768 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

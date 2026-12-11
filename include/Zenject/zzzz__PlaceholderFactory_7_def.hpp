@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Zenject/PlaceholderFactory_7.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Zenject/zzzz__PlaceholderFactoryBase_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PlaceholderFactory_7)
 namespace System::Collections::Generic {
@@ -180,7 +180,7 @@ public:
   PlaceholderFactory_7__get_ParamTypes_d__2(PlaceholderFactory_7__get_ParamTypes_d__2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15396 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15394 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -255,7 +255,7 @@ public:
   PlaceholderFactory_7(PlaceholderFactory_7 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15397 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15395 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

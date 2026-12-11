@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/MaterialReferenceManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -56,66 +56,66 @@ public:
   /// @brief Field s_Instance, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_Instance, put = setStaticF_s_Instance)) ::TMPro::MaterialReferenceManager* s_Instance;
 
-  /// @brief Method AddColorGradientPreset, addr 0x6d8dcac, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method AddColorGradientPreset, addr 0x6d74f24, size 0x30, virtual false, abstract: false, final false
   static inline void AddColorGradientPreset(int32_t hashCode, ::TMPro::TMP_ColorGradient* spriteAsset);
 
-  /// @brief Method AddColorGradientPreset_Internal, addr 0x6d8dcdc, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method AddColorGradientPreset_Internal, addr 0x6d74f54, size 0xc8, virtual false, abstract: false, final false
   inline void AddColorGradientPreset_Internal(int32_t hashCode, ::TMPro::TMP_ColorGradient* spriteAsset);
 
-  /// @brief Method AddFontAsset, addr 0x6d8d6b8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method AddFontAsset, addr 0x6d74930, size 0x20, virtual false, abstract: false, final false
   static inline void AddFontAsset(::TMPro::TMP_FontAsset* fontAsset);
 
-  /// @brief Method AddFontAssetInternal, addr 0x6d8d6d8, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method AddFontAssetInternal, addr 0x6d74950, size 0x12c, virtual false, abstract: false, final false
   inline void AddFontAssetInternal(::TMPro::TMP_FontAsset* fontAsset);
 
-  /// @brief Method AddFontMaterial, addr 0x6d8dc00, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method AddFontMaterial, addr 0x6d74e78, size 0x30, virtual false, abstract: false, final false
   static inline void AddFontMaterial(int32_t hashCode, ::UnityEngine::Material* material);
 
-  /// @brief Method AddFontMaterialInternal, addr 0x6d8dc30, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method AddFontMaterialInternal, addr 0x6d74ea8, size 0x7c, virtual false, abstract: false, final false
   inline void AddFontMaterialInternal(int32_t hashCode, ::UnityEngine::Material* material);
 
-  /// @brief Method AddSpriteAsset, addr 0x6d8dac0, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method AddSpriteAsset, addr 0x6d74d38, size 0x30, virtual false, abstract: false, final false
   static inline void AddSpriteAsset(int32_t hashCode, ::TMPro::TMP_SpriteAsset* spriteAsset);
 
-  /// @brief Method AddSpriteAsset, addr 0x6d8d974, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method AddSpriteAsset, addr 0x6d74bec, size 0x20, virtual false, abstract: false, final false
   static inline void AddSpriteAsset(::TMPro::TMP_SpriteAsset* spriteAsset);
 
-  /// @brief Method AddSpriteAssetInternal, addr 0x6d8daf0, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method AddSpriteAssetInternal, addr 0x6d74d68, size 0x110, virtual false, abstract: false, final false
   inline void AddSpriteAssetInternal(int32_t hashCode, ::TMPro::TMP_SpriteAsset* spriteAsset);
 
-  /// @brief Method AddSpriteAssetInternal, addr 0x6d8d994, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method AddSpriteAssetInternal, addr 0x6d74c0c, size 0x12c, virtual false, abstract: false, final false
   inline void AddSpriteAssetInternal(::TMPro::TMP_SpriteAsset* spriteAsset);
 
-  /// @brief Method Contains, addr 0x6d8dda4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x6d7501c, size 0x8c, virtual false, abstract: false, final false
   inline bool Contains(::TMPro::TMP_FontAsset* font);
 
-  /// @brief Method Contains, addr 0x6d8de30, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x6d750a8, size 0x8c, virtual false, abstract: false, final false
   inline bool Contains(::TMPro::TMP_SpriteAsset* sprite);
 
   static inline ::TMPro::MaterialReferenceManager* New_ctor();
 
-  /// @brief Method TryGetColorGradientPreset, addr 0x6d8dffc, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method TryGetColorGradientPreset, addr 0x6d75274, size 0x30, virtual false, abstract: false, final false
   static inline bool TryGetColorGradientPreset(int32_t hashCode, ::by_ref<::TMPro::TMP_ColorGradient*> gradientPreset);
 
-  /// @brief Method TryGetColorGradientPresetInternal, addr 0x6d8e02c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method TryGetColorGradientPresetInternal, addr 0x6d752a4, size 0x70, virtual false, abstract: false, final false
   inline bool TryGetColorGradientPresetInternal(int32_t hashCode, ::by_ref<::TMPro::TMP_ColorGradient*> gradientPreset);
 
-  /// @brief Method TryGetFontAsset, addr 0x6d8debc, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method TryGetFontAsset, addr 0x6d75134, size 0x30, virtual false, abstract: false, final false
   static inline bool TryGetFontAsset(int32_t hashCode, ::by_ref<::TMPro::TMP_FontAsset*> fontAsset);
 
-  /// @brief Method TryGetFontAssetInternal, addr 0x6d8deec, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method TryGetFontAssetInternal, addr 0x6d75164, size 0x70, virtual false, abstract: false, final false
   inline bool TryGetFontAssetInternal(int32_t hashCode, ::by_ref<::TMPro::TMP_FontAsset*> fontAsset);
 
-  /// @brief Method TryGetMaterial, addr 0x6d8e09c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method TryGetMaterial, addr 0x6d75314, size 0x30, virtual false, abstract: false, final false
   static inline bool TryGetMaterial(int32_t hashCode, ::by_ref<::UnityEngine::Material*> material);
 
-  /// @brief Method TryGetMaterialInternal, addr 0x6d8e0cc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method TryGetMaterialInternal, addr 0x6d75344, size 0x70, virtual false, abstract: false, final false
   inline bool TryGetMaterialInternal(int32_t hashCode, ::by_ref<::UnityEngine::Material*> material);
 
-  /// @brief Method TryGetSpriteAsset, addr 0x6d8df5c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method TryGetSpriteAsset, addr 0x6d751d4, size 0x30, virtual false, abstract: false, final false
   static inline bool TryGetSpriteAsset(int32_t hashCode, ::by_ref<::TMPro::TMP_SpriteAsset*> spriteAsset);
 
-  /// @brief Method TryGetSpriteAssetInternal, addr 0x6d8df8c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method TryGetSpriteAssetInternal, addr 0x6d75204, size 0x70, virtual false, abstract: false, final false
   inline bool TryGetSpriteAssetInternal(int32_t hashCode, ::by_ref<::TMPro::TMP_SpriteAsset*> spriteAsset);
 
   constexpr ::System::Collections::Generic::Dictionary_2<int32_t, ::UnityW<::TMPro::TMP_ColorGradient>>* const& __cordl_internal_get_m_ColorGradientReferenceLookup() const;
@@ -142,12 +142,12 @@ public:
 
   constexpr void __cordl_internal_set_m_SpriteAssetReferenceLookup(::System::Collections::Generic::Dictionary_2<int32_t, ::UnityW<::TMPro::TMP_SpriteAsset>>* value);
 
-  /// @brief Method .ctor, addr 0x6d8d4dc, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d74754, size 0x1dc, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::TMPro::MaterialReferenceManager* getStaticF_s_Instance();
 
-  /// @brief Method get_instance, addr 0x6d8d464, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_instance, addr 0x6d746dc, size 0x78, virtual false, abstract: false, final false
   static inline ::TMPro::MaterialReferenceManager* get_instance();
 
   static inline void setStaticF_s_Instance(::TMPro::MaterialReferenceManager* value);
@@ -167,7 +167,7 @@ public:
   MaterialReferenceManager(MaterialReferenceManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16138 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16136 };
 
   /// @brief Field m_FontMaterialReferenceLookup, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::Dictionary_2<int32_t, ::UnityW<::UnityEngine::Material>>* ___m_FontMaterialReferenceLookup;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Animations/AnimationPlayableBinding.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AnimationPlayableBinding)
 namespace UnityEngine::Playables {
 struct PlayableBinding;
@@ -32,10 +32,10 @@ namespace UnityEngine::Animations {
 class CORDL_TYPE AnimationPlayableBinding : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Create, addr 0x6ed393c, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6ebabb4, size 0xfc, virtual false, abstract: false, final false
   static inline ::UnityEngine::Playables::PlayableBinding Create(::StringW name, ::UnityEngine::Object* key);
 
-  /// @brief Method CreateAnimationOutput, addr 0x6ed3a38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method CreateAnimationOutput, addr 0x6ebacb0, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityEngine::Playables::PlayableOutput CreateAnimationOutput(::UnityEngine::Playables::PlayableGraph graph, ::StringW name);
 
 protected:
@@ -53,7 +53,7 @@ public:
   AnimationPlayableBinding(AnimationPlayableBinding const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20958 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20956 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

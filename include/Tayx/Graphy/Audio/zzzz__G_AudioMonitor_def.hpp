@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Tayx/Graphy/Audio/G_AudioMonitor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Tayx/Graphy/zzzz__GraphyManager_def.hpp"
 #include "UnityEngine/zzzz__FFTWindow_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(G_AudioMonitor)
@@ -70,27 +70,27 @@ public:
   /// @brief Field m_spectrumSize, offset 0x38, size 0x4
   __declspec(property(get = __cordl_internal_get_m_spectrumSize, put = __cordl_internal_set_m_spectrumSize)) int32_t m_spectrumSize;
 
-  /// @brief Method Awake, addr 0x68a71dc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x688e454, size 0x4, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method FindAudioListener, addr 0x68a73e4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method FindAudioListener, addr 0x688e65c, size 0xbc, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::AudioListener> FindAudioListener();
 
-  /// @brief Method Init, addr 0x68a06a8, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6887920, size 0x174, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::Tayx::Graphy::Audio::G_AudioMonitor* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x68a74a0, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x688e718, size 0xa8, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnSceneLoaded, addr 0x68a7548, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method OnSceneLoaded, addr 0x688e7c0, size 0x24, virtual false, abstract: false, final false
   inline void OnSceneLoaded(::UnityEngine::SceneManagement::Scene scene, ::UnityEngine::SceneManagement::LoadSceneMode loadSceneMode);
 
-  /// @brief Method Update, addr 0x68a71e0, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x688e458, size 0x204, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateParameters, addr 0x68a6ed8, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method UpdateParameters, addr 0x688e150, size 0xdc, virtual false, abstract: false, final false
   inline void UpdateParameters();
 
   constexpr float_t const& __cordl_internal_get__MaxDB_k__BackingField() const;
@@ -141,40 +141,40 @@ public:
 
   constexpr void __cordl_internal_set_m_spectrumSize(int32_t value);
 
-  /// @brief Method .ctor, addr 0x68a756c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x688e7e4, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method dBNormalized, addr 0x68a6c40, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method dBNormalized, addr 0x688deb8, size 0x14, virtual false, abstract: false, final false
   inline float_t dBNormalized(float_t db);
 
   /// [CompilerGenerated]
-  /// @brief Method get_MaxDB, addr 0x68a71cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MaxDB, addr 0x688e444, size 0x8, virtual false, abstract: false, final false
   inline float_t get_MaxDB();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Spectrum, addr 0x68a71ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Spectrum, addr 0x688e424, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<float_t> get_Spectrum();
 
-  /// @brief Method get_SpectrumDataAvailable, addr 0x68a63d0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_SpectrumDataAvailable, addr 0x688d648, size 0x64, virtual false, abstract: false, final false
   inline bool get_SpectrumDataAvailable();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SpectrumHighestValues, addr 0x68a71bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SpectrumHighestValues, addr 0x688e434, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<float_t> get_SpectrumHighestValues();
 
-  /// @brief Method lin2dB, addr 0x68a6c0c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method lin2dB, addr 0x688de84, size 0x34, virtual false, abstract: false, final false
   inline float_t lin2dB(float_t linear);
 
   /// [CompilerGenerated]
-  /// @brief Method set_MaxDB, addr 0x68a71d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MaxDB, addr 0x688e44c, size 0x8, virtual false, abstract: false, final false
   inline void set_MaxDB(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Spectrum, addr 0x68a71b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Spectrum, addr 0x688e42c, size 0x8, virtual false, abstract: false, final false
   inline void set_Spectrum(::ArrayW<float_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_SpectrumHighestValues, addr 0x68a71c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SpectrumHighestValues, addr 0x688e43c, size 0x8, virtual false, abstract: false, final false
   inline void set_SpectrumHighestValues(::ArrayW<float_t> value);
 
 protected:
@@ -192,7 +192,7 @@ public:
   G_AudioMonitor(G_AudioMonitor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22285 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22201 };
 
   /// @brief Field m_refValue offset 0xffffffff size 0x4
   static constexpr float_t m_refValue{ static_cast<float_t>(1.0f) };
